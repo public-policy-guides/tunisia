@@ -233,13 +233,45 @@ décision humaine :
      table `CHOIX` de `tunisie_recettes_articles.py` mises à jour. Reste à corriger hors de ce chantier : la docstring
      de `cogneau_tunisie_1915_1923.py` dit encore 1923 « aucune autre source ».
    - **Restent 19 écarts** : 1892 I +5 494 ; 1895 I +600 ; 1896 I +810 ; 1900 III −0,50 ; 1906 III +0,20 ; 1909 I −100 ;
-     1910 (I/I −0,10, I/II −100 000, I/III +1, I/V +94 950, II +8 000) ; 1925 II −11 013 ; 1929 I/V et I −38 777,92 ;
+     1910 (I/I −0,10, I/II −100 000, I/III +1, I/V +94 950, II +8 000) ; 1929 I/V et I −38 777,92 ;
      1934 I/II et I +100 000 ; 1934 III +59 976 350,75 (total imprimé partiel ?) ; 1950-51 I/I et I +577,4/577,6 MF.
+   - **1925 IIe partie (12/12, agent extracteur-tableaux, non commité)** : l'écart −11 013 est dans le total de la
+     section III (ch. II) ; art. 134-153 relus à l'image (PDF p. 8-9), conformes à la saisie ; excédent du total cohérent
+     dans toutes les colonnes (reste ant. +10, constaté +11 013,10, réductions +10,10, recouvré +11 013) : ligne omise
+     probable, déclarée « écart de la source » (`tunisie_recettes_ecarts_expliques.csv`) ; test : 17 écarts (une autre
+     session a relu 1934 III en parallèle, saisie odyssee non commitée).
    - **Accès aux images** : `gallica.bnf.fr` renvoie 403 (Cloudflare) ; passer par l'API officielle
      `uv run --script ../sources-afrique-ouest/scripts/gallica_openapi.py image <ark> <vue> …` (openapi.bnf.fr ; voir
      `tunisia-data/docs/chaines/tunisie-reglements.md`). Cache rendu durable le 12/12 : `~/.cache/gallica/` (325 Mo,
      ALTO + images de ~55 documents ; `/tmp/gallica` n'en est plus qu'un lien). Pistes non suivies : Google Books `s8URAAAAYAAJ` (année non vérifiée),
      miroir MEAE `bibliotheque-numerique.diplomatie.gouv.fr`.
+   - **Suite du 13/12 (tunisia-data, non commité ; 2 agents extracteur-tableaux, 1929 et 1934 vérifiés à l'image en
+     session)** : 19 → **1 écart**. Aucune valeur de saisie changée : toutes les lignes relues sont conformes à
+     l'imprimé. 1934 III : total imprimé recodé en total de la IIe section (`T3-S2`), le titre III n'ayant pas de total
+     général imprimé. Déclarés « écart de la source » dans `tunisie_recettes_ecarts_expliques.csv` : 1895 (Medjba) et
+     1896 (Khodors), corrigés par la nomenclature 1902 ; 1900 III (art. 7, g) ; 1906 III (art. 113 § 2) ; 1909 I
+     (art. 79 bis) ; 1910 I/I, I/II (−99 999,95), I/III, I/V (+94 950), II (+8 000), défauts d'addition non localisés,
+     identiques au rapport 1911 pour I et II ; 1925 II (ligne omise probable, section III) ; 1929 V (art. 116 =
+     répétition de l'art. 117, 163 600 attendus) ; 1934 II (art. 45 imprimé 36 854 170,28 pour 36 754 170,28) ;
+     1950-51 I/I (+577,4 MF, Annuaire 1955 p. 157, non résorbable). Test : seul écart ouvert figé = 1892 I.
+     **Reste** : 1892 I (+5 494,15 ; scan archive.org bitonal ; contre-source à chercher : rapport 1894 s'il reprend
+     1892) ; 1905 I/II à confirmer sur une autre copie ; 1910 : rapport 1911 non relu pour III, V et IIe partie ;
+     1934 p. 811 (0,04 F) non relue.
+   - **Conflits entre documents (13/12, tunisia-data, non commité ; agent controleur-tableaux, relecture à l'image)** :
+     63 → **60 conflits, tous diagnostiqués**. La chaîne lit `scripts/protectorat/tunisie_recettes_conflits_diagnostic.csv`
+     et ajoute les colonnes `diagnostic` et `preuve` au fichier des conflits ; les écarts ≤ 1 F sont étiquetés « centimes »
+     sans relecture. Le test interdit un conflit sans diagnostic. Répartition : centimes 28, reclassement 22
+     (dont les 20 de 1926 : même total du titre I, 338 677 500,69, entre le JORT 48 bis = `Ja24828` et l'Odyssée ;
+     1900 art. 51 ; 1923 taxe personnelle, art. 1 bis au JORT), impression du document retenu 5 (déjà déclarés
+     aux écarts expliqués : 1895 Medjba, 1903 art. 4, 1915 taxe personnelle × 2, 1916 droits de ports), impression de
+     l'autre document 4 (1903 art. 11, 1904 et 1906 art. 14, 1918 art. 41). Saisies corrigées (rapports 1920 et 1924,
+     chiffres abîmés) : 1913 sels 970 785,95 → 970 735,95 ; 1916 alcool 1 431 456,52 → 1 434 456,52 ; 1915 V art. 90
+     516 200 → 516 300.
+     **Reste** : 1923 douanes à l'importation (+10 465,65) indéterminé, car la p. 4 (fin du ch. II) et la p. 14 manquent au
+     PDF `Ja21425` (autre exemplaire à chercher ; le catalogue MCP jort-tunisie, consulté, n'en connaît qu'un, de même
+     SHA-256 que la copie locale, e2e9265d…, 21 p., n° 214 du 17/02/1925 : chercher hors IORT, p. ex. Gallica ou l'édition française) ; total de 1897 pour 1895 (24 735 312,50) non relu à l'image.
+     **Décision à prendre** : la série garde la valeur retenue même dans les 5 cas où le document retenu est fautif
+     (valeurs lues, jamais corrigées) ; faut-il publier une variante corrigée ?
    - **Décisions humaines** : `retenues_debitants` (retenues sur les remises des débitants, affectées à la Société de
      prévoyance des fonctionnaires et à la caisse de secours) laissé en `monopoles` (alternative : `autres`, car c'est
      une cotisation à affectation sociale) ; « Autres impots directs » (Annuaire 1947, 0,4 à 10,9 MF) laissé en
