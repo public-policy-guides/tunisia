@@ -304,7 +304,7 @@ décision humaine :
        1925, hors IORT et Gallica).
        **Vérifié le 13/12 (session ter)** : le catalogue JORT n'a aucun fascicule français pour 1925. Le seul autre
        fascicule du 17/02/1925, `Ja01425` (n° 14 ordinaire, 12 p., SHA 2f26c560…), a été vu à l'image : du texte
-       courant, sans tableau, donc pas le règlement. Pour 1923, l'écart reste déclaré « indéterminé ». Le point 1 est
+       courant, sans tableau, donc pas le règlement. Pour 1923, le conflit reste diagnostiqué « indéterminé » (série : rapport 1924, dont le total boucle). Le point 1 est
        clos tant qu'on n'a pas d'exemplaire physique (Archives nationales de Tunisie, BnF en salle, CADN Nantes).
        Tunisia-data `6eda88a`, repères `b89c87c`.
    - **Conflits entre documents (13/12, tunisia-data, non commité ; agent controleur-tableaux, relecture à l'image)** :
