@@ -300,7 +300,7 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] **Verrou du socle monté** (2026-12-05) : socle commité et poussé (`d796e39` : itables en bloc
       brut, sous-parties, pages internes de la recette), `uv lock --upgrade-package socle-socio-fiscal`
       (`82ef464` → `d796e39`). Avec le socle verrouillé : recette OK (339 pages, 8 internes), golden
-      identique. Plus besoin de `--with-editable ../socle-socio-fiscal`.
+      identique. Plus besoin de `--with-editable ../../socle-socio-fiscal`.
 - [ ] Style `.selecteur-plan` absent d'`accueil.html` (précis aussi) : le sélecteur des vues est un
       paragraphe simple.
 - [ ] 26 entrées de catalogue ajoutées sans règle de `data/reserves-lecteur.yml` : leurs `caveats`

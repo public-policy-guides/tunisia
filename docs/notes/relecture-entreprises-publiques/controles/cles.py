@@ -1,5 +1,5 @@
 import json, pathlib, re
-V=pathlib.Path.home()/"projets/reperes-socio-fiscaux-tunisie/site/fr/entreprises_publiques"
+V=pathlib.Path.home()/"projets/public-policy-guides/tunisia/site/fr/entreprises_publiques"
 ids={}
 for p in [V/"references.json", V.parent/"references.json"]:
     for it in json.load(open(p))["items"]: ids[it["id"]]=it

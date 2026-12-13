@@ -21,7 +21,7 @@ cite par la clé existante `ins-annuaire`.
 | `sna2008-ar` | Nations unies et al., *نظام الحسابات القومية 2008*, version arabe de travail (WC, PDF de 887 pages, 2015) | https://unstats.un.org/unsd/nationalaccount/docs/SNA2008ArabicWC.pdf (annoncée comme « Arabic Preliminary version » sur https://unstats.un.org/unsd/nationalaccount/sna2008.asp) | Annexe 1, section B (hiérarchie des classifications et des codes S, P, NP, D, F, B), **p. PDF 802-813** ; tableau 2.1 (§ 2.86, p. PDF 93) ; sommaire des chapitres 7 à 14 (p. PDF 17-31). La clé `sna2008` existante désigne l'édition anglaise. |
 | `imfgfsm2014-ar` | FMI, *دليل إحصاءات مالية الحكومة 2014*, édition arabe | https://www.imf.org/external/Pubs/FT/GFS/Manual/2014/GFSM_2014_ARA.pdf | Sous-secteurs des administrations (الحكومة المركزية, صناديق الضمان الاجتماعي, الحكومات المحلية), المساهمات/المنافع الاجتماعية, التحويلات الرأسمالية. La clé `imfgfsm2014` existante désigne l'édition anglaise. |
 
-Sources déjà au catalogue, reprises : JORT arabe, corpus OCR de `../tunisia-data/data/raw/jort-ocr/`
+Sources déjà au catalogue, reprises : JORT arabe, corpus OCR de `../../tunisia-data/data/raw/jort-ocr/`
 (lois de finances 2012, 2012 complémentaire, 2013 ; sommaires 2010-2013 ; lois de règlement), et la
 clé `lf-2013` (loi n° 2012-27, LF 2013).
 

@@ -5,7 +5,7 @@ model: claude-opus-5-5
 tools: [read, write, edit, grep, find, bash]
 ---
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es comptable national d'un dépôt socio-fiscal « repères ». Le socle offre deux plans des mêmes
 instruments : thématique (`socle.dispositif`) et comptes nationaux (`socle.plan`,
@@ -69,7 +69,7 @@ Quinze lignes au plus : rattachements changés (opération, secteur, côté, ava
 écarts expliqués ou laissés en TODO, contrôles relancés et leur résultat, points à trancher par
 l'humain, reports et lacunes.
 
-## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
+## Propre à tunisia (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en
 dépréciation). Le recueil range ses volumes selon la séquence des comptes nationaux :

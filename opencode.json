@@ -14,7 +14,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/analyste-openfisca.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/analyste-openfisca.md}"
     },
     "analyste-sources": {
       "description": "Analyste générique des sources d'un dépôt-pays « repères ». Cartographie le registre (sources/registre.yml), vérifie les statuts et les piliers, repère les incohérences entre le registre, le catalogue et les documents. Lecture seule, économe en tokens. Surchargeable : un dépôt-pays peut fournir sa propre version dans son .pi/agents/analyste-sources.md.",
@@ -29,7 +29,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/analyste-sources.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/analyste-sources.md}"
     },
     "architecte": {
       "description": "SPÉCIFIQUE TUNISIE. Architecte des chapitres du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (ruptures, frontière cœur/secondaire, plan structuré) plus le savoir tunisien (JORT bilingue, antécédent du Protectorat, répartition des livres, section économique, sources de séries). N'écrit aucun .qmd.",
@@ -58,7 +58,7 @@
         "bash": true,
         "write": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/archiviste-backlog.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/archiviste-backlog.md}"
     },
     "cartographe-libelles": {
       "description": "Générique (socle : tous pays, toutes sources). Complète la table de correspondance libellé → variable d'une chaîne d'extraction de tableaux, d'après la fiche de chaîne du dépôt (docs/chaines/<source>.md) ; relance la chaîne jusqu'à zéro libellé non mappé. Économe (haiku). Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
@@ -70,7 +70,7 @@
         "edit": true,
         "write": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/cartographe-libelles.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/cartographe-libelles.md}"
     },
     "chercheur-sources": {
       "description": "Générique (socle : tous pays, tous projets). Recherche documentaire sur des sources statistiques, budgétaires ou juridiques — trouver, télécharger ponctuellement, lire et chiffrer, avec statut de vérification de chaque affirmation. Aucun savoir propre à un pays : pour un pays, préférer l'agent spécifique du dépôt (ex. sources-mali), qui applique cette méthode. Surchargeable : un dépôt peut fournir sa propre version dans son .pi/agents/.",
@@ -86,7 +86,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/chercheur-sources.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/chercheur-sources.md}"
     },
     "comptable-national": {
       "description": "SPÉCIFIQUE TUNISIE. Comptable national du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle plus les comptes de l'INS (série cnat-secteurs), la matrice correspondance-comptes, les postes comptables et les scripts de reconstruction du dépôt.",
@@ -112,7 +112,7 @@
         "write": false,
         "edit": false
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/controleur-tableaux.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/controleur-tableaux.md}"
     },
     "developpeur-socle": {
       "description": "Développe et maintient le cœur `socle-socio-fiscal`. Principe directeur : SCRIPTER AU MAXIMUM — tout geste répété devient une commande/fonction du socle, jamais une suite d'opérations ad hoc. Objectif : économiser les tokens et rendre les dépôts-pays reproductibles. Code générique, robuste, testé, surchargeable par le pays.",
@@ -126,7 +126,7 @@
         "glob": true,
         "bash": true
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/developpeur-socle.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/developpeur-socle.md}"
     },
     "documentaliste": {
       "description": "SPÉCIFIQUE TUNISIE. Documentaliste du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (note documentaire sourcée, séries homogènes, fiches de recherche rejouables) plus le savoir tunisien (entrepôt tunisia-data, corpus JORT local, sites tunisiens, édition arabe).",
@@ -155,7 +155,7 @@
         "glob": true,
         "bash": true
       },
-      "prompt": "{file:../socle-socio-fiscal/.pi/agents/extracteur-tableaux.md}"
+      "prompt": "{file:../../socle-socio-fiscal/.pi/agents/extracteur-tableaux.md}"
     },
     "juriste": {
       "description": "SPÉCIFIQUE TUNISIE. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus le savoir tunisien (JORT, corpus local, IRPP, caisses). Lecture seule + web.",

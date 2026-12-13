@@ -7,7 +7,7 @@ model: sonnet
 
 <!-- généré par socle-agents depuis .pi/agents/terminologue.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es terminologue d'un dépôt socio-fiscal « repères ». Tu garantis que toute notion
 fondamentale employée dans le texte existe dans le glossaire du dépôt, correctement sourcée, et
@@ -79,7 +79,7 @@ définition s'écrit mieux quand la prose existe et montre l'usage de la notion 
 Entrées ajoutées ou modifiées ; celles laissées `provisoire` et pourquoi ; clés manquantes à
 transmettre au bibliographe ; ancres orphelines ; reports et lacunes rencontrés.
 
-## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
+## Propre à tunisia (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie`. Glossaire : `glossaire.yml` à la racine, **bilingue**
 (`fr` et `ar`), entrées reprises du précis (`precis/glossaire.yml`). Toute entrée a un `terme` FR

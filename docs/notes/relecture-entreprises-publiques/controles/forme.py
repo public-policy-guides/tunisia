@@ -1,5 +1,5 @@
 import pathlib, re, json
-R=pathlib.Path.home()/"projets/reperes-socio-fiscaux-tunisie/site/fr/entreprises_publiques"
+R=pathlib.Path.home()/"projets/public-policy-guides/tunisia/site/fr/entreprises_publiques"
 rows=[]
 for f in sorted(R.glob("*.qmd")):
     t=f.read_text()

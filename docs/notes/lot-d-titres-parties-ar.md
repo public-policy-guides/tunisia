@@ -13,7 +13,7 @@ Sources lues :
   complémentaire et 2013, sommaires 2010-2013) : c'est un corpus **restreint** ; un terme absent ne
   veut pas dire qu'il n'est pas attesté ailleurs ;
 - le menu arabe du site de l'INS (`https://www.ins.tn/ar/statistiques/104`, consulté le 5/12/2026) ;
-- `../precis-socio-fiscal-tunisie/docs/notes/annexe-comptes-nation.md` § 7 (formes arabes
+- `../../precis-socio-fiscal-tunisie/docs/notes/annexe-comptes-nation.md` § 7 (formes arabes
   « pressenties » des agrégats, non vérifiées sur une édition arabe des Comptes de la nation).
 
 Légende des sources : **G** glossaire du dépôt (avec son statut) ; **J** JORT arabe (corpus OCR) ;
@@ -246,7 +246,7 @@ Toutes les lignes sont des **propositions**.
 
 ## 4. Page « L'ouvrage par les comptes »
 
-Source : `../precis-socio-fiscal-tunisie/precis/fr/parties.yml`, plan `plan-comptes`.
+Source : `../../precis-socio-fiscal-tunisie/precis/fr/parties.yml`, plan `plan-comptes`.
 
 | Champ | FR | AR proposé |
 |---|---|---|

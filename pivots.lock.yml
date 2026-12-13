@@ -1,6 +1,6 @@
 # Millésimes en vigueur des grandeurs pivots (convention : socle-socio-fiscal/docs/conventions/pivots.md).
-# Contrôle : uv run --project ../socle-socio-fiscal socle-pivots --etat
-depot_donnees: ../tunisia-data
+# Contrôle : uv run --project ../../socle-socio-fiscal socle-pivots --etat
+depot_donnees: ../../tunisia-data
 exclure: [local_site]          # rendu local, non suivi
 pivots:
   pib-courant-ins:

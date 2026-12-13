@@ -12,7 +12,7 @@ Deux modes :
 
 Usage :
     uv run --extra site python scripts/mesurer_rendu.py rendu site/_site -o /tmp/apres.json
-    uv run python scripts/mesurer_rendu.py sources ../precis-socio-fiscal-tunisie/precis -o p.json
+    uv run python scripts/mesurer_rendu.py sources ../../precis-socio-fiscal-tunisie/precis -o p.json
     uv run python scripts/mesurer_rendu.py comparer avant.json apres.json
 """
 from __future__ import annotations

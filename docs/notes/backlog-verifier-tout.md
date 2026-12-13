@@ -1,7 +1,7 @@
 # Backlog — `socle-verifier-tout` au vert (2026-12-10)
 
 Commande : `uv run socle-verifier-tout` depuis la racine du dépôt (environnement du dépôt). Lancée avec
-`uv run --project ../socle-socio-fiscal …`, l'assemblage échoue faute de `nbformat` dans
+`uv run --project ../../socle-socio-fiscal …`, l'assemblage échoue faute de `nbformat` dans
 l'environnement du socle : ce n'est pas une panne du dépôt.
 
 ## Fait

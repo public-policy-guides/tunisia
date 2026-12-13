@@ -1,5 +1,5 @@
 import pathlib, re, collections
-R=pathlib.Path.home()/"projets/reperes-socio-fiscaux-tunisie/site/fr/entreprises_publiques"
+R=pathlib.Path.home()/"projets/public-policy-guides/tunisia/site/fr/entreprises_publiques"
 idx=collections.defaultdict(set)
 for f in sorted(R.glob("*.qmd")):
     if "glossaire" in f.name: continue

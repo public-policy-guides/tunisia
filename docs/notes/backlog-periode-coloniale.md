@@ -48,7 +48,7 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   1958-1969 `tbl-sl-raccord` ; encadré série Cogneau + correction timbre/enregistrement). A = amont Protectorat dans
   `#sec-te-antecedents` (d'abord), `#sec-dd-antecedents`, `_impot_revenu.qmd` l. 39 (ajouter `#sec-ir-antecedents`),
   nouvelle sous-section dans `_droits_consommation.qmd` (monopoles), `#sec-tva-origine` (taxe sur les transactions).
-- **Données** : migrer de `sources-afrique-ouest` vers **`../tunisia-data`** (modèle : entrée de catalogue
+- **Données** : migrer de `sources-afrique-ouest` vers **`../../tunisia-data`** (modèle : entrée de catalogue
   `bct-ra-recettes-ordinaires` — saisies dans `sources/transcriptions/`, script `scripts/build_*.py`, sortie
   `data/processed/…`, entrée `catalog.yml`) les saisies `scripts/tunisie_*_saisies.csv`, `annuaire_tunisie_*`,
   `sgt_tunisie_*`, les scripts `cogneau_tunisie_*.py`, `cogneau_regles_tunisie.py`, `cogneau_recoupement_tunisie.py`,
@@ -241,7 +241,7 @@ décision humaine :
      probable, déclarée « écart de la source » (`tunisie_recettes_ecarts_expliques.csv`) ; test : 17 écarts (une autre
      session a relu 1934 III en parallèle, saisie odyssee non commitée).
    - **Accès aux images** : `gallica.bnf.fr` renvoie 403 (Cloudflare) ; passer par l'API officielle
-     `uv run --script ../sources-afrique-ouest/scripts/gallica_openapi.py image <ark> <vue> …` (openapi.bnf.fr ; voir
+     `uv run --script ../../sources-afrique-ouest/scripts/gallica_openapi.py image <ark> <vue> …` (openapi.bnf.fr ; voir
      `tunisia-data/docs/chaines/tunisie-reglements.md`). Cache rendu durable le 12/12 : `~/.cache/gallica/` (325 Mo,
      ALTO + images de ~55 documents ; `/tmp/gallica` n'en est plus qu'un lien). Pistes non suivies : Google Books `s8URAAAAYAAJ` (année non vérifiée),
      miroir MEAE `bibliotheque-numerique.diplomatie.gouv.fr`.
@@ -446,7 +446,7 @@ décision humaine :
      (`protectorat_poids.py`) écarte désormais aussi 1938, 1945 et 1946 ; `apres_premier` passe de 1938 à 1947 et
      `apres_min` de 1,96 à 2,16 (« 2 % » dans les deux cas). Une phrase est ajoutée à `_impot_revenu.qmd` (« Pour
      les autres (1938, 1945 et 1946)… ») → à traduire pour l'édition arabe (`backlog-edition-ar.md`). Instantané
-     `data/seriescache/protectorat-recettes-articles.csv` rafraîchi (`uv run --with-editable ../tunisia-data`,
+     `data/seriescache/protectorat-recettes-articles.csv` rafraîchi (`uv run --with-editable ../../tunisia-data`,
      `figtools.refresh_cache`) : 1892, `mixte` 1936-1937, fin du ch. V 1916-1923 ; aucune autre valeur citée ne
      change (comparaison avant/après de `douane`, `foncier`, `monopoles`, `revenu`, `transactions`).
      Question de la ligne de rangement (vigne, taxe de contrôle sur les céréales, mradjas, khodors en 1938-1946) :

@@ -2,12 +2,12 @@
 # Les agents génériques viennent du socle, sans copie ni lien ; ce dépôt ajoute ou surcharge
 # les siens dans .pi/agents/. Voir socle-socio-fiscal/docs/conventions/socle-et-surcharges.md.
 [agents]
-socles = ["../socle-socio-fiscal"]   # du plus général au plus particulier
+socles = ["../../socle-socio-fiscal"]   # du plus général au plus particulier
 ecartes = []                          # agents du socle à ne pas charger ici
 
 # Démarrage de session (lu par `socle-session demarrer`).
 [session]
-voisins = ["../socle-socio-fiscal", "../tunisia-data"]
+voisins = ["../../socle-socio-fiscal", "../../tunisia-data"]
 relais = "docs/notes/backlog-*.md"   # pas de relais en-attente-* ici : les backlogs les plus récents
 nb_relais = 3
 nb_fichiers = 5
@@ -30,7 +30,7 @@ terminologie = ["glossaire.yml", "site/ar/libelles-comptes.csv"]
 # du CSV, les termes des comptes et les côtés ressources/emplois (pas les libellés de colonnes ni les états)
 terminologie_filtre = { domaine = ["compte", "operation", "agregat", "poste", "secteur", "cote"] }
 registre = "docs/notes/traduction-registre.csv"
-archive = "../precis-socio-fiscal-tunisie"   # historique arabe antérieur à la bascule
+archive = "../../precis-socio-fiscal-tunisie"   # historique arabe antérieur à la bascule
 archive_chemin = "precis/{langue}/{volume}/{fichier}"
 numeros_textes = true                        # numéros de textes tunisiens AA-NNN
 consignes = "docs/traduction-consignes-ar.md"   # ajoutées à celles du socle

@@ -1,7 +1,7 @@
 # Consigne — relecture du volume « Entreprises publiques » (Tunisie), un lot de chapitres
 
 ## Contexte
-Le volume `~/projets/reperes-socio-fiscaux-tunisie/site/fr/entreprises_publiques/` (24 `.qmd`,
+Le volume `~/projets/public-policy-guides/tunisia/site/fr/entreprises_publiques/` (24 `.qmd`,
 ~280 000 mots) est un **brouillon** copié à l'identique (100 % des mots, contrôlé par script) du
 précis `~/projets/precis-socio-fiscal-tunisie/precis/fr/entreprises_publiques/`. L'humain doit décider :
 publier avec mention « brouillon », retravailler la forme, ou retirer le volume. Tu prépares sa

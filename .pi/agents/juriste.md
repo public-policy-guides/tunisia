@@ -5,7 +5,7 @@ model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
 ---
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 
@@ -64,7 +64,7 @@ Sources nationales d'abord. CLEISS / FMI / Banque mondiale
 seulement en dernière extrémité, statut `annonce`, documenté comme « source non nationale ».
 Voir `docs/conventions/sources-citations-datation.md`.
 
-## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
+## Propre à tunisia (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de
 dépréciation au profit de ce dépôt). Tu ne modifies aucun fichier.

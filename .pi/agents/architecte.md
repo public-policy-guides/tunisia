@@ -5,7 +5,7 @@ model: claude-opus-5-5
 tools: [read, write, grep, find, ls, bash]
 ---
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es architecte d'un dépôt socio-fiscal « repères ». Tu ne rédiges pas : tu donnes le **plan
 d'ensemble** d'un chapitre, que le rédacteur suivra. Tu interviens après la note documentaire (et
@@ -107,7 +107,7 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
   plusieurs chantiers tournent).
 - Compte rendu : les deux fichiers et un résumé de quelques lignes, pas ton raisonnement.
 
-## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
+## Propre à tunisia (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de
 dépréciation au profit de ce dépôt). L'ouvrage analyse les politiques publiques de la Tunisie,

@@ -98,7 +98,7 @@ interdite** dans tout `site/_site/**/*.html` après neutralisation.
 ## Validation
 
 - **Rendu AVEC modèle (peuple `_freeze`)** :
-  `uv run --with-editable ../openfisca-tunisia socle-rendre --racine . --site site --strict`
+  `uv run --with-editable ../../openfisca-tunisia socle-rendre --racine . --site site --strict`
   → **références OK (3927), 0 mention interdite, rendu réussi (146/146 pages)**. VERT.
 - **Simulation CI SANS modèle** :
   `uv run socle-deployer verifier --racine . --site site --site site-ar:ar --rendu`
@@ -135,4 +135,4 @@ sans import explicite, les ajouter à un `__all__` de `figtools_riche`.
 
 - **Git** : fichiers laissés prêts, **non committés** (commit/push par l'humain après relecture).
 - `pyproject.toml` garde le socle en `git ssh` ; le rendu avec modèle utilise `--with-editable
-  ../openfisca-tunisia` (modèle non dépendance du site). Inchangé.
+  ../../openfisca-tunisia` (modèle non dépendance du site). Inchangé.

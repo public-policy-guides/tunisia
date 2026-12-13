@@ -23,7 +23,7 @@ from pathlib import Path
 RACINE = Path(__file__).resolve().parent.parent
 DEV = RACINE / "site" / "fr" / "_dev"
 # Les essais antérieurs au portage (2026-12) citent des commits du précis, dépôt voisin.
-PRECIS = RACINE.parent / "precis-socio-fiscal-tunisie"
+PRECIS = RACINE.parent.parent / "precis-socio-fiscal-tunisie"
 SONDES = ["qa_reconstruction_tva.py", "qa_reconstruction_couverture.py",
           "qa_nomenclatures.py", "qa_reconstruction_d61.py", "qa_reconstruction_d62.py", "qa_reconstruction_d62_fin.py", "qa_reconstruction_annees.py", "qa_reconstruction_secteurs.py",
           "qa_raccord_bases.py"]  # après annees (il en importe le calcul)

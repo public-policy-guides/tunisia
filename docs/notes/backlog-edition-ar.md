@@ -237,7 +237,7 @@ Git laissé prêt, non committé.
     Versé au socle et corrigé le 2026-12-08 (non commité au socle) : règles du lien de glossaire
     et des parenthèses dans `consignes.md`, formes proscrites `a_eviter` (YAML, CSV `ar_a_eviter`,
     colonne « jamais », avertissement), diagnostics parenthèse latine et lien `#g-` perdu.
-    Le `.venv` du dépôt a un socle antérieur : lancer avec `--with-editable ../socle-socio-fiscal`.
+    Le `.venv` du dépôt a un socle antérieur : lancer avec `--with-editable ../../socle-socio-fiscal`.
   - [x] Glossaire (2026-12-08) : `charges-techniques` et `resultat-technique` reçoivent des synonymes FR nus
     et `a_eviter` (الأعباء/النتيجة التقنية) ; créés `produits-techniques` (المداخيل الفنية),
     `solde-technique` (الرصيد الفني), `comptes-nationaux` (الحسابات الوطنية, `a_eviter`

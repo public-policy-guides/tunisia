@@ -36,7 +36,7 @@ interne` / `réf. interne` dans `_impot_revenu`, `_secteur_prive`, `_secteur_pub
 1. **Socle non publié requis.** Le build AR exige le socle local (commit `7a78aad`,
    « rendu multilingue générique + CSL arabe »). Le `uv.lock` épingle le remote git à `6df043c`
    (sans la feature) : `uv run` seul retombe sur l'ancien socle (CSL `precis.csl`, pas de
-   `--lang`). Contournement employé : `uv pip install -e ../socle-socio-fiscal` puis
+   `--lang`). Contournement employé : `uv pip install -e ../../socle-socio-fiscal` puis
    `uv run --no-sync …`. **À faire par l'humain** : pousser le commit socle, puis `uv lock`.
 2. **figtools `lang()` — détection de l'édition.** `figtools.lang()` déduit la langue du cwd via
    la convention précis `precis/<lang>/`. Pour la convention reperes (un dossier par langue,

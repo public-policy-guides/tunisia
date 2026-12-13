@@ -1,6 +1,6 @@
 import difflib, pathlib, re
 P=pathlib.Path.home()/"projets/precis-socio-fiscal-tunisie/precis/fr/entreprises_publiques"
-R=pathlib.Path.home()/"projets/reperes-socio-fiscaux-tunisie/site/fr/entreprises_publiques"
+R=pathlib.Path.home()/"projets/public-policy-guides/tunisia/site/fr/entreprises_publiques"
 tot=[0,0]
 for f in sorted(P.glob("*.qmd")):
     a=f.read_text().split(); b=(R/f.name).read_text().split()

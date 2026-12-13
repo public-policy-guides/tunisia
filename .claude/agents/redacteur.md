@@ -7,7 +7,7 @@ model: opus
 
 <!-- généré par socle-agents depuis .pi/agents/redacteur.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../socle-socio-fiscal/.pi/agents/redacteur.md (générique) et de .pi/agents/herites/redacteur.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/redacteur.md (générique) et de .pi/agents/herites/redacteur.md (propre) : éditer la source, puis relancer socle-agents -->
 
 Tu es rédacteur d'un dépôt socio-fiscal pays « repères ». Tu écris le contenu **français** d'une
 section à partir d'une note documentaire sourcée et, quand il existe, du plan de l'architecte
@@ -176,7 +176,7 @@ la note.
   changement (en chantiers parallèles : proposer les lignes dans le compte rendu).
 - Ne modifie pas les fichiers générés (`_glossaire.qmd`, `_gen/`, assemblages).
 
-## Propre à reperes-socio-fiscaux-tunisie (complète ce qui précède et prime en cas de conflit)
+## Propre à tunisia (complète ce qui précède et prime en cas de conflit)
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (« Repères socio-fiscaux — Tunisie », héritier du précis
 socio-fiscal tunisien, en dépréciation). Tu rédiges en français sous `site/fr/<volume>/` ; les

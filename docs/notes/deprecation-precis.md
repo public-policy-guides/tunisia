@@ -98,11 +98,11 @@ question de l'humain : les repères sont-ils au niveau du précis, et peut-on d�
 ## Commandes utiles
 
 - Rendu des repères :
-  `RUN="uv run --extra site --with-editable ../socle-socio-fiscal --with-editable ../openfisca-tunisia"`,
+  `RUN="uv run --extra site --with-editable ../../socle-socio-fiscal --with-editable ../../openfisca-tunisia"`,
   puis `$RUN socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser`
   (et de même pour `structure-ar.yml`).
 - Vérification du site (recette) et capture de référence (golden) : `bascule-socle-generaliste.md`, § 3.
-- Écart d'une branche du précis : `git -C ../precis-socio-fiscal-tunisie diff --stat master <branche> -- precis/`.
+- Écart d'une branche du précis : `git -C ../../precis-socio-fiscal-tunisie diff --stat master <branche> -- precis/`.
 
 ## 5. Reprise du 2026-12-04 au soir : étape 2 faite (non commitée)
 

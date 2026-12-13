@@ -13,7 +13,7 @@ par l'archiviste. Rien n'a été modifié dans les données ou les pages des rep
   `pib-courant-enchaine`, `denominateurs-depenses-etat-pib` viennent de l'édition PDF 2021-2025
   des Comptes de la nation, qui porte les mêmes chiffres.
 - Millésime épinglé dans `pivots.lock.yml` : `pib-courant-ins` = `2026-08-03`. Contrôle :
-  `uv run --project ../socle-socio-fiscal socle-pivots --etat` (convention :
+  `uv run --project ../../socle-socio-fiscal socle-pivots --etat` (convention :
   `socle-socio-fiscal/docs/conventions/pivots.md`).
 
 ## Copies de l'ancien PIB relevées par `socle-pivots --etat`

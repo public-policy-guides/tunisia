@@ -7,7 +7,7 @@
 > `_helpers.py` ramené à 58 lignes (table/tableau_onglets délégués à `socle.vues`, barèmes IRPP
 > conservés). Builds FR+AR **identiques** (socle-verifier sur 5 pages/langue), **zéro figdata**
 > modifié (identité à l'octet). ⚠️ `pyproject.toml` pointe TEMPORAIREMENT le socle en
-> `{ path = "../socle-socio-fiscal", editable = true }` : **rebasculer sur la source git** après
+> `{ path = "../../socle-socio-fiscal", editable = true }` : **rebasculer sur la source git** après
 > que l'humain aura relu et poussé le socle.
 
 
@@ -65,7 +65,7 @@ l'i18n manque » est fausse.
    `figure_tabs` riche et l'orchestration escalier. Tests verts + ruff. **Ne pas casser**
    `socle.vues`/`socle.quarto`/`socle.frise` existants ni leurs tests.
 3. Côté `reperes-tunisie` : `pyproject` bascule TEMPORAIRE de `socle-socio-fiscal` sur
-   `{ path = "../socle-socio-fiscal", editable = true }`, `uv sync`.
+   `{ path = "../../socle-socio-fiscal", editable = true }`, `uv sync`.
 4. `site/figtools.py` → `from socle.figtools import *` + reliquat TN (détection `-ar`, chemin police,
    `IPC_ESCALIER`, `_UI` surchargé). Idem `site-ar/figtools.py`. `_helpers.py` → `socle.vues`.
 5. Garde-fou d'identité : avant/après, rendre `--strict` FR+AR, comparer pages clés via
