@@ -10026,13 +10026,21 @@
     (SGT, famille `agrege`) ; par rubrique en 1936-1937 (SGT) et 1939-1944 (Annuaire
     1940-1946 : taxe personnelle et contribution personnelle confondues, sous-famille
     `mixte`) ; Annuaires 1947-1956 sans le détail des chapitres III-V (absents de
-    la série, totaux dans le contrôle). LACUNES : fin du chapitre V absente en 1916
-    et 1919-1923 ; période additionnelle de l''exercice 1308 (1891) non retenue ;
-    règlement arabe 1925 dont les articles ne bouclent pas sur les totaux des chapitres
-    II, III et V. CALENDRIER : 1891 = exercice 1308 ; 1930 de 15 mois, 1931 avril-mars,
-    1932 de 9 mois, 1948-49 de 15 mois, puis exercices a-(a+1). Valeurs lues, jamais
-    corrigées : désaccords entre documents dans le fichier des conflits, totaux qui
-    ne bouclent pas dans le contrôle.'
+    la série, totaux dans le contrôle). LACUNES : fin du chapitre V de 1916 et 1919-1923
+    absente de la numérisation du rapport 1924, complétée à l''image par le rapport
+    1923 et le règlement arabe de 1923 (source ligne à ligne) ; période additionnelle
+    de l''exercice 1308 (1891) non retenue ; règlement arabe 1925 dont les articles
+    ne bouclent pas sur les totaux des chapitres II, III et V. CALENDRIER : 1891 =
+    exercice 1308 ; 1930 de 15 mois, 1931 avril-mars, 1932 de 9 mois, 1948-49 de 15
+    mois, puis exercices a-(a+1). Valeurs lues, jamais corrigées : désaccords entre
+    documents dans le fichier des conflits, totaux qui ne bouclent pas dans le contrôle.
+    `montant_F` est toujours la valeur imprimée du document retenu ; `montant_corrige_F`
+    (avec `source_correction`) n''est rempli que si le document retenu est fautif
+    et que la bonne valeur est lue à l''image dans un autre document (4 lignes : 1895
+    Medjba, 1903 achour, 1915 taxe personnelle, 1916 droits de ports concédés, +9
+    MF imprimés en trop). 1905, art. 106 (eau potable du Sahel), imprimé vide au règlement
+    : recouvrement comblé par les rapports 1910 et 1912 (décision humaine du 13/12,
+    comme la fin du chapitre V).'
   titre_ar: المداخيل المنجزة لميزانية الدولة التونسية في عهد الحماية، حسب الفصل وعائلة
     الأداء، السنوات المالية 1891-1955/56
   unite_ar: بالفرنكات الجارية
@@ -10040,5 +10048,6 @@
     سطر لكل سنة مالية وعنوان وباب وفصل، مع عائلة الأداء والمصدر بالصفحة المطبوعة
   caveats_ar: وثيقة واحدة لكل سنة مالية حسب ترتيب الأولوية؛ طرق عرض وتسميات غير متجانسة؛
     درجة تفصيل متفاوتة (حسب الباب في 1924 و1935)؛ سنوات مالية غير متساوية المدة؛ القيم
-    منقولة دون تصحيح.
+    منقولة دون تصحيح، مع عمود اختياري للقيمة المصححة عندما تُقرأ القيمة الصحيحة في
+    وثيقة أخرى.
   fiche: sources/protectorat-finances-publiques.md

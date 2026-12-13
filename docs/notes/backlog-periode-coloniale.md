@@ -295,8 +295,8 @@ décision humaine :
          `bpt6k9105649x`, édition 1922, à l'édition 1925).
        - **Effet sur la série.** Aucune valeur n'est changée, puisque la série garde le document retenu ; seules
          les notes de `tunisie_recettes_ecarts_expliques.csv` (1905 I et II, 1910 I/II, I/V, II) sont complétées.
-         Ces cas s'ajoutent à la décision humaine sur la variante corrigée. 1905 II est une ligne absente de la
-         série (saut du 105 au 107) : il faut décider si on la comble, comme la fin du ch. V en 1916-1923.
+         1905 II est une ligne absente de la série (saut du 105 au 107). Variante corrigée et comblement : voir
+         « Décisions humaines instruites » (D3, D4).
        - **Hors périmètre (non traité).** Rapport 1912, colonne 1910 : total de la Ire partie inférieur de 3 000 à la
          somme de ses chapitres. Rapport 1911, 1908 ch. V : 2 899 065,02 en page contre 2 992 065,03 à la
          récapitulation.
@@ -307,6 +307,78 @@ décision humaine :
        courant, sans tableau, donc pas le règlement. Pour 1923, le conflit reste diagnostiqué « indéterminé » (série : rapport 1924, dont le total boucle). Le point 1 est
        clos tant qu'on n'a pas d'exemplaire physique (Archives nationales de Tunisie, BnF en salle, CADN Nantes).
        Tunisia-data `6eda88a`, repères `b89c87c`.
+   - **Décisions humaines instruites (13/12)** (chiffres vérifiés dans `data/seriescache/protectorat-recettes-articles.csv`
+     et `site/fr/fiscalite/figures/protectorat_poids.py`) :
+     - **D1. `retenues_debitants`** (retenues sur les remises des débitants, affectées à la Société de prévoyance des
+       fonctionnaires et à la caisse de secours ; décret du 16 décembre 1890, caisse de secours du 16 juillet 1909 ;
+       exercices 1905-1934, 29 exercices) : de 0,24 à 1,34 % du titre I, au plus 5,2 % de la famille monopoles.
+       Laissé en `monopoles`. Pour le statu quo : le document range ces lignes au chapitre des monopoles, et la série
+       suit le classement du document. Pour le passage en `autres` : c'est un prélèvement à affectation sociale (une
+       cotisation), pas un produit du monopole. Effet sur repères : nul, car `HORS_FISCAL` (`protectorat_poids.py`)
+       l'exclut déjà du dénominateur fiscal et de `PRODUITS_MONOPOLES`. Recommandation : statu quo dans la série, et
+       documenter l'exclusion déjà faite.
+     - **D2. « Autres impots directs »** (Annuaire 1947, 1938-1946, 3 exercices, 0,4 à 10,9 MF) : de 0,05 à 0,22 % du
+       titre I, laissé en `autres/autres_directs`. Pour le statu quo : aucun détail dans le document, le ranger
+       ailleurs serait une conjecture. Contre : la famille `autres` n'est pas dans `FISCALES`, si bien que ces impôts
+       sortent du total fiscal de repères ; le biais est de 0,2 point au plus (l'ancienne mention disait « effet sous
+       l'arrondi »). Alternative : créer une famille « directs_non_ventiles », comptée dans le fiscal. Recommandation :
+       statu quo, avec une note. Le lien avec le foncier manquant de 1938-1946 (point 5 c) n'est pas établi.
+     - **D3. Variante corrigée** pour les cas où le document retenu est fautif ; la série garde la valeur imprimée
+       (valeurs lues, jamais corrigées). Cas avec une correction lue à l'image dans un autre document : 1916 droits de
+       ports concédés, 10 675 113,02 imprimés contre 1 675 113,02 au rapport 1920 (+9 MF, soit 12,3 % du titre I) ; ce
+       poste est en `douane/maritime`, donc hors du fiscal de repères, mais il fausse tout total brut. Autres cas : 1903
+       art. 4, 1915 taxe personnelle × 2, 1895 Medjba (600 F), 1905 I (−243 456), 1910 (I/II −100 000, I/V +94 950,
+       II +8 000). Cas sans correction possible : 1921 ch. V (+599 950), 1925 (−4,63 MF, dont art. 58, monnaies,
+       imprimé vide), 1950-51 ch. I (+577,4 MF, 2,5 % du titre I, sans ligne identifiable). Pour la variante : les
+       totaux bouclent, et les utilisateurs de totaux bruts ne sont pas trompés (1916 surtout). Contre : la série cesse
+       d'être « valeurs lues seulement » ; il faudrait deux colonnes et une source par correction ; le gain est nul
+       pour les mesures actuelles de repères. Recommandation intermédiaire : ne pas toucher `montant_F` ; ajouter des
+       colonnes facultatives `montant_corrige_F` et `source_correction`, remplies uniquement quand la bonne valeur est
+       lue à l'image dans un autre document ; ne rien remplir pour 1921, 1925 et 1950-51.
+     - **D4. 1905, art. 106** (Sahel, eau potable) : imprimé « » » au règlement ; il vaut 98 936,44 aux rapports 1910
+       (vue 258) et 1912 (vue 272), et l'écart 1905 II (−98 936,44) s'annule exactement. Pour : un précédent existe, la
+       fin du ch. V 1916-1923 comblée depuis le rapport 1924 ; la valeur est lue à l'image, deux fois, et le total
+       boucle. Contre : on mélange deux documents dans un même exercice, alors que la ligne est vide dans le document
+       retenu. Recommandation : combler, avec une source explicite, par cohérence avec le précédent ; ce cas peut aussi
+       entrer dans la colonne de D3.
+     - **Décisions prises par l'humain le 13/12 : recommandations suivies (D1 et D2 statu quo ; D3 voie intermédiaire ; D4 comblé).**
+       **Appliqué (non commité) :**
+       - **D4.** `tunisie_reglement_1905_saisies.csv`, art. 106 : colonne f_recouvrements = 98 936,44, note « COMBLÉ … » ;
+         colonnes b, c et e vides (non lues). Ligne 1905 II retirée de `tunisie_recettes_ecarts_expliques.csv` : la section
+         boucle, le contrôle 1905,II passe en « boucle ».
+       - **D3.** `tunisie_recettes_articles.py` écrit `montant_corrige_F` et `source_correction`, remplies depuis les
+         conflits diagnostiqués `impression_retenue` (4 lignes : 1895 Medjba, 1903 achour des céréales, 1915 taxe
+         personnelle, 1916 droits de ports concédés) ; `montant_F` inchangé ; la chaîne échoue si une correction ne trouve
+         pas sa ligne. Test `test_variante_corrigee_et_1905_comble` (23 tests OK). Notice `catalog.yml` (caveats) et fiche
+         `sources/protectorat-finances-publiques.md` (§ Précautions) mises à jour ; la « lacune » de la fin du ch. V,
+         périmée, est complétée.
+       - **Repères.** Instantané `data/seriescache/protectorat-recettes-articles.csv` et `catalog.snapshot.yml`
+         rafraîchis ; mesures de `protectorat_poids.py` identiques à 4 décimales. `socle-verifier-tout --sans-rendu` :
+         tout vert sauf `references` (3 fichiers de `local_site/` d'autres chantiers).
+       - **Reste (reports de D3)** : document retenu fautif mais non versé dans la colonne, faute d'appariement ligne à
+         ligne vérifié : 1910 (alcool, phosphates, eau potable, routes ; rapports 1910 et 1912) et 1905 I (ch. III, ports
+         concédés 252 256,03 contre art. 33 = 8 800). À ajouter par une table manuelle de corrections, si on le souhaite.
+         **Décision humaine (13/12, suite) : statu quo** (les deux cas restent expliqués en note, hors colonne corrigée).
+   - **Revue des remarques sur Cogneau (13/12, œil neuf)** :
+     - **1950-51, ch. I.** Note de l'écart expliqué et note de `cogneau_recoupement_tunisie.py` harmonisées en une
+       hypothèse non confirmée : salaires (1 291,8, hors tendance entre 540,9 et 947,9 ; à 714,4 le chapitre boucle, sans
+       être une coquille simple) ; vigne (317,8 contre 92,9 et 105,2), aussi hors tendance ; Cogneau et al. : total des
+       directs à +0,5 % du total imprimé et à −12,3 % de la somme des postes, impôts « modernes » exacts en 1948-49 et
+       1951-52, inférieurs de 624,0 (ils désignent les salaires sans fermer le chapitre). Effet sur repères nul (foncier
+       1950-51 : 3,78 % ; 3,88 % si corrigé ; ni minimum ni maximum).
+     - **Pré-1947.** Les recoupements avec Cogneau prennent les totaux de chapitre, pas les articles fautifs : 1916, 1921,
+       1925, 1905 et 1910 ne changent aucune remarque ; la règle « constates » de 1916 n'emploie pas le 10,7 MF erroné.
+     - **1918, ch. I : coquille de la SGT**, relue à l'image. Les SGT 1925 (p. 189, f213 ; p. 204, f768) et 1927 (p. 202,
+       f230 et f754) impriment 13.502.378,93, non 18 ; le total général imprimé, 115.996.425,65, ne boucle qu'avec
+       18.502.378,93 (règlement de 1918) : pas une erreur d'OCR. Phrase de `site/fr/series-longues.qmd` devenue « 1918 à une
+       coquille de la *Statistique générale* au chapitre I, que démentent le règlement de l'exercice et le total général de
+       la *Statistique générale* elle-même », sans nombre en dur.
+       **Reports** : section absente de `site/ar` (déjà au `backlog-edition-ar.md`) ; `golden/contenu.json` de
+       `fr/series-longues.html` à mettre à jour au prochain rendu.
+       **Question ouverte (humain, cohérence avec D3)** : porter la correction 18,50 dans la série publiée
+       (`protectorat-recettes-publiees`, colonne corrigée) ? Pour : 1918 retrouvé dans le recoupement
+       timbre-enregistrement (10 exercices sur 14 au lieu de 9). Contre : figure et comptes du site changeraient (EC, TE).
+       **Décision humaine (13/12, suite) : statu quo**, 18,50 non porté dans la série publiée.
    - **Conflits entre documents (13/12, tunisia-data, non commité ; agent controleur-tableaux, relecture à l'image)** :
      63 → **60 conflits, tous diagnostiqués**. La chaîne lit `scripts/protectorat/tunisie_recettes_conflits_diagnostic.csv`
      et ajoute les colonnes `diagnostic` et `preuve` au fichier des conflits ; les écarts ≤ 1 F sont étiquetés « centimes »
@@ -320,12 +392,9 @@ décision humaine :
      **Reste** : 1923 douanes à l'importation (+10 465,65) indéterminé, car la p. 4 (fin du ch. II) et la p. 14 manquent au
      PDF `Ja21425` (autre exemplaire à chercher ; le catalogue MCP jort-tunisie, consulté, n'en connaît qu'un, de même
      SHA-256 que la copie locale, e2e9265d…, 21 p., n° 214 du 17/02/1925 : chercher hors IORT, p. ex. Gallica ou l'édition française) ; total de 1897 pour 1895 (24 735 312,50) non relu à l'image. → **session suivante** : 1895 relu ; 1923 cherché sans succès (voir « Session suivante »).
-     **Décision à prendre** : la série garde la valeur retenue même dans les 5 cas où le document retenu est fautif
-     (valeurs lues, jamais corrigées) ; faut-il publier une variante corrigée ?
-   - **Décisions humaines** : `retenues_debitants` (retenues sur les remises des débitants, affectées à la Société de
-     prévoyance des fonctionnaires et à la caisse de secours) laissé en `monopoles` (alternative : `autres`, car c'est
-     une cotisation à affectation sociale) ; « Autres impots directs » (Annuaire 1947, 0,4 à 10,9 MF) laissé en
-     `autres/autres_directs`, faute de détail. Effet sous l'arrondi dans les deux cas.
+     **Variante corrigée** (5 cas où le document retenu est fautif) : voir « Décisions humaines instruites » (D3).
+   - **Décisions humaines** (`retenues_debitants`, « Autres impots directs ») : voir « Décisions humaines instruites »
+     (D1, D2).
 2. **Juriste** — passe du 12/12 (agent juriste, vérifié à l'image en session sauf mention) :
    - **Fait** : décret du 29 décembre 1955 (14 joumada I 1375), JO arabe n° 104, p. 2576-2580 (`Ja10455.pdf`, p. 2576 =
      PDF 90) : art. 34 (p. 2580) abroge les art. 62 à 81 du décret du 23 mai 1949 (taxe sur les transactions), art. 35 :
@@ -400,16 +469,67 @@ décision humaine :
      du 22 janvier 1894 (15 rejeb 1311, imprimé « 1391 ») et du 28 octobre 1903 (8 chaabane 1321, canoun à la dîme des
      huiles). Loi n° 84-84, art. 16 (JORT 1984 n° 79, p. 2952) : impôts sur la vigne, les céréales et les olives
      ramenés à 3 % ; vise le décret du 21 mai 1931 (art. 1), le décret du 23 mai 1949 (art. 21), la loi n° 58-114
-     (art. 3). Loi n° 88-145, art. 60 (JORT n° 87, p. 1799, `Jo08788.pdf` PDF 15, scan abîmé) : revenus agricoles
-     « réalisés en 19?7 » exonérés de CPE, impôt payé en crédit d'impôt (année à lire). Localisés, non lus : 66-79
-     art. 13 (1966 n° 55 p. 1788) ; 68-41 art. 10-11 (n° 55 p. 1366-1367) ; décret 69-458 (n° 57 p. 1518) ; 70-66
-     art. 11-23 (n° 58 p. 1456-1457) ; 74-101 art. 22 (n° 80 p. 2915) ; 75-83 art. 10 (n° 87 p. 2853) ; 86-106 art. 17
-     (n° 78 p. 1611). Décembre 1940 : sommaires des JO arabes n° 153, 155-157 sans résultat ; restent n° 152, 154 et
-     janvier 1941. Restent aussi : 23 mai 1949 art. 22-25, 25 mai 1950, Djerba 1900, khodor 22 ou 29 dhou al-hijja.
-     Rien de tout cela n'est encore porté au site. Avant la passe, non lus : décret du
-     4 octobre 1956 (contribution additionnelle au canoun), modifications de l'impôt agricole 1966-1975 (lois n° 66-79,
-     68-41, 70-66, 74-101, 75-83 ; décret n° 69-458), loi n° 84-84 art. 16, LF 1989 (loi n° 88-145) art. 60 ; régime
-     des revenus agricoles de 1987 à 1989 (CPE, contribution de solidarité) ; étendue des pages de la loi n° 86-106.
+     (art. 3). **Lus le 13/12 (OCR des fascicules locaux, puis image pour 1974 et 1988 ; vérifié en session)** :
+     - **Loi n° 66-79, art. 13** (JORT 1966 n° 55, p. 1788, PDF 4) : nouvel art. 13 § 2 de la loi n° 62-71 ; délai de
+       reprise de 3 ans pour les omissions partielles, 5 ans pour les omissions totales.
+     - **Loi n° 68-41, art. 10** (n° 55, p. 1366-1367, PDF 4-5) : nouveaux art. 7 et 11 de la loi n° 62-71 ;
+       livre-journal des assujettis, des intermédiaires et des acquéreurs, retenue à la source par l'acquéreur,
+       déclaration d'existence, remise gracieuse des amendes.
+     - **Décret n° 69-458 du 30 décembre 1969** (n° 57, p. 1518, PDF 20) : collecte de l'impôt agricole par retenue
+       sur les marchés (régisseurs, adjudicataires des droits de marché, collecteurs agréés).
+     - **Loi n° 70-66 (LF 1971), art. 11-23** (n° 58, p. 1456-1457, PDF 4-5), titre « Fiscalité agricole » :
+       - vigne 6 % (décret du 21 mai 1931) ;
+       - céréales 6 % pour le blé, l'orge, l'avoine et le riz, 4 % pour le lin, le maïs et le sorgho (décret du
+         23 mai 1949) ;
+       - olives 6 % à partir de la campagne 1971-72 (loi n° 58-114) ;
+       - impôt agricole 3 %, avec un tarif par animal adulte (cheval, mulet, porc 0,420 D ; bovin 0,275 ;
+         chameau 0,190 ; ovin 0,140 ; caprin 0,100) ;
+       - art. 15 : déductibles de la patente ;
+       - art. 16-23 : option pour l'impôt sur les bénéfices agricoles à compter du 1er janvier 1971, au taux de
+         15 % (art. 21), les impôts sur les produits formant un acompte déductible reportable 5 ans (art. 20),
+         avec un livre d'inventaire et un registre exigés (art. 19 et 23).
+     - **Loi n° 74-101, art. 22** (n° 80, p. 2915, PDF 7, lu à l'image) : nouvel art. 9 de la loi n° 62-71,
+       contentieux devant les commissions de conciliation et de taxation d'office (code de la patente, art. 59-63).
+     - **Loi n° 75-83, art. 10** (n° 87, p. 2853, PDF 3) : nouvel art. 9 § II de la loi n° 62-71 (procédure,
+       art. 58-63 du même code).
+     - **Loi n° 88-145 (LF 1989), art. 60** (n° 87 des 30-31 décembre 1988, p. 1799, PDF 15, lu à l'image ; scan
+       abîmé) : revenus agricoles « réalisés en 19·7 » exonérés de la CPE. L'alinéa 2 dit « l'année 1987 », donc
+       1987 ; l'impôt payé à ce titre devient un crédit d'impôt.
+     - 86-106 art. 17 : non relu ; déjà cité au site sous `lf-1987`. 84-84 art. 16 : reste lu par le juriste seul.
+     - **Porté au site (non commité)** : `site/fr/fiscalite/_impot_revenu.qmd`, paragraphe « Après
+       l'indépendance », deux phrases : LF 1971 (`@lf-1971`, art. 11 à 23) et LF 1989 (`@lf-1989`, art. 60).
+       Entrée `lf-1989` ajoutée à `site/fr/references.json` (copie de `caisses/references.json`, pages alignées
+       « 1799, 1808 » dans les deux fichiers, note complétée).
+     - **Trouvés le 13/12 (agent juriste ; points marqués « vérifié » relus à l'image en session, le reste par le juriste seul)** :
+       - **Décret du 19 décembre 1940** (20 dhou al-qi'da 1359, formule de clôture vérifiée), « أمر علي يتعلق بإحداث موارد
+         جبائية جديدة », JO arabe n° 153 du 21/12/1940 (`1940/ar/Ja15340.pdf`, PDF 2-9) : la date est le 19, le 21 est
+         celle du fascicule. 64 articles, effet au 1er janvier 1941 (art. 64). P. 4 (vérifié) : art. 11 abroge les décrets
+         des 15 avril et 21 décembre 193? (année peu lisible) et l'art. 4 du décret du 2 janvier 1938 (réductions du
+         canoun des oliviers ; le canoun demeure) ; art. 12 **supprime le canoun des mradjas** (abroge le décret du
+         28 décembre 1926 et l'art. 2 du décret du 2 janvier 1938 ; restes de 1940 et antérieurs dus) ; art. 13 crée
+         le **canoun des arbres fruitiers** (toute la Régence sauf Djerba ; 1 F agrumes, 0,50 F abricotier, pêcher, etc.,
+         0,25 F amandier, figuier, caroubier ; oliviers et dattiers exclus). Art. 22 et 24 (juriste seul) : khodor partout
+         sauf Djerba, 50 F/ha irrigué, 20 F/ha en sec.
+       - **Décret du 23 mai 1949** (budget 1949-50), JO arabe n° 42 du 25/05/1949 (`1949/ar/Ja04249.pdf`), art. 21 au JO
+         p. 1174 (PDF 11, vérifié) : **impôt sur les céréales et légumineuses** (الأداء على الحبوب والبقول) créé à
+         **1,50 %** du prix de base, sur les produits achetés aux producteurs ou exportés (blé, orge, avoine, fèves,
+         lentilles, lin, sorgho, etc.). Art. 22-24 : retenue par l'acheteur, sanctions, contrainte ; art. 25 abroge le
+         décret du 26 décembre 1935 et ses modifications (juriste seul). Art. 19 (arbres fruitiers) et 20 (modifie
+         l'art. 14 du décret de 1940) vus sur la même page. Pas de vigne aux art. 21-25.
+       - **Décret du 25 mai 1950** (budget 1950-51), JO arabe n° 42 du 26/05/1950 (`1950/ar/Ja04250.pdf`, doubles
+         pages), JO p. 1223 (PDF 9, vérifié) : art. 34, canoun des oliviers assis sur la récolte et non plus par pied,
+         par étapes, avec le recensement des oliviers ; art. 35 modifie l'art. 1 du décret du 21 mai 1931 (impôt sur les
+         vignes ; 160 F par hl de vin, juriste seul) ; art. 36 remplace l'art. 21 de 1949 : **2,50 %** blé, orge, avoine,
+         **1,50 %** fèves, lentilles, lin, sorgho, etc. ; art. 37 taxe de 10 % sur l'alfa.
+       - **Conséquence** : les 6 % et 4 % de la LF 1971 viennent d'un texte postérieur à 1950 (à chercher, 1951-1970).
+         L'achour n'est dans aucun de ces trois textes (piste : décret du 26 décembre 1935, abrogé en 1949).
+         **Porté au site (non commité)** : `_impot_revenu.qmd`, deux phrases (1940 après le décret de 1926 ; taux 1949-1950
+         et assiette du canoun en 1950) ; 3 entrées `decret-1940-12-19-ressources-fiscales`, `decret-1949-05-23-budget`,
+         `decret-1950-05-25-budget` dans `site/fr/references.json` (sans URL). Reports : édition arabe de ces deux phrases
+         (à verser à `backlog-edition-ar.md`, fichier indexé par un autre chantier) ; intitulés exacts de 1949 et 1950
+         non relus ; golden de `fr/fiscalite` au prochain rendu.
+     - Restent pour le juriste : décret du 26 décembre 1935 (achour ?), texte des 6 %/4 % (1951-1970), Djerba 1900, khodor 22 ou 29 dhou al-hijja. Non lu : décret du 4 octobre 1956 (contribution
+       additionnelle au canoun).
      **Avancé** (lu à l'image, al-Raïd 1926 n° 105, p. 2, décret du 23 joumada II 1345 = 28 décembre 1926) : le
      décret de 1926 vise le canoun « des oliviers et dattiers » du 15 rejeb 1311 = **22 janvier 1894** (la date « 22
      décembre 1894 » de la loi n° 62-71 française est donc une coquille), le khodor de Djerba du 22 décembre 1845
@@ -427,3 +547,6 @@ décision humaine :
 - Citer les sources publiées (page imprimée), pas le classeur ; données Cogneau : citer JEH 2021 + openICPSR 133361.
 - Dépôt partagé : ~1 600 changements non commités d'autres sessions → ne commiter que ses propres chemins.
 - `uv sync --all-extras` ; `socle-verifier-tout --sans-rendu` avant commit.
+
+13/12/2026 — Nettoyage du backlog : D1-D4 portées (décisions prises, état appliqué), revue Cogneau et coquille SGT 1918 ajoutées, point juriste (OCR agricole) précisé ; 0 retrait, 1 resserré, 0 renvoyé ; question 1918 laissée à l'humain.
+13/12/2026 — Nettoyage du backlog : point 5 « Juriste » : lois 66-79, 68-41, 70-66, 74-101, 75-83, 88-145 et décret 69-458 passés en « lus le 13/12 », OCR « en cours » retiré ; 0 retrait, 1 resserré, 0 renvoyé.
