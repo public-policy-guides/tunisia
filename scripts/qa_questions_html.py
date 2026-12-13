@@ -121,7 +121,7 @@ const D=["Tous","Comptable / INS","Auteur","Réglée"];const LAB={"Comptable / I
 const state={dest:"Comptable / INS",theme:"",prio:"",q:""};
 const el=id=>document.getElementById(id);
 const norm=s=>s.normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").toLowerCase();
-const REPO="https://github.com/benjello/reperes-socio-fiscaux-tunisie";
+const REPO="https://github.com/public-policy-guides/tunisia";
 function chips(box,items,key,fmt){box.innerHTML="";items.forEach(v=>{const b=document.createElement("button");b.className="chip";b.textContent=fmt(v);b.setAttribute("aria-pressed",String(state[key]===v||(!state[key]&&v==="")));b.onclick=()=>{state[key]=v;render()};box.appendChild(b)})}
 function render(){
  chips(el("dest"),D.map(d=>d==="Tous"?"":d),"dest",v=>LAB[v||"Tous"]+" ("+Q.filter(x=>!v||x.dest===v).length+")");
