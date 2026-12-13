@@ -18,6 +18,10 @@ Git laissé prêt, non committé.
   à relever (terminologue) avant traduction. Ajouts du 13/12 (8e tour) : arrêté vigne du 17/12/1973 et Fonds viticole
   (décret du 29/03/1956, arrêtés 1956, 1971, 1973) après les arrêtés vigne ; LF 1971 art. 31 et LF 1978 art. 14 après
   la LF 1971 ; LF 1985 art. 16 (taux uniforme de 3 %) avant la LF 1987. « Fonds viticole » : terme arabe à relever.
+- **Golden à recapturer au commit de ce lot (report du chantier période coloniale, 13/12)** : le golden de `main`
+  (`1c11dc4`) reflète désormais l'arabe **commité** (sans اشتراك) et les glossaires produits par le socle `a1dda9b` ;
+  au commit du lot indexé, recapturer le golden (reconstruction type CI) et monter le verrou du socle si `par_volume`
+  l'exige, sinon le déploiement échouera de nouveau.
 - **Résumés d'accueil manquants (5 volumes)** : marche_travail, finances_locales, sante,
   compensation, agriculture n'ont pas de résumé arabe au précis (l'index AR n'en liste que 6).
   `structure-ar.yml` leur met `resume: ''`. À compléter si le précis AR fournit ces résumés.

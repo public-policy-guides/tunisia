@@ -184,11 +184,15 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
 
 ## À faire
 
-- [ ] **Déploiement bloqué (constaté le 13/12, 19 h 30)** : le site en ligne est celui de `f8f972b` (09/12), à
-  31 commits de `main`. Les déploiements du 09 au 12/12 échouent au golden (« prose perdue » des `_glossaire.html` :
-  effet du glossaire par volume, golden non recapturé) ; le dernier push finit par `[skip ci]`, d'où aucun
-  déploiement pour `ad1a99a`. Ordre : (1) socle poussé avec par_volume (session Jordanie / édition arabe) ;
-  (2) recapturer le golden des glossaires ; (3) commiter le lot colonial + golden **sans** `[skip ci]` ; (4) push.
+- [x] **Déploiement débloqué (13/12, 23 h 40)** : commit `1c11dc4` (lot colonial + golden), run 49178268180 vert,
+  site en ligne au niveau de `main` (« Fonds viticole » lu sur la page IRPP en ligne). Cause réelle de l'échec : le
+  golden du 10/12 (`1a02deb`) avait été capturé sur une copie de travail contenant le **lot arabe non commité**
+  (titres en اشتراك) ; s'y ajoutaient les glossaires et des entrées périmées (`fr/annexe-sources`,
+  `entreprises_publiques/_autres_entreprises` et `_eau_communications`, dont la prose actuelle est identique au
+  rendu local complet). Golden recapturé en entier (77 entrées) sur une reconstruction identique à la CI
+  (`git archive HEAD` + lot, `socle-assembler` ×2, socle verrouillé `a1dda9b`). **Report → chantier édition
+  arabe** : en commitant son lot indexé (glossaire par volume, اشتراك), recapturer le golden et monter le verrou
+  du socle (≥ `e23e1ba`) si le mode `par_volume` l'exige.
 
 Les points 1 à 7 de l'ancienne liste (emplacement, timbre-enregistrement, douane, impôt sur le revenu, monopoles et
 taxe sur les transactions, série longue 1891-1955, références) sont faits : B et A, commits `163504b`, `83cd59b`
