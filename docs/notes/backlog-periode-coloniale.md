@@ -257,6 +257,51 @@ décision humaine :
      **Reste** : 1892 I (+5 494,15 ; scan archive.org bitonal ; contre-source à chercher : rapport 1894 s'il reprend
      1892) ; 1905 I/II à confirmer sur une autre copie ; 1910 : rapport 1911 non relu pour III, V et IIe partie ;
      1934 p. 811 (0,04 F) non relue.
+   - **Session suivante (après le relais du 13/12 ; tunisia-data et repères, non commité)** : **0 écart ouvert** (327 contrôles).
+     - **1892 I résolu** : la copie Gallica en couleur du rapport 1893 (`bpt6k64604199` vues 118-119, p. 116-117) se lit
+       nettement mieux que le scan archive.org. 4 erreurs de saisie corrigées : Medjba 4 726 845,19 → 4 726 345,19 ;
+       Khodors 61 747,88 → 61 747,83 ; droits de ports 38 794,16 → 33 794,16 ; Habous 25 460,29 → 25 466,29. Reste
+       +0,10 sous la tolérance. `cogneau_tunisie_1891_1893.py` (défaut 0,10) et le test sont mis à jour.
+     - **1910** (agent extracteur-tableaux ; ligne de l'emprunt revérifiée à l'image en session) : le rapport 1911
+       (`bpt6k6477149v` vues 206-214) reproduit les articles et les totaux des ch. III et V, et le total du ch. II
+       (relu pour 9 articles seulement, vue 205 non relue). IIe partie : l'emprunt de 75 millions vaut 17 005 000 au
+       rapport 1910 (vue 256) et 17 000 000 au rapport 1911 (vue 212). 5 000 F de l'écart de +8 000 viennent donc d'une
+       coquille de 1910 ; 3 000 F restent non localisés. La valeur de 1910 est gardée ; les notes sont mises à jour.
+       Piste : rapport 1912 ou compte définitif de 1910. L'agent signale hors périmètre, pour 1908 ch. V au rapport
+       1911, un total de 2 899 065,02 en page contre 2 992 065,03 à la récapitulation (p. 241).
+     - **1895** : total 24 735 312,50 relu à l'image (rapport 1897 vue 161, p. 157), de même que 1896 (24 378 431,46).
+     - **1934 p. 811** (PDF 811-812, p. 804-805) : les 19 recouvrements sont conformes et chacun vaut prévision ±
+       différence imprimée ; le total « en plus » boucle. Le total imprimé des recouvrements (127 752 029,34) est inférieur
+       de 0,04 à la somme des lignes : défaut d'addition. Les centimes du total « en moins » sont coupés au pli.
+     - **1923 douanes à l'importation** : la récapitulation du JORT (PDF p. 6) et la Statistique générale de la
+       Tunisie 1925 (`bpt6k9105650k` vue 213, p. 189 ; tableau par chapitre 1915-1924) donnent le total du ch. II de 1923,
+       89 680 807,68, identique au rapport 1924. L'écart porte donc sur la ventilation avec les articles de la p. 4
+       manquante. Il reste indéterminé : Gallica n'a le JOT que pour 1883-1887, HathiTrust répond 403, et la Statistique
+       générale ne donne que les totaux de chapitre (1922 = `bpt6k9105649x` ; 1923 et 1924 introuvables par `voisins`).
+     - **Reste** : 1905 I/II (aucune autre copie) ; 1923 (p. 4 du n° 14 bis) ; 3 000 F de 1910 II ; défauts non
+       localisés de 1910 II, III et V (rapport 1912 ?).
+     - **Session du relais 13/12 bis (agent extracteur-tableaux ; chiffres décisifs vérifiés en session, à l'image ou
+       par l'OCR)** : le rapport 1912 (`bpt6k6506085c`, vues 262-272, p. 284-305) reprend 1904-1912 ligne par ligne,
+       selon la nomenclature de 1913.
+       - **1910 localisé.** Alcool 1 253 656,51 (vue 263, à l'image) contre ,56. Le total du ch. II est trop fort
+         de 100 000, reportés depuis le ch. V : phosphates 678 613,80 (vue 263, à l'image) contre 673 613,80, et eau
+         potable des municipalités 28 381,40 (vue 268) contre 28 331,40. IIe partie : routes 21 483,20 (vue 271)
+         contre 24 483,20, soit les 3 000 F ; deux lignes à ±5 F se compensent.
+       - **1905 comble.** Art. 106, Sahel en eau potable : imprimé « » » au règlement, il vaut 98 936,44 aux
+         rapports 1910 (vue 258) et 1912 (vue 272). Ch. III : rapport 1912, vue 265 (ports concédés 252 256,03,
+         Journal officiel 6 618,75).
+       - **1923 non résolu.** Aucune source par article : le rapport 1925 ne détaille pas 1923, et la Statistique
+         générale 1925 ne donne que les totaux. La SG 1923-1924 est absente de Gallica (on passe de
+         `bpt6k9105649x`, édition 1922, à l'édition 1925).
+       - **Effet sur la série.** Aucune valeur n'est changée, puisque la série garde le document retenu ; seules
+         les notes de `tunisie_recettes_ecarts_expliques.csv` (1905 I et II, 1910 I/II, I/V, II) sont complétées.
+         Ces cas s'ajoutent à la décision humaine sur la variante corrigée. 1905 II est une ligne absente de la
+         série (saut du 105 au 107) : il faut décider si on la comble, comme la fin du ch. V en 1916-1923.
+       - **Hors périmètre (non traité).** Rapport 1912, colonne 1910 : total de la Ire partie inférieur de 3 000 à la
+         somme de ses chapitres. Rapport 1911, 1908 ch. V : 2 899 065,02 en page contre 2 992 065,03 à la
+         récapitulation.
+     - **Reste du point 1** : 1923 douanes à l'importation (seule piste : un autre exemplaire du JORT n° 14 bis de
+       1925, hors IORT et Gallica).
    - **Conflits entre documents (13/12, tunisia-data, non commité ; agent controleur-tableaux, relecture à l'image)** :
      63 → **60 conflits, tous diagnostiqués**. La chaîne lit `scripts/protectorat/tunisie_recettes_conflits_diagnostic.csv`
      et ajoute les colonnes `diagnostic` et `preuve` au fichier des conflits ; les écarts ≤ 1 F sont étiquetés « centimes »
@@ -269,7 +314,7 @@ décision humaine :
      516 200 → 516 300.
      **Reste** : 1923 douanes à l'importation (+10 465,65) indéterminé, car la p. 4 (fin du ch. II) et la p. 14 manquent au
      PDF `Ja21425` (autre exemplaire à chercher ; le catalogue MCP jort-tunisie, consulté, n'en connaît qu'un, de même
-     SHA-256 que la copie locale, e2e9265d…, 21 p., n° 214 du 17/02/1925 : chercher hors IORT, p. ex. Gallica ou l'édition française) ; total de 1897 pour 1895 (24 735 312,50) non relu à l'image.
+     SHA-256 que la copie locale, e2e9265d…, 21 p., n° 214 du 17/02/1925 : chercher hors IORT, p. ex. Gallica ou l'édition française) ; total de 1897 pour 1895 (24 735 312,50) non relu à l'image. → **session suivante** : 1895 relu ; 1923 cherché sans succès (voir « Session suivante »).
      **Décision à prendre** : la série garde la valeur retenue même dans les 5 cas où le document retenu est fautif
      (valeurs lues, jamais corrigées) ; faut-il publier une variante corrigée ?
    - **Décisions humaines** : `retenues_debitants` (retenues sur les remises des débitants, affectées à la Société de
@@ -318,6 +363,26 @@ décision humaine :
      classé `canoun` au lieu de `mixte` (contourné dans `foncier()` par le libellé) ; (c) 1938, 1945, 1946 (Annuaire
      1947, classement de 1947) : ni vigne ni maraîchères, alors que l'impôt sur la vigne date du décret du 21 mai 1931
      (selon la LF 1987, art. 17) et que les postes reparaissent en 1947 — classement à vérifier.
+     **Session suivante (non commité)** : (a) déjà déclaré (écarts expliqués, 1950-51 I/I). (b) **fait** : règle
+     « ^propriete non batie » passée de l'ordre 330 à 205, avant celle du canoun (`tunisie_recettes_familles.csv`) ;
+     1936-1937 en `mixte`. (c) **vérifié** : l'Annuaire 1947 (p. 166, PDF p. 90) ne garde au ch. I que les canouns
+     et le bétail. On y lit 15,9 MF en 1938 et 80,1 en 1945, contre 22,8 et 90,0 MF de « propriété non bâtie » à
+     l'Annuaire 1940-1946. Le total général est pourtant le même (795,6 en 1938 ; 3 215,2 contre 3 215,3 en 1945) :
+     le reste du foncier est porté hors du ch. I, dans des lignes non identifiées. Repères : `foncier()`
+     (`protectorat_poids.py`) écarte désormais aussi 1938, 1945 et 1946 ; `apres_premier` passe de 1938 à 1947 et
+     `apres_min` de 1,96 à 2,16 (« 2 % » dans les deux cas). Une phrase est ajoutée à `_impot_revenu.qmd` (« Pour
+     les autres (1938, 1945 et 1946)… ») → à traduire pour l'édition arabe (`backlog-edition-ar.md`). Instantané
+     `data/seriescache/protectorat-recettes-articles.csv` rafraîchi (`uv run --with-editable ../tunisia-data`,
+     `figtools.refresh_cache`) : 1892, `mixte` 1936-1937, fin du ch. V 1916-1923 ; aucune autre valeur citée ne
+     change (comparaison avant/après de `douane`, `foncier`, `monopoles`, `revenu`, `transactions`).
+     Question de la ligne de rangement (vigne, taxe de contrôle sur les céréales, mradjas, khodors en 1938-1946) :
+     **relu à l'image** (Annuaire 1947 p. 166-167, PDF p. 90, ch. I à V et note). Aucune ligne ne les nomme. La
+     note dit seulement « un nouveau classement des recettes a été introduit ». Le reste (6,9 MF en 1938, 9,9 en
+     1945) ne peut se trouver que dans des lignes globales : « Autres impôts indirects » (ch. II : 9,8 / 17,1 / 13,5),
+     ch. III « Taxes pour formalités, autorisations ou contrôles administratifs » (4,5 / 4,2 / 7,9), ou « Autres
+     produits » (ch. IV). L'imputation n'est pas lisible, et la décision d'écarter ces 3 exercices est maintenue. La
+     saisie (`annuaire_tunisie_1947_p166_saisies.csv`) est conforme à l'image (ch. III 1938 = 4,5 ; pdftotext lit
+     4,0 à tort). Clos.
    - **Juriste** : textes d'avant 1956 connus par le seul BEST (Fornacciari 1954) — décrets du 22 janvier 1894 (ou
      22 décembre : la loi n° 62-71 écrit « 22 décembre 1894 (15 rejeb 1311) », or 15 rejeb 1311 tombe en janvier),
      2 et 9 juillet 1894, 3 juillet 1895, 17 novembre 1897, 8 décembre 1901, 28 octobre 1903, 31 décembre 1910,

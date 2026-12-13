@@ -206,12 +206,17 @@ def foncier() -> dict:
     fiscales, monopoles compris, par période ; composition au premier exercice ; bornes des articles.
 
     Écarte les exercices où le document ne donne que la « propriété non bâtie » en un seul poste (SGT
-    1936-1937, Annuaire 1940-1946 pour 1939-1944) : la composition n'y est pas lisible."""
+    1936-1937, Annuaire 1940-1946 pour 1939-1944) : la composition n'y est pas lisible. Écarte aussi 1938,
+    1945 et 1946, lus dans l'Annuaire 1947 (classement de 1947) : ce classement ne garde au chapitre I que
+    les canouns et le bétail (15,9 MF en 1938, 80,1 en 1945) et reporte ailleurs le reste de la propriété non
+    bâtie (22,8 et 90,0 MF à l'Annuaire 1940-1946 ; vigne, taxe de contrôle sur les céréales, mradjas, khodors),
+    à total général égal (795,6 MF en 1938)."""
     d = _articles()
     cal = _calendrier(d)
     f = d[d.famille == "fonciers_agricoles"]
     agreges = set(f[(f.sous_famille == "mixte")
-                    | f.poste.astype(str).str.startswith("Propriété non bâtie")].exercice)
+                    | f.poste.astype(str).str.startswith("Propriété non bâtie")
+                    | f.source.astype(str).str.startswith("Annuaire statistique de la Tunisie 1947")].exercice)
     t = _tableau(d, "fonciers_agricoles")
     t = t[~t.index.isin(agreges)].copy()
     t["total"] = t.drop(columns="fiscal").sum(axis=1)
