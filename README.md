@@ -1,8 +1,44 @@
-# reperes-socio-fiscaux-tunisie
+# Tunisia — tax and benefit guide
+
+**Site: <https://public-policy-guides.github.io/tunisia/>** · part of [Public Policy Guides](https://public-policy-guides.github.io/)
+
+An open, sourced guide to the tax and social benefit legislation of Tunisia: what the law says, how it has changed, and where each rule comes from, with references to the official texts.
+
+- **Status**: most complete guide of the series (French; Arabic edition in progress).
+- **Read**: [Français](https://public-policy-guides.github.io/tunisia/fr/) · [العربية](https://public-policy-guides.github.io/tunisia/ar/).
+- **Feedback**: corrections and comments are welcome as [issues](https://github.com/public-policy-guides/tunisia/issues).
+
+## Français
+
+Guide ouvert et sourcé de la législation fiscale et sociale de la Tunisie : ce que dit le droit, comment il a évolué, d’où vient chaque règle, avec renvoi aux textes officiels. État : guide le plus avancé de la série (français ; édition arabe en cours). Site : <https://public-policy-guides.github.io/tunisia/>. Corrections et remarques bienvenues dans les *issues*.
+
+## العربية
+
+<div dir="rtl">
+
+دليل مفتوح وموثَّق للتشريع الجبائي والاجتماعي في تونس: ما ينصّ عليه القانون، وكيف تطوّر، ومن أين تأتي كلّ قاعدة، مع الإحالة إلى النصوص الرسمية. الحالة: أكثر الأدلة اكتمالًا في السلسلة (بالفرنسية؛ النسخة العربية قيد الإنجاز). الموقع: <https://public-policy-guides.github.io/tunisia/>. نرحّب بالتصويبات والملاحظات عبر الـ *issues*.
+
+</div>
+
+## License
+
+- **Code** (scripts, simulators, models): [GNU AGPL v3 or later](LICENSE). If you run a modified version as a service, you must offer its source code to its users.
+- **Content** (texts, tables, series compiled for the guide): [Creative Commons Attribution-ShareAlike 4.0](LICENSE-content.txt) (CC BY-SA 4.0).
+- Official texts quoted or reproduced remain subject to their own terms. To cite the guide, see [CITATION.cff](CITATION.cff).
+
+Licence : code sous AGPL v3 ou ultérieure, contenu sous CC BY-SA 4.0.
+
+<div dir="rtl">
+
+الرخصة: الشيفرة البرمجية بموجب رخصة AGPL الإصدار 3 أو ما يليه، والمحتوى بموجب رخصة CC BY-SA 4.0.
+
+</div>
+
+## For maintainers (notes in French)
 
 Repères socio-fiscaux de la **Tunisie** : chronologie des textes, fiscalité (impôt sur le revenu des
 personnes physiques), sources. Bâti sur le cœur réutilisable
-[`socle-socio-fiscal`](https://github.com/benjello/socle-socio-fiscal) — ce dépôt ne contient que le
+`socle-socio-fiscal` (shared core, private) — ce dépôt ne contient que le
 spécifique Tunisie.
 
 Ce dépôt sert aussi de **preuve** que le cœur générique, extrait du précis socio-fiscal tunisien et
@@ -10,7 +46,7 @@ du POC Afrique de l'Ouest, sert bien la Tunisie : le site est produit par les m�
 socle (`socle-volume`, `socle-structurer`, `socle-assembler`) et les mêmes modules (`socle.dispositif`, `socle.bareme`,
 `socle.openfisca_params`, `socle.glossaire`, `socle.references`).
 
-## Contenu
+### Contenu
 
 | Élément | Rôle |
 |---|---|
@@ -19,13 +55,13 @@ socle (`socle-volume`, `socle-structurer`, `socle-assembler`) et les mêmes modu
 | `site/` | volume Quarto « Fiscalité (Tunisie) » scaffoldé par `socle-volume` |
 | `site/references.json` | références admissibles (CSL-JSON), reprises du précis socio-fiscal tunisien |
 
-## Installation
+### Installation
 
 ```bash
 uv sync --extra site   # tire le cœur (git SSH) + openfisca-tunisia (dépôt local, pour le barème)
 ```
 
-## Build du site
+### Build du site
 
 Le site est multi-livres : le manifeste `structure-fr.yml` décrit les parties et les volumes.
 
@@ -44,7 +80,7 @@ Le barème de l'IRPP est **lu** dans le modèle OpenFisca de la Tunisie (paramè
 `impot_revenu.bareme`), mais la page publiée ne cite que la **loi** (code de l'IRPP et de l'IS,
 lois de finances), jamais le modèle.
 
-## Réserves des séries et non-régression
+### Réserves des séries et non-régression
 
 - `uv run python scripts/reserves_lecteur.py` : réécrit pour le lecteur les « Réserves » du
   catalogue de séries (`data/reserves-lecteur.yml`) ; à relancer après chaque rafraîchissement
@@ -54,7 +90,7 @@ lois de finances), jamais le modèle.
   citations, renvois non résolus, liens morts) ; `sources` mesure les `.qmd` (comparaison au
   précis). Bilan de la bascule sur le socle généraliste : `docs/notes/bascule-socle-generaliste.md`.
 
-## Tests
+### Tests
 
 ```bash
 uv run --extra dev pytest -q
