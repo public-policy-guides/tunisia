@@ -5,6 +5,19 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **Reports de traduction du chantier période coloniale (2026-12-13)** : `_impot_revenu.qmd`, deux phrases nouvelles
+  du paragraphe « Après l'indépendance » (LF 1971, fiscalité agricole ; LF 1989, art. 60) ; `series-longues.qmd`, phrase
+  modifiée sur 1918 (« coquille de la *Statistique générale* au chapitre I… »), si la section y est traduite un jour
+  (elle ne l'est pas encore).
+- **Reports de traduction du chantier période coloniale (2026-12-13, vigne et décimes)** : `_impot_revenu.qmd`,
+  phrases nouvelles à porter dans `site/ar/` : fin du § 1940-1955 (impôt sur la vigne, 160 → 260 F/hl en 1951, puis
+  5 % de la valeur moyenne du vin par le décret du 31 mars 1955, art. 17) ; tête d'« Après l'indépendance » (décime du
+  décret du 30 juin 1956, art. 13 ; arrêtés vigne du 16/07/1956 et du 07/12/1970) ; avant la LF 1971 (décime LF 1965,
+  demi-décime LF 1968, décime LF 1969) ; après la LF 1971 (le demi-décime de 1968 subsiste : LF 1981 art. 38, LF 1984
+  art. 49). Termes attestés : « الأداء على الكروم » (JO arabe 1955 n° 26, p. 591) ; « décime » : terme du JORT arabe
+  à relever (terminologue) avant traduction. Ajouts du 13/12 (8e tour) : arrêté vigne du 17/12/1973 et Fonds viticole
+  (décret du 29/03/1956, arrêtés 1956, 1971, 1973) après les arrêtés vigne ; LF 1971 art. 31 et LF 1978 art. 14 après
+  la LF 1971 ; LF 1985 art. 16 (taux uniforme de 3 %) avant la LF 1987. « Fonds viticole » : terme arabe à relever.
 - **Résumés d'accueil manquants (5 volumes)** : marche_travail, finances_locales, sante,
   compensation, agriculture n'ont pas de résumé arabe au précis (l'index AR n'en liste que 6).
   `structure-ar.yml` leur met `resume: ''`. À compléter si le précis AR fournit ces résumés.

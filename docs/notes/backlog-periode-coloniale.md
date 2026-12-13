@@ -184,6 +184,12 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
 
 ## À faire
 
+- [ ] **Déploiement bloqué (constaté le 13/12, 19 h 30)** : le site en ligne est celui de `f8f972b` (09/12), à
+  31 commits de `main`. Les déploiements du 09 au 12/12 échouent au golden (« prose perdue » des `_glossaire.html` :
+  effet du glossaire par volume, golden non recapturé) ; le dernier push finit par `[skip ci]`, d'où aucun
+  déploiement pour `ad1a99a`. Ordre : (1) socle poussé avec par_volume (session Jordanie / édition arabe) ;
+  (2) recapturer le golden des glossaires ; (3) commiter le lot colonial + golden **sans** `[skip ci]` ; (4) push.
+
 Les points 1 à 7 de l'ancienne liste (emplacement, timbre-enregistrement, douane, impôt sur le revenu, monopoles et
 taxe sur les transactions, série longue 1891-1955, références) sont faits : B et A, commits `163504b`, `83cd59b`
 (repères) et `7cd4533`, `60c5ed6` (tunisia-data). Restent les reports listés plus haut, dont certains attendent une
@@ -528,8 +534,138 @@ décision humaine :
          `decret-1950-05-25-budget` dans `site/fr/references.json` (sans URL). Reports : édition arabe de ces deux phrases
          (à verser à `backlog-edition-ar.md`, fichier indexé par un autre chantier) ; intitulés exacts de 1949 et 1950
          non relus ; golden de `fr/fiscalite` au prochain rendu.
-     - Restent pour le juriste : décret du 26 décembre 1935 (achour ?), texte des 6 %/4 % (1951-1970), Djerba 1900, khodor 22 ou 29 dhou al-hijja. Non lu : décret du 4 octobre 1956 (contribution
-       additionnelle au canoun).
+     - **Trouvés le 13/12, 2e passe juriste** (corpus `~/projets/PDFs-legislation-tunisie/PDFs/JORT/`, abrégé `…/` ;
+       « vérifié » = relu à l'image en session) :
+       - **Décret du 26 décembre 1935** (29 ramadan 1354), « أمر علي في إحداث معاليم جبائية جديدة وإبطال بعض أداءات
+         دولية », Raïd n° 104 du 27/12/1935, p. 8-13 (`…/1935/ar/Ja10435.pdf`, PDF 6-11). P. 8 (PDF 6, vérifié) :
+         art. 1, l'impôt spécial sur les exploitations de Djerba (décret de 1924) réduit de 20 % ; art. 2, **l'achour
+         sur le blé et les légumineuses supprimé à compter de la récolte 1936** (« ابتداء من صابة سنة 1936 فإن أداء
+         العشر الموظف على القمح والبقول قد ألغي »), abrogeant le décret du 31 décembre 1910 et ses modificatifs
+         (1917-1932) et ceux des 21 mars 1919 et 27 mai 1924 ; restes de 1935 et antérieurs dus. Juriste seul :
+         art. 17 (p. 10, PDF 8), « droit de contrôle » sur céréales et légumineuses (0,50 F/q orge, 1 F autres grains,
+         1,25 F farine, 1,50 F un 4e produit illisible) à l'exportation, l'importation et la mouture ; effet au
+         1er janvier 1936 (art. 34). C'est sans doute ce droit que l'art. 25 de 1949 abroge (déduction non relue).
+       - **Loi n° 58-11 du 10 mars 1958** (18 chaabane 1377), JORT n° 20 des 11-14/03/1958, p. 246 (`…/1958/fr/Jo02058.pdf`,
+         PDF 2, vérifié) : nouvel art. 21 du décret de 1949, impôt sur les céréales et graines de lin, **5 %** blé,
+         orge, avoine ; **5 %** riz ; **3 %** lin, [maïs, marge rognée] et sorgho, hors décime de l'art. 13 du décret du
+         30 juin 1956 ; art. 2, « légumineuses » remplacé par « graines de lin ». Puis **LF 1971 (loi n° 70-66),
+         art. 12** : 6 % / 4 % (OCR, juriste) ; art. 11, vigne fixée à 6 %. Indice d'absence d'étape 1958-1971 :
+         arrêté du 27/10/1970 (JORT n° 49, p. 1426, PDF 12) ne vise que 1949 « modifié par la loi n° 58-11 » (OCR).
+         **Étapes 1951-1952 trouvées (13/12, 3e tour, relues à l'image ; repérage par OCR tesseract ara)** :
+         - **Décret du 24 moharrem 1371 / 25 octobre 1951** « يتضمن تنقيح ميزان سنة 1951-1952 », JO arabe n° 86 du
+           26/10/1951 (`…/1951/ar/Ja08651.pdf`), intitulé p. 1914 (PDF 6), art. 7-12 p. 1921 (PDF 13) : art. 9, céréales
+           **2,50 % → 5 %** (blé, orge, avoine), **1,50 % → 3 %** (fèves, lentilles, lin, القطانية, maïs, jelbana, pois
+           chiches) ; art. 8, **vigne 160 → 260 F/hl** ; art. 10 cultures maraîchères (2 000 F/ha irrigué, 600 F sec) ;
+           art. 11 khodor de Djerba doublé ; art. 12 bétail. L'arrêté de 1956 écrit « 25 moharem » : le JO imprime 24.
+         - **Décret du 9 dhou al-qa'da 1371 / 31 juillet 1952** (droit de douane sur le riz), JO arabe n° 67 du
+           19/08/1952 (`…/1952/ar/Ja06752.pdf`), p. 1491-1492 (PDF 5-6) : art. 2, **riz 5 %**, 3 % pour les autres
+           (fèves, lentilles, lin, القطانية الصفراء, sorgho, jelbana, pois chiches) ; art. 3, obligation des acheteurs
+           étendue au riz. Il date le décret de 1950 du « 8 شعبان 1369 (27 ماي 1950) » : 27 probable coquille (25).
+         - Donc la loi n° 58-11 **ne relève pas** les taux (5 %/3 % depuis 1951) : elle réécrit l'article et retire les
+           légumineuses. Le palier vers 6 %/4 % est bien la LF 1971.
+         **Porté au site (non commité)** : `_impot_revenu.qmd` (phrase 1951-1952 après celle de 1950 ; phrase 58-11
+         corrigée « en gardant ses taux ») ; `references.json` : `decret-1951-10-25-budget-rectificatif`,
+         `decret-1952-07-31-riz`, note de `decret-1950-05-25-budget` complétée (8 chaabane 1369).
+         **Reste** : vigne 1951-1971 et décime de 1956 → **traité le 13/12, 5e tour** (ci-dessous) ; édition arabe de la phrase 1951-1952 → `backlog-edition-ar.md` ; golden
+         `fr/fiscalite/_impot_revenu.html` au prochain assemblage. Phrase « Un décret de décembre 1940 scinde… » fusionnée
+         (13/12) dans celle du décret de 1940 (impôt sur les cultures maraîchères attribué à Fornacciari).
+         **Vigne 1951-1971 et décimes (13/12, 5e tour ; repérage OCR tesseract, puis tout ce qui suit relu à l'image
+         sauf mention)** :
+         - **Décret du 7 chaabane 1374 / 31 mars 1955** (budget ordinaire 1955-56), JO arabe n° 26 du 1er avril 1955
+           (`…/1955/ar/Ja02655.pdf` ; **pas de JO français 1955 au corpus**), intitulé p. 588 (PDF 4), art. 17 p. 591
+           (PDF 7) : modifie les art. 1-2-3-8 du décret du 21 mai 1931 ; art. 1 (nouveau) : « الاداء على الكروم » =
+           **5 % de la valeur du vin à la production**, valeur moyenne fixée chaque année par arrêté du directeur des
+           Finances (raisins : 2 hl de vin pour 3 hl). Fin du F/hl (160 → 260 F en 1951).
+         - **Arrêtés annuels** (valeur moyenne, pas taux) : 16/07/1956, n° 62 p. 1074, **4 000 F/hl** (récolte 1956) ;
+           05/09/1962, n° 47 p. 1098, **4,700 D/hl** ; 07/12/1970, n° 55 p. 1645, **3,814 / 3,964 / 4,260 D/hl** (récoltes
+           1966-1967-1968). Celui de 1970 vise encore « en dernier lieu l'article 17 du décret du 31 mars 1955 » : taux
+           de 5 % inchangé jusqu'à la LF 1971. Non lus : 1957 n° 11 p. 112 ; 1958 n° 72 p. 884 ; 1959 n° 47 p. 994 ; 1960
+           n° 42 p. 1177 ; 1961 n° 39 p. 1233 ; 1963 n° 45 p. 1377 ; 1966 n° 36 p. 1277 ; 1967 n° 45 p. 1309 ; 1971 n° 24
+           p. 663 (série des valeurs moyennes à compléter si utile).
+         - **Décret du 30 juin 1956**, JOT n° 52 des 29-30 juin 1956, **art. 13 p. 886** (PDF 4) : impôts fonciers de
+           l'exercice 1956-57 et suivants majorés d'un décime (canouns oliviers, palmiers, arbres fruitiers ; vigne ;
+           céréales et légumineuses ; cultures maraîchères ; khodor ; bétail ; alfa).
+         - **Décimes généraux** : LF 1965 art. 8 (1964 n° 66 p. 1568, décime au 1er janvier 1965) ; LF 1968 art. 7
+           (1967 n° 55 p. 1648, demi-décime au 1er janvier 1968, « tarifs globaux ») ; LF 1969 art. 7 (1968 n° 55
+           p. 1364, décime au 1er janvier 1969, « tarifs globaux ») : tous listent olives, impôt agricole, vigne, céréales.
+         - **LF 1971 art. 11** (1970 n° 58 p. 1456, image) : vigne « fixé à 6 % ». La loi ne parle pas des décimes (OCR
+           du fascicule : aucun « décime » ni « majoration » hors frais de poursuites) : **question ouverte**, le 6 % est-il
+           un taux global absorbant les décimes de 1956-1969, ou s'y ajoutent-ils encore ? À chercher : instruction ou
+           note de la DGI, LF 1972 et suivantes, ou budget voté (tableau A) pour voir si les décimes subsistent.
+           **Réponse partielle (13/12, 6e tour)** : le **demi-décime de 1968 subsiste**. LF 1981 art. 38 (1980 n° 78
+           pp. 3279-3280, PDF 9-10, image) : produit du demi-décime « appliqué aux tarifs globaux » (LF 1968 art. 7)
+           transféré du titre 2 au titre 1 et à la CGC, dont la part vise olives, impôt agricole, **vigne**, céréales ;
+           LF 1984 art. 49 (1983 n° 86 p. 3379, PDF 11, image) : mêmes quatre impôts, produit au budget ordinaire
+           dès le 1er janvier 1984. Le 6 % de 1971 n'absorbe donc pas ce demi-décime. **Reste ouvert** : sort des
+           décimes de 1956, 1965 et 1969 (aucune trace dans les LF 1972 et 1973 : OCR complet des pp. 1723-1734 de
+           1971 n° 57 et 1855-1866 de 1972 n° 52 ; le tableau A n'isole pas les décimes). Piste : catalogue « décime »
+           ne renvoie qu'aux LF 1965, 1968, 1969, 1981, 1984 ; vérifier la LF 1987 art. 17 (suppression) pour le sort
+           des majorations. Porté au site : phrase après la LF 1971 (`_impot_revenu.qmd`), notes de `lf-1981` et
+           `lf-1984` complétées. Édition arabe de la phrase → `backlog-edition-ar.md`.
+           **Fait (13/12, 7e tour)** : reports d'édition arabe versés à `backlog-edition-ar.md` (bloc « vigne et
+           décimes ») ; rendu complet (`uv run socle-verifier-tout`, depuis le venv du dépôt : celui du socle n'a pas
+           `nbformat`) ; entrée `fr/fiscalite/_impot_revenu.html` seule mise à jour dans `golden/contenu.json`
+           (renumérotation 2.1.2 → 2.1.6 due à `#sec-irpp-foncier-protectorat`). Écarts golden restants, hors chantier :
+           `fr/annexe-sources.html` (titre « Autres / non rattaché (37) »), `fr/entreprises_publiques/_autres_entreprises`
+           et `_eau_communications` (prose perdue) → à voir par leurs chantiers.
+         - **Loi n° 62-71** : ne remplace pas l'impôt sur la vigne (LF 1965, 1968, 1969 et 1971 listent les deux à part ;
+           LF 1971 art. 20 les range tous comme acompte de l'impôt sur les bénéfices agricoles).
+         - **Porté au site (non commité)** : `_impot_revenu.qmd`, phrase vigne 1951/1955 (fin du § 1940-1955), phrases
+           décime 1956 + arrêtés 1956/1970 (tête d'« Après l'indépendance ») et décimes 1965-1969 (avant la LF 1971) ;
+           `references.json` : `decret-1955-03-31-budget`, `decret-1956-06-30-budget`, `arrete-1956-07-16-vigne`,
+           `arrete-1970-12-07-vigne` ajoutés ; notes de `loi64-59-lf1965` (page → 1568), `loi67-57-lf1968` (page → 1648)
+           et `lf-1969` complétées. Reports : édition arabe de ces phrases → `backlog-edition-ar.md` ; golden
+           `fr/fiscalite` au prochain assemblage ; URL pist.tn des 3 fascicules contrôlées le 13/12 (206) ; JO français de 1955 absent de pist.tn (404), `decret-1955-03-31-budget` reste sans URL.
+         **Fait (13/12, 8e tour ; tout relu à l'image)** :
+         - **Sort des décimes** : LF 1987 art. 17 (1986 n° 78 p. 1611, PDF 3) supprime les quatre impôts (vigne, céréales,
+           olives, impôt agricole) sans date d'effet propre ni mention des décimes. **Aucun texte trouvé** qui supprime
+           à part les décimes de 1956, 1965 et 1969 (catalogue « décime » : LF 1965, 1968, 1969, 1981, 1984 seulement) :
+           ils tombent de fait avec l'impôt en 1987 ; entre 1971 et 1987, leur maintien n'est attesté que pour le
+           demi-décime de 1968. **Reste ouvert (faible priorité)** : instruction DGI ou rôle d'imposition montrant la
+           liquidation effective (décimes 1956/1965/1969 sur le 6 %) ; non trouvée au JORT.
+         - **LF 1985 art. 16** (1984 n° 84-84, JORT n° 79 p. 2952, PDF 4) : vigne, céréales, olives « ramenés à un taux
+           uniforme de 3 % » (vise l'art. 1er du décret du 21/05/1931, l'art. 21 du décret du 23/05/1949, l'art. 3 de
+           la loi 58-114). Série du taux vigne : 160 F/hl → 260 F/hl (10/1951) → 5 % (31/03/1955) → 6 % (LF 1971) →
+           3 % (LF 1985) → supprimé (LF 1987).
+         - **Fonds viticole** : décret du 29/03/1956 (1956 n° 26 p. 472, PDF 4), surtaxe à taux annuel par arrêté commun
+           Finances-Agriculture ; 15 F/hl récolte 1956 (arrêté 23/07/1956, n° 62 p. 1074) ; suspendue récoltes 1966-1968
+           (arrêté 26/03/1971, 1971 n° 15 p. 361, PDF 7) ; 15 millimes/hl récoltes 1970-1971 (arrêté 27/12/1973, 1973
+           n° 50 p. 2234, PDF 18) ; affectée à l'Office du vin au 1er/01/1971 (LF 1971 art. 31, p. 1458, PDF 6) ;
+           supprimée à compter de la campagne 1975 (LF 1978 art. 14, 1977 n° 86 p. 3601, PDF 5 ; art. 15 supprime aussi
+           la contribution au Fonds de soutien de la viticulture, loi 64-23). Arrêtés 1972-1974 (1975 n° 3 p. 98 ; 1976
+           n° 10 p. 367 ; 1976 n° 72 p. 2852) non lus.
+         - **Arrêté du 17/12/1973** (1973 n° 48 p. 2170, PDF 10) : valeurs moyennes 6,600 et 5,600 D/hl (récoltes 1970-1971) ;
+           vise encore l'art. 17 du décret de 1955. Arrêtés suivants (catalogue, non lus) : 1974 n° 78 p. 2796 (1972) ;
+           1976 n° 7 p. 269 (1973) ; 1976 n° 74 p. 2912 (1974) ; 1978 n° 19 p. 627 (1975-76) ; 1979 n° 7 p. 294 ;
+           1980 n° 11 p. 502 ; 1981 n° 7 p. 208 ; 1982 n° 18 p. 634 ; 1983 n° 14 p. 504 ; 1984 n° 42 p. 1555 ;
+           1985 n° 26 p. 484 ; 1986 n° 50 p. 1015 ; 1987 n° 60 p. 1043 (récolte 1986, dernière).
+         - **Porté au site (non commité)** : `_impot_revenu.qmd` (arrêté 1973 et Fonds viticole après les arrêtés vigne ;
+           LF 1971 art. 31 et LF 1978 art. 14 après la LF 1971 ; LF 1985 art. 16 avant la LF 1987) ; `references.json` :
+           5 entrées (`decret-1956-03-29-fonds-viticole`, `arrete-1956-07-23-fonds-viticole`,
+           `arrete-1971-03-26-fonds-viticole`, `arrete-1973-12-27-fonds-viticole`, `arrete-1973-12-17-vigne`), notes de
+           `lf-1971`, `loi77-81-lf1978`, `loi84-84-lf1985` (page 2952 ajoutée), `lf-1987`, `arrete-1956-07-16-vigne`
+           complétées. Reports : édition arabe → `backlog-edition-ar.md` ; golden `fr/fiscalite/_impot_revenu.html` à
+           régénérer ; URL pist.tn des 5 fascicules contrôlées le 13/12 (206, application/pdf). Corpus : `…/<année>/fr/Jo<NN><AA>.pdf`.
+       - **Djerba, décret du 30 mars 1900** (29 qa'da 1317), Raïd n° 29 du 12 hijja 1317 (« 29 mars الأعجمي و 11 أفريل »,
+         donc 11 avril 1900), 1re page (`…/1900/ar/Ja02900.pdf`, PDF 1, double page, moitié gauche, vérifié sauf la
+         date du 30 mars) : « في شأن استخلاص الأداء على الخضر وعلى عشر الزيوت والحبوب بجزيرة جربة » ; vise le décret
+         du 11 chawwal 1316 (21 février 1899, recensement des propriétés de l'île) ; art. 1, khodor, dîme des huiles
+         et dîme des grains assis dès 1900 sur le zmam issu du recensement de 1899. Le canoun des dattiers n'y
+         figure pas (contredit la note Fornacciari de `references.json` : à corriger).
+       - **Khodor de Djerba : 22 dhou al-hijja 1261 = 22 décembre 1845**. Le décret de 1900 (vérifié) vise « الأمر
+         المؤرخ في 22 حجة 1261 وفي 22 دسمبر 1845 الصادر في توظيف أداء الخضر بجربة », comme celui de 1926. La loi
+         n° 62-71 arabe, art. 14 (JORT arabe 1962, p. 1967, `…/1962/ar/Ja06462.pdf`, PDF 3, vérifié) écrit « 29 ذي
+         الحجة 1261 (22 ديسمبر 1845) » : coquille sur le quantième. Même article : décret de 1940 daté « 19 ذي القعدة
+         1359 », alors que sa formule de clôture lue porte le 20 (à trancher) ; décret du 21/12/1918 (17 rabi I 1337)
+         « إحداث أداء على الحيوان ».
+       - **Porté au site le 13/12 (non commité)** : `_impot_revenu.qmd`, puce khodor réécrite (1845, décret de 1900, dattiers
+         attribués à Fornacciari seul), référence primaire ajoutée à la phrase de 1935, phrase loi n° 58-11 en tête
+         d'« Après l'indépendance » ; 3 entrées `decret-1900-03-30-djerba`, `decret-1935-12-26-ressources-fiscales`,
+         `loi-1958-11-impot-cereales` dans `site/fr/references.json` (sans URL). Reports : édition arabe de ces phrases
+         → `backlog-edition-ar.md` (autre chantier) ; golden `fr/fiscalite` au prochain rendu ; date de clôture du
+         décret de 1900 (30 mars) à relire ; phrase « Un décret de décembre 1940 scinde… » (fin du § 1919-1940)
+         redondante avec la phrase de 1940 placée plus haut, à fusionner.
+     - Non relu à l'image : décret du 4 octobre 1956 (contribution additionnelle au canoun). Décrets 1951-1952 : lus (voir plus haut).
      **Avancé** (lu à l'image, al-Raïd 1926 n° 105, p. 2, décret du 23 joumada II 1345 = 28 décembre 1926) : le
      décret de 1926 vise le canoun « des oliviers et dattiers » du 15 rejeb 1311 = **22 janvier 1894** (la date « 22
      décembre 1894 » de la loi n° 62-71 française est donc une coquille), le khodor de Djerba du 22 décembre 1845
