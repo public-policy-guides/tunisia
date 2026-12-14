@@ -627,6 +627,20 @@ décision humaine :
            ils tombent de fait avec l'impôt en 1987 ; entre 1971 et 1987, leur maintien n'est attesté que pour le
            demi-décime de 1968. **Reste ouvert (faible priorité)** : instruction DGI ou rôle d'imposition montrant la
            liquidation effective (décimes 1956/1965/1969 sur le 6 %) ; non trouvée au JORT.
+         **Fait (14/12, suite 12 ; OCR tesseract fra, montants relus à l'image)** : dernier passage au catalogue
+         (« décimes », « majoration impôt vigne », « centimes additionnels », « impôt agricole », « tarifs globaux ») :
+         rien de nouveau sur les décimes. Arrêtés annuels de valeur moyenne postérieurs à la LF 1971, visas lus :
+         - 27/02/1978 (1978 n° 19 p. 627, PDF 13) : vise l'art. 1er du décret du 21/05/1931 « et notamment l'article 17
+           du décret du 31 mars 1955 » ; valeur moyenne **6,900 D/hl** (récolte 1975) et **7,400 D/hl** (1976).
+         - 22/08/1987 (1987 n° 60 p. 1043, PDF 7) : vise le décret de 1931 « notamment l'article 16 de la loi n° 84-84 »
+           (LF 1985) ; **15,400 D/hl** pour la récolte **1986**. Indice (inférence, non écrit dans le texte) : la LF 1987
+           art. 17 laisse liquider la récolte 1986.
+         Aucun des deux ne vise les décimes : **question close côté JORT**, le sort des décimes de 1956/1965/1969 sur le
+         6 % reste indéterminé (seule source possible : instruction DGI ou rôles, hors JORT). Site inchangé.
+         Arrêtés non lus (valeur moyenne seulement, série à compléter si utile) : 26/11/1976 (récolte 1974, n° ? p. 2912) ;
+         17/01/1979 (1977, p. 294) ; 24/01/1980 (1978, 1980 n° 11 p. 502) ; 31/01/1981 (1979, p. 208) ; 12/03/1982 (1980,
+         p. 634) ; 18/02/1983 (1981, p. 504) ; 06/07/1984 (1982, p. 1555) ; 23/03/1985 (1983-1984, 1985 n° 26 p. 484) ;
+         10/09/1986 (1984, 1986 n° 50 p. 1015).
          - **LF 1985 art. 16** (1984 n° 84-84, JORT n° 79 p. 2952, PDF 4) : vigne, céréales, olives « ramenés à un taux
            uniforme de 3 % » (vise l'art. 1er du décret du 21/05/1931, l'art. 21 du décret du 23/05/1949, l'art. 3 de
            la loi 58-114). Série du taux vigne : 160 F/hl → 260 F/hl (10/1951) → 5 % (31/03/1955) → 6 % (LF 1971) →
