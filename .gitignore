@@ -29,6 +29,9 @@ site-ar/_fig/
 **/_socle_infobulles.html
 **/_socle_fil.html
 **/_socle_accueil.html
+**/_socle_pages.yml
+**/_socle_pied.html
+**/_socle_theme.scss
 
 # Secrets locaux (GEMINI_API_KEY…)
 .env

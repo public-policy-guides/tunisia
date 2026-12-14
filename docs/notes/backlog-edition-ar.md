@@ -9,6 +9,25 @@ Git laissé prêt, non committé.
   golden recapturé (346 pages) ; verrou socle `725b26e` (rendu vérifié avec lui). Reste : 5 chapitres
   (`compensation/_carburants`, `_incidence`, `sante/index`, `retraites/_secteur_prive` M, `_impot_revenu` par
   sections), relectures listées ci-dessous ; monter le verrou sur le socle ≥ `3201aa9` (gardes expressions).
+  **Déploiement de `929b01a` en échec** : garde-fou golden en CI sur `ar/prestations_sociales/_non_contributives.html`
+  (empreinte différente, mêmes titres et même nombre de cellules) alors que le rendu local est identique au golden.
+  Cause non établie. Outil de diagnostic écrit au socle (`socle-golden verifier --detail`, `extraire`), pas encore
+  commité (mêlé au travail d'une autre session dans `verification.py`).
+- **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
+  `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
+  الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés
+  vérifiés à la main par l'agent rédacteur (9 déjà reportés, 1 paragraphe traduit, TODO doublon et section en triple
+  supprimés, خدمات العلاج → منافع العلاج), `recaler` fait. **`fiscalite/_impot_revenu` : non fait**. Le M laisse
+  21 blocs non alignés, dont la section `sec-irpp-forfait` absente de la cible : écarté. Deux R refusés par la garde
+  « source non traduite » : les mêmes 42 blocs (11 %, à partir de `sec-irpp-train-de-vie`, l. 654) restent en français
+  dans les deux essais, ce qui est systématique et non aléatoire. Le troisième essai, avec le seuil à 0,2, a été coupé
+  par le **plafond Google**. La section Protectorat manuelle de l'AR (125 lignes) est périmée face au FR (158 lignes,
+  vigne et décimes `1c11dc4`) : une R complète est préférable, puis relecture de cette section. À reprendre quand le
+  plafond le permettra. Seuil 0,2 le temps d'un passage, puis traduire à la main ou par `difference` les blocs
+  restés en français ; ou corriger d'abord l'outil (réessai du seul morceau fautif, voir le backlog de traduction du socle).
+  Relecture arabophone (agent rédacteur, `_secteur_prive`) : « يُعاد تأسيسه على سنة أساس جديدة » (rebasé),
+  « يُمدَّد » (prolongé) ; décret rendu tantôt الأمر, tantôt المرسوم (sec-rsna-derives) ; 5 commentaires TODO
+  traduits en arabe au lieu d'être gardés en français (sec-rsna-reformes, -reforme-1990, -equilibre, sec-rsaa, sec-rtte).
 - **Suite du 14/12** : lot indexé commité `8cc8d32` (poussé) ; socle `bb57ae3` (troncature par blocs,
   audit). **Stratégie « banc d'essai »** (option A : outiller avant le lot suivant) :
   `../../socle-socio-fiscal/docs/notes/strategie-traduction-banc-tunisie.md`. Phase 1 (R1, R3, R4, garde

@@ -1,0 +1,5 @@
+series: [compensation-carburants-audit-2014, compensation-parts]
+sources: [minfin-compensation-carburants-2014, ins-cnat-2015, minfin-finances-publiques-2011, minfin-resultats-provisoires-2017-01]
+fiches: [docs/compensation-carburants.md, docs/compensation-depense-par-poste.md]
+caveats: ["Grandeur distincte de la ligne budgétaire « carburants ». Deux ventilations du même total, qui ne s'additionnent pas. Deux lignes de 2011 sont douteuses dans la source.", "Les séries ne se raccordent pas. La part du PIB se lit par segments : le PIB change de source ou de base en 1986, 1997, 2002, 2005, 2010 et 2025. Les dépenses de l'État sont hors service de la dette. Carburants : périmètre élargi en 2015. 2025 et 2026 sont des lois de finances."]
+generated: 2026-12-14
