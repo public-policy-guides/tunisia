@@ -5,6 +5,10 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **Second lot commité `929b01a`** (14/12, poussé) : 44 chapitres + corrections, rendu local AR+FR, recette OK,
+  golden recapturé (346 pages) ; verrou socle `725b26e` (rendu vérifié avec lui). Reste : 5 chapitres
+  (`compensation/_carburants`, `_incidence`, `sante/index`, `retraites/_secteur_prive` M, `_impot_revenu` par
+  sections), relectures listées ci-dessous ; monter le verrou sur le socle ≥ `3201aa9` (gardes expressions).
 - **Suite du 14/12** : lot indexé commité `8cc8d32` (poussé) ; socle `bb57ae3` (troncature par blocs,
   audit). **Stratégie « banc d'essai »** (option A : outiller avant le lot suivant) :
   `../../socle-socio-fiscal/docs/notes/strategie-traduction-banc-tunisie.md`. Phase 1 (R1, R3, R4, garde
