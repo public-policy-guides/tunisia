@@ -60,3 +60,11 @@ reste `2007-1406`.
 Reproduire le numéro tel quel supprime ces deux risques. le contrôle de parité (`socle-traduire parite`)
 accepte les deux écritures légitimes et ne signale que ce qui est réellement fautif — il a
 attrapé les 142 occurrences ci-dessus.
+
+## Mois et ordinaux de date
+
+Les mois s'écrivent à la tunisienne, comme au JORT : جانفي، فيفري، مارس، أفريل، ماي، جوان، جويلية، أوت،
+سبتمبر، أكتوبر، نوفمبر، ديسمبر, et jamais يناير، فبراير، أبريل، مايو، يونيو، يوليو، أغسطس. « Le 1^er^ janvier
+2025 » se traduit « 1 جانفي 2025 », sans exposant : un exposant arabe (`1^أول^`, `1^[ير]^`) est fautif, et
+Pandoc lit `^[…]` comme une note en ligne. Le 14/12, environ 620 noms de mois égyptiens ont été harmonisés à la
+machine dans l'édition arabe.

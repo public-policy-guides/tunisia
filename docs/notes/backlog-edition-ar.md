@@ -20,6 +20,22 @@ Git laissé prêt, non committé.
   **Restent pour la relecture** : ≈ 1 500 `1^er^` français laissés dans l'AR (surtout des tableaux : `_electricite_gaz`,
   `_tva`, `_secteur_prive`, `_regime_marche_controle`, `_annexe_conventions`), 45 `1^أول^`, quelques `0^e^`, `1^ر^`.
   Au socle : épingler Quarto dans le flux engendré et contrôler les exposants en parité (agent lancé).
+  **Fait** : socle `a9b4c32` (`[publication] quarto_version`, artefact HTML en cas d'échec, parité « exposant traduit » et
+  « notes en ligne ») ; 71 exposants arabes retirés (`_droits_douane` 1^أول^, `_matrice` 1^مج^, `_regime_statutaire_autonome`) ;
+  CI épinglé sur Quarto 1.6.39 ; commit `56ba0a2`, **déploiement vert**. Le flux porte un ajout manuel (`/qa/`) à remettre
+  après chaque `socle-deployer installer` (report au socle).
+- **`fiscalite/_impot_revenu` traduit (14/12 soir, R complet, 253 k car.)** : aucun bloc non traduit, aucun interdit.
+  Exposants corrigés à la main (1^أول^ → 1, « 1^أبريل^ 2017 » → « 1 أفريل 2017 »). La section Protectorat traduite à la
+  main est remplacée par la traduction machine du FR actuel (vigne, décimes) : **à relire en priorité**. Restent
+  3 liens de glossaire ajoutés par le modèle (`#g-regime-forfaitaire` ×4 contre 2, `-optionnel` ×3 contre 2,
+  `#g-retenue-a-la-source` ×4 contre 3), non bloquants. Le modèle écrit les mois à l'égyptienne (يناير, أبريل) :
+  l'harmonisation tunisienne (جانفي, أفريل…) est à faire, à ajouter aux consignes ou au glossaire.
+  **Fait le jour même** : environ 620 mois égyptiens remplacés par les mois tunisiens dans 20 fichiers AR (perl, avec les
+  préfixes و/ب/ل). Effet de bord corrigé : « جانفي/يناير » était devenu « جانفي/جانفي » (`_patrimoine_immobilier`
+  et 6 autres fichiers), ramené à « جانفي » ; dans ces mêmes fichiers, « 1^er^ <mois> » devient « 1 <mois> ». La règle est
+  ajoutée à `docs/traduction-consignes-ar.md`, et les 7 mois égyptiens sont en `termes_interdits` (socle.toml).
+  Puis les 1 173 « 1^er^ <mois arabe> » des 25 fichiers AR → « 1 <mois> ». Restent les `1^er^ janvier` en français dans
+  l'AR (≈ 90, intitulés de textes cités ?) et 31 exposants « à surveiller » (parité).
 - **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
   `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
   الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés

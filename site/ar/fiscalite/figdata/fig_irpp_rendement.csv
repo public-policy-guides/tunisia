@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-09
-# séries (tunisia_data) : irpp-ratios
-# sources (citation) : @minfin-recettes-fiscales, @minfin-indicateurs-fp
-# fiches : sources/minfinances-recettes-fiscales.md
-# méthode/hypothèses : sources/minfinances-recettes-fiscales.md
-# note : مردود الضريبة على الدخل مقارنة بالناتج المحلي الإجمالي ونفقات الدولة، 1986-2025
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# séries (tunisia_data) : recettes-fiscales-composition, irpp-ratios, pib-courant-par-base
+# sources (citation) : @minfin-recettes-fiscales, @minfin-indicateurs-fp, @ins-cnat-2015, @ins-pib-base-2015-2010-2020, @undata-sna
+# fiches : sources/minfinances-recettes-fiscales.md, docs/pib-courant-par-base.md
+# méthode/hypothèses : sources/minfinances-recettes-fiscales.md, TROIS BASES, JAMAIS RACCORDÉES : chaque base se trace à part, jamais d'un trait d'une base à l'autre. L'écart entre bases n'est pas constant (il se mesure sur les années connues dans deux bases). Rétropolation : oui pour la base 2015 en 2010-2014 et la base 1997 en 1997-2004, non pour une année publiée dans une édition de sa base, « non précisé par la source » pour la base 1983 et le ministère. Aucune base dite avant 1992 ; rien en base 1997 après 2017 ni en base 2015 avant 2010.
+# note : عائد الأداء على الدخل منسوباً إلى الناتج المحلي الإجمالي لكل قاعدة من الحسابات الوطنية وإلى نفقات الدولة، 1986-2025
 السنة,أساس الناتج,ناتج هذا الأساس (م.د جارية),ناتج أعيد احتسابه للماضي,الضريبة على الدخل (م.د),الضريبة على الدخل % من ناتج هذا الأساس,% من نفقات الدولة,% من المداخيل الجبائية,مصدر الناتج
 1986,1983 (مفترض),7160.4,غير محدّد في المصدر,219.1,3.06,,13.43,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
 1987,1983 (مفترض),8035.3,غير محدّد في المصدر,199.6,2.48,,11.98,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"

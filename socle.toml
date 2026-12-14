@@ -45,6 +45,9 @@ seuil_non_traduit = 0.1
 # Exceptions de contexte : « service » admis dans « année de service », « durée des services »,
 # « fin de service », « service militaire » (côté arabe) ; « prestation de service(s) » côté français.
 termes_interdits = [
+  { cible = "يناير", source = "janvier" }, { cible = "فبراير", source = "février" }, { cible = "أبريل", source = "avril" },
+  { cible = "مايو", source = "mai" }, { cible = "يونيو", source = "juin" }, { cible = "يوليو", source = "juillet" },
+  { cible = "أغسطس", source = "août" },
   { cible = "خدمة", source = "prestation", sauf_cible = ["سنة خدمة", "مدة الخدمات", "نهاية الخدمة", "الخدمة العسكرية",
     "الخدمة المدنية", "خدمة ثلاثة عمال", "خدمة عمالي", "القائمين بالخدمة", "الخدمة الديوانية", "إنجاز الخدمة",
     "أداء الخدمة", "خدمة مُنجزة", "خدمة الدين", "منحة الخدمة", "إلى خدمة", "للخدمة", "ثمن خدمة", "من خدمة", "الخدمة الجديدة",
