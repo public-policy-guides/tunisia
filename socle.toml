@@ -44,14 +44,19 @@ seuil_non_traduit = 0.1
 # `socle-traduire controle` : « cible|source » = interdit seulement quand le texte français dit « source ».
 # Exceptions de contexte : « service » admis dans « année de service », « durée des services »,
 # « fin de service », « service militaire » (côté arabe) ; « prestation de service(s) » côté français.
+# Exceptions bornées à un fichier ({ fichier, contexte }) plutôt que générales ; correspondance par mot (socle).
+# `controle` liste les exceptions sans emploi.
 termes_interdits = [
   { cible = "يناير", source = "janvier" }, { cible = "فبراير", source = "février" }, { cible = "أبريل", source = "avril" },
   { cible = "مايو", source = "mai" }, { cible = "يونيو", source = "juin" }, { cible = "يوليو", source = "juillet" },
   { cible = "أغسطس", source = "août" },
   { cible = "خدمة", source = "prestation", sauf_cible = ["سنة خدمة", "مدة الخدمات", "نهاية الخدمة", "الخدمة العسكرية",
     "الخدمة المدنية", "خدمة ثلاثة عمال", "خدمة عمالي", "القائمين بالخدمة", "الخدمة الديوانية", "إنجاز الخدمة",
-    "أداء الخدمة", "خدمة مُنجزة", "خدمة الدين", "منحة الخدمة", "إلى خدمة", "للخدمة", "ثمن خدمة", "من خدمة", "الخدمة الجديدة",
-    "أو خدمة", "كل خدمة فردية", "علاجاً، أو أصلًا، أو خدمة", "ستخدمة"], sauf_source = ["prestation de service", "prestations de services"] },
+    "أداء الخدمة", "خدمة مُنجزة", "خدمة الدين", "منحة الخدمة", "ثمن خدمة", "الخدمة الجديدة",
+    "كل خدمة فردية", "علاجاً، أو أصلًا، أو خدمة",
+    { fichier = "finances_locales/_notions", contexte = "إلى خدمة" }, { fichier = "finances_locales/_notions", contexte = "للخدمة" },
+    { fichier = "finances_locales/_notions", contexte = "من خدمة" }, { fichier = "prestations_sociales/index", contexte = "إلى خدمة" },
+    { fichier = "finances_locales/_taxes_redevances", contexte = "أو خدمة" }], sauf_source = ["prestation de service", "prestations de services"] },
 ]   # une prestation n'est pas un « service » (consignes)
 termes_a_surveiller = ["خدمة", "مساهم"]   # « service » ; « مساهم » (actionnaire) ≠ contributeur/cotisant
 
@@ -65,3 +70,14 @@ etat_connu = "docs/notes/references-interdites.csv"
 [publication]
 # Version de Quarto du CI = celle du poste (golden capturé en local ; Pandoc récent lit autrement `^[…]`).
 quarto_version = "1.6.39"
+# Paramètres de `socle-deployer installer` (sans argument, il redonne le workflow du dépôt).
+manifestes = ["structure-fr.yml", "structure-ar.yml"]   # le 1er porte la redirection racine
+optimiser = true
+budget_ko = 4500
+# Lignes propres au dépôt ajoutées à « Assembler le site public » (préservées par socle-deployer installer).
+assemble_extra = [
+  "# Page publique des questions pour le comptable national (/qa/), engendrée par",
+  "# scripts/qa_questions_html.py ; le reste de site/fr/_dev/ n'est pas publié.",
+  "mkdir -p _public/qa",
+  "cp site/fr/_dev/qa-questions.html _public/qa/index.html",
+]

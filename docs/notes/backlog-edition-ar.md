@@ -5,6 +5,32 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **15/12 (non commité : git bloqué dans la session)** — défauts trouvés par les nouveaux contrôles du socle :
+  - `finances_locales/_histoire` : ouverture de la chronologie « Loi organique des communes… 1985-2008 » remplacée
+    par un titre `## … {#sec-fl-hist-modifs-communes}` (cause des 2 avertissements « fenced div » du rendu AR) →
+    div rétablie, titre arabe en attribut ; « تاريخاً بتخاريخ » → « بتاريخ », « فريفري » → « فيفري » ; l. 304 :
+    citation `[@r-fl-hist-2014-controle]` rendue au lien `[…](#r-fl-hist-2014-controle)`.
+  - `fiscalite/_patrimoine_immobilier` l. 261 : clé `lf-2026` réécrite `lf-2025-17` par le modèle, localisateur
+    traduit → `[@lf-2026, art. 48, 49 et 110, éd. ar. p. 4242 et 4258]`.
+  - **23 notices FR copiées** dans les `references.json` AR (`socle-traduire notices --copier`) : elles manquaient
+    (≈ 32 « citation not found » au rendu AR). Titres français : **à traduire / relever en arabe** (fascicule
+    arabe) : decret2024-86, loi2018-56-lf2019-ar, dl63-8-snt, decret-1956-03-29-budget-annexe-monopoles,
+    gatt-l559-1956, dgi-nc-15-2020/2021/2026, pnud-oit2022-bencheikh-informel, loi83-81-lfc1983, etc.
+    (`git diff site/ar/**/references.json`).
+  - Titres de chronologies repliables restés en français dans l'AR (ex. `_histoire` l. 204, 257, 275, 308, 357).
+  - `controle` : exceptions « خدمة » bornées à leurs fichiers (`socle.toml`) ; `[publication]` déclare
+    manifestes, optimiser, budget_ko et l'ajout `/qa/` (`assemble_extra`) : `socle-deployer installer` sans
+    argument redonne le workflow à l'identique.
+  - **DÉCISION ATTENDUE — localisateurs de citation dans l'AR.** Constat : 4 403 citations ont un localisateur
+    de forme source (`[@k, art. 4, 42-43 et 94]` → rendu « (…, art. 4, 42-43 et 94) », français dans la page
+    arabe) ; 642 ont un localisateur traduit après une virgule arabe (`[@k، الفصل 3]` → « (…، الفصل 3) », lu par
+    Pandoc comme suffixe libre, échappe au contrôle `parite`). Options : (A) tout en forme source (règle
+    actuelle des consignes ; convertir les 642 ; page AR avec « art. … et ») ; (B) tout en arabe après « ، »
+    (lecture naturelle ; conversion mécanique art.→الفصل/الفصول, p./pp.→ص, et→و des 4 403, à relire ;
+    changer consignes et `check_locators`) ; (C) forme source dans le texte, libellés traduits par le CSL arabe
+    (le plus propre, mais Pandoc ne reconnaît pas « art. » comme libellé : à étudier). **Recommandation : B**
+    (le lecteur arabophone d'abord), sauf si (C) s'avère faisable à bas coût.
+
 - **Second lot commité `929b01a`** (14/12, poussé) : 44 chapitres + corrections, rendu local AR+FR, recette OK,
   golden recapturé (346 pages) ; verrou socle `725b26e` (rendu vérifié avec lui). Reste : 5 chapitres
   (`compensation/_carburants`, `_incidence`, `sante/index`, `retraites/_secteur_prive` M, `_impot_revenu` par

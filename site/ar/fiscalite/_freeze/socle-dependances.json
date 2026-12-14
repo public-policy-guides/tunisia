@@ -1,14 +1,14 @@
 {
  "#resultats": {
   "_depenses_fiscales.qmd": "7ce8d76545e64639c26b08ec6d9620b282160c89",
-  "_droits_consommation.qmd": "3803359ee2ce8c150d096562e4f5c6bc886a9e3a",
-  "_droits_douane.qmd": "74e4fdedee31e0043cce6f12ef66301c693a2c45",
-  "_impot_revenu.qmd": "735c8c6993806c32e29c1fa9aed3dea60e71d655",
-  "_impot_societes.qmd": "e5cdeaeb83b15e64301df15a818dbe78fe76f0f5",
-  "_patrimoine_immobilier.qmd": "628bc7aa1cbb28ba42424f07cc683d57d03d84cc",
+  "_droits_consommation.qmd": "623a886c23489af623eda059eddb0ce7106de902",
+  "_droits_douane.qmd": "c79057bea169dea5edbcfc32c6e68f18f68adad4",
+  "_impot_revenu.qmd": "033e83d55b169593a356bbc18d4b982abe85db7c",
+  "_impot_societes.qmd": "9c49bfd41b79dd6467ce9dbc1037691bbdcd7072",
+  "_patrimoine_immobilier.qmd": "9b6ab69226a517c5a912219f3623c875dce8b4da",
   "_regimes_incitation.qmd": "2d591312bab2151ae65bcd1d10e0b408ed74a276",
   "_timbre_enregistrement.qmd": "d00f95c563b3bcb99dca636ae7b7c5d6afb802e3",
-  "_tva.qmd": "7dc36f2c30a6eaf516aa37d7345b9cd0513d0870",
+  "_tva.qmd": "4c0698cd99a249dc13596e9b5183348d629613d0",
   "index.qmd": "d9f487545a3d9ecaacd46ad27d69e99b391a116b"
  },
  "_depenses_fiscales.qmd": {
@@ -44,7 +44,7 @@
   "site/ar/fiscalite/figures/droits_consommation.py": "0ae4f926a49b73011358c6101b2a69058e26edcc",
   "site/ar/fiscalite/figures/protectorat_poids.py": "a7ec33d47b4066cada76886ab0d54ad9163b2b31",
   "site/ar/fiscalite/figures/rendement_bases.py": "fafc5f579fea867a9d4d55d7abea30e89d8c0403",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6",
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7",
   "site/ar/fiscalite/tarifs/tarifs-releves-droits-consommation.csv": "c003623b3e853b856dbb83b5d6c5f9337505aa6b",
   "site/ar/fiscalite/tarifs/tarifs-releves-droits-consommation.csv.yml": "f2f2779ec4ccc6048109559821d2e07b4928073d"
  },
@@ -80,7 +80,7 @@
   "site/ar/fiscalite/figdata/fig_dd_rendement.csv.yml": "11fe959aeaa9c5a98060fd18de456404531ce172",
   "site/ar/fiscalite/figures/droits_douane.py": "aef0ce503217f6acbe364fc1d087e1e731408ec9",
   "site/ar/fiscalite/figures/protectorat_poids.py": "a7ec33d47b4066cada76886ab0d54ad9163b2b31",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6",
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7",
   "site/fr/fiscalite/douane/importations-perception.csv": "f8d1d13a320d60b977490cb992694752bdf69f72",
   "site/fr/fiscalite/douane/importations-perception.csv.yml": "8839bddd43d5442e86bd3d2075c0c59fd3bff972",
   "site/fr/fiscalite/douane/rendement-droits-douane.csv": "58997594c84e28e89ff21d88c7e7297cb4bf69a9",
@@ -128,7 +128,7 @@
   "site/ar/fiscalite/figures/irpp.py": "48d332d5b9ddc870be3139595b06748207fc72e3",
   "site/ar/fiscalite/figures/protectorat_poids.py": "a7ec33d47b4066cada76886ab0d54ad9163b2b31",
   "site/ar/fiscalite/figures/rendement_bases.py": "fafc5f579fea867a9d4d55d7abea30e89d8c0403",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6"
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7"
  },
  "_impot_societes.qmd": {
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
@@ -144,7 +144,7 @@
   "site/ar/fiscalite/figdata/fig_impot_societes_rendement.csv.yml": "8a954a13f8788052064fbc5110310a82a05afd8e",
   "site/ar/fiscalite/figures/impot_societes.py": "707aa92763524616995ae07cb1674000032dbe71",
   "site/ar/fiscalite/figures/rendement_bases.py": "fafc5f579fea867a9d4d55d7abea30e89d8c0403",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6"
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7"
  },
  "_patrimoine_immobilier.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
@@ -165,7 +165,7 @@
   "site/ar/fiscalite/figdata/fig_pi_tarif_successions.csv": "61b85ce17adcd3e6406dd494a3fb09827594a2aa",
   "site/ar/fiscalite/figdata/fig_pi_tarif_successions.csv.yml": "7d621ee966329f4250dc61ec232ba35cf8cad9d6",
   "site/ar/fiscalite/figures/patrimoine_immobilier.py": "df8fe3ae9fdf4f619ef1903d98441e34f7ee6e52",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6"
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7"
  },
  "_regimes_incitation.qmd": {
   "data/seriescache/bct-foprodi-fonapra.csv": "ed9db6b709d364ab43634ee9ed220ec4267b6777",
@@ -285,7 +285,7 @@
   "site/ar/fiscalite/figures/tva.py": "7b3b4c92ccbcdf8dbe7e2e179bf5609ba87f763b",
   "site/ar/fiscalite/figures/tva_ecart.py": "fb368897311ce6bcf42cabdfbe6b84c739aed92e",
   "site/ar/fiscalite/figures/tva_regimes.py": "09c010432c5f72f4ade98f3bb115c2bd6b255a2c",
-  "site/ar/fiscalite/references.json": "4c80b508791f7bc543e35e732cfeb495dec585f6",
+  "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7",
   "site/ar/fiscalite/tva/frise-reformes.csv": "5559215968cc8e5baa16c52829f9c4936a36a4f7",
   "site/ar/fiscalite/tva/frise-reformes.csv.yml": "0c8478bfc2a5b78bfdb1517dc0e770923c94e017",
   "site/ar/fiscalite/tva/recettes-tva-par-regime.csv": "43c838ab29673abd3574d67912cd4e6af22f0a80",

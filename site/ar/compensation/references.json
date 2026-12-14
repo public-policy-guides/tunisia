@@ -9141,6 +9141,66 @@
       },
       "URL": "https://www.pist.tn/jort/1965/1965A/Ja03265.pdf",
       "note": "citation-key: decret65-303\nJORT n° 32 du 15 juin 1965, p. 726 (jort_cache.db recid 105225). URL : champ pdf_ar (édition arabe) ; pagination arabe non relevée (page laissée vide). Intitulé arabe non relevé : intitulé français conservé. Texte non relu (notice seule)."
+    },
+    {
+      "id": "dl63-8-snt",
+      "type": "legislation",
+      "title": "Décret-loi n° 63-8 du 14 mars 1963, portant statut de la Société nationale des transports",
+      "title-short": "Décret-loi n° 63-8 du 14 mars 1963",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "13",
+      "page": "320-323",
+      "issued": {
+        "date-parts": [
+          [
+            1963,
+            3,
+            14
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1963/1963F/Jo01363.pdf",
+      "note": "citation-key: dl63-8-snt\nJORT n° 13 des 15-19 mars 1963. Articles 23 et 25 lus à l'image le 29 octobre 2026 ; l'article 40 fixe la prise d'effet au 1er janvier 1963."
+    },
+    {
+      "id": "loi-88-61-tva",
+      "type": "legislation",
+      "title": "Loi n° 88-61 du 2 juin 1988, portant promulgation du code de la taxe sur la valeur ajoutée",
+      "container-title": "Journal Officiel de la République Tunisienne",
+      "issue": "39",
+      "volume": "131",
+      "page": "827-846",
+      "issued": {
+        "date-parts": [
+          [
+            1988,
+            6,
+            2
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/1988/1988A/Ja03988.pdf",
+      "note": "Publié le 10 juin 1988. Code annexé : art. 1 (champ) p. 827, art. 2 (assujettis) p. 827-828, art. 5 (fait générateur) p. 828, art. 7 et 8 (taux) p. 829, tableau A p. 833-836, tableaux B et C p. 836-837. Édition arabe : https://www.pist.tn/jort/1988/1988A/Ja03988.pdf. URL vérifiées (HTTP 200).",
+      "title-short": "Loi n° 88-61 du 2 juin 1988"
+    },
+    {
+      "id": "dgelf-code-tva-2023",
+      "type": "book",
+      "title": "Code de la taxe sur la valeur ajoutée, loi relative au droit de consommation, leurs textes d'application et textes connexes — mis à jour au 1er janvier 2023",
+      "author": [
+        {
+          "literal": "Tunisie. Ministère des finances, Direction générale des études et de la législation fiscales"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2023
+          ]
+        ]
+      },
+      "note": "citation-key: dgelf-code-tva-2023\nÉdition officielle de l'administration (Ministère des finances, DGELF), en français, avec chaîne d'annotation des modifications ; code consolidé, qui n'est pas le Journal officiel. Tableau A nouveau p. 61-74 ; tableau B nouveau p. 76-83. Copie locale : PDFs-legislation-tunisie/PDFs/TVA/Code_de_la_taxe_sur_la_valeur_ajoutée_2023.pdf, SHA-256 4d7bb38c97629fa2d626ddb0576bcc58655ab1972730e574ccea41bf47fe4750. Le millésime 2025 n'existe localement qu'en arabe.",
+      "title-short": "Code de la TVA et du droit de consommation, éd. 2023"
     }
   ]
 }

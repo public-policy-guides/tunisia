@@ -15373,6 +15373,156 @@
       },
       "title-short": "BCT, Rapport annuel 1960",
       "note": "citation-key: bct-ra-1960\nLettre introductive lue en couche texte le 11 décembre 2026 : « le deuxième rapport d'exercice ». Rapport n° 2 de la BCT (catalogue « Rapport Annuel, n° 2 », tunisia-data, sources/bct-archives-urls.csv). Aucune date de parution lue, d'où l'absence de date. PDF de bct.gov.tn (HTTP 200, application/pdf, le 11 décembre 2026) ; copie locale de tunisia-data (data/raw/bct-archives/109/RA_fr_1960.pdf, 5 147 496 octets, 95 pages, SHA-256 f67d9c3d03a8978b3ee3454c200c41d1054d03f738ab9dae3d4d8cbb8ddff22b, ignorée par git). Utilisé pour les recettes de l'exercice 1959/60 (tableau « Recettes affectées à la couverture des dépenses ordinaires », p. 28 du PDF, « Source : Secrétariat d'Etat au Plan et aux Finances » ; tunisia-data, sources/bct-rapports-annuels-tableaux.md). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Distincte de bct-ra (jeu de données générique « Rapport Annuel 2024 »). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "loi2018-56-lf2019-ar",
+      "type": "legislation",
+      "title": "Loi n° 2018-56 du 27 décembre 2018, portant loi de finances pour l'année 2019",
+      "title-short": "Loi n° 2018-56 du 27 décembre 2018",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "104",
+      "page": "5437-5624",
+      "issued": {
+        "date-parts": [
+          [
+            2018,
+            12,
+            27
+          ]
+        ]
+      },
+      "URL": "https://www.pist.tn/jort/2018/2018A/Ja1042018.pdf",
+      "language": "ar",
+      "note": "citation-key: loi2018-56-lf2019-ar\nÉdition arabe de la loi n° 2018-56 : même loi que la clé loi2018-56-lf2019 (édition française), à citer avec la pagination arabe, qui diffère de la française (p. 4526-4700). Pagination 5437-5624 d'après le sommaire du fascicule (Ja1042018.pdf, lu le 1er novembre 2026) ; les pages citées sont celles du pied de page. JORT n° 104 du 28 décembre 2018, édition arabe (édition française absente de pist.tn), déposé le 31 décembre 2018."
+    },
+    {
+      "id": "decret-1956-03-29-budget-annexe-monopoles",
+      "type": "legislation",
+      "title": "Décret du 29 mars 1956 (16 chaabane 1375), portant création d'un budget annexe des Monopoles",
+      "container-title": "Journal officiel tunisien",
+      "issue": "26",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            3,
+            29
+          ]
+        ]
+      },
+      "page": "470-472",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo02656.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: decret-1956-03-29-budget-annexe-monopoles\nJOT n° 26 du vendredi 30 mars 1956, p. 470-472 (rubrique « Ministère des Finances », sommaire p. 470). Visas, p. 470 : « Vu le décret du 16 décembre 1890 (4 djoumada I 1308) organisant la Direction des Monopoles du tabac et de la poudre, les deux décrets du 12 juillet 1898 (23 safar 1316) attribuant à cette direction la gestion des monopoles des allumettes et des cartes à jouer et les textes subséquents qui les ont modifiés ou complétés ». Lu à l'image le 12 décembre 2026 (scan Jo02656.pdf sans couche texte, p. 470 = page 2 du PDF ; identique octet pour octet au fichier de l'URL pist.tn). Le jour (4) et « 23 safar 1316 » se lisent nettement ; le millésime 1308, peu lisible (le scan évoque 1368), est confirmé par la concordance calendaire : 16 décembre 1890 = 4 djoumada I 1308 ; 1368 tomberait en 1949. L'ancienne lecture OCR « 1 dioumada » était fautive."
+    },
+    {
+      "id": "gatt-l559-1956",
+      "type": "report",
+      "title": "Union douanière franco-tunisienne : mémorandum présenté par la délégation française (document L/559)",
+      "author": [
+        {
+          "literal": "Gouvernement français (délégation française)"
+        }
+      ],
+      "container-title": "Accord général sur les tarifs douaniers et le commerce (GATT), Parties contractantes",
+      "number": "L/559",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            10,
+            20
+          ]
+        ]
+      },
+      "page": "2",
+      "URL": "https://docs.wto.org/gattdocs/r/GG/L999/559.PDF",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: gatt-l559-1956\nGATT, doc. L/559, 20 octobre 1956, « Union douanière franco-tunisienne », mémorandum présenté par la délégation française (17 p. ; original français ; distribution limitée). Partie I, A) « Dispositions tarifaires », p. 1-2 : « Les échanges entre la France et la Tunisie étaient antérieurement régis par la loi du 30 mars 1928 qui avait institué une union douanière partielle entre les deux pays » ; les produits tunisiens d'une « liste d'union douanière », « publiée par décret », étaient admis en franchise dans le territoire douanier français ; réciprocité : produits du territoire douanier français admis en franchise s'ils figuraient sur la liste, sinon droits d'une « colonne spéciale » du tarif tunisien. P. 2 : le tarif tunisien « comportait deux colonnes » (« marchandises d'origine et de provenance du territoire douanier français » / « de toute autre origine ») ; « Les droits étaient presqu'exclusivement des droits ad valorem depuis la refonte tarifaire résultant du décret du 30 décembre 1948 ». P. 2 aussi : pour les positions non exemptées, « les marchandises françaises acquittaient généralement un droit de 5 pour cent et les marchandises étrangères un droit de 10 pour cent » (étrangères : « généralement fixés à 10 pour cent (30 pour cent sur les automobiles) » pour les produits exemptés côté français). Lu dans le PDF OCR de l'OMC."
+    },
+    {
+      "id": "best-1950-42-taxe-transactions",
+      "type": "article-journal",
+      "title": "La taxe sur les transactions",
+      "container-title": "Bulletin économique et social de la Tunisie",
+      "issue": "42",
+      "issued": {
+        "date-parts": [
+          [
+            1950
+          ]
+        ]
+      },
+      "page": "13-21",
+      "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1950-042-909.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: best-1950-42-taxe-transactions\nArticle non signé (aucun auteur lisible dans le PDF), 9 pages imprimées 13 à 21 (et non 13-16). P. 13 : « le système antérieur, qui ne comportait qu'une perception sur les importations, était condamné dans le cadre des rapports douaniers internationaux ». P. 14, II : taxe « instituée par le décret du 25 juin 1948 » ; arrêtés du 29 juillet 1948 (effet du 1er août), du 29 septembre 1948 (application générale au 1er octobre) et du 30 octobre 1948 (exportations) ; « codifiés et refondus » par le décret et l'arrêté du Directeur des Finances du 23 mai 1949. P. 16, V : taxe commerciale « d'un taux unique de 1% » ; taxe à la production de 3, 6, 9, 12 et 15 %, « Le taux de droit commun est celui de 6% » ; taxe sur les prestations de service, « taux unique, 2,50% ». Lu dans le PDF Cinumed (OCR).\nAuteur non attesté (passe du 12 décembre 2026) : ni signature ni initiales dans le PDF Cinumed 1950-042-909 ; les autres pièces du n° 42 sur Cinumed (907 à 928) ne contiennent ni sommaire ni table annuelle. SUDOC, BnF, WorldCat et Persée non interrogés."
+    },
+    {
+      "id": "decret-1955-12-29-taxe-production",
+      "type": "legislation",
+      "title": "Décret du 29 décembre 1955 (14 joumada I 1375) portant institution d'une taxe à la production, d'une taxe de consommation et d'une taxe sur les prestations de services",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "104",
+      "issued": {
+        "date-parts": [
+          [
+            1955,
+            12,
+            29
+          ]
+        ]
+      },
+      "page": "2576-2580",
+      "note": "citation-key: decret-1955-12-29-taxe-production\nJO arabe n° 104 du 30 décembre 1955, p. 2576-2580 (fascicule iort.tn JournalArabe1041955.pdf, corpus local Ja10455.pdf, p. 2576 = page 90 du PDF). Titre arabe : « يتضمن احداث معلوم عند الانتاج ومعلوم استهلاك ومعلوم على اداء الخدمات » ; titre français cité par la loi n° 84-84, art. 17-18 (JORT 1984 n° 79, p. 2952). Lu à l'image le 12 décembre 2026 : p. 2576, visas (dont les art. 62 à 81 du décret du 25 rejeb 1368 = 23 mai 1949 sur le budget 1949-1950) et art. 2 (taxe à la production de 10 %) ; p. 2580, art. 34 : « ألغيت الفصول من 62 إلى 81 من أمرنا المؤرخ في 25 رجب 1368 (23 ماي 1949) » (abrogation de la taxe sur les transactions), art. 35 : application au 1er janvier 1956. Selon le juriste (non relu ici) : art. 18, taxe de consommation de 5 % ; art. 22, taxe sur les prestations de 2,5 %."
+    },
+    {
+      "id": "wb-2015-spl-policy-note",
+      "type": "report",
+      "title": "Consolidating Social Protection and Labor Policy in Tunisia: Building Systems, Connecting to Jobs",
+      "genre": "Policy Note, Report No. 103218-TN",
+      "author": [
+        {
+          "literal": "World Bank, Maghreb Department, Middle East and North Africa Region"
+        }
+      ],
+      "publisher": "Banque mondiale",
+      "publisher-place": "Washington, D.C.",
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            12
+          ]
+        ]
+      },
+      "URL": "https://documents1.worldbank.org/curated/en/970691468197064763/pdf/103218-REVISED-PUBLIC-ENGLISHTunisia-SPL-Policy-Note-Dec-2015-EN-Rev.pdf",
+      "title-short": "Banque mondiale, Social Protection and Labor Policy Note (2015)",
+      "note": "citation-key: wb-2015-spl-policy-note\nRapport n° 103218-TN, « December 2015 », 63 pages, texte lu en entier pour la section « Pensions » (p. 19-26, pagination imprimée). Pagination imprimée : le numéro figure en bas de page. La note s'appuie, pour les pensions, sur une étude de fond de la Banque mondiale de 2012 (Pallares-Miralles et DeMarco, Tunisia Pensions Study, non retrouvée en ligne) et sur des calculs de ses services à partir de données du CRES (année de base 2010). Note documentaire : docs/notes/retraites-banque-mondiale-2026-10-19.md."
     }
   ]
 }
