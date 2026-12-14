@@ -15,6 +15,9 @@ site:
   - ar
   langue_defaut: fr
   csl: precis-ar.csl
+  # Localisateurs `[@k, art. 4 et 5]` gardés dans la forme source, traduits au rendu (décision C', 16/12).
+  filtres:
+  - socle:localisateurs
   # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
   # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque socle-assembler.
   glossaire: ../glossaire.yml

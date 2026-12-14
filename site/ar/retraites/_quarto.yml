@@ -3,11 +3,14 @@ project:
   type: book
   output-dir: _site
 lang: ar
+filters:
+- _socle_localisateurs.lua
 book:
   title: التقاعد
   author: Mahdi Ben Jelloul
   page-footer:
-    center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)'
+    center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)
+      · [كل البلدان](https://public-policy-guides.github.io/)'
   chapters:
   - index.qmd
   - _secteur_public.qmd
