@@ -30,6 +30,21 @@ Git laissé prêt, non committé.
     changer consignes et `check_locators`) ; (C) forme source dans le texte, libellés traduits par le CSL arabe
     (le plus propre, mais Pandoc ne reconnaît pas « art. » comme libellé : à étudier). **Recommandation : B**
     (le lecteur arabophone d'abord), sauf si (C) s'avère faisable à bas coût.
+    **Essai 16/12 (pandoc 3.4)** : en `lang: ar`, Pandoc ne lit que les termes CSL arabes (« § 3 » → « قسم 3 » ;
+    « p. 12 » et « art. 4 » restent du suffixe libre ; « art. » n'est pas un localisateur CSL) : (C) par le seul CSL
+    est impossible. Variante (C') : filtre Lua propre à l'AR (socle `assets/filtres/`) qui traduit au rendu les
+    localisateurs de forme source (art.→الفصل/الفصول, p.→ص, et→و) ; les sources gardent la forme FR, cohérente avec
+    `restore_locators` et le contrôle `parite` ; seules les 642 citations à localisateur arabe sont à ramener.
+    **TRANCHÉ 16/12 : C'** (Mahdi). Fait : filtre socle `socle:localisateurs` (socle `8257130`, défaut de `ar`),
+    déclaré dans `structure-ar.yml` ; environ 690 localisateurs arabes ramenés à la forme FR par `restore_locators`
+    (un seul écart de numéros, corrigé au passage : `_patrimoine_immobilier` lf-1981 art. 9 → art. 26 p. 3278-3279,
+    conforme au FR) ; **26 laissés en arabe** (suffixes de prose : « p. 22-25 : revue de… », « rapport annexé… »),
+    traduits mot à mot par le filtre s'ils mêlent des termes de la table. Rendu AR : 13 806 citations, 18 portent
+    encore « art./p./et » — tous dans des **titres de notices restés en français** (report « notices à titrer »).
+  - Pré-existants relevés au rendu du 16/12 : renvois non résolus `?tbl-fl-hist-modifs-communes`
+    (`_competences`, `_histoire`), `?sec-tva-en-brefبref` (`_tva`), `?sec-rtns-reforme-1989/1995/2002` et
+    `?sec-rsna-anticipes` (`retraites/_secteur_prive`, `index`) ; « Theme file not found: rtl.scss / legendes.scss »
+    sur les pages générales AR.
 
 - **Second lot commité `929b01a`** (14/12, poussé) : 44 chapitres + corrections, rendu local AR+FR, recette OK,
   golden recapturé (346 pages) ; verrou socle `725b26e` (rendu vérifié avec lui). Reste : 5 chapitres
