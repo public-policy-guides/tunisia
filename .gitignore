@@ -36,3 +36,6 @@ site-ar/_fig/
 # Secrets locaux (GEMINI_API_KEY…)
 .env
 local_site/
+# candidats de traduction refusés (socle-traduire)
+*.qmd.refus
+*.qmd.refus.csv

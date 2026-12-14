@@ -13,6 +13,13 @@ Git laissé prêt, non committé.
   (empreinte différente, mêmes titres et même nombre de cellules) alors que le rendu local est identique au golden.
   Cause non établie. Outil de diagnostic écrit au socle (`socle-golden verifier --detail`, `extraire`), pas encore
   commité (mêlé au travail d'une autre session dans `verification.py`).
+  **Cause établie (14/12 soir, reproduite avec Quarto 1.11.9 en local)** : `1^[ير]^ سبتمبر` (ordinal « 1^er^ » traduit,
+  18 occurrences dans `_non_contributives`). Le Pandoc de Quarto 1.11 (CI, non épinglé) y lit une note en ligne `^[…]`,
+  celui de Quarto 1.6.39 (local) un exposant. Corrigé en « 1 سبتمبر ». Aussi corrigés : `1^جوان^`, `1^ماي^`… →
+  « 1 جوان » (`marche_travail/_conventions`), et « 1^فبراير^ يناير » → « 1 جانفي » (`fiscalite/_patrimoine_immobilier`).
+  **Restent pour la relecture** : ≈ 1 500 `1^er^` français laissés dans l'AR (surtout des tableaux : `_electricite_gaz`,
+  `_tva`, `_secteur_prive`, `_regime_marche_controle`, `_annexe_conventions`), 45 `1^أول^`, quelques `0^e^`, `1^ر^`.
+  Au socle : épingler Quarto dans le flux engendré et contrôler les exposants en parité (agent lancé).
 - **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
   `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
   الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés

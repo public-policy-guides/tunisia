@@ -31,6 +31,8 @@ jobs:
 
       - name: Installer Quarto
         uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: "1.6.39"
 
       - name: Installer uv
         uses: astral-sh/setup-uv@v5
@@ -49,6 +51,14 @@ jobs:
           else echo 'pas de golden — garde-fou ignoré'; fi
       - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
         run: uv run socle-recette --site site/_site --max-page-ko 4500
+      - name: Pages HTML en artefact (diagnostic d'un échec)
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-html-diagnostic
+          path: site/_site/**/*.html
+          retention-days: 3
+          if-no-files-found: ignore
 
       - name: Assembler le site public
         run: |

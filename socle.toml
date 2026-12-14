@@ -45,7 +45,10 @@ seuil_non_traduit = 0.1
 # Exceptions de contexte : « service » admis dans « année de service », « durée des services »,
 # « fin de service », « service militaire » (côté arabe) ; « prestation de service(s) » côté français.
 termes_interdits = [
-  { cible = "خدمة", source = "prestation", sauf_cible = ["سنة خدمة", "مدة الخدمات", "نهاية الخدمة", "الخدمة العسكرية"], sauf_source = ["prestation de service", "prestations de services"] },
+  { cible = "خدمة", source = "prestation", sauf_cible = ["سنة خدمة", "مدة الخدمات", "نهاية الخدمة", "الخدمة العسكرية",
+    "الخدمة المدنية", "خدمة ثلاثة عمال", "خدمة عمالي", "القائمين بالخدمة", "الخدمة الديوانية", "إنجاز الخدمة",
+    "أداء الخدمة", "خدمة مُنجزة", "خدمة الدين", "منحة الخدمة", "إلى خدمة", "للخدمة", "ثمن خدمة", "من خدمة", "الخدمة الجديدة",
+    "أو خدمة", "كل خدمة فردية", "علاجاً، أو أصلًا، أو خدمة", "ستخدمة"], sauf_source = ["prestation de service", "prestations de services"] },
 ]   # une prestation n'est pas un « service » (consignes)
 termes_a_surveiller = ["خدمة", "مساهم"]   # « service » ; « مساهم » (actionnaire) ≠ contributeur/cotisant
 
@@ -55,3 +58,7 @@ termes_a_surveiller = ["خدمة", "مساهم"]   # « service » ; « مساه
 [references_interdites]
 motifs = ["precis-socio-fiscal-tunisie"]
 etat_connu = "docs/notes/references-interdites.csv"
+
+[publication]
+# Version de Quarto du CI = celle du poste (golden capturé en local ; Pandoc récent lit autrement `^[…]`).
+quarto_version = "1.6.39"
