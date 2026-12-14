@@ -1,0 +1,88 @@
+# Édition arabe : traduction de site/fr/prestations_sociales/tables/soins_assures_hopital.liens.yml, à reprendre si la source change.
+- libelle: عيادة الطب العام، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/medecine_generale.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.medecine_generale/table/
+- libelle: عيادة خارجية، مركز الصحة الأساسية، التعريفة المنخفضة لسنة 1998 بالنسبة المائوية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/taux_consultation/centre_sante_base.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.taux_consultation.centre_sante_base/table/
+- libelle: عيادة خارجية، مركز الصحة الأساسية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/consultation/centre_sante_base.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.consultation.centre_sante_base/table/
+- libelle: عيادة خارجية، مستشفى محلي، التعريفة المنخفضة لسنة 1998 بالنسبة المائوية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/taux_consultation/hopital_circonscription.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.taux_consultation.hopital_circonscription/table/
+- libelle: عيادة خارجية، مستشفى محلي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/consultation/hopital_circonscription.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.consultation.hopital_circonscription/table/
+- libelle: عيادة اختصاص، الأطباء المختصون الآخرون، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/specialite_autres_specialistes.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.specialite_autres_specialistes/table/
+- libelle: عيادة اختصاص، الأساتذة والأساتذة المحاضرون المبرّزون، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/specialite_professeurs_agreges.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.specialite_professeurs_agreges/table/
+- libelle: عيادة خارجية، مستشفى جهوي، التعريفة المنخفضة لسنة 1998 بالنسبة المائوية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/taux_consultation/hopital_regional.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.taux_consultation.hopital_regional/table/
+- libelle: عيادة خارجية، مستشفى جهوي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/consultation/hopital_regional.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.consultation.hopital_regional/table/
+- libelle: عيادة خارجية، مؤسسة جامعية، التعريفة المنخفضة لسنة 1998 بالنسبة المائوية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/taux_consultation/universitaire.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.taux_consultation.universitaire/table/
+- libelle: عيادة خارجية، مؤسسة جامعية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/consultation/universitaire.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.consultation.universitaire/table/
+- libelle: يوم إقامة استشفائية، مستشفى محلي، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_circonscription.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_circonscription/table/
+- libelle: إقامة استشفائية في الطب، مستشفى محلي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/hopital_circonscription_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.hopital_circonscription_medecine/table/
+- libelle: يوم إقامة استشفائية، مستشفى جهوي، الطب، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_regional_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_regional_medecine/table/
+- libelle: إقامة استشفائية في الطب، مستشفى جهوي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/hopital_regional_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.hopital_regional_medecine/table/
+- libelle: يوم إقامة استشفائية، مؤسسة جامعية، الطب، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_medecine/table/
+- libelle: يوم إقامة استشفائية، مؤسسة جامعية، الاختصاصات الطبية، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_specialites_medicales.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_specialites_medicales/table/
+- libelle: يوم إقامة استشفائية، مؤسسة جامعية، أمراض الكلى، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_nephrologie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_nephrologie/table/
+- libelle: إقامة استشفائية في الطب، مؤسسة جامعية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/universitaire_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.universitaire_medecine/table/
+- libelle: إقامة استشفائية في الجراحة، مستشفى محلي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/hopital_circonscription_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.hopital_circonscription_chirurgie/table/
+- libelle: يوم إقامة استشفائية، مستشفى جهوي، الجراحة، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_regional_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_regional_chirurgie/table/
+- libelle: إقامة استشفائية في الجراحة، مستشفى جهوي
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/hopital_regional_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.hopital_regional_chirurgie/table/
+- libelle: يوم إقامة استشفائية، مؤسسة جامعية، الجراحة، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_chirurgie/table/
+- libelle: إقامة استشفائية في الجراحة، مؤسسة جامعية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/universitaire_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.universitaire_chirurgie/table/
+- libelle: يوم إقامة استشفائية، مؤسسة جامعية، الإنعاش، المرضى الخاضعون لدفع مقابل
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_reanimation.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_reanimation/table/
+- libelle: الإنعاش، مؤسسة جامعية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/hospitalisation/universitaire_reanimation.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.hospitalisation.universitaire_reanimation/table/
+- libelle: الفحوص التكميلية والتدخلات والأعمال المدرجة بالتسمية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/actes/taux_maximal_conventionnels.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.actes.taux_maximal_conventionnels/table/
+- libelle: الفحوص التكميلية والتدخلات والأعمال المدرجة بالتسمية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/actes/taux.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.actes.taux/table/
+- libelle: الفحوص التكميلية والتدخلات والأعمال المدرجة بالتسمية
+  parametre: parameters/sante/tarifs_hospitaliers/tarifs_reduits/actes/plafond.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.tarifs_reduits.actes.plafond/table/

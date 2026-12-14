@@ -34,6 +34,20 @@ archive = "../../precis-socio-fiscal-tunisie"   # historique arabe antérieur à
 archive_chemin = "precis/{langue}/{volume}/{fichier}"
 numeros_textes = true                        # numéros de textes tunisiens AA-NNN
 consignes = "docs/traduction-consignes-ar.md"   # ajoutées à celles du socle
+# Parité : les renvois voulus vers l'édition française (page sans édition arabe) ne sont pas des divergences.
+liens_repli = ["../../{source}/*"]
+# Expressions en ligne propres à la cible (arabes, volontairement différentes) : hors parité.
+expressions_libres = ["compte-apu.qmd", "compte-secteurs.qmd", "correspondance-comptes.qmd", "sommaire-comptes.qmd"]
+# Garde « source non traduite » (écriture arabe déduite de la langue cible) : au-delà de 10 % de blocs
+# de prose sans caractère arabe, `chapitre`/`difference` n'écrivent pas.
+seuil_non_traduit = 0.1
+# `socle-traduire controle` : « cible|source » = interdit seulement quand le texte français dit « source ».
+# Exceptions de contexte : « service » admis dans « année de service », « durée des services »,
+# « fin de service », « service militaire » (côté arabe) ; « prestation de service(s) » côté français.
+termes_interdits = [
+  { cible = "خدمة", source = "prestation", sauf_cible = ["سنة خدمة", "مدة الخدمات", "نهاية الخدمة", "الخدمة العسكرية"], sauf_source = ["prestation de service", "prestations de services"] },
+]   # une prestation n'est pas un « service » (consignes)
+termes_a_surveiller = ["خدمة", "مساهم"]   # « service » ; « مساهم » (actionnaire) ≠ contributeur/cotisant
 
 # Références interdites (lu par `socle-check-references-interdites`) : le précis est déprécié et
 # archivé (décision du 2026-12-11, tunisia-data/docs/notes/organisation-depots.md). Cliquet : les

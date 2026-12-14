@@ -1,0 +1,15 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# séries (tunisia_data) : compensation-lf-caisse-1987-1994, compensation-compte-caisse
+# sources (citation) : @loi86-106-lf1987, @loi-87-83-lf-1988, @loi88-145-lf1989, @loi-89-115-lf-1990, @loi90-111-lf1991, @loi91-98-lf1992, @lf-1993, @lf-1994, @bct-ra-1987, @bct-ra-1991, @bct-ra-1992, @bct-ra-1993, @bct-ra-1994
+# fiches : docs/compensation-compte-caisse.md
+# méthode/hypothèses : Les recettes propres de 1988 comprennent le solde reporté. En 1989, le premier chiffre des recettes propres est rogné sur la page : elles se déduisent du total (190,0) et de la subvention (188,0)., La grandeur qui pèse sur le budget est la dotation, non les charges. Rupture de 1987 : les recettes de la Caisse sont intégrées au budget, la dotation passe de 68 à 189 millions de dinars sans hausse des charges. Dotation non donnée par le rapport en 1988-1990, 2000-2001, 2003, 2006, 2008-2009 et 2011 : laissée vide, jamais déduite des charges. Charges par produit incomplètes pour 1985, 1992, 1993 et 1995. Le champ des produits change. La part du PIB se lit par segments.
+# note : الصندوق العام للتعويض في قوانين المالية الأصلية، 1987-1994: إعانة الميزانية والمداخيل الذاتية المقدرة، التخصيص المنقول من طرف البنك المركزي (ملايين الدنانير الجارية)
+التصرّف,منحة الميزانية (م.د، تقدير),الموارد الذاتية (م.د، تقدير),مجموع الموارد، يساوي النفقات (م.د، تقدير),جدول القانون,المصدر,الموضع,ملاحظة,المنحة حسب البنك المركزي (م.د),مصدر المنحة,الصفحة (المنحة)
+1987,188.0,1.0,189.0,الجدول L,loi86-106-lf1987,"tableau L, p. 1677",,189.0,bct-ra-1987,71
+1988,188.0,7.0,195.0,الجدول L,loi-87-83-lf-1988,"tableau L, p. 1694",recettes propres comprenant le solde reporté,,,
+1989,188.0,2.0,190.0,الجدول L,loi88-145-lf1989,"tableau L, p. 1870","premier chiffre des recettes propres rogné sur la page : déduites du total (190,0) et de la subvention (188,0)",,,
+1990,300.0,2.0,302.0,الجدول L,loi-89-115-lf-1990,"tableau L, p. 2239",,,,
+1991,272.0,13.0,285.0,الجدول K,loi90-111-lf1991,"tableau K, p. 2163",,272.0,bct-ra-1991,91
+1992,255.0,15.0,270.0,الجدول K,loi91-98-lf1992,"tableau K, p. 2197",,255.0,bct-ra-1992,83
+1993,245.0,37.0,282.0,الجدول K,lf-1993,"tableau K, p. 1770",,245.0,bct-ra-1993,76
+1994,230.0,28.0,258.0,الجدول K,lf-1994,"tableau K, p. 2294",,230.0,bct-ra-1994,83

@@ -1,0 +1,76 @@
+# Édition arabe : traduction de site/fr/sante/tables/hopital_lettres_cles.liens.yml, à reprendre si la source change.
+- libelle: 'KC : الجراحة العملياتية (سنة 2008، أو التخدير أو الأشعة التداخلية)'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.chirurgie/table/
+- libelle: 'KE : عمل اختصاص يجريه الطبيب في حدود اختصاصه'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/specialite.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.specialite/table/
+- libelle: 'Rd سنة 1996، Z سنة 2008 : التشخيص بالأشعة من قبل طبيب أشعة أو طبيب أسنان'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/radiodiagnostic.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.radiodiagnostic/table/
+- libelle: 'Ri : الأشعة التداخلية'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/radiologie_interventionnelle.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.radiologie_interventionnelle/table/
+- libelle: 'Rt سنة 1996، RT سنة 2008 : العلاج بالأشعة'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/radiotherapie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.radiotherapie/table/
+- libelle: 'E : التصوير بالصدى'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/echographie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.echographie/table/
+- libelle: 'B : البيولوجيا (سنة 1996، من قبل بيولوجي أو صيدلي مرخّص له)'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/biologie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.biologie/table/
+- libelle: 'P : التشريح المرضي وعلم الخلايا المرضي'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/anatomie_cytologie_pathologiques.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.anatomie_cytologie_pathologiques/table/
+- libelle: 'APB : أخذ عيّنات من المواد البيولوجية للتحليل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/prelevement_produits_biologiques.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.prelevement_produits_biologiques/table/
+- libelle: 'D : عمل طبيب الأسنان'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/medecin_dentiste.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.medecin_dentiste/table/
+- libelle: 'SF : عمل القابلة'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/sage_femme.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.sage_femme/table/
+- libelle: 'AMM، AMO، AMY : المعالج الطبيعي، مقوّم النطق، مقوّم البصر'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/physiotherapeute.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.physiotherapeute/table/
+- libelle: 'AMM، AMO، AMY : المعالج الطبيعي، مقوّم النطق، مقوّم البصر'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/orthophoniste.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.orthophoniste/table/
+- libelle: 'AMM، AMO، AMY : المعالج الطبيعي، مقوّم النطق، مقوّم البصر'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/orthoptiste.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.orthoptiste/table/
+- libelle: 'AMI : الممرّض'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/infirmier.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.infirmier/table/
+- libelle: 'S 10، S 20، S 30، S 35، S 40 : التصوير بالمفراس، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/scanographie/s10.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.scanographie.s10/table/
+- libelle: 'S 10، S 20، S 30، S 35، S 40 : التصوير بالمفراس، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/scanographie/s20.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.scanographie.s20/table/
+- libelle: 'S 10، S 20، S 30، S 35، S 40 : التصوير بالمفراس، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/scanographie/s30.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.scanographie.s30/table/
+- libelle: 'S 10، S 20، S 30، S 35، S 40 : التصوير بالمفراس، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/scanographie/s35.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.scanographie.s35/table/
+- libelle: 'S 10، S 20، S 30، S 35، S 40 : التصوير بالمفراس، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/scanographie/s40.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.scanographie.s40/table/
+- libelle: 'I 3، I 10، I 15، I 20، I 25 : التصوير بالرنين المغناطيسي، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/imagerie_resonance_magnetique/i3.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.imagerie_resonance_magnetique.i3/table/
+- libelle: 'I 3، I 10، I 15، I 20، I 25 : التصوير بالرنين المغناطيسي، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/imagerie_resonance_magnetique/i10.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.imagerie_resonance_magnetique.i10/table/
+- libelle: 'I 3، I 10، I 15، I 20، I 25 : التصوير بالرنين المغناطيسي، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/imagerie_resonance_magnetique/i15.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.imagerie_resonance_magnetique.i15/table/
+- libelle: 'I 3، I 10، I 15، I 20، I 25 : التصوير بالرنين المغناطيسي، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/imagerie_resonance_magnetique/i20.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.imagerie_resonance_magnetique.i20/table/
+- libelle: 'I 3، I 10، I 15، I 20، I 25 : التصوير بالرنين المغناطيسي، حسب المعامل'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/lettres_cles/imagerie_resonance_magnetique/i25.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.lettres_cles.imagerie_resonance_magnetique.i25/table/

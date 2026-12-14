@@ -1,12 +1,12 @@
 {
  "#resultats": {
-  "_logement_social.qmd": "5bb830d8f3ba63740deb6d298adb0820734182dc",
-  "_non_contributives.qmd": "a1e74fdf41ffbfa57b63db3362b1096e489c2a54",
-  "_prestations_familiales.qmd": "79a11685fb6ff3d61a07865369a645c032da471d",
+  "_logement_social.qmd": "7a9d2a98af64989254b3744ce9b947d2afb9f38b",
+  "_non_contributives.qmd": "046238901bdc1603d0ff47c8dc2d0a9a7d749c81",
+  "_prestations_familiales.qmd": "dc7835169e450c4eb78f786eda485292c81a29f3",
   "_soins.qmd": "55e91bf2fb059968cf9476f941a2af0989e4709b"
  },
  "_logement_social.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
@@ -20,7 +20,7 @@
  "_non_contributives.qmd": {
   "data/seriescache/amen-social-allocataires-tableau.csv": "5fbf8555fd317b7d84732b9b0b39a5505f14428a",
   "data/seriescache/amen-social-effectifs-suivi.csv": "74ea58d15dd92c776760503338647e9141e6c421",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
@@ -45,7 +45,7 @@
  },
  "_prestations_familiales.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",

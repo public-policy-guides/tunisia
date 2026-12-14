@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-10-03
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
 # séries (tunisia_data) : ins-salaire-par-categorie-hors-contributions-2018-2025, ins-salaire-par-categorie
 # sources (citation) : @ins-fonction-publique-2025, @ins-fonction-publique-2021
 # fiches : sources/ins-fonction-publique-2018-2025.md, sources/ins-fonction-publique-salaires-2010-2021.md
 # méthode/hypothèses : Le tableau 12 ne précise pas à lui seul s'il s'agit du brut avec ou sans contributions. La pondération par les effectifs du tableau 6 redonne le salaire brut sans contributions du tableau 10, notion explicitement nommée par l'INS. Non raccordable au tableau 20 de l'enquête 2010-2021, qui redonne le brut avec contributions., Le tableau 20 est étiqueté salaire mensuel brut. La pondération par les effectifs du tableau 8 redonne les fonctionnaires du tableau 19, puis le tableau 19 pondéré redonne le salaire brut avec contributions du tableau 18, notion explicitement nommée par l'INS. La troisième ligne est libellée A2 en français mais A3 en arabe ; le libellé A3 est rétabli par position.
-# note : متوسط الأجر الشهري الخام بدون مساهمات للموظفين حسب الصنف القانوني، 2018-2025، وللتذكير الخام مع المساهمات، 2015-2020
+# note : الأجر الشهري الخام بدون مساهمات للموظفين حسب الصنف الأساسي، 2018-2025، وللتذكر الخام مع المساهمات، 2015-2020
 السنة,المفهوم (المصدر),A1,A2,A3,B,C,D,النسبة أ1/د
 2015,خام مع المساهمات (المعهد الوطني للإحصاء، مسح 2010-2021),2446.6,1655.2,1368.9,1237.5,1141.9,1144.1,2.14
 2016,خام مع المساهمات (المعهد الوطني للإحصاء، مسح 2010-2021),2458.5,1844.8,1516.6,1466.1,1398.9,1176.1,2.09

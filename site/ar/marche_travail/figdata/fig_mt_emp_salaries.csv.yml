@@ -1,0 +1,5 @@
+series: [ins-repertoire-emploi-tranche, ins-repertoire-emploi-forme]
+sources: [ins-repertoire-entreprises-2016, ins-repertoire-entreprises-2017, ins-repertoire-entreprises-2018, ins-repertoire-entreprises-2021, ins-repertoire-entreprises-2025]
+fiches: [sources/ins-rne-statistiques.md]
+caveats: ["SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS) : ni le public, ni l'informel. Le total imprimé s'écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d'une unité d'une édition à l'autre ; la somme est retenue. 2020 : recul de 1 144 215 à 1 076 128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444 576). Éditions antérieures à 2016 non reprises.", "Voir ins-repertoire-emploi-tranche. Les totaux des deux tableaux concordent à quelques unités près (arrondis) ; la somme des formes est retenue."]
+generated: 2026-12-14

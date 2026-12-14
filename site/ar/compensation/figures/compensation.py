@@ -565,7 +565,18 @@ def _lisible(v):
     t = str(v).replace("la famille `budget`", "la dépense budgétaire en trois postes")
     t = t.replace(" (aucune série de base connue avant 1992 dans l'entrepôt)", "")
     t = t.replace(", état non relevé", "")
+    # Journal de relevé de deux références (1997, 1998) : le texte et sa date restent.
+    t = t.replace(" (couche texte, `https://www.pist.tn/jort/1997/1997F/Jo05797.pdf`, adresse "
+                  "dérivée non rouverte)", "")
+    t = t.replace("figure au JORT n° 35 de 1998, non dépouillé",
+                  "figure au JORT n° 35 de 1998, non repris ici")
     return t.replace("`", "")
+
+
+def _texte(colonne) -> bool:
+    """Colonne de texte : `object`, ou `str` (pandas 3, où `dtype == object` ne la voit plus)."""
+    import pandas as pd
+    return colonne.dtype == object or pd.api.types.is_string_dtype(colonne)
 
 
 def _table(d, colonnes):
@@ -587,7 +598,7 @@ def _table(d, colonnes):
             out[_lab("c_note")] = d[col].map(_note)
         elif col.startswith("page_"):  # numéros de page : entiers, vides admis
             out[_lab("c_" + col)] = d[col].astype("Int64")
-        elif d[col].dtype == object:
+        elif _texte(d[col]):
             out[_lab("c_" + col)] = d[col].map(_lisible)
         else:
             out[_lab("c_" + col)] = d[col]
@@ -605,7 +616,7 @@ def _table_simple(d, colonnes):
             out[_lab("c_note")] = d[col].map(_note)
         elif col.startswith("page_"):
             out[_lab("c_" + col)] = d[col].astype("Int64")
-        elif d[col].dtype == object:
+        elif _texte(d[col]):
             out[_lab("c_" + col)] = d[col].map(_lisible)
         else:
             out[_lab("c_" + col)] = d[col]

@@ -30,7 +30,7 @@ style du trait et des marques (colonne `denominateur` de la série) :
 Le raccord 2013-2014 est tracé dans le style de l'approximation, le raccord 2020-2021 dans celui
 de l'estimation.
 
-LE TROU 1992-1999 ET LE TROU 1981-1984 NE SONT JAMAIS FRANCHIS. Aucune donnée n'a été retrouvée
+LE TROU 1992-1999 ET LE TROU 1981-1984 NE SONT JAMAIS FRANCHIS. On ne dispose d'aucune donnée
 pour ces années : les courbes sont tracées par suites d'années consécutives (`_suites`), 1980 est
 un point isolé, et un fond hachuré signale 1992-1999. Les deux sources ne mesurent ni tout à fait
 la même dépense (prestations familiales des pensionnés comprises avant 1992, dans une part

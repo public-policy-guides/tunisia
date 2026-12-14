@@ -1,0 +1,7 @@
+# Édition arabe : traduction de site/fr/fiscalite/tables/droits_douane_minimum_perception.liens.yml, à reprendre si la source change.
+- libelle: الاستخلاص الأدنى
+  parametre: parameters/fiscalite_indirecte/droits_douane/minimum_perception/taux_general.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.minimum_perception.taux_general/table/
+- libelle: مواد التجهيز
+  parametre: parameters/fiscalite_indirecte/droits_douane/minimum_perception/biens_equipement.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.minimum_perception.biens_equipement/table/

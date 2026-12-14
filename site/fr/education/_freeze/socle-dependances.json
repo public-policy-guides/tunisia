@@ -1,13 +1,13 @@
 {
  "#resultats": {
-  "_aides.qmd": "3b04fa47815c09d76376429a36b6ea23ffc41be4",
-  "_depense.qmd": "6d4845730676bc2074e43e5c44825ac1d3c972bd",
-  "_histoire.qmd": "7728a74b705ff57cfbcbfcd849489aaaa62808eb",
-  "_scolaire.qmd": "6a3ae3a70437278152d224eae64715da85110474",
-  "_superieur.qmd": "b8f14dec925bb93efa8d1c2eebe1edfc3c10325c"
+  "_aides.qmd": "97dd3a0972a3bf3bba0425cb62b8586100968255",
+  "_depense.qmd": "9d7c93ac57bf46a206882ed1e59a778d4d88e1c2",
+  "_histoire.qmd": "0e71b5b89410ff8004d0f1e729b7b73795739ccc",
+  "_scolaire.qmd": "b0beaf76a6cc3a00b8c07bf91c328daf17e19e06",
+  "_superieur.qmd": "f8fe272edeb9d765acfbc2d273874702b0c05f99"
  },
  "_aides.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
   "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
@@ -47,7 +47,7 @@
   "site/fr/education/figures/fig_educ_superieur.py": "2516c9434087050004f633d0aaf12ce541a5b360"
  },
  "_depense.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_communes.csv": "c9eb972230fecba5ad7e486ead0401d61d5f1d5c",
@@ -65,7 +65,7 @@
   "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a"
  },
  "_histoire.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
   "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
@@ -101,7 +101,7 @@
   "site/fr/education/figures/fig_educ_histoire.py": "a47e3ba9e3541f69991676b3455d4f448f5456b7"
  },
  "_scolaire.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_scolaire_bac.csv": "a614b0db88b720cd13bc7b06bf8cd0e09fd7c6d9",
@@ -111,7 +111,7 @@
   "site/fr/education/figures/fig_educ_scolaire.py": "5a6298c0f02b4f725b1387a2c4cdae3f450b4909"
  },
  "_superieur.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/education-superieur-diplomes.csv": "2695518f4320a5d7ba9b4b232ff773f5444291cf",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",

@@ -170,12 +170,24 @@ def _decor(ax, ft):
     ax.grid(True, axis="y", alpha=0.3)
 
 
+_LANGUES_EDITION = {"fr": "édition française", "ar": "édition arabe"}
+
+
+def _edition(v) -> str:
+    """L'édition du Journal officiel, pour le lecteur : sa langue. La série dit aussi comment le
+    texte a été lu (texte du fascicule, du miroir, image) ; cela reste dans le figdata."""
+    if _vide(v):
+        return ""
+    langues = [m.split(",")[0].strip() for m in str(v).split(" ; ")]
+    return ", ".join(dict.fromkeys(_LANGUES_EDITION.get(x, x) for x in langues))
+
+
 def _marques_zero(ax, ft):
     """Année lue sans prélèvement : un point à zéro ; transfert global : un triangle."""
     d = _serie()
     for r in d[d["statut"] == "aucun"].itertuples(index=False):
         p, = ax.plot([r.annee], [0], "o", ms=4, color="#8c959f", zorder=6, clip_on=False)
-        figtools.infobulle(p, f"{r.annee} · aucun prélèvement : {r.texte} ({r.edition})")
+        figtools.infobulle(p, f"{r.annee} · aucun prélèvement : {r.texte} ({_edition(r.edition)})")
     for r in d[d["statut"] == "transfert_global"].itertuples(index=False):
         p, = ax.plot([r.annee], [0.035], "^", ms=7, mfc="white", mec=ROUGE, mew=1.4, zorder=7,
                      transform=ax.get_xaxis_transform(), clip_on=False)
@@ -324,7 +336,7 @@ def table_prelevements():
         ligne.update({
             "Texte lu": r.texte, "Article": "" if _vide(r.article) else r.article,
             "Pages du Journal officiel": "" if _vide(r.page) else str(r.page),
-            "Édition": r.edition, "Source": r.source,
+            "Édition": _edition(r.edition), "Source": r.source,
             "Remarque": "" if _vide(r.remarque) else r.remarque})
         lignes.append(ligne)
     return pd.DataFrame(lignes)

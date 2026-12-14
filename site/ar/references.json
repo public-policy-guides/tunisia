@@ -14725,6 +14725,654 @@
       "note": "citation-key: decret2018-747\nJORT n° 73-74 des 11 et 14 septembre 2018, pp. 3039-3040 (édition française ; édition arabe pp. 3926-3927). Cinq articles. Art. 1er : organigramme fixé « conformément au schéma et à l'annexe joints » ; art. 2 : fiches de fonctions, emplois fonctionnels selon le décret qui en règle l'attribution à la CNAM ; art. 3 : manuel de procédures ; art. 4 : abroge le décret n° 2008-3707. Le schéma et l'annexe ne figurent pas dans les deux éditions du fascicule. Aucune clause d'entrée en vigueur. Fascicule déposé le 14 septembre 2018 : exécutoire le 19 septembre 2018. Lu à l'image le 1er novembre 2026.",
       "title-short": "Décret gouvernemental n° 2018-747 du 7 septembre 2018",
       "page": "3039-3040"
+    },
+    {
+      "id": "annuaire-statistique-tunisie-1940-1956",
+      "type": "report",
+      "title": "Annuaire statistique de la Tunisie",
+      "author": [
+        {
+          "literal": "Service tunisien des statistiques"
+        }
+      ],
+      "publisher-place": "Tunis",
+      "URL": "https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmtn",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "Annuaire statistique de la Tunisie",
+      "note": "citation-key: annuaire-statistique-tunisie-1940-1956\nSérie ; volumes utilisés (pages imprimées) : années 1940 à 1946 (p. 176), 1947 (p. 161 et 166-169), 1948 (p. 161), 1949-50 (p. 143), 1951-52 (p. 140-141), 1955 (p. 157-158) et 1956 (p. 170 et 174-175) ; entrée générique, sans date. Auteur lu en page de titre le 11 décembre 2026 : « Service tunisien des statistiques » (Secrétariat général du Gouvernement tunisien jusqu'en 1951-52 ; Présidence du Conseil, Royaume de Tunisie, en 1955 ; Secrétariat d'État à la Présidence, République tunisienne, en 1956). Imprimeur variable (Imprimerie S.A.P.I. pour 1940-1946, Imp. SEFAN pour 1955), d'où l'absence d'éditeur. Arks bnsp.insee.fr (set OAI BnSP000) : 1940-1946 bc6p06wqmtn (URL ci-dessus, HTTP 200), 1947 bc6p06wqmp8, 1948 bc6p06wqmxp, 1949-50 bc6p06wqmnx, 1951-52 bc6p06wqmrz, 1955 bc6p06wqmv0 (PDF https://www.bnsp.insee.fr/ark:/12148/bc6p06wqmv0.pdf, HTTP 200, application/pdf), 1956 bc6p06wqmwb ; contrôles du 11 décembre 2026, les autres arks non contrôlés. Copie locale : ~/projets/tunisia-data/data/raw/protectorat/annuaire-statistique-tunisie-<années>.pdf (capture.txt et SHA256SUMS ; ignorée par git). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "arrete-1956-07-16-vigne",
+      "type": "legislation",
+      "title": "Arrêté du ministre des Finances du 16 juillet 1956 (7 doul hidja 1375), relatif à l'impôt sur la vigne pour la récolte 1956",
+      "container-title": "Journal officiel tunisien",
+      "issue": "62",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            7,
+            16
+          ]
+        ]
+      },
+      "page": "1074",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo06256.pdf",
+      "note": "citation-key: arrete-1956-07-16-vigne\nJOT 1956 n° 62, p. 1074 (page 6 du PDF du corpus local 1956/fr/Jo06256.pdf). Lu à l'image le 13 décembre 2026 : vise « l'article 1er du décret du 21 mai 1931 (3 moharem 1350) relatif à l'impôt sur la vigne, tel qu'il a été modifié en dernier lieu par l'article 17 du décret du 31 mars 1955 (7 chaabane 1374) » ; article unique : l'impôt dû au titre de la récolte 1956 « est liquidé sur la base d'une valeur moyenne du vin à la production de 4.000 francs l'hectolitre ». Même page : arrêté du 23 juillet 1956, surtaxe « Fonds viticole » fixée à 15 F/hl pour la récolte 1956 (OCR, non relu). URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf).\nArrêté du 23 juillet 1956 relu à l'image le 13 décembre 2026 : voir arrete-1956-07-23-fonds-viticole."
+    },
+    {
+      "id": "arrete-1956-07-23-fonds-viticole",
+      "type": "legislation",
+      "title": "Arrêté du ministre des Finances et du ministre de l'Agriculture du 23 juillet 1956 (14 doul hidja 1375), fixant le taux de la surtaxe à l'impôt sur la vigne destinée à alimenter le Fonds viticole, pour l'exercice 1956-1957",
+      "container-title": "Journal officiel tunisien",
+      "issue": "62",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            7,
+            23
+          ]
+        ]
+      },
+      "page": "1074",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo06256.pdf",
+      "note": "citation-key: arrete-1956-07-23-fonds-viticole\nJOT n° 62 du 3 août 1956, p. 1074 (page 6 du PDF du corpus local 1956/fr/Jo06256.pdf). Lu à l'image le 13 décembre 2026 : article unique, taux de la surtaxe « fixé à 15 francs par hectolitre pour la récolte 1956 ». URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "arrete-1970-12-07-vigne",
+      "type": "legislation",
+      "title": "Arrêté du ministre des Finances du 7 décembre 1970, relatif à l'impôt sur la vigne pour les récoltes 1966, 1967 et 1968",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "55",
+      "issued": {
+        "date-parts": [
+          [
+            1970,
+            12,
+            7
+          ]
+        ]
+      },
+      "page": "1645",
+      "URL": "https://www.pist.tn/jort/1970/1970F/Jo05570.pdf",
+      "note": "citation-key: arrete-1970-12-07-vigne\nJORT 1970 n° 55, p. 1645 (page 13 du PDF du corpus local 1970/fr/Jo05570.pdf). Lu à l'image le 13 décembre 2026 : vise l'article 1er du décret du 21 mai 1931 « et en dernier lieu l'article 17 du décret du 31 mars 1955 » ; article unique : valeurs moyennes du vin à la production de 3D,814, 3D,964 et 4D,260 l'hectolitre pour les récoltes 1966, 1967 et 1968. Autre arrêté lu à l'image : 5 septembre 1962 (n° 47, p. 1098), récolte 1962, 4,700 D l'hectolitre. URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "arrete-1971-03-26-fonds-viticole",
+      "type": "legislation",
+      "title": "Arrêté des ministres des Finances et de l'Agriculture du 26 mars 1971, relatif à la suspension de la surtaxe à l'impôt sur la vigne, destinée à alimenter le « Fonds viticole »",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "15",
+      "issued": {
+        "date-parts": [
+          [
+            1971,
+            3,
+            26
+          ]
+        ]
+      },
+      "page": "361",
+      "URL": "https://www.pist.tn/jort/1971/1971F/Jo01571.pdf",
+      "note": "citation-key: arrete-1971-03-26-fonds-viticole\nJORT n° 15 du 30 mars 1971, p. 361 (page 7 du PDF du corpus local 1971/fr/Jo01571.pdf). Lu à l'image le 13 décembre 2026 : perception de la surtaxe suspendue pour les récoltes 1966, 1967 et 1968. Même page, arrêté du même jour : suspension, pour les mêmes récoltes, de la contribution au « Fonds de soutien de la viticulture » (loi n° 64-23 du 28 mai 1964). URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "arrete-1973-12-17-vigne",
+      "type": "legislation",
+      "title": "Arrêté du ministre des Finances du 17 décembre 1973, relatif à l'impôt sur la vigne pour les récoltes 1970 et 1971",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "48",
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            12,
+            17
+          ]
+        ]
+      },
+      "page": "2170",
+      "URL": "https://www.pist.tn/jort/1973/1973F/Jo04873.pdf",
+      "note": "citation-key: arrete-1973-12-17-vigne\nJORT n° 48 des 18-19 décembre 1973, p. 2170 (page 10 du PDF du corpus local 1973/fr/Jo04873.pdf). Lu à l'image le 13 décembre 2026 : vise l'article premier du décret du 21 mai 1931 « et notamment l'article 17 du décret du 31 mars 1955 » ; article unique : impôt des récoltes 1970 et 1971 liquidé sur une valeur moyenne du vin à la production de 6,600 et 5,600 dinars l'hectolitre. URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "arrete-1973-12-27-fonds-viticole",
+      "type": "legislation",
+      "title": "Arrêté des ministres des Finances et de l'Agriculture du 27 décembre 1973, fixant le taux de la surtaxe à l'impôt sur la vigne destinée à alimenter le fonds viticole, pour les récoltes 1970 et 1971",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "50",
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            12,
+            27
+          ]
+        ]
+      },
+      "page": "2234",
+      "URL": "https://www.pist.tn/jort/1973/1973F/Jo05073.pdf",
+      "note": "citation-key: arrete-1973-12-27-fonds-viticole\nJORT n° 50 du 28 décembre 1973, p. 2234 (page 18 du PDF du corpus local 1973/fr/Jo05073.pdf). Lu à l'image le 13 décembre 2026 : taux de la surtaxe « fixé à 15 millimes par hectolitre de vin pour les récoltes 1970 et 1971 ». Même page, arrêté du même jour : contribution au Fonds de soutien de la viticulture suspendue pour les récoltes 1970 et 1971. URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "decret-1900-03-30-djerba",
+      "type": "legislation",
+      "title": "Décret du 30 mars 1900 (29 qa'da 1317) relatif au recouvrement de l'impôt sur les khodor et de la dîme des huiles et des grains dans l'île de Djerba",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "29",
+      "issued": {
+        "date-parts": [
+          [
+            1900,
+            3,
+            30
+          ]
+        ]
+      },
+      "note": "citation-key: decret-1900-03-30-djerba\nal-Raïd n° 29 du mercredi 12 hijja 1317 (« 29 mars [julien] et 11 avril » 1900), première page du numéro (corpus local 1900/ar/Ja02900.pdf, page 1 du PDF, scan en double page, moitié gauche ; pagination imprimée peu lisible). Sommaire : « في شأن استخلاص الأداء على الخضر وعلى عشر الزيوت والحبوب بجزيرة جربة ». Lu à l'image le 13 décembre 2026 : visas du décret du 22 hijja 1261 (« 22 دسمبر 1845 ») « الصادر في توظيف أداء الخضر بجربة » et du décret du 11 chawwal 1316 (21 février 1899) ordonnant le recensement des propriétés de l'île ; art. 1 : « الأداءات الموظفة بجربة بعنوان الخضر وعشر الزيت وعشر النعمة تبنى وتحرر في عام 1900 على البيانات التي تضمنها الزمام ». Date du 30 mars (29 qa'da 1317) relevée par le juriste dans la formule de clôture, non relue ici ; titre français traduit. Le canoun des dattiers, que Fornacciari (BEST 1954) range dans cette fusion, n'est pas cité à l'art. 1."
+    },
+    {
+      "id": "decret-1935-12-26-ressources-fiscales",
+      "type": "legislation",
+      "title": "Décret du 26 décembre 1935 (29 ramadan 1354) portant création de nouvelles ressources fiscales et suppression de certains impôts d'État",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "104",
+      "issued": {
+        "date-parts": [
+          [
+            1935,
+            12,
+            26
+          ]
+        ]
+      },
+      "page": "8-13",
+      "note": "citation-key: decret-1935-12-26-ressources-fiscales\nal-Raïd n° 104 du 27 décembre 1935 (2 chawwal 1354), p. 8-13 (corpus local 1935/ar/Ja10435.pdf, pages 6 à 11 du PDF). Titre arabe (juriste) : « أمر علي في إحداث معاليم جبائية جديدة وإبطال بعض أداءات دولية » ; titre français traduit. Lu à l'image le 13 décembre 2026, p. 8 : art. 1, impôt spécial sur les exploitations de Djerba réduit de 20 % ; art. 2 : « ابتداء من صابة سنة 1936 فإن أداء العشر الموظف على القمح والبقول قد ألغي », abrogation du décret du 31 décembre 1910 et de ses modificatifs (1917 à 1932) et des décrets des 21 mars 1919 et 27 mai 1924, restes de 1935 et des années antérieures dus. Selon le juriste (non relu ici) : formule « وكتب في 29 رمضان سنة 1354 وفي 26 ديسمبر سنة 1935 » ; art. 17 (p. 10), droit de contrôle sur les céréales et légumineuses ; art. 34, application au 1er janvier 1936."
+    },
+    {
+      "id": "decret-1940-12-19-ressources-fiscales",
+      "type": "legislation",
+      "title": "Décret du 19 décembre 1940 (20 dhou al-qi'da 1359) portant création de ressources fiscales nouvelles",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "153",
+      "issued": {
+        "date-parts": [
+          [
+            1940,
+            12,
+            19
+          ]
+        ]
+      },
+      "page": "2-9",
+      "note": "citation-key: decret-1940-12-19-ressources-fiscales\nJO arabe n° 153 du 21 décembre 1940 (corpus local 1940/ar/Ja15340.pdf, pages 2 à 9 du PDF, pagination propre au fascicule). Titre arabe : « أمر علي يتعلق بإحداث موارد جبائية جديدة » (titre français traduit, non relu dans l'édition française). Lu à l'image le 13 décembre 2026 : p. 9, formule « وكتب في 20 ذي القعدة 1359 وفي 19 ديسمبر 1940 » ; p. 4, art. 11 (abrogation de réductions du canoun des oliviers), art. 12 (suppression du canoun des mradjas, abrogation du décret du 28 décembre 1926 et de l'art. 2 du décret du 2 janvier 1938, restes de 1940 et des années antérieures dus), art. 13 (canoun des arbres fruitiers, toute la Régence sauf Djerba, oliviers et dattiers exclus). Selon le juriste (non relu ici) : 64 articles, art. 64, application au 1er janvier 1941 ; art. 22 et 24, khodor. La loi n° 62-71 et Fornacciari (BEST 1954, p. 42) datent ce décret du 19 décembre, le BEST p. 40 du 21 (date du fascicule)."
+    },
+    {
+      "id": "decret-1949-05-23-budget",
+      "type": "legislation",
+      "title": "Décret du 23 mai 1949 (25 rejeb 1368) relatif au budget de l'exercice 1949-1950",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "42",
+      "issued": {
+        "date-parts": [
+          [
+            1949,
+            5,
+            23
+          ]
+        ]
+      },
+      "page": "1168-1175",
+      "note": "citation-key: decret-1949-05-23-budget\nJO arabe n° 42 du 25 mai 1949 (corpus local 1949/ar/Ja04249.pdf ; texte à partir de la p. 1168 = page 2 du PDF). Date hégirienne citée par le décret du 29 décembre 1955 (« 25 رجب 1368 (23 ماي 1949) »). Intitulé non relu à l'image (titre donné d'après l'objet). Lu à l'image le 13 décembre 2026 : p. 1174 (page 11 du PDF), art. 19 (canoun des arbres fruitiers), art. 20 (modifie l'art. 14 du décret du 19 décembre 1940), art. 21 : « احدث اداء على الحبوب والبقول مقداره 1٫50 في المائة من السعر الأساسي » (impôt sur les céréales et légumineuses, produits achetés aux producteurs ou exportés). Selon le juriste (non relu ici) : art. 22-24, retenue par l'acheteur et sanctions ; art. 25, abrogation du décret du 26 décembre 1935 ; page suivante imprimée « 1157 » (pour 1175)."
+    },
+    {
+      "id": "decret-1950-05-25-budget",
+      "type": "legislation",
+      "title": "Décret du 25 mai 1950 relatif au budget de l'exercice 1950-1951",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "42",
+      "issued": {
+        "date-parts": [
+          [
+            1950,
+            5,
+            25
+          ]
+        ]
+      },
+      "page": "1216-1223",
+      "note": "citation-key: decret-1950-05-25-budget\nJO arabe n° 42 du 26 mai 1950 (corpus local 1950/ar/Ja04250.pdf, scan en doubles pages ; texte à partir de la p. 1216). Intitulé et date hégirienne non relus à l'image. Lu à l'image le 13 décembre 2026 : p. 1223 (page 9 du PDF), art. 34 (canoun des oliviers assis sur la récolte, par étapes, avec le recensement des oliviers), art. 35 (modifie l'art. 1 du décret du 21 mai 1931, impôt sur les vignes), art. 36 (remplace l'art. 21 du décret du 23 mai 1949 : 2,50 % du prix de base pour le blé, l'orge et l'avoine, 1,50 % pour les fèves, lentilles, lin, sorgho et autres), art. 37 (impôt sur l'alfa, 10 %). Date hégirienne : 8 chaabane 1369, selon l'arrêté du 19 novembre 1956 (JORT n° 96, p. 1593, relu à l'image) ; le décret du 31 juillet 1952 (art. 2) imprime « 8 شعبان 1369 (وفي 27 ماي 1950) », coquille probable sur le quantième grégorien."
+    },
+    {
+      "id": "decret-1951-10-25-budget-rectificatif",
+      "type": "legislation",
+      "title": "Décret du 24 moharrem 1371 (25 octobre 1951) portant modification du budget de l'exercice 1951-1952",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "86",
+      "issued": {
+        "date-parts": [
+          [
+            1951,
+            10,
+            25
+          ]
+        ]
+      },
+      "page": "1914-1921",
+      "note": "citation-key: decret-1951-10-25-budget-rectificatif\nJO arabe n° 86 du 26 octobre 1951 (corpus local 1951/ar/Ja08651.pdf). Intitulé lu à l'image le 13 décembre 2026, p. 1914 (page 6 du PDF) : « أمر علي مؤرخ في 24 محرم 1371 وفي 25 اكتوبر 1951 يتضمن تنقيح ميزان سنة 1951-1952 » (l'arrêté du 19 novembre 1956 le date du 25 moharrem). Lu à l'image, p. 1921 (page 13 du PDF) : art. 7 (canoun des arbres fruitiers), art. 8 (impôt sur les vignes porté de 160 à 260 F par hectolitre), art. 9 (impôt sur les céréales et légumineuses de l'art. 36 du décret du 25 mai 1950 : 2,50 % pour le blé, l'orge et l'avoine et 1,50 % pour les fèves, lentilles, lin, « القطانية », maïs, jelbana et pois chiches, portés respectivement à 5 % et 3 %), art. 10 (impôt sur les cultures maraîchères), art. 11 (khodor de Djerba doublé), art. 12 (impôt sur le bétail). P. 1919 : art. 3 et 4 (patente, impôt sur les bénéfices non commerciaux)."
+    },
+    {
+      "id": "decret-1952-07-31-riz",
+      "type": "legislation",
+      "title": "Décret du 9 dhou al-qa'da 1371 (31 juillet 1952) modifiant le droit de douane sur le riz",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "issue": "67",
+      "issued": {
+        "date-parts": [
+          [
+            1952,
+            7,
+            31
+          ]
+        ]
+      },
+      "page": "1491-1492",
+      "note": "citation-key: decret-1952-07-31-riz\nJO arabe n° 67 du 19 août 1952 (corpus local 1952/ar/Ja06752.pdf). Intitulé lu à l'image le 13 décembre 2026, p. 1491 (page 5 du PDF) : « أمر علي مؤرخ في 9 قعدة 1371 (31 جويلية 1952) يتضمن ادخال تنقيح على المعلوم القمرقي الموظف على الارز ». Lu à l'image, p. 1492 (page 6 du PDF) : art. 1 (tarif douanier du riz) ; art. 2 complète l'al. 2 de l'art. 21 du décret du 23 mai 1949, modifié par l'art. 36 du décret de 1950 et l'art. 9 du décret du 25 octobre 1951 : 5 % pour le riz, 3 % pour les fèves, lentilles, lin, « القطانية الصفراء », sorgho, jelbana et pois chiches ; art. 3 étend au riz l'obligation des acheteurs (art. 22 du décret de 1949)."
+    },
+    {
+      "id": "decret-1956-03-29-fonds-viticole",
+      "type": "legislation",
+      "title": "Décret du 29 mars 1956 (16 chaabane 1375), portant ouverture d'un compte de recettes affectées intitulé « Fonds viticole »",
+      "container-title": "Journal officiel tunisien",
+      "issue": "26",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            3,
+            29
+          ]
+        ]
+      },
+      "page": "472",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo02656.pdf",
+      "note": "citation-key: decret-1956-03-29-fonds-viticole\nJOT n° 26 du 30 mars 1956, p. 472 (page 4 du PDF du corpus local 1956/fr/Jo02656.pdf). Lu à l'image le 13 décembre 2026 : art. 1er, compte ouvert « à compter du 1er avril 1956 dans les écritures du Trésor tunisien », « alimenté en recettes par une surtaxe à l'impôt sur la vigne dont le taux est fixé chaque année par un arrêté commun » des ministres des Finances et de l'Agriculture ; art. 2, disponibilités réparties chaque année entre l'Office du vin et le G.O.V.P.F. URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf)."
+    },
+    {
+      "id": "decret-1956-06-30-budget",
+      "type": "legislation",
+      "title": "Décret du 30 juin 1956 (21 doul kaada 1375), portant fixation du budget ordinaire pour l'exercice 1956-57",
+      "container-title": "Journal officiel tunisien",
+      "issue": "52",
+      "issued": {
+        "date-parts": [
+          [
+            1956,
+            6,
+            30
+          ]
+        ]
+      },
+      "page": "885-906",
+      "URL": "https://www.pist.tn/jort/1956/1956F/Jo05256.pdf",
+      "note": "citation-key: decret-1956-06-30-budget\nJOT n° 52 des 29-30 juin 1956, p. 885-906 (étendue d'après le catalogue JORT ; rectificatif au n° 55, p. 973-974). Lu à l'image le 13 décembre 2026, p. 886 (page 4 du PDF du corpus local 1956/fr/Jo05256.pdf), art. 13 « Impôts fonciers » : « Les impôts fonciers indiqués ci-après établis au titre de l'exercice 1956-57 et des exercices postérieurs sont majorés d'un décime : canoun des oliviers ; canoun des palmiers ; canoun des arbres fruitiers ; impôts sur la vigne ; impôt sur les céréales et légumineuses ; impôt sur les cultures maraîchères ; khodor de Djerba ; impôt sur le bétail ; impôt sur l'alfa » ; § II, majoration non comptée pour les centimes additionnels. Même page : art. 10 et 11, demi-décime et décime sur l'impôt sur les traitements et salaires et sur la patente. URL pist.tn contrôlée le 13 décembre 2026 (206, application/pdf) (forme d'adresse des autres fascicules)."
+    },
+    {
+      "id": "fornacciari1954-impots-fonciers",
+      "type": "article-journal",
+      "title": "L'assiette des divers impôts fonciers tunisiens",
+      "author": [
+        {
+          "family": "Fornacciari",
+          "given": "Robert"
+        }
+      ],
+      "container-title": "Bulletin économique et social de la Tunisie",
+      "issue": "87",
+      "issued": {
+        "date-parts": [
+          [
+            1954,
+            4
+          ]
+        ]
+      },
+      "page": "39-47",
+      "URL": "https://cinumedpub.mmsh.fr/Best/Pdf/1954-087-1872.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: fornacciari1954-impots-fonciers\nRobert Fornacciari, administrateur du Gouvernement tunisien à la Direction des Finances. 9 pages imprimées 39 à 47 (avril 1954). Canoun : impôt « matriciel » établi au pied d'arbre (oliviers, dattiers, autres arbres fruitiers). Dîme sur les oliviers : subsiste « jusqu'en 1903 » ; décret du 28 octobre 1903 (passage au canoun dans les pays de dîme). Canoun des mradjas : vergers et terrains maraîchers des régions de Sfax et du Cap-Bon, unité imposable la merdja (carré de 32 m de côté) ; décret du 28 décembre 1926 (canoun des mradjas et des arbres fruitiers dans toute la Tunisie sauf Djerba) ; décret de décembre 1940 (impôt sur les cultures maraîchères et canoun des arbres fruitiers ; daté du 21 décembre p. 40 et du 19 décembre p. 42, le 19 étant corroboré par l’art. 14 de la loi n° 62-71). Khodor de Djerba : en 1900, la dîme des huiles, le canoun des dattiers et l'achour des céréales perçus dans l'île sont fusionnés avec le khodor ; décret du 30 décembre 1927, tarif de 8,30 % du revenu des propriétés. Achour des céréales : décret de décembre 1910 portant réforme ; supprimé « à compter de l'année 1936 par le décret du 26 décembre 1935 », qui institue une taxe de contrôle sur les céréales et légumineuses ; projet de canoun sur les terres ensemencées rejeté par le Grand Conseil en 1947 ; impôt sur les céréales et légumineuses institué par les art. 21 à 25 du décret de finances du 23 mai 1949, perçu à la commercialisation. Lu dans le PDF Cinumed (OCR)."
+    },
+    {
+      "id": "loi-1958-11-impot-cereales",
+      "type": "legislation",
+      "title": "Loi n° 58-11 du 10 mars 1958 (18 chaabane 1377), modifiant les articles 21, 22, 23 et 24 du décret du 23 mai 1949 (25 redjeb 1368), portant fixation du budget de l'exercice 1949-1950",
+      "title-short": "Loi n° 58-11 du 10 mars 1958",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "20",
+      "issued": {
+        "date-parts": [
+          [
+            1958,
+            3,
+            10
+          ]
+        ]
+      },
+      "page": "246",
+      "note": "citation-key: loi-1958-11-impot-cereales\nJORT n° 20 des 11-14 mars 1958, p. 246 (corpus local 1958/fr/Jo02058.pdf, page 2 du PDF). Lu à l'image le 13 décembre 2026 : nouvel art. 21, impôt sur les céréales et les graines de lin, hors décime de l'art. 13 du décret du 30 juin 1956 : 5 % du prix de base pour le blé, l'orge et l'avoine ; 5 % pour le riz et 3 % pour les graines de lin, « le m… » (marge rognée, vraisemblablement le maïs) et le sorgho ; art. 2 : « légumineuses » remplacé par « graines de lin » à l'art. 24 du décret de 1949."
+    },
+    {
+      "id": "loi-1958-114-impot-olives",
+      "type": "legislation",
+      "title": "Loi n° 58-114 du 27 octobre 1958 (13 rabia II 1378), instituant un impôt sur les olives",
+      "title-short": "Loi n° 58-114 du 27 octobre 1958",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "86",
+      "issued": {
+        "date-parts": [
+          [
+            1958,
+            10,
+            27
+          ]
+        ]
+      },
+      "page": "1021-1023",
+      "URL": "https://www.pist.tn/jort/1958/1958F/Jo08658.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: loi-1958-114-impot-olives\nJORT n° 86 du 28 octobre 1958, p. 1021-1023 (rectificatif p. 1236). Article premier : « Il est institué, en remplacement du canoun des oliviers, un « impôt sur les olives récoltées en Tunisie » ». Section V, dispositions diverses : le canoun des oliviers, institué par le décret du 8 décembre 1901 (27 chaabane 1319), est supprimé « à compter de l'année 1958 » ; la ligne « Canoun des oliviers » est retirée de l'état des recettes. Fascicule en image seule, lu par OCR (numéro de l'article de suppression mal lu)."
+    },
+    {
+      "id": "loi-1962-71-impot-agricole",
+      "type": "legislation",
+      "title": "Loi n° 62-71 du 31 décembre 1962 (5 chaabane 1382), portant institution d'un impôt agricole",
+      "title-short": "Loi n° 62-71 du 31 décembre 1962",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "64",
+      "issued": {
+        "date-parts": [
+          [
+            1962,
+            12,
+            31
+          ]
+        ]
+      },
+      "page": "1643-1645",
+      "URL": "https://www.pist.tn/jort/1962/1962F/Jo06462.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "note": "citation-key: loi-1962-71-impot-agricole\nJORT n° 64 des 28-31 décembre 1962, p. 1643-1645. Art. 1er : « Il est institué à compter du 1er janvier 1963 un impôt annuel dit « impôt agricole » ». Art. 2 : assujettis les produits des cultures maraîchères, des arbres fruitiers, des dattiers, des forêts, du bétail, de l'aviculture et de l'apiculture ; taux (art. 6) de 3 % pour les cultures maraîchères et de 4 % pour les autres cultures, avec un minimum par tête pour certaines races de bétail. Art. 14 : abroge notamment le décret du 22 décembre 1845 (khodor de Djerba), le décret du 22 décembre 1894 (15 rejeb 1311 ; canoun des dattiers), le décret du 21 décembre 1918 (taxe sur le bétail) et les art. 13 et 31 du décret du 19 décembre 1940 portant création de nouvelles ressources fiscales. Fascicule en image seule, lu par OCR."
+    },
+    {
+      "id": "rapport-situation-tunisie",
+      "type": "report",
+      "title": "Rapport au Président de la République sur la situation de la Tunisie",
+      "author": [
+        {
+          "literal": "Ministère des Affaires étrangères"
+        }
+      ],
+      "publisher": "Imprimerie nationale",
+      "publisher-place": "Paris",
+      "URL": "https://archive.org/details/rapportauprside00unkngoog",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "Rapport sur la situation de la Tunisie",
+      "note": "citation-key: rapport-situation-tunisie\nSérie annuelle ; volumes utilisés : 1892 à 1925 (entrée générique, sans date ; citer l'année du volume et la page imprimée). Titre, auteur (« Ministère des Affaires étrangères », en tête de page de titre) et adresse (« Paris, Imprimerie nationale ») lus le 11 décembre 2026 dans l'OCR archive.org des volumes 1892 (« en 1892 », M DCCC XCIII) et 1901 (« en 1901 », MDCCCCII) ; titre et auteur aussi sur le volume 1894 ; éditeur non vérifié pour les autres années. Pages imprimées utilisées : 1892, annexe K p. 100-101 et annexe N p. 125-126 ; 1893, annexe P p. 116-118 ; 1895, p. 136-137 ; 1896, annexe P p. 164-165 ; 1897, annexe P p. 156-157 ; 1899, annexe P p. 294-295 ; 1902, annexe P p. 354-365 ; 1907, p. 210-227 ; 1910, p. 268-287 ; 1911, p. 227-247 ; règlement de 1913, p. 292-313 ; règlements 1900-1909 et 1914-1918 dans les volumes correspondants ; 1920 (édition de 1921), annexe I p. 270-301 ; 1923, annexe I p. 206-215 ; 1924, annexe I p. 210-227 (p. 228-229 absentes de l'exemplaire) ; 1925, tableau par chapitre. Exemplaires archive.org (scans Google et University of Toronto) : rapportauprside00unkngoog (1892), rapportaupreside00fran (1894), rapportauprside01trgoog (1896), rapportauprside00trgoog (1901-1902), rapportauprside02trgoog (1881-1890) ; pages de notice contrôlées le 11 décembre 2026 (HTTP 200). Copie locale : ~/projets/tunisia-data/data/raw/protectorat/rapports/ (PDF et OCR, capture.txt et SHA256SUMS : URL, date et empreintes ; ignorée par git). Remplacé en 1927 par le « Rapport sur l'activité des services du Protectorat » (voir rapports-activite-protectorat). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "rapports-activite-protectorat",
+      "type": "report",
+      "title": "Rapport sur l'activité des services du Protectorat et prévisions budgétaires",
+      "author": [
+        {
+          "literal": "Résidence générale de la République française à Tunis"
+        }
+      ],
+      "publisher-place": "Tunis",
+      "URL": "https://odyssee.univ-amu.fr/s/odyssee/item/27778",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "Rapport d'activité des services du Protectorat",
+      "note": "citation-key: rapports-activite-protectorat\nSérie annuelle présentée au Grand Conseil de la Tunisie ; volumes 1927 à 1935 (entrée générique, sans date ; citer l'année du volume et la page imprimée). Titre lu le 11 décembre 2026 en page de titre du volume 1927 : « Rapport sur l'activité des services du Protectorat et prévisions budgétaires pour 1928 » (Grand Conseil de la Tunisie, VIe session, novembre-décembre 1927), avec la mention « Le présent volume remplace le Rapport au Président de la République sur la situation de la Tunisie » ; en tête « Résidence générale de la République française à Tunis » (même libellé d'éditeur dans la notice Odyssée, qui renvoie à Sudoc 037941615). Imprimeur variable, d'où l'absence d'éditeur : J. Barlier & Cie (1927), Société anonyme de l'imprimerie SAPI (1935). Utilisé : règlement du budget des recettes de l'exercice précédent, volumes 1927 (exercice 1926), 1928 (1927), 1929 (1928, titre I p. 668-681), 1930 (1929), 1931 (1930, p. 737-765), 1932 (1931-1932, titre I p. 724-739), 1933 (1932, titre I p. 670-685), 1934 (1933, titre I p. 702-717) et 1935 (1934). Copies numérisées d'Aix-Marseille Université (Odyssée, domaine public) : les anciennes adresses https://odyssee.univ-amu.fr/files/original/2/985/RES-50034_Rapport-Activite-Tunisie_<année>.pdf répondent HTTP 404 le 11 décembre 2026 ; la notice (URL ci-dessus, HTTP 200) donne les fichiers sous de nouvelles adresses (volume 1927 : https://odyssee.univ-amu.fr/files/original/80aa0c0b129bb9e7caa35dfe2603705c4306fef6.pdf, HTTP 200, application/pdf, SHA-256 identique à la copie locale). Copie locale : ~/projets/tunisia-data/data/raw/protectorat/odyssee/ (SHA256SUMS ; capture.txt dans le dossier parent ; ignorée par git). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "statistique-generale-tunisie",
+      "type": "report",
+      "title": "Statistique générale de la Tunisie",
+      "author": [
+        {
+          "literal": "Régence de Tunis"
+        }
+      ],
+      "publisher-place": "Tunis",
+      "URL": "https://www.bnsp.insee.fr/ark:/12148/bpt6k9105650k",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "Statistique générale de la Tunisie",
+      "note": "citation-key: statistique-generale-tunisie\nSérie annuelle ; volumes utilisés : 1925 (p. 204-205 et 332-335), 1927 (p. 202-203), 1929, 1936 (p. 84) et 1939 (p. 88), pages imprimées (entrée générique, sans date). Service auteur variable selon les volumes (notices bnsp.insee.fr lues le 11 décembre 2026) : « Régence de Tunis, direction générale de l'agriculture, du commerce et de la colonisation » (1925, paru en 1926 ; 1929, paru en 1931), « Régence de Tunis, direction des renseignements et des contrôles civils » (1927, paru en 1928 ; 1936 ; 1939). Arks bnsp : 1925 bpt6k9105650k (URL ci-dessus), 1927 bpt6k91056510, 1929 bpt6k9105652d, 1936 bpt6k91056547, 1939 bpt6k9105739w (HTTP 200 le 11 décembre 2026 pour 1925 et 1939, les autres non contrôlés). Lieu « Tunis » déduit de « Régence de Tunis » ; éditeur et imprimeur non lus, d'où leur absence. Copie locale d'extraits de vues : ~/projets/tunisia-data/data/raw/protectorat/f228n1.pdf et f228n2.pdf (1925), f230n1.pdf et f231n1.pdf (1927), f233n1.pdf (1929), f95n1.pdf (1936), avec SHA256SUMS ; ignorée par git ; pas d'extrait local pour 1939. Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "jort-ar-budgets-1924-1927",
+      "type": "legislation",
+      "title": "Budgets des recettes pour 1924 et 1925, règlement des recettes de l'exercice 1925 (édition arabe)",
+      "container-title": "Journal officiel tunisien (الرائد التونسي), édition arabe",
+      "title-short": "JOT arabe, budgets 1924-1925 et règlement 1925",
+      "note": "citation-key: jort-ar-budgets-1924-1927\nTrois fascicules de l'édition arabe du Journal officiel tunisien (titre « الرائد التونسي » lu sur la manchette du n° 28 bis de 1927), lus à l'image : (1) budget de 1924, supplément du 31 décembre 1923 (Ja30523, 15 p.), « ميزان الدخل لعام 1924 », p. 3 du PDF ; (2) budget des recettes pour 1925, supplément du 21 décembre 1924 (Ja30524, 25 p.), « ميزان الدخل لعام 1925 », p. 3-7 du PDF ; (3) règlement de l'exercice 1925, n° 28 bis du 6 avril 1927 (Ja22827, 26 p.), « غلق ميزان الدخل لعام 1925 », p. 3-11 du PDF. Corpus local en lecture seule : ~/projets/PDFs-legislation-tunisie/PDFs/JORT/1923/ar/Ja30523.pdf (SHA-256 a998a43bcd1c9945d0cd9bf89d623e4ed06f9e806aa28fd1844837edcf70c629), 1924/ar/Ja30524.pdf (5ada7d15e4244909d09914910ac82a7780b90c42481d254a0a2b69ade4da7874), 1927/ar/Ja22827.pdf (6b60007422f9ed9dfe182a1cbae5d750174cb19b1c44a38d9e33844743c00c7b) ; transcriptions dans tunisia-data, sources/transcriptions/protectorat/ (lectures 1924 et 1925 provisoires, non retenues dans la série). Aucune URL publique contrôlée ni numéro de décret lu, d'où leur absence. Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md)."
+    },
+    {
+      "id": "douanes-tunisie-documents-statistiques",
+      "type": "report",
+      "title": "Documents statistiques sur le commerce de la Tunisie",
+      "author": [
+        {
+          "literal": "Direction générale des Finances, Direction des Douanes"
+        }
+      ],
+      "publisher": "Imprimerie typo-lithographique Frédéric Weber",
+      "publisher-place": "Tunis",
+      "URL": "https://www.bnsp.insee.fr/ark:/12148/bc6p06z851k",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "Douanes, Documents statistiques sur le commerce de la Tunisie",
+      "note": "citation-key: douanes-tunisie-documents-statistiques\nSérie annuelle ; volumes utilisés : année 1913 (paru en 1914) et année 1917 (paru en 1918), tableau 1, p. XXIX (page imprimée). Page de titre lue le 11 décembre 2026 sur les deux volumes : « Régence de Tunis, Protectorat français, Direction générale des Finances, Direction des Douanes », « Documents statistiques sur le commerce de la Tunisie, année 1913 » (resp. 1917), « Tunis, Imprimerie typo-lithographique Frédéric Weber, 1914 » (resp. 1918). Notices de la Bibliothèque numérique de la statistique publique (bnsp.insee.fr, set OAI BnSP000) : année 1913 = ark bc6p06z851k (URL ci-dessus), année 1917 = ark bc6p06z7906 (https://www.bnsp.insee.fr/ark:/12148/bc6p06z7906) ; les deux répondent HTTP 200 le 11 décembre 2026. Copie locale : ~/projets/tunisia-data/data/raw/protectorat/tunisie-commerce-1913.pdf (332 833 696 octets, SHA-256 a47f40e8e644b24431da763ddcf0bf43dce29fb8bf3f338215a671407f6e8b59) et tunisie-commerce-1917.pdf (310 400 664 octets, SHA-256 b934b2fcd464dbddbf5f13a79e8ddb1fafc3ad3508929480f3d32847327f621c), ignorées par git ; ces deux fichiers n'ont pas de ligne dans capture.txt (provenance bnsp déduite du titre interne S_TUN_4_<année>, non tracée). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "cogneau-dupraz-mesple-somps-2021",
+      "type": "article-journal",
+      "title": "Fiscal Capacity and Dualism in Colonial States: The French Empire 1830–1962",
+      "author": [
+        {
+          "family": "Cogneau",
+          "given": "Denis"
+        },
+        {
+          "family": "Dupraz",
+          "given": "Yannick"
+        },
+        {
+          "family": "Mesplé-Somps",
+          "given": "Sandrine"
+        }
+      ],
+      "container-title": "The Journal of Economic History",
+      "volume": "81",
+      "issue": "2",
+      "page": "441-480",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            6
+          ]
+        ]
+      },
+      "publisher": "Cambridge University Press",
+      "DOI": "10.1017/S0022050721000140",
+      "URL": "https://doi.org/10.1017/S0022050721000140",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "language": "en",
+      "title-short": "Cogneau, Dupraz et Mesplé-Somps (2021)",
+      "note": "citation-key: cogneau-dupraz-mesple-somps-2021\nMétadonnées (titre, auteurs, volume, numéro, pages, parution imprimée juin 2021, en ligne le 6 avril 2021, éditeur) lues le 11 décembre 2026 dans la notice Crossref du DOI ; le DOI se résout (HTTP 200). Supplément en ligne « Appendix 1 Data » (65 p. ; sources tunisiennes p. 48-49 ; timbre et enregistrement p. 41 et 48-49), copie locale ~/projets/tunisia-data/data/raw/protectorat/gallica/jeh-2021-appendix1-data-S0022050721000140supp001.pdf (SHA-256 c94f559dccad9d3fb53cadc21bb07c123c8e3f0dff1da4653c32d3b54c3aa670, ignorée par git). Données : voir cogneau-dupraz-mesple-somps-2021-donnees. Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "cogneau-dupraz-mesple-somps-2021-donnees",
+      "type": "dataset",
+      "title": "Fiscal Capacity and Dualism in Colonial States: The French Empire 1830-1962",
+      "version": "V1",
+      "author": [
+        {
+          "family": "Cogneau",
+          "given": "Denis"
+        },
+        {
+          "family": "Dupraz",
+          "given": "Yannick"
+        },
+        {
+          "family": "Mesplé-Somps",
+          "given": "Sandrine"
+        }
+      ],
+      "publisher": "Inter-university Consortium for Political and Social Research (ICPSR)",
+      "issued": {
+        "date-parts": [
+          [
+            2021
+          ]
+        ]
+      },
+      "DOI": "10.3886/E133361V1",
+      "URL": "https://www.openicpsr.org/openicpsr/project/133361",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "language": "en",
+      "title-short": "Cogneau et al., données openICPSR 133361",
+      "note": "citation-key: cogneau-dupraz-mesple-somps-2021-donnees\nDépôt openICPSR 133361, version 1 : titre, sous-titre « Version 1 », auteurs, éditeur (« ICPSR - Interuniversity Consortium for Political and Social Research ») et date d'émission 2021 lus le 11 décembre 2026 dans la notice DataCite du DOI 10.3886/E133361V1 (aucune version V2 ou V3 enregistrée). La page openICPSR (URL ci-dessus) et la cible du DOI (icpsr.umich.edu/sites/jeh/…) répondent HTTP 403 (contrôle anti-robot) le 11 décembre 2026 : ni la licence ni le détail des fichiers n'ont pu y être relus. Licence CC BY-SA 4.0 selon le catalogue tunisia-data ; accord de D. Cogneau pour la redistribution de la tranche Tunisie, par courriel du 2026-12-08. Classeur utilisé : FrEmpirePubFin.xlsx (231 794 octets, SHA-256 63d5b1f7585f7a0ab027735adbb879ff3eee3850c907aaecf1cd8a6f43448642), copie locale ~/projets/tunisia-data/data/raw/cogneau/ (ignorée par git) ; tranche Tunisie versionnée dans tunisia-data, data/processed/protectorat/cogneau-series-tunisie.csv (CC BY-SA 4.0). Article : cogneau-dupraz-mesple-somps-2021. Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "bct-ra-1959",
+      "type": "report",
+      "title": "Rapport annuel. Année 1959",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/RA_fr_1959.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "BCT, Rapport annuel 1959",
+      "note": "citation-key: bct-ra-1959\nLettre introductive lue en couche texte le 11 décembre 2026 : « le premier rapport d'exercice ». Rapport n° 1 de la BCT (catalogue « Rapport Annuel, n° 1 », tunisia-data, sources/bct-archives-urls.csv). Aucune date de parution lue, d'où l'absence de date. PDF de bct.gov.tn (HTTP 200, application/pdf, le 11 décembre 2026) ; copie locale de tunisia-data (data/raw/bct-archives/109/RA_fr_1959.pdf, 5 048 678 octets, 100 pages, SHA-256 918858d35837969a11fb9255d24fd3c657ccb0b162a34994e35f17c70ab6fd0f, ignorée par git). Utilisé pour les recettes de l'exercice 1958/59 (tableau « Recettes affectées à la couverture des dépenses ordinaires », p. 39 du PDF, « Source : Secrétariat d'Etat aux Finances et au Commerce » ; tunisia-data, sources/bct-rapports-annuels-tableaux.md). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Distincte de bct-ra (jeu de données générique « Rapport Annuel 2024 »). Consulté le 11 décembre 2026."
+    },
+    {
+      "id": "bct-ra-1960",
+      "type": "report",
+      "title": "Rapport annuel. Année 1960",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/RA_fr_1960.pdf",
+      "accessed": {
+        "date-parts": [
+          [
+            2026,
+            12,
+            11
+          ]
+        ]
+      },
+      "title-short": "BCT, Rapport annuel 1960",
+      "note": "citation-key: bct-ra-1960\nLettre introductive lue en couche texte le 11 décembre 2026 : « le deuxième rapport d'exercice ». Rapport n° 2 de la BCT (catalogue « Rapport Annuel, n° 2 », tunisia-data, sources/bct-archives-urls.csv). Aucune date de parution lue, d'où l'absence de date. PDF de bct.gov.tn (HTTP 200, application/pdf, le 11 décembre 2026) ; copie locale de tunisia-data (data/raw/bct-archives/109/RA_fr_1960.pdf, 5 147 496 octets, 95 pages, SHA-256 f67d9c3d03a8978b3ee3454c200c41d1054d03f738ab9dae3d4d8cbb8ddff22b, ignorée par git). Utilisé pour les recettes de l'exercice 1959/60 (tableau « Recettes affectées à la couverture des dépenses ordinaires », p. 28 du PDF, « Source : Secrétariat d'Etat au Plan et aux Finances » ; tunisia-data, sources/bct-rapports-annuels-tableaux.md). Utilisé pour la section du Protectorat de la page « Séries longues… » (tunisia-data, sources/protectorat-finances-publiques.md). Distincte de bct-ra (jeu de données générique « Rapport Annuel 2024 »). Consulté le 11 décembre 2026."
     }
   ]
 }

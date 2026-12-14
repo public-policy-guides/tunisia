@@ -13,7 +13,7 @@ TABLES = Path.cwd() / "tables"
 
 
 def table(nom, legende, label, **options):
-    """Tableau de paramètres : snapshot versionné, régénéré depuis paramétrage interne.
+    """Tableau de paramètres : snapshot versionné, régénéré depuis le paramétrage interne.
 
     Les valeurs viennent des paramètres du modèle, la colonne « Texte » de leurs
     références. Régénération : `scripts/generate_cotisations_tables.py`.
@@ -55,7 +55,7 @@ def onglets(panneaux, **options):
 
 لم يتم بلوغ هذه المرحلة الأخيرة قط. فقد ألغى الأمر عدد 97-555 المؤرخ في 31 مارس 1997 الفصل 9 وعوضه، وحدد الاشتراك بـ **5,25 %**، منها 2,50 % على عاتق المؤجرين و 2,75 % على عاتق العمال [@decret97-555, art. 1]، أي المستوى المستوجب منذ جويلية 1996. لم ينص على تاريخ سريان: نُشر في *الرائد الرسمي* بتاريخ 4 أفريل 1997، ويصبح نافذا بعد خمسة أيام من إيداع الرائد بمقر ولاية تونس [@loi93-64, art. 2]، أي في أقرب وقت ممكن في 9 أفريل 1997 — على أي حال قبل 1 جويلية 1997. وبالتالي، لم يتجاوز نصيب العمال 2,75 % قط، والمجموع 5,25 % هو الذي لا يزال ساريا.
 
-تضاف إلى هذا الاشتراك الخاص **حصة مقتطعة من النسبة الجملية** لأنظمة القانون عدد 60-30، والتي يحدد الأمر عدد 74-499 مبدأها في الفصل 5 ب): جزء، معبر عنه بالعشرين، من «جملة مساهمات الأعراف والعملة» لهذه الأنظمة. وقد رفعت ثلاثة أوامر هذه الحصة، كل منها بتاريخ سريان محدد صراحة.
+تضاف إلى هذا الاشتراك الخاص **حصة مقتطعة من النسبة الجملية** لأنظمة القانون عدد 60-30، والتي يحدد الأمر عدد 74-499 مبدأها في الفصل 5 ب): جزء، معبر عنه بالعشرين، من «جملة اشتراكات الأعراف والعملة» لهذه الأنظمة. وقد رفعت ثلاثة أوامر هذه الحصة، كل منها بتاريخ سريان محدد صراحة.
 
 | السريان | النص | الحصة | النسبة الجملية للفصل 41 من القانون عدد 60-30 | قراءة «بالنقاط» | قراءة حرفية |
 |---|---|---:|---:|---:|---:|
@@ -147,3 +147,83 @@ table("cnrps_employeur",
 : النسبة القانونية $\kappa$ لفرع الجرايات، حسب النظام: في الأصل وفي آخر نص محدد {#tbl-kappa}
 
 في القطاع الخاص، تقع الزيادات المحددة بين عامي 1988 و 2003 — في النظام العام في عام 1988، ومن 1994 إلى 1996 وفي عام 2003، وبالنسبة للعملة غير الأجراء في عام 1995؛ وفي القطاع العمومي، تبدأ في عام 1994 وتستمر حتى عام 2019. يربط كتاب «التقاعد» هذه النسب بالجرايات المدفوعة، نظامًا بنظام، لاستخلاص نسبة التوازن.
+
+### في الحسابات {#sec-cot-pensions-comptes}
+
+{{< include ../encadres-comptes/cotisations-cnrps.md >}}
+
+{{< include ../encadres-comptes/cotisations-cnrps-2014-2018.md >}}
+
+### من مداخيل الصندوق إلى أرقام الحسابات {#sec-cot-pensions-passage}
+
+بلغت مداخيل النظام العام للصندوق الوطني للتقاعد والحيطة الاجتماعية 5 245,5 مليون دينار في سنة 2020، حسب تقرير نشاطه [@cnrps-etats-financiers]. ويشمل هذا المجموع، علاوة على الاشتراكات المحمولة على الأجراء وعلى المؤجرين، مساهمات تنظير الجرايات وعمليات الشراء والترفيع في مدّة الخدمات: إذ تبلغ الاشتراكات وحدها 4 333,0 مليون دينار والتنظير 845,6 مليون دينار، وهي مبالغ أُعيد تكوينها انطلاقًا من مستوى سنة 2018 ومن نسب الارتفاع المنشورة في تقارير النشاط (كتاب التقاعد، [توازن النظام](../retraites/_secteur_public.html#sec-cnrps-equilibre)). ولا تنشر الحسابات الوطنية الاشتراكات صندوقًا بصندوق: إذ تتم المقارنة على مستوى الضمان الاجتماعي بأكمله، أي 11 664,9 مليون دينار في سنة 2020 [@ins-cnat-2015]، في القسم [من الاشتراكات المقبوضة إلى أرقام الحسابات](_bilan.html#sec-cot-rendement-passage).
+
+القوائم المالية للصندوق الوطني للتقاعد والحيطة الاجتماعية لسنتي 2017 و 2019 منقوصة في الملفات المنشورة، ولا تُعرف قوائم سنة 2020 إلا من خلال تقرير النشاط.
+
+{{< include ../encadres-comptes/cotisations-cnrps-2021-2023.md >}}
+
+بالنسبة إلى الفترة من 2021 إلى 2023، يعتمد هذا البند المداخيل الفنية للصندوق بأكمله، التقاعد والحيطة الاجتماعية مجتمعين، كما وردت في تقرير وزارة المالية حول المنشآت العمومية: 5 807,8 مليون دينار في 2021 و 6 197,6 في 2022، محققة، و 6 666,4 في 2023، وقتية [@minfin-ep-2025, p. 44]. وليس هذا المجال مجال النظام العام: ففي سنة 2020، بلغت المداخيل الفنية للصندوق 5 518,8 مليون دينار [@minfin-ep-2024, tableau 28, p. 67]، أي بزيادة 273,3 مليون دينار (5,2 %) على مداخيل النظام العام، ولا يفصّل التقرير هذا الفارق. وعليه، يجمع الارتفاع بين 2020 و 2021 بين نمو المداخيل وتوسيع المجال. ولا تدخل في ذلك منح الاستغلال التي يدرجها التقرير على حدة. وتظل سنة 2020 مقدّرة بأرقام تقرير النشاط.
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "../../../scripts")
+import passage_comptes as pc
+_C = [("CNSS", ("cotisations-sociales", "cotisations-cnss-2021-2023")),
+      ("CNRPS", ("cotisations-cnrps-2014-2018", "cotisations-cnrps", "cotisations-cnrps-2021-2023")),
+      ("CNAM", ("cotisations-cnam",))]
+def _ligne(an, cnrps=None):
+    vals = [next((m for p in ps if (m := pc.montant(p, an)) is not None), None) for _, ps in _C]
+    if cnrps is not None:
+        vals[1] = cnrps
+    ins = pc.cible("apu_secu", "ressources", "D.61", "cotisations_sociales", an)[0]
+    if None in vals or not ins:
+        return None
+    return {"vals": vals, "somme": sum(vals), "ins": ins, "part": 100 * sum(vals) / ins,
+            "ecart": 100 * sum(vals) / ins - 100}
+_L = {a: l for a in pc.annees() if (l := _ligne(a))}
+_AN = pc.annee_reference()
+_ref = _L.get(_AN)
+_tout = pc.rc.montant("minfin-ep-caisses", "CNRPS|recettes techniques", _AN)[0]
+_ent = _ligne(_AN, _tout) if _tout is not None else None
+_apres = pc.extremes({a: l for a, l in _L.items() if a > _AN}, "ecart")
+an_ref = str(_AN)
+ecart_ref = pc.pct(_ref["ecart"]) if _ref else "—"
+ecart_ref_entiere = pc.pct(_ent["ecart"]) if _ent else "—"
+ecart_min, ecart_max, an_1, an_2 = _apres["min"], _apres["max"], _apres["premier"], _apres["dernier"]
+# rupture de grandeur du poste CNRPS : cotisations seules (états financiers) puis recettes totales du régime général
+_seules = pc.rc.annees_chiffrees(pc.registre()["cotisations-cnrps-2014-2018"])
+_totales = pc.rc.annees_chiffrees(pc.registre()["cotisations-cnrps"])
+_an_r = _seules[-1]
+_cot_r = pc.montant("cotisations-cnrps-2014-2018", _an_r)
+_tot_r = pc.rc.montant("cnrps-regime-general-finances", "|recettes : total du régime général|2014-2018", _an_r)[0] * 1e-6
+seules_ans, totales_ans, an_rupture = pc.rc.liste_annees(_seules), pc.rc.liste_annees(_totales), str(_an_r)
+cot_rupture, tot_rupture, ecart_rupture = pc.fr(_cot_r), pc.fr(_tot_r), pc.fr(_tot_r - _cot_r)
+```
+
+تعطي الحسابات الوطنية اشتراكات الضمان الاجتماعي في مجمله: إذ يتم الانتقال على مستوى مجموع الصناديق الثلاثة، مقارنةً بالاشتراكات الاجتماعية (D.61) التي تقبضها الصناديق الاجتماعية (S1314) (@tbl-cot-pensions-passage-s1314). ويتجاوز المجموع مبلغ الحسابات بنسبة `{python} ecart_ref` في سنة `{python} an_ref`، وبنسبة تتراوح بين `{python} ecart_min` و `{python} ecart_max` من `{python} an_1` إلى `{python} an_2`. ولو اعتُمدت، بالنسبة إلى الصندوق الوطني للتقاعد والحيطة الاجتماعية، المداخيل الفنية للصندوق بأكمله عوضًا عن مداخيل النظام العام، لبلغ فارق سنة `{python} an_ref` نسبة `{python} ecart_ref_entiere`.
+
+بالنسبة إلى الصندوق الوطني للتقاعد والحيطة الاجتماعية، يتغير المقدار المقيس أثناء السلسلة. ففي الفترة `{python} seules_ans`، يعتمد البند الاشتراكات المحمولة على الأجراء وعلى المؤجرين وحدها في النظام العام، كما وردت في القوائم المالية [@cnrps-etats-financiers]. وفي `{python} totales_ans`، يعتمد المداخيل الجملية للنظام العام، بما فيها التنظير وعمليات الشراء والترفيع في مدّة الخدمات، كما وردت في تقرير النشاط، لعدم نشر الاشتراكات وحدها بالنسبة إلى هذه السنوات. وفي سنة `{python} an_rupture`، بلغت المداخيل الجملية `{python} tot_rupture` مليون دينار والاشتراكات وحدها `{python} cot_rupture`، أي بفارق `{python} ecart_rupture` مليون دينار: ويُعزى ارتفاع البند بين سنة `{python} an_rupture` والسنة الموالية جزئيًا إلى هذا التغيير في المجال.
+
+```{python}
+#| echo: false
+#| output: asis
+def _cells(nom, l):
+    return [nom] + [pc.fr(x) for x in l["vals"]] + [pc.fr(l["somme"]), pc.fr(l["ins"]), pc.pct(l["part"])]
+_lignes = []
+for a in sorted(_L):
+    _lignes.append(_cells(str(a), _L[a]))
+    if a == _AN and _ent:
+        _lignes.append(_cells(f"{a}، الصندوق الوطني للتقاعد والحيطة الاجتماعية بأكمله", _ent))
+print(pc.table(["السنة", "الصندوق الوطني للضمان الاجتماعي", "الصندوق الوطني للتقاعد والحيطة الاجتماعية", "الصندوق الوطني للتأمين على المرض", "المجموع", "الحسابات (D.61، S1314)", "المجموع / الحسابات"], _lignes))
+print("\n: مداخيل الصناديق الثلاثة والاشتراكات الاجتماعية (D.61) للصناديق الاجتماعية (S1314)، بملايين "
+      "الدنانير الجارية. الصندوق الوطني للضمان الاجتماعي: الاشتراكات المقبوضة إلى غاية سنة الأساس، ثم المداخيل الفنية؛ "
+      "الصندوق الوطني للتقاعد والحيطة الاجتماعية: " + ("الاشتراكات وحدها للنظام العام إلى غاية " + an_rupture + "، "
+                    if min(_L) <= int(an_rupture) else "")
+      + "مداخيل النظام العام إلى غاية سنة الأساس، ثم المداخيل الفنية للصندوق بأكمله "
+      "وفي السطر « الصندوق بأكمله »؛ الصندوق الوطني للتأمين على المرض: المداخيل الفنية؛ الحسابات الوطنية: آخر "
+      "نشرية تكون فيها السنة نهائية {#tbl-cot-pensions-passage-s1314}\n")
+```
+
+المصادر: الصندوق الوطني للضمان الاجتماعي [@cnss-chiffres ; @minfin-ep-2025, p. 43]؛ الصندوق الوطني للتقاعد والحيطة الاجتماعية [@cnrps-etats-financiers ; @minfin-ep-2024, tableau 28, p. 67 ; @minfin-ep-2025, p. 44]؛ الصندوق الوطني للتأمين على المرض [@minfin-ep-2024, tableau 28, p. 67]؛ حسابات الضمان الاجتماعي [@ins-cnat-2015].
+
+إن الفوارق الثلاثة المعروفة بين مداخيل الصناديق واشتراكات الحسابات — التصنيف، وتوقيت التسجيل، ومجال المداخيل الفنية — مبيّنة في القسم [من الاشتراكات المقبوضة إلى أرقام الحسابات](_bilan.html#sec-cot-rendement-passage). وهي غير مقدّرة بالأرقام: إذ يظل الفارق المنشور قائمًا.

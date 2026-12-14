@@ -5,6 +5,45 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **Suite du 14/12** : lot indexé commité `8cc8d32` (poussé) ; socle `bb57ae3` (troncature par blocs,
+  audit). **Stratégie « banc d'essai »** (option A : outiller avant le lot suivant) :
+  `../../socle-socio-fiscal/docs/notes/strategie-traduction-banc-tunisie.md`. Phase 1 (R1, R3, R4, garde
+  « source non traduite », `--parallele`, `controle`) faite au socle (`a06918c`..`6f9160c`) ; `uv.lock` monté
+  sur `6f9160c` et `socle.toml` paramétré (`liens_repli`, `seuil_non_traduit`, `termes_interdits`,
+  `termes_a_surveiller`), non commités. Entrée glossaire `decime` (دسيم, syn. ديسيم) ajoutée.
+  - `recaler` fait sur les 9 traductions manuelles (fiscalite index/_impot_societes, cotisations ×3,
+    caisses ×4) : `etat` ne les reliste plus.
+  - **Lot B** (`docs/notes/traduction-lot-2026-12-14-b.txt`, 48 entrées, `liste --parallele 3`) :
+    44 écrits, 3 refus, 1 limite (plafond mensuel Google à nouveau atteint sur `sante/index`).
+    Refus : `compensation/_carburants` (30 jetons de code altérés) et `_incidence` (15) — relancer
+    (aléatoire) ou traduire à la main les cellules ; `retraites/_secteur_prive` (M, mise à jour partielle,
+    registre non mis à jour). Restent aussi `sante/index` et `_impot_revenu` (exclu du lot : un mode R
+    écraserait la section Protectorat traduite à la main ; à traiter par sections). `etat` : 97 traduits,
+    3 relais.
+  - Terminologue (sur les 53 chapitres déjà traduits) : ≈ 60 corrections خدمة → منفعة (surtout
+    `_non_contributives`, `_prestations_familiales`, `retraites/_secteur_public`, titres « المنافع
+    الاجتماعية »), 2 مساهمة → اشتراك, 9 paragraphes FR traduits dans `_tva`. Faux positifs : « prestations
+    de services » (TVA), service militaire, durée des services, fin de service, service public. À relire :
+    « الصرف » pour « service » (des prestations), « منافع العلاج » ; code Python de `_tva` (titres et notes
+    en français, hors contrôle) ; مساهم restant (≈ 550, majoritairement « contribution » légitime) non
+    épuisé ; contrôle à refaire sur les 44 nouveaux chapitres (`controle` : 37 interdits dans 17 chapitres,
+    dont `_rupture_contrat`, `finances_locales/_notions`, `prestations_sociales/index`,
+    `_fonctions_politiques`).
+  - Rendu AR du lot B : dépendances manquantes corrigées à la main (non commité) : `figures/` copiés
+    (agriculture, finances_locales, sante) et 5 modules AR périmés resynchronisés depuis FR
+    (compensation, timbre_enregistrement, timbre_montants, logement, taux_equilibre) ; `compensation/releves/`
+    copié ; 18 encadrés `encadres-comptes/passage-*.md` et `prestations_sociales/tables/circulaire_42_annexe_2.md`
+    traduits (rédacteur ; figés, à reprendre si la source change → faire engendrer l'arabe par
+    `scripts/expliquer_residus.py` ; le générateur de la circulaire 42 est absent du dépôt). `_impot_societes` AR :
+    TODO remplacé par l'include. Termes douteux : اشتراكات محتسبة (D.122) vs « مساهمات » du gabarit de
+    `compte-apu.qmd` ; tuteur officieux الكافل vs ولي.
+  - Autres correctifs du rendu : expression `{python}` cassée (`_timbre_enregistrement` l. 52), `assert` traduit
+    (`_tva` l. 85), `_nb(...)` ajoutés par le modèle (`_droits_douane` ×4, `_tva` ×1), lien `#g-tup` ajouté par le
+    modèle (`_electricite_gaz`, retiré). Snapshots de tableaux absents en AR (page « Tableau non disponible »,
+    recette « snapshot ») : 9 `.md` + 6 `.liens.yml` traduits (sante ×3, droits_douane ×4 dont annexes 1
+    2013/2014, soins_assures_hopital) ; désignations douanières traduites sans le tarif arabe officiel →
+    relecture arabophone ; les générateurs (`generate_douane_tables.py`, `generate_bareme_tables.py`) ne sont
+    pas dans ce dépôt. Recette : liens morts `../annexe-pib.html` (pages sans édition AR, avertissement).
 - **Session du 14/12 (édition arabe, option A : clore le lot indexé)** — état NON COMMITÉ :
   - Index : `local_site/` (rendu local, 2 130 fichiers, 283 Mo, « non suivi » selon `pivots.lock.yml`)
     retiré de l'index et ajouté à `.gitignore` ; `uv.lock` monté au socle `e44e783` (le mode
@@ -15,7 +54,7 @@ Git laissé prêt, non committé.
     (`/tmp/ci-lot`). Le golden de l'index n'est pas encore recapturé (voir relais de fin de session).
   - L'assemblage purge le gel de 32 pages FR et 15 AR (« donnée lue modifiée ») : la CI les re-rendra.
     Mieux : commiter les `_freeze` rafraîchis par un rendu local.
-  - Traduit à la main (clé GEMINI absente ; travail dans l'arbre, **pas dans l'index**) :
+  - Traduit à la main (clé GEMINI présente dans `.env`, ignoré par git, mais non exportée : `socle-traduire` ne lit que l'environnement → `uv run --env-file .env socle-traduire …` ; travail dans l'arbre, **pas dans l'index**) :
     `ar/fiscalite/_impot_revenu.qmd` (héritage colonial + toute la section `#sec-irpp-foncier-protectorat`,
     vigne, décimes, Fonds viticole ; ancre `{#sec-irpp-agricole}` ajoutée au titre AR de la catégorie III ;
     `figures/protectorat_poids.py` copié de FR ; 23 notices FR copiées dans `site/ar/references.json`) ;
@@ -36,7 +75,7 @@ Git laissé prêt, non committé.
   - Liens AR vers des sections encore absentes : `../series-longues.html#sec-sl-protectorat` (section non
     traduite) ; `#sec-soins-histoire-1951`, `#sec-soins-histoire-1972` (`prestations_sociales/_soins`),
     `#sec-te-2026` (`_timbre_enregistrement`) ; pages sans édition AR : `entreprises_publiques/_transferts`,
-    `_emploi_comptes`, `annexe-budget-etat`, `annexe-pib` ; encadré AR `passage-impots_courants` à engendrer.
+    `_emploi_comptes`, `annexe-budget-etat`, `annexe-pib` ; encadré AR `passage-impots_courants` engendré (2026-12-14).
   - Harmonisations signalées par les rédacteurs : `libelles-comptes.csv` donne المساهمات الاجتماعية pour
     D.61 (contraire aux consignes) ; « السعر الجملي » → « النسبة الجملية للاشتراكات », « القطاع العمومي » →
     « القطاع العام » (volume cotisations) ; IS : « الحد الأدنى للضريبة » vs glossaire « الضريبة الدنيا »,
@@ -56,11 +95,39 @@ Git laissé prêt, non committé.
     (lien retiré du FR, resté dans `ar/fiscalite/_tva.qmd`) ; contourné en retirant le lien AR (aligné sur
     le FR, indexé). Correctif socle : bascule avec lien seulement pour les ids présents dans les ancres
     de l'édition de référence, sinon équivalent sans lien.
+  - **Traduction machine (14/12, options 1 puis 2 choisies par l'humain)** : `socle-traduire` lancé
+    avec `uv run --env-file .env --with google-genai` (l'extra `traduction` manque au `.venv`), 3 en
+    parallèle. Pilote `_matrice` : 19 k car. → 10 k jetons en entrée, 6,6 k en sortie (≈ 0,02 $) ;
+    consigne ajoutée (« prestation » = منفعة, jamais خدمة) dans `docs/traduction-consignes-ar.md`.
+    **26 chapitres écrits** (rémunérations publiques ×5, `_droits_consommation`, `_tva`, prestations
+    sociales ×5, retraites `_secteur_public` (M), agriculture `index`/`_etudes`, marché du travail ×9,
+    compensation `_reformes`) ; registre `traduction-registre.csv` +25 lignes (8 colonnes, intact).
+    **Arrêt : plafond mensuel de dépense du projet Google atteint** (429 « monthly spending cap ») →
+    relever le plafond dans la console Google Cloud, puis relancer la liste
+    `docs/notes/traduction-lot-restant-2026-12-14.txt` (49 entrées : 6 agriculture refusées à tort, voir
+    ci-dessous ; `retraites/_secteur_prive` (M partiel) ; 9 arrêtées par le plafond ; 29 non lancées ;
+    `_impot_revenu`). Script : `xargs -P3 -L1 /tmp/trad1.sh` (mode R/A/M → chapitre / chapitre
+    --depuis-ancienne / difference) ; à recréer dans `scripts/` ou mieux au socle (`--parallele`).
+  - **Défaut socle corrigé (non commité au socle)** : la garde de troncature comptait les lignes ; une
+    source coupée à ~100 colonnes revient en paragraphes d'une ligne → 6 chapitres agriculture refusés à
+    tort (« 104 lignes contre 216 »). `restitution.unites()` compte les blocs ; `chapitre.py`,
+    `difference.py` ; test ajouté ; 154 tests verts. Le `.venv` du dépôt a le socle git `e44e783` :
+    relancer avec `--with-editable ../../socle-socio-fiscal` ou monter le verrou après commit du socle.
+  - **`--depuis-ancienne` dangereux** : sur `_impot_revenu` (1 914 lignes), le modèle a laissé
+    135 lignes en français (morceau 4 : 48 k jetons de sortie) et remis « Fonds viticole » en français.
+    Rétabli la version manuelle (sortie Gemini gardée dans `/tmp/ir-gemini-depuis-ancienne.qmd`),
+    ligne du registre retirée. → socle : garde « texte source non traduit » (lignes sans arabe) à
+    ajouter ; retraduire `_impot_revenu` en mode R par sections plutôt qu'en `--depuis-ancienne`.
+  - Lignes restées en français (à relire, citations peut-être légitimes) : `_non_contributives` 14,
+    `_tva` 8, `_autres_risques` 5, `retraites/_secteur_public` 3, marché du travail 1-2 par chapitre.
+    Comptes « مساهم » élevés (rémunérations, retraites publiques, prestations) : vérifier cotisation
+    vs contribution (loi 85-12) à la relecture. Rien de ceci n'est rendu ni indexé.
+  - **Audit des outils de traduction** (agent opus) : `../../socle-socio-fiscal/docs/notes/audit-outils-traduction-2026-12-14.md`.
   - **Reste à traduire** (`socle-traduire etat`, 14/12) : 59 pages-relais (volumes agriculture,
     marche_travail, compensation, finances_locales, sante sans traduction) ; chapitres R à retraduire :
     remunerations_publiques (5), fiscalite `_droits_consommation`, `_impot_revenu` (reste du chapitre),
     `_tva`, prestations_sociales (5) ; M : retraites `_secteur_prive`, `_secteur_public` ; 13 volumes FR
-    seuls. Volume total ≈ 2 M caractères source : exige la clé GEMINI (budget à décider par l'humain).
+    seuls. Volume total ≈ 2 M caractères source : faisable avec la clé de `.env` (`uv run --env-file .env`), budget à décider par l'humain.
 
 - **Section `#sec-sl-protectorat` de `series-longues` absente de l'édition arabe** (chantier période coloniale,
   2026-12-11) : la section FR est rédigée ; les libellés arabes des fonctions sont prêts dans
@@ -283,8 +350,19 @@ Git laissé prêt, non committé.
     `ar/cotisations_sociales/_bilan`, volume rendu, recette OK, parité 0.
   - [ ] Phrases des encadrés arabes à relire (terminologue) : « تندرج هذه الآلية ضمن العملية »,
     « ويقدّر المؤلَّف هذه الآلية بـ… », « لا قطاع رئيسي », « استعمالات القطاعات ».
-  - [ ] Encadrés `passage-*` (18, `scripts/expliquer_residus.py` → `site/fr/encadres-comptes/`) :
-    pas d'édition arabe ; à engendrer quand un chapitre AR les inclura (sections « passage »).
+  - [x] Encadrés `passage-*` (18, `scripts/expliquer_residus.py` → `site/fr/encadres-comptes/`) :
+    traduits à la main (2026-12-14, non commité) dans `site/ar/encadres-comptes/`, phrases reprises
+    des gabarits `_GAB` de `site/ar/compte-apu.qmd` et libellés de `libelles-comptes.csv` ; include
+    rétabli dans `ar/fiscalite/_impot_societes` (§ sec-is-passage, renvoi vers le FR retiré).
+  - [ ] Engendrer ces 18 fragments AR dans `expliquer_residus.py` (comme `ecrire_encadres_ar`) : la
+    traduction manuelle est à refaire à chaque changement de la source.
+  - [ ] « cotisations imputées (D.122) » : اشتراكات محتسبة dans les fragments `passage-remuneration_salaries*`
+    (consigne اشتراك), mais مساهمات محتسبة dans le gabarit de `compte-apu.qmd` : aligner l'un sur l'autre.
+  - [ ] `prestations_sociales/tables/circulaire_42_annexe_2.md` traduit à la main (2026-12-14) depuis le
+    FR engendré (script absent du dépôt) ; à confronter à l'édition arabe de la circulaire (JORT n° 89 du
+    5 novembre 1996, p. 2540 s.) : tuteur officieux rendu الكافل / عقد الكفالة (le chapitre écrit
+    « ولي أو وليّة ») ; « agent public » = عون عمومي pour les deux parents ; « pension de réversion » =
+    جراية القرين الباقي على قيد الحياة ; les titres renvoient encore à l'édition française (JORT n° 94).
   - [x] `cotisations_sociales/_accidents_travail` (R, 2026-12-08, non commité) : 2 appels (le 1er
     rejeté : jetons de code intervertis, ≈ 32 000 jetons chacun), consignes calibrées du socle ;
     parité 0, 0 lien perdu, 0 ancre FR manquante, code identique au FR hors chaînes ; titre

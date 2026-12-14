@@ -1,0 +1,39 @@
+# Édition arabe : traduction de site/fr/sante/tables/hopital_tarifs_malades_payants.liens.yml, à reprendre si la source change.
+- libelle: استشارة في الطب العام أو في طب الأسنان
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/medecine_generale.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.medecine_generale/table/
+- libelle: استشارة في الطب العام أو في طب الأسنان
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/medecine_dentaire.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.medecine_dentaire/table/
+- libelle: استشارة اختصاص، الأطباء المختصون الآخرون
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/specialite_autres_specialistes.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.specialite_autres_specialistes/table/
+- libelle: استشارة اختصاص، الأساتذة والأساتذة المحاضرون المبرّزون
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/consultation/specialite_professeurs_agreges.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.consultation.specialite_professeurs_agreges/table/
+- libelle: يوم إقامة استشفائية، مستشفى محلي
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_circonscription.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_circonscription/table/
+- libelle: يوم إقامة استشفائية، مستشفى جهوي، الطب
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_regional_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_regional_medecine/table/
+- libelle: يوم إقامة استشفائية، مستشفى جهوي، الجراحة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/hopital_regional_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.hopital_regional_chirurgie/table/
+- libelle: 'يوم إقامة استشفائية، مؤسسة جامعية: الطب العام، طب الأطفال، أمراض الصدر والسل، الأمراض الجلدية
+    والتناسلية، الطب النفسي'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_medecine.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_medecine/table/
+- libelle: 'يوم إقامة استشفائية، مؤسسة جامعية: التغذية، أمراض الغدد الصمّاء، أمراض القلب، أمراض الجهاز
+    الهضمي، أمراض النساء والتوليد، أمراض المفاصل، أمراض الأعصاب'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_specialites_medicales.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_specialites_medicales/table/
+- libelle: 'يوم إقامة استشفائية، مؤسسة جامعية: أمراض الكلى'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_nephrologie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_nephrologie/table/
+- libelle: 'يوم إقامة استشفائية، مؤسسة جامعية: الجراحة والاختصاصات الجراحية، العلاج بالأشعة'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_chirurgie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_chirurgie/table/
+- libelle: 'يوم إقامة استشفائية، مؤسسة جامعية: الإنعاش الطبي والعناية المركّزة'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/hospitalisation/universitaire_reanimation.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.hospitalisation.universitaire_reanimation/table/

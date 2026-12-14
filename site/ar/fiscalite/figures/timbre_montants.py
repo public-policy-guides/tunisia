@@ -157,7 +157,7 @@ FIGURES = {
         caption=("Timbre du passeport et du passeport des étudiants, à chaque date d'effet, "
                  "1969-2026, en dinars courants et en dinars de 2025"),
         note=("Avant le 2 janvier 1983, le passeport coûtait 6,500 D et celui des étudiants "
-              "2 D, à des dates que les textes lus n'établissent pas : la courbe saute de 3,750 "
+              "2 D, à des dates que les textes réunis ici n'établissent pas : la courbe saute de 3,750 "
               "à 10 D en 1983. L'échelle verticale est logarithmique."),
         ylabel="Timbre du passeport, en dinars courants (échelle logarithmique)",
         yc="Timbre du passeport, en dinars de {base} (échelle logarithmique)", dec=2),

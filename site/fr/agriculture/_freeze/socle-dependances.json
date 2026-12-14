@@ -1,12 +1,12 @@
 {
  "#resultats": {
-  "_calamites.qmd": "1c4493fb44f2a43b87e1ed3b2db43498e304d943",
-  "_depense.qmd": "e0a1761496bfab54ca07a4683f0879a01781086e",
-  "_eau.qmd": "67e01519100b5c830a1308ecab76f6c670ae5f32",
-  "_investissement.qmd": "ace7b49124b082731328e46f6e060d54fe9f4dbd"
+  "_calamites.qmd": "3ad66c32d41fb72f5bf1ef50f64f7e44e9e24e0b",
+  "_depense.qmd": "8b53212f7d91622f605b1bbe018487cd07f5c1b1",
+  "_eau.qmd": "a34197f283885d392123e838cc56cb6672be6df7",
+  "_investissement.qmd": "3881716f2192306136668ae68e3acc7bf5ec1db6"
  },
  "_calamites.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
@@ -27,7 +27,7 @@
   "site/fr/agriculture/figures/agriculture.py": "323455396b4fb626019a8516ff2c615075a0fff9"
  },
  "_depense.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
@@ -48,7 +48,7 @@
   "site/fr/agriculture/figures/agriculture.py": "323455396b4fb626019a8516ff2c615075a0fff9"
  },
  "_eau.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
@@ -69,7 +69,7 @@
   "site/fr/agriculture/figures/agriculture.py": "323455396b4fb626019a8516ff2c615075a0fff9"
  },
  "_investissement.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",

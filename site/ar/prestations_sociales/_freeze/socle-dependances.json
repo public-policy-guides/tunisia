@@ -1,44 +1,81 @@
 {
  "#resultats": {
   "_autres_risques.qmd": "eb52641e4990778ec6d96681f791ca04c5a8db6d",
-  "_non_contributives.qmd": "025099e6daf57beae28a19387dabfa55f3f1862c",
-  "_prestations_familiales.qmd": "4cf6fcdfb9f267cdd23a8e375b5dd2f658c0303a",
+  "_logement_social.qmd": "e46dbe18684d3ec6b269ff59417a343050d4c266",
+  "_non_contributives.qmd": "55962506d645ae656cd12afa67452b340e9cff92",
+  "_prestations_familiales.qmd": "b9d1f82f26121a79c7317b08f54801babead71bd",
+  "_soins.qmd": "e48f6bf90e4ed660f9f67b8d225b1a5e4d5fc97e",
   "index.qmd": "383edb32dbc03f542098d6fb8df809adccbb5438"
  },
- "_autres_risques.qmd": {
-  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
+ "_autres_risques.qmd": {},
+ "_logement_social.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "site/ar/prestations_sociales/figdata/fig_log_prelevements.csv": "88a8683bb2e736de773480979c1b253cab1a5c9d",
+  "site/ar/prestations_sociales/figdata/fig_log_prelevements.csv.yml": "0c5e22da06a9becfb7de243099defcd5533949cc",
+  "site/ar/prestations_sociales/figures/logement.py": "2b6982ca665788d399b4bee08f51deb20b239324"
  },
  "_non_contributives.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
-  "data/seriescache/croissances-revenus-prix.csv": "aff46d30ce5c129562e85694848a60a5f7cab370",
+  "data/seriescache/amen-social-allocataires-tableau.csv": "5fbf8555fd317b7d84732b9b0b39a5505f14428a",
+  "data/seriescache/amen-social-effectifs-suivi.csv": "74ea58d15dd92c776760503338647e9141e6c421",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
+  "data/seriescache/mas-amen-social-2023-beneficiaires-bruts.csv": "d80205e6d30762426450ab3652b350c5187c1413",
+  "data/seriescache/mas-amen-social-2023-credits-bruts.csv": "b9e19f4ce1c332b71d0a4520471c98092ce73133",
   "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
+  "data/seriescache/pnafn-montants-etudes.csv": "7375f5ea680cb6b42203189c4045a9ba4cf2eec8",
+  "data/seriescache/pnafn-transfert-smig-banque-mondiale.csv": "300f6e94322db8e2e130ab066d372ca4e7b92eee",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv": "c0a8c3e1da18371f1d7857f7d22126aabeafbfba",
-  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv.yml": "5c01529f6c8d23194e06e93890473f87a1e90910",
-  "site/ar/prestations_sociales/figures/pnafn.py": "206598e8f09c30261d078afdfd2a7c7d66955bbc",
+  "site/ar/encadres-comptes/assistance-sociale.md": "7143a01cd025c081fc9e66bd4bdd64c9a4e686f2",
+  "site/ar/prestations_sociales/figdata/fig_nc_beneficiaires.csv": "5eb7f884ab8fbc09f7fe7d2f1ef9c23b6ae75215",
+  "site/ar/prestations_sociales/figdata/fig_nc_beneficiaires.csv.yml": "bd76086cef35df1b4962e637e7cd606c8ce40e31",
+  "site/ar/prestations_sociales/figdata/fig_nc_credits.csv": "ab3ee89e3ce249ed473bb47a8dcc8bb8230bddad",
+  "site/ar/prestations_sociales/figdata/fig_nc_credits.csv.yml": "77a65c443b02e12029ef9e4bd009b80d6b655060",
+  "site/ar/prestations_sociales/figdata/fig_nc_montee_en_charge.csv": "111fc276d64fd333156a7496ad611fb01b1dc598",
+  "site/ar/prestations_sociales/figdata/fig_nc_montee_en_charge.csv.yml": "08ab6b7da27214d4f97eccc4b31838f441e6d3e3",
+  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv": "a484fe7be86666a39c93789a3fe63a03c7883684",
+  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv.yml": "d03ab1570ec3bfc945d08a33a92ed0772af628b5",
+  "site/ar/prestations_sociales/figures/assistance.py": "84bc7307a4990d8b60062954e088449d783d70a4",
   "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  },
  "_prestations_familiales.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
-  "data/seriescache/ins-annuaire-ipc.csv": "35e149e083739ed4f85fe96d40394df555f76303",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
+  "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
+  "data/seriescache/prestations-familiales-parametres.csv": "9960bd9bcf4b8c50fa571c96a6ad464bd3d4bccc",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "53321275611aeda26120fda2eddadc3fa4db96dc",
-  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "0646c60983bcbc29ef456b56db15545583a3230d",
+  "site/ar/encadres-comptes/prestations-familiales.md": "7143a01cd025c081fc9e66bd4bdd64c9a4e686f2",
+  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "481441eff67ea281bccc6957c62e6f233103b172",
+  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "be4e4de115b1621f022867065aa3cc38d56a45dd",
+  "site/ar/prestations_sociales/figdata/fig_pf_montant_max.csv": "61b136c02881507e0418f4f53944e7a6ea597195",
+  "site/ar/prestations_sociales/figdata/fig_pf_montant_max.csv.yml": "db74c9ec1aa80c6e8db9a32311d6d4ec0dcf9c8b",
+  "site/ar/prestations_sociales/figdata/fig_pf_msu_creche_reel.csv": "2821490845ca354de48cee9658979a40e368d542",
+  "site/ar/prestations_sociales/figdata/fig_pf_msu_creche_reel.csv.yml": "db74c9ec1aa80c6e8db9a32311d6d4ec0dcf9c8b",
+  "site/ar/prestations_sociales/figdata/fig_pf_plafond_smig.csv": "4086073ec7372ad2a3238db6155cf6f07b3fefb1",
+  "site/ar/prestations_sociales/figdata/fig_pf_plafond_smig.csv.yml": "de76417e3d60276789261b19233aa0333d69898e",
   "site/ar/prestations_sociales/figures/cnss_allocations_familiales.py": "540756db1e4a5bcadcc2e054fd7ede4f2b5c02a4",
+  "site/ar/prestations_sociales/figures/prestations_familiales.py": "96e9667588a3f2718d85e3518c747db0e2305cc1",
+  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
+ },
+ "_soins.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/encadres-comptes/soins-assurance-maladie.md": "d6e3ac3ec57430efa0cd1865330077aadc44ac34",
   "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  },
  "index.qmd": {
-  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/_encadre_caisses.qmd": "cdfcb28b6b25d2698f04aa90af8a3d7637d4e09b",
-  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
+  "site/ar/prestations_sociales/_encadre_caisses.qmd": "cdfcb28b6b25d2698f04aa90af8a3d7637d4e09b"
  }
 }

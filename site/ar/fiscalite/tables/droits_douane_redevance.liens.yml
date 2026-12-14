@@ -1,0 +1,16 @@
+# Édition arabe : traduction de site/fr/fiscalite/tables/droits_douane_redevance.liens.yml, à reprendre si la source change.
+- libelle: الأتاوة على الخدمات الديوانية — النسبة عند التوريد
+  parametre: parameters/fiscalite_indirecte/droits_douane/redevance_prestations_douanieres/importation/taux_sur_droits_et_taxes.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.redevance_prestations_douanieres.importation.taux_sur_droits_et_taxes/table/
+- libelle: الأتاوة على الخدمات الديوانية — الحدّ الأدنى عن كل فصل عند التوريد
+  parametre: parameters/fiscalite_indirecte/droits_douane/redevance_prestations_douanieres/importation/minimum_par_article.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.redevance_prestations_douanieres.importation.minimum_par_article/table/
+- libelle: الأتاوة على الخدمات الديوانية — النسبة عند التصدير
+  parametre: parameters/fiscalite_indirecte/droits_douane/redevance_prestations_douanieres/exportation/taux_sur_valeur_en_douane.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.redevance_prestations_douanieres.exportation.taux_sur_valeur_en_douane/table/
+- libelle: الأتاوة على الخدمات الديوانية — الحدّ الأدنى عن كل فصل عند التصدير
+  parametre: parameters/fiscalite_indirecte/droits_douane/redevance_prestations_douanieres/exportation/minimum_par_article.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.redevance_prestations_douanieres.exportation.minimum_par_article/table/
+- libelle: الأتاوة على الخدمات الديوانية — العبور البري
+  parametre: parameters/fiscalite_indirecte/droits_douane/redevance_prestations_douanieres/transit_terrestre/par_declaration.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/fiscalite_indirecte.droits_douane.redevance_prestations_douanieres.transit_terrestre.par_declaration/table/

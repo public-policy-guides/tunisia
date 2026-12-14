@@ -1,5 +1,29 @@
-<!-- Page-relais engendrée par scripts/arabe_cablage.py : sera remplacée par la traduction. -->
+# المنشور عدد 42 المؤرخ في 25 أكتوبر 1996: حالات الإسناد ونسخة من التصريح {#sec-pf-circulaire-42 .domicile-unique}
 
-# La circulaire n° 42 du 25 octobre 1996 : cas d'octroi et modèle de déclaration {#sec-pf-circulaire-42}
+يُعيد هذا الملحق إنتاج الملحقين 2 و3 من [منشور الوزير الأول عدد 42 المؤرخ في 25 أكتوبر 1996](_prestations_familiales.qmd#r-pf-public-circulaire-1996): الحالات إحدى والثمانين لإسناد المنحة العائلية ومنحة الأجر الوحيد لأعوان القطاع العام، ثم نموذج التصريح بالوضع العائلية. يتم عرض المبدأ وقائمة الوضعيات والوثائق المطلوبة في القسم @sec-pf-secteur-public من فصل «المنح العائلية».
 
-هذا الفصل لم يُترجم بعد. [النسخة الفرنسية](../../fr/prestations_sociales/_annexe_circulaire_42.html)
+<!-- PROVENANCE : les sept tableaux de l'annexe 2 sont engendrés (`tables/circulaire_42_annexe_2.md`, par `scripts/generate_circulaire_42_tables.py`) depuis les variables de l'indemnité familiale et de l'indemnité pour salaire unique du secteur public d'base de paramètres interne, version 0.157 au moins (PR réf. interne #518) : codes, positions du père, de la mère et de l'enfant, bénéficiaire et payeur de chaque indemnité. Les pièces à fournir et les pages du JORT viennent de `scripts/circulaire_42_metadonnees.yml`. Source des valeurs : circulaire n° 42 du 25 octobre 1996, annexe 2 (JORT n° 94 du 22 novembre 1996, p. 2353-2362). Ne pas modifier le snapshot à la main : corriger le modèle ou les métadonnées, puis régénérer. -->
+
+يصنف الملحق 2 من المنشور، المعنون «المنح العائلية بعنوان أطفال العون العمومي، أو أطفاله المتبنّين، ومنحة الأجر الوحيد»، الحالات في سبع وضعيات: أب وأم على قيد الحياة وغير مطلقين، أب متوفى، أم متوفاة، طلاق مع إسناد الحضانة للأب، طلاق مع إسناد الحضانة للأم، طلاق مع حضانة مشتركة، ولي أو وليّة. يتقاطع كل حالة مع وضعية الأب ووضعية الأم ووضعية الأطفال (مشتركون، أو من زواج سابق لأحدهما، في كفالته)؛ وهو يحمل رمزا من 1 إلى 81 ويحدد لمن تُصرف كل من المنحتين، مع الوثائق المطلوبة بالإضافة إلى عقد القران ومقاطع ولادة الأطفال وشهادة حضور مدرسية للأطفال البالغين من العمر 16 سنة كاملة. نُشر الملحق بالرائد الرسمي عدد 94 المؤرخ في 22 نوفمبر 1996، ص 2353-2362. تتبع الجداول المنشور حسب ترتيبه وبألفاظه. وحيث يختلف الترجَمة الفرنسية للعدد 94 والإصدار العربي للعدد 89، يتبع الجدول الإصدار العربي، وهو النص المنشور في 5 نوفمبر 1996: في الحالة 43، ينتفع الأب بجراية القرين الباقي على قيد الحياة، في حين تصف الترجمة الفرنسية الحالتين 42 و43 بنفس الطريقة (أب لا يتقاضاها) وتصرف منحة الأجر الوحيد في الحالة 42 فقط؛ وفي الحالة 34، لا يُطلب التصريح على الشرف، ويُطلب في الحالة 35 ([الإصدار العربي للمنشور](_prestations_familiales.qmd#r-pf-public-circulaire-1996)، الملحق 2، ص 2540 و2542).
+
+:::: {.chronologie-repliable titre="المنشور عدد 42 المؤرخ في 25 أكتوبر 1996، الملحقان 2 و3: الحالات إحدى والثمانون لإسناد المنحة العائلية ومنحة الأجر الوحيد، ونموذج التصريح بالوضع العائلي"}
+
+<!-- TODO (documentaliste) : le cas 34 dit l'indemnité familiale « servie par la caisse de retraite » sans nommer le bénéficiaire, dans les éditions arabe et française ; la mère est la seule personne en cause (elle perçoit déjà la pension de réversion et les indemnités familiales), mais le texte ne le dit pas. À confirmer auprès de la caisse ou d'une circulaire d'application. -->
+
+{{< include tables/circulaire_42_annexe_2.md >}}
+
+
+يعتبر الملحق 3، «التصريح المتعلق بالوضع العائلي للأعوان المنتفعين بالمنح العائلية»، نموذج التصريح المعلن عنه بالمشور (الرائد الرسمي عدد 94 المؤرخ في 22 نوفمبر 1996، ص 2363-2364).
+
+| الباب | المحتوى |
+|---|---|
+| []{#r-pf-public-annexe3}الترأس والعون [@circulaire-42-1996, annexe 3, p. 2363-2364] | الوزارة؛ المعرّف الوحيد (الصندوق الوطني للتقاعد والحيطة الاجتماعية) في ثماني خانات؛ الاسم، الألقاب، تاريخ الولادة؛ الإدارة |
+| الوضع العائلي | خانات: أعزب (عزباء) أو وليّ (وليّة)، متزوج(ة)، مطلق(ة)، متزوج(ة) ثانية، أرمل(ة) |
+| القرين والأطفال المشتركون | اسم وألقاب القرين، المهنة، المشغّل؛ العدد الجملي للأطفال على قيد الحياة؛ عدد الأطفال الذين تُسند لفائدتهم المنح؛ إذا كان القرين ينتفع بجراية، أصلها (الصندوق الوطني للتقاعد والحيطة الاجتماعية أو الصندوق الوطني للضمان الاجتماعي)؛ جدول الأطفال، مرتبين حسب الأقدمية في السن: الاسم، تاريخ الولادة، الصفة لمن تجاوز 16 سنة (تلميذ، معاق) |
+| القرين المتوفى | الاسم والألقاب، تاريخ الوفاة، نفس عدد الأطفال، نفس الجدول |
+| القرين المطلق | الاسم والألقاب، تاريخ الطلاق، نفس عدد الأطفال، نفس الجدول |
+| الالتزام | «أُصرح على الشرف بصحة هذه المعلومات وألتزم بإعلام الإدارة كتابيا بكل تغيير يطرأ على وضعي العائلي»؛ يُمضي العون ويُسبق الإمضاء بالاسم والألقاب بخط واضح؛ المكان والتاريخ |
+
+: المنشور عدد 42، الملحق 3: نموذج التصريح {#tbl-pf-public-annexe3}
+
+::::

@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "22e7c8403078277158e24bfb0d3af9cf629f51ff",
+  "_accidents_travail.qmd": "f05727053130dae5c202dd74cba7fb41c1ae8fc8",
   "_assiette.qmd": "9256d684d720c6915061bad33444ac16b332e31c",
   "_autres_branches.qmd": "79bc0d9709fc3a4ab6cc12d5ceb5d836fe736bb7",
-  "_bilan.qmd": "d93a472487150a7c94625d8434b2b20dca7fb532",
+  "_bilan.qmd": "32bdec22d991fd8aedebb031f60a3bdd899bcb63",
   "_maladie.qmd": "f8571379d59daa2be4e2b9f8840c2f8a1f66c480",
   "_pensions.qmd": "a0866849b5de209579c7514ca6f0af6c58c4789e",
   "_prelevements_salaires.qmd": "cb34d3b4eb3729522a47489b5f17837b00367600",
@@ -14,7 +14,7 @@
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
@@ -37,7 +37,7 @@
   "site/fr/cotisations_sociales/references.json": "f44b1845fbcd2ed8fdef7f45d140513b65c73232"
  },
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
@@ -67,7 +67,7 @@
   "site/fr/encadres-comptes/cotisations-cnam.md": "d8c8377a85fb6d94388be79dbe58dda54a84c0f3"
  },
  "_pensions.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
   "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
   "data/seriescache/cnat-secteurs-base1997-controles.csv": "6de1f1252cc1d96978796564e074c8e585325580",

@@ -1,19 +1,20 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "5f8617612f80a28c7deab63553c91533519fdb8f",
+  "_accidents_travail.qmd": "3bab770e428705989ca0be960e88b015ad85fb2a",
   "_assiette.qmd": "057070aab73d2e939add152bcba124bed41a0133",
-  "_autres_branches.qmd": "3a2c39b58da6e165bd5654023b6567e02a05db7e",
-  "_bilan.qmd": "10519beb077600927dbf36f2fc8cfdd0ac570d43",
-  "_maladie.qmd": "cfce197f9290c3945c10c3d39d57ad39c2dd38d7",
-  "_pensions.qmd": "4aae445ead3943622dd9fbff701397177c8850be",
-  "_regimes.qmd": "123c137b3d33867f942c6a32801c384a76e79c18",
+  "_autres_branches.qmd": "8dd0fef5666e5f17ae1fc67ae40b02c47e57bc2f",
+  "_bilan.qmd": "a56e4bedaa9a98d1f5f59de4a5d2e9d2a5af6f17",
+  "_maladie.qmd": "49205acd867c62c26679dccf33a483bffe3f4ddd",
+  "_pensions.qmd": "07727d30b9e213ec4d2eb8dbec52e36dfdc1ad3f",
+  "_prelevements_salaires.qmd": "a24cea488eea9eb36c9ab5b9db43b7f8923e7436",
+  "_regimes.qmd": "4027e4ff2a742fc0dc46067a0d05c5ec12faec68",
   "_taux_global.qmd": "4e5b69c193a6757461747f90fca996bf35d92fa3",
-  "index.qmd": "49a62233b2aeb5701026a416d3892d06c3dbb60c"
+  "index.qmd": "55c84e60f0c244f43b9c957ca92608fe15f2bddc"
  },
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
@@ -36,7 +37,7 @@
   "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0"
  },
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
@@ -62,11 +63,47 @@
  },
  "_maladie.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0"
+  "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0",
+  "site/ar/encadres-comptes/cotisations-cnam.md": "37654506dde0b4504f4f2e619fc34cdb47bce7c4"
  },
  "_pensions.qmd": {
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
+  "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
+  "data/seriescache/cnat-secteurs-base1997-controles.csv": "6de1f1252cc1d96978796564e074c8e585325580",
+  "data/seriescache/cnat-secteurs-base1997.csv": "e4390986d1092fc187314328ac198e20afe8a883",
+  "data/seriescache/cnat-secteurs.csv": "ea65e90d55f9283a0835fc6242c0b76fc9c57680",
+  "data/seriescache/cnrps-regime-general-finances.csv": "48402192fb0e448a08d4be3112c4a02cbbb1d877",
+  "data/seriescache/compensation-parts.csv": "d4f17375512688e5f49271e765891ae75114c617",
+  "data/seriescache/minfin-ep-caisses.csv": "ea907ff4ad2b49bcd47e76296b7b9255ab5d6d69",
+  "data/seriescache/raccord-scn-1968-1993-2008.csv": "e9fabca2f85ac7323b132dc81042495701620125",
+  "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
+  "scripts/couverture_comptes.py": "d8913c419ef28d880e29c7d9a55d3a84fba4dede",
+  "scripts/libelles_comptes.py": "f8d257551fdbdd864115602ba76c66d792f974bc",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0"
+  "scripts/passage_comptes.py": "7f8d2a797e20490dd68e1b0d77b9052bdba43b11",
+  "scripts/reconstruire_comptes.py": "e91e402646202d6475286050c7c421b07f4c661c",
+  "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0",
+  "site/ar/encadres-comptes/cotisations-cnrps-2014-2018.md": "4274eb37441f5ce64a4b25d2773f38de66c62a2a",
+  "site/ar/encadres-comptes/cotisations-cnrps-2021-2023.md": "937d8427537272cf71b6b6fd7581b9e23bc645fc",
+  "site/ar/encadres-comptes/cotisations-cnrps.md": "5d295ff70424b9cfb1050c902ebb306b05949b03",
+  "site/ar/libelles-comptes.csv": "aa8a063951dfad7218336f0261b0a05b8290bab5",
+  "site/fr/annee-reference.yml": "a9bc426d7c72ad682528bd18cfc05becbbfe2271",
+  "site/fr/compte-apu-controles.csv": "5a91ae781cbb721d6d44db5db61e43735f8f4ba4",
+  "site/fr/compte-apu-flux.csv": "68fdad15a93d4578ae328327279d464d53c26289",
+  "site/fr/compte-apu-qui-verse.csv": "851488e889c8318acb276e701898aad1dda2d7bb",
+  "site/fr/compte-apu-reconstruit.csv": "81f3470330d0a93beee5d93d304c5c05e82776ee",
+  "site/fr/compte-couverture-annees.csv": "d025630d05b7f6673ed3324f97463b58e500cfae",
+  "site/fr/compte-couverture-controles-echec.csv": "efd18a1521768618d5df6e58fcc2cbba98de2b5e",
+  "site/fr/compte-couverture-operations-exclues.csv": "2eb83a4d4c30666d6d6083d269419b04acf00270",
+  "site/fr/postes-comptables.csv": "693a909fe74f7415efc0f50416213ee7d255bf7c",
+  "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
+ },
+ "_prelevements_salaires.qmd": {
+  "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
+  "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0",
+  "site/ar/encadres-comptes/foprolos.md": "29a4b258488f9b8737d6027e1f76894d3d701126",
+  "site/ar/encadres-comptes/taxe-formation-professionnelle.md": "29a4b258488f9b8737d6027e1f76894d3d701126"
  },
  "_regimes.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",

@@ -1,0 +1,21 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# séries (tunisia_data) : fl-tcl-maximum, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @decret97-435, @decret2003-1345, @decret2006-3360, @lfc-2012, @bct-ra, @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : aucun maximum n'est fixé du 1er janvier au 12 mars 1997 ; les plafonds antérieurs à 1997, fixés en application de la loi de 1975, ne sont pas dans la série, DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# note : السقف الأقصى للمعلوم على المؤسسات، بالدينار الجاري وبدينار سنة 2025 سنوياً، من سنة 1997 إلى غاية إلغائه في غرة جانفي 2012 (القيم الدقيقة في الجدول @tbl-fl-tcl-maximum)
+المقدار,السنة,الحد الأقصى للمعلوم، المعدّل السنوي (دينار جارٍ في السنة),الرقم القياسي لأسعار الاستهلاك (أساس 100 سنة 1970),الحد الأقصى للمعلوم (دينار سنة 2025 في السنة)
+الحد الأقصى للمعلوم,1998,50000.0,594.5,176006.5
+الحد الأقصى للمعلوم,1999,50000.0,610.5,171393.7
+الحد الأقصى للمعلوم,2000,50000.0,628.3,166538.1
+الحد الأقصى للمعلوم,2001,50000.0,640.5,163365.9
+الحد الأقصى للمعلوم,2002,50000.0,658.6,158876.2
+الحد الأقصى للمعلوم,2003,55000.0,676.5,170139.6
+الحد الأقصى للمعلوم,2004,60000.0,701.0,179119.9
+الحد الأقصى للمعلوم,2005,60000.0,715.3,175539.0
+الحد الأقصى للمعلوم,2006,60000.0,745.0,168541.0
+الحد الأقصى للمعلوم,2007,100000.0,770.6,271569.9
+الحد الأقصى للمعلوم,2008,100000.0,808.4,258871.5
+الحد الأقصى للمعلوم,2009,100000.0,837.0,250026.0
+الحد الأقصى للمعلوم,2010,100000.0,873.9,239468.7
+الحد الأقصى للمعلوم,2011,100000.0,904.8,231290.6

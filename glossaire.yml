@@ -23035,14 +23035,47 @@ entries:
       '
     synonymes: []
   ar:
-    terme: نصف العشر الإضافي
-    definition: 'ترفيع عامّ بنصف العشر، أي بجزء من عشرين، يُطبَّق على كلّ المعاليم الواردة بتعريفة. ويضبط
-      الأمر عدد 104 لسنة 1968 تعريفة معاليم التسجيل في ثلاثة أعمدة: التعريفة السابقة، ونصف العشر الإضافي
+    terme: نصف دسيم
+    definition: 'ترفيع عامّ بنصف دسيم، أي بجزء من عشرين، يُطبَّق على كلّ المعاليم الواردة بتعريفة. ويضبط
+      الأمر عدد 104 لسنة 1968 تعريفة معاليم التسجيل في ثلاثة أعمدة: التعريفة السابقة، ونصف الدسيم
       المحدث بقانون المالية لسنة 1968 (الفصل 7)، والتعريفة الناتجة عنهما. ويُرفّع هذا الإجراء التعريفات
       دون تغيير بنيتها.
 
       '
+    synonymes:
+    - زيادة خمسة في المائة
+    - نصف العشر الإضافي
+- id: decime
+  acronyme: null
+  statut: provisoire
+  source_definition:
+    ref: decret-1956-06-30-budget
+    locator: art. 13
+  references:
+  - decret-1956-06-30-budget
+  - loi64-59-lf1965
+  - loi67-57-lf1968
+  - lf-1969
+  voir_aussi:
+  - demi-decime
+  fr:
+    terme: Décime
+    definition: 'Majoration d''un dixième appliquée au tarif d''un impôt ou d''un droit. Le décret de
+      finances du 30 juin 1956 (art. 13) majore ainsi d''un décime une série d''impôts à compter de
+      l''exercice 1956-1957 ; les lois de finances pour 1965 puis 1969 appliquent chacune un décime, celle
+      pour 1968 un demi-décime.
+
+      '
     synonymes: []
+  ar:
+    terme: دسيم
+    definition: 'ترفيع بعُشر يُطبَّق على تعريفة أداء أو معلوم. وقد رفّع الأمر المالي المؤرّخ في 30 جوان
+      1956 (الفصل 13) بدسيم جملة من الأداءات ابتداء من السنة المالية 1956-1957، ثمّ طبّق كلّ من قانوني
+      المالية لسنتي 1965 و1969 دسيما، وقانون المالية لسنة 1968 نصف دسيم.
+
+      '
+    synonymes:
+    - ديسيم
 - id: timbre-avocat
   acronyme: null
   statut: valide

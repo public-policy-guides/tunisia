@@ -330,3 +330,36 @@ def table() -> pd.DataFrame:
                    "ipc-longue-periode ; bct-ipc-base2015")
     out = pd.DataFrame(lignes)
     return out.fillna("")
+
+
+# --- antécédent : le Protectorat (§ « Les antécédents ») ------------------------------------
+# Deux séries de tunisia-data (fiche sources/protectorat-finances-publiques.md), présentées au
+# recueil des séries longues (`series-longues.qmd`, #sec-sl-protectorat) :
+#   - `protectorat-monopoles-cogneau`, colonne `TE_MF` : timbre et enregistrement, sommés article
+#     par article dans le règlement du budget des recettes (exercices 1915-1923, 1928, 1931-1934) ;
+#   - `protectorat-recettes-publiees`, colonne `fiscal_publie_MF` : recettes fiscales publiées
+#     (chapitres I et II du budget des recettes).
+S_PROT_MON = "protectorat-monopoles-cogneau"
+S_PROT = "protectorat-recettes-publiees"
+
+
+def protectorat() -> dict:
+    """Poids du timbre et de l'enregistrement sous le Protectorat : montants extrêmes et part
+    dans les recettes fiscales publiées. Calculs sur valeurs lues, aucun nombre en dur."""
+    m = figtools.series(S_PROT_MON).set_index("annee")[["TE_MF"]]
+    pub = figtools.series(S_PROT)
+    p = pub.set_index("annee")[["fiscal_publie_MF", "calendrier"]]
+    x = m.join(p)
+    x["part"] = x.TE_MF / x.fiscal_publie_MF * 100
+    duree = x.calendrier.astype(str).str.contains(r"de \d+ mois", regex=True)
+    return {"n": len(x), "premier": int(x.index.min()), "dernier": int(x.index.max()),
+            "annees": [int(a) for a in x.index],
+            "te_premier": float(x.TE_MF.iloc[0]), "te_max": float(x.TE_MF.max()),
+            "an_max": int(x.TE_MF.idxmax()),
+            "cal_max": (None if pd.isna(x.calendrier.loc[x.TE_MF.idxmax()])
+                        else str(x.calendrier.loc[x.TE_MF.idxmax()])),
+            "part": (float(x.part.min()), float(x.part.max())),
+            "an_part": (int(x.part.idxmin()), int(x.part.idxmax())),
+            "duree_particuliere": [int(a) for a in x.index[duree]],
+            "serie": (int(pub.annee.min()), int(pub.annee.max())),
+            "table": x}

@@ -1,24 +1,24 @@
 {
  "#resultats": {
   "_annexe_couverture.qmd": "7dafc695d18b45bc5ed9e175cd74d676cbe9244e",
-  "_annexe_liste.qmd": "0143d11066e3401a8a37b26e52992b75cf9464df",
+  "_annexe_liste.qmd": "9c8909f22c705f2805df779cdfd54d3a1c481167",
   "_annexe_registre.qmd": "841e5c266b48ac70c17acb69baed514421336c5d",
-  "_autres_entreprises.qmd": "f5cec995a39a014a80c0bb5df5c8f61e9987196d",
-  "_cessions.qmd": "e5556e57be71f9abff36293d3efec7984c93250d",
-  "_cotees.qmd": "4ba403ce2210f91b4bc6e5071b7f93180b6942e8",
-  "_eau_communications.qmd": "bbff084e9f369ee5b9cbe6617d3f0766ebef5613",
-  "_emploi_comptes.qmd": "b8b2cd2e20ce1839a828340b3450b58d6fd27928",
+  "_autres_entreprises.qmd": "cf491de8c959a1d1dd7f0a2959e410174f3bca28",
+  "_cessions.qmd": "5a75d27861b84bfff96845886706d8e8824a585c",
+  "_cotees.qmd": "06cbdbe670eeb0cd7de88020868bf1ee0cf8a2d9",
+  "_eau_communications.qmd": "39a6d00960275fef8fc5ee1a6a1d3e61fa991845",
+  "_emploi_comptes.qmd": "7398207ca25cad8b9b9da632223b9d2a75ecccd5",
   "_etudes.qmd": "ec6211a2cc1eff6ee7eedf6366bdd494d4681894",
-  "_garanties.qmd": "bfb206fd08d6ce2926f16b8baeb4b06573527fd8",
-  "_grandes_entreprises.qmd": "1d1ae62052a07ff4404b2be0ae9deda33333a29b",
-  "_longue_periode.qmd": "514dcadf521c02b17ee5bbd81443ab2d3f5aaed3",
-  "_offices.qmd": "9cbd70faaf3c0929fe2455b1ed9bea2d854e786b",
-  "_recettes.qmd": "6edf9c10d77f9e6f3ea4d51b1b2adef7382029d4",
-  "_secteur_financier.qmd": "34c6ae9e220b728779711b6e648ef1b6e5da974c",
-  "_statut.qmd": "f79416e0c3ee63537a6b5e295313cb805576bdb6",
-  "_transferts.qmd": "51bef36110fe8025c8b64762a36beefc1fcedf09",
-  "_transports.qmd": "902299a2bb803b1df016a1913c2e55c736512590",
-  "index.qmd": "b48e5ee686d6224f97a802e5226764f31abc9a1f"
+  "_garanties.qmd": "c3db82d31d770eff8e847981fd533a6f5bcf3ae2",
+  "_grandes_entreprises.qmd": "095d077ec7a3c857aa6d6146a5cc8584da95a6d0",
+  "_longue_periode.qmd": "f59e6993a0612f5a7dd8be247e5d85d37a81883c",
+  "_offices.qmd": "0bd7f7f21cad0e9b0fcf256749bf3e1a4173ae53",
+  "_recettes.qmd": "a0c6c7c6aad77a4627427fc8393750c3a91542b6",
+  "_secteur_financier.qmd": "fa08963a4ad2683d801ad19b3ebac340bfe8291a",
+  "_statut.qmd": "7c58979249b19af91d9ddfa7526f12383d5ec57d",
+  "_transferts.qmd": "83d034254113f03a676dba620f5bb7c104faa6e5",
+  "_transports.qmd": "ef63c10687b1faaf6a3d604880f2730b20642b4e",
+  "index.qmd": "8b82dcfeb5a7799dcf4b37c1e626c210fee92cc4"
  },
  "_annexe_couverture.qmd": {
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
@@ -141,7 +141,7 @@
   "site/fr/entreprises_publiques/listes/inventaire-rapports-transports.csv.yml": "17c1754ccbdeaa2a186cdafbfaa346adc6ce7773"
  },
  "_annexe_liste.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/jort-lf-budget-ordinaire.csv": "27e5a58a871c5403531616f72bbf7031917c615a",
@@ -178,7 +178,7 @@
   "site/fr/entreprises_publiques/listes/sorties-recueil-privatisation.csv.yml": "22e8147c5a790e83f88a58fa3b2436e8df46dca8"
  },
  "_annexe_registre.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
@@ -207,7 +207,7 @@
   "site/fr/entreprises_publiques/listes/societes-cotees-resultats.csv.yml": "a70ba727f374be2d08c53cae991589d0717d7569"
  },
  "_autres_entreprises.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -454,7 +454,7 @@
  "_cessions.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -518,7 +518,7 @@
   "site/fr/entreprises_publiques/figures/entreprises_publiques.py": "42419170f4c007c2e7d0cd53f5bca4d2270edb47"
  },
  "_cotees.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
@@ -547,7 +547,7 @@
   "site/fr/entreprises_publiques/listes/societes-cotees-resultats.csv.yml": "a70ba727f374be2d08c53cae991589d0717d7569"
  },
  "_eau_communications.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -794,7 +794,7 @@
  "_emploi_comptes.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -882,7 +882,7 @@
  "_etudes.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -948,7 +948,7 @@
  "_garanties.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -1033,7 +1033,7 @@
   "site/fr/entreprises_publiques/listes/sorties-recueil-privatisation.csv.yml": "22e8147c5a790e83f88a58fa3b2436e8df46dca8"
  },
  "_grandes_entreprises.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -1256,7 +1256,7 @@
  "_longue_periode.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -1320,7 +1320,7 @@
   "site/fr/entreprises_publiques/figures/entreprises_publiques.py": "42419170f4c007c2e7d0cd53f5bca4d2270edb47"
  },
  "_offices.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -1567,7 +1567,7 @@
  "_recettes.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -1631,7 +1631,7 @@
   "site/fr/entreprises_publiques/figures/entreprises_publiques.py": "42419170f4c007c2e7d0cd53f5bca4d2270edb47"
  },
  "_secteur_financier.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -1878,7 +1878,7 @@
  "_statut.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -1944,7 +1944,7 @@
  "_transferts.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",
@@ -2008,7 +2008,7 @@
   "site/fr/entreprises_publiques/figures/entreprises_publiques.py": "42419170f4c007c2e7d0cd53f5bca4d2270edb47"
  },
  "_transports.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -2255,7 +2255,7 @@
  "index.qmd": {
   "data/seriescache/bct-part-etat-benefices.csv": "dbd76918b06c287ab42b96ab9d4c1965e85d52d2",
   "data/seriescache/bct-ra-revenus-participations.csv": "beb14af2fe4a0e6d4275ec32aed4afd0f0293b73",
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cdc-cloture-entreprises-publiques-2003-2009.csv": "12e78f896b1eb908abfbc502bd29cf622d807651",
   "data/seriescache/cdc-cloture-entreprises-publiques.csv": "10a525cf8bf4bc07b462c3d4f5484c6f2e5c7c8e",
   "data/seriescache/cdf-activite.csv": "154240f660e2d8facb79953c570b0d8095e5c93d",

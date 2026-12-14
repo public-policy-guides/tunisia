@@ -1,11 +1,11 @@
 {
  "#resultats": {
-  "_depense.qmd": "4cd7fd571f4ee385ebbbee2020e63d073349f496",
-  "_energie.qmd": "8494a975dbaeb09cbc8390559df945afc8009d08",
-  "index.qmd": "f79949793ad7d0a5c2e68aabc6c3c100a77079ee"
+  "_depense.qmd": "1fce11b2b840ed0cc23dcee068f03417342d9a47",
+  "_energie.qmd": "f77d99c7d250b4da4951adb7c241f039c35f0acd",
+  "index.qmd": "b2bca3e2b5420cc4ccf79e2ee8b06925657e8437"
  },
  "_depense.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
@@ -16,7 +16,7 @@
   "site/fr/energie/figures/energie.py": "630cd8ae2898d24c2772019ba6fb970f480eb8fe"
  },
  "_energie.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -262,7 +262,7 @@
   "site/fr/entreprises_publiques/listes/societes-cotees-resultats.csv.yml": "a70ba727f374be2d08c53cae991589d0717d7569"
  },
  "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
+  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",

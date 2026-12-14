@@ -1,0 +1,49 @@
+# Édition arabe : traduction de site/fr/sante/tables/hopital_forfaits_actes.liens.yml, à reprendre si la source change.
+- libelle: استئصال القرنية الضوئي بالليزر، مبلغ إضافي في حالة الإعادة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/photokeratectomie_laser_reprise.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.photokeratectomie_laser_reprise/table/
+- libelle: تصفية الدم، عن كل حصة (منها 2 د مخصّصة لمقاومة القصور الكلوي)
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/hemodialyse_seance.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.hemodialyse_seance/table/
+- libelle: تفتيت الحصى، عن كل عمل وعن كل موضع
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/lithotripsie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.lithotripsie/table/
+- libelle: التصوير بالرنين المغناطيسي
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/imagerie_resonance_magnetique.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.imagerie_resonance_magnetique/table/
+- libelle: 'الولادة العادية: مؤسسة جامعية؛ مستشفى جهوي؛ مستشفى محلي أو دار ولادة طرفية'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/accouchement_normal/universitaire.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.accouchement_normal.universitaire/table/
+- libelle: 'الولادة العادية: مؤسسة جامعية؛ مستشفى جهوي؛ مستشفى محلي أو دار ولادة طرفية'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/accouchement_normal/hopital_regional.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.accouchement_normal.hopital_regional/table/
+- libelle: 'الولادة العادية: مؤسسة جامعية؛ مستشفى جهوي؛ مستشفى محلي أو دار ولادة طرفية'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/accouchement_normal/hopital_circonscription.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.accouchement_normal.hopital_circonscription/table/
+- libelle: 'الولادة القيصرية: مؤسسة جامعية؛ مستشفى جهوي'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/accouchement_cesarienne/universitaire.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.accouchement_cesarienne.universitaire/table/
+- libelle: 'الولادة القيصرية: مؤسسة جامعية؛ مستشفى جهوي'
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/accouchement_cesarienne/hopital_regional.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.accouchement_cesarienne.hopital_regional/table/
+- libelle: المفراس للجمجمة؛ المفراس لبقية الجسم
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/scanner_crane.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.scanner_crane/table/
+- libelle: المفراس للجمجمة؛ المفراس لبقية الجسم
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/scanner_reste_corps.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.scanner_reste_corps/table/
+- libelle: الإخصاب في الأنبوب، عن كل محاولة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/fecondation_in_vitro.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.fecondation_in_vitro/table/
+- libelle: التلقيح الاصطناعي بمنيّ الزوج، عن كل محاولة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/insemination_sperme_conjoint.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.insemination_sperme_conjoint/table/
+- libelle: استئصال القرنية الضوئي بالليزر، عن كل عين (100 د إضافية في حالة الإعادة)
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/photokeratectomie_laser.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.photokeratectomie_laser/table/
+- libelle: تقويم القرنية الموضعي بالليزر، عن كل عين؛ العينان في عملية واحدة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/keratomileusis_laser.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.keratomileusis_laser/table/
+- libelle: تقويم القرنية الموضعي بالليزر، عن كل عين؛ العينان في عملية واحدة
+  parametre: parameters/sante/tarifs_hospitaliers/malades_payants/forfaits_actes/keratomileusis_laser_deux_yeux.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/sante.tarifs_hospitaliers.malades_payants.forfaits_actes.keratomileusis_laser_deux_yeux/table/

@@ -1,0 +1,59 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# séries (tunisia_data) : tva-recettes-par-regime, irpp-ratios
+# sources (citation) : @lf-2001, @loi2001-123-lf2002, @lf-2003, @lf-2004, @lf-2005, @lf-2006, @lf-2007, @loi-2007-70-lf-2008, @lf-2009, @lf-2010, @lf-2011, @lf-2012, @lf-2013, @lf-2014, @lf-2015, @lf-2016, @lf-2017, @lf-2018, @loi2018-56-lf2019, @lf-2020, @lf-2021, @dl2021-21-lf2022, @lf-2023, @lf-2024, @lf-2025, @lf-2026, @minfin-recettes-fiscales, @minfin-indicateurs-fp
+# fiches : sources/minfinances-recettes-fiscales.md
+# méthode/hypothèses : Prévisions, non recettes encaissées : aucune réalisation par régime n'a été identifiée. En 2020 et en 2022, le tableau imprime chaque valeur un rang au-dessus de son libellé ; l'attribution retenue est la seule où les deux valeurs somment au total imprimé., sources/minfinances-recettes-fiscales.md
+# note : Taxe sur la valeur ajoutée : prévisions des lois de finances initiales par régime, importation et intérieur, 2001-2026, en millions de dinars courants, en part du PIB et des dépenses de l'État, et part du régime d'importation
+السنة المالية,النظام,فصل الجدول أ,تسمية المصدر,التقديرات (ملايين الدنانير الجارية),التقديرات (% من الناتج),التقديرات (% من نفقات الدولة الجملية),حصة نظام التوريد (%),المصدر,الموضع,ملاحظة
+2001,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,850.0,2.677,11.797,44.3,lf-2001,"tableau A, page deux",
+2001,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1069.0,3.367,14.837,44.3,lf-2001,"tableau A, page deux",
+2002,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1000.0,3.114,13.305,47.6,loi2001-123-lf2002,"tableau A, page deux",
+2002,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1100.0,3.426,14.636,47.6,loi2001-123-lf2002,"tableau A, page deux",
+2003,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1011.0,2.919,12.747,47.4,lf-2003,"tableau A, page deux",
+2003,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1123.0,3.243,14.159,47.4,lf-2003,"tableau A, page deux",
+2004,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1002.0,2.665,11.75,45.1,lf-2004,"tableau A, page deux",
+2004,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1222.0,3.25,14.33,45.1,lf-2004,"tableau A, page deux",
+2005,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1150.0,2.747,12.512,48.2,lf-2005,"tableau A, page deux",
+2005,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1238.0,2.957,13.469,48.2,lf-2005,"tableau A, page deux",
+2006,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1262.0,2.758,12.653,50.7,lf-2006,"tableau A, page deux",
+2006,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1226.0,2.679,12.292,50.7,lf-2006,"tableau A, page deux",
+2007,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1314.0,2.635,11.768,48.6,lf-2007,"tableau A, page deux",
+2007,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1390.0,2.787,12.448,48.6,lf-2007,"tableau A, page deux",
+2008,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1470.0,2.658,11.492,50.1,loi-2007-70-lf-2008,"tableau A, page deux",
+2008,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1467.0,2.653,11.468,50.1,loi-2007-70-lf-2008,"tableau A, page deux",
+2009,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1570.0,2.666,11.076,49.5,lf-2009,"tableau A, page deux",
+2009,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1600.0,2.717,11.288,49.5,lf-2009,"tableau A, page deux",
+2010,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1652.0,2.498,11.579,48.9,lf-2010,"tableau A, page deux",
+2010,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1723.0,2.605,12.076,48.9,lf-2010,"tableau A, page deux",
+2011,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,1985.0,2.93,11.579,51.9,lf-2011,"tableau A, page deux",
+2011,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1840.0,2.716,10.733,51.9,lf-2011,"tableau A, page deux",
+2012,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2084.0,2.82,10.887,53.0,lf-2012,"tableau A, page deux",
+2012,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,1845.0,2.497,9.639,53.0,lf-2012,"tableau A, page deux",
+2013,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2400.0,3.034,10.903,50.0,lf-2013,"tableau A, page deux",
+2013,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,2400.0,3.034,10.903,50.0,lf-2013,"tableau A, page deux",
+2014,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2544.0,2.981,11.33,54.0,lf-2014,"tableau A, page deux",
+2014,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,2171.0,2.544,9.669,54.0,lf-2014,"tableau A, page deux",
+2015,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2693.0,2.999,12.104,50.4,lf-2015,"tableau A, page deux",
+2015,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,2645.0,2.945,11.888,50.4,lf-2015,"tableau A, page deux",
+2016,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2690.0,2.823,11.156,47.2,lf-2016,"tableau A, page deux",
+2016,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,3007.0,3.156,12.471,47.2,lf-2016,"tableau A, page deux",
+2017,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,2837.0,2.781,10.397,47.9,lf-2017,"tableau A, page deux",
+2017,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,3083.5,3.023,11.3,47.9,lf-2017,"tableau A, page deux",
+2018,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,3378.0,2.99,11.327,47.3,lf-2018,"tableau A, page deux",
+2018,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,3762.0,3.33,12.615,47.3,lf-2018,"tableau A, page deux",
+2019,الأداء على القيمة المضافة : نظام ديواني,22-01,T V A Régime Importation,4190.0,3.407,12.824,50.5,loi2018-56-lf2019,"tableau A, page deux",
+2019,الأداء على القيمة المضافة : نظام داخلي,22-02,T V A Régime Intérieur,4113.0,3.345,12.588,50.5,loi2018-56-lf2019,"tableau A, page deux",
+2020,الأداء على القيمة المضافة : نظام ديواني,14-01,Taxe sur la Valeur Ajoutée : Régime douanier,4550.0,3.807,12.068,50.7,lf-2020,"tableau A, page deux",valeur imprimée une ligne au-dessus de son libellé ; seule lecture où les deux valeurs somment au total imprimé
+2020,الأداء على القيمة المضافة : نظام داخلي,14-02,Taxe sur la Valeur Ajoutée : Régime intérieur,4425.0,3.703,11.736,50.7,lf-2020,"tableau A, page deux",valeur imprimée une ligne au-dessus de son libellé ; seule lecture où les deux valeurs somment au total imprimé
+2021,الأداء على القيمة المضافة : نظام ديواني,14-01,T V A régime importation,3766.0,2.863,9.36,49.9,lf-2021,"tableau A, page deux",
+2021,الأداء على القيمة المضافة : نظام داخلي,14-02,T V A régime intérieur,3787.0,2.879,9.412,49.9,lf-2021,"tableau A, page deux",
+2022,الأداء على القيمة المضافة : نظام ديواني,14-01,TVA régime importation,4789.0,3.434,10.361,48.0,dl2021-21-lf2022,"tableau A, page deux",valeur imprimée une ligne au-dessus de son libellé ; seule lecture où les deux valeurs somment au total imprimé
+2022,الأداء على القيمة المضافة : نظام داخلي,14-02,TVA régime intérieur,5187.4,3.72,11.223,48.0,dl2021-21-lf2022,"tableau A, page deux",valeur imprimée une ligne au-dessus de son libellé ; seule lecture où les deux valeurs somment au total imprimé
+2023,الأداء على القيمة المضافة : نظام ديواني,14-01,الأداء على القيمة المضافة : نظام ديواني,5910.0,3.947,12.155,52.4,lf-2023,"tableau A, page deux",lu sur l'édition arabe du tableau A
+2023,الأداء على القيمة المضافة : نظام داخلي,14-02,الأداء على القيمة المضافة : نظام داخلي,5369.0,3.586,11.042,52.4,lf-2023,"tableau A, page deux",lu sur l'édition arabe du tableau A
+2024,الأداء على القيمة المضافة : نظام ديواني,14-01,الأداء على القيمة المضافة : نظام ديواني,5770.0,3.612,11.274,48.9,lf-2024,"tableau A, page deux",lu sur l'édition arabe du tableau A (fascicule français absent du corpus local)
+2024,الأداء على القيمة المضافة : نظام داخلي,14-02,الأداء على القيمة المضافة : نظام داخلي,6021.0,3.769,11.764,48.9,lf-2024,"tableau A, page deux",lu sur l'édition arabe du tableau A (fascicule français absent du corpus local)
+2025,الأداء على القيمة المضافة : نظام ديواني,14-01,الأداء على القيمة المضافة : نظام ديواني,5488.0,3.179,10.454,45.6,lf-2025,"tableau A, page deux",lu sur l'édition arabe du tableau A (fascicule français absent du corpus local)
+2025,الأداء على القيمة المضافة : نظام داخلي,14-02,الأداء على القيمة المضافة : نظام داخلي,6540.0,3.789,12.458,45.6,lf-2025,"tableau A, page deux",lu sur l'édition arabe du tableau A (fascicule français absent du corpus local)
+2026,الأداء على القيمة المضافة : نظام ديواني,14-01,الأداء على القيمة المضافة : نظام ديواني,6460.0,,,50.1,lf-2026,"tableau A, page deux",lu sur l'édition arabe du tableau A
+2026,الأداء على القيمة المضافة : نظام داخلي,14-02,الأداء على القيمة المضافة : نظام داخلي,6426.0,,,50.1,lf-2026,"tableau A, page deux",lu sur l'édition arabe du tableau A

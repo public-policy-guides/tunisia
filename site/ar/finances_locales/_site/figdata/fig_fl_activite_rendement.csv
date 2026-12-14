@@ -1,0 +1,39 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# séries (tunisia_data) : finances-locales-communes-agregats, cnat-pib-nominal
+# sources (citation) : @dgct-donnees-ouvertes, @hifl-rapport-annuel-2020, @ins-cnat-2015
+# fiches : sources/finances-locales-communes.md, docs/croissances-revenus-prix.md
+# méthode/hypothèses : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants., LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes.
+# note : محصول المعلوم على المؤسسات والمعلوم على النزل للبلديات، بملايين الدنانير الجارية، كنسبة من موارد التشغيل ونسبة من الناتج المحلي الإجمالي، 2008-2023
+السنة,المقدار,المصدر,المبلغ (م.د),% من موارد العنوان الأوّل,% من الناتج,سنة الأساس,الوضعية
+2008,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,89.0,19.4,0.161,1997.0,definitif
+2008,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,21.0,4.6,0.038,1997.0,definitif
+2009,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,94.0,19.6,0.16,1997.0,definitif
+2009,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,20.0,4.2,0.034,1997.0,definitif
+2010,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,111.0,20.7,0.176,1997.0,definitif
+2010,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,22.0,4.1,0.035,1997.0,definitif
+2011,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,93.0,16.6,0.144,1997.0,definitif
+2011,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,12.0,2.1,0.019,1997.0,definitif
+2012,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,138.0,21.5,0.196,1997.0,definitif
+2012,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,15.0,2.3,0.021,1997.0,definitif
+2013,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,154.0,22.2,0.205,1997.0,definitif
+2013,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,15.0,2.2,0.02,1997.0,definitif
+2014,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,179.0,24.2,0.221,1997.0,definitif
+2014,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,19.0,2.6,0.023,1997.0,definitif
+2015,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,222.0,27.3,0.247,2015.0,definitif
+2015,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,13.0,1.6,0.014,2015.0,definitif
+2016,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,232.0,27.2,0.243,2015.0,definitif
+2016,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,13.0,1.5,0.014,2015.0,definitif
+2017,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,262.0,28.4,0.257,2015.0,definitif
+2017,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,17.0,1.8,0.017,2015.0,definitif
+2018,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,292.0,27.9,0.258,2015.0,definitif
+2018,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,24.0,2.3,0.021,2015.0,definitif
+2019,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,الإدارة العامة، المجاميع المنشورة,314.0,26.9,0.255,2015.0,definitif
+2019,المعلوم على النزل,الإدارة العامة، المجاميع المنشورة,29.0,2.5,0.024,2015.0,definitif
+2020,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,مجموع ميزانيات البلديات,,,,,definitif
+2020,المعلوم على النزل,مجموع ميزانيات البلديات,,,,,definitif
+2021,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,مجموع ميزانيات البلديات,,,,,situation_au_2021-12-25
+2021,المعلوم على النزل,مجموع ميزانيات البلديات,,,,,situation_au_2021-12-25
+2022,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,مجموع ميزانيات البلديات,359.9,26.0,0.258,2015.0,definitif
+2022,المعلوم على النزل,مجموع ميزانيات البلديات,24.7,1.8,0.018,2015.0,definitif
+2023,المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية,مجموع ميزانيات البلديات,400.1,27.5,0.267,2015.0,provisoire_au_2024-01-10
+2023,المعلوم على النزل,مجموع ميزانيات البلديات,39.8,2.7,0.027,2015.0,provisoire_au_2024-01-10
