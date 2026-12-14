@@ -1,16 +1,16 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-04
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-09
 # séries (tunisia_data) : recettes-fiscales-composition, irpp-ratios, pib-courant-par-base
 # sources (citation) : @minfin-recettes-fiscales, @minfin-indicateurs-fp, @ins-cnat-2015, @ins-pib-base-2015-2010-2020, @undata-sna
 # fiches : sources/minfinances-recettes-fiscales.md, docs/pib-courant-par-base.md
 # méthode/hypothèses : sources/minfinances-recettes-fiscales.md, TROIS BASES, JAMAIS RACCORDÉES : chaque base se trace à part, jamais d'un trait d'une base à l'autre. L'écart entre bases n'est pas constant (il se mesure sur les années connues dans deux bases). Rétropolation : oui pour la base 2015 en 2010-2014 et la base 1997 en 1997-2004, non pour une année publiée dans une édition de sa base, « non précisé par la source » pour la base 1983 et le ministère. Aucune base dite avant 1992 ; rien en base 1997 après 2017 ni en base 2015 avant 2010.
 # note : Rendement des droits de consommation rapporté au PIB de chaque base des comptes nationaux et aux dépenses de l'État, 1986-2025
 Année,Base du PIB,PIB de cette base (MD courants),PIB recalculé pour le passé,Droits de consommation (MDT),Droits de consommation en % du PIB de cette base,% des dépenses de l'État,% des recettes fiscales,Source du PIB
-1986,1983 (présumée),7160.4,non précisé par la source,103.6,1.45,,6.35,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
-1987,1983 (présumée),8035.3,non précisé par la source,128.5,1.6,,7.71,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
-1988,1983 (présumée),8660.6,non précisé par la source,200.1,2.31,,11.29,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
-1989,1983 (présumée),9589.8,non précisé par la source,287.8,3.0,,14.79,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
-1990,1983 (présumée),10815.7,non précisé par la source,325.7,3.01,10.24,15.01,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
-1991,1983 (présumée),12028.8,non précisé par la source,400.9,3.33,11.41,16.27,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
+1986,1983 (présumée),7160.4,non précisé par la source,103.6,1.45,,6.35,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
+1987,1983 (présumée),8035.3,non précisé par la source,128.5,1.6,,7.71,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
+1988,1983 (présumée),8660.6,non précisé par la source,200.1,2.31,,11.29,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
+1989,1983 (présumée),9589.8,non précisé par la source,287.8,3.0,,14.79,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
+1990,1983 (présumée),10815.7,non précisé par la source,325.7,3.01,10.24,15.01,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
+1991,1983 (présumée),12028.8,non précisé par la source,400.9,3.33,11.41,16.27,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
 1992,1983,13706.0,non précisé par la source,443.4,3.24,12.13,15.78,"UNdata, National Accounts Official Country Data, tableau 4.1, série 30 (SCN 1968 (base 1983))"
 1993,1983,14663.0,non précisé par la source,479.2,3.27,11.94,15.56,"UNdata, National Accounts Official Country Data, tableau 4.1, série 30 (SCN 1968 (base 1983))"
 1994,1983,15814.0,non précisé par la source,589.3,3.73,13.78,17.95,"UNdata, National Accounts Official Country Data, tableau 4.1, série 30 (SCN 1968 (base 1983))"
@@ -28,13 +28,13 @@ Année,Base du PIB,PIB de cette base (MD courants),PIB recalculé pour le passé
 2001,1997,31746.5,oui,1019.8,3.21,14.15,16.39,"UNdata, National Accounts Official Country Data, tableau 4.1, série 100 (SCN 1993 (base 1997))"
 2002,1983,29923.8,non précisé par la source,1044.9,3.49,13.9,16.25,"Les Comptes de la nation, édition 2002-2006 (base 1983)"
 2002,1997,32901.4,oui,1044.9,3.18,13.9,16.25,"UNdata, National Accounts Official Country Data, tableau 4.1, série 100 (SCN 1993 (base 1997))"
-2002,non rattachée (ministère des Finances),32112.0,non précisé par la source,1044.9,3.25,13.9,16.25,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
+2002,non rattachée (ministère des Finances),32112.0,non précisé par la source,1044.9,3.25,13.9,16.25,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
 2003,1983,32170.2,non précisé par la source,1073.1,3.34,13.53,16.18,"Les Comptes de la nation, édition 2003-2007 (base 1983)"
 2003,1997,35373.3,oui,1073.1,3.03,13.53,16.18,"UNdata, National Accounts Official Country Data, tableau 4.1, série 100 (SCN 1993 (base 1997))"
-2003,non rattachée (ministère des Finances),34630.0,non précisé par la source,1073.1,3.1,13.53,16.18,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
+2003,non rattachée (ministère des Finances),34630.0,non précisé par la source,1073.1,3.1,13.53,16.18,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
 2004,1983,35216.8,non précisé par la source,1150.4,3.27,13.49,15.86,"Les Comptes de la nation, édition 2004-2008 (base 1983)"
 2004,1997,38838.6,oui,1150.4,2.96,13.49,15.86,"UNdata, National Accounts Official Country Data, tableau 4.1, série 100 (SCN 1993 (base 1997))"
-2004,non rattachée (ministère des Finances),37601.2,non précisé par la source,1150.4,3.06,13.49,15.86,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
+2004,non rattachée (ministère des Finances),37601.2,non précisé par la source,1150.4,3.06,13.49,15.86,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"
 2005,1983,37751.2,non précisé par la source,1211.64,3.21,13.18,15.33,"Les Comptes de la nation, édition 2004-2008 (base 1983)"
 2005,1997,41871.0,non,1211.64,2.89,13.18,15.33,"Les Comptes de la nation, édition 2005-2009 (base 1997)"
 2006,1983,41384.7,non précisé par la source,1254.9,3.03,12.58,14.82,"Les Comptes de la nation, édition 2004-2008 (base 1983)"
@@ -69,4 +69,4 @@ Année,Base du PIB,PIB de cette base (MD courants),PIB recalculé pour le passé
 2023,2015,149793.6,non,3809.4,2.54,7.83,10.01,"Les Comptes de la nation, édition 2021-2025 (base 2015)"
 2024,2015,159852.7,non,3983.8,2.49,7.78,9.55,"Les Comptes de la nation, édition 2021-2025 (base 2015)"
 2025,2015,171642.1,non,4237.5,2.47,8.07,9.47,"Les Comptes de la nation, édition 2021-2025 (base 2015)"
-2025,non rattachée (ministère des Finances),172614.0,non précisé par la source,4237.5,2.45,8.07,9.47,Indicateurs des finances publiques 2025 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)
+2025,non rattachée (ministère des Finances),172614.0,non précisé par la source,4237.5,2.45,8.07,9.47,"Indicateurs des finances publiques, LF 2026 (PIB déduit : déficit en millions de dinars ÷ déficit en % du PIB)"

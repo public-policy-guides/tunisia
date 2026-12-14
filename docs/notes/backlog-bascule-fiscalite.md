@@ -40,7 +40,12 @@
 
 7. **Séries budgétaires coloniales (1891-1969)** — fichiers du papier « Fiscal Capacity and Dualism
    in Colonial States » (Cogneau, Dupraz, Mesplé-Somps, JEH 2021), reçus des auteurs le 07/12/2026 et
-   rangés hors dépôt (dossier de données de la diffusion) tant que la licence n'est pas accordée.
+   rangés hors dépôt (dossier de données de la diffusion). **Licence acquise le 08/12/2026** (D. Cogneau, par mail) :
+   reprise des séries sous CC BY-SA 4.0 en citant l'article JEH 2021 et le dépôt openICPSR 133361 ; FrEmpireMiliSub.dta
+   reçu le même jour. Recoupement Tunisie avec les comptes publiés (sources-afrique-ouest, backlog-cogneau-tunisie.md) :
+   pas d'omission notable ; mais leurs « recettes fiscales » rangent timbre et enregistrement (16-25 % des impôts) en
+   monopoles → corriger avant tout usage pour la structure de l'impôt ; 1924-1925 tirées du budget prévisionnel ;
+   série publiée continue 1893-1955 sourcée page par page disponible (feuille « Série publiée 1893-1955 »).
    `FrEmpirePubFin.xlsx` : Tunisie, 74 années de 1891 à 1969, dépenses par fonction, recettes par
    type d'impôt, subventions, emprunt, population, déflateur, PIB par tête (F 1937 PPA, par tête) ;
    `FrEmpirePersonnel.xlsx` : effectifs et salaires publics, 5 années. À intégrer au compte des APU

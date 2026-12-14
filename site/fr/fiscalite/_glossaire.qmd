@@ -1,4 +1,4 @@
-<!-- Fichier généré par scripts/build_glossary.py — ne pas éditer. Source : precis/glossaire.yml -->
+<!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->
 
 # Glossaire {.unnumbered}
 
@@ -112,7 +112,7 @@ Personne qui réalise des opérations soumises à la taxe sur la valeur ajoutée
 
 *Source de la définition :* [@loi-88-61-tva, art. 2]
 
-*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Option pour la qualité d'assujetti](#g-option-assujettissement), [Chiffre d'affaires imposable](#g-chiffre-affaires-imposable)
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Option pour la qualité d'assujetti](#g-option-assujettissement)
 
 *Références :* [@loi-88-61-tva]
 
@@ -288,18 +288,6 @@ Marque apposée sur chaque bouteille de vin, immédiatement après le remplissag
 
 *Références :* [@decret-97-1368-regime-alcools] [@decret-pres-2022-545-capsule-vins]
 
-## Chiffre d'affaires imposable {#g-chiffre-affaires-imposable}
-
-[العربية → رقم المعاملات الخاضع](../../ar/fiscalite/_glossaire.html#g-chiffre-affaires-imposable)
-
-Assiette de la taxe : montant des opérations imposables, tous frais et droits compris, à l'exclusion de la taxe elle-même.
-
-*Source de la définition :* [@loi-88-61-tva, art. 6]
-
-*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Assujetti](#g-assujetti), [Fait générateur de la TVA](#g-fait-generateur-tva)
-
-*Références :* [@loi-88-61-tva]
-
 ## Code d'incitations aux investissements {#g-code-incitations-investissements}
 
 [العربية → مجلة تشجيع الاستثمارات](../../ar/fiscalite/_glossaire.html#g-code-incitations-investissements)
@@ -352,7 +340,7 @@ Commerçant qui vend des produits en l'état et dont le chiffre d'affaires annue
 
 *Terme officiel :* [@lf-1996, art. 43]
 
-*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Assujetti](#g-assujetti), [Commerçant grossiste](#g-commercant-grossiste), [Chiffre d'affaires imposable](#g-chiffre-affaires-imposable)
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Assujetti](#g-assujetti), [Commerçant grossiste](#g-commercant-grossiste)
 
 *Références :* [@lf-1996] [@loi-88-61-tva]
 
@@ -476,7 +464,7 @@ Impôt progressif sur le revenu global des personnes physiques, qui surmontait l
 
 *Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Barème de l'impôt sur le revenu](#g-bareme-irpp), [Taux marginal](#g-taux-marginal)
 
-*Références :* [@loi85-109-lf1986] [@decret86-1188] [@loi-irpp-is-1989]
+*Références :* [@loi85-109-lf1986] [@loi-irpp-is-1989]
 
 ## Contribution sociale de solidarité (CSS) {#g-css}
 
@@ -932,7 +920,7 @@ Obligation faite aux commerçants assujettis à la taxe sur la valeur ajoutée q
 
 *Source de la définition :* [@loi-88-61-tva, art. 5]
 
-*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Livraison à soi-même](#g-livraison-a-soi-meme), [Chiffre d'affaires imposable](#g-chiffre-affaires-imposable)
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Livraison à soi-même](#g-livraison-a-soi-meme)
 
 *Références :* [@loi-88-61-tva]
 
@@ -1114,7 +1102,7 @@ Impôt direct et progressif frappant le revenu net global des personnes physique
 
 *Source de la définition :* [@loi-irpp-is-1989]
 
-*Voir aussi :* [Barème de l'impôt sur le revenu](#g-bareme-irpp), [Taux marginal](#g-taux-marginal), [Assiette fiscale](#g-assiette-fiscale), [Contribution sociale de solidarité](#g-css), [Retenue à la source](#g-retenue-a-la-source), [Régime forfaitaire d'imposition](#g-regime-forfaitaire)
+*Voir aussi :* [Barème de l'impôt sur le revenu](#g-bareme-irpp), [Taux marginal](#g-taux-marginal), [Assiette fiscale](#g-assiette-fiscale), [Contribution sociale de solidarité](#g-css), [Retenue à la source](#g-retenue-a-la-source)
 
 *Références :* [@loi-irpp-is-1989]
 
@@ -1254,7 +1242,7 @@ Montant plancher d'impôt annuel, calculé en pourcentage du chiffre d'affaires 
 
 *Terme officiel :* [@lf-2014, art. 48]
 
-*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Barème de l'impôt sur le revenu](#g-bareme-irpp), [Régime forfaitaire d'imposition](#g-regime-forfaitaire)
+*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Barème de l'impôt sur le revenu](#g-bareme-irpp)
 
 *Références :* [@code-irpp-is-1990] [@lf-2014]
 
@@ -1590,9 +1578,9 @@ Prélèvement de l'impôt opéré par celui qui paie une somme, pour le compte d
 
 *Source de la définition :* [@loi-irpp-is-1989]
 
-*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Contribution sociale de solidarité](#g-css), [Taxe sur la valeur ajoutée](#g-tva), [Crédit de taxe sur la valeur ajoutée](#g-credit-tva), [Retenue à la source libératoire](#g-retenue-liberatoire), [Retenue à la source définitive et non restituable](#g-retenue-definitive-non-restituable)
+*Voir aussi :* [Impôt sur le revenu des personnes physiques](#g-irpp), [Contribution sociale de solidarité](#g-css)
 
-*Références :* [@loi-irpp-is-1989] [@lf-2016] [@code-irpp-is-1990]
+*Références :* [@loi-irpp-is-1989] [@code-irpp-is-1990]
 
 ## Retenue à la source définitive et non restituable {#g-retenue-definitive-non-restituable}
 
@@ -2252,7 +2240,7 @@ Mode de liquidation applicable aux ventes, par des commerçants assujettis, de p
 
 *Terme officiel :* [@loi90-111-lf1991, art. 34]
 
-*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Assujetti](#g-assujetti), [Chiffre d'affaires imposable](#g-chiffre-affaires-imposable)
+*Voir aussi :* [Taxe sur la valeur ajoutée](#g-tva), [Assujetti](#g-assujetti)
 
 *Références :* [@loi90-111-lf1991] [@lf-2016] [@dgelf-code-tva-2023]
 

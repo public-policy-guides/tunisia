@@ -1,6 +1,6 @@
 {
  "#resultats": {
-  "index.qmd": "df7be2374fb6a1600ce843d7aab7aa41129e87d6"
+  "index.qmd": "7af5dbe71ad478f4249a845f15b2508c63c27fdc"
  },
  "index.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
@@ -15,9 +15,11 @@
   "data/seriescache/raccord-scn-1968-1993-2008.csv": "e9fabca2f85ac7323b132dc81042495701620125",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "scripts/couverture_comptes.py": "d8913c419ef28d880e29c7d9a55d3a84fba4dede",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/libelles_comptes.py": "f8d257551fdbdd864115602ba76c66d792f974bc",
   "scripts/passage_comptes.py": "7f8d2a797e20490dd68e1b0d77b9052bdba43b11",
-  "scripts/reconstruire_comptes.py": "92b3115fd5f8d2aef6cc2af521fed865f6804c02",
+  "scripts/reconstruire_comptes.py": "e91e402646202d6475286050c7c421b07f4c661c",
+  "site/ar/libelles-comptes.csv": "aa8a063951dfad7218336f0261b0a05b8290bab5",
   "site/fr/annee-reference.yml": "a9bc426d7c72ad682528bd18cfc05becbbfe2271",
   "site/fr/compte-apu-controles.csv": "5a91ae781cbb721d6d44db5db61e43735f8f4ba4",
   "site/fr/compte-apu-flux.csv": "68fdad15a93d4578ae328327279d464d53c26289",
@@ -27,7 +29,7 @@
   "site/fr/compte-couverture-controles-echec.csv": "efd18a1521768618d5df6e58fcc2cbba98de2b5e",
   "site/fr/compte-couverture-operations-exclues.csv": "2eb83a4d4c30666d6d6083d269419b04acf00270",
   "site/fr/echanges/figdata/fig_echanges_familles.csv": "f91b695fdb68c18123f1467d5eee27d774e0685b",
-  "site/fr/echanges/figdata/fig_echanges_familles.csv.yml": "5ec468970264bfcb4b24766f317c95b40dcb4d3e",
+  "site/fr/echanges/figdata/fig_echanges_familles.csv.yml": "ff892c2fca64ab69526fca6642ea0bea66e168f9",
   "site/fr/echanges/figures/echanges.py": "a963b59f68da995ab8eddfdc7a890295b424fc20",
   "site/fr/encadres-comptes/exportations-biens.md": "85341aab6ab952c9fa36b19b8d981e118d1daa05",
   "site/fr/encadres-comptes/exportations-services.md": "5cd66e4c34f1506ecadc2c78cc6b87029fabe08b",

@@ -1,10 +1,10 @@
 {
  "#resultats": {
-  "_aides.qmd": "ffa7d9ffce1eb57412c62560c9c70f1544c61a2c",
-  "_depense.qmd": "c297a8328d1b02118a228478797e0041b44061ba",
-  "_histoire.qmd": "e3e5b10dfeb708fbc7d87eced141c42b6d62e14a",
-  "_scolaire.qmd": "fb57f1226c027476be8fbe7b8b5deafc1b003739",
-  "_superieur.qmd": "94593aac488ea07e233d99f4fb4a57bdfaae3ff3"
+  "_aides.qmd": "3b04fa47815c09d76376429a36b6ea23ffc41be4",
+  "_depense.qmd": "6d4845730676bc2074e43e5c44825ac1d3c972bd",
+  "_histoire.qmd": "7728a74b705ff57cfbcbfcd849489aaaa62808eb",
+  "_scolaire.qmd": "6a3ae3a70437278152d224eae64715da85110474",
+  "_superieur.qmd": "b8f14dec925bb93efa8d1c2eebe1edfc3c10325c"
  },
  "_aides.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
@@ -19,7 +19,7 @@
   "data/seriescache/education-personnels-fonction-publique.csv": "4274ad43d831eba4778ccdd4ed9b043e1a4d1ce9",
   "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_boursiers.csv": "e6e58f08cde0cf7f739d2d2a3ebacda71ec1e042",
   "site/fr/education/figdata/fig_educ_boursiers.csv.yml": "f20df352e5a0307274e6267ddf33e8419c930b7d",
   "site/fr/education/figdata/fig_educ_communes.csv": "c9eb972230fecba5ad7e486ead0401d61d5f1d5c",
@@ -49,7 +49,7 @@
  "_depense.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_communes.csv": "c9eb972230fecba5ad7e486ead0401d61d5f1d5c",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "a5c9284bb5674a4365233c9c647ed11e191f69b4",
@@ -78,7 +78,7 @@
   "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "docs/notes/relecture-entreprises-publiques/offices.json": "56f6be098a71f4d263020f1e3add8a361a2895b6",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_communes.csv": "c9eb972230fecba5ad7e486ead0401d61d5f1d5c",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "a5c9284bb5674a4365233c9c647ed11e191f69b4",
@@ -94,7 +94,7 @@
   "site/fr/education/figdata/fig_educ_eleves.csv": "9de44293e40c35d630c3fb4edc94de0b250f0e1c",
   "site/fr/education/figdata/fig_educ_eleves.csv.yml": "ac2c23a30c63fa394fed9b40bebf6d64cedd3188",
   "site/fr/education/figdata/fig_educ_histoire_frise.csv": "1ab3dbd77d56e0498dbccea8fb3b7b0b6e6b0647",
-  "site/fr/education/figdata/fig_educ_histoire_frise.csv.yml": "da44940173e8d0935d4ab56a1f68cd8bdb4c1d70",
+  "site/fr/education/figdata/fig_educ_histoire_frise.csv.yml": "39887b0ed1828be1d038563da16e7d709c46b768",
   "site/fr/education/figures/fig_educ_depense.py": "6cf71acbac9255d33fa388cdeab64fac7b50bf2a",
   "site/fr/education/figures/fig_educ_depense_donnees.py": "a0701ab1f542a7f7492e41fcec9a872187115e7d",
   "site/fr/education/figures/fig_educ_eleves.py": "d90779e7d3233e0ea899211eb941e3b1cf9e092e",
@@ -103,7 +103,7 @@
  "_scolaire.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_scolaire_bac.csv": "a614b0db88b720cd13bc7b06bf8cd0e09fd7c6d9",
   "site/fr/education/figdata/fig_educ_scolaire_bac.csv.yml": "b8adecd5e14f08821e99e9f997f2752197e58bd1",
   "site/fr/education/figdata/fig_educ_scolaire_flux.csv": "ded2e53164f033a35735347527488b97220a734f",
@@ -114,7 +114,7 @@
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/education-superieur-diplomes.csv": "2695518f4320a5d7ba9b4b232ff773f5444291cf",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "site/fr/education/figdata/fig_educ_communes.csv": "c9eb972230fecba5ad7e486ead0401d61d5f1d5c",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "a5c9284bb5674a4365233c9c647ed11e191f69b4",

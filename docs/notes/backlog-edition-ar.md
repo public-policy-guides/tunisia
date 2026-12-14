@@ -5,6 +5,67 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **Session du 14/12 (édition arabe, option A : clore le lot indexé)** — état NON COMMITÉ :
+  - Index : `local_site/` (rendu local, 2 130 fichiers, 283 Mo, « non suivi » selon `pivots.lock.yml`)
+    retiré de l'index et ajouté à `.gitignore` ; `uv.lock` monté au socle `e44e783` (le mode
+    `glossaire_annexe: par_volume` des `structure-*.yml` n'existe pas dans `a1dda9b`) ; les deux indexés.
+  - **Piège de la reconstruction type CI** : `scripts/figtools.py::_lang()` déduit la langue du cwd
+    (`-ar/` ou `/ar/` dans le chemin). Une copie dans `/tmp/ci-ar` rend donc **tout en arabe** (pages FR
+    à onglets « الرسم البياني », golden en « prose perdue »). Reconstruire dans un dossier neutre
+    (`/tmp/ci-lot`). Le golden de l'index n'est pas encore recapturé (voir relais de fin de session).
+  - L'assemblage purge le gel de 32 pages FR et 15 AR (« donnée lue modifiée ») : la CI les re-rendra.
+    Mieux : commiter les `_freeze` rafraîchis par un rendu local.
+  - Traduit à la main (clé GEMINI absente ; travail dans l'arbre, **pas dans l'index**) :
+    `ar/fiscalite/_impot_revenu.qmd` (héritage colonial + toute la section `#sec-irpp-foncier-protectorat`,
+    vigne, décimes, Fonds viticole ; ancre `{#sec-irpp-agricole}` ajoutée au titre AR de la catégorie III ;
+    `figures/protectorat_poids.py` copié de FR ; 23 notices FR copiées dans `site/ar/references.json`) ;
+    mode « différence » par des rédacteurs : `cotisations_sociales/_maladie,_pensions,_regimes`,
+    `caisses/_histoire,_statut_cadre,index,_etat_caisses`, `fiscalite/index,_impot_societes`.
+    `socle-traduire difference` continue de les lister (base = archive) : recaler la base.
+  - Termes JORT arabe relevés (terminologue, pièces dans `~/projets/PDFs-legislation-tunisie/PDFs/JORT/`) :
+    décime = **دسيم** (décret 30/6/1956 art. 13, JORT ar n° 52 p. 1176-1177 ; « ديسيم » LF 1965 p. 1812) ;
+    demi-décime = « زيادة خمسة في المائة » (LF 1968 art. 7, p. 2246 ; LF 1981 art. 38) ; Fonds viticole =
+    **مال خاص بالكروم** (1956, p. 633-634), puis **صندوق غراسة الكروم** (1971, p. 412) ; surtaxe =
+    **المعلوم الإضافي للأداء على الكروم** ; Office du vin = ديوان الخمر / ديوان الخمور ; valeur moyenne =
+    قيمة متوسطة للخمر عند الإنتاج ; impôt sur les olives = الأداء على حبوب الزيتون ; impôt agricole =
+    الأداء الفلاحي ; « Fiscalité agricole » = الجباية الفلاحية ; bénéfice net agricole = النتائج الفلاحية
+    الصافية. **Glossaire** : `demi-decime` passé à « نصف دسيم » (synonymes « زيادة خمسة في المائة », ancien
+    « نصف العشر الإضافي » ; fait 14/12, non commité) ; reste à ajouter une entrée `decime` « دسيم ». À confirmer à l'image : intertitre LF 1969 et LF 1971 art. 31 (OCR seul).
+  - Termes posés sans pièce (à relire) : « الباتيندة » (patente), « قرض أداء » (crédit d'impôt, LF 1989
+    art. 60), « الأداء الشخصي (الاستيطان) », « المعلوم على القيمة الكرائية ».
+  - Liens AR vers des sections encore absentes : `../series-longues.html#sec-sl-protectorat` (section non
+    traduite) ; `#sec-soins-histoire-1951`, `#sec-soins-histoire-1972` (`prestations_sociales/_soins`),
+    `#sec-te-2026` (`_timbre_enregistrement`) ; pages sans édition AR : `entreprises_publiques/_transferts`,
+    `_emploi_comptes`, `annexe-budget-etat`, `annexe-pib` ; encadré AR `passage-impots_courants` à engendrer.
+  - Harmonisations signalées par les rédacteurs : `libelles-comptes.csv` donne المساهمات الاجتماعية pour
+    D.61 (contraire aux consignes) ; « السعر الجملي » → « النسبة الجملية للاشتراكات », « القطاع العمومي » →
+    « القطاع العام » (volume cotisations) ; IS : « الحد الأدنى للضريبة » vs glossaire « الضريبة الدنيا »,
+    « المادة » vs « الفصل », « سعر » vs « نسبة » ; glossaire « الأداءات المباشرة » vs consignes « الضرائب
+    المباشرة ». Termes proposés : سندات التجهيز, منح الاستغلال, المداخيل الفنية, الحجز بعنوان الجراية,
+    وزارة الحماية الاجتماعية.
+  - `series-longues.qmd` : sections `#sec-sl-protectorat`, Cogneau et al., série reconstituée, raccord
+    portées (rédacteur, cellules testées à part, pas de rendu complet ; 6 notices copiées dans
+    `site/ar/references.json`). À trancher : « chapitre » du budget = « الفصل » dans
+    `site/fr/figures/series_longues.py` (`_AR`, `LIB_PRES_AR`) mais « الباب » dans le texte ; « ت.س. » (RA)
+    dans `md_raccord` ; colonne « source » et lettres A/C/B de `md_protectorat` restées en français ;
+    à relire : مُكمِّش الأسعار, معاليم الدلالة, الأداءات والمحاصيل غير المباشرة.
+  - **Report → socle** (`socle.glossaire.synchroniser_volume`, mode `par_volume`) : les `retenues` d'un
+    volume AR ajoutent ses ancres propres à celles du volume FR, mais `rendre_qmd_volume` émet alors le
+    lien de bascule `../../fr/<slug>/_glossaire.html#g-<id>` même si l'entrée n'existe pas côté FR →
+    recette en ÉCHEC (« liens de glossaire morts »). Cas rencontré : `g-chiffre-affaires-imposable`
+    (lien retiré du FR, resté dans `ar/fiscalite/_tva.qmd`) ; contourné en retirant le lien AR (aligné sur
+    le FR, indexé). Correctif socle : bascule avec lien seulement pour les ids présents dans les ancres
+    de l'édition de référence, sinon équivalent sans lien.
+  - **Reste à traduire** (`socle-traduire etat`, 14/12) : 59 pages-relais (volumes agriculture,
+    marche_travail, compensation, finances_locales, sante sans traduction) ; chapitres R à retraduire :
+    remunerations_publiques (5), fiscalite `_droits_consommation`, `_impot_revenu` (reste du chapitre),
+    `_tva`, prestations_sociales (5) ; M : retraites `_secteur_prive`, `_secteur_public` ; 13 volumes FR
+    seuls. Volume total ≈ 2 M caractères source : exige la clé GEMINI (budget à décider par l'humain).
+
+- **Section `#sec-sl-protectorat` de `series-longues` absente de l'édition arabe** (chantier période coloniale,
+  2026-12-11) : la section FR est rédigée ; les libellés arabes des fonctions sont prêts dans
+  `site/fr/figures/series_longues.py` (`_AR`, `LIB_PRES_AR`, `md_raccord`, `md_protectorat`), à relire par le
+  terminologue, puis traduire la prose dans `site/ar/series-longues.qmd` (détail : `backlog-periode-coloniale.md`).
 - **Reports de traduction du chantier période coloniale (2026-12-13)** : `_impot_revenu.qmd`, deux phrases nouvelles
   du paragraphe « Après l'indépendance » (LF 1971, fiscalité agricole ; LF 1989, art. 60) ; `series-longues.qmd`, phrase
   modifiée sur 1918 (« coquille de la *Statistique générale* au chapitre I… »), si la section y est traduite un jour
@@ -22,7 +83,8 @@ Git laissé prêt, non committé.
   (`1c11dc4`) reflète désormais l'arabe **commité** (sans اشتراك) et les glossaires produits par le socle `a1dda9b` ;
   au commit du lot indexé, recapturer le golden (reconstruction type CI) et monter le verrou du socle si `par_volume`
   l'exige, sinon le déploiement échouera de nouveau.
-- **Résumés d'accueil manquants (5 volumes)** : marche_travail, finances_locales, sante,
+- **[fait 14/12, non commité, à relire par un arabophone]** résumés AR traduits des résumés FR de
+  `structure-fr.yml` et posés dans `structure-ar.yml`. Ancien point : **Résumés d'accueil manquants (5 volumes)** : marche_travail, finances_locales, sante,
   compensation, agriculture n'ont pas de résumé arabe au précis (l'index AR n'en liste que 6).
   `structure-ar.yml` leur met `resume: ''`. À compléter si le précis AR fournit ces résumés.
 - **Plan arabe aligné sur le plan par les comptes (lot D, 2026-12-05)** : `structure-ar.yml` a les
@@ -325,9 +387,224 @@ Git laissé prêt, non committé.
 - Branche locale `sauvegarde-commits-melanges` : à supprimer après accord.
 
 - 2026-12-08 — Décision « cotisation » : **مساهمة/المساهمات** (non اشتراك) pour le volume, tranchée par cohérence avec _bilan, _assiette, _regimes… (≈ 140 occurrences) ; usage mixte au JORT (« مساهمة الأعراف في النظام القانوني », mais اشتراكات aussi). `_accidents_travail` harmonisé et relu (≈ 60 retouches, dont 6 dates fausses du modèle). **Glossaire NON harmonisé** : la retouche du terminologue (اشتراك المضمون, الاشتراك الإضافي, قاعدة الاشتراك → مساهمة…, `a_eviter`, 25 blocs) a été annulée car elle réécrivait des citations de décrets («اشتراكات المضمونين», art. 42) sans lecture des textes arabes ; copie dans /tmp/glossaire-avant-revert.yml (temporaire).
+  - [ ] **Pièces lues (juriste, 2026-12-08, OCR Tesseract `ara` des PDF JORT du corpus local)** :
+    le JORT arabe dit **اشتراك/الاشتراكات** pour « cotisation », côté salarié comme côté employeur.
+    95-1166 art. 10 « إشتراكات المضمونين » (JORT n° 55 du 11/07/1995, p. 1479) ; 89-107 art. 9
+    « اشتراكات المضمونين » (JORT n° 4 du 17/01/1989, p. 98) ; 2002-104 art. 4 « اشتراكات المضمونين
+    الاجتماعيين » (JORT n° 106 du 31/12/2002, p. 3839) ; 60-30 art. 41-43 « معلوم الاشتراك » (JORT
+    n° 57, déc. 1960, page et jour illisibles) ; 95-538 « نسب اشتراكات أصحاب العمل » (JORT n° 30 du
+    14/04/1995, p. PDF 7, **contre-vérifié**). مساهمة n'apparaît qu'en variante pour le décompte des
+    trimestres (« المساهمات الفعلية », 95-1166 art. 17/23, 2002-104) et dans « مساهمة الأعراف ».
+    L'hypothèse « اشتراك = salarié, مساهمة = employeur » est **infirmée**. Le choix مساهمة du
+    2026-12-08 va donc **contre le JORT**. **Décision humaine** : (a) revenir à اشتراك dans tout le
+    volume (_bilan, _assiette, _regimes, _accidents_travail… ≈ 140 occurrences ; on peut repartir
+    de /tmp/glossaire-avant-revert.yml pour le glossaire), citations verbatim, مساهمة gardé en variante
+    pour « المساهمات الفعلية » ; ou (b) garder مساهمة dans le volume avec une note.
+    Pages : 95-1166 (base 1486-89, édition AR 1479-80) et 2002-104 (base 3187-90, édition AR
+    3839-41) — **pas une erreur** : la base suit l'édition française (voir le bloc tunisia-data).
+    « الصيد بالجرّ » et « الزراعة البستانية المكشوفة » ne sont pas
+    attestés dans 95-538 (on y lit « الزراعات السقوية في الحقول »).
+  - [x] **Décision (a) appliquée (2026-12-08, non commité)** au volume `cotisations_sociales`
+    (chapitres, tables `.md`/`.liens.yml`) et à `glossaire.yml` (28 entrées, anciennes formes en
+    `a_eviter`), par 4 terminologues, occurrence par occurrence contre le FR ; parité du volume :
+    0 divergence nouvelle (`--compare-to` HEAD). **Règle retenue, sur pièces** : FR « cotisation »
+    → اشتراك (CNSS : 60-30, 89-107, 95-538, 95-1166, 2002-104) ; FR « contribution » du secteur
+    public → **مساهمة**, mot de la loi 85-12 (JORT n° 20 du 12/03/1985, p. 365-366 : art. 8
+    « مساهمة يتحملها العون والمشغل », art. 9, 13, titre III « المساهمات ») ; contribution de l'État,
+    CSS, participations → مساهمة ; les citations suivent le mot du texte cité (le décret 74-499,
+    art. 5 b, dit « جملة مساهمات الأعراف والعملة », JORT n° 30 du 30/04/1974, p. 1009 : repris
+    tel quel dans `_pensions`). **Constat** : les « citations » arabes des chapitres sont des
+    traductions du FR, pas le texte du JORT (95-538 art. 3 rétabli dans `_accidents_travail` l. 74) ;
+    les autres sont à confronter au JORT au fil de l'eau. Titres du volume et de la partie IV
+    corrigés dans `structure-ar.yml` (accueil et plans régénérés). Instantanés de tables : la
+    retouche d'en-tête est admise par `RETOUCHES_AR` de `tests/test_identite_precis.py` ; les copies
+    identiques de `prestations_sociales` (cnrps_maladie, perte_emploi, prevoyance_pensionnes) et de
+    `remunerations_publiques` (cnrps_retraite) ont reçu la même retouche, **volumes non re-rendus**.
+  - [ ] Restes du chantier « cotisation » : (1) [fait 2026-12-08, voir plus bas] les `_glossaire.qmd` et infobulles des volumes AR
+    sont des copies de l'ancien `build_glossary.py` du précis (sous-ensemble par volume), non
+    régénérées par `socle-structurer` (pas de clé `glossaire:` dans `structure-ar.yml`) : le
+    glossaire publié garde l'ancien terme tant que la régénération par volume n'est pas branchée ;
+    (2) [fait] titres dans `structure-ar.yml` ; (3) « مساهمة
+    الأعراف » des programmes d'emploi (glossaire : cides, contrat-emploi-formation,
+    prise-en-charge-contribution-patronale) et « قاعدة المساهمة » (`_autres_branches` l. 83) à
+    confronter au JORT ; (4) péréquation (loi 2001-123 art. 86, 97), contribution des retraités
+    (décret 2007-1406) et art. 10 de la loi 85-12 : OCR à faire ; (5) `cnrps_employeur`
+    (« Contribution ») vs `cnrps_maladie` (« Part » → اشتراك) : harmoniser le FR ? ; (6) [sans objet] pages
+    de la base (85-12 359-365, 74-499 915-919) = édition FR ; 365-366 et 1009 = édition AR.
+  - [x] **Glossaire par volume branché (2026-12-08, non commité)** : `glossaire: ../glossaire.yml`
+    + `glossaire_annexe: par_volume` dans `structure-fr.yml` et `structure-ar.yml` ; le socle
+    (`socle.glossaire.synchroniser_volume`, non commité) régénère `_glossaire.qmd` et infobulles de
+    chaque volume à chaque `socle-assembler`, même `--sans-rendu` : notions ancrées par le volume FR
+    (`.qmd` + `tables/*.md`) et par le volume lui-même, bascule FR ⇄ AR (équivalent sans lien si
+    l'autre édition du volume n'existe pas : cadre, consommation, echanges, investissement avaient
+    des liens morts). `glossaire.yml` complété depuis le précis : 985 champs `source_definition` /
+    `source_traduction` et 198 entrées manquantes (fiscalité surtout ; 866 entrées). Sortie
+    identique à l'ancien `build_glossary.py` à l'en-tête près, hors notions modifiées dans les
+    repères. **Attention** : le venv des repères prend le socle sur git ; tant que le socle n'est pas
+    poussé et le verrou mis à jour, rendre avec `uv run --with-editable ../../socle-socio-fiscal
+    socle-assembler …` (sinon l'ancien socle ignore `glossaire_annexe` et écrit le glossaire complet
+    dans chaque volume). Volumes AR rendus avec le nouveau socle : cotisations_sociales, retraites,
+    caisses, prestations_sociales, remunerations_publiques, fiscalite (seul avertissement : le connu
+    `@tbl-cot-avantages-exclus`). **Volumes FR non re-rendus** (glossaires FR régénérés).
+  - [x] **« cotisation » → اشتراك étendu aux autres volumes (2026-12-08, non commité)**, par
+    6 terminologues, occurrence par occurrence contre le FR : retraites (_secteur_public ≈ 47 lignes,
+    _secteur_prive ≈ 70, index 9), caisses (22), prestations_sociales (20), remunerations_publiques
+    (11), fiscalite/index (7). Parité globale : 0 nouvelle (`--compare-to HEAD`), tests 90 OK. Tables
+    relues : leurs مساهمة rendent toutes « contribution » ou « non contributive » (rien à changer).
+    Consigne ajoutée dans `docs/traduction-consignes-ar.md` (مساهمة proscrit pour « cotisation »).
+  - [ ] Cas douteux laissés par les terminologues, à trancher : fiscalite/_impot_revenu l. 92-100
+    « cotisation effective » (CPE, impôt) rendue المساهمة الفعلية ; remunerations_publiques/
+    _regime_indiciaire l. 175, 219 « retenue pour pension » rendue اشتراك (اقتطاع ?) et l. 169
+    « la contribution » (loi 85-12) ; caisses/_etat_caisses l. 29 (« sa contribution » à côté de
+    « التي تدفع الاشتراكات ») et _histoire l. 50 (المساهمين = « tributaires », المنخرطين ?) ;
+    prestations_sociales/_autres_risques l. 146 « frais d'adhésion de 0,5 % » (مساهمة) et titre de
+    figure l. 152 ; retraites/index l. 221 « remboursement des contributions » ; retraites/
+    _secteur_public l. 219, 755 « péréquation cotisée » ; liens « Cotisations sociales » restés en
+    français dans ar/retraites/_secteur_public l. 221, 230, 264.
+  - [x] **Citations confrontées au JORT arabe (juriste, 2026-12-08, lecture des pages en image)** et
+    remplacées par le texte du JORT dans les chapitres AR (non commité) : _secteur_public (LF 2002 =
+    loi 2001-123 art. 86, JORT n° 104 du 28/12/2001 p. 4962 ; loi 2007-43 art. 2, JORT n° 51 du
+    26/06/2007 p. 2255 ; loi 85-12 art. 10, 11, 36, JORT n° 20 du 12/03/1985 p. 365-368 ; décret
+    2007-2009 art. 2 et 8, JORT n° 65 du 14/08/2007 p. 2932-2934 ; décret 88-1442 art. 3, JORT n° 54
+    de 1988 p. 1126 : **الاشتراكات** au secteur public), _secteur_prive (décret 82-1359 art. 19,
+    JORT n° 66 de 1982 p. 2369 : « شارك » ; décret 96-1797 art. 1, JORT n° 82 du 11/10/1996 p. 2315 :
+    الإشتراكات ; décret 2002-916 art. 22, JORT n° 35 du 30/04/2002 p. 1213 : فترات الاشتراك),
+    caisses/_comptes_regimes (loi 60-30 art. 10, 22, 23, JORT n° 57 de 1960 p. 1939-1940 :
+    اشتراكات, معلوم الاشتراك ; décret 76-3 art. 12-13, JORT n° 1 de 1976 p. 5 : اشتراكات ; loi 86-86
+    art. 21, JORT n° 49 de 1986 p. 978 : المساهمات), fiscalite (loi 88-145 art. 35, JORT n° 87 de
+    1988 p. 1774 : « المساهمة الراجعة لصندوق النهوض بالمسكن » ; code IRPP/IS art. 11 II, JORT n° 1
+    de 1990 p. 4 : « الإسهامات المضافة »). Localisateur corrigé en FR et en AR :
+    `[@loi2007-43, art. 2 (art. 37 nouveau)]`. Parité 0 nouvelle, tests 90 OK, rendus AR
+    (retraites, caisses, fiscalite) et FR (retraites) refaits. Volumes FR tous re-rendus (glossaires) : seuls avertissements, préexistants, les renvois `@sec-rsna-anticipes`, `@sec-rtns-reforme-*` vers des titres `.unnumbered` de retraites/_secteur_prive. Comptes rendus : /tmp/ocr (temporaire).
+  - [x] **Suites a, c, f traitées (juriste + application, 2026-12-08, 2e session, non commité)** ;
+    (b) et (e) : voir le bloc « Tranché et appliqué ». (a) **Rien à corriger** : l'édition FR (JORT
+    n° 66/1982, p. 2194 FR) dit bien « … auxquels l'assuré a cotisé au cours de l'ensemble de sa
+    carrière » ; c'est l'AR qui dit « شارك » (note de divergence possible, non faite). (c) Loi 60-30 :
+    aucune loi modificative repérée (61-9 … 2007-51) ne touche les art. 10, 22, 23 ; art. 22-23
+    valables ; art. 10 « abrogé et remplacé par le décret 2000-1902 » selon un consolidé non officiel
+    (humanforcetunisie.com) → citation étiquetée « (rédaction de 1960) » / « (في صيغته لسنة 1960) »
+    dans caisses/_comptes_regimes FR et AR (le localisateur reste en forme source, règle de
+    parité). Code IRPP/IS art. 11 II : FR 1990 = FR 2025 ; termes « الربح الصافي », « الإسهامات
+    المضافة » gardés. (f) Décret 91-550 (JORT n° 29/1991, p. 936 FR, p. 652 AR) : le JO FR imprime
+    bien « 91-111 » (TODO levé) ; l'édition AR vise la loi 89-115 art. 35 et pas la LF 1991 →
+    paragraphe des visas réécrit en FR et en AR (_droits_consommation). Parité 0 nouvelle, tests
+    90 OK, rendus AR (caisses, fiscalite, prestations_sociales, retraites, remunerations_publiques,
+    compensation) et FR (caisses, fiscalite) sans avertissement.
+  - [ ] Restes des suites : (1) **[fait 2026-12-08, 3e session, non commité]** l. 85 réécrite avec le
+    texte du JORT AR (n° 1 du 02/01/1990, p. 4, fascicule Ja00190.pdf, OCR 400 dpi relu à l'image) :
+    art. 11 I (« يضبط الربح الصافي … التفويت في عنصر ما من الأصول »), II et définition des
+    « الأصول الصافية », cités en entier ; parité 0 nouvelle, rendu AR fiscalite propre.
+    Ancien constat : la « citation » de l'art. 11 II
+    était une traduction du FR (« الفرق بين … مطروحًا منها … ومضافًا إليها ») ; texte AR en vigueur
+    (édition DGELF 2021, via jibaya.tn, source tierce) : « يتكون الربح الصافي من الفارق بين قيمة الأصول
+    الصافية عند ختم وافتتاح الفترة … بعد طرح الإسهامات المضافة وزيادة ما سحبه المستغل أو الشركاء »
+    (passages élidés) → recopier intégralement depuis le JORT AR n° 1/1990 p. 4 (ou la version
+    DGELF), puis remplacer ; (2) fondement du remplacement de l'art. 10 de la loi 60-30 par le
+    décret 2000-1902 à établir (texte AR de l'art. 10 après 2000 non relu) ; lois modificatives de
+    60-30 postérieures à 2007 non recherchées ; 63-26 et 70-34 lues par OCR partiel ; (3) visas
+    de 91-551 non confrontés au JORT AR ; date « 5 février 1991 » non confirmée à l'image en FR ;
+    (4) pages AR de 60-30 (≈ 1939-1940) et de 98-91 non revérifiées.
+  - Historique — Suites des citations : (a) le FR de _secteur_prive l. 1128 cite le décret 82-1359 art. 19
+    entre guillemets (« moyenne pondérée des revenus forfaitaires… a cotisé ») alors que le JORT dit
+    « معدل المداخيل التقديرية التي شارك على أساسها المضمون خلال كل فترة نشاطه » : citation FR à
+    revoir sur le JORT français ; (b) la loi 85-12 dit « المرتب », les chapitres AR « الأجر » : à
+    harmoniser dans le volume retraites (secteur public) ; (c) 60-30 lue dans sa version de 1960
+    (modifications des art. 10, 22, 23 non vérifiées) ; code IRPP/IS lu en version 1990 (« الربح
+    الصافي » ; version en vigueur à vérifier) ; (d) le secteur public mêle les mots au JORT
+    (85-12, 86-86 : مساهمة ; 88-1442 : اشتراكات ; 2002-916 art. 22 اشتراك mais art. 24, 26
+    المساهمات) : la règle « contribution du secteur public → مساهمة » tient pour la loi 85-12 ;
+    (e) titres « تنظير الجرايات باشتراك » (_secteur_public l. 219) : le JORT (2001-123) dit
+    المساهمات — revenir à « بمساهمة » ? ; (f) citation du décret 91-550 dans _droits_consommation non
+    contrôlée.
+  - [x] **tunisia-data** (`jort_cache.db`) : **fausse alerte (vérifié 2026-12-08)**. La colonne `pages`
+    suit la pagination de l'**édition française** ; les pages « réelles » ci-dessous sont celles de
+    l'**édition arabe** (paginations distinctes). Contrôle par OCR des PDF FR : loi 2001-123 en tête
+    de la p. 4251 (Jo1042001.pdf, vue 3) ; loi 2007-43 p. 2198 (Jo0512007.pdf, vue 6). Rien à
+    corriger dans la base. Piste éventuelle (PDFs-legislation-tunisie) : une colonne `pages_ar`.
+    Règle : une citation de l'édition arabe donne la page AR, une citation FR la page de la base.
+    Relevé (base FR → édition AR) :
+    85-12 359-365 → 365-368 ; 2001-123 4251-4261 → 4961-4963 ; 2007-43 2198-2199 → 2254-2255 ;
+    2007-2009 2764-2766 → 2932-2934 ; 88-1442 1140 → 1126 ; 82-1359 2192-2195 → 2367-2370 ;
+    96-1797 2021 → 2315 ; 2002-916 1058-1061 → 1210-1214 ; 60-30 1602-1613 → ≈ 1937-1940 ;
+    88-145 1793-1805 → 1774 (art. 35) ; s'ajoutent 95-1166, 2002-104, 74-499 (blocs plus haut).
+    Corrects : 76-3, 86-86, code IRPP/IS 1990.
+  - [x] **Tranché et appliqué (2026-12-08, 2e session, non commité)** : « contributif » → « قائم/قائمة
+    على الاشتراكات », « non contributif » → « غير قائم على الاشتراكات » (terminologue : 27 lignes,
+    glossaire.yml 4 entrées, glossaires régénérés dont compensation ; plus aucun مساهماتي dans site/ar).
+    AFNC : aucun nom officiel au JORT AR (décret-loi 2022-8 art. 11 bis, JORT n° 13 du 02/02/2022
+    p. 339 AR : « منحة عائلية » ; arrêté du 01/04/2022, JORT n° 38 p. 983 AR) → « المنحة العائلية غير
+    القائمة على الاشتراكات » (retouche admise dans `RETOUCHES_AR`). Suites (b) et (e) faites dans
+    retraites/_secteur_public (AR) : الأجر → المرتب (pension et assiette, 85-12 ; « مرتب التصفية »),
+    « تنظير … بمساهمة » (l. 219, 753, 755, 1055). Parité 0 nouvelle, tests 90 OK.
+  - [ ] Restes : (1) `_regime_marche_controle` l. 13 « النطاق المساهماتي » (périmètre actionnarial) →
+    « نطاق ملكية رأس المال » : à valider par un arabophone ; (2) **[fait 2026-12-08, 3e session, non
+    commité]** « أجر التصفية » → « مرتب التصفية » : le JORT AR de la loi 85-12 (n° 20 de 1985, OCR
+    du fascicule Ja02085.pdf, p. 368) dit « المرتب الأخير » (art. 36) et « المرتب الذي تقع على أساسه
+    تصفية الجراية » (art. 38) — ni أجر ni la forme courte, qui reste une abréviation fidèle ;
+    remplacé dans glossaire.yml (3 définitions) et remunerations_publiques/index l. 23 ; glossaire
+    AR des retraites régénéré ; plus aucun « أجر التصفية » dans site/ar. Parité 0 nouvelle, tests
+    90 OK, rendus AR retraites et remunerations_publiques sans avertissement ; (3) _secteur_public l. 326 (paraphrase du
+    décret 85-980, الأجر laissé) à confronter au JORT ; (4) pas d'`a_eviter` pour المساهماتية.
+  - Historique de la décision (juriste 2026-12-08 : **aucun
+    adjectif attesté au JORT** ; loi organique 2019-10 muette ; tournure d'usage « قائمة على
+    الاشتراكات / غير قائمة على الاشتراكات », source non officielle, à préférer à un néologisme)
+    (المساهماتية : prestations_sociales
+    surtout, retraites/_secteur_public l. 206, 753, 1055, caisses/index l. 24,
+    remunerations_publiques/_regime_marche_controle l. 13). Les volumes agriculture, compensation,
+    finances_locales, marche_travail n'ont de مساهم* que dans des tables (« contribution »).
+  - [x] `cotisations_sociales/_assiette` en mode M : **fait (2026-12-08, 4e session, non commité)**.
+    La clé est dans `.env` (`set -a; . ./.env`) ; il faut `uv run --with google-genai`. 3 blocs,
+    7 514 jetons. Relu et corrigé à la main : citation de l'art. 42 (nouveau) recopiée du JORT AR de
+    la loi 95-101 (n° 96 du 01/12/1995, p. ≈ 2333 AR, Ja09695.pdf vue 3, lu à l'image : « تضبط
+    الإشتراكات … على قاعدة مجموع عناصر الأجور والرواتب والمنح … » ; « وتعفى كليا أو جزئيا … بمقتضى
+    أمر ») ; fautes du modèle (« أراوين », « التكوين الرسكي », « كرّاس », « غرامات القاضي ») ;
+    dates des cellules en arabe ; « يناير » → « جانفي ». Parité 0 nouvelle, tests 90 OK, rendu AR
+    cotisations_sociales propre. Reste : FR « dommages-intérêts judiciaires » rendu par
+    « التعويضات المحكوم بها قضائيًا » sans lecture de l'édition AR des décrets 96-341, 99-1011,
+    2003-1098, 2008-173 (TODO du chapitre).
   - [ ] Trancher « cotisation » au glossaire sur pièces : lire l'édition arabe des décrets n° 95-1166 (art. 10), 89-107 (art. 9), loi n° 2002-104 (art. 4), loi n° 60-30 (art. 42), décret n° 95-538 ; si le JORT dit اشتراك, garder les citations telles quelles et décider du terme courant. Reste aussi اشتراك dans des `tables/*.md` d'autres chapitres. À confirmer : « الصيد بالجرّ » (chalut), « الزراعة البستانية المكشوفة ».
+  - [ ] (2026-12-08, 3e session) Lien `partage.tunisie.tricoteuses.fr/…/1985/ar/Ja02085.pdf` renvoyé par
+    le MCP jort-tunisie : téléchargement vide (0 octet) ; le PDF local de PDFs-legislation-tunisie a
+    servi. À signaler au dépôt qui sert le partage.
+  - [x] **(2026-12-08, 4e session, non commité) Décret 85-980 confronté au JORT AR** (n° 59 du
+    16-20/08/1985, pp. 1039-1041 AR — FR 1030-1033 ; fascicule local Ja05985.pdf, vues 9-11, OCR
+    400 dpi relu à l'image). retraites/_secteur_public (AR) : l. 312 citations de l'art. 10 et
+    « ابتداء من اول اكتوبر 1985 » recopiées ; l. 324 « مساهمات المشغل » « ابتداء من اول اكتوبر
+    1988 » ; l. 326 réécrite sur le texte (art. 3, 4 et 8 cités ; art. 5 « خطة وظيفية مماثلة »,
+    « كاهية مدير », « معتمد أول / معتمد » ; art. 9 « المنحة التعويضية »). Constat : le décret dit
+    « مساهمات العون والمشغل » (مساهمة pour les deux parts, « المشغل » et non « المؤجر »).
+    À trancher par le rédacteur FR : art. 9 « indemnité différentielle » (FR) vs « المنحة التعويضية »
+    (AR, = compensatrice) — vérifier l'édition FR du JORT.
+  - [x] **(2026-12-08, 4e session, non commité) Visas de 91-551 confrontés** (JORT n° 29 du
+    30/04/1991, pp. 652-653 AR, 936-937 FR ; Ja02991.pdf vues 4-5, Jo02991.pdf vue 5, lu à l'image) :
+    l'édition AR vise « القانون عدد 111 لسنة 1990 … وخاصة على الفصل 38 منه » (bon numéro), la FR
+    « loi n° 91-111 » (coquille) ; art. 2 « 5 février 1991 » confirmé en FR et en AR. Phrase ajoutée
+    en FR et en AR (fiscalite/_droits_consommation). Reste : la table l. 281 (AR) donne la page FR
+    936-937 — règle « citation AR → page AR » à appliquer si la table vise l'édition AR.
+    Parité 0 nouvelle, tests 90 OK, rendus AR retraites, AR et FR fiscalite sans avertissement.
+  - [x] **(2026-12-08, 4e session) Art. 10 de la loi 60-30 et décret 2000-1902** (juriste, lu à
+    l'image) : **aucun « abrogé et remplacé »** — le consolidé humanforcetunisie.com est sans
+    fondement. Décret 2000-1902 du 24/08/2000 (JORT n° 71 du 05/09/2000, pp. 2074-2077 FR,
+    2266-2269 AR) : pas d'habilitation expresse ; art. 3 reprend l'art. 10, 4° ; art. 15 l'approbation
+    (art. 27 de la loi) ; art. 19 n'abroge que les dispositions réglementaires contraires. Aucune loi
+    modificative (16 relevées, dernière 2007-51) ne touche l'art. 10 → libellé « (rédaction de 1960) »
+    et « reprend » du chapitre caisses/_comptes_regimes justes (rien à changer en FR). AR : point du
+    JORT rétabli dans la citation (« حسب النظام. وكذلك ») ; « المادة » → « الفصل » (l. 40, 51).
+    Lacunes : puce de la ventilation à l'art. 3 AR du décret (p. 2267) illisible à l'OCR ; date AR
+    du décret (« 4 » ou « 24 أوت ») ; lois 61-9 à 88-38 vues par OCR partiel seulement.
 
 - Période coloniale (A, suite, 11/12) : quatre paragraphes « poids sous le Protectorat » à porter dans `site/ar/`
   (douane `#sec-dd-antecedents`, impôt sur le revenu « L'héritage beylical et colonial », TVA « Avant 1955 : la taxe
   sur les transactions », droits de consommation « Sous le Protectorat : les monopoles ») ; valeurs lues par
   `site/fr/fiscalite/figures/protectorat_poids.py` ; relecture terminologue (mejba, El-Istitan, taxe sur les transactions).
+- Période coloniale (point 5, commit `4c8e659`) : sous-section `#sec-irpp-foncier-protectorat` de
+  `site/fr/fiscalite/_impot_revenu.qmd` (« La fiscalité agricole et foncière, du Protectorat à l'indépendance »,
+  valeurs lues par `foncier()` de `protectorat_poids.py`) et phrase de renvoi dans
+  `site/fr/finances_locales/_impots_immeubles.qmd` (§ origines) à porter dans `site/ar/` ; termes validés par relecture
+  humaine : achour (العشر), canoun (القانون). Termes attestés dans les textes arabes (lus à l'image) :
+  canoun des mradjas « قانون المراجع », mradjas du Cap-Bon et de Sfax « مراجع الوطن القبلي », « مراجع صفاقس », achour
+  « أداء العشر », khodor de Djerba « أداء الخضر بجربة », canoun des oliviers et des dattiers « أداء القانون على الزياتين
+  والنخيل » (décret du 28 décembre 1926, al-Raïd 1926 n° 105, p. 2) ; « قانون الزيتون », « قانون النخيل »,
+  « قانون الأشجار المثمرة », « الأداء على مزارع الخضر », « الأداء على الحبوب والبقول », « الأداء على الكروم »,
+  « الأداء على الحيوان » (loi n° 58-45, JORT arabe 1958 n° 25) ; impôt agricole « الأداء الفلاحي » (loi n° 62-71,
+  art. 1, JORT arabe 1962 n° 64). Sans entrée au glossaire (`glossaire.yml`, autre chantier).

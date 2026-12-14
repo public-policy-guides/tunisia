@@ -78,3 +78,11 @@ l'i18n manque » est fausse.
 - `site/figtools.py` et `site-ar/figtools.py` ne diffèrent QUE par `lang()` (AR détecte aussi
   le suffixe `-ar`). `_helpers.py` FR/AR identiques ; `_helpers.py` est déjà sur le socle
   (`socle.bareme`/`openfisca_params`), seul l'irréductible IRPP (barèmes datés) y reste.
+
+## Figures riches partout (10/12/2026)
+
+- [x] Contrôle `figures_riches` (socle e908928) : seules 2 figures signalées sur 272 pages rendues, deux schémas
+  HTML sans données dans `site/fr/sante/_couverture.qmd` (#fig-sante-perimetres, #fig-sante-comptes-institutions).
+  Classe `.figure-schema` ajoutée (non commité, arbre partagé avec la session arabe).
+- [ ] Après la session arabe : tirer origin/main, `uv lock --upgrade-package socle-socio-fiscal` (≥ e908928), rendre le
+  volume santé, golden, `socle-verifier-tout` (figures_riches : 0), commit puis déploiement sur accord.

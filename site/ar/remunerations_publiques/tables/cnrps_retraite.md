@@ -1,4 +1,4 @@
-| بداية السريان | مساهمة التقاعد للأجير المنخرط بالصندوق الوطني للتقاعد | النصّ |
+| بداية السريان | اشتراك التقاعد للأجير المنخرط بالصندوق الوطني للتقاعد | النصّ |
 |---|---:|---|
 | 1 فيفري 1959 | 7 % | [Loi n° 59-18 du 5 février 1959 fixant le régime des pensions civiles et militaires de retraite, article 5-I](https://www.pist.tn/jort/1959/1959A/Ja00859.pdf) |
 | 1 جانفي 1975 | 5 % | [Loi n° 74-101 du 25 décembre 1974 portant loi de finances pour l'année 1975, article 38](https://www.pist.tn/jort/1974/1974A/Ja08074.pdf) |

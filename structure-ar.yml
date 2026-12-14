@@ -15,6 +15,10 @@ site:
   - ar
   langue_defaut: fr
   csl: precis-ar.csl
+  # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
+  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque socle-assembler.
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
   theme:
   - cosmo
   - rtl.scss
@@ -208,9 +212,9 @@ parties:
     - _incidence.qmd
     annexes:
     - _glossaire.qmd
-- titre: IV. الأداءات والمساهمات والمنافع
+- titre: IV. الأداءات والاشتراكات والمنافع
   resume: '*التوزيع الثانوي للدخل.* ما تقتطعه الدولة والجماعات المحلية والصناديق من المداخيل، وما تسديه
-    للأسر نقدًا: الأداءات على الدخل وعلى الممتلكات، والجباية المحلية والميزانيات المحلية، والمساهمات وصناديق
+    للأسر نقدًا: الأداءات على الدخل وعلى الممتلكات، والجباية المحلية والميزانيات المحلية، والاشتراكات وصناديق
     الضمان الاجتماعي التي تتصرّف فيها، وجرايات التقاعد والمنافع الاجتماعية.'
   volumes:
   - slug: fiscalite
@@ -256,7 +260,7 @@ parties:
     annexes:
     - _glossaire.qmd
   - slug: cotisations_sociales
-    titre: المساهمات الاجتماعية
+    titre: الاشتراكات الاجتماعية
     resume: 'من يساهم، على أي أساس وبأي نسبة: الإطار المشترك، كل فرع من الأصول إلى الوضع الحالي، وما يميز
       الأنظمة.'
     chapitres:
@@ -413,7 +417,7 @@ plans:
     - '[مداخيل العاملين لحسابهم الخاص]{.a-venir}: لاحقًا.'
     - '[مداخيل رأس المال]{.a-venir}: لاحقًا (قواعدها جبائية).'
   - titre: 4. الاقتطاعات
-    chapo: 'ما تقتطعه الدولة والضمان الاجتماعي من المداخيل: الأداءات والمساهمات.'
+    chapo: 'ما تقتطعه الدولة والضمان الاجتماعي من المداخيل: الأداءات والاشتراكات.'
     volumes:
     - fiscalite
     - cotisations_sociales

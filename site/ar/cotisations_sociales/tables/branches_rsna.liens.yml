@@ -1,57 +1,57 @@
-- libelle: التقاعد — مساهمة الأجراء
+- libelle: التقاعد — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/retraite.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.retraite/table/
-- libelle: التقاعد — مساهمة الأعراف
+- libelle: التقاعد — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/retraite.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.retraite/table/
-- libelle: المرض — مساهمة الأجراء
+- libelle: المرض — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/assurances_sociales/maladie.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.maladie/table/
-- libelle: المرض — مساهمة الأعراف
+- libelle: المرض — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/assurances_sociales/maladie.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.maladie/table/
-- libelle: الولادة — مساهمة الأجراء
+- libelle: الولادة — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/assurances_sociales/maternite.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.maternite/table/
-- libelle: الولادة — مساهمة الأعراف
+- libelle: الولادة — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/assurances_sociales/maternite.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.maternite/table/
-- libelle: الوفاة — مساهمة الأجراء
+- libelle: الوفاة — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/assurances_sociales/deces.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.deces/table/
-- libelle: الوفاة — مساهمة الأعراف
+- libelle: الوفاة — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/assurances_sociales/deces.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.deces/table/
-- libelle: المنح العائلية — مساهمة الأجراء
+- libelle: المنح العائلية — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/famille.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.famille/table/
-- libelle: المنح العائلية — مساهمة الأعراف
+- libelle: المنح العائلية — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/famille.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.famille/table/
-- libelle: حوادث الشغل — مساهمة الأجراء
+- libelle: حوادث الشغل — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/accident_du_travail.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.accident_du_travail/table/
-- libelle: حوادث الشغل — مساهمة الأعراف
+- libelle: حوادث الشغل — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/accident_du_travail.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.accident_du_travail/table/
-- libelle: فقدان الشغل — مساهمة الأجراء
+- libelle: فقدان الشغل — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/perte_d_emploi.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.perte_d_emploi/table/
-- libelle: فقدان الشغل — مساهمة الأعراف
+- libelle: فقدان الشغل — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/perte_d_emploi.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.perte_d_emploi/table/
-- libelle: الحماية الاجتماعية للعملة — مساهمة الأجراء
+- libelle: الحماية الاجتماعية للعملة — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/protection_sociale_travailleurs.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.protection_sociale_travailleurs/table/
-- libelle: الحماية الاجتماعية للعملة — مساهمة الأعراف
+- libelle: الحماية الاجتماعية للعملة — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/protection_sociale_travailleurs.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.protection_sociale_travailleurs/table/
-- libelle: الصندوق الخاص للدولة — مساهمة الأعراف
+- libelle: الصندوق الخاص للدولة — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/fonds_special_etat.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.fonds_special_etat/table/
-- libelle: التقاعد التكميلي (اختياري) — مساهمة الأجراء
+- libelle: التقاعد التكميلي (اختياري) — اشتراك الأجراء
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_salarie/retraite_complementaire.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.retraite_complementaire/table/
-- libelle: التقاعد التكميلي (اختياري) — مساهمة الأعراف
+- libelle: التقاعد التكميلي (اختياري) — اشتراك الأعراف
   parametre: parameters/prelevements_sociaux/cotisations_sociales/secteur_prive/rsna/cotisations_employeur/retraite_complementaire.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.retraite_complementaire/table/

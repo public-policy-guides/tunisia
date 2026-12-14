@@ -9,6 +9,10 @@ site:
   - ar
   langue_defaut: fr
   csl: precis.csl
+  # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
+  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque socle-assembler.
+  glossaire: ../glossaire.yml
+  glossaire_annexe: par_volume
   filtres:
   - filtres/insecables.lua
   theme:

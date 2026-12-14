@@ -1,25 +1,25 @@
 {
  "#resultats": {
-  "_autres_risques.qmd": "4485dae5eee95ffc1c97aff78c1878260454ada9",
-  "_non_contributives.qmd": "44b1df7ddd53a3bb2b4259ba5a19db08efbf0e2c",
-  "_prestations_familiales.qmd": "7f02a6486c872746f8f796fc355d2cc015b58a6c",
-  "index.qmd": "39431ef87a377b63d6a59f46a086e2e6bceef690"
+  "_autres_risques.qmd": "eb52641e4990778ec6d96681f791ca04c5a8db6d",
+  "_non_contributives.qmd": "025099e6daf57beae28a19387dabfa55f3f1862c",
+  "_prestations_familiales.qmd": "4cf6fcdfb9f267cdd23a8e375b5dd2f658c0303a",
+  "index.qmd": "383edb32dbc03f542098d6fb8df809adccbb5438"
  },
  "_autres_risques.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/references.json": "bcbabd08849fcd8f53e618f06f5b265059c99990"
+  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  },
  "_non_contributives.qmd": {
   "data/seriescache/catalog.snapshot.yml": "9e3e90ad7d092e1d8f4b239cc70934490ced8315",
   "data/seriescache/croissances-revenus-prix.csv": "aff46d30ce5c129562e85694848a60a5f7cab370",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv": "c0a8c3e1da18371f1d7857f7d22126aabeafbfba",
-  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv.yml": "eae5dac31070a02e390e8cad044fa69c4e494d28",
+  "site/ar/prestations_sociales/figdata/fig_pnafn_allocation.csv.yml": "5c01529f6c8d23194e06e93890473f87a1e90910",
   "site/ar/prestations_sociales/figures/pnafn.py": "206598e8f09c30261d078afdfd2a7c7d66955bbc",
-  "site/ar/prestations_sociales/references.json": "bcbabd08849fcd8f53e618f06f5b265059c99990"
+  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  },
  "_prestations_familiales.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
@@ -27,18 +27,18 @@
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/ins-annuaire-ipc.csv": "35e149e083739ed4f85fe96d40394df555f76303",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "data/seriescache/irpp-ratios.csv": "8018cdf9b37f35f2cde945baa8ad8a597f4b45c1",
-  "scripts/dinars_constants.py": "6ec289d48ea073446b3ef90635f661257c2edfca",
-  "scripts/figtools.py": "e918c95a53734107f8a0b4f77d3ab5d14a4f6593",
+  "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
+  "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
+  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "53321275611aeda26120fda2eddadc3fa4db96dc",
-  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "eee5547e08a2c003bef229525919e7e2cd74d437",
+  "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "0646c60983bcbc29ef456b56db15545583a3230d",
   "site/ar/prestations_sociales/figures/cnss_allocations_familiales.py": "540756db1e4a5bcadcc2e054fd7ede4f2b5c02a4",
-  "site/ar/prestations_sociales/references.json": "bcbabd08849fcd8f53e618f06f5b265059c99990"
+  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  },
  "index.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/prestations_sociales/_encadre_caisses.qmd": "79e24b657a63912f10fe4ff7ecf0d3fedf5a4b93",
-  "site/ar/prestations_sociales/references.json": "bcbabd08849fcd8f53e618f06f5b265059c99990"
+  "site/ar/prestations_sociales/_encadre_caisses.qmd": "cdfcb28b6b25d2698f04aa90af8a3d7637d4e09b",
+  "site/ar/prestations_sociales/references.json": "f6b90634e7196927be5e83fd0115de90d97a366d"
  }
 }
