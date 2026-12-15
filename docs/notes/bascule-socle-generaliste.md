@@ -12,7 +12,8 @@ $RUN socle-assembler --manifeste structure-ar.yml --racine site --sortie site/_s
 $RUN socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser
 ```
 
-Mesures : `scripts/mesurer_rendu.py` (`rendu` : mots du contenu principal hors SVG en ligne,
+Mesures : `scripts/mesurer_rendu.py` (retiré le 15/12/2026 : `socle-golden comparer` et le contrôle
+« références » de `socle-recette` le remplacent ; `rendu` : mots du contenu principal hors SVG en ligne,
 titres, tableaux, figures numérotées, citations résolues, citations et renvois non résolus, liens
 internes morts ; `sources` : mêmes grandeurs sur les `.qmd`, inclusions dépliées ; `comparer`).
 L'état « avant » est le `_site` du 2 décembre (identique au golden de 256 pages), copié avec tout
@@ -488,3 +489,15 @@ Précis : mesures **source** (`.qmd`, inclusions dépliées, code et commentaire
 | fr | transport | _rapports | 1793/9/0/0 | 100.0 | 2037/9/0/0 | 2037/9/0/0 |  |
 | fr | transport | _urbain | 1232/7/0/0 | 100.0 | 1741/7/0/0 | 1741/7/0/0 |  |
 | fr | transport | index | 1519/7/3/2 | 100.0 | 4147/8/7/2 | 4169/8/7/2 |  |
+
+## Suivi — point 11 du socle (15/12/2026)
+
+Branchés sur le socle (0c0b6c2) : `annexe-sources.qmd` → `socle.annexe_sources.rendre()` avec
+`sources_parametres.yml` (472 lignes identiques ; `figures/annexe_sources.py` retiré) ;
+`reconstruire_comptes.py` → `socle.encadre_comptes` (seuls changent « recueil »/« المؤلَّف » →
+« guide »/« الدليل » et les libellés arabes relus) ; `qa_commun.py` → `socle.pages_controle` ;
+`taux_bareme.py` → shim sur `socle.bareme_figures` (+ `set_unite`) ; copie d'`abscisse_date` retirée
+de `figtools.py` ; `mesurer_rendu.py` retiré. Renvois non résolus corrigés (sections `.unnumbered`
+appelées par `@sec-…`, étiquette arabe `sec-tva-en-bref`, légende du tableau
+`tbl-fl-hist-modifs-communes` en arabe) : la recette n'en compte plus aucun.
+Reste : titres arabes de `retraites/_secteur_prive.qmd` (§ 1989 et 1995) encore en français.

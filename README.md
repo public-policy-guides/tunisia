@@ -85,10 +85,10 @@ lois de finances), jamais le modèle.
 - `uv run python scripts/reserves_lecteur.py` : réécrit pour le lecteur les « Réserves » du
   catalogue de séries (`data/reserves-lecteur.yml`) ; à relancer après chaque rafraîchissement
   du catalogue (`--verifier` pour contrôler).
-- `uv run --extra site python scripts/mesurer_rendu.py rendu site/_site -o mesures.json` puis
-  `… comparer avant.json apres.json` : mesures par page (mots, titres, tableaux, figures,
-  citations, renvois non résolus, liens morts) ; `sources` mesure les `.qmd` (comparaison au
-  précis). Bilan de la bascule sur le socle généraliste : `docs/notes/bascule-socle-generaliste.md`.
+- `uv run socle-golden capturer --site site/_site --sortie apres.json` puis `uv run socle-golden comparer avant.json apres.json` : comparaison
+  de deux rendus page par page (outil du socle, qui remplace `scripts/mesurer_rendu.py`) ; les citations et
+  renvois non résolus sont comptés par `socle-recette` (contrôle « références »).
+  Bilan de la bascule sur le socle généraliste : `docs/notes/bascule-socle-generaliste.md`.
 
 ### Tests
 

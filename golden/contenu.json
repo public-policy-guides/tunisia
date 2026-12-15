@@ -4,6 +4,8 @@
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "f0ba9afa293ad45244837576637ca92eb10b65e2",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "ff103885f403e797b5316b88725d6562a6e13557",
    "figures": 0,
    "mots_prose": 427,
    "n_cellules": 0,
@@ -20,6 +22,8 @@
   },
   "ar/agriculture/_calamites.html": {
    "empreinte": "565507997f012d087b23a7c695ce652b517acb1f",
+   "empreinte_cellules": "295e4262724a081b16f21231e1dbbf8a89d9a299",
+   "empreinte_titres": "55ebddafb262a02801f83d9688aa95b2edd66603",
    "figures": 4,
    "mots_prose": 2105,
    "n_cellules": 128,
@@ -41,6 +45,8 @@
   },
   "ar/agriculture/_credit.html": {
    "empreinte": "3fe0b23bd64c4898428244fc7434f924ecbd0c64",
+   "empreinte_cellules": "9f381baf7a2f0699c20d9336c47224046d7c185e",
+   "empreinte_titres": "197a69f428de678f68014d28bfa0e2f7359e6d01",
    "figures": 0,
    "mots_prose": 1540,
    "n_cellules": 45,
@@ -62,6 +68,8 @@
   },
   "ar/agriculture/_depense.html": {
    "empreinte": "8022fb983948f58f8d08f73619c2f5d374a34b67",
+   "empreinte_cellules": "e6c1dad11034e8295929ac0df28e806c034fc5f8",
+   "empreinte_titres": "82e22cc4af55017b19163d11ecdbbe9261a9c7a7",
    "figures": 7,
    "mots_prose": 3380,
    "n_cellules": 317,
@@ -84,6 +92,8 @@
   },
   "ar/agriculture/_eau.html": {
    "empreinte": "90627072a4ea9501afc8366fd320411f8e48e1b1",
+   "empreinte_cellules": "1db6198c64814e3ee128d2c02e3085152efcc070",
+   "empreinte_titres": "216dc193ed00ff322fb956bee2e1f67160fe514d",
    "figures": 1,
    "mots_prose": 1733,
    "n_cellules": 73,
@@ -103,6 +113,8 @@
   },
   "ar/agriculture/_etudes.html": {
    "empreinte": "3c38a451396db3fdfcbf3b2e6ba02959ade8155d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b001c54df8e5decf7425190d6dd4106e0b44ca8c",
    "figures": 0,
    "mots_prose": 29,
    "n_cellules": 0,
@@ -112,6 +124,8 @@
   },
   "ar/agriculture/_glossaire.html": {
    "empreinte": "eb1d4e5fa2118f456643aaeff76d551724e30af9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "24992a757175f0f6ab6658e79a0bde7bbb4bdca1",
    "figures": 0,
    "mots_prose": 3507,
    "n_cellules": 0,
@@ -164,6 +178,8 @@
   },
   "ar/agriculture/_institution.html": {
    "empreinte": "9166e0c9770160807991d6ec3cb9e81d609638a5",
+   "empreinte_cellules": "b9e881551dd325d7f04051dcb4b93b8f088733d8",
+   "empreinte_titres": "c46a1db63f94076607fc3e52c8fe5066ccebaf41",
    "figures": 0,
    "mots_prose": 1838,
    "n_cellules": 102,
@@ -183,6 +199,8 @@
   },
   "ar/agriculture/_investissement.html": {
    "empreinte": "1ee955a9874c95749c6eda7ff082bae74f53ecb4",
+   "empreinte_cellules": "f4cee111071d9e6f1ff7895db3535963cba63865",
+   "empreinte_titres": "163fb51e937a6c1b745aaabaf7ae4c692e8d391a",
    "figures": 2,
    "mots_prose": 1992,
    "n_cellules": 180,
@@ -203,6 +221,8 @@
   },
   "ar/agriculture/index.html": {
    "empreinte": "5da31a7fecf9e2e052c313d9327b67799262a01a",
+   "empreinte_cellules": "a4007f3703a97af4e23b08ba1fa6e694f81ef704",
+   "empreinte_titres": "e564026ff5f0eb63aab58a4b2bfb638b25bac1d9",
    "figures": 0,
    "mots_prose": 90,
    "n_cellules": 20,
@@ -215,6 +235,8 @@
   },
   "ar/caisses/_chronologie.html": {
    "empreinte": "9811a7c114126ac695041113b90282a332e89669",
+   "empreinte_cellules": "ea62e65f564fefca3eba9541e9e912bc6523a1e4",
+   "empreinte_titres": "387cf3f69a6e58579608ac5a1e2d0ecccfbb11a7",
    "figures": 0,
    "mots_prose": 18,
    "n_cellules": 126,
@@ -224,8 +246,10 @@
   },
   "ar/caisses/_comptes_longue_periode.html": {
    "empreinte": "7e25e02f04a134b60acf632f71d6462adf6dae34",
+   "empreinte_cellules": "3926d593f444244519a28137f8b6ba23749f3e98",
+   "empreinte_titres": "55bade65462697994116edbe6299aec1db804722",
    "figures": 0,
-   "mots_prose": 8483,
+   "mots_prose": 8485,
    "n_cellules": 2651,
    "titres": [
     "المحتويات",
@@ -242,6 +266,8 @@
   },
   "ar/caisses/_comptes_regimes.html": {
    "empreinte": "9366dc8944ef5f8ab5bf5315b7d5006f890d419f",
+   "empreinte_cellules": "142b6f459fbb84e6ecec6d8591169e58c0f1a2f1",
+   "empreinte_titres": "a4dd161cdd8248b60c195da697d4bab1327530bd",
    "figures": 0,
    "mots_prose": 1503,
    "n_cellules": 46,
@@ -259,6 +285,8 @@
   },
   "ar/caisses/_etat_caisses.html": {
    "empreinte": "000ebf118da1115863d775200a74d3eef8d30162",
+   "empreinte_cellules": "05fbadad88f4ccdc2c54f241482d2ff61d29d32b",
+   "empreinte_titres": "d5725a7e9f8d6840f7c2c2144967eeb92bdbdea1",
    "figures": 0,
    "mots_prose": 1182,
    "n_cellules": 20,
@@ -272,6 +300,8 @@
   },
   "ar/caisses/_glossaire.html": {
    "empreinte": "6f6fea69ceed47256284ded8626150014ee60b75",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "1a032230882641b933ba0367e59d1f8f92520f27",
    "figures": 0,
    "mots_prose": 2412,
    "n_cellules": 0,
@@ -305,6 +335,8 @@
   },
   "ar/caisses/_histoire.html": {
    "empreinte": "dc22d266d2161dd3e9e7fcacebb51622db6887bd",
+   "empreinte_cellules": "f9b6e393b1bd24d128fb5ad9198bab77b4fbfeb0",
+   "empreinte_titres": "007ce067639a3c74c0f9aac838d61cd2602973ea",
    "figures": 0,
    "mots_prose": 2872,
    "n_cellules": 12,
@@ -327,6 +359,8 @@
   },
   "ar/caisses/_statut_cadre.html": {
    "empreinte": "23875bf1d145f3a8b500b280f314eab21cbd27ea",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "25df5c06fc87d3edecc2bc9c8d1883d52584adf7",
    "figures": 0,
    "mots_prose": 2417,
    "n_cellules": 0,
@@ -340,6 +374,8 @@
   },
   "ar/caisses/index.html": {
    "empreinte": "986021d3df908d02ca74a13ef9b950b57306774a",
+   "empreinte_cellules": "e9902099c6b8fac7cf74a63ee8d397c41abdea3d",
+   "empreinte_titres": "a3917e65da4aaf1e2fc8add7c5e4f9cc641a5ca1",
    "figures": 0,
    "mots_prose": 337,
    "n_cellules": 25,
@@ -353,6 +389,8 @@
   },
   "ar/compensation/_carburants.html": {
    "empreinte": "50fcc4098734c10baffa88d056f810acff275d02",
+   "empreinte_cellules": "ec1c294ad88c921b4df37edb4a1e5bc3ac2ac623",
+   "empreinte_titres": "983508e0ab5c0de5f1b72c6604d2ef8dd6efce8f",
    "figures": 0,
    "mots_prose": 11860,
    "n_cellules": 12177,
@@ -396,8 +434,10 @@
   },
   "ar/compensation/_depense.html": {
    "empreinte": "03e0657fe3f0e8f4a476b8ab132a09b97e9bd4e3",
+   "empreinte_cellules": "a7aaf4fc6841bb3da8e03196d6b4e3599ba81717",
+   "empreinte_titres": "fe41acca2e0c056f7bb1a9e474aa2d04080268e8",
    "figures": 0,
-   "mots_prose": 6248,
+   "mots_prose": 6250,
    "n_cellules": 8100,
    "titres": [
     "المحتويات",
@@ -415,6 +455,8 @@
   },
   "ar/compensation/_electricite_gaz.html": {
    "empreinte": "4d1198d00ac63e738a7de21f27eb67f25f34e672",
+   "empreinte_cellules": "af6a5346ddb3842762193cffdb730b22bda497cd",
+   "empreinte_titres": "00a0678e6f6c529c0de50aaebe91edbdf5913d17",
    "figures": 0,
    "mots_prose": 26167,
    "n_cellules": 12878,
@@ -451,6 +493,8 @@
   },
   "ar/compensation/_exterieurs.html": {
    "empreinte": "4f29ef374a233c875aaf3c6125341e7a5ab15424",
+   "empreinte_cellules": "e498817e9f8eb663599e94443d654db411124d8a",
+   "empreinte_titres": "b085fbf3f9148dfba4fbd7cca9de1a40a625485c",
    "figures": 0,
    "mots_prose": 3334,
    "n_cellules": 2732,
@@ -465,6 +509,8 @@
   },
   "ar/compensation/_glossaire.html": {
    "empreinte": "0333b1991b5c07edff7d98f3db1a318f2c0ed5cf",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "92eac7b922d6eb02013e257ac0ee2cbb37d94b6b",
    "figures": 0,
    "mots_prose": 5761,
    "n_cellules": 0,
@@ -527,6 +573,8 @@
   },
   "ar/compensation/_incidence.html": {
    "empreinte": "cc60ff66c7b846519d8064404fb660b81b1bfe41",
+   "empreinte_cellules": "7c56ae9ef9b630a79e6fc9ff3291b7262efde3a2",
+   "empreinte_titres": "b81e16233ae19c9abc5b3252bc97aedc8f829dec",
    "figures": 0,
    "mots_prose": 4297,
    "n_cellules": 484,
@@ -542,6 +590,8 @@
   },
   "ar/compensation/_institution.html": {
    "empreinte": "4e18eae1420989a4c2ec75d9749fd02beb18e600",
+   "empreinte_cellules": "410a836d9efa9af9da0de1bf101d4cfddeb13b90",
+   "empreinte_titres": "a7eaa6d352c1fe3799b68be6b41740fcd2b6ebc2",
    "figures": 0,
    "mots_prose": 10446,
    "n_cellules": 4541,
@@ -564,6 +614,8 @@
   },
   "ar/compensation/_produits_base.html": {
    "empreinte": "26b86738baa22e71140377f704a457252a440995",
+   "empreinte_cellules": "edb170995ac3203bb329050719b09b5ccfe0ab54",
+   "empreinte_titres": "70c9f941c6c3fec057a3b3dfd1345b5763f40114",
    "figures": 0,
    "mots_prose": 20126,
    "n_cellules": 15308,
@@ -593,6 +645,8 @@
   },
   "ar/compensation/_reformes.html": {
    "empreinte": "c47b8fddbc423e24c92362309aa1736eac62a012",
+   "empreinte_cellules": "6ba1743937804c58eab7a80dedd4626b0cc4955e",
+   "empreinte_titres": "67c14e85758288520c0848d062c5ede307de0de8",
    "figures": 0,
    "mots_prose": 1148,
    "n_cellules": 132,
@@ -608,6 +662,8 @@
   },
   "ar/compensation/_transport.html": {
    "empreinte": "ef954c88771e03753add417d205baaa8ef4a927f",
+   "empreinte_cellules": "56609dfb2fe215c6b5e9cb2f1c739f83a7abbbf5",
+   "empreinte_titres": "b859d08913e259c10150071851a944a374865e2c",
    "figures": 0,
    "mots_prose": 13055,
    "n_cellules": 4856,
@@ -644,6 +700,8 @@
   },
   "ar/compensation/index.html": {
    "empreinte": "b444a49b8d6ca67063902cf992ec2cedd9318610",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6391ddf8984fe2b3bf4b58a33c2422892375f910",
    "figures": 0,
    "mots_prose": 730,
    "n_cellules": 0,
@@ -657,6 +715,8 @@
   },
   "ar/compte-apu.html": {
    "empreinte": "b7b4103bf0412dd9763c1d33d6a07f29944affb6",
+   "empreinte_cellules": "7e83f5f32b637e17baacac22c48f9200e3f81e66",
+   "empreinte_titres": "8521b27900a9d8a9534a443c4d161606c3dc0f54",
    "figures": 0,
    "mots_prose": 1577,
    "n_cellules": 4024,
@@ -674,6 +734,8 @@
   },
   "ar/compte-secteurs.html": {
    "empreinte": "2ac8d53d13706f1130f9c53c038d290d6d71321f",
+   "empreinte_cellules": "ff8e174236d9b0f953a5d73b6226d1e1902d656c",
+   "empreinte_titres": "9be1876e5831cb0cd65f7c2cfdf783ad04574f44",
    "figures": 0,
    "mots_prose": 1579,
    "n_cellules": 10478,
@@ -695,6 +757,8 @@
   },
   "ar/correspondance-comptes.html": {
    "empreinte": "26b55dc55af09f2ed88c9941d8095dcf8d8254c0",
+   "empreinte_cellules": "1abdd473e9a40e1759d4bee0927a18908bb52af6",
+   "empreinte_titres": "6c7a8fbfada94b16b36ad6aa264e81fe7c2ac908",
    "figures": 0,
    "mots_prose": 216,
    "n_cellules": 2182,
@@ -716,6 +780,8 @@
   },
   "ar/cotisations_sociales/_accidents_travail.html": {
    "empreinte": "d44d2192d857479f4c07bd8044ea33042d794eb3",
+   "empreinte_cellules": "652b94382efb36425a0275a1fac28d26250bef0d",
+   "empreinte_titres": "64d4d6ecc30e258d723a06ba28c96605cbe9f9fd",
    "figures": 0,
    "mots_prose": 8755,
    "n_cellules": 1825,
@@ -744,6 +810,8 @@
   },
   "ar/cotisations_sociales/_assiette.html": {
    "empreinte": "a0448a1a4ed362d5cb24aaa8b2f53a19a94e2ef8",
+   "empreinte_cellules": "878113ae77b43cdd83d5cc8f915af5513c929f7a",
+   "empreinte_titres": "b6c035fd3b384c0a4b392eaab3c5a4bc84ffafd3",
    "figures": 0,
    "mots_prose": 1419,
    "n_cellules": 107,
@@ -762,6 +830,8 @@
   },
   "ar/cotisations_sociales/_autres_branches.html": {
    "empreinte": "df5dbcc790e30b755f5456cf4ed2cfe6f7bb7d19",
+   "empreinte_cellules": "6bb48cc11eae01855ed361c79598562dc9a39021",
+   "empreinte_titres": "ce12a0c95731653c5d1c0670eed227fe034e0d1a",
    "figures": 0,
    "mots_prose": 981,
    "n_cellules": 10,
@@ -782,8 +852,10 @@
   },
   "ar/cotisations_sociales/_bilan.html": {
    "empreinte": "c8191219c4a54528c5ecc25d8ebbffa46def5c1c",
+   "empreinte_cellules": "84edb7c0a06f55478ac3c62c0b360755ce570677",
+   "empreinte_titres": "8d09a5e302b5682f333f1a251d01703e9609fd4c",
    "figures": 6,
-   "mots_prose": 3484,
+   "mots_prose": 3486,
    "n_cellules": 674,
    "titres": [
     "المحتويات",
@@ -797,6 +869,8 @@
   },
   "ar/cotisations_sociales/_glossaire.html": {
    "empreinte": "fdf222fddcf7096bbed712cd75256c27a4f813ad",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b5742a8636a2a17eab690f7bbef1289f1d8427ac",
    "figures": 0,
    "mots_prose": 2357,
    "n_cellules": 0,
@@ -831,8 +905,10 @@
   },
   "ar/cotisations_sociales/_maladie.html": {
    "empreinte": "3a3bf467bc74b965b58d18540df31ac7142d555c",
+   "empreinte_cellules": "b1e9bfb0bbe5b49799771721c1a1c50a868015fb",
+   "empreinte_titres": "9bfa8ea20c0e5dc0e12440b60d8e44fd2478d660",
    "figures": 0,
-   "mots_prose": 927,
+   "mots_prose": 929,
    "n_cellules": 127,
    "titres": [
     "المحتويات",
@@ -847,6 +923,8 @@
   },
   "ar/cotisations_sociales/_notations.html": {
    "empreinte": "5a8d5acb0e25d48ef1dca8d97f04f27264c04243",
+   "empreinte_cellules": "7191c1e79576f79f906d293f85e2061d1c76a2a3",
+   "empreinte_titres": "6c2694b1237ce4ba8948c20ec5d8ad0c8446e246",
    "figures": 0,
    "mots_prose": 15,
    "n_cellules": 24,
@@ -856,8 +934,10 @@
   },
   "ar/cotisations_sociales/_pensions.html": {
    "empreinte": "c3edbb6c6d7b6346e800bb2bf9ecaddd68c67d6f",
+   "empreinte_cellules": "341c0a6536052adfd345e2aa30861171df4d2356",
+   "empreinte_titres": "c9982350cc6b9ad9ab791172303ff719b1670265",
    "figures": 0,
-   "mots_prose": 2491,
+   "mots_prose": 2497,
    "n_cellules": 235,
    "titres": [
     "المحتويات",
@@ -872,8 +952,10 @@
   },
   "ar/cotisations_sociales/_prelevements_salaires.html": {
    "empreinte": "031adcdf9527f68de092e38c133b79e2ee3ea015",
+   "empreinte_cellules": "61731fd4f3209aac3023c6490c0e7cf4ebd297c4",
+   "empreinte_titres": "33c5191a89b3c85a8387b9d4155b43974c99bcd8",
    "figures": 0,
-   "mots_prose": 1718,
+   "mots_prose": 1722,
    "n_cellules": 20,
    "titres": [
     "المحتويات",
@@ -895,6 +977,8 @@
   },
   "ar/cotisations_sociales/_regimes.html": {
    "empreinte": "0767e8c539bd901a2b277d1a0b0b3fda7618f3ef",
+   "empreinte_cellules": "4d5c053581ceab61fa6b58cb0e1782b9e656c0da",
+   "empreinte_titres": "698d6ef25b6648cdd20e014f12f60ac9a1d071e7",
    "figures": 0,
    "mots_prose": 4749,
    "n_cellules": 227,
@@ -920,6 +1004,8 @@
   },
   "ar/cotisations_sociales/_taux_global.html": {
    "empreinte": "1d840a579dc543e28b9d1b68fb433f71c981a778",
+   "empreinte_cellules": "5ff5442f6e6ddd7fcfc3f1920ee99c62cd9cd9d9",
+   "empreinte_titres": "9b5f6c16a7bf879cd95520db0534116174452e5b",
    "figures": 0,
    "mots_prose": 1230,
    "n_cellules": 91,
@@ -934,6 +1020,8 @@
   },
   "ar/cotisations_sociales/_textes_modificatifs.html": {
    "empreinte": "4573fc89cdae8fda508418839ca6ac30451fe77b",
+   "empreinte_cellules": "d597fe70f98fd85a67bdf1ce685216228a22aa91",
+   "empreinte_titres": "a66a8717d8dbe334f804bdb2ad798908233637e7",
    "figures": 0,
    "mots_prose": 46,
    "n_cellules": 74,
@@ -943,6 +1031,8 @@
   },
   "ar/cotisations_sociales/index.html": {
    "empreinte": "7b50a95e84b76ba50c17bb2106968affa61e6389",
+   "empreinte_cellules": "0fa48c95f306257e6389a5c704f328a62bb01e5f",
+   "empreinte_titres": "02708919195863136b18054d427150a30f2f1433",
    "figures": 0,
    "mots_prose": 1425,
    "n_cellules": 48,
@@ -960,8 +1050,10 @@
   },
   "ar/finances_locales/_budgets.html": {
    "empreinte": "8495d5c5a9a8905dbe246c9e06ab228c0fbe39b8",
+   "empreinte_cellules": "106a997c8adea7313bfb2f1ff2378a0a736a51d7",
+   "empreinte_titres": "a7e080c6bcd5ddafcbf7d48e73fdffc81d5804bf",
    "figures": 0,
-   "mots_prose": 7707,
+   "mots_prose": 7712,
    "n_cellules": 2895,
    "titres": [
     "المحتويات",
@@ -997,9 +1089,11 @@
    ]
   },
   "ar/finances_locales/_competences.html": {
-   "empreinte": "e3f2c1b38f54f9956c0d87933733d9f516ada2a7",
+   "empreinte": "625ca868b79be27690a789b9a8875fc131b89d09",
+   "empreinte_cellules": "8d6442ec63dc82fe2c4d98c9a60199311880c023",
+   "empreinte_titres": "65a0dca7ce226dde39956b2742761ede00d19402",
    "figures": 0,
-   "mots_prose": 2955,
+   "mots_prose": 2956,
    "n_cellules": 323,
    "titres": [
     "المحتويات",
@@ -1025,6 +1119,8 @@
   },
   "ar/finances_locales/_glossaire.html": {
    "empreinte": "5f031f4036bca2a05f4c8a04a45d9fb0a89a11d5",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c74efa90b1cddc5acc468477e40b18c7fcfab11f",
    "figures": 0,
    "mots_prose": 4006,
    "n_cellules": 0,
@@ -1100,8 +1196,10 @@
   },
   "ar/finances_locales/_histoire.html": {
    "empreinte": "272f9a4a1afae14d125cef688e35f6a891308771",
+   "empreinte_cellules": "e5788da076e57d680be1ccabf8d4ea029ba1c8a5",
+   "empreinte_titres": "10a213e81704a50c6f1727b41db413f6339a3b76",
    "figures": 2,
-   "mots_prose": 3754,
+   "mots_prose": 3743,
    "n_cellules": 678,
    "titres": [
     "المحتويات",
@@ -1127,6 +1225,8 @@
   },
   "ar/finances_locales/_impots_activite.html": {
    "empreinte": "eb95c893db52ecf21b585897cb754cb452a866cc",
+   "empreinte_cellules": "1e8b78a9531f4892c0d170f59ad6178107063876",
+   "empreinte_titres": "5e6eca6c455ac1d33bb9cf8758beb920d781dc30",
    "figures": 0,
    "mots_prose": 6112,
    "n_cellules": 1405,
@@ -1155,6 +1255,8 @@
   },
   "ar/finances_locales/_impots_immeubles.html": {
    "empreinte": "03ed576277ce7b1a6e5cdb482dafe9c4a98b442f",
+   "empreinte_cellules": "da312b5a60132eb91004c28d8bbd9cc32429f386",
+   "empreinte_titres": "26fc787e7b0e14c8274bcd9c6918cc87b0b585d7",
    "figures": 0,
    "mots_prose": 7390,
    "n_cellules": 2398,
@@ -1188,6 +1290,8 @@
   },
   "ar/finances_locales/_notions.html": {
    "empreinte": "ecbc86dd1d846f9970cd27b7b72f133bc46ae771",
+   "empreinte_cellules": "c99a4bd882edcd4662ac915b489e1678d2f607c2",
+   "empreinte_titres": "aa61e4af924a4f54b5b1c222957b59c6b6e77769",
    "figures": 0,
    "mots_prose": 3262,
    "n_cellules": 43,
@@ -1218,6 +1322,8 @@
   },
   "ar/finances_locales/_taxes_redevances.html": {
    "empreinte": "454d4d39b4214a471c677d0291e0293fa57f9cab",
+   "empreinte_cellules": "c9b7e8395ca48c97aacf5ea5084329dbb6ecb756",
+   "empreinte_titres": "b503286c54a2c47239f794c2d0d993e50d27f509",
    "figures": 1,
    "mots_prose": 3734,
    "n_cellules": 834,
@@ -1248,8 +1354,10 @@
   },
   "ar/finances_locales/_transferts.html": {
    "empreinte": "0b511457423ec08b3cdacff65eff1f816dcd1483",
+   "empreinte_cellules": "0530797a02332ecf49447549d556f342aaffd555",
+   "empreinte_titres": "64bb9c72004f4379462cf3863504cf1488460c90",
    "figures": 0,
-   "mots_prose": 5687,
+   "mots_prose": 5689,
    "n_cellules": 1391,
    "titres": [
     "المحتويات",
@@ -1277,6 +1385,8 @@
   },
   "ar/finances_locales/index.html": {
    "empreinte": "7dce41cc282dc540f399094336b61e2d3cfcc1a4",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "59235232082cdc3f251273dbacccfa79774d3a4c",
    "figures": 0,
    "mots_prose": 657,
    "n_cellules": 0,
@@ -1291,6 +1401,8 @@
   },
   "ar/fiscalite/_contributions_conjoncturelles.html": {
    "empreinte": "83646859e272154d306b83cdf374ff7135fed112",
+   "empreinte_cellules": "27b6084d68bd03fcefdba22c93db9f04f18ca941",
+   "empreinte_titres": "46b40c9a4667020f79b24f80ec60e228fa15e9c8",
    "figures": 0,
    "mots_prose": 3727,
    "n_cellules": 347,
@@ -1320,6 +1432,8 @@
   },
   "ar/fiscalite/_depenses_fiscales.html": {
    "empreinte": "f720911e97145d70388c7c439795830f412a8e70",
+   "empreinte_cellules": "d558aec72a81bc06eaf277740298258a05db0f21",
+   "empreinte_titres": "46a05ab7dac4064ec6497f90377097ee14e6ca41",
    "figures": 0,
    "mots_prose": 3208,
    "n_cellules": 478,
@@ -1338,8 +1452,10 @@
   },
   "ar/fiscalite/_droits_consommation.html": {
    "empreinte": "98ef566ed8ce36040bece97720cddc86de5c8217",
+   "empreinte_cellules": "a347c58a9c42f43c9d48c3adf329ebe76b4b0a18",
+   "empreinte_titres": "2316ee794d27346511a914878bb0f5ed686557e2",
    "figures": 0,
-   "mots_prose": 10251,
+   "mots_prose": 10253,
    "n_cellules": 1720,
    "titres": [
     "المحتويات",
@@ -1385,8 +1501,10 @@
   },
   "ar/fiscalite/_droits_douane.html": {
    "empreinte": "82d21c904f1b493122ece4cd14bf3a2c7069b771",
+   "empreinte_cellules": "0bf7353fce8f277f686b72e604e09a827d066db7",
+   "empreinte_titres": "cfa9c1b1f6a9f4c46c509c6b18c0eabb2831723c",
    "figures": 0,
-   "mots_prose": 12827,
+   "mots_prose": 12829,
    "n_cellules": 6232,
    "titres": [
     "المحتويات",
@@ -1422,6 +1540,8 @@
   },
   "ar/fiscalite/_glossaire.html": {
    "empreinte": "bf882f56faad6ce43180de174c853455a864b27c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4a46b6f2fdf8bbdcb906558201ef7061afcf39ad",
    "figures": 0,
    "mots_prose": 17241,
    "n_cellules": 0,
@@ -1613,6 +1733,8 @@
   },
   "ar/fiscalite/_impot_fortune.html": {
    "empreinte": "a357ec7387b09d471a64d54ce5c3b51a6f7a62e4",
+   "empreinte_cellules": "f3283bec26628ff892d86ad79df0eb7e898aa726",
+   "empreinte_titres": "ed5d2669f39b69a05468304dd6561178541978bf",
    "figures": 0,
    "mots_prose": 2627,
    "n_cellules": 63,
@@ -1637,8 +1759,10 @@
   },
   "ar/fiscalite/_impot_revenu.html": {
    "empreinte": "b9f0962a377c24a40fb292e205d7a064cda30a18",
+   "empreinte_cellules": "ca6e970ddc1ab347b91b4c1f1166cc0647b11314",
+   "empreinte_titres": "bf48d4885c339bbd42a6027b34cb524c6ddfba3d",
    "figures": 2,
-   "mots_prose": 32107,
+   "mots_prose": 32109,
    "n_cellules": 7686,
    "titres": [
     "المحتويات",
@@ -1713,8 +1837,10 @@
   },
   "ar/fiscalite/_impot_societes.html": {
    "empreinte": "7dd461bebc926cb442b1fff614b77c2144a7d80a",
+   "empreinte_cellules": "6765094a0c1db235784ec944b97c1ae41756c991",
+   "empreinte_titres": "b3a112eb65bed3015f2921b21c89e0faf933d387",
    "figures": 0,
-   "mots_prose": 7838,
+   "mots_prose": 7840,
    "n_cellules": 732,
    "titres": [
     "المحتويات",
@@ -1749,6 +1875,8 @@
   },
   "ar/fiscalite/_patrimoine_immobilier.html": {
    "empreinte": "9417c7fcb4ef5e6ed5256e2b0f8401114b56d035",
+   "empreinte_cellules": "c747de44727b211e904eef5d9ed7d4473fae72c1",
+   "empreinte_titres": "5932f8b2ba0ad7f3555e52f4e3658bea7270aea9",
    "figures": 2,
    "mots_prose": 12046,
    "n_cellules": 4074,
@@ -1782,6 +1910,8 @@
   },
   "ar/fiscalite/_regimes_incitation.html": {
    "empreinte": "3036e50bf036e036bd5291600472ec7ac544dee5",
+   "empreinte_cellules": "751e2e8d5296b8b64e76d1f9328289204ec90610",
+   "empreinte_titres": "1dcde48f0b4d10b1584a3540f976028fc6224fa2",
    "figures": 3,
    "mots_prose": 16344,
    "n_cellules": 3739,
@@ -1821,8 +1951,10 @@
   },
   "ar/fiscalite/_taxes_fonds_speciaux.html": {
    "empreinte": "7699d7832cf4d24422eafc257cfd9e4f4641ac4b",
+   "empreinte_cellules": "ebae02d051c45e8a47852fc0453c448df86c4bf0",
+   "empreinte_titres": "14dc0c289da6cf654be4ae169ad01d30f34559b1",
    "figures": 0,
-   "mots_prose": 3456,
+   "mots_prose": 3458,
    "n_cellules": 445,
    "titres": [
     "المحتويات",
@@ -1853,6 +1985,8 @@
   },
   "ar/fiscalite/_timbre_enregistrement.html": {
    "empreinte": "a6622ee227951aeb8695196e2b51cb442e54853c",
+   "empreinte_cellules": "411c75815651178b8817131946929b61af445e71",
+   "empreinte_titres": "beed04c5a57efe0a0e08a09a4e146dc0a773b5bb",
    "figures": 12,
    "mots_prose": 22521,
    "n_cellules": 9593,
@@ -1890,8 +2024,10 @@
   },
   "ar/fiscalite/_tva.html": {
    "empreinte": "eb0fbc75e27c9f713e45d1f9b5bae34e88d53815",
+   "empreinte_cellules": "2b7437a09abc773a9ca4d493752996d664a790d6",
+   "empreinte_titres": "5307833e795dcbb45c5706c913bd988b9b01f83b",
    "figures": 9,
-   "mots_prose": 21444,
+   "mots_prose": 21447,
    "n_cellules": 5146,
    "titres": [
     "المحتويات",
@@ -1934,6 +2070,8 @@
   },
   "ar/fiscalite/_tva_tableaux.html": {
    "empreinte": "c2957bd96e071487a0536e75ae1b93d15591dbce",
+   "empreinte_cellules": "f47d4385364a78b27efd59f7349d685f55468c15",
+   "empreinte_titres": "1c0a99375c1d6119441bf1a0fd8d65db19221b03",
    "figures": 0,
    "mots_prose": 7618,
    "n_cellules": 1290,
@@ -1953,6 +2091,8 @@
   },
   "ar/fiscalite/index.html": {
    "empreinte": "4ec188b3d0a6941e59c70c54e9bc42b063c87854",
+   "empreinte_cellules": "c26dd3969134a87cae370c2cb20eea185f7eb81d",
+   "empreinte_titres": "a054373386acfc544677e8224db225586688dc16",
    "figures": 1,
    "mots_prose": 1478,
    "n_cellules": 314,
@@ -1967,8 +2107,10 @@
   },
   "ar/index.html": {
    "empreinte": "cd048970aed9f9f955406ddfc76a39a17da70dcd",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "5db5c452d3552f600cd1495d371ebb7fca77fdf6",
    "figures": 0,
-   "mots_prose": 486,
+   "mots_prose": 642,
    "n_cellules": 0,
    "titres": [
     "الملخّص الاجتماعي والجبائي في تونس",
@@ -1986,6 +2128,8 @@
   },
   "ar/marche_travail/_annexe_conventions.html": {
    "empreinte": "e102bda7cdca1cf6a5ab28d21b52b76ba35f995c",
+   "empreinte_cellules": "86544641a6ad48e852c5ad272e13334230d5867e",
+   "empreinte_titres": "76957b9f1cfc45084a2270774098bc8cefb5d546",
    "figures": 5,
    "mots_prose": 10211,
    "n_cellules": 1832,
@@ -2015,6 +2159,8 @@
   },
   "ar/marche_travail/_annexe_repertoire.html": {
    "empreinte": "7d29233d078bf1eb98adcdeaf5bcdd986b35de63",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "78e8b53c410902f5855b9f4c61a037f57642d21d",
    "figures": 0,
    "mots_prose": 438,
    "n_cellules": 0,
@@ -2027,6 +2173,8 @@
   },
   "ar/marche_travail/_conventions.html": {
    "empreinte": "946a2bd9502828449b44a1979894cd36deb484df",
+   "empreinte_cellules": "c031a365f5be967db1eeba3af71a1c9201e6a1fc",
+   "empreinte_titres": "104017de9d3fcf4273c6c2339d4a2ec80afb3c8f",
    "figures": 4,
    "mots_prose": 4144,
    "n_cellules": 1493,
@@ -2044,6 +2192,8 @@
   },
   "ar/marche_travail/_employeurs.html": {
    "empreinte": "6601453a52e5efa300f4a3aab1d5b869d8130a69",
+   "empreinte_cellules": "9d89c4ed3522375f50afe653123c50f87b42e480",
+   "empreinte_titres": "ae0e7718061960e2374c921602aca3eb917af782",
    "figures": 4,
    "mots_prose": 2718,
    "n_cellules": 637,
@@ -2063,6 +2213,8 @@
   },
   "ar/marche_travail/_glossaire.html": {
    "empreinte": "5a665bc753f4d75e2f50e9becefb7c99223fc333",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a129d20b6a0ede370dc27262412e7e77d5d11854",
    "figures": 0,
    "mots_prose": 10939,
    "n_cellules": 0,
@@ -2148,6 +2300,8 @@
   },
   "ar/marche_travail/_institutions.html": {
    "empreinte": "2577fee9372207a2073fb433b907a45617c94f4d",
+   "empreinte_cellules": "9c2bddf43f9bebded89e915a0ff506b12999e2e4",
+   "empreinte_titres": "7009eb4b038842ecdf9104dc9ea89e54953d4ee4",
    "figures": 0,
    "mots_prose": 507,
    "n_cellules": 76,
@@ -2161,6 +2315,8 @@
   },
   "ar/marche_travail/_negociations.html": {
    "empreinte": "17de7cf840e786a05157ff42c6d25d60c6eb472b",
+   "empreinte_cellules": "c64b1c51bdc2dd741380a670928ffaa7cb6e5d19",
+   "empreinte_titres": "916a91b2aa7c9934b41a133fb04d1f02ba4b2810",
    "figures": 0,
    "mots_prose": 837,
    "n_cellules": 222,
@@ -2174,6 +2330,8 @@
   },
   "ar/marche_travail/_notions.html": {
    "empreinte": "58278d55d3b1b461bc5dbb20cbb6feade3c5ebc5",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e2cdb970272bb06a0851f1f46f52f47318bd5f04",
    "figures": 0,
    "mots_prose": 650,
    "n_cellules": 0,
@@ -2188,6 +2346,8 @@
   },
   "ar/marche_travail/_politiques_emploi.html": {
    "empreinte": "b4f7f4a194083030da510a1786a5a9ff846f994d",
+   "empreinte_cellules": "041270d5fdc194107f3ae4f42562d26ddf650176",
+   "empreinte_titres": "764520c45592c0868fecce965df20fe7a7b31119",
    "figures": 2,
    "mots_prose": 14365,
    "n_cellules": 1636,
@@ -2245,6 +2405,8 @@
   },
   "ar/marche_travail/_rupture_contrat.html": {
    "empreinte": "607474e6833264ef56b6c54b20e5df8bfb65815f",
+   "empreinte_cellules": "8035486e18b5c4bda588d991f288223a4c8b3573",
+   "empreinte_titres": "dfdf2e6002d0207b2434015dd2889f1d5b3be6a9",
    "figures": 5,
    "mots_prose": 5486,
    "n_cellules": 586,
@@ -2277,6 +2439,8 @@
   },
   "ar/marche_travail/_salaire_minimum.html": {
    "empreinte": "dccb8ca80de6e88b633fede42d2fea00a6241c4d",
+   "empreinte_cellules": "22d9ca3e782f94bf598ac62e2ab69235753caef4",
+   "empreinte_titres": "555f6187cb5a83d61b452e0ba14f72548a2f24ed",
    "figures": 10,
    "mots_prose": 9748,
    "n_cellules": 3284,
@@ -2312,6 +2476,8 @@
   },
   "ar/marche_travail/_temps_travail.html": {
    "empreinte": "47cad9af257dd0906fbbcb9423fc7337f0152a75",
+   "empreinte_cellules": "463080d598b4990ae59ca0c010b9bfe4f7762561",
+   "empreinte_titres": "d386c58cc45592d7bdf66ad9d9245d0359fa2361",
    "figures": 2,
    "mots_prose": 5745,
    "n_cellules": 652,
@@ -2343,6 +2509,8 @@
   },
   "ar/marche_travail/index.html": {
    "empreinte": "ec1387d1184a62c19d89b7c136b64ab57ec5b251",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "239af32a821c24c3e0396a164eddf02416ab93e2",
    "figures": 0,
    "mots_prose": 782,
    "n_cellules": 0,
@@ -2356,6 +2524,8 @@
   },
   "ar/plan-comptes.html": {
    "empreinte": "ad515c39b3429657441529e4ddd6f3c3f4f1e4db",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "dd0cf64422a5ff5601023098f70bed0e7e52a5ef",
    "figures": 0,
    "mots_prose": 627,
    "n_cellules": 0,
@@ -2374,6 +2544,8 @@
   },
   "ar/plan-thematique.html": {
    "empreinte": "54c32099baf8227d16674e26d3da9ee171a303b2",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "d7abdacb5ee7ac7bae8c9d19ad0f0d5ee936ee4d",
    "figures": 0,
    "mots_prose": 595,
    "n_cellules": 0,
@@ -2390,6 +2562,8 @@
   },
   "ar/prestations_sociales/_annexe_circulaire_42.html": {
    "empreinte": "c18aa636a72424966f34cceb03d03e7929d48b8f",
+   "empreinte_cellules": "f46172891337f688701233a3e79447821681dad2",
+   "empreinte_titres": "baac4185e29d4b1071381d22b939d5b5e9406ec4",
    "figures": 0,
    "mots_prose": 432,
    "n_cellules": 604,
@@ -2399,6 +2573,8 @@
   },
   "ar/prestations_sociales/_autres_risques.html": {
    "empreinte": "461459c4940a8eb24afa89df4de46bf3e7a573ce",
+   "empreinte_cellules": "e729ab26604c73f396e94ca332309cb680d447a4",
+   "empreinte_titres": "b8b095d4a2aa5a1d59b797191e42be500d37aef4",
    "figures": 0,
    "mots_prose": 3753,
    "n_cellules": 628,
@@ -2433,6 +2609,8 @@
   },
   "ar/prestations_sociales/_glossaire.html": {
    "empreinte": "c5b95fc9fa02c84077f5febb6dc9d73b4ec3ef23",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "78983227154a9c6ef7b66994827136f41f98cb31",
    "figures": 0,
    "mots_prose": 8063,
    "n_cellules": 0,
@@ -2518,6 +2696,8 @@
   },
   "ar/prestations_sociales/_logement_social.html": {
    "empreinte": "9ae54b660878b8e1e2d39153136281d5f0ca7bf6",
+   "empreinte_cellules": "840c897640268b65668c9436408d6db559e80993",
+   "empreinte_titres": "0eee2e78d4fc8a50ecc7735beb1ba94f378758bd",
    "figures": 0,
    "mots_prose": 9482,
    "n_cellules": 1562,
@@ -2554,6 +2734,8 @@
   },
   "ar/prestations_sociales/_matrice.html": {
    "empreinte": "a5a1e1708427590bd08a0c0139f97b0e60cb5875",
+   "empreinte_cellules": "3eda73d82615324361d228406a465d5a4683f3bf",
+   "empreinte_titres": "b74aac228a63c2d2bb2096eb8b2258e63cecad0d",
    "figures": 0,
    "mots_prose": 1862,
    "n_cellules": 226,
@@ -2567,8 +2749,10 @@
   },
   "ar/prestations_sociales/_non_contributives.html": {
    "empreinte": "f93307d089facfc1ba9f4cedc71e7d1b3ddac71f",
+   "empreinte_cellules": "f5db05bd51d659594466ae718a4744376f4887f4",
+   "empreinte_titres": "586bd8c3025afbc7e4a60d8e684598cb3cf0db78",
    "figures": 5,
-   "mots_prose": 15954,
+   "mots_prose": 15956,
    "n_cellules": 1901,
    "titres": [
     "المحتويات",
@@ -2618,8 +2802,10 @@
   },
   "ar/prestations_sociales/_prestations_familiales.html": {
    "empreinte": "e9acbfe312baa82ff5d8ab0b46f02402b6080f56",
+   "empreinte_cellules": "352b6f8c5dca88e672e66c00ebe5c79331dc8961",
+   "empreinte_titres": "85a07e9f24690353fa67df887e924e58009fa390",
    "figures": 9,
-   "mots_prose": 9217,
+   "mots_prose": 9219,
    "n_cellules": 2844,
    "titres": [
     "المحتويات",
@@ -2650,8 +2836,10 @@
   },
   "ar/prestations_sociales/_soins.html": {
    "empreinte": "5b9c1cd6e4cf865e6ab97ab4e14a9173c18dae88",
+   "empreinte_cellules": "9a9cdee51bf80e7940a27ba1e0d53f7ee8477339",
+   "empreinte_titres": "ebd92972eb5e1bf212d82d3b10212cc3b5dabcb3",
    "figures": 0,
-   "mots_prose": 5506,
+   "mots_prose": 5507,
    "n_cellules": 683,
    "titres": [
     "المحتويات",
@@ -2680,6 +2868,8 @@
   },
   "ar/prestations_sociales/index.html": {
    "empreinte": "b2da91a03b87a730bb3e3aa4d095d0ea078c4318",
+   "empreinte_cellules": "1ecb0010976a78cc5e5d739291e4bdc5c86023a6",
+   "empreinte_titres": "af9941764f4b302261483316de29476f30c4398d",
    "figures": 0,
    "mots_prose": 1271,
    "n_cellules": 142,
@@ -2695,6 +2885,8 @@
   },
   "ar/remunerations_publiques/_fonctions_politiques.html": {
    "empreinte": "02f9b554cf5d8e936f0216ffcf697fee06486bd0",
+   "empreinte_cellules": "536ae49f6b4211488c0167d3c31b92e91d1e5e4f",
+   "empreinte_titres": "f088d628c3bcecfb5e1a1aaec9a08408e4648d0c",
    "figures": 0,
    "mots_prose": 1762,
    "n_cellules": 178,
@@ -2711,6 +2903,8 @@
   },
   "ar/remunerations_publiques/_glossaire.html": {
    "empreinte": "2ef7e45609a23dcb8701bbc5552f2043443e1141",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "18649e67662cf588909c7a1b34cab56eba60cde1",
    "figures": 0,
    "mots_prose": 10589,
    "n_cellules": 0,
@@ -2794,6 +2988,8 @@
   },
   "ar/remunerations_publiques/_references.html": {
    "empreinte": "0e8a05b6bea789041573fb10b75be3324974129e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "680a5d531b8e74f6d083a319afb196f4df1205ae",
    "figures": 0,
    "mots_prose": 57,
    "n_cellules": 0,
@@ -2803,6 +2999,8 @@
   },
   "ar/remunerations_publiques/_regime_conventionnel.html": {
    "empreinte": "1ef4f37486147093e7446cb41a15fdcb622a0aa5",
+   "empreinte_cellules": "9f09d38a6e30ec40ff9dd307d69e72807a5d26ae",
+   "empreinte_titres": "35b9bda07a694b45c14dbf422d130ae9af919677",
    "figures": 0,
    "mots_prose": 3631,
    "n_cellules": 381,
@@ -2828,8 +3026,10 @@
   },
   "ar/remunerations_publiques/_regime_indiciaire.html": {
    "empreinte": "f8f5e5d7608adc578a532a2ceca6696217130fde",
+   "empreinte_cellules": "f78a37215ddadff89b135181ef3baba71e9b83f4",
+   "empreinte_titres": "495788c0a2ba3f7e512f1a8ddeb5ad2d41951320",
    "figures": 8,
-   "mots_prose": 13934,
+   "mots_prose": 13936,
    "n_cellules": 2633,
    "titres": [
     "المحتويات",
@@ -2871,6 +3071,8 @@
   },
   "ar/remunerations_publiques/_regime_marche_controle.html": {
    "empreinte": "49794b043773b5166339839bcf2c7c0d9dd0c7ec",
+   "empreinte_cellules": "7f017ccda1f1c18c81fe2be333076d2f8f07d9a1",
+   "empreinte_titres": "8c96cb67261fb981fc2a88625164fc6ed3951238",
    "figures": 0,
    "mots_prose": 3258,
    "n_cellules": 535,
@@ -2890,6 +3092,8 @@
   },
   "ar/remunerations_publiques/_regime_statutaire_autonome.html": {
    "empreinte": "81718889f67e6b63603aed80b95654c4635a7cfa",
+   "empreinte_cellules": "64c634a6efd5f93593c164c44d52a90fcd3ed7c5",
+   "empreinte_titres": "f6d7a45625aba60d1ed08beed1144a567ab921df",
    "figures": 0,
    "mots_prose": 7738,
    "n_cellules": 1907,
@@ -2927,6 +3131,8 @@
   },
   "ar/remunerations_publiques/index.html": {
    "empreinte": "4bb15f38694bd9c58f990fe2f1c9078dbea528e5",
+   "empreinte_cellules": "e340229ba9fe6c3c77850260a2125a4981fa5c37",
+   "empreinte_titres": "bb61d8f183b474a12a3d3274cff98e5940a450ce",
    "figures": 1,
    "mots_prose": 5642,
    "n_cellules": 688,
@@ -2945,6 +3151,8 @@
   },
   "ar/retraites/_glossaire.html": {
    "empreinte": "67c36f090fb11cd967c9938556b8afe7f3213f4b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "81e24d6d857687ca8130eff89d5d235213309458",
    "figures": 0,
    "mots_prose": 9821,
    "n_cellules": 0,
@@ -3017,6 +3225,8 @@
   },
   "ar/retraites/_regard_banque_mondiale.html": {
    "empreinte": "a407ca9ac164ced6a0675cf25c8b3acb04740ef0",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "639c3895b66dbff30799910060b83afa413e5c1b",
    "figures": 0,
    "mots_prose": 396,
    "n_cellules": 0,
@@ -3025,9 +3235,11 @@
    ]
   },
   "ar/retraites/_secteur_prive.html": {
-   "empreinte": "003ac1736a1db82d415a473f2058efc135c9f07f",
+   "empreinte": "5120aa2e53e88af5592f2d8dcffe9723666fb9e1",
+   "empreinte_cellules": "bb4e022dbcd86753423dc421327a99c149180f18",
+   "empreinte_titres": "67db6ee7454c6c68f2319993d51e843b19eab921",
    "figures": 16,
-   "mots_prose": 38174,
+   "mots_prose": 38178,
    "n_cellules": 7471,
    "titres": [
     "المحتويات",
@@ -3085,8 +3297,10 @@
   },
   "ar/retraites/_secteur_public.html": {
    "empreinte": "41e809947e6170a0418c451218d20918601bcaa4",
+   "empreinte_cellules": "e233c7aa1b88d0c8233d7549d779e1aa3313be6f",
+   "empreinte_titres": "db1f14095bfea3dbfe7ef6f0f6748fb25fce050f",
    "figures": 3,
-   "mots_prose": 24444,
+   "mots_prose": 24450,
    "n_cellules": 2114,
    "titres": [
     "المحتويات",
@@ -3144,7 +3358,9 @@
    ]
   },
   "ar/retraites/index.html": {
-   "empreinte": "88d6f5c473f3c8abbbbbc0a1c06fbb8452394551",
+   "empreinte": "1e73a1412d22761d6d9061d61b84607a7c7512e1",
+   "empreinte_cellules": "85ac58eb5d3281acca8659ebb4ddffc07c39e052",
+   "empreinte_titres": "bf8452aaf6f32307e58386fdb65fc4f1dd4cb8f6",
    "figures": 5,
    "mots_prose": 4030,
    "n_cellules": 380,
@@ -3164,6 +3380,8 @@
   },
   "ar/sante/_couverture.html": {
    "empreinte": "462381ee97a59c550e0211058e1dfd2d521873c3",
+   "empreinte_cellules": "4d77f7a2c9b32a6d6dd417037cf81cc9a453ab45",
+   "empreinte_titres": "bb43ad25b4f532d681d7209b037c302087e1d3cf",
    "figures": 0,
    "mots_prose": 6634,
    "n_cellules": 1162,
@@ -3189,6 +3407,8 @@
   },
   "ar/sante/_glossaire.html": {
    "empreinte": "a8f41f37b4e001312596376f12a8d4db23d97ac1",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9c2d0b7bf08703a649babe4c1a4c66789a72bc52",
    "figures": 0,
    "mots_prose": 2419,
    "n_cellules": 0,
@@ -3230,6 +3450,8 @@
   },
   "ar/sante/_histoire.html": {
    "empreinte": "b950974448185cc248469559d86c685ca0fbc8a2",
+   "empreinte_cellules": "782b8157701955fd7fc8994dd1b3c4d27e30b41f",
+   "empreinte_titres": "db9fe547bbe333a39bd0e7f9f05a9850df8c6fbf",
    "figures": 0,
    "mots_prose": 1620,
    "n_cellules": 85,
@@ -3245,6 +3467,8 @@
   },
   "ar/sante/_hopital.html": {
    "empreinte": "d0304a26ce17f7ce291429c7cd2e5422f9778561",
+   "empreinte_cellules": "448c97dc6624789fc50e2f01f88f1e88afd2e29b",
+   "empreinte_titres": "705da022c03199b79494499619f5411530d86e9f",
    "figures": 0,
    "mots_prose": 2454,
    "n_cellules": 481,
@@ -3262,6 +3486,8 @@
   },
   "ar/sante/_medecine_ville.html": {
    "empreinte": "9e18655784b31d8bb1e425889ebdfb0fb338d3c4",
+   "empreinte_cellules": "1133cd4dd9d7032ecafe9be1134ccb5c3a6e985c",
+   "empreinte_titres": "76c87eddce8f92922b0951d3307068d8a584efb4",
    "figures": 0,
    "mots_prose": 1273,
    "n_cellules": 166,
@@ -3278,6 +3504,8 @@
   },
   "ar/sante/index.html": {
    "empreinte": "609a346aa30ddf8e19d58028e135a99bdd7a44aa",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "292530591d88d09876cb9baa6d9a6389889a036d",
    "figures": 0,
    "mots_prose": 292,
    "n_cellules": 0,
@@ -3289,6 +3517,8 @@
   },
   "ar/series-longues.html": {
    "empreinte": "e282d14b281a9340f88d997dbe6e0fba596aadba",
+   "empreinte_cellules": "1f4c63f5920d4aeedafa2e7e490d95d961b44eb6",
+   "empreinte_titres": "3ca6b4721a4e487fa9d90513288981fe653a85f8",
    "figures": 5,
    "mots_prose": 6258,
    "n_cellules": 5809,
@@ -3308,6 +3538,8 @@
   },
   "ar/sommaire-comptes.html": {
    "empreinte": "ee6a293de5ae9fa9338c42d52519d69821238cbf",
+   "empreinte_cellules": "30bcd45156e2c292982bda03eabc1eb759a7dc77",
+   "empreinte_titres": "2bf192036c0eeabd711d53b66116d698c0ef6c6d",
    "figures": 0,
    "mots_prose": 243,
    "n_cellules": 429,
@@ -3327,6 +3559,8 @@
   },
   "fr/a-propos.html": {
    "empreinte": "2780f5942c13b049e87e24c2afa0988f8577a94e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3122ae5a597e664e1829918749589af201a14191",
    "figures": 0,
    "mots_prose": 888,
    "n_cellules": 0,
@@ -3343,6 +3577,8 @@
   },
   "fr/agriculture/_calamites.html": {
    "empreinte": "433dbb62b0e3056e62865184018825a8f5db3b0f",
+   "empreinte_cellules": "a87315eab0ebaa39499f2a5b9710449b6aa3bac3",
+   "empreinte_titres": "0e59471ac64324e710f2b305b28930fa2e670582",
    "figures": 4,
    "mots_prose": 2562,
    "n_cellules": 128,
@@ -3364,6 +3600,8 @@
   },
   "fr/agriculture/_credit.html": {
    "empreinte": "2591f2f24676cc0ea7a1208b3c5111cd41ec364e",
+   "empreinte_cellules": "9e6f6831e04e4da3bb92fae405ad610e3a1e4575",
+   "empreinte_titres": "857a5aca286042b5eee3be80bdd5c6b048a98b9c",
    "figures": 0,
    "mots_prose": 1867,
    "n_cellules": 45,
@@ -3385,6 +3623,8 @@
   },
   "fr/agriculture/_depense.html": {
    "empreinte": "48759f0318eb32937377b3745744e7388ac91e3e",
+   "empreinte_cellules": "81c5451c9972008a125ba1200cba16c18d4f402f",
+   "empreinte_titres": "3ce2c28ba24b31d198443d93f64549a5952219d6",
    "figures": 7,
    "mots_prose": 4242,
    "n_cellules": 317,
@@ -3407,6 +3647,8 @@
   },
   "fr/agriculture/_eau.html": {
    "empreinte": "3cdabb3a6720ec9f4b3616561bdbfcd44b007cbe",
+   "empreinte_cellules": "1b2736eb9d1256e6b636baabc71d4d39945caf87",
+   "empreinte_titres": "33ea01bf004b574f6a8d14c14a5829c06c1fbe84",
    "figures": 1,
    "mots_prose": 2248,
    "n_cellules": 73,
@@ -3426,6 +3668,8 @@
   },
   "fr/agriculture/_etudes.html": {
    "empreinte": "db70ca0cc94003a7f84fe73cdda62f0ca9c5b98f",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "af361ff10f810cfa2c3ff5bc55c22430f49be06a",
    "figures": 0,
    "mots_prose": 30,
    "n_cellules": 0,
@@ -3435,6 +3679,8 @@
   },
   "fr/agriculture/_glossaire.html": {
    "empreinte": "159b9758d6a34831fb6ed439f66cc9e0c247edd3",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a5c700bd7b30cce85d62a0502fab583c1b2dfb38",
    "figures": 0,
    "mots_prose": 4103,
    "n_cellules": 0,
@@ -3487,6 +3733,8 @@
   },
   "fr/agriculture/_institution.html": {
    "empreinte": "803ef29ba4152fdff7915ed039f2b70fcde99163",
+   "empreinte_cellules": "09b4e71842c34e913ad0da97372f3f57a5b76898",
+   "empreinte_titres": "ef5450d040ef6c038def728ca5c0acecf5d2db4f",
    "figures": 0,
    "mots_prose": 2272,
    "n_cellules": 102,
@@ -3506,6 +3754,8 @@
   },
   "fr/agriculture/_investissement.html": {
    "empreinte": "19b21dac7ae68dd9f316768144e2d0fe4a9e2cea",
+   "empreinte_cellules": "7eceeab32bec46cef3bcb3b0a7cf5a289c9fa3db",
+   "empreinte_titres": "6fed0361022e5e066cc3caaff2f89797395c56a1",
    "figures": 2,
    "mots_prose": 2383,
    "n_cellules": 180,
@@ -3526,6 +3776,8 @@
   },
   "fr/agriculture/index.html": {
    "empreinte": "8af9475f04b19bd4d58ab961900411a3d413695e",
+   "empreinte_cellules": "b6351267fa12f144d5040c8fe204d3b8c4867b69",
+   "empreinte_titres": "b2f0218d9fb040c54fe55ebaa8c88f827b4a2689",
    "figures": 0,
    "mots_prose": 108,
    "n_cellules": 20,
@@ -3538,6 +3790,8 @@
   },
   "fr/annexe-budget-etat.html": {
    "empreinte": "cf9c8755805f1f14b3cf34e01efe2691d42fb196",
+   "empreinte_cellules": "c753118c05065131f9eefb55f290fef8790c5b7d",
+   "empreinte_titres": "15fd52b2522fa044691c211592da39762c9b7170",
    "figures": 24,
    "mots_prose": 8931,
    "n_cellules": 7302,
@@ -3571,6 +3825,8 @@
   },
   "fr/annexe-comptes-nation.html": {
    "empreinte": "73e79126d1d66b7f60f99cfe16dc83b9955e3543",
+   "empreinte_cellules": "2193b9002d420226a466a746c459306b2a6ec50e",
+   "empreinte_titres": "446223a2d9d2d1daf387e62b7f7fc23661e14b47",
    "figures": 0,
    "mots_prose": 5484,
    "n_cellules": 399,
@@ -3607,6 +3863,8 @@
   },
   "fr/annexe-dette-publique.html": {
    "empreinte": "47f4ef1e683888f6c001008af574a6c26becf2a2",
+   "empreinte_cellules": "cd93505eef9c3b59703ac582e9d3b4f18ded727a",
+   "empreinte_titres": "44e41daa943f8e2074309a27900eb6b60c8cbab1",
    "figures": 17,
    "mots_prose": 8232,
    "n_cellules": 5901,
@@ -3635,6 +3893,8 @@
   },
   "fr/annexe-pib.html": {
    "empreinte": "9896a4a05b1a68d64c48b723f29284945d00d863",
+   "empreinte_cellules": "b6d2f9279454ab0b0e8c504f5edc51213098b154",
+   "empreinte_titres": "283aeaadd7858d5462417c9681aed0d8f8ac52ef",
    "figures": 0,
    "mots_prose": 7002,
    "n_cellules": 12617,
@@ -3669,6 +3929,8 @@
   },
   "fr/annexe-sources.html": {
    "empreinte": "91906362232bf85def356d0457e570af9802dea9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3270895574e4c93e995b154d30599d1016ecceb9",
    "figures": 0,
    "mots_prose": 5876,
    "n_cellules": 0,
@@ -3769,6 +4031,8 @@
   },
   "fr/cadre/_comptabilite_nationale.html": {
    "empreinte": "f22c7a205fca8a2fbaac73183d1f802a3bde1660",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "5fe9dc363cc7e744c4512299c5da2d6e2e8daac0",
    "figures": 0,
    "mots_prose": 232,
    "n_cellules": 0,
@@ -3778,6 +4042,8 @@
   },
   "fr/cadre/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
    "figures": 0,
    "mots_prose": 36,
    "n_cellules": 0,
@@ -3787,6 +4053,8 @@
   },
   "fr/cadre/_lire_comptes.html": {
    "empreinte": "a7649ccd074cd863d75f4beb54f6401359648924",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7a7cbd9c32fdbc5986dbc1c34dc6159736d0a9b7",
    "figures": 0,
    "mots_prose": 560,
    "n_cellules": 0,
@@ -3801,6 +4069,8 @@
   },
   "fr/cadre/_monnaie_credit.html": {
    "empreinte": "fcb8d3a90b6840fc202d63663feb408462756cbd",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "dce4bcd14f588d19afb661e043c0877f4719ecd1",
    "figures": 0,
    "mots_prose": 67,
    "n_cellules": 0,
@@ -3810,6 +4080,8 @@
   },
   "fr/cadre/_population.html": {
    "empreinte": "7e4e6529c93dc93ee981918421dd6f2d7e91b72b",
+   "empreinte_cellules": "a3f481acd1da4adddfb17fb469ed46c6bb93461e",
+   "empreinte_titres": "a8bb0e65431cb2e63cdf9992b6394ec59fa29eb6",
    "figures": 1,
    "mots_prose": 1020,
    "n_cellules": 27,
@@ -3819,6 +4091,8 @@
   },
   "fr/cadre/_regions.html": {
    "empreinte": "0d61bab169164e67157cfe02ed3c037e9f2b245b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cde1147f2768e39cd483a42f7dcac88c2fa110ae",
    "figures": 0,
    "mots_prose": 68,
    "n_cellules": 0,
@@ -3828,6 +4102,8 @@
   },
   "fr/cadre/index.html": {
    "empreinte": "f0191435febe626d485ff8ec883232397cb1d829",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "80a62073b280acff0a9f229a163615a2e103f212",
    "figures": 0,
    "mots_prose": 172,
    "n_cellules": 0,
@@ -3841,6 +4117,8 @@
   },
   "fr/caisses/_chronologie.html": {
    "empreinte": "eeba1b9c552e448225750edafabe2ba7515987c3",
+   "empreinte_cellules": "a6db9da61c2d4bd598670f0cc49597502d0da3f7",
+   "empreinte_titres": "5ab5024762816abb594e4377ebbc8e2aaf4867c4",
    "figures": 0,
    "mots_prose": 20,
    "n_cellules": 126,
@@ -3850,6 +4128,8 @@
   },
   "fr/caisses/_comptes_longue_periode.html": {
    "empreinte": "b2dedb21de8b9bd64cac324628f685e19e2d27fc",
+   "empreinte_cellules": "875f88e488f764d26f92128546b2bf64c9763e06",
+   "empreinte_titres": "988da0865dfc140179e8e4240d042b976b54fa63",
    "figures": 0,
    "mots_prose": 10449,
    "n_cellules": 2651,
@@ -3868,6 +4148,8 @@
   },
   "fr/caisses/_comptes_regimes.html": {
    "empreinte": "abe1cfeace8235612567db4fc2d63427f7ea28e0",
+   "empreinte_cellules": "00f8de4a3cddb59767af3de13b67c374b3adc289",
+   "empreinte_titres": "7412e906659e9e2f85e8f1390ac1e0ec27e7aea8",
    "figures": 0,
    "mots_prose": 1758,
    "n_cellules": 46,
@@ -3885,6 +4167,8 @@
   },
   "fr/caisses/_etat_caisses.html": {
    "empreinte": "fc3afcf59435fef99684f2b22ac7797b459080bc",
+   "empreinte_cellules": "028d3d1af67976c592f66b2294abc8481c138cdb",
+   "empreinte_titres": "dd8c9f8fd1e35387a474c28d06fe3779f6770511",
    "figures": 0,
    "mots_prose": 1489,
    "n_cellules": 20,
@@ -3898,6 +4182,8 @@
   },
   "fr/caisses/_glossaire.html": {
    "empreinte": "b05e25c39d12665e4562204703ec8200e5a77c91",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "cb0e925817d4fc0ff392c8af09ae28ed3919bfbf",
    "figures": 0,
    "mots_prose": 2698,
    "n_cellules": 0,
@@ -3931,6 +4217,8 @@
   },
   "fr/caisses/_histoire.html": {
    "empreinte": "e0c11c2de06a529c20ddb295651faf366425c3a6",
+   "empreinte_cellules": "280c51545321a5cbff61180a19c771ac52f17c78",
+   "empreinte_titres": "011b44d48f97756c9bdf7773123e5dcf0c0d275f",
    "figures": 0,
    "mots_prose": 3471,
    "n_cellules": 12,
@@ -3953,6 +4241,8 @@
   },
   "fr/caisses/_statut_cadre.html": {
    "empreinte": "f683a656f4acb99af829f805f3217b99bf34942c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "03308f81625d53bff8820d383a6761ef8260e534",
    "figures": 0,
    "mots_prose": 2768,
    "n_cellules": 0,
@@ -3966,6 +4256,8 @@
   },
   "fr/caisses/index.html": {
    "empreinte": "985204adbeedcca139dc0aecb9af2fbc870d9e29",
+   "empreinte_cellules": "1420cad5e8a5b9cf1be65cb3872c73dd5afe4fcb",
+   "empreinte_titres": "b33dd95b1afb6e88e8dd8770d3dd0b075cce62fc",
    "figures": 0,
    "mots_prose": 430,
    "n_cellules": 25,
@@ -3979,6 +4271,8 @@
   },
   "fr/comment-constitue.html": {
    "empreinte": "e73fe94e52a63a9f1f644b35495335850c1a63b7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "73756e4e5bb8f2989f56dcb35f851c80c246f72d",
    "figures": 0,
    "mots_prose": 537,
    "n_cellules": 0,
@@ -3992,6 +4286,8 @@
   },
   "fr/comment-lire.html": {
    "empreinte": "989c037805fe2c5fe62eb71ae59806a389b7850a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "902080b3d1a92f842d15306b2f1f7e5947d87424",
    "figures": 0,
    "mots_prose": 679,
    "n_cellules": 0,
@@ -4004,6 +4300,8 @@
   },
   "fr/compensation/_carburants.html": {
    "empreinte": "adff7d4779954b1489290cb67ee1610b3c4a7ad9",
+   "empreinte_cellules": "d853e3b2fe332b980925054e8ee6e178c9dfd25d",
+   "empreinte_titres": "006e146048c70b3473548a070c3fd28e210b0707",
    "figures": 0,
    "mots_prose": 14563,
    "n_cellules": 12177,
@@ -4047,6 +4345,8 @@
   },
   "fr/compensation/_depense.html": {
    "empreinte": "a63ed767f915b5bdc696f5715c818ca943ee0043",
+   "empreinte_cellules": "d9900adee8a942c2d8c90e84f70eb3ace883b9ce",
+   "empreinte_titres": "11ab2298acf131fdc9b21fc0abc7c9a075c9709b",
    "figures": 0,
    "mots_prose": 7076,
    "n_cellules": 8100,
@@ -4066,6 +4366,8 @@
   },
   "fr/compensation/_electricite_gaz.html": {
    "empreinte": "6f0a11a329d81a316455950c2dc1c8d0967a615f",
+   "empreinte_cellules": "c0bd16c6487121e2e1a67a361c3e58fd7bdc3725",
+   "empreinte_titres": "884f475fa537b72d0637b7d7ee0fe20c1c5a50e6",
    "figures": 0,
    "mots_prose": 27757,
    "n_cellules": 12878,
@@ -4102,6 +4404,8 @@
   },
   "fr/compensation/_exterieurs.html": {
    "empreinte": "7de19b1ec2016c25e5072967ef801a805bba8e9e",
+   "empreinte_cellules": "3602beeaf20be7459827ab7851a00a329e5f3666",
+   "empreinte_titres": "ebb9c4565f13473b6741926f9415518cfbe6b832",
    "figures": 0,
    "mots_prose": 3617,
    "n_cellules": 2732,
@@ -4116,6 +4420,8 @@
   },
   "fr/compensation/_glossaire.html": {
    "empreinte": "9a18819992550e94075731afdc2b6367b782fb8b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a615ac1c8f66c2c781ce4e681ef98eb09c3574dd",
    "figures": 0,
    "mots_prose": 7002,
    "n_cellules": 0,
@@ -4177,6 +4483,8 @@
   },
   "fr/compensation/_incidence.html": {
    "empreinte": "47106b6cf9432c77be607c74f109e6e37f455cd1",
+   "empreinte_cellules": "3429ef81edd027f6306106fc17e68c6f8c60461d",
+   "empreinte_titres": "14f42f1bb1a5ea48adaa0a7759cf9fe6832cf087",
    "figures": 0,
    "mots_prose": 5794,
    "n_cellules": 484,
@@ -4192,6 +4500,8 @@
   },
   "fr/compensation/_institution.html": {
    "empreinte": "356a033b1fe543fde4c2b941126701dd1413dd22",
+   "empreinte_cellules": "d1ac45597f673e66cf221be77396cfcbdfe9fd1d",
+   "empreinte_titres": "4b84f9a9955ca4192e18ad32082e1b294bd27440",
    "figures": 0,
    "mots_prose": 12722,
    "n_cellules": 4541,
@@ -4214,6 +4524,8 @@
   },
   "fr/compensation/_produits_base.html": {
    "empreinte": "c23986034bb9f368a52d7bb8e091e79f19810560",
+   "empreinte_cellules": "843bcca38d24734f02ec6c668904666ad4d113ea",
+   "empreinte_titres": "92c3c668cfb38a22f3f12946a250a008150df4f8",
    "figures": 0,
    "mots_prose": 25080,
    "n_cellules": 15308,
@@ -4243,6 +4555,8 @@
   },
   "fr/compensation/_reformes.html": {
    "empreinte": "eb38898cb9bb9887b6eff9814f0897663623305c",
+   "empreinte_cellules": "9e779d4d73da22bd1d7dd6f90ab8478b54c681f2",
+   "empreinte_titres": "57c49057f6c30f43f049f18337ae2c16535964b0",
    "figures": 0,
    "mots_prose": 1311,
    "n_cellules": 132,
@@ -4258,6 +4572,8 @@
   },
   "fr/compensation/_transport.html": {
    "empreinte": "12f0b69b52e50688fcf5b4f54ec98242125e372a",
+   "empreinte_cellules": "4b9f9ff3c842ff6b0c1a746fd79ff61a3534dab7",
+   "empreinte_titres": "60a7be693ebbba6d84454805963a3f075d695f70",
    "figures": 0,
    "mots_prose": 14486,
    "n_cellules": 4856,
@@ -4294,6 +4610,8 @@
   },
   "fr/compensation/index.html": {
    "empreinte": "00a30c14e624b291541b07c13f38b206cd6ad97d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "77ae18a5b97ec6e60d16f4fa296c9656eda732df",
    "figures": 0,
    "mots_prose": 1002,
    "n_cellules": 0,
@@ -4307,6 +4625,8 @@
   },
   "fr/compte-apu.html": {
    "empreinte": "fb3999f49731875c3598d59e5d6dcb88a805fa8b",
+   "empreinte_cellules": "faca21d07dde7d9cad57d7ceb25f64baa300c912",
+   "empreinte_titres": "3340f10cd276c06104093d5ce7261cdffe32394b",
    "figures": 0,
    "mots_prose": 1924,
    "n_cellules": 4026,
@@ -4324,6 +4644,8 @@
   },
   "fr/compte-secteurs.html": {
    "empreinte": "b004f7c4891b72cf5d4ac828e8bed1ef2dfd995e",
+   "empreinte_cellules": "ec58435ff5066047b52b3695da95fe12433cb38a",
+   "empreinte_titres": "143e5b869c64384116344d686de6832e6d14f72e",
    "figures": 0,
    "mots_prose": 1940,
    "n_cellules": 10478,
@@ -4345,6 +4667,8 @@
   },
   "fr/consommation/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
    "figures": 0,
    "mots_prose": 42,
    "n_cellules": 0,
@@ -4354,6 +4678,8 @@
   },
   "fr/consommation/index.html": {
    "empreinte": "75d15e9ac636384c8ea6230b7c7cd7f175c4f087",
+   "empreinte_cellules": "a0b2e4b6388520ac32ff560a7deb0e9dd0eb56c5",
+   "empreinte_titres": "1d625fb16f0f40761e1b70ab736336411cf2e832",
    "figures": 0,
    "mots_prose": 1175,
    "n_cellules": 225,
@@ -4369,6 +4695,8 @@
   },
   "fr/correspondance-comptes.html": {
    "empreinte": "5475f372d77c07336d70a679d2fc4df37ef84867",
+   "empreinte_cellules": "5fec937bafbc5425d7d7940c08569edb3160d34b",
+   "empreinte_titres": "2c120dcad555549251487bcd7ed20f196fb4f150",
    "figures": 0,
    "mots_prose": 259,
    "n_cellules": 2182,
@@ -4390,6 +4718,8 @@
   },
   "fr/correspondance-instruments.html": {
    "empreinte": "4fc0facabb7785c507ea2f3b8145ab2bfabcd400",
+   "empreinte_cellules": "2e70314631d5779291cfc2dbfa84a8850b54c512",
+   "empreinte_titres": "32c6a61a7c2086480bb791b0851d3e2df8057b90",
    "figures": 0,
    "mots_prose": 38,
    "n_cellules": 352,
@@ -4407,6 +4737,8 @@
   },
   "fr/cotisations_sociales/_accidents_travail.html": {
    "empreinte": "878f798bf4d361c5a453a05612299a58b40997ca",
+   "empreinte_cellules": "e4959eb87f200b87194d59f136ca6454a5ee75af",
+   "empreinte_titres": "153d6feb02ca4875df388255e4f33b8447b51a14",
    "figures": 0,
    "mots_prose": 10805,
    "n_cellules": 1825,
@@ -4435,6 +4767,8 @@
   },
   "fr/cotisations_sociales/_assiette.html": {
    "empreinte": "1d220dbf0f5524413928e32be0825805c61a7b85",
+   "empreinte_cellules": "bda0368fa7b6065231ba5db5de45e240787ea599",
+   "empreinte_titres": "24ffea7bf92b58acedbf53df6a9aa3a472898131",
    "figures": 0,
    "mots_prose": 1674,
    "n_cellules": 107,
@@ -4453,6 +4787,8 @@
   },
   "fr/cotisations_sociales/_autres_branches.html": {
    "empreinte": "d38004d627e45e012bc42a9f8cccf02079bd464a",
+   "empreinte_cellules": "5d1b6b19c0ff97334093bcd4ecf580065a866e13",
+   "empreinte_titres": "f062791a5028a30384d665214713867f1595ca84",
    "figures": 0,
    "mots_prose": 1199,
    "n_cellules": 10,
@@ -4473,6 +4809,8 @@
   },
   "fr/cotisations_sociales/_bilan.html": {
    "empreinte": "9b52d9a84e9aea841ec4c03d0ce8afa4f49e62b1",
+   "empreinte_cellules": "f3e254478efaf7c95c147dbc960e1fe2f24660f8",
+   "empreinte_titres": "1cf3e5ab918472c63e9612078dae866d33453811",
    "figures": 6,
    "mots_prose": 4421,
    "n_cellules": 674,
@@ -4488,6 +4826,8 @@
   },
   "fr/cotisations_sociales/_glossaire.html": {
    "empreinte": "f644f5ac3cc24705f6a664a12f33d48a3668a03a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e7203874b6761a7d817ff3f62c1919d284ec8dcf",
    "figures": 0,
    "mots_prose": 2720,
    "n_cellules": 0,
@@ -4522,6 +4862,8 @@
   },
   "fr/cotisations_sociales/_maladie.html": {
    "empreinte": "26229bd7acfd60911b7fdf7d5b6c17b500044f5c",
+   "empreinte_cellules": "3a71bfb2bef3c76c0c11222401692497f7ee1477",
+   "empreinte_titres": "64cd5e346ac78a43b48e3bbc8b85d569e04cbda7",
    "figures": 0,
    "mots_prose": 1138,
    "n_cellules": 127,
@@ -4538,6 +4880,8 @@
   },
   "fr/cotisations_sociales/_notations.html": {
    "empreinte": "b1859feed00274f77dc85cbb8f48a550eeefc3fe",
+   "empreinte_cellules": "9e47f82086b1f0ad8986e47748168195e5d2232a",
+   "empreinte_titres": "1a87b7fc9d47a7982b3b505d1cc96fd16dee3f62",
    "figures": 0,
    "mots_prose": 16,
    "n_cellules": 24,
@@ -4547,6 +4891,8 @@
   },
   "fr/cotisations_sociales/_pensions.html": {
    "empreinte": "bcef081c87aaa35951b2a90ed90c0f0f5941b6ec",
+   "empreinte_cellules": "1e72aa2d5b8383362e735b7fc4dcd7135d14610a",
+   "empreinte_titres": "1d9c8396032e52f6c0107ae5e841ed08e6c6ca26",
    "figures": 0,
    "mots_prose": 2988,
    "n_cellules": 235,
@@ -4563,6 +4909,8 @@
   },
   "fr/cotisations_sociales/_prelevements_salaires.html": {
    "empreinte": "76a9a9297117d571d86c1de21172713bb2d34f41",
+   "empreinte_cellules": "dc3768ec9e57e3c782257cb34a85ef9b10002c95",
+   "empreinte_titres": "aa3dc299e86fe079a9684e5601b4049308ddd875",
    "figures": 0,
    "mots_prose": 2003,
    "n_cellules": 20,
@@ -4586,6 +4934,8 @@
   },
   "fr/cotisations_sociales/_regimes.html": {
    "empreinte": "f010d1de6cd3a354fc2da742c3534f75ac019d9f",
+   "empreinte_cellules": "5de51c343c423ad265ea87c03c2216f293529d0d",
+   "empreinte_titres": "427f63d2bda7dc606a22829860235350b6af7d8a",
    "figures": 0,
    "mots_prose": 5594,
    "n_cellules": 227,
@@ -4611,6 +4961,8 @@
   },
   "fr/cotisations_sociales/_taux_global.html": {
    "empreinte": "3a2f165f59eb5a6fecb0a1abb4b86589e03c98a4",
+   "empreinte_cellules": "a4132f8352a88b883dfb3f3b24ceba0d395f17f7",
+   "empreinte_titres": "1fe5e08d753dd8f1ba119fd8304ff3a170012e8b",
    "figures": 0,
    "mots_prose": 1589,
    "n_cellules": 91,
@@ -4625,6 +4977,8 @@
   },
   "fr/cotisations_sociales/_textes_modificatifs.html": {
    "empreinte": "a8b61d5aca4350e31a799dccf240655ab1a80b62",
+   "empreinte_cellules": "06d88f015fd08f7917b3970c7ed47fd2562b50e6",
+   "empreinte_titres": "2c29aaec665bee40b3ec8381a1cc6fa13605f299",
    "figures": 0,
    "mots_prose": 58,
    "n_cellules": 74,
@@ -4634,6 +4988,8 @@
   },
   "fr/cotisations_sociales/index.html": {
    "empreinte": "dbde00c1b3a0d3fd0f348a601f4a66f2c7fc0a63",
+   "empreinte_cellules": "3ef26c68776a2dcc478d21fc3ffb211cfb4cdfd3",
+   "empreinte_titres": "2107ee4f9f7f85a058e77d358ae38032cfc686cb",
    "figures": 0,
    "mots_prose": 1853,
    "n_cellules": 48,
@@ -4651,6 +5007,8 @@
   },
   "fr/dev-qa-annees.html": {
    "empreinte": "75578c1f5cb10016a0d9d598d17b86f6bb2da2a2",
+   "empreinte_cellules": "6663522d3a88404acabbfdf567ed7cda64d4f7b5",
+   "empreinte_titres": "cf0dda994b9cbe47319eb4ee3febf0ae14c2f317",
    "figures": 0,
    "mots_prose": 234,
    "n_cellules": 826,
@@ -4667,6 +5025,8 @@
   },
   "fr/dev-qa-couverture.html": {
    "empreinte": "6d5e9de563a200fb1ad8b0bbc280367693853e46",
+   "empreinte_cellules": "7f8b13c6ee014e871282cf84b55e1a48f7bd8dd5",
+   "empreinte_titres": "1b292648bb4a637193934eebc4542734df6d53e1",
    "figures": 0,
    "mots_prose": 370,
    "n_cellules": 333,
@@ -4682,6 +5042,8 @@
   },
   "fr/dev-qa-d61.html": {
    "empreinte": "47677c0753603254de33dda1b0b594e3cba787cf",
+   "empreinte_cellules": "0dbe383f013937206accdd8d5445dce0ccb245d7",
+   "empreinte_titres": "8da07f83e347376ef87c69e185b1c0fd09ab85b9",
    "figures": 0,
    "mots_prose": 388,
    "n_cellules": 95,
@@ -4694,6 +5056,8 @@
   },
   "fr/dev-qa-d62-fin.html": {
    "empreinte": "a95eeecc7b9118624c82614b15b82d6187ddda97",
+   "empreinte_cellules": "2115ae8421c50fd4382659924057443fa15c8b92",
+   "empreinte_titres": "d800f28eb9ac773d704ca29cf3218ca167ad33ab",
    "figures": 0,
    "mots_prose": 262,
    "n_cellules": 56,
@@ -4705,6 +5069,8 @@
   },
   "fr/dev-qa-d62.html": {
    "empreinte": "17acc3400fccbf78a605ffd668dbf4dec972507c",
+   "empreinte_cellules": "ae20d108a98c6f224927ee1240d542debe0c54ab",
+   "empreinte_titres": "991daf90dfe3683781f99105050596446e03fb40",
    "figures": 0,
    "mots_prose": 285,
    "n_cellules": 85,
@@ -4716,6 +5082,8 @@
   },
   "fr/dev-qa-raccord-bases.html": {
    "empreinte": "9a917186f1bf5218f12b685726142b1a2423265b",
+   "empreinte_cellules": "deb938f0ba5136fd3f8b8aae316c8f0d0f045d0a",
+   "empreinte_titres": "5264c22990d37c800e4a473750dd959e610e5cdf",
    "figures": 0,
    "mots_prose": 175,
    "n_cellules": 269,
@@ -4727,6 +5095,8 @@
   },
   "fr/dev-qa-secteurs.html": {
    "empreinte": "87260a5992d7ec8e09f815a72a8153d784085f5f",
+   "empreinte_cellules": "b02a47877944391140cddf0c8871d2c881d94efd",
+   "empreinte_titres": "de6fbb54058ff236944d43c13c3652b3abadf94b",
    "figures": 0,
    "mots_prose": 123,
    "n_cellules": 405,
@@ -4736,6 +5106,8 @@
   },
   "fr/dev-qa-tva.html": {
    "empreinte": "ec8200e07df2fdddb3b261cfe7b49801e520d668",
+   "empreinte_cellules": "48453ebe6dd12f4d14df5c5f72343f338dced733",
+   "empreinte_titres": "5a71a3a7b70ba762df7ddb30aaa6c10dada58a00",
    "figures": 0,
    "mots_prose": 391,
    "n_cellules": 69,
@@ -4752,6 +5124,8 @@
   },
   "fr/echanges/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
    "figures": 0,
    "mots_prose": 39,
    "n_cellules": 0,
@@ -4761,6 +5135,8 @@
   },
   "fr/echanges/index.html": {
    "empreinte": "ab5a4ea543d3a5c0369559233bbbcd32994a69b5",
+   "empreinte_cellules": "b132e6c69b5f0ea2e97336eaa5654a8d27175d94",
+   "empreinte_titres": "97cc75bdef8383fb6f7c9ac47d94676624935846",
    "figures": 2,
    "mots_prose": 2660,
    "n_cellules": 1344,
@@ -4784,6 +5160,8 @@
   },
   "fr/education/_aides.html": {
    "empreinte": "c6c50676208a2bdea9dfeb1b382670d08caee960",
+   "empreinte_cellules": "37778ecd47896cc9c608ad478305d65288bbaa73",
+   "empreinte_titres": "b14275f9aa0fa72377def562a91ce79be0580d61",
    "figures": 0,
    "mots_prose": 7683,
    "n_cellules": 2073,
@@ -4807,6 +5185,8 @@
   },
   "fr/education/_depense.html": {
    "empreinte": "4df5db4fcdb55ce9a157286a9ef2ccbb7c112d82",
+   "empreinte_cellules": "95605ab566758ecc50e8a492958eb22bb58317d2",
+   "empreinte_titres": "a36094d85344ff876c70a9201418fc3a142dd2d1",
    "figures": 1,
    "mots_prose": 7280,
    "n_cellules": 6975,
@@ -4829,6 +5209,8 @@
   },
   "fr/education/_formation_professionnelle.html": {
    "empreinte": "e5e80a3ff32be18d852900404a83029da490d661",
+   "empreinte_cellules": "9122b032be17edae8789388bd306c5ba37b6ea38",
+   "empreinte_titres": "92fa2288cdf1cbd93f7bec4778868299cfcec953",
    "figures": 0,
    "mots_prose": 1948,
    "n_cellules": 139,
@@ -4844,6 +5226,8 @@
   },
   "fr/education/_glossaire.html": {
    "empreinte": "017d8760e2549f935ac4cf867ba0e6486e3b62a9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "30518b9f1a2aa7411af7c9bb906043ad53adc9e9",
    "figures": 0,
    "mots_prose": 10397,
    "n_cellules": 0,
@@ -4969,6 +5353,8 @@
   },
   "fr/education/_histoire.html": {
    "empreinte": "401fae8cf59114c4eddf61dc815a3eef05d14c11",
+   "empreinte_cellules": "8d62b7ba84fab79ad9a6e8285c5e1579ed2534e0",
+   "empreinte_titres": "a00f62e04a2fe088ce1fda5ae5decc1d197e726d",
    "figures": 0,
    "mots_prose": 4311,
    "n_cellules": 1534,
@@ -4987,6 +5373,8 @@
   },
   "fr/education/_scolaire.html": {
    "empreinte": "e79a21ce42a21081fa9432c45c9d5c4cd18c5ffa",
+   "empreinte_cellules": "5f5fc3a0008134f277576e2af756805fa909ef44",
+   "empreinte_titres": "f910655c325a066ee6e57e15b9d723a0e8360fbd",
    "figures": 0,
    "mots_prose": 5731,
    "n_cellules": 1042,
@@ -5010,6 +5398,8 @@
   },
   "fr/education/_superieur.html": {
    "empreinte": "96850bdb4450f0ed0c40843d78c9707689239778",
+   "empreinte_cellules": "46006fd7a098e55412b87ae726c22bed779fc358",
+   "empreinte_titres": "d81e8443fc07f4104874b6cf919841e1db128928",
    "figures": 0,
    "mots_prose": 3988,
    "n_cellules": 459,
@@ -5030,6 +5420,8 @@
   },
   "fr/education/index.html": {
    "empreinte": "73458d50f7baa44c2e12b8f40544da869fbfdf2b",
+   "empreinte_cellules": "d65d1e42e43b7e6423f290f89e83b088b79f6a7b",
+   "empreinte_titres": "d81bbca854979d92a5fe904371d3ff3c090efc65",
    "figures": 0,
    "mots_prose": 995,
    "n_cellules": 96,
@@ -5044,6 +5436,8 @@
   },
   "fr/energie/_depense.html": {
    "empreinte": "b5bf84a95ffd4e237774ec64a22647c3430e9c67",
+   "empreinte_cellules": "dd9e0beb3fa298aa86b0baf278860e867b639506",
+   "empreinte_titres": "aa81e3c56559c416026d6a5387e5bba27c232799",
    "figures": 0,
    "mots_prose": 667,
    "n_cellules": 27,
@@ -5053,6 +5447,8 @@
   },
   "fr/energie/_energie.html": {
    "empreinte": "93adb1776cf48b0136a882e66d40680cd0362771",
+   "empreinte_cellules": "7eb2453ea714c5eb9d92253fd5cb063110aa7f1b",
+   "empreinte_titres": "050b861128bb2b7fd393aeb6078c07857125ae06",
    "figures": 1,
    "mots_prose": 36521,
    "n_cellules": 19682,
@@ -5085,6 +5481,8 @@
   },
   "fr/energie/_etudes.html": {
    "empreinte": "4bfa8e1d06b119770e1b5e9698d300bb8f0fe0b6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4106034d15f5d0c662478619c2364ffeec3f102a",
    "figures": 0,
    "mots_prose": 65,
    "n_cellules": 0,
@@ -5094,6 +5492,8 @@
   },
   "fr/energie/_glossaire.html": {
    "empreinte": "2b2d792a4d2fe145db22c9e42500b81f5395a63e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e9ed29b6458d9657bedeb2fac946b848054805f4",
    "figures": 0,
    "mots_prose": 1347,
    "n_cellules": 0,
@@ -5117,6 +5517,8 @@
   },
   "fr/energie/_institutions.html": {
    "empreinte": "d4bf6d0ef00415ae0d3ca66c79885d6e9ecb2efb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "12bd6200a6bf2a92adb515d1e841f601ecdca0ca",
    "figures": 0,
    "mots_prose": 48,
    "n_cellules": 0,
@@ -5126,6 +5528,8 @@
   },
   "fr/energie/index.html": {
    "empreinte": "3dfbc7c61ec784fb45b42cb050cebd4d7371861c",
+   "empreinte_cellules": "30d0546bd09969c9fa4c55afd99abda143185c39",
+   "empreinte_titres": "dc8f425f106dd14d8115ab1403cc9487ec602852",
    "figures": 2,
    "mots_prose": 1288,
    "n_cellules": 349,
@@ -5141,6 +5545,8 @@
   },
   "fr/entreprises_publiques/_annexe_couverture.html": {
    "empreinte": "ed0a828ffc02cd0b23ed833294f4c6fa60c04b71",
+   "empreinte_cellules": "0293d27f81c905d55e84c79df17942c37e0281f4",
+   "empreinte_titres": "fb34bdfeaa71b04e6b843ef3bad44266ebe18d9a",
    "figures": 0,
    "mots_prose": 911,
    "n_cellules": 441,
@@ -5156,6 +5562,8 @@
   },
   "fr/entreprises_publiques/_annexe_liste.html": {
    "empreinte": "da4de457cdfa35f3abd63184c5cc1595051f0593",
+   "empreinte_cellules": "39072e6e4eefc7745be7048ebf46f21072514a34",
+   "empreinte_titres": "a3e7e7b27be106c6b05d9a804ea71bd7ed28f001",
    "figures": 2,
    "mots_prose": 6836,
    "n_cellules": 2509,
@@ -5177,6 +5585,8 @@
   },
   "fr/entreprises_publiques/_annexe_registre.html": {
    "empreinte": "ef39fe1d6677c959c762437b8b2bee93d3d2eeb3",
+   "empreinte_cellules": "ee6c9e3ddc9ac3742abddcf7302c4747dd3d3a5a",
+   "empreinte_titres": "cc67213cc6822577d05e4ee976378bdd62308dc7",
    "figures": 0,
    "mots_prose": 667,
    "n_cellules": 240,
@@ -5189,6 +5599,8 @@
   },
   "fr/entreprises_publiques/_autres_entreprises.html": {
    "empreinte": "25b6a15f562850b1ca3a9c6a7d79dc5d5c5c8790",
+   "empreinte_cellules": "56314568428dec8beea2679f202a9a15f00dcb30",
+   "empreinte_titres": "b26452818a944320506d9888f1ccd5a921fc46e0",
    "figures": 1,
    "mots_prose": 5883,
    "n_cellules": 2705,
@@ -5201,6 +5613,8 @@
   },
   "fr/entreprises_publiques/_cessions.html": {
    "empreinte": "f77ca016c8fae7bb4716c367b00f72d8f52c6bbb",
+   "empreinte_cellules": "b6e29b3fe756befcf5a1e8e79d8adaf8c91b8772",
+   "empreinte_titres": "56c82ee14bbfb66fb3590eb3908d1a21d4ea8aac",
    "figures": 0,
    "mots_prose": 5266,
    "n_cellules": 1977,
@@ -5220,6 +5634,8 @@
   },
   "fr/entreprises_publiques/_cotees.html": {
    "empreinte": "50bbaa18727d65a80f6743ea0d33c54b58121c82",
+   "empreinte_cellules": "e4f3103924129a44b492de1b3d2cca6dd76fc3b2",
+   "empreinte_titres": "0d1eeeda948e6c53ef626fa76493a9e4b5ce2073",
    "figures": 0,
    "mots_prose": 1989,
    "n_cellules": 1003,
@@ -5234,6 +5650,8 @@
   },
   "fr/entreprises_publiques/_eau_communications.html": {
    "empreinte": "5618e4107867feec6a3ea715cc8acb59572c5d88",
+   "empreinte_cellules": "c2f2d6c035019325da8f22e5ed864c0fb885504c",
+   "empreinte_titres": "335392bc2c451f2ea5950c764f4d3572add9630c",
    "figures": 0,
    "mots_prose": 25504,
    "n_cellules": 11372,
@@ -5250,6 +5668,8 @@
   },
   "fr/entreprises_publiques/_emploi_comptes.html": {
    "empreinte": "8a2acaed6ba6cb71324b9734ae24f811558a0332",
+   "empreinte_cellules": "95a4244baa3b8aefbb7c4f0b01ca1052710b129a",
+   "empreinte_titres": "0a15af83cbfa2f79b0953c827064e62a10d30d61",
    "figures": 3,
    "mots_prose": 4582,
    "n_cellules": 2206,
@@ -5264,6 +5684,8 @@
   },
   "fr/entreprises_publiques/_energie.html": {
    "empreinte": "bb354b7553deb2e2e2f5672c04543f765ec3c940",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "06621e79d6bf2ed0dbbb6dcd52960d02e1378a5c",
    "figures": 0,
    "mots_prose": 95,
    "n_cellules": 0,
@@ -5273,6 +5695,8 @@
   },
   "fr/entreprises_publiques/_etudes.html": {
    "empreinte": "39433365ba0067e96e742cf7e23a6642f969d5a9",
+   "empreinte_cellules": "36f30363f01157099f072f919362615b26e957b8",
+   "empreinte_titres": "fd439b9ba32c4bfd9f8aca3b11a43d42a3c528fd",
    "figures": 0,
    "mots_prose": 1108,
    "n_cellules": 249,
@@ -5288,6 +5712,8 @@
   },
   "fr/entreprises_publiques/_garanties.html": {
    "empreinte": "511e08342758368d718d93a53087e6b7732775d0",
+   "empreinte_cellules": "5d48228868be336c254fd308081dd23714ee0d6e",
+   "empreinte_titres": "dbdc47852f19c9f17d94e6c1d4d1b5099dc0a706",
    "figures": 3,
    "mots_prose": 14039,
    "n_cellules": 3016,
@@ -5303,6 +5729,8 @@
   },
   "fr/entreprises_publiques/_glossaire.html": {
    "empreinte": "f50048171da5d10b8e99782f5be473e7e50ff666",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "05d5d51a46a017e570cae4ba4adc616f0a627403",
    "figures": 0,
    "mots_prose": 4898,
    "n_cellules": 0,
@@ -5357,6 +5785,8 @@
   },
   "fr/entreprises_publiques/_grandes_entreprises.html": {
    "empreinte": "affe4babd083c3f852233a17e5cc80f13f7d7fe9",
+   "empreinte_cellules": "26a9aa6e0619db4314bcf52c7cff9ed5ea54d7b8",
+   "empreinte_titres": "b2d7684b489f0cd141929180e4da473d5c2753ff",
    "figures": 0,
    "mots_prose": 3123,
    "n_cellules": 4367,
@@ -5371,6 +5801,8 @@
   },
   "fr/entreprises_publiques/_habitat.html": {
    "empreinte": "77359314df8477b50ec98fc6875dffa78426755c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "caedf4235baf4de872f0600e435aebf9e84d1bd8",
    "figures": 0,
    "mots_prose": 78,
    "n_cellules": 0,
@@ -5380,6 +5812,8 @@
   },
   "fr/entreprises_publiques/_industrie.html": {
    "empreinte": "2e6b0865dbf6aa10271c3eda487b8feb96e44ca9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "294cce0cdcb83704a1d978b7540645e2f9ba20a9",
    "figures": 0,
    "mots_prose": 80,
    "n_cellules": 0,
@@ -5389,6 +5823,8 @@
   },
   "fr/entreprises_publiques/_longue_periode.html": {
    "empreinte": "c18d278d0448949492d51fa702b1315b8c5e6641",
+   "empreinte_cellules": "4e60801ee198ebf8e6278c4e031c00e119ca7cf0",
+   "empreinte_titres": "a34a40bbb62830756bc1c612487353b001fc5172",
    "figures": 0,
    "mots_prose": 3302,
    "n_cellules": 584,
@@ -5401,6 +5837,8 @@
   },
   "fr/entreprises_publiques/_offices.html": {
    "empreinte": "c529aebe316c5cc2da66df28ee34675202ea7c85",
+   "empreinte_cellules": "d664fef09260eaedffc8c0047af259ee4c84b903",
+   "empreinte_titres": "034fb5fbeac3bc2e4249149c1c165c5e37f45f76",
    "figures": 0,
    "mots_prose": 49851,
    "n_cellules": 23349,
@@ -5422,6 +5860,8 @@
   },
   "fr/entreprises_publiques/_recettes.html": {
    "empreinte": "6335911e3bb5ab19778e6a903f7263f64c1d84b6",
+   "empreinte_cellules": "d65014cedbd5b4e964d85f5d2a4006c0eeca52ad",
+   "empreinte_titres": "293131f5fa4733b6f44c12047045f46b3f90afd8",
    "figures": 3,
    "mots_prose": 8577,
    "n_cellules": 1662,
@@ -5437,6 +5877,8 @@
   },
   "fr/entreprises_publiques/_restructuration.html": {
    "empreinte": "ddbac24ea312d83d16d0d542142f2bdb55d62782",
+   "empreinte_cellules": "ecc9e6472502c7ea750881aaccdffcb72127b1ad",
+   "empreinte_titres": "5c02fe647ec161a21f85860102519670d6bb4860",
    "figures": 0,
    "mots_prose": 2065,
    "n_cellules": 221,
@@ -5456,6 +5898,8 @@
   },
   "fr/entreprises_publiques/_secteur_financier.html": {
    "empreinte": "c212aee38fe5f276e1483211347f663b77b64078",
+   "empreinte_cellules": "90d14190654229d403d6f0327ff6dc29239b0683",
+   "empreinte_titres": "c249d9e092e98644ad6a385bce1133df6d1c1658",
    "figures": 7,
    "mots_prose": 57015,
    "n_cellules": 22499,
@@ -5498,6 +5942,8 @@
   },
   "fr/entreprises_publiques/_statut.html": {
    "empreinte": "0ecaf98f00fb984afa8e993d25bc677f9fc09157",
+   "empreinte_cellules": "1a9e31fe339843bf24d66d6c973a03f12fcf7af5",
+   "empreinte_titres": "028137ce7fcb03cc20fc26e51cae49e9c6eccb9b",
    "figures": 0,
    "mots_prose": 4705,
    "n_cellules": 715,
@@ -5523,6 +5969,8 @@
   },
   "fr/entreprises_publiques/_transferts.html": {
    "empreinte": "718423697b94f049c14ab017d491495113ea4c29",
+   "empreinte_cellules": "cc3eaebaa0b710320abff0a0a11fe9c630b1c0d5",
+   "empreinte_titres": "7e53d3481282d7ff82b703815662625486213c12",
    "figures": 0,
    "mots_prose": 1813,
    "n_cellules": 588,
@@ -5532,6 +5980,8 @@
   },
   "fr/entreprises_publiques/_transports.html": {
    "empreinte": "123e10b038ce54fa183edc326f9113f425cd9117",
+   "empreinte_cellules": "ac5508448ff86bd16c1a32c3bdfbfb1f6c5eda4e",
+   "empreinte_titres": "aa411a677c7cf34fbd19883d199aa7c1343fb8d3",
    "figures": 1,
    "mots_prose": 60652,
    "n_cellules": 28234,
@@ -5559,6 +6009,8 @@
   },
   "fr/entreprises_publiques/index.html": {
    "empreinte": "1743543bde65d27df1f3b1809399a466348050e4",
+   "empreinte_cellules": "fe4321d95f8667c81354a9b6f959ca167daae691",
+   "empreinte_titres": "1164c54b73a359b0ea5339b552dc2a29e3acd83c",
    "figures": 3,
    "mots_prose": 3517,
    "n_cellules": 258,
@@ -5573,6 +6025,8 @@
   },
   "fr/environnement/_assainissement.html": {
    "empreinte": "74299381c6cc543d3e000b054bbdd75b73063885",
+   "empreinte_cellules": "c32a1173b53ff91936ae4c15ba33ec567f111bd0",
+   "empreinte_titres": "e81cd4b87cdaff29d8b0a802fcd7a9391bb3a689",
    "figures": 0,
    "mots_prose": 708,
    "n_cellules": 20,
@@ -5587,6 +6041,8 @@
   },
   "fr/environnement/_dechets.html": {
    "empreinte": "953758ee9159ac0e8b47cf965e2810627221bac7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "18ae304731b6df0e10aa320446e8bdc816fe50a4",
    "figures": 0,
    "mots_prose": 767,
    "n_cellules": 0,
@@ -5600,6 +6056,8 @@
   },
   "fr/environnement/_depense.html": {
    "empreinte": "37c2bb2c1c7750025139beb2cf0e67b7eaed721a",
+   "empreinte_cellules": "ce449530139c68d7f1b845fd2bcc546b5d6f833e",
+   "empreinte_titres": "59e950d2ee497e59c496583adaf52e126e9a905e",
    "figures": 0,
    "mots_prose": 1266,
    "n_cellules": 125,
@@ -5616,6 +6074,8 @@
   },
   "fr/environnement/_depollution.html": {
    "empreinte": "854e0e9d3623adfbf422ac4d0b09b6ae6011b826",
+   "empreinte_cellules": "c479b7c7263deea0404d65fd69111003f7dac707",
+   "empreinte_titres": "37c798161823cf9cbdc80b3f09284b6bc4a066d0",
    "figures": 0,
    "mots_prose": 1436,
    "n_cellules": 95,
@@ -5630,6 +6090,8 @@
   },
   "fr/environnement/_glossaire.html": {
    "empreinte": "228fe18d86de6065c8be8cef8da9caa8914b3755",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c27444cd4dbf30e585d3e6cd1b7091182651fd96",
    "figures": 0,
    "mots_prose": 804,
    "n_cellules": 0,
@@ -5647,6 +6109,8 @@
   },
   "fr/environnement/_institutions.html": {
    "empreinte": "67f3d51104da4644297e3f1a90abcdc4af3ecb11",
+   "empreinte_cellules": "3bd9bebfa09b6b879a451444905fdf9bb699fafc",
+   "empreinte_titres": "8bbce1af4090ab751e21129ddcab4304c98ed8d2",
    "figures": 0,
    "mots_prose": 989,
    "n_cellules": 16,
@@ -5662,6 +6126,8 @@
   },
   "fr/environnement/index.html": {
    "empreinte": "a1669d57d0a626fc1d40a54f651aceacbbd51f13",
+   "empreinte_cellules": "73d4259c56843db51b627705b08f956876eb66ed",
+   "empreinte_titres": "88f007395e51d1dd2474f7eceaf1e4bdb9d387b9",
    "figures": 0,
    "mots_prose": 405,
    "n_cellules": 24,
@@ -5676,6 +6142,8 @@
   },
   "fr/finances_locales/_budgets.html": {
    "empreinte": "207e090e9813111f44255b1907912dee6b7b790a",
+   "empreinte_cellules": "d70843a6d765cae6205b68d70e0b7de7ed1bc76e",
+   "empreinte_titres": "a8dc0dd27728808ca7a058ddf506581dd6a04625",
    "figures": 0,
    "mots_prose": 11019,
    "n_cellules": 2895,
@@ -5714,6 +6182,8 @@
   },
   "fr/finances_locales/_competences.html": {
    "empreinte": "8b3709d9385d74cabebb2b36e50cc3b47a57e3dd",
+   "empreinte_cellules": "51fd2508f556bcbdbb2ea3454e6c767dd6c5ff02",
+   "empreinte_titres": "526422a218b0a354fa0789c02fe306364d83864f",
    "figures": 0,
    "mots_prose": 3765,
    "n_cellules": 323,
@@ -5741,6 +6211,8 @@
   },
   "fr/finances_locales/_glossaire.html": {
    "empreinte": "e5c4034558a6b452864d041e56925e596f09ab4d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4ff12b9b634575f79aa562165bf1d3efc52fc6aa",
    "figures": 0,
    "mots_prose": 4755,
    "n_cellules": 0,
@@ -5816,6 +6288,8 @@
   },
   "fr/finances_locales/_histoire.html": {
    "empreinte": "c901fac0b742edbc898b95c19848d374695015cf",
+   "empreinte_cellules": "70b5b4af1806aaf0206431ae990b4506b3a0bf5b",
+   "empreinte_titres": "b992ffc5201fb7cb37c1073b5b091f6a4b2878e3",
    "figures": 2,
    "mots_prose": 5121,
    "n_cellules": 678,
@@ -5843,6 +6317,8 @@
   },
   "fr/finances_locales/_impots_activite.html": {
    "empreinte": "934ca4f363aa105d68412f086b9e4ad1af92a7b2",
+   "empreinte_cellules": "4b874c88f8ae031677a8c231d4b0f58c5ebd8a35",
+   "empreinte_titres": "4c1fb3a81b2be5e5fe2df9c37cf178c23c3c1fdd",
    "figures": 0,
    "mots_prose": 8088,
    "n_cellules": 1405,
@@ -5871,6 +6347,8 @@
   },
   "fr/finances_locales/_impots_immeubles.html": {
    "empreinte": "985c1436ae0442d0aca89cb582704f0ab0c16631",
+   "empreinte_cellules": "8e437ac2de802559f05007a1efcd23280ef09da0",
+   "empreinte_titres": "28431baf57332d79970eeed125e6be751cf5d30d",
    "figures": 0,
    "mots_prose": 10070,
    "n_cellules": 2398,
@@ -5904,6 +6382,8 @@
   },
   "fr/finances_locales/_notions.html": {
    "empreinte": "5521939da5548d4ef86551e376f4d2cf9aad5884",
+   "empreinte_cellules": "46829349bffa539e6a8b82e44b1b5a667ec3df03",
+   "empreinte_titres": "a50d6b9054e2126f435627500829cfe933661331",
    "figures": 0,
    "mots_prose": 4089,
    "n_cellules": 43,
@@ -5934,6 +6414,8 @@
   },
   "fr/finances_locales/_taxes_redevances.html": {
    "empreinte": "6c4608494eb3b41adbb16ebf7b837eec3c3019c4",
+   "empreinte_cellules": "8922fec3a7ca8dcf05a2219b0d58eb5b5fcbd539",
+   "empreinte_titres": "02bfbf853041e3a5e64b89561aa3b296e0b6f3fc",
    "figures": 1,
    "mots_prose": 4791,
    "n_cellules": 834,
@@ -5964,6 +6446,8 @@
   },
   "fr/finances_locales/_transferts.html": {
    "empreinte": "4288d52d451f75d00aba302f5e613a3e10291ee0",
+   "empreinte_cellules": "81c4b8dd226628d071f53e01a80454f1d2167a58",
+   "empreinte_titres": "7fba695bf940660f699cbdc640565ce79c5e4b2e",
    "figures": 0,
    "mots_prose": 7458,
    "n_cellules": 1391,
@@ -5993,6 +6477,8 @@
   },
   "fr/finances_locales/index.html": {
    "empreinte": "c003b07f3a55302fa7fba78979b0d45934f161ab",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3b5de3fc3da71e36e0ba20624a118a800be06803",
    "figures": 0,
    "mots_prose": 871,
    "n_cellules": 0,
@@ -6007,6 +6493,8 @@
   },
   "fr/fiscalite/_contributions_conjoncturelles.html": {
    "empreinte": "6c26b33b3aa7cf73840dd346b60e685f9abb51f6",
+   "empreinte_cellules": "824804432287dcbd74406cfedaff1bab04ff267e",
+   "empreinte_titres": "20c0f579aa0e1e494ba724d141e615dd25327a73",
    "figures": 0,
    "mots_prose": 4624,
    "n_cellules": 347,
@@ -6036,6 +6524,8 @@
   },
   "fr/fiscalite/_depenses_fiscales.html": {
    "empreinte": "c9e5101acf202db63afccd890dc427c9756056c2",
+   "empreinte_cellules": "26fcff9800c0b8ae7d221af58f33ca358257f1ed",
+   "empreinte_titres": "7018f8e2d7ba0987fef70ce83aa06bff182b3f10",
    "figures": 0,
    "mots_prose": 3745,
    "n_cellules": 478,
@@ -6054,6 +6544,8 @@
   },
   "fr/fiscalite/_droits_consommation.html": {
    "empreinte": "241f9ee031a4ebe491473d7b0f4fa9d56cae57a9",
+   "empreinte_cellules": "940ff29f63c73cd03234ef5b30e2fe28e8c6bd3a",
+   "empreinte_titres": "0e40b0da484137ae1a2b7b8c9c2cb88d8012a301",
    "figures": 0,
    "mots_prose": 12698,
    "n_cellules": 1720,
@@ -6101,6 +6593,8 @@
   },
   "fr/fiscalite/_droits_douane.html": {
    "empreinte": "73eccbf7c90f018211c5bcf075ab0c867a08c3e5",
+   "empreinte_cellules": "f535b79addeeaf88e488eba7c87405d11b3d77fc",
+   "empreinte_titres": "54280bd83d4a19ffccc1eaa742cbdfdfb0944244",
    "figures": 0,
    "mots_prose": 14928,
    "n_cellules": 6232,
@@ -6138,6 +6632,8 @@
   },
   "fr/fiscalite/_glossaire.html": {
    "empreinte": "46c7364b60659b7e4b659521dc455b044a0fce0d",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c18c36ebda5b3f2e40193ce3ff7c704b51babbad",
    "figures": 0,
    "mots_prose": 21114,
    "n_cellules": 0,
@@ -6328,6 +6824,8 @@
   },
   "fr/fiscalite/_impot_fortune.html": {
    "empreinte": "79b964362e251c1f4da13d617b05b060d86bf89a",
+   "empreinte_cellules": "85c5a7c7ef54d87d47854b6d223f8860fd45fe55",
+   "empreinte_titres": "8c8f038f1cc7f3176d8f6a8c2c28728f1ba6e1ea",
    "figures": 0,
    "mots_prose": 3177,
    "n_cellules": 63,
@@ -6352,6 +6850,8 @@
   },
   "fr/fiscalite/_impot_revenu.html": {
    "empreinte": "b476d4ace151901890f8b41ffd483138580860eb",
+   "empreinte_cellules": "8a05dcd6a7918de92533cae90b383290f09aa9d9",
+   "empreinte_titres": "2ac530871f790cd48d164d0e3537765d0c99e7e2",
    "figures": 2,
    "mots_prose": 38375,
    "n_cellules": 7686,
@@ -6428,6 +6928,8 @@
   },
   "fr/fiscalite/_impot_societes.html": {
    "empreinte": "bb57839e2dfcdd1d5425f344c99fd145f17a7810",
+   "empreinte_cellules": "65b954ae19cfa83fea2018213e051e423c8b947b",
+   "empreinte_titres": "1759930c1db04312fe204614a2b16af3e5bccdc2",
    "figures": 0,
    "mots_prose": 9810,
    "n_cellules": 732,
@@ -6464,6 +6966,8 @@
   },
   "fr/fiscalite/_patrimoine_immobilier.html": {
    "empreinte": "c28b52cb3736ce7a0a270b80c9d5e3ef6e99c45f",
+   "empreinte_cellules": "19707527ace4337cae2684a2a8e7d796ecc7cf39",
+   "empreinte_titres": "8054bf7d3dec7fe0b10e631c28fce82986428ffa",
    "figures": 2,
    "mots_prose": 14478,
    "n_cellules": 4074,
@@ -6497,6 +7001,8 @@
   },
   "fr/fiscalite/_regimes_incitation.html": {
    "empreinte": "1889db6108c0120f7e0d7f2d1800679471558423",
+   "empreinte_cellules": "24f03aedd42953cd7913ce58c5630b1f8b559adc",
+   "empreinte_titres": "2bbecdbacac17b8a52b154c512e77473cf8051a8",
    "figures": 3,
    "mots_prose": 18802,
    "n_cellules": 3739,
@@ -6536,6 +7042,8 @@
   },
   "fr/fiscalite/_taxes_fonds_speciaux.html": {
    "empreinte": "8214990e5748bda74f4bd7b7e9af6bce33d1220f",
+   "empreinte_cellules": "86844ab0fbd1f024c8eb4032d448c0d4340c34d0",
+   "empreinte_titres": "d041e8bb93e24b939d3dd55549264ddc74271e25",
    "figures": 0,
    "mots_prose": 4511,
    "n_cellules": 445,
@@ -6568,6 +7076,8 @@
   },
   "fr/fiscalite/_timbre_enregistrement.html": {
    "empreinte": "fdbcc473d5f8dc4ff9186404e373a03163b02ef8",
+   "empreinte_cellules": "021f0cf1667a7baf0408433e9e64898e51f5a5b3",
+   "empreinte_titres": "a21e3ca30957a410f53413f3dad4717c11fd982e",
    "figures": 12,
    "mots_prose": 25952,
    "n_cellules": 9593,
@@ -6605,6 +7115,8 @@
   },
   "fr/fiscalite/_tva.html": {
    "empreinte": "cbe3959bd1c1615f3beaa6d1464e2690dbf41c1c",
+   "empreinte_cellules": "79d91d44f15b0f54ab92f973b88382f11a7e8ce6",
+   "empreinte_titres": "a406088d94fc3287b81bf11e5b8d233c3672cd9f",
    "figures": 9,
    "mots_prose": 24869,
    "n_cellules": 5146,
@@ -6649,6 +7161,8 @@
   },
   "fr/fiscalite/_tva_tableaux.html": {
    "empreinte": "44c12f5ea5fe1eb589028ec3cca7120ea51af775",
+   "empreinte_cellules": "a12d379413b6f87b2526ad0ddddff490691b2492",
+   "empreinte_titres": "91e9520ffc3db74d934c72b7f0ee7a743692f46e",
    "figures": 0,
    "mots_prose": 9345,
    "n_cellules": 1290,
@@ -6668,6 +7182,8 @@
   },
   "fr/fiscalite/index.html": {
    "empreinte": "d62450903880a6a3df125fb9045669227e6e9221",
+   "empreinte_cellules": "9d67607a994f7d90070a70a7eb169a545aff844a",
+   "empreinte_titres": "ee46d606ec39dcdea004ce9d8fea3b82956438c7",
    "figures": 1,
    "mots_prose": 1836,
    "n_cellules": 314,
@@ -6682,6 +7198,8 @@
   },
   "fr/index-institutions.html": {
    "empreinte": "3b25f97c00d23c6bad1ac1107a8cd7eaeb86b10e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "61cfd8cb809cceff5209953115eb1e6f419ace42",
    "figures": 0,
    "mots_prose": 943,
    "n_cellules": 0,
@@ -6704,6 +7222,8 @@
   },
   "fr/index.html": {
    "empreinte": "c0bbec17904a7e15905a9203c48230a70416a9b6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "86a3347118ad85216d644d2a1dfc6e78dd76700a",
    "figures": 0,
    "mots_prose": 1580,
    "n_cellules": 0,
@@ -6727,6 +7247,8 @@
   },
   "fr/industrie/_depense.html": {
    "empreinte": "29867aa533006f7bf03ef1f5c5b588f6615b5f2a",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "aa81e3c56559c416026d6a5387e5bba27c232799",
    "figures": 0,
    "mots_prose": 67,
    "n_cellules": 0,
@@ -6736,6 +7258,8 @@
   },
   "fr/industrie/_etudes.html": {
    "empreinte": "4bfa8e1d06b119770e1b5e9698d300bb8f0fe0b6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4106034d15f5d0c662478619c2364ffeec3f102a",
    "figures": 0,
    "mots_prose": 41,
    "n_cellules": 0,
@@ -6745,6 +7269,8 @@
   },
   "fr/industrie/_glossaire.html": {
    "empreinte": "b9909599a49b02f32c416126c394e5b24a84f932",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "4a2ba46da8e1345ebe3dde6274337ddcb2ee5aad",
    "figures": 0,
    "mots_prose": 870,
    "n_cellules": 0,
@@ -6763,6 +7289,8 @@
   },
   "fr/industrie/_industrie.html": {
    "empreinte": "f613b4f9e17d274aa8a384e99e8ff971bc733604",
+   "empreinte_cellules": "2fe5cd9b52b6ef1d565229cedfda732b3c3ba261",
+   "empreinte_titres": "f7b5997fa06999eb7824df0b818f8f13ec8b601b",
    "figures": 0,
    "mots_prose": 43352,
    "n_cellules": 19860,
@@ -6788,6 +7316,8 @@
   },
   "fr/industrie/_institutions.html": {
    "empreinte": "d4bf6d0ef00415ae0d3ca66c79885d6e9ecb2efb",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "12bd6200a6bf2a92adb515d1e841f601ecdca0ca",
    "figures": 0,
    "mots_prose": 59,
    "n_cellules": 0,
@@ -6797,6 +7327,8 @@
   },
   "fr/industrie/index.html": {
    "empreinte": "9b660647eb2dbd6844b57d49a1046605f7e5b665",
+   "empreinte_cellules": "a491363a7893b550a3463efbd345a03ddc91f1bc",
+   "empreinte_titres": "34c8f88ae44d9717d1c047d8d0e5c6f3fa63308f",
    "figures": 1,
    "mots_prose": 772,
    "n_cellules": 85,
@@ -6812,6 +7344,8 @@
   },
   "fr/informel/_couverture.html": {
    "empreinte": "79f0a87d8ad1b232ab53bc82bf870f5433b0a66d",
+   "empreinte_cellules": "23c8e9c709ca715114487cd55d2d3fd71f8e1b6c",
+   "empreinte_titres": "fe25886d6686e6cdb252ad79c7e4e2bce177647f",
    "figures": 0,
    "mots_prose": 430,
    "n_cellules": 64,
@@ -6825,6 +7359,8 @@
   },
   "fr/informel/_definitions.html": {
    "empreinte": "3c8d617cd539175e7a5797298e23c61346c01cd1",
+   "empreinte_cellules": "095a052cd2658f212612c9ce728d92a61cfdc380",
+   "empreinte_titres": "681ce46df97ddd135e5b5ad00f632afb8defe51e",
    "figures": 0,
    "mots_prose": 1106,
    "n_cellules": 47,
@@ -6839,6 +7375,8 @@
   },
   "fr/informel/_estimations.html": {
    "empreinte": "599e7f026514a43a32d45b1a777aa23607407a30",
+   "empreinte_cellules": "6a686d08477dfea91ccc23979981f8fc2e14ad68",
+   "empreinte_titres": "373d05cdc8b0e4e9a520e523accc4788536b8c03",
    "figures": 0,
    "mots_prose": 1311,
    "n_cellules": 155,
@@ -6855,6 +7393,8 @@
   },
   "fr/informel/_glossaire.html": {
    "empreinte": "9da1680d2e65152bca4faf91c1d3e262b562d03b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3101baeafce8a1dad8b5313a4c3cb6baf4307a43",
    "figures": 0,
    "mots_prose": 1337,
    "n_cellules": 0,
@@ -6875,6 +7415,8 @@
   },
   "fr/informel/_mesures.html": {
    "empreinte": "5c8905ed42b8e3638382febdf2191d36d9d49249",
+   "empreinte_cellules": "b9b8368ee2189a54a06fe924a3297bed011016ea",
+   "empreinte_titres": "9e996980886747ed2577e5eeb0dd87502a4a0fdd",
    "figures": 0,
    "mots_prose": 1148,
    "n_cellules": 35,
@@ -6892,6 +7434,8 @@
   },
   "fr/informel/index.html": {
    "empreinte": "02e122f0149eb6d678a5ff54c6c0a6b2ce4c90c5",
+   "empreinte_cellules": "cd071ffb6958c5a408035f7c94d833a2f954f443",
+   "empreinte_titres": "3773175db05dbf9c6808c2ff44a1acae9c406577",
    "figures": 0,
    "mots_prose": 246,
    "n_cellules": 8,
@@ -6905,6 +7449,8 @@
   },
   "fr/investissement/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
    "figures": 0,
    "mots_prose": 38,
    "n_cellules": 0,
@@ -6914,6 +7460,8 @@
   },
   "fr/investissement/index.html": {
    "empreinte": "7c3c4e393b0252dacaea60c85cc3da99dc9e8d6a",
+   "empreinte_cellules": "9f25193b0a85020acd88b5da3c54a94abd00e8e7",
+   "empreinte_titres": "099ee3975535fdc462af6458c5a9b8db1b305025",
    "figures": 1,
    "mots_prose": 1159,
    "n_cellules": 720,
@@ -6936,6 +7484,8 @@
   },
   "fr/logement/_depense.html": {
    "empreinte": "f7f0ae44481bdf787f7e421720f9af5740a1e1c9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7a4206d198e5f662602b7787e7aa6aeb2eaf4dae",
    "figures": 0,
    "mots_prose": 65,
    "n_cellules": 0,
@@ -6945,6 +7495,8 @@
   },
   "fr/logement/_etudes.html": {
    "empreinte": "65d573e7fd2e5a814ae8cd39a2f922fa3640ffca",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "0d082af9aeb55e3188f3302ae3ec167702aef220",
    "figures": 0,
    "mots_prose": 45,
    "n_cellules": 0,
@@ -6954,6 +7506,8 @@
   },
   "fr/logement/_glossaire.html": {
    "empreinte": "7a4a10d5cfe071c006f799910b254136befc71e7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "5c57537803b0d7c5ed65a5077a4b025cce454edc",
    "figures": 0,
    "mots_prose": 744,
    "n_cellules": 0,
@@ -6969,6 +7523,8 @@
   },
   "fr/logement/_habitat.html": {
    "empreinte": "85676725dafd98f6940d665151798b057d1c9092",
+   "empreinte_cellules": "44664bea6fce9f1e73de1a096312640a392469ef",
+   "empreinte_titres": "221ba07beb97a0301ba1a80858c91f43f74b63b6",
    "figures": 0,
    "mots_prose": 21182,
    "n_cellules": 13156,
@@ -6985,6 +7541,8 @@
   },
   "fr/logement/index.html": {
    "empreinte": "2b72ed44d49f725362ee0998d056b7e3471e190b",
+   "empreinte_cellules": "17d383101ad6211ce413c6c49344016043e890c8",
+   "empreinte_titres": "3d218fccaf111109da13f87b0011e5c4916767d7",
    "figures": 1,
    "mots_prose": 562,
    "n_cellules": 40,
@@ -7000,6 +7558,8 @@
   },
   "fr/marche_travail/_annexe_conventions.html": {
    "empreinte": "8033d2d2c4047d235ca8be525ea6740857ffc324",
+   "empreinte_cellules": "7202e4d2ce391f5712e2b0bf7c0c3bce745a3f1a",
+   "empreinte_titres": "056f229168358ef9c98959807147c8f398ee6699",
    "figures": 5,
    "mots_prose": 12567,
    "n_cellules": 1832,
@@ -7029,6 +7589,8 @@
   },
   "fr/marche_travail/_annexe_repertoire.html": {
    "empreinte": "bc1a0f300956cae160a040528ca06bc77679b5a9",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e072dd673cd1655b5c4310e93ff1641fac7d7a0c",
    "figures": 0,
    "mots_prose": 535,
    "n_cellules": 0,
@@ -7041,6 +7603,8 @@
   },
   "fr/marche_travail/_conventions.html": {
    "empreinte": "48f501a04e0dd651c3f18d3c19add11fda544de8",
+   "empreinte_cellules": "44ec479f977af2c4d931ed5c3ad5e476ced91599",
+   "empreinte_titres": "4416531a5af5f6f78619db7e45e5ae7f7808240a",
    "figures": 4,
    "mots_prose": 4979,
    "n_cellules": 1493,
@@ -7058,6 +7622,8 @@
   },
   "fr/marche_travail/_employeurs.html": {
    "empreinte": "653087e184fc48937e01b52fced72189495f69c0",
+   "empreinte_cellules": "c44de89461bdd6d07bfc19925ec0092accb8def3",
+   "empreinte_titres": "16ede332d2b5e0655e604b706f03421ef4b12d85",
    "figures": 4,
    "mots_prose": 3149,
    "n_cellules": 637,
@@ -7077,6 +7643,8 @@
   },
   "fr/marche_travail/_glossaire.html": {
    "empreinte": "54738bd47a2dfb83a15d1f7448981c9e493ae08f",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b255662737218fb7393f4e7e94e8356f722c09dd",
    "figures": 0,
    "mots_prose": 12318,
    "n_cellules": 0,
@@ -7162,6 +7730,8 @@
   },
   "fr/marche_travail/_institutions.html": {
    "empreinte": "8fe6a067ec59c5aa61e642fe7cd82953822e9e08",
+   "empreinte_cellules": "239d70ea84c4172b3ea14640627024d103c9b93d",
+   "empreinte_titres": "b535a726be3f896029921092097f9e8aea2caf84",
    "figures": 0,
    "mots_prose": 648,
    "n_cellules": 76,
@@ -7175,6 +7745,8 @@
   },
   "fr/marche_travail/_negociations.html": {
    "empreinte": "7e865c55ca4a613c51d58870fbdcdf4eddc75752",
+   "empreinte_cellules": "7eed2eac882b432be0282f71e63aa9eb83d1226a",
+   "empreinte_titres": "7d647d2fdca874866c402557b640682ed15d59d7",
    "figures": 0,
    "mots_prose": 971,
    "n_cellules": 222,
@@ -7188,6 +7760,8 @@
   },
   "fr/marche_travail/_notions.html": {
    "empreinte": "5b74410bfd9d66647cc93e81ee1b3edf3d8fbd1b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "92882cfd1f327d14fc8ac30894e43f4d0130e603",
    "figures": 0,
    "mots_prose": 889,
    "n_cellules": 0,
@@ -7202,6 +7776,8 @@
   },
   "fr/marche_travail/_politiques_emploi.html": {
    "empreinte": "66406e55b3e2d88143cc5a6f716540fea566a4be",
+   "empreinte_cellules": "2dc0e4660912d577a0e7f5dd572d41ed896a8678",
+   "empreinte_titres": "877a33378904dbd4a5d106c09de58cc85dbcb179",
    "figures": 2,
    "mots_prose": 17619,
    "n_cellules": 1636,
@@ -7259,6 +7835,8 @@
   },
   "fr/marche_travail/_rupture_contrat.html": {
    "empreinte": "5d905e9899c4199a1969294b10f288504c6f9ef7",
+   "empreinte_cellules": "8d37e98f81ead791d0228e19b0cccd80913a14f7",
+   "empreinte_titres": "5eca14cf983bb94080c849cbd2a8138cc9b4e1c2",
    "figures": 5,
    "mots_prose": 7030,
    "n_cellules": 586,
@@ -7291,6 +7869,8 @@
   },
   "fr/marche_travail/_salaire_minimum.html": {
    "empreinte": "cc92e7f7da01fc264102e5ea127cef4b3e20b66d",
+   "empreinte_cellules": "e6cbca9bf0d80c27b6cfd2e59ca329ced48d331a",
+   "empreinte_titres": "7b849f6c93370f3e89bbc602a4915c7afb62b6e6",
    "figures": 10,
    "mots_prose": 12284,
    "n_cellules": 3284,
@@ -7326,6 +7906,8 @@
   },
   "fr/marche_travail/_temps_travail.html": {
    "empreinte": "4ef5b56c160083987955dc31f5a500faa5e045da",
+   "empreinte_cellules": "c104fa10704406904e7987e497e4c78d50571113",
+   "empreinte_titres": "65d0436f12cee4b0ef928d5bc56ef77272f7a2e0",
    "figures": 2,
    "mots_prose": 7290,
    "n_cellules": 652,
@@ -7357,6 +7939,8 @@
   },
   "fr/marche_travail/index.html": {
    "empreinte": "223f9f73930b827d7eb7f37e68da11d12abbbab3",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "c6b206966f798abf95152496145cb64d958dda9a",
    "figures": 0,
    "mots_prose": 1014,
    "n_cellules": 0,
@@ -7370,6 +7954,8 @@
   },
   "fr/parcours-atmp.html": {
    "empreinte": "c36cf9b80e9160cce4893959ab8cad9d831c5d52",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a78f151577c26c04c9867883fba2ff67b1e9f2e7",
    "figures": 0,
    "mots_prose": 292,
    "n_cellules": 0,
@@ -7379,6 +7965,8 @@
   },
   "fr/plan-comptes.html": {
    "empreinte": "493919d93d063bb8d643d03d7e16f15e037cc427",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e8d5454ebbb5db0b5b6e3c84a93a883519747a98",
    "figures": 0,
    "mots_prose": 1450,
    "n_cellules": 0,
@@ -7397,6 +7985,8 @@
   },
   "fr/plan-thematique.html": {
    "empreinte": "d15411646e547dd6cb40dbf6f65db16f4c96c51c",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "e5bc75cef0b957a85493cc8023184ebdd6970e29",
    "figures": 0,
    "mots_prose": 1399,
    "n_cellules": 0,
@@ -7413,6 +8003,8 @@
   },
   "fr/prestations_sociales/_annexe_circulaire_42.html": {
    "empreinte": "bd65d72c3a6ba5c45c939569a726db944244ccca",
+   "empreinte_cellules": "f1d949dfa3cb11a6aa5d99e0745154b838763848",
+   "empreinte_titres": "52646a44e836e0bf57097b2cb9f9fe91b716a220",
    "figures": 0,
    "mots_prose": 519,
    "n_cellules": 604,
@@ -7422,6 +8014,8 @@
   },
   "fr/prestations_sociales/_autres_risques.html": {
    "empreinte": "176bb425e8c591e354e7102e5388bee5dcbcd885",
+   "empreinte_cellules": "bbc80bd171645579ac7188491e9534034ffaf129",
+   "empreinte_titres": "63318dfdca7d9610b087e10aae735d32e2def09b",
    "figures": 0,
    "mots_prose": 4884,
    "n_cellules": 628,
@@ -7456,6 +8050,8 @@
   },
   "fr/prestations_sociales/_glossaire.html": {
    "empreinte": "1674eddffbc5b0a57ed96419783c5e4c8bb30de2",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8012ff208c4ce7da1d78bd2febf4f49140dab587",
    "figures": 0,
    "mots_prose": 9085,
    "n_cellules": 0,
@@ -7541,6 +8137,8 @@
   },
   "fr/prestations_sociales/_logement_social.html": {
    "empreinte": "b7d8176d5b50c34a6e66e6d47943cb82d71b50b4",
+   "empreinte_cellules": "59ee2504ec95886c8243a13ec7531e057bd442ef",
+   "empreinte_titres": "d97292b9960631eb165547ed826156cbc7097b3e",
    "figures": 0,
    "mots_prose": 11090,
    "n_cellules": 1562,
@@ -7577,6 +8175,8 @@
   },
   "fr/prestations_sociales/_matrice.html": {
    "empreinte": "464ed7a75dc3c64d4eb61b9be873293aa02b8514",
+   "empreinte_cellules": "8512a2470ca2b0f37f0dad27cc438a34507a004d",
+   "empreinte_titres": "d99038fc19b336336e5961795124389986f3632e",
    "figures": 0,
    "mots_prose": 2336,
    "n_cellules": 226,
@@ -7590,6 +8190,8 @@
   },
   "fr/prestations_sociales/_non_contributives.html": {
    "empreinte": "6f347c16f18cd012a20542ec425f589a479bc59a",
+   "empreinte_cellules": "0b52f44e467f28e8e6b61b0809e32b406df2f65f",
+   "empreinte_titres": "f153754375e60177622d178ad64ccd73b14702af",
    "figures": 5,
    "mots_prose": 20416,
    "n_cellules": 1901,
@@ -7641,6 +8243,8 @@
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
    "empreinte": "e4830db4f4a9d9d7073c3ed670698b7598806ffc",
+   "empreinte_cellules": "61445acd48ed9e2dabc4d7e51a28955b2a0aa0ee",
+   "empreinte_titres": "a359469d25f0ca6b93712348371ab0db495cf84b",
    "figures": 9,
    "mots_prose": 11656,
    "n_cellules": 2844,
@@ -7673,6 +8277,8 @@
   },
   "fr/prestations_sociales/_soins.html": {
    "empreinte": "6a5d8098e409e5094f1be6e61a58fe3ff024ceec",
+   "empreinte_cellules": "5e61b82bdd51fad461e9552b55154ec31411f1c7",
+   "empreinte_titres": "7a991951314275e9ccaa891e42d51ad7335a87c9",
    "figures": 0,
    "mots_prose": 6969,
    "n_cellules": 683,
@@ -7703,6 +8309,8 @@
   },
   "fr/prestations_sociales/index.html": {
    "empreinte": "0cc4f2ad3b5447bdf5f9320ed36f967cd4a3fa5c",
+   "empreinte_cellules": "4fabbbe386ed3aef3a75ec55c3181b5a73619c34",
+   "empreinte_titres": "cff377bdcfb0f281f55ec38d179a8c83a921cb2f",
    "figures": 0,
    "mots_prose": 1613,
    "n_cellules": 142,
@@ -7718,6 +8326,8 @@
   },
   "fr/principes-structure.html": {
    "empreinte": "9ccd6ddaa8e6df924d787ce32e77576608d8be44",
+   "empreinte_cellules": "f47ba340e14ea449b23533d9a576fc569a9bcec9",
+   "empreinte_titres": "3c1fa8eef77c94eb7c444759231df6ba5618b721",
    "figures": 0,
    "mots_prose": 2057,
    "n_cellules": 40,
@@ -7733,6 +8343,8 @@
   },
   "fr/remunerations_publiques/_fonctions_politiques.html": {
    "empreinte": "f1e7ab5cbe3bc2f79d1362470eb210c28df4a998",
+   "empreinte_cellules": "c46759ae5cedb99b9db46f353471e2e3380c7fef",
+   "empreinte_titres": "741b249568ab3bcb0b4b69a296bc3fd721ccb31c",
    "figures": 0,
    "mots_prose": 2322,
    "n_cellules": 178,
@@ -7749,6 +8361,8 @@
   },
   "fr/remunerations_publiques/_glossaire.html": {
    "empreinte": "dc7711984aae9831465d64cb53e570d9d825afcf",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "646d24286e4841932bda4f7c410a6432e0b8347c",
    "figures": 0,
    "mots_prose": 9827,
    "n_cellules": 0,
@@ -7832,6 +8446,8 @@
   },
   "fr/remunerations_publiques/_references.html": {
    "empreinte": "e7ba87c14a45453c2a569bbe49b35144fffed5cc",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b5b97dc4e3a8ff7d21e364b5bd755d453dbc19be",
    "figures": 0,
    "mots_prose": 65,
    "n_cellules": 0,
@@ -7841,6 +8457,8 @@
   },
   "fr/remunerations_publiques/_regime_conventionnel.html": {
    "empreinte": "3f7dcf9a8cac520c783c5ce8be0f4282c37f50f9",
+   "empreinte_cellules": "a8653166ac46f24f0a12cc8ed899e71586bfb985",
+   "empreinte_titres": "04fcfe8f6ee9c239cddecba70faa8366c37efba4",
    "figures": 0,
    "mots_prose": 4411,
    "n_cellules": 381,
@@ -7866,6 +8484,8 @@
   },
   "fr/remunerations_publiques/_regime_indiciaire.html": {
    "empreinte": "84fc216309394b2746a60bf3afcd26243ff39c6a",
+   "empreinte_cellules": "d8a3a79a54f10fb6c463d127050ff7c3ca941125",
+   "empreinte_titres": "fd55013969a8ec04a92a50fd70a49d0f954bd519",
    "figures": 8,
    "mots_prose": 16804,
    "n_cellules": 2633,
@@ -7909,6 +8529,8 @@
   },
   "fr/remunerations_publiques/_regime_marche_controle.html": {
    "empreinte": "8a3bd2e6681a3e5e7b609ff3d1e3e71be36cb2e7",
+   "empreinte_cellules": "834d187474ec39743402beb6634ac5772bb3d1ae",
+   "empreinte_titres": "a3a117c116f74a85bb6b00644b14daf5c4631f0d",
    "figures": 0,
    "mots_prose": 3524,
    "n_cellules": 535,
@@ -7928,6 +8550,8 @@
   },
   "fr/remunerations_publiques/_regime_statutaire_autonome.html": {
    "empreinte": "a877e201747c4663c0f5cb8fb7a3d1a6899525c7",
+   "empreinte_cellules": "3387efe40597f1a1ddb9edb1e24b3e91d2d5d8e4",
+   "empreinte_titres": "dbf15204f07ab9c09569958e6ab73eb441870c72",
    "figures": 0,
    "mots_prose": 9335,
    "n_cellules": 1907,
@@ -7965,6 +8589,8 @@
   },
   "fr/remunerations_publiques/index.html": {
    "empreinte": "0ffd6888a3ff8c2e27906f5a06cb868e41b2f618",
+   "empreinte_cellules": "e3bf28f38ca7df8303c501a6a9449a191d196498",
+   "empreinte_titres": "af262a9e04c1ee21e546e38fc6a422caaa81b099",
    "figures": 1,
    "mots_prose": 6358,
    "n_cellules": 688,
@@ -7983,6 +8609,8 @@
   },
   "fr/retraites/_glossaire.html": {
    "empreinte": "3faef14e96c9d3ed8cf53386588f30916a9fbcf7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3a60642892dbf954646ba52d630e312c2d22477d",
    "figures": 0,
    "mots_prose": 10801,
    "n_cellules": 0,
@@ -8055,6 +8683,8 @@
   },
   "fr/retraites/_regard_banque_mondiale.html": {
    "empreinte": "3a9a89ad6c950f09d74e8ce5b5f1ca2a07521588",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3ba2d49261ed690f9e02fd353a5dc05d9d9dd2a5",
    "figures": 0,
    "mots_prose": 457,
    "n_cellules": 0,
@@ -8063,9 +8693,11 @@
    ]
   },
   "fr/retraites/_secteur_prive.html": {
-   "empreinte": "453dccdc747632bbe56aa72c2e9e807be7809af5",
+   "empreinte": "4c5671ef1178a6cd081e7d648cc2158df9a5f437",
+   "empreinte_cellules": "07f2d6ac0ad321e1f2e91d154dc0f116e025bf19",
+   "empreinte_titres": "74800e661ff787b2c300c016afb196789c23f968",
    "figures": 16,
-   "mots_prose": 46901,
+   "mots_prose": 46904,
    "n_cellules": 7471,
    "titres": [
     "Table des matières",
@@ -8123,6 +8755,8 @@
   },
   "fr/retraites/_secteur_public.html": {
    "empreinte": "00f640410fee80974e2e1bcd83bbde27954e49dd",
+   "empreinte_cellules": "afc3ff8e3a4509e18cb7c442f1e09b00954e3730",
+   "empreinte_titres": "f04d5fa2747dc732ac4c3e84243eb541889623fd",
    "figures": 3,
    "mots_prose": 30567,
    "n_cellules": 2114,
@@ -8182,7 +8816,9 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "ec5f7cddcc873fbe366465b6cee63ddfab44e00e",
+   "empreinte": "1ea98b3e04676340bee1f8713001cc4c0eb3c282",
+   "empreinte_cellules": "89a389a9f329f7747df1673539a5ec6621f8064e",
+   "empreinte_titres": "0464120338b10358189a998f45821afdadd5aef2",
    "figures": 5,
    "mots_prose": 5027,
    "n_cellules": 380,
@@ -8202,6 +8838,8 @@
   },
   "fr/sante/_couverture.html": {
    "empreinte": "7d1d451b742409fa248821c8f896f0c86f4fd9ad",
+   "empreinte_cellules": "85516db9859ec31215e2f8355dae0c1fef656ad7",
+   "empreinte_titres": "4d0571282b567122a4984b2c59839f1043670e98",
    "figures": 0,
    "mots_prose": 8413,
    "n_cellules": 1162,
@@ -8227,6 +8865,8 @@
   },
   "fr/sante/_glossaire.html": {
    "empreinte": "98d8a69cb4e607a22a3b076c2542f203bc100bc7",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "3e765b186ca1ec7642d92e005763d62392e2fd80",
    "figures": 0,
    "mots_prose": 2923,
    "n_cellules": 0,
@@ -8268,6 +8908,8 @@
   },
   "fr/sante/_histoire.html": {
    "empreinte": "d03c958bccb4f31bf873aa60426a7ae9ec0718ee",
+   "empreinte_cellules": "26e1f151e16b22872f4fb736ca5d8ad7e59e6097",
+   "empreinte_titres": "2b4d1f09d72b79336f8cc4546e5c127200b237c6",
    "figures": 0,
    "mots_prose": 1846,
    "n_cellules": 85,
@@ -8283,6 +8925,8 @@
   },
   "fr/sante/_hopital.html": {
    "empreinte": "04ca57a7cff30741379436de9d16cca9405bec78",
+   "empreinte_cellules": "706dbfe5f990ffcc531145e0ff519e54a39961ce",
+   "empreinte_titres": "b04994c4110380c16720c5f66dce426a8c30c236",
    "figures": 0,
    "mots_prose": 3077,
    "n_cellules": 481,
@@ -8300,6 +8944,8 @@
   },
   "fr/sante/_medecine_ville.html": {
    "empreinte": "8498a06c8ae2e268f032fb03fc119f813fcb33fd",
+   "empreinte_cellules": "62fe471fe4459daee839dcb5e36e5016487a4cc0",
+   "empreinte_titres": "bd96190cdabebae918501fc545973395b4dc07bf",
    "figures": 0,
    "mots_prose": 1545,
    "n_cellules": 166,
@@ -8316,6 +8962,8 @@
   },
   "fr/sante/index.html": {
    "empreinte": "46ef340c31c57ebe1a64283881d0ad0a0c0409c5",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "66093b465850195a814bc7186cc65523f4a4157b",
    "figures": 0,
    "mots_prose": 383,
    "n_cellules": 0,
@@ -8327,6 +8975,8 @@
   },
   "fr/series-longues.html": {
    "empreinte": "c24ba31532ff454c8f8f63712ea976b59ca546ce",
+   "empreinte_cellules": "41c42b6c46811865168bc61db7ab48c95605ba16",
+   "empreinte_titres": "adb17067e1ac4aaa30d9de72b85becd37e7b385a",
    "figures": 5,
    "mots_prose": 7964,
    "n_cellules": 5365,
@@ -8346,6 +8996,8 @@
   },
   "fr/sommaire-comptes.html": {
    "empreinte": "4781dbd7f5200f61ab9f48b830226475b8d635c4",
+   "empreinte_cellules": "eb12d57d82fce2e3cff5c5aeadee8d2c7147f94d",
+   "empreinte_titres": "16ad24ba7a71e6bedac7a4ea3d54006a6ced1017",
    "figures": 0,
    "mots_prose": 254,
    "n_cellules": 429,
@@ -8365,6 +9017,8 @@
   },
   "fr/synthese/_apu.html": {
    "empreinte": "9095260644a416062a452b7b03d09e661df17a3f",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "f281ea585df589ed4f600c423af29b3a7145ca22",
    "figures": 0,
    "mots_prose": 73,
    "n_cellules": 0,
@@ -8374,6 +9028,8 @@
   },
   "fr/synthese/_depense_fonction.html": {
    "empreinte": "38d0c5746533b00fff6f4c865a6ef06c393047d2",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "9df1cb31706d21b5a2cbae67a0ee85a7c92a171f",
    "figures": 0,
    "mots_prose": 49,
    "n_cellules": 0,
@@ -8383,6 +9039,8 @@
   },
   "fr/synthese/_etat_art.html": {
    "empreinte": "2aaac267aac1c4dc22b03c7e023d57eb2ac67c5d",
+   "empreinte_cellules": "4a944c9aa19bd6b91b9ca9ced19192bad418a886",
+   "empreinte_titres": "63b083448209dbc0495ea2dcce69caa8e966520a",
    "figures": 0,
    "mots_prose": 53,
    "n_cellules": 42,
@@ -8392,6 +9050,8 @@
   },
   "fr/synthese/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "8bf66fc952609c2864f3a87c1bb3045296f0f1b8",
    "figures": 0,
    "mots_prose": 37,
    "n_cellules": 0,
@@ -8401,6 +9061,8 @@
   },
   "fr/synthese/_prelevements.html": {
    "empreinte": "3c7c808ee5ed365798fcc48fc690635bd3bb1b81",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "b1900608a424963286f8458762ada4f246132f7e",
    "figures": 0,
    "mots_prose": 73,
    "n_cellules": 0,
@@ -8410,6 +9072,8 @@
   },
   "fr/synthese/_recoupements.html": {
    "empreinte": "da9b8f9d179d9fa78c942956414f66618761c4e5",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "7ba3844f2ffe6db9d6351d0e785e3dac5a2e0546",
    "figures": 0,
    "mots_prose": 68,
    "n_cellules": 0,
@@ -8419,6 +9083,8 @@
   },
   "fr/synthese/_redistribution.html": {
    "empreinte": "db7d03ab825a424d3601b7574a98a09214484d98",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "78a2fd281c425b9261e82f5d8c28d75ee0932f4d",
    "figures": 0,
    "mots_prose": 106,
    "n_cellules": 0,
@@ -8428,6 +9094,8 @@
   },
   "fr/synthese/_soldes_dette.html": {
    "empreinte": "44810c9f56217e663eb2d34b7fa3b4061265e812",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "29428e5718bb17f9164a98d39059a02acca5ae84",
    "figures": 0,
    "mots_prose": 55,
    "n_cellules": 0,
@@ -8437,6 +9105,8 @@
   },
   "fr/synthese/index.html": {
    "empreinte": "7dd2412b716626c96aee71af0afe410fed83c7d6",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "070ba9b6629499d206b39898a081ba5d440062e3",
    "figures": 0,
    "mots_prose": 184,
    "n_cellules": 0,
@@ -8448,6 +9118,8 @@
   },
   "fr/transport/_aerien_maritime.html": {
    "empreinte": "5f7240ac76cb11505a13a860cd3d14f90056d838",
+   "empreinte_cellules": "f31868325a3cd0df4e0794d64b974ea2c2573931",
+   "empreinte_titres": "c9fa27861609cd44f949c8ad655b4e3b385f5242",
    "figures": 0,
    "mots_prose": 712,
    "n_cellules": 85,
@@ -8461,6 +9133,8 @@
   },
   "fr/transport/_depense.html": {
    "empreinte": "282b58255849bcb988d35ff8d999daed08f74c40",
+   "empreinte_cellules": "4ef9fb01bde5c0795753935ede8b630ee281c298",
+   "empreinte_titres": "c1f62247aa4793a723d6941b42b1c57c2d026553",
    "figures": 0,
    "mots_prose": 2049,
    "n_cellules": 52,
@@ -8479,6 +9153,8 @@
   },
   "fr/transport/_ferroviaire.html": {
    "empreinte": "db9873943f372107b6126386346951fa003b80ce",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "24f559d8ef4d6cd4062b7f69099a28e710de593b",
    "figures": 0,
    "mots_prose": 584,
    "n_cellules": 0,
@@ -8492,6 +9168,8 @@
   },
   "fr/transport/_glossaire.html": {
    "empreinte": "b33eaae503be5d87a6b1e1baa9b93630c48e3095",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "6c88266b2f3ea53e92ad0ffa93e9d23f7a8a99d6",
    "figures": 0,
    "mots_prose": 1477,
    "n_cellules": 0,
@@ -8516,6 +9194,8 @@
   },
   "fr/transport/_infrastructure.html": {
    "empreinte": "00debc4e1ca2a13438c2f6a9884fdde45377e85e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "afbde2335f57aa8a48d17d1b8701fc0bf414009d",
    "figures": 0,
    "mots_prose": 906,
    "n_cellules": 0,
@@ -8530,6 +9210,8 @@
   },
   "fr/transport/_institution.html": {
    "empreinte": "7427c95e6ccd2838cff46e940e5064bae82231ad",
+   "empreinte_cellules": "2a5456812538692f8478ec284b3064717b5fe63d",
+   "empreinte_titres": "61fe21c10ff48d4dd51befc37761f9faf7b9982a",
    "figures": 0,
    "mots_prose": 1047,
    "n_cellules": 132,
@@ -8546,6 +9228,8 @@
   },
   "fr/transport/_rapports.html": {
    "empreinte": "f78854efcb52ce5a27fe4270b924f0ef9bc77c8b",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "a407b2dc7a120cff478635b812e7a98e4d74ecf3",
    "figures": 0,
    "mots_prose": 2177,
    "n_cellules": 0,
@@ -8564,6 +9248,8 @@
   },
   "fr/transport/_urbain.html": {
    "empreinte": "f9f35f54dac2024030dc2a5c65e6620999b2b449",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "2ab973bb5927b6a5ee9a2dca13ff2203724a80db",
    "figures": 0,
    "mots_prose": 1554,
    "n_cellules": 0,
@@ -8580,6 +9266,8 @@
   },
   "fr/transport/index.html": {
    "empreinte": "26622f46ad5c33a8d07d01f81f26fb599e0bfd3a",
+   "empreinte_cellules": "ae81db634f9c22988cf63a70d4c4e48cf59f1074",
+   "empreinte_titres": "5de1a408e268de2f05fa8016724df791f6c6f7ca",
    "figures": 0,
    "mots_prose": 2422,
    "n_cellules": 534,
@@ -8597,6 +9285,8 @@
   },
   "fr/vue-comptes.html": {
    "empreinte": "5d9d12050f65783beba96aa17026fc38576b9067",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "f514fc4cb550310528f68c608b3a491880bd8ebc",
    "figures": 0,
    "mots_prose": 1797,
    "n_cellules": 0,
@@ -8637,6 +9327,8 @@
   },
   "index.html": {
    "empreinte": "6c517b703e5967cbf62e961aa2285ea782de430e",
+   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+   "empreinte_titres": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
    "figures": 0,
    "mots_prose": 7,
    "n_cellules": 0,

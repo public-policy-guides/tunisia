@@ -1,10 +1,10 @@
 {
  "#resultats": {
   "_autres_risques.qmd": "eb52641e4990778ec6d96681f791ca04c5a8db6d",
-  "_logement_social.qmd": "ddb971d1f48f96bdef2c4b575448b44691430c89",
-  "_non_contributives.qmd": "47864394cf6847fa4ddc5415ff3fb5ccf7313570",
-  "_prestations_familiales.qmd": "69f46db74428ed97e3f23c151159e61edd815720",
-  "_soins.qmd": "5b3ece34a17129be97cda9e51fbe282582e72dde",
+  "_logement_social.qmd": "28cdad42545c875712be4f53c6a5ad2c5b434f5f",
+  "_non_contributives.qmd": "b820a270e1eda32d8883e6b02df8fad298b5be0d",
+  "_prestations_familiales.qmd": "64f4854b19339faa4251d7cf07a1dc96447a2984",
+  "_soins.qmd": "bffe79d3b8d2f19b373da2530a91f52d29a63d2b",
   "index.qmd": "383edb32dbc03f542098d6fb8df809adccbb5438"
  },
  "_autres_risques.qmd": {},
@@ -15,7 +15,7 @@
   "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/ar/prestations_sociales/figdata/fig_log_prelevements.csv": "88a8683bb2e736de773480979c1b253cab1a5c9d",
   "site/ar/prestations_sociales/figdata/fig_log_prelevements.csv.yml": "0c5e22da06a9becfb7de243099defcd5533949cc",
   "site/ar/prestations_sociales/figures/logement.py": "2b6982ca665788d399b4bee08f51deb20b239324"
@@ -32,9 +32,9 @@
   "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
   "data/seriescache/pnafn-montants-etudes.csv": "7375f5ea680cb6b42203189c4045a9ba4cf2eec8",
   "data/seriescache/pnafn-transfert-smig-banque-mondiale.csv": "300f6e94322db8e2e130ab066d372ca4e7b92eee",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/encadres-comptes/assistance-sociale.md": "7143a01cd025c081fc9e66bd4bdd64c9a4e686f2",
+  "site/ar/encadres-comptes/assistance-sociale.md": "dc398bf3a0cf5f24dee9975e1da8e2c5732f8737",
   "site/ar/prestations_sociales/figdata/fig_nc_beneficiaires.csv": "5eb7f884ab8fbc09f7fe7d2f1ef9c23b6ae75215",
   "site/ar/prestations_sociales/figdata/fig_nc_beneficiaires.csv.yml": "bd76086cef35df1b4962e637e7cd606c8ce40e31",
   "site/ar/prestations_sociales/figdata/fig_nc_credits.csv": "ab3ee89e3ce249ed473bb47a8dcc8bb8230bddad",
@@ -55,9 +55,9 @@
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
   "data/seriescache/prestations-familiales-parametres.csv": "9960bd9bcf4b8c50fa571c96a6ad464bd3d4bccc",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/encadres-comptes/prestations-familiales.md": "7143a01cd025c081fc9e66bd4bdd64c9a4e686f2",
+  "site/ar/encadres-comptes/prestations-familiales.md": "dc398bf3a0cf5f24dee9975e1da8e2c5732f8737",
   "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "481441eff67ea281bccc6957c62e6f233103b172",
   "site/ar/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "be4e4de115b1621f022867065aa3cc38d56a45dd",
   "site/ar/prestations_sociales/figdata/fig_pf_montant_max.csv": "61b136c02881507e0418f4f53944e7a6ea597195",
@@ -72,7 +72,7 @@
  },
  "_soins.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/ar/encadres-comptes/soins-assurance-maladie.md": "d6e3ac3ec57430efa0cd1865330077aadc44ac34",
+  "site/ar/encadres-comptes/soins-assurance-maladie.md": "413a87795b0856481a47ed508727cbb38c3921b4",
   "site/ar/prestations_sociales/references.json": "136680aa242f3f8e7a6b3c3f1c2046a97265a3af"
  },
  "index.qmd": {

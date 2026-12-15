@@ -1,8 +1,8 @@
 {
  "#resultats": {
-  "_depense.qmd": "1fce11b2b840ed0cc23dcee068f03417342d9a47",
-  "_energie.qmd": "f77d99c7d250b4da4951adb7c241f039c35f0acd",
-  "index.qmd": "b2bca3e2b5420cc4ccf79e2ee8b06925657e8437"
+  "_depense.qmd": "f0ad650870cb4e9336b56dcabd1f31e56dc80083",
+  "_energie.qmd": "4fcb06515aac5cad7331238d80944e899269aec3",
+  "index.qmd": "98efa3353e9e02cb6be9eae067e6e73ad9e92562"
  },
  "_depense.qmd": {
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
@@ -10,7 +10,7 @@
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/energie/figdata/fig_energie_transferts.csv": "fb0f9abb8e7516bd3951e6505cec0e9bf5fe9d93",
   "site/fr/energie/figdata/fig_energie_transferts.csv.yml": "dffdc18524fca4ffe395a648f4ad0c4a72dfda8a",
   "site/fr/energie/figures/energie.py": "630cd8ae2898d24c2772019ba6fb970f480eb8fe"
@@ -30,7 +30,7 @@
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/energie/figdata/fig_ep_ctf_fiches.csv": "9f1538296b10da092762fe9ff7462b8f718dfdc0",
   "site/fr/energie/figdata/fig_ep_ctf_fiches.csv.yml": "ed76f94a93a102c5297cba4aa5a6acf3ae4d6e58",
   "site/fr/energie/figdata/fig_ep_etap_fiches.csv": "e93eed179266c5481287d66ce55de24b4b20f7b7",
@@ -267,7 +267,7 @@
   "data/seriescache/entreprises-publiques-transferts-par-etablissement.csv": "6bb8af6a1814f270f785394f3c4c72fa49b2d83a",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/energie/figdata/fig_energie_fbcf.csv": "f52d7fd58973d8ba93060c2dd249da7289ec7e8e",
   "site/fr/energie/figdata/fig_energie_fbcf.csv.yml": "750f676694ec641104c313b294da7764c9b842e5",
   "site/fr/energie/figdata/fig_energie_va.csv": "6ec84c014a58d9147ea69b0c56a20c7d73a73947",
