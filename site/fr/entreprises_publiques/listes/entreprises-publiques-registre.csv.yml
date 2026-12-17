@@ -10,7 +10,7 @@
 # documents n'est pas affiché ; il est payant, et rien n'a été acheté.
 # 39 entreprises sur les 50 du volume : les onze autres (SOTRAPIL, BFPME, ARRU, SOGEMT, Tunisie
 # Trade Net, CIOK, Transtu, RFR, SNTRI, SORETRAS, SRTB) n'ont pas été retrouvées sous leur nom.
-# Les noms que le portail enregistre diffèrent souvent de ceux du précis, et beaucoup de résultats
+# Les noms que le portail enregistre diffèrent souvent de ceux du guide, et beaucoup de résultats
 # de recherche sont des amicales ou des associations de retraités.
 # La fiche de la Banque de l'habitat (« non actif », un seul document) porte trois numéros
 # (00024588W, _1, _2) : probable doublon de registre ; la Bourse de Tunis donne 0024588W.
@@ -19,7 +19,7 @@ format: long
 cle_de_ligne: [id_unique]
 
 colonnes:
-  entreprise: nom retenu par le précis
+  entreprise: nom retenu par le guide
   sigle: sigle
   id_unique: identifiant unique du Registre
   forme_juridique: forme juridique telle que le portail l'imprime

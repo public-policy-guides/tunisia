@@ -1,6 +1,6 @@
 ---
 title: "Sommaire par les comptes"
-subtitle: "Chaque opération des comptes nationaux, ses secteurs, ses montants et les sections du recueil qui la documentent"
+subtitle: "Chaque opération des comptes nationaux, ses secteurs, ses montants et les sections du guide qui la documentent"
 lang: fr
 format:
   html:
@@ -25,7 +25,7 @@ def lien(s):
     return f"[{poste}]({page}#{ancre})"
 ```
 
-Ce sommaire lit le recueil dans l'ordre des comptes nationaux, sans rien changer à son plan. Pour chaque opération des comptes des secteurs de l'INS [@ins-cnat-2015], il donne les secteurs qui l'inscrivent en emplois et en ressources, son montant en 2020, année de référence, et en 2023, et les **postes** du recueil qui s'y rattachent, avec un lien vers leur section.
+Ce sommaire lit le guide dans l'ordre des comptes nationaux, sans rien changer à son plan. Pour chaque opération des comptes des secteurs de l'INS [@ins-cnat-2015], il donne les secteurs qui l'inscrivent en emplois et en ressources, son montant en 2020, année de référence, et en 2023, et les **postes** du guide qui s'y rattachent, avec un lien vers leur section.
 
 - Le **montant de l'opération** est la somme des secteurs résidents (sociétés non financières, sociétés financières, administrations publiques, ménages) du côté des emplois, ou des ressources quand aucun résident ne l'inscrit en emplois. Pour les exportations et les importations, c'est le reste du monde, de son point de vue.
 - Le **montant reconstruit** est la somme des postes chiffrés de l'opération, chacun compté une fois. La **part reconstruite** le rapporte au montant de l'opération, et le **résidu** est la différence.
@@ -50,7 +50,7 @@ for c in comptes:
         print(f"| {l['code_scn']} | {l['libelle_ins']} | {l['emplois'].replace(';', ', ')} | {l['ressources'].replace(';', ', ')} | "
               f"{n(l['montant_2020_md'])} | {n(l['montant_2023_md'])} | {n(l['reconstruit_2020_md'])} | {part} | {n(l['residu_2020_md'])} | {secs} |")
 nb = sum(bool(l["sections"]) for l in _s)
-print(f"\n{nb} opérations sur {len(_s)} ont au moins une section du recueil.")
+print(f"\n{nb} opérations sur {len(_s)} ont au moins une section du guide.")
 ```
 
 ## Références {.unnumbered}

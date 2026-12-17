@@ -1,6 +1,6 @@
 ---
-title: "حسابات القطاعات ومواطنها في المؤلَّف"
-subtitle: "عمليات كلّ قطاع في سنة الأساس، وبنود المؤلَّف المرتبطة بها"
+title: "حسابات القطاعات ومواطنها في الدليل"
+subtitle: "عمليات كلّ قطاع في سنة الأساس، وبنود الدليل المرتبطة بها"
 metadata-files: [_metadonnees-pages.yml]
 format:
   html:
@@ -38,13 +38,13 @@ def postes_md(s):
     return "، ".join(L.poste(p) for p in s.split(";") if p) or "—"
 ```
 
-تمدّ هذه الصفحة إلى بقية القطاعات [الحسابَ المعاد بناؤه للإدارات العمومية](compte-apu.html). فهي تسرد، لكلّ قطاع من قطاعات الحسابات التي ينشرها المعهد الوطني للإحصاء [@ins-cnat-2015]، عمليات سنة الأساس و**بنود** المؤلَّف المرتبطة بها. ويُربط البند بعملية ما متى كان القطاع في الجانب المعنيّ منها: ضمن الجهات التي تدفع إذا كانت العملية مقيّدة في الاستعمالات، وضمن الجهات التي تقبض إذا كانت مقيّدة في الموارد.
+تمدّ هذه الصفحة إلى بقية القطاعات [الحسابَ المعاد بناؤه للإدارات العمومية](compte-apu.html). فهي تسرد، لكلّ قطاع من قطاعات الحسابات التي ينشرها المعهد الوطني للإحصاء [@ins-cnat-2015]، عمليات سنة الأساس و**بنود** الدليل المرتبطة بها. ويُربط البند بعملية ما متى كان القطاع في الجانب المعنيّ منها: ضمن الجهات التي تدفع إذا كانت العملية مقيّدة في الاستعمالات، وضمن الجهات التي تقبض إذا كانت مقيّدة في الموارد.
 
 ::: {.callout-note}
-لا يُقارَن هنا مبلغ البند بمبلغ القطاع. فكثيرًا ما يقيس البند العملية لعدّة قطاعات في آن واحد، أو لا يقيس إلا جزءًا ممّا يقبضه القطاع: `{python} pre("ف", O("interets"))` المترتّبة على دين الدولة ليست إلا جزءًا من `{python} O("interets")` التي تقبضها `{python} L.secteur("S12")`. وتبيّن الصفحة أيّ الخانات لها موطن في المؤلَّف، وما حصّتها من مبالغ القطاع.
+لا يُقارَن هنا مبلغ البند بمبلغ القطاع. فكثيرًا ما يقيس البند العملية لعدّة قطاعات في آن واحد، أو لا يقيس إلا جزءًا ممّا يقبضه القطاع: `{python} pre("ف", O("interets"))` المترتّبة على دين الدولة ليست إلا جزءًا من `{python} O("interets")` التي تقبضها `{python} L.secteur("S12")`. وتبيّن الصفحة أيّ الخانات لها موطن في الدليل، وما حصّتها من مبالغ القطاع.
 :::
 
-في جداول القطاعات، **وزن** العملية هو مبلغها منسوبًا إلى مجموع مبالغ الجانب نفسه من حساب القطاع: مجموع الاستعمالات إذا كانت العملية مقيّدة في الاستعمالات، ومجموع الموارد إذا كانت مقيّدة في الموارد (بالقيمة المطلقة، دون الأرصدة والحساب المالي، ودون احتساب العملية ومكوّناتها مرّتين). وهو يدلّ على ثقل العملية في الحساب، لا على ما يقيسه المؤلَّف منها: ولمعرفة ذلك تُراجَع مؤشرات التغطية في [الحساب المعاد بناؤه](compte-apu.html#sec-capu-annee).
+في جداول القطاعات، **وزن** العملية هو مبلغها منسوبًا إلى مجموع مبالغ الجانب نفسه من حساب القطاع: مجموع الاستعمالات إذا كانت العملية مقيّدة في الاستعمالات، ومجموع الموارد إذا كانت مقيّدة في الموارد (بالقيمة المطلقة، دون الأرصدة والحساب المالي، ودون احتساب العملية ومكوّناتها مرّتين). وهو يدلّ على ثقل العملية في الحساب، لا على ما يقيسه الدليل منها: ولمعرفة ذلك تُراجَع مؤشرات التغطية في [الحساب المعاد بناؤه](compte-apu.html#sec-capu-annee).
 
 ```{python}
 #| echo: false
@@ -56,7 +56,7 @@ for code in ("S13", "S14", "S11", "S12", "S2"):
     ls = [l for l in _l if l["secteur"] == code]
     d = sum(float(l["part_pct"]) for l in ls if l["postes"] and l["part_pct"]) / 2
     print(f"| {L.secteur(code)} ({code}) | {len(ls)} | {sum(bool(l['postes']) for l in ls)} | {d:.1f} % |".replace(".", ","))
-print(f"\n: خانات حسابات القطاعات التي لها موطن في المؤلَّف، {AN} (مجموع أوزان العمليات التي لها فقرة موطن، متوسط الاستعمالات والموارد ؛ وقد لا تقيس الفقرة العملية) {{#tbl-csec-synthese}}")
+print(f"\n: خانات حسابات القطاعات التي لها موطن في الدليل، {AN} (مجموع أوزان العمليات التي لها فقرة موطن، متوسط الاستعمالات والموارد ؛ وقد لا تقيس الفقرة العملية) {{#tbl-csec-synthese}}")
 ```
 
 ```{python}
@@ -65,11 +65,11 @@ print(f"\n: خانات حسابات القطاعات التي لها موطن ف
 for code, ancre in (("S14", "menages"), ("S11", "snf"), ("S12", "sf"), ("S2", "rdm")):
     ls = [l for l in _l if l["secteur"] == code]
     print(f"\n## {L.secteur(code)} ({code}) {{#sec-csec-{ancre}}}\n")
-    print(f"| {COTES} | العملية | المبلغ | الوزن في استعمالات القطاع أو موارده | بنود المؤلَّف |")
+    print(f"| {COTES} | العملية | المبلغ | الوزن في استعمالات القطاع أو موارده | بنود الدليل |")
     print("|---|---|--:|--:|---|")
     for l in ls:
         print(f"| {L.cote(l['cote'])} | {l['code_scn']} {O(l['operation'])} | {n(l['valeur_md'])} | {n(l['part_pct'])} % | {postes_md(l['postes'])} |")
-    print(f"\n: {L.secteur(code)}، عمليات سنة {AN} ومواطنها في المؤلَّف ({UNITE}) {{#tbl-csec-{ancre}}}")
+    print(f"\n: {L.secteur(code)}، عمليات سنة {AN} ومواطنها في الدليل ({UNITE}) {{#tbl-csec-{ancre}}}")
 ```
 
 ## الحساب المالي حسب القطاع {#sec-csec-financier}
@@ -147,7 +147,7 @@ print("\nفقدت بعض الأسطر تسميتها عند قراءة الجد�
 
 ### حساب كلّ قطاع {#sec-csec-tee-comptes}
 
-يستعيد كلّ جدول، بترتيب الجدول الاقتصادي الإجمالي، عمليات القطاع وأرصدته. ولا يُذكر الرصيد إلا مرّة واحدة، في جانب استعمالات الحساب الذي يختمه. ويربط العمود الأخير العملية ببنود المؤلَّف، كما في جداول الفقرات السابقة، ولكن عن طريق رمز نظام الحسابات القومية: بند رمزه مساوٍ لرمز السطر، أو أدقّ منه (ويوسم عندئذ بعبارة «الرمز الأمّ»: إذ يجمع سطر الجدول البند مع عمليات أخرى). ويجب أن يكون القطاع في الجانب المعنيّ من العملية في سجلّ البنود، ولا يُسند البند إلا إلى أدقّ سطر يشمله: `{python} pre("ف", O("tva"))`، وهي عملية على المنتجات لا يقيّدها الجدول الاقتصادي الإجمالي في أيّ قطاع، لا تُربط بسطر `{python} O("impots_nets_production")` الخاصّ بالشركات.
+يستعيد كلّ جدول، بترتيب الجدول الاقتصادي الإجمالي، عمليات القطاع وأرصدته. ولا يُذكر الرصيد إلا مرّة واحدة، في جانب استعمالات الحساب الذي يختمه. ويربط العمود الأخير العملية ببنود الدليل، كما في جداول الفقرات السابقة، ولكن عن طريق رمز نظام الحسابات القومية: بند رمزه مساوٍ لرمز السطر، أو أدقّ منه (ويوسم عندئذ بعبارة «الرمز الأمّ»: إذ يجمع سطر الجدول البند مع عمليات أخرى). ويجب أن يكون القطاع في الجانب المعنيّ من العملية في سجلّ البنود، ولا يُسند البند إلا إلى أدقّ سطر يشمله: `{python} pre("ف", O("tva"))`، وهي عملية على المنتجات لا يقيّدها الجدول الاقتصادي الإجمالي في أيّ قطاع، لا تُربط بسطر `{python} O("impots_nets_production")` الخاصّ بالشركات.
 
 ```{python}
 #| echo: false
@@ -173,7 +173,7 @@ def postes(k, col):
 soldes_emplois = {info(k)["code_scn"] for k, _ in lignes_ref if k[0] == "emplois" and info(k)["nature"] == "solde"}
 for col, ancre in (("S11", "snf"), ("S12", "sf"), ("S13", "apu"), ("S14", "menages"), ("S2", "rdm")):
     print(f'\n::: {{.callout-note collapse="true"}}\n## {NOM(col)} ({col})، {"، ".join(map(str, ANS))}\n')
-    print(f"| {COTES} | العملية | " + " | ".join(f"{a}" for a in ANS) + " | بنود المؤلَّف |")
+    print(f"| {COTES} | العملية | " + " | ".join(f"{a}" for a in ANS) + " | بنود الدليل |")
     print("|---|---|" + "--:|" * len(ANS) + "---|")
     for k, _ in lignes_ref:
         i = info(k)
@@ -317,7 +317,7 @@ _SECT = {"menages": "S14", "snf": "S11", "sf": "S12", "rdm": "S2", "apu": "S13"}
 _CODE_SECT = {v: k for k, v in _SECT.items()}
 _cache = [l for l in pc.secteurs() if str(l["base"]) == "2015"]
 def _feuilles(an, ed):
-    """Opérations des comptes des secteurs que le recueil retient : le fichier engendré pour l'année de
+    """Opérations des comptes des secteurs que le guide retient : le fichier engendré pour l'année de
     référence ; la même sélection (reconstruire_secteurs.feuilles) pour les autres années du TEE."""
     if an == _REF and ed == _ED_REC:
         return [{"secteur": l["secteur"], "cote": l["cote"], "code": l["code_scn"], "operation": l["operation"],
@@ -332,7 +332,7 @@ def _couvre(code_tee, code):
     """La case du TEE (D.1, D.2-D.3, P.1…) regroupe-t-elle l'opération de ce code (D.11, D.29, P.13…) ?"""
     return any(code == c or (code.startswith(c) and code[len(c):][:1].isdigit()) for c in ct.composantes(code_tee))
 def _non_retenues(an, ed, sec, cote, code_tee, ops):
-    """Lignes des comptes des secteurs de la même case que la sélection du recueil ne retient pas."""
+    """Lignes des comptes des secteurs de la même case que la sélection du guide ne retient pas."""
     return [l for l in _cache if l["edition"] == ed and int(l["annee"]) == an and l["secteur"] == _CODE_SECT[sec]
             and l["cote"] == cote and l["code_scn2008"] and _couvre(code_tee, l["code_scn2008"])
             and l["operation"] not in ops and str(l["sous_ligne"]) in ("0", "1")]
@@ -415,17 +415,17 @@ _d21_res = [k for k in _cmp if k["sec"] == "S13" and k["cote"] == "ressources" a
 assert len(_d21_res) == len(ANS) and all(k["statut"] != "écart" for k in _d21_res), _d21_res
 ```
 
-تربط الفقرات السابقة بنود المؤلَّف بعمليات حسابات القطاعات، وعلى هذه العمليات تُقاس حصّة الحساب التي يقيسها المؤلَّف. وينشر الجدول الاقتصادي الإجمالي الحسابات نفسها في صيغة أكثر تجميعًا: فكثيرًا ما تجمع الخانة الواحدة فيه عدّة عمليات من حسابات القطاعات، ومن ذلك `{python} O("salaires_bruts")` (D.11) و`{python} O("cotisations_employeurs")` (D.12) اللذان يندرجان ضمن `{python} O("remuneration_salaries")` (D.1). وتقارن المقابلة كلّ خانة قطاع في الجدول الاقتصادي الإجمالي بمجموع العمليات التي يعتمدها المؤلَّف من حسابات القطاعات والتي تجمعها تلك الخانة، في الطبعة نفسها، وذلك لكلّ سنوات الجدول، وعددها `{python} nb_annees` (`{python} an_premier` و`{python} an_ref` و`{python} an_dernier`). والتسامح هو نفسه المعتمد في المتطابقات: 0,05 مليون دينار لكلّ حدّ.
+تربط الفقرات السابقة بنود الدليل بعمليات حسابات القطاعات، وعلى هذه العمليات تُقاس حصّة الحساب التي يقيسها الدليل. وينشر الجدول الاقتصادي الإجمالي الحسابات نفسها في صيغة أكثر تجميعًا: فكثيرًا ما تجمع الخانة الواحدة فيه عدّة عمليات من حسابات القطاعات، ومن ذلك `{python} O("salaires_bruts")` (D.11) و`{python} O("cotisations_employeurs")` (D.12) اللذان يندرجان ضمن `{python} O("remuneration_salaries")` (D.1). وتقارن المقابلة كلّ خانة قطاع في الجدول الاقتصادي الإجمالي بمجموع العمليات التي يعتمدها الدليل من حسابات القطاعات والتي تجمعها تلك الخانة، في الطبعة نفسها، وذلك لكلّ سنوات الجدول، وعددها `{python} nb_annees` (`{python} an_premier` و`{python} an_ref` و`{python} an_dernier`). والتسامح هو نفسه المعتمد في المتطابقات: 0,05 مليون دينار لكلّ حدّ.
 
 من بين `{python} nb_cases` خانة مقارَنة، تتطابق `{python} nb_egales` خانة مع فارق التقريب. ويشمل هذا العدد معالجتين في التقييد. `{python} pre("ف", O("interets"))` التي تدفعها الإدارات العمومية يطبعها الجدول الاقتصادي الإجمالي بعد `{python} O("correction_sifim")`، الذي تقدّمه حسابات القطاعات في سطر مستقلّ (`{python} sifim_ref` مليون دينار سنة `{python} an_ref`). أمّا `{python} O("transferts_capital")` المستحقة الدفع، التي يطبعها الجدول الاقتصادي الإجمالي في الموارد وبقيمة سالبة، فتُقارَن `{python} pre("ب", O("transferts_capital"))` المقيّدة في الاستعمالات.
 
-وتطبع حسابات القطاعات أحيانًا تحت رمز واحد مجموعَ عملية وبعضَ مكوّناتها: `{python} pre("ف", O("production"))` (P.1) `{python} pre("ل", L.secteur("S12"))` يحمل هذا الرمز في المجموع كما في `{python} O("production_services_assurance")` و`{python} O("production_sifim")`، و`{python} O("production")` `{python} pre("ل", L.secteur("S13"))` يحمله في المجموع كما في `{python} O("production_marchande")`. ويتعرّف انتقاء المؤلَّف على المجموع بأنّه السطر الذي يساوي، مع فارق التقريب، مجموع الأسطر الأخرى للعملية؛ فيستبعده ويحتفظ بالمكوّنات.
+وتطبع حسابات القطاعات أحيانًا تحت رمز واحد مجموعَ عملية وبعضَ مكوّناتها: `{python} pre("ف", O("production"))` (P.1) `{python} pre("ل", L.secteur("S12"))` يحمل هذا الرمز في المجموع كما في `{python} O("production_services_assurance")` و`{python} O("production_sifim")`، و`{python} O("production")` `{python} pre("ل", L.secteur("S13"))` يحمله في المجموع كما في `{python} O("production_marchande")`. ويتعرّف انتقاء الدليل على المجموع بأنّه السطر الذي يساوي، مع فارق التقريب، مجموع الأسطر الأخرى للعملية؛ فيستبعده ويحتفظ بالمكوّنات.
 
 ترد الخانات التي تبتعد عن المجموع، وعددها `{python} nb_ecarts`، في @tbl-csec-tee-passage-ecarts: `{python} ecarts_liste`. وتبتعد `{python} O("autres_transferts_courants")` (D.7) للإدارات العمومية بالمبلغ نفسه، مع فارق التقريب، في الاستعمالات وفي الموارد، و`{python} O("revenu_disponible_brut")` للإدارات العمومية هو نفسه في المنشورين. <!-- TODO (comptable-national) : cause à établir ; question B6 du cahier de l'expert (docs/notes/questions-expert-comptabilite-nationale.md). -->
 
 وفي الاتجاه المعاكس، تدخل كلّ عملية معتمدة من حسابات القطاعات في خانة قطاع من الجدول الاقتصادي الإجمالي، وذلك لكلّ سنوات الجدول، وعددها `{python} nb_annees`.
 
-أمّا `{python} O("transferts_sociaux_nature")` (D.63)، التي يقيّدها الجدول الاقتصادي الإجمالي للإدارات العمومية وللأسر، فلا ترد ضمن العمليات التي يستعيدها المؤلَّف من حسابات القطاعات: فليس لخاناتها، وعددها `{python} nb_sans`، حدّ للمقارنة.
+أمّا `{python} O("transferts_sociaux_nature")` (D.63)، التي يقيّدها الجدول الاقتصادي الإجمالي للإدارات العمومية وللأسر، فلا ترد ضمن العمليات التي يستعيدها الدليل من حسابات القطاعات: فليس لخاناتها، وعددها `{python} nb_sans`، حدّ للمقارنة.
 
 والحالة الثابتة هي حالة `{python} O("impots_nets_produits")` (D.21 − D.31). ففي الاستعمالات، يقيّدها الجدول الاقتصادي الإجمالي في مجموع الاقتصاد وحده (`{python} d21_ref` مليون دينار سنة `{python} an_ref`): ولا تحملها أيّ خانة قطاع. ولذلك يتجاوز سطر `{python} O("impots_nets_production_importations")` (D.2 − D.3) لمجموع الاقتصاد مجموعَ القطاعات الأربعة بمبلغ مساوٍ لها، في حدود `{python} d21_ecart_max` مليون، يتراوح بين `{python} d21_min` و`{python} d21_max` مليون حسب السنة (@tbl-csec-tee-ecarts). وفي الموارد، يقيّدها الجدول الاقتصادي الإجمالي للإدارات العمومية، وتتطابق الخانة في كلّ سنة، مع فارق التقريب، مع مجموع مكوّناتها في حسابات القطاعات: `{python} O("tva")`، و`{python} O("impots_importations")`، و`{python} O("impots_exportations")`، و`{python} O("autres_impots_produits")`، و`{python} O("subventions_produits")`.
 
@@ -464,7 +464,7 @@ for col, code in _CV.items():
                     f"{r['operations_chiffrees']} / {r['operations']} ؛ {n(r['part_montant_couverte_pct'])} %")
     _lc.append([f"{NOM(col)} ({col})"] + vals)
 print(_tab([L.colonne("secteur")] + [str(a) for a in ANS], _lc, "g" + "d" * len(ANS)))
-print("\n: تغطية حسابات القطاعات ببنود المؤلَّف، سنوات الجدول الاقتصادي الإجمالي: "
+print("\n: تغطية حسابات القطاعات ببنود الدليل، سنوات الجدول الاقتصادي الإجمالي: "
       "العمليات المقيسة من بين العمليات المعتمدة ؛ حصّة المبلغ المغطّاة (الإدارات العمومية: مجموع "
       "القطاعات الفرعية الثلاثة، غير موحَّد) {#tbl-csec-tee-passage-couverture}")
 ```

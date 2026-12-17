@@ -1,6 +1,6 @@
 ---
 title: "Le compte reconstruit des administrations publiques"
-subtitle: "Pilote : les postes du recueil face au compte des administrations publiques de l'INS, opération par opération, avec le résidu publié"
+subtitle: "Pilote : les postes du guide face au compte des administrations publiques de l'INS, opération par opération, avec le résidu publié"
 lang: fr
 format:
   html:
@@ -19,7 +19,7 @@ import csv
 import sys
 from pathlib import Path
 sys.path.insert(0, "../../scripts")
-from couverture_comptes import SEUIL_CONTREPARTIE as SEUIL  # convention du recueil (justesse)
+from couverture_comptes import SEUIL_CONTREPARTIE as SEUIL  # convention du guide (justesse)
 SEUIL_PCT = f"{100 * SEUIL:g}".replace(".", ",")
 _r = list(csv.DictReader(open("compte-apu-reconstruit.csv", encoding="utf-8")))
 _f = list(csv.DictReader(open("compte-apu-flux.csv", encoding="utf-8")))
@@ -41,7 +41,7 @@ def n(v):
     return "" if v in ("", None) else f"{float(v):,.1f}".replace(",", " ").replace(".", ",")
 ```
 
-Cette page confronte, pour les administrations publiques, ce que le recueil chiffre dispositif par dispositif au compte que l'INS publie pour ce secteur [@ins-cnat-2015]. Chaque **poste** rattache une section du recueil à une case des comptes (une opération, un côté, un secteur) ; la page est **engendrée** à partir du registre des postes et des séries citées, sans valeur saisie à la main.
+Cette page confronte, pour les administrations publiques, ce que le guide chiffre dispositif par dispositif au compte que l'INS publie pour ce secteur [@ins-cnat-2015]. Chaque **poste** rattache une section du guide à une case des comptes (une opération, un côté, un secteur) ; la page est **engendrée** à partir du registre des postes et des séries citées, sans valeur saisie à la main.
 
 ::: {.callout-note}
 Ce compte est un **pilote** : il ne porte que sur les administrations publiques (S13) et leurs sous-secteurs, et seulement sur les dispositifs dont une série est déjà vérifiée. Un dispositif sans série reste rattaché, son montant vide ; il n'est jamais estimé.
@@ -64,13 +64,13 @@ print(f"L'année de référence est **{AN}** (édition {ED} des comptes de la na
 2020 est l'année de la pandémie de COVID-19 : recettes, transferts et prestations s'y écartent de leur tendance. C'est pourquoi la couverture est aussi donnée année par année, de `{python} AN0` à `{python} AN1`, ci-dessous.
 :::
 
-Chaque montant du recueil porte la nature de sa source : série statistique, états financiers, rapport d'activité ou rapport du ministère (colonne « Source » du tableau « qui verse à qui »).
+Chaque montant du guide porte la nature de sa source : série statistique, états financiers, rapport d'activité ou rapport du ministère (colonne « Source » du tableau « qui verse à qui »).
 
 Trois indicateurs mesurent la reconstruction, pour chaque secteur et chaque année :
 
 - la **part du montant couverte**, indicateur principal : somme, opération par opération, des postes propres au secteur, plafonnée au montant de l'INS de l'opération, rapportée au total des montants de l'INS du compte (emplois et ressources, hors soldes et hors compte financier, sans compter deux fois une opération et ses composantes). Un poste partiel ne couvre que son propre montant ; un poste qui chiffre une opération pour plusieurs secteurs (la TVA, versée par les ménages et les sociétés) ne compte pas ;
 - la **part du compte couverte** : montant de l'INS des opérations qui ont au moins un poste chiffré, rapporté au même total. Elle compte toute l'opération dès qu'un poste la chiffre, même en partie ;
-- la **justesse** : somme des postes rapportée au montant de l'INS, sur les seules opérations chiffrées dont tous les postes sont propres au secteur et couvrent sa contrepartie : les secteurs qui, selon l'INS, ont un montant à l'autre bout de l'opération (le secteur lui-même exclu). Par convention du recueil, une opération reste dans la justesse si les contreparties non couvertes pèsent au plus `{python} SEUIL_PCT` % de son montant. Les rémunérations reçues par les ménages, chiffrées par les seules masses salariales des administrations et du reste du monde, n'y entrent pas : les sociétés, premiers employeurs, n'ont pas de poste.
+- la **justesse** : somme des postes rapportée au montant de l'INS, sur les seules opérations chiffrées dont tous les postes sont propres au secteur et couvrent sa contrepartie : les secteurs qui, selon l'INS, ont un montant à l'autre bout de l'opération (le secteur lui-même exclu). Par convention du guide, une opération reste dans la justesse si les contreparties non couvertes pèsent au plus `{python} SEUIL_PCT` % de son montant. Les rémunérations reçues par les ménages, chiffrées par les seules masses salariales des administrations et du reste du monde, n'y entrent pas : les sociétés, premiers employeurs, n'ont pas de poste.
 
 Les deux parts baissent quand un poste perd son montant ; un test le vérifie.
 
@@ -263,7 +263,7 @@ for an in sorted({a for a, _ in _dp}):
     cells += [(n(_dm[(an, s)]["part_montant_couverte_pct"]) + " %")
               if (an, s) in _dm and _dm[(an, s)]["part_montant_couverte_pct"] else "—" for s, _ in _SL]
     print(f"| {an} | " + " | ".join(cells) + " |")
-print("\n: Couverture des administrations publiques et de leurs sous-secteurs par les postes du recueil, année par année : "
+print("\n: Couverture des administrations publiques et de leurs sous-secteurs par les postes du guide, année par année : "
       "postes chiffrés sur postes rattachés au secteur (qui verse ou qui reçoit) ; part du montant couverte, en % des montants "
       f"de l'INS, à partir de {AN0}, chaque année dans une seule base, sans raccord entre bases (APU : somme des trois "
       "sous-secteurs, non consolidée) "
@@ -274,7 +274,7 @@ print("\n: Couverture des administrations publiques et de leurs sous-secteurs pa
 
 ## Les opérations des administrations publiques {#sec-capu-operations}
 
-Pour chaque opération du compte des administrations publiques consolidées, le tableau donne la valeur de l'INS, la somme des postes du recueil qui s'y rattachent, le **résidu** (valeur de l'INS moins somme des postes) et la couverture. Une opération agrégée (impôts sur la production et les importations, subventions, revenus de la propriété) somme aussi les postes de ses composantes. Les opérations sans poste chiffré ne sont pas reprises ici ; elles figurent dans le tableau complet du compte reconstruit.
+Pour chaque opération du compte des administrations publiques consolidées, le tableau donne la valeur de l'INS, la somme des postes du guide qui s'y rattachent, le **résidu** (valeur de l'INS moins somme des postes) et la couverture. Une opération agrégée (impôts sur la production et les importations, subventions, revenus de la propriété) somme aussi les postes de ses composantes. Les opérations sans poste chiffré ne sont pas reprises ici ; elles figurent dans le tableau complet du compte reconstruit.
 
 ```{python}
 #| echo: false
@@ -285,7 +285,7 @@ for l in _r:
     if l["secteur"] == "S13" and l["somme_postes_md"] != "":
         print(f"| {l['code_scn']} {l['operation'].replace('_', ' ')} | {l['cote']} | {n(l['cible_ins_md'])} | "
               f"{n(l['somme_postes_md'])} | {n(l['residu_md'])} | {n(l['justesse_pct'])} % | {l['residu_nomme']} |")
-print(f"\n: Compte des administrations publiques consolidées, {AN} : INS et postes du recueil (millions de dinars courants) {{#tbl-capu-s13}}")
+print(f"\n: Compte des administrations publiques consolidées, {AN} : INS et postes du guide (millions de dinars courants) {{#tbl-capu-s13}}")
 ```
 
 Les budgets de l'État chiffrent l'administration centrale ; les sous-secteurs sont détaillés dans le tableau complet du compte reconstruit (S1311 administration centrale, S1313 collectivités locales, S1314 sécurité sociale).
@@ -349,7 +349,7 @@ def cite(src):
     return "; ".join(f"[@{k.strip()}]" for k in src.split(";"))
 ```
 
-Pour chaque opération, le tableau teste une à une les explications possibles de l'écart entre le compte de l'INS (S13 consolidé) et les postes du recueil, sans rien corriger. **Établi** : l'explication est mesurée par un chiffre sourcé. **Plausible** : elle n'est pas chiffrée, ou les chiffres sont seulement compatibles avec elle. **Écarté** : les chiffres la contredisent. Quatre tests reviennent pour chaque opération :
+Pour chaque opération, le tableau teste une à une les explications possibles de l'écart entre le compte de l'INS (S13 consolidé) et les postes du guide, sans rien corriger. **Établi** : l'explication est mesurée par un chiffre sourcé. **Plausible** : elle n'est pas chiffrée, ou les chiffres sont seulement compatibles avec elle. **Écarté** : les chiffres la contredisent. Quatre tests reviennent pour chaque opération :
 
 - le **périmètre** : la part des collectivités locales et de la sécurité sociale, puis l'écart face à l'administration centrale (S1311) ;
 - le **moment d'enregistrement** : un écart qui change de signe d'une année à l'autre sur 2015-2023 évoque un décalage entre encaissement et droits constatés ; un signe constant désigne un périmètre ou un classement ;

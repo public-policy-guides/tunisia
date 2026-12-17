@@ -1,6 +1,6 @@
 ---
 title: "Les comptes de la nation"
-subtitle: "Annexe commune aux volumes : secteurs institutionnels, les trois approches du PIB, et les grandeurs auxquelles le recueil rapporte ses chiffres"
+subtitle: "Annexe commune aux volumes : secteurs institutionnels, les trois approches du PIB, et les grandeurs auxquelles le guide rapporte ses chiffres"
 format:
   html:
     include-in-header: _socle_accueil.html
@@ -28,9 +28,9 @@ crossref:
 
 ## Pourquoi cette annexe {#sec-cn-pourquoi}
 
-Les volumes du recueil rapportent souvent une grandeur à un agrégat des comptes nationaux : un impôt au [produit intérieur brut (PIB)](#g-pib), la masse salariale publique à la rémunération des salariés, les prestations d'un régime aux transferts sociaux. Ces agrégats ne sont pas des chiffres isolés : ils sont les soldes d'un système de comptes articulés, que l'Institut national de la statistique (INS) construit secteur par secteur et opération par opération. Cette annexe en expose l'ossature, pour que le lecteur situe une grandeur du recueil dans l'ensemble macroéconomique dont elle est tirée.
+Les volumes du guide rapportent souvent une grandeur à un agrégat des comptes nationaux : un impôt au [produit intérieur brut (PIB)](#g-pib), la masse salariale publique à la rémunération des salariés, les prestations d'un régime aux transferts sociaux. Ces agrégats ne sont pas des chiffres isolés : ils sont les soldes d'un système de comptes articulés, que l'Institut national de la statistique (INS) construit secteur par secteur et opération par opération. Cette annexe en expose l'ossature, pour que le lecteur situe une grandeur du guide dans l'ensemble macroéconomique dont elle est tirée.
 
-La comptabilité nationale n'est pas une photographie de l'économie : c'est une **représentation** chiffrée, simplifiée et cohérente, que le statisticien construit à partir de conventions explicites. Son mérite n'est pas de tout dire, mais de tout **relier** — chaque grandeur y trouve sa place dans un circuit où la valeur est d'abord produite, puis répartie entre ceux qui l'ont fait naître, redistribuée par l'impôt et les prestations, enfin dépensée ou épargnée. Situer une grandeur du recueil, c'est d'abord savoir à quel moment de ce circuit elle se lit.
+La comptabilité nationale n'est pas une photographie de l'économie : c'est une **représentation** chiffrée, simplifiée et cohérente, que le statisticien construit à partir de conventions explicites. Son mérite n'est pas de tout dire, mais de tout **relier** — chaque grandeur y trouve sa place dans un circuit où la valeur est d'abord produite, puis répartie entre ceux qui l'ont fait naître, redistribuée par l'impôt et les prestations, enfin dépensée ou épargnée. Situer une grandeur du guide, c'est d'abord savoir à quel moment de ce circuit elle se lit.
 
 L'annexe [Le PIB et ses changements de base](annexe-pib.html) traite, elle, tout ce qui touche au PIB-dénominateur et aux bases successives des comptes (1983, 1997, 2015) : écarts de niveau, recalcul du passé, quel PIB emploie chaque source, comment lire une part du PIB. La présente annexe ne refait pas cette histoire : chaque fois qu'une base est en jeu, elle renvoie aux [bases des comptes nationaux](annexe-pib.html#sec-pib-bases).
 
@@ -106,7 +106,7 @@ Déroulons ce récit, compte par compte ; chaque notion s'y définit là où ell
 
 **Les deux comptes d'accumulation**, enfin, disent ce que devient cette épargne. Le **compte de capital** l'emploie, avec les transferts en capital, à financer l'investissement — la [formation brute de capital fixe (FBCF)](#g-formation-brute-capital-fixe) — et l'acquisition d'actifs non produits, comme les terrains ; son solde, la [capacité ou le besoin de financement](#g-capacite-besoin-financement), dit si l'agent a dégagé plus de ressources qu'il n'en a employées, ou l'inverse. Le **compte financier** retrace alors comment ce besoin est couvert, ou cette capacité placée, en créances et en dettes.
 
-Une dernière distinction court tout du long. Produire use les machines et les bâtiments ; cette usure — la **consommation de capital fixe**, ce qu'on appelle couramment les amortissements — doit être remplacée ne serait-ce que pour maintenir l'appareil productif en l'état. Un solde calculé avant de la déduire est dit **brut** ; après, **net**. Le recueil cite le plus souvent les grandeurs **brutes**, que l'INS publie en premier et qui ne préjugent pas de l'ampleur, toujours incertaine, de ces amortissements.
+Une dernière distinction court tout du long. Produire use les machines et les bâtiments ; cette usure — la **consommation de capital fixe**, ce qu'on appelle couramment les amortissements — doit être remplacée ne serait-ce que pour maintenir l'appareil productif en l'état. Un solde calculé avant de la déduire est dit **brut** ; après, **net**. Le guide cite le plus souvent les grandeurs **brutes**, que l'INS publie en premier et qui ne préjugent pas de l'ampleur, toujours incertaine, de ces amortissements.
 
 Agrégés au niveau de la nation, ces soldes forment un chaînage qui va du PIB à l'épargne [@ins-cnat-2015, éd. 2019-2023, p. 30] :
 
@@ -244,7 +244,7 @@ table.table-sequence th.num{text-align:right}
 
 ## Les comptes des administrations face au budget de l'État {#sec-cn-recoupements}
 
-Les volumes du recueil chiffrent les dispositifs avec des séries budgétaires : ce que le budget de l'État encaisse ou dépense. Les comptes de la nation décrivent les mêmes flux pour l'ensemble des administrations publiques, en droits constatés. Le tableau ci-dessous rapproche, année par année, six grandeurs des comptes et la série budgétaire correspondante ; il donne l'écart en pourcentage de la série budgétaire. Un écart stable dit une différence de périmètre, non une erreur de l'une ou de l'autre source.
+Les volumes du guide chiffrent les dispositifs avec des séries budgétaires : ce que le budget de l'État encaisse ou dépense. Les comptes de la nation décrivent les mêmes flux pour l'ensemble des administrations publiques, en droits constatés. Le tableau ci-dessous rapproche, année par année, six grandeurs des comptes et la série budgétaire correspondante ; il donne l'écart en pourcentage de la série budgétaire. Un écart stable dit une différence de périmètre, non une erreur de l'une ou de l'autre source.
 
 ```{python}
 #| echo: false
@@ -401,7 +401,7 @@ comptesAnnee = {
 
 ## Les grandeurs citables {#sec-cn-agregats}
 
-Le tableau suivant réunit les agrégats auxquels le recueil rapporte ses chiffres, avec leur définition et leur niveau 2021 en base 2015. Chaque fois qu'une de ces grandeurs est citée dans un volume, sa base doit être déclarée, comme pour toute part du PIB (voir les [bases du PIB](annexe-pib.html#sec-pib-bases)).
+Le tableau suivant réunit les agrégats auxquels le guide rapporte ses chiffres, avec leur définition et leur niveau 2021 en base 2015. Chaque fois qu'une de ces grandeurs est citée dans un volume, sa base doit être déclarée, comme pour toute part du PIB (voir les [bases du PIB](annexe-pib.html#sec-pib-bases)).
 
 | Grandeur | Définition | Niveau 2021 (MD) |
 |---|---|---:|
@@ -421,9 +421,9 @@ Sources : [@ins-cnat-2015, éd. 2019-2023, p. 24, p. 27, p. 30 et p. 55]. Les ni
 
 ## Quel volume touche quel compte {#sec-cn-concordance}
 
-Cette table relie chaque volume du recueil à la « case » des comptes où sa grandeur se lit. Elle est **descriptive** : elle dit où une grandeur figure dans les comptes, non qu'elle égale le chiffre budgétaire du volume. Les périmètres comptables et budgétaires ne coïncident pas, et le degré de concordance est déclaré ligne par ligne.
+Cette table relie chaque volume du guide à la « case » des comptes où sa grandeur se lit. Elle est **descriptive** : elle dit où une grandeur figure dans les comptes, non qu'elle égale le chiffre budgétaire du volume. Les périmètres comptables et budgétaires ne coïncident pas, et le degré de concordance est déclaré ligne par ligne.
 
-| Volume du recueil | Case des comptes | Niveau 2021 (MD) | Concordance |
+| Volume du guide | Case des comptes | Niveau 2021 (MD) | Concordance |
 |---|---|---:|---|
 | Rémunérations publiques | Administrations publiques — rémunération des salariés | 21 710,6 | Partielle. Le périmètre comptable (central, local et sécurité sociale, consolidés ; salaires bruts et cotisations employeurs, dont imputées) diffère de la masse salariale budgétaire de l'État. |
 | Prestations sociales, retraites | Organismes de sécurité sociale — prestations sociales en espèces | 10 577,5 | Bonne pour le périmètre sécurité sociale (CNSS, CNRPS, CNAM consolidés), hors prestations servies hors organismes. |
@@ -432,7 +432,7 @@ Cette table relie chaque volume du recueil à la « case » des comptes où sa g
 | Finances locales | Administrations publiques — collectivités locales (FBCF) | 425,7 | Faible. Les éditions lues n'isolent les collectivités locales que par leur FBCF, sans séquence complète de comptes. |
 | Marché du travail, informel | Ménages — revenu d'exploitation / revenu mixte (entreprises individuelles) | 39 961,6 | Contextuelle ; les entreprises individuelles sont logées chez les ménages. |
 
-: Concordance entre les volumes du recueil et les comptes de la nation, niveaux 2021, base 2015 {#tbl-cn-concordance}
+: Concordance entre les volumes du guide et les comptes de la nation, niveaux 2021, base 2015 {#tbl-cn-concordance}
 
 Sources : [@ins-cnat-2015, éd. 2019-2023, p. 27, p. 55, p. 69, p. 100 et pp. 101-102].
 
@@ -440,7 +440,7 @@ Cette table ne retient que six grandeurs. La correspondance complète, opératio
 
 ## Ce que les comptes ne disent pas {#sec-cn-limites}
 
-Trois limites bornent l'usage des comptes dans le recueil.
+Trois limites bornent l'usage des comptes dans le guide.
 
 **Des comptes de patrimoine financiers seulement.** En base 1997, l'INS précisait que « seuls les comptes de flux sont disponibles » et que les comptes de patrimoine « ne sont pas encore élaborés » [@ins-scnt97-presentation, p. 4]. En base 2015, il publie des comptes de patrimoine financiers : pour chaque secteur et chaque instrument financier, les encours de fin d'année de 2014 à 2020 (« tableau des opérations financières en encours ») et les flux d'opérations de 2015 à 2020 (tableaux des opérations financières) [@ins-cnat-2015, éd. 2015-2020, vol. B, p. 14-25 et 28-41]. Le texte de méthode décrit aussi les réévaluations et les autres changements de volume (p. 4), mais aucun tableau ne les publie : la variation des encours diminuée des flux n'en donne que la somme. Il n'existe pas de compte de patrimoine non financier : les actifs produits et non produits (logements, équipements, terrains) ne sont mesurés qu'en flux.
 
@@ -492,7 +492,7 @@ Impôts assis sur les produits (TVA, droits de consommation, droits de douane…
 
 ### Produit intérieur brut (PIB) {#g-pib}
 
-Valeur totale des biens et services produits sur le territoire au cours d'une période. Sert de dénominateur aux ratios de finances publiques du précis : masse salariale, rendement de l'impôt, recettes fiscales.
+Valeur totale des biens et services produits sur le territoire au cours d'une période. Sert de dénominateur aux ratios de finances publiques du guide : masse salariale, rendement de l'impôt, recettes fiscales.
 
 *Synonymes :* PIB.
 

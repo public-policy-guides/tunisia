@@ -1,7 +1,7 @@
 # Engendré depuis le précis — relire.
 site:
-  titre: Repères socio-fiscaux — Tunisie
-  sous_titre: Recueil historique, juridique et économique
+  titre: Guide des politiques publiques — Tunisie
+  sous_titre: Histoire, textes, données et analyse des politiques publiques
   auteur: Mahdi Ben Jelloul
   langue: fr
   langues:
@@ -30,7 +30,7 @@ site:
   - references.json
   - ../references.json
   - ../references.bib
-  objet: 'Ce recueil analyse les politiques publiques de la Tunisie, principalement depuis l''indépendance,
+  objet: 'Ce guide analyse les politiques publiques de la Tunisie, principalement depuis l''indépendance,
     en 1956, sous quatre angles : leur histoire ; les textes qui les mettent en œuvre, chacun rattaché
     à sa source au *Journal officiel* ; les chiffres et les faits qui les caractérisent, quand des séries
     existent ; et ce qu''en disent les enseignements de l''économie publique. Il s''adresse aux juristes,
@@ -39,25 +39,25 @@ site:
     opération des comptes](vue-comptes.html).'
   vues:
   - id: plan-comptes
-    onglet: Par les comptes (structure du recueil)
+    onglet: Par les comptes (structure du guide)
   - id: plan-thematique
     onglet: Par thème (aide à la lecture)
   - id: vue-comptes
     onglet: Vue par opération · couverture
   pages_generales:
   - index
-  - {id: a-propos, groupe: Lire le recueil}
-  - {id: comment-lire, groupe: Lire le recueil}
-  - {id: principes-structure, groupe: Lire le recueil}
+  - {id: a-propos, groupe: Lire le guide}
+  - {id: comment-lire, groupe: Lire le guide}
+  - {id: principes-structure, groupe: Lire le guide}
   - {id: annexe-pib, groupe: Annexes}
   - {id: annexe-comptes-nation, groupe: Annexes}
   - {id: annexe-budget-etat, groupe: Annexes}
   - {id: annexe-dette-publique, groupe: Annexes}
   - {id: annexe-sources, groupe: Annexes}
-  - {id: comment-constitue, groupe: Lire le recueil}
-  - {id: index-institutions, groupe: Lire le recueil}
-  - {id: parcours-atmp, groupe: Lire le recueil}
-  - {id: correspondance-instruments, groupe: Lire le recueil}
+  - {id: comment-constitue, groupe: Lire le guide}
+  - {id: index-institutions, groupe: Lire le guide}
+  - {id: parcours-atmp, groupe: Lire le guide}
+  - {id: correspondance-instruments, groupe: Lire le guide}
   - {id: correspondance-comptes, groupe: Les comptes nationaux}
   - {id: compte-apu, groupe: Les comptes nationaux}
   - {id: compte-secteurs, groupe: Les comptes nationaux}
@@ -79,7 +79,7 @@ site:
   toc_depth: 4
   freeze: true
 parties:
-# Parties : le plan par les comptes du précis (plan A). Le plan thématique et les pages de plan
+# Parties : le plan par les comptes du guide (plan A). Le plan thématique et les pages de plan
 # (plan-comptes, plan-thematique) sont engendrés par socle-structurer depuis `plans:` (en fin de fichier).
 - titre: I. Le cadre
   resume: 'Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la
@@ -448,7 +448,7 @@ parties:
       versent, et ce que l''État a tiré de leur cession. Ce volume, un premier jet, n''existe pour l''instant
       qu''en français.'
     # Chapitres du précis (parties I à VI du volume aplaties : un book Quarto n'imbrique pas les
-    # parties). Partie VI du recueil (« La synthèse ») : à rétablir quand ses volumes existent
+    # parties). Partie VI du guide (« La synthèse ») : à rétablir quand ses volumes existent
     # (backlog : docs/notes/bascule-socle-generaliste.md).
     chapitres:
     - index.qmd
@@ -535,21 +535,21 @@ parties:
 plans:
 - id: plan-comptes
   onglet: Par les comptes (A)
-  titre: Le recueil par les comptes
-  sous_titre: La séquence des comptes nationaux, structure du recueil
+  titre: Le guide par les comptes
+  sous_titre: La séquence des comptes nationaux, structure du guide
   intro: 'Les volumes suivent la séquence des comptes nationaux. La somme des sections d''un compte en
     donnerait l''agrégat : le plan sert l''économiste et le comptable national, et fait voir les cases
     vides dans la table des matières elle-même.'
 - id: plan-thematique
   onglet: Par thème (aide à la lecture)
-  titre: Le recueil par thème
+  titre: Le guide par thème
   sous_titre: Les mêmes volumes, rangés selon les questions du lecteur
   intro: 'Les volumes sont rangés selon les questions du lecteur : il trouve « les retraites », « la TVA
     », « les allocations familiales » là où il les cherche. Cette page est une aide à la lecture, non
-    une seconde architecture : la structure du recueil reste la séquence des comptes nationaux (page d''accueil).
+    une seconde architecture : la structure du guide reste la séquence des comptes nationaux (page d''accueil).
     Les comptes restent une couche de lecture : encadrés « Dans les comptes », comptes reconstruits, et
     [le sommaire par les comptes](vue-comptes.html), qui range les sections par opération et affiche,
-    pour chacune, l''attendu de l''INS, ce que le recueil reconstruit et la couverture.'
+    pour chacune, l''attendu de l''INS, ce que le guide reconstruit et la couverture.'
   parties:
   - titre: 1. Le cadre
     chapo: 'Les grandeurs communes à tous les thèmes : la population, les comptes de la nation, les finances

@@ -4,11 +4,11 @@
 Chapitre en **brouillon**, écrit pour le pilote sur les administrations publiques. La méthode qu'il décrit n'est appliquée, pour l'instant, qu'au compte de ce secteur.
 :::
 
-Chaque volume décrit des dispositifs : un impôt, une prestation, une subvention, une dépense. Les comptes de la nation de l'INS décrivent des opérations : ce qu'un secteur verse ou reçoit, ligne par ligne, de la production à la capacité de financement [@ins-cnat-2015]. Ce chapitre dit comment le recueil relie les deux.
+Chaque volume décrit des dispositifs : un impôt, une prestation, une subvention, une dépense. Les comptes de la nation de l'INS décrivent des opérations : ce qu'un secteur verse ou reçoit, ligne par ligne, de la production à la capacité de financement [@ins-cnat-2015]. Ce chapitre dit comment le guide relie les deux.
 
 ## Le poste, unité de rattachement {#sec-cadre-poste}
 
-Un **poste** rattache une section du recueil à une case des comptes : une opération du système de comptabilité nationale (par exemple D.211, la taxe sur la valeur ajoutée), un côté (emploi ou ressource), le secteur qui verse et celui qui reçoit. Les postes sont tenus dans un registre, dont le [tableau « qui verse à qui »](../compte-apu.html#sec-capu-flux) donne le contenu, et qui prolonge la [correspondance entre les opérations et les volumes](../correspondance-comptes.html). Trois règles le gouvernent :
+Un **poste** rattache une section du guide à une case des comptes : une opération du système de comptabilité nationale (par exemple D.211, la taxe sur la valeur ajoutée), un côté (emploi ou ressource), le secteur qui verse et celui qui reçoit. Les postes sont tenus dans un registre, dont le [tableau « qui verse à qui »](../compte-apu.html#sec-capu-flux) donne le contenu, et qui prolonge la [correspondance entre les opérations et les volumes](../correspondance-comptes.html). Trois règles le gouvernent :
 
 - une section n'est le domicile que d'un seul poste ;
 - un poste est chiffré par une série tunisienne déjà vérifiée, ou reste sans montant — il n'est jamais estimé ;
@@ -16,7 +16,7 @@ Un **poste** rattache une section du recueil à une case des comptes : une opér
 
 ## Pourquoi l'année de référence n'est pas la dernière publiée {#sec-cadre-annee-reference}
 
-Les comptes et rapports des caisses de sécurité sociale paraissent plus tard que les comptes de la nation. Une reconstruction faite sur la dernière année publiée laisserait sans montant le sous-secteur de la sécurité sociale (S1314). Le recueil retient donc **2020**, dernière année où toutes les sources sont réunies, et donne aussi 2019 et 2023 ainsi que la couverture année par année de 2015 à 2023 ([le compte reconstruit](../compte-apu.html#sec-capu-annee)).
+Les comptes et rapports des caisses de sécurité sociale paraissent plus tard que les comptes de la nation. Une reconstruction faite sur la dernière année publiée laisserait sans montant le sous-secteur de la sécurité sociale (S1314). Le guide retient donc **2020**, dernière année où toutes les sources sont réunies, et donne aussi 2019 et 2023 ainsi que la couverture année par année de 2015 à 2023 ([le compte reconstruit](../compte-apu.html#sec-capu-annee)).
 
 Deux réserves accompagnent ce choix :
 
@@ -27,7 +27,7 @@ Chaque montant porte la nature de sa source : série statistique, états financi
 
 ## Le résidu, publié {#sec-cadre-residu}
 
-Pour chaque opération, la somme des postes du recueil ne refait pas exactement la valeur de l'INS. L'écart, le **résidu**, est publié tel quel : il dit ce que le recueil ne couvre pas encore, ou ce qui sépare deux manières de compter. Trois résidus sont connus et nommés : les droits et impôts sur les importations des comptes, plus larges que les droits de douane du budget ; les impôts courants, enregistrés en droits constatés dans les comptes et en encaissements dans le budget ; la formation brute de capital fixe, plus étroite que les dépenses d'équipement du budget.
+Pour chaque opération, la somme des postes du guide ne refait pas exactement la valeur de l'INS. L'écart, le **résidu**, est publié tel quel : il dit ce que le guide ne couvre pas encore, ou ce qui sépare deux manières de compter. Trois résidus sont connus et nommés : les droits et impôts sur les importations des comptes, plus larges que les droits de douane du budget ; les impôts courants, enregistrés en droits constatés dans les comptes et en encaissements dans le budget ; la formation brute de capital fixe, plus étroite que les dépenses d'équipement du budget.
 
 Le [compte reconstruit des administrations publiques](../compte-apu.html) applique cette méthode au secteur des administrations publiques.
 

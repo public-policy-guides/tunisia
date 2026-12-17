@@ -1,26 +1,26 @@
 ---
 title: "Principes et structure"
-subtitle: "Les règles qui gouvernent le découpage du recueil et son écriture : un travail en cours, soumis à vos retours"
+subtitle: "Les règles qui gouvernent le découpage du guide et son écriture : un travail en cours, soumis à vos retours"
 format:
   html:
     include-in-header: _socle_accueil.html
 ---
 
 ::: {.lecture-precis}
-**Un travail en cours.** Cette page expose les principes et la structure du recueil. Ils sont encore à l'état d'ébauche, et nous cherchons des retours : ce qui vous paraît mal placé, ce qui manque, les références et les données que vous conseillez. Voir [Les retours que nous attendons](#sec-ps-retours).
+**Un travail en cours.** Cette page expose les principes et la structure du guide. Ils sont encore à l'état d'ébauche, et nous cherchons des retours : ce qui vous paraît mal placé, ce qui manque, les références et les données que vous conseillez. Voir [Les retours que nous attendons](#sec-ps-retours).
 :::
 
-## Le recueil
+## Le guide
 
-Le recueil documente, texte par texte, les politiques publiques de la Tunisie depuis l'indépendance, et avant elle quand les sources le permettent, en commençant par la législation sociale et fiscale, et rattache chaque règle à sa source au *Journal officiel*. Il est en ligne, en accès libre, en français et, pour une partie des volumes, en arabe. Il est publié sous licence libre (CC BY-SA 4.0).
+Le guide documente, texte par texte, les politiques publiques de la Tunisie depuis l'indépendance, et avant elle quand les sources le permettent, en commençant par la législation sociale et fiscale, et rattache chaque règle à sa source au *Journal officiel*. Il est en ligne, en accès libre, en français et, pour une partie des volumes, en arabe. Il est publié sous licence libre (CC BY-SA 4.0).
 
 Trois choix le caractérisent.
 
 - **Tout est sourcé.** Chaque taux, chaque plafond, chaque condition est daté et renvoie à l'article du texte qui le fixe ; chaque chiffre renvoie à la page de la publication d'où il vient. Aucune valeur n'est retenue sans source vérifiée ; une case laissée vide signale ce qui reste à établir.
-- **L'économique passe avant le juridique.** Le recueil cherche l'effet des dispositifs sur les revenus, le budget et la distribution, sur le temps long, plus que leur détail administratif.
+- **L'économique passe avant le juridique.** Le guide cherche l'effet des dispositifs sur les revenus, le budget et la distribution, sur le temps long, plus que leur détail administratif.
 - **Il est fait pour servir.** Les tableaux de paramètres sont engendrés depuis une base de données législative datée, qui sert aussi à simuler une réforme sur les règles documentées.
 
-Le recours à l'intelligence artificielle et la manière dont le recueil est constitué sont décrits dans [Comment ce recueil est constitué](comment-constitue.html).
+Le recours à l'intelligence artificielle et la manière dont le guide est constitué sont décrits dans [Comment ce guide est constitué](comment-constitue.html).
 
 ## Les neuf principes {#sec-ps-principes}
 
@@ -38,7 +38,7 @@ Neuf règles gouvernent le découpage et l'écriture. Elles valent pour tous les
 
 ## Trois angles à ajouter {#sec-ps-angles}
 
-Ces principes sont encore à l'état d'ébauche. Trois angles, que le recueil traite peu aujourd'hui, doivent y être ajoutés.
+Ces principes sont encore à l'état d'ébauche. Trois angles, que le guide traite peu aujourd'hui, doivent y être ajoutés.
 
 - **Un angle budgétaire** : comment chaque règle se lit dans le budget de l'État (recettes, dépenses, soldes, arbitrages entre lois de finances).
 - **Un angle de comptabilité nationale** : comment les flux se classent et se mesurent dans les comptes (secteurs institutionnels, périmètre des administrations publiques, traitement des entreprises publiques, des garanties et de la dette).

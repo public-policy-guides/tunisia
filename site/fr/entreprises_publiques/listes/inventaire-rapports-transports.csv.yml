@@ -23,7 +23,7 @@ colonnes:
   nature: rapport d'activité, états financiers, ou « aucun »
   url_origine: adresse du document sur le site de l'éditeur ; pour « aucun », les adresses et sources essayées
   url_archive: "adresse d'une capture de l'Internet Archive (vide : aucune capture utilisée)"
-  fichier: chemin de la copie locale, relatif au dossier qui contient le dépôt du précis (vide si le document n'est pas téléchargé)
+  fichier: chemin de la copie locale, relatif au dossier qui contient le dépôt du guide (vide si le document n'est pas téléchargé)
   octets: taille de la copie locale
   sha256: empreinte SHA-256 de la copie locale
   consultation: date de la consultation

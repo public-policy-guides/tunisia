@@ -6,7 +6,7 @@
 # ministère des Finances (copie : tunisia-data, data/raw/minfinances/recettes_fiscales.xls,
 # feuille « Rec Fiscales », ligne 31), colonnes de prévision (LF, LFC) et de réalisation, en
 # millions de dinars courants. Le classeur ne porte les colonnes LF et LFC qu'à partir de 2013
-# (2014 pour la LF) ; avant, il ne donne que la réalisation, que le précis lit dans la série
+# (2014 pour la LF) ; avant, il ne donne que la réalisation, que le guide lit dans la série
 # `recettes-fiscales-composition`.
 #
 # USAGE. (1) Contrôle de périmètre : les colonnes LF de 2014 à 2026 égalent, à la décimale, la

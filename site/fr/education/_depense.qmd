@@ -24,7 +24,7 @@ fd.onglets(
              "base 2015 (2010-2023)"),
     source=("Source : [@ins-annuaire-statistique], tableaux 16.8 et 16.10 (montants et dépenses de "
             "l'État) ; PIB nominal de l'INS [@ins-cnat-2015; @minfin-indicateurs-fp], base 2015, "
-            "2010-2014 rétropolés par l'INS — calcul du recueil"),
+            "2010-2014 rétropolés par l'INS — calcul du guide"),
     note_lecture=(
         "Le numérateur est la somme des dépenses de gestion et de développement des ministères de "
         "l'Éducation et de l'Enseignement supérieur, **hors recherche scientifique** ; le "
@@ -417,7 +417,7 @@ fd.onglets(
     fd.vues_communes(), "fig_educ_communes",
     caption=("Articles 3303 (enseignement et formation) et 4101 (jardins d'enfants) des budgets des "
              "communes, en parts des dépenses et des recettes du titre I et du budget total, 2022 et 2023"),
-    source="Source : [@dgct-donnees-ouvertes], fichiers par commune et par article ; calcul du recueil",
+    source="Source : [@dgct-donnees-ouvertes], fichiers par commune et par article ; calcul du guide",
     note_lecture=(
         "Panneau de gauche : dépenses réalisées de l'article 3303 divisées par les dépenses réalisées "
         "du titre I (gestion et intérêts de la dette), puis par les dépenses totales (titres I et II). "
@@ -445,7 +445,7 @@ fd.onglets(
 
 : Articles d'éducation des budgets des 350 communes, 2022 et 2023 {#tbl-educ-communes}
 
-Source : [@dgct-donnees-ouvertes], fichiers des dépenses et des recettes par commune et par article, 2022 et 2023 ; calcul du recueil. Le titre I réunit les dépenses de gestion et les intérêts de la dette : 1 145 millions de dinars en 2022 et 1 082 en 2023.
+Source : [@dgct-donnees-ouvertes], fichiers des dépenses et des recettes par commune et par article, 2022 et 2023 ; calcul du guide. Le titre I réunit les dépenses de gestion et les intérêts de la dette : 1 145 millions de dinars en 2022 et 1 082 en 2023.
 
 ::::
 

@@ -1,14 +1,14 @@
 ---
-title: "À propos du recueil"
+title: "À propos du guide"
 subtitle: "Ce qu'il est, à qui il s'adresse, comment y contribuer"
 format:
   html:
     include-in-header: _socle_accueil.html
 ---
 
-## Ce qu'est le recueil
+## Ce qu'est le guide
 
-*L'économie publique de la Tunisie. Population, production, revenus et action de l'État* retrace, règle par règle, l'évolution de la législation sociale et fiscale tunisienne depuis l'indépendance : qui est couvert, à quel taux, sur quelle assiette, depuis quand, et en vertu de quel texte. Chaque dispositif y est présenté dans son histoire, réforme par réforme, avec des tableaux datés et des renvois au *Journal officiel de la République tunisienne*.
+*Guide des politiques publiques — Tunisie* retrace, règle par règle, l'évolution de la législation sociale et fiscale tunisienne depuis l'indépendance : qui est couvert, à quel taux, sur quelle assiette, depuis quand, et en vertu de quel texte. Chaque dispositif y est présenté dans son histoire, réforme par réforme, avec des tableaux datés et des renvois au *Journal officiel de la République tunisienne*.
 
 Il réunit ainsi ce qui est d'ordinaire dispersé entre des décennies de textes, de rapports et d'annuaires. Il se lit en ligne ou en PDF, en français et en arabe.
 
@@ -23,9 +23,9 @@ C'est un travail en cours. Certains chapitres sont complets, d'autres sont encor
 
 ## Comment réagir
 
-Le recueil s'améliore par ceux qui connaissent le terrain. **Aucune compétence technique n'est nécessaire.**
+Le guide s'améliore par ceux qui connaissent le terrain. **Aucune compétence technique n'est nécessaire.**
 
-Les principes et la structure d'ensemble du recueil sont encore à l'état d'ébauche : la page [Principes et structure](principes-structure.html) les expose et dit quels retours nous attendons.
+Les principes et la structure d'ensemble du guide sont encore à l'état d'ébauche : la page [Principes et structure](principes-structure.html) les expose et dit quels retours nous attendons.
 
 - Si vous avez reçu un message de l'auteur, **répondez-y simplement** : votre remarque sera consignée dans le suivi public du projet.
 - Sur chaque page d'un volume, le lien **« Faire part d'un problème »** ouvre un formulaire. Il demande un compte gratuit sur GitHub, le site qui héberge le projet ; on y écrit en français ou en arabe. Trois formulaires sont proposés : [signaler une erreur](https://github.com/public-policy-guides/tunisia/issues/new?template=erratum.yml), [signaler ou transmettre un document](https://github.com/public-policy-guides/tunisia/issues/new?template=document.yml), [donner son avis sur la forme](https://github.com/public-policy-guides/tunisia/issues/new?template=forme.yml).
@@ -44,9 +44,9 @@ Il suffit de signaler qu'un document existe et où il se trouve : nous nous char
 
 ## Remerciements
 
-Le recueil doit beaucoup à celles et ceux qui l'ont relu, corrigé et complété, et qui ont transmis des documents. Chacun figure ici **avec son accord**, sous le nom et dans les termes qu'il a choisis ; un retour donné à titre personnel n'est jamais présenté comme la position d'une institution.
+Le guide doit beaucoup à celles et ceux qui l'ont relu, corrigé et complété, et qui ont transmis des documents. Chacun figure ici **avec son accord**, sous le nom et dans les termes qu'il a choisis ; un retour donné à titre personnel n'est jamais présenté comme la position d'une institution.
 
-**Toutes les erreurs sont celles de l'auteur, et de lui seul.** Les personnes nommées ici ont relu, signalé ou transmis ; elles n'ont ni validé l'ensemble ni choisi ce qui est écrit. Figurer dans ces remerciements n'engage en rien leur responsabilité, ni celle de leur institution, sur le contenu du recueil.
+**Toutes les erreurs sont celles de l'auteur, et de lui seul.** Les personnes nommées ici ont relu, signalé ou transmis ; elles n'ont ni validé l'ensemble ni choisi ce qui est écrit. Figurer dans ces remerciements n'engage en rien leur responsabilité, ni celle de leur institution, sur le contenu du guide.
 
 Les contributions sont de trois sortes :
 
@@ -72,16 +72,16 @@ Les noms sont donnés par ordre alphabétique, chacun avec ce qu'il a apporté ;
 
 ## Licence et citation
 
-Le texte, les tableaux et les figures du recueil sont mis à disposition selon les termes de la licence [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) : vous pouvez les reproduire, les diffuser et les adapter, à condition d'en citer l'auteur et de diffuser vos adaptations sous la même licence. Les textes officiels cités restent soumis à leur propre régime.
+Le texte, les tableaux et les figures du guide sont mis à disposition selon les termes de la licence [Creative Commons Attribution – Partage dans les mêmes conditions 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/deed.fr) : vous pouvez les reproduire, les diffuser et les adapter, à condition d'en citer l'auteur et de diffuser vos adaptations sous la même licence. Les textes officiels cités restent soumis à leur propre régime.
 
-Pour citer le recueil :
+Pour citer le guide :
 
-> Mahdi Ben Jelloul, *L'économie publique de la Tunisie. Population, production, revenus et action de l'État*, <https://public-policy-guides.github.io/tunisia/>, consulté le [date].
+> Mahdi Ben Jelloul, *Guide des politiques publiques — Tunisie*, <https://public-policy-guides.github.io/tunisia/>, consulté le [date].
 
-**Pourquoi un seul nom.** La citation ne porte aujourd'hui qu'un nom parce qu'une seule personne répond de l'ensemble, et d'abord de ses erreurs. Ce n'est pas un titre de propriété : la licence garantit que le recueil reste un bien commun, que chacun peut reprendre, compléter et rediffuser.
+**Pourquoi un seul nom.** La citation ne porte aujourd'hui qu'un nom parce qu'une seule personne répond de l'ensemble, et d'abord de ses erreurs. Ce n'est pas un titre de propriété : la licence garantit que le guide reste un bien commun, que chacun peut reprendre, compléter et rediffuser.
 
-**Un ouvrage appelé à devenir collectif.** Le recueil a vocation à être écrit à plusieurs. Toute personne qui relit, corrige ou transmet des documents est nommée dans les [remerciements](#remerciements), avec son accord et pour ce qu'elle a fait. Celle qui rédige ou prend en charge un chapitre ou un volume en est l'auteur : son nom figure en tête de ce chapitre et dans la manière de le citer. La citation de l'ensemble s'élargira à mesure que ces contributions le justifieront.
+**Un ouvrage appelé à devenir collectif.** Le guide a vocation à être écrit à plusieurs. Toute personne qui relit, corrige ou transmet des documents est nommée dans les [remerciements](#remerciements), avec son accord et pour ce qu'elle a fait. Celle qui rédige ou prend en charge un chapitre ou un volume en est l'auteur : son nom figure en tête de ce chapitre et dans la manière de le citer. La citation de l'ensemble s'élargira à mesure que ces contributions le justifieront.
 
 ## Comment il est produit
 
-Le recueil est écrit avec un recours massif à l'intelligence artificielle. La page [Comment ce recueil est constitué](comment-constitue.html) décrit ses sources, son entrepôt de données et la chaîne de rédaction.
+Le guide est écrit avec un recours massif à l'intelligence artificielle. La page [Comment ce guide est constitué](comment-constitue.html) décrit ses sources, son entrepôt de données et la chaîne de rédaction.

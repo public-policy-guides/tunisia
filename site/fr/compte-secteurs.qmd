@@ -1,6 +1,6 @@
 ---
-title: "Les comptes des secteurs et leurs domiciles dans le recueil"
-subtitle: "Pour chaque secteur, ses opérations de l'année de référence et les postes du recueil qui s'y rattachent"
+title: "Les comptes des secteurs et leurs domiciles dans le guide"
+subtitle: "Pour chaque secteur, ses opérations de l'année de référence et les postes du guide qui s'y rattachent"
 lang: fr
 format:
   html:
@@ -22,13 +22,13 @@ def n(v):
     return "" if v in ("", None) else f"{float(v):,.1f}".replace(",", " ").replace(".", ",")
 ```
 
-Cette page étend aux autres secteurs le [compte reconstruit des administrations publiques](compte-apu.html). Pour chaque secteur des comptes de l'INS [@ins-cnat-2015], elle liste les opérations de l'année de référence et les **postes** du recueil qui s'y rattachent. Un poste est rattaché quand le secteur figure du côté de l'opération : parmi ceux qui versent pour un emploi, parmi ceux qui reçoivent pour une ressource.
+Cette page étend aux autres secteurs le [compte reconstruit des administrations publiques](compte-apu.html). Pour chaque secteur des comptes de l'INS [@ins-cnat-2015], elle liste les opérations de l'année de référence et les **postes** du guide qui s'y rattachent. Un poste est rattaché quand le secteur figure du côté de l'opération : parmi ceux qui versent pour un emploi, parmi ceux qui reçoivent pour une ressource.
 
 ::: {.callout-note}
-Le montant d'un poste n'est pas rapproché ici du montant du secteur. Un poste chiffre souvent l'opération pour plusieurs secteurs à la fois, ou seulement une partie de ce que le secteur reçoit : les intérêts de la dette de l'État ne sont qu'une partie des intérêts reçus par les sociétés financières. La page dit quelles cases ont un domicile dans le recueil, et leur part dans les montants du secteur.
+Le montant d'un poste n'est pas rapproché ici du montant du secteur. Un poste chiffre souvent l'opération pour plusieurs secteurs à la fois, ou seulement une partie de ce que le secteur reçoit : les intérêts de la dette de l'État ne sont qu'une partie des intérêts reçus par les sociétés financières. La page dit quelles cases ont un domicile dans le guide, et leur part dans les montants du secteur.
 :::
 
-Dans les tableaux par secteur, le **poids** d'une opération est son montant rapporté au total des montants du même côté du compte du secteur : total des emplois pour une opération inscrite en emplois, total des ressources pour une opération inscrite en ressources (en valeur absolue, hors soldes et compte financier, sans compter deux fois une opération et ses composantes). Il dit ce que pèse l'opération dans le compte, non ce que le recueil en chiffre : pour cela, voir les indicateurs de couverture du [compte reconstruit](compte-apu.html#sec-capu-annee).
+Dans les tableaux par secteur, le **poids** d'une opération est son montant rapporté au total des montants du même côté du compte du secteur : total des emplois pour une opération inscrite en emplois, total des ressources pour une opération inscrite en ressources (en valeur absolue, hors soldes et compte financier, sans compter deux fois une opération et ses composantes). Il dit ce que pèse l'opération dans le compte, non ce que le guide en chiffre : pour cela, voir les indicateurs de couverture du [compte reconstruit](compte-apu.html#sec-capu-annee).
 
 ```{python}
 #| echo: false
@@ -40,7 +40,7 @@ for code in ("S13", "S14", "S11", "S12", "S2"):
     ls = [l for l in _l if l["secteur"] == code]
     d = sum(float(l["part_pct"]) for l in ls if l["postes"] and l["part_pct"]) / 2
     print(f"| {ls[0]['nom']} ({code}) | {len(ls)} | {sum(bool(l['postes']) for l in ls)} | {d:.1f} % |".replace(".", ","))
-print(f"\n: Les cases des comptes des secteurs qui ont un domicile dans le recueil, {AN} (somme des poids des opérations qui ont une section domicile, moyenne des emplois et des ressources ; une section peut ne pas chiffrer l'opération) {{#tbl-csec-synthese}}")
+print(f"\n: Les cases des comptes des secteurs qui ont un domicile dans le guide, {AN} (somme des poids des opérations qui ont une section domicile, moyenne des emplois et des ressources ; une section peut ne pas chiffrer l'opération) {{#tbl-csec-synthese}}")
 ```
 
 ```{python}
@@ -49,11 +49,11 @@ print(f"\n: Les cases des comptes des secteurs qui ont un domicile dans le recue
 for code, ancre in (("S14", "menages"), ("S11", "snf"), ("S12", "sf"), ("S2", "rdm")):
     ls = [l for l in _l if l["secteur"] == code]
     print(f"\n## {ls[0]['nom'].capitalize()} ({code}) {{#sec-csec-{ancre}}}\n")
-    print("| Emplois ou ressources | Opération | Montant | Poids dans les emplois ou les ressources du secteur | Postes du recueil |")
+    print("| Emplois ou ressources | Opération | Montant | Poids dans les emplois ou les ressources du secteur | Postes du guide |")
     print("|---|---|--:|--:|---|")
     for l in ls:
         print(f"| {l['cote']} | {l['code_scn']} {l['libelle_ins']} | {n(l['valeur_md'])} | {n(l['part_pct'])} % | {l['postes'].replace(';', ', ') or '—'} |")
-    print(f"\n: {ls[0]['nom'].capitalize()}, opérations de {AN} et domiciles dans le recueil (millions de dinars courants) {{#tbl-csec-{ancre}}}")
+    print(f"\n: {ls[0]['nom'].capitalize()}, opérations de {AN} et domiciles dans le guide (millions de dinars courants) {{#tbl-csec-{ancre}}}")
 ```
 
 ## Le compte financier par secteur {#sec-csec-financier}
@@ -139,7 +139,7 @@ print("\nQuelques lignes ont perdu leur libellé à la lecture du tableau ; elle
 
 ### Le compte de chaque secteur {#sec-csec-tee-comptes}
 
-Chaque tableau reprend, dans l'ordre du TEE, les opérations et les soldes d'un secteur. Un solde n'est donné qu'une fois, du côté des emplois du compte qu'il clôt. La dernière colonne rattache l'opération aux postes du recueil, comme les tableaux des sections précédentes, mais par le code SCN : un poste au code égal à celui de la ligne, ou plus fin (marqué « code parent » : la ligne du TEE agrège le poste avec d'autres opérations). Le secteur doit figurer du côté de l'opération dans le registre des postes, et un poste ne va qu'à la ligne la plus fine qui le couvre : la TVA, impôt sur les produits que le TEE n'inscrit à aucun secteur, ne se rattache pas aux impôts sur la production des sociétés.
+Chaque tableau reprend, dans l'ordre du TEE, les opérations et les soldes d'un secteur. Un solde n'est donné qu'une fois, du côté des emplois du compte qu'il clôt. La dernière colonne rattache l'opération aux postes du guide, comme les tableaux des sections précédentes, mais par le code SCN : un poste au code égal à celui de la ligne, ou plus fin (marqué « code parent » : la ligne du TEE agrège le poste avec d'autres opérations). Le secteur doit figurer du côté de l'opération dans le registre des postes, et un poste ne va qu'à la ligne la plus fine qui le couvre : la TVA, impôt sur les produits que le TEE n'inscrit à aucun secteur, ne se rattache pas aux impôts sur la production des sociétés.
 
 ```{python}
 #| echo: false
@@ -165,7 +165,7 @@ def postes(k, col):
 soldes_emplois = {info(k)["code_scn"] for k, _ in lignes_ref if k[0] == "emplois" and info(k)["nature"] == "solde"}
 for col, ancre in (("S11", "snf"), ("S12", "sf"), ("S13", "apu"), ("S14", "menages"), ("S2", "rdm")):
     print(f'\n::: {{.callout-note collapse="true"}}\n## {NOMS_TEE[col].capitalize()} ({col}), {", ".join(map(str, ANS))}\n')
-    print("| Emplois ou ressources | Opération | " + " | ".join(f"{a}" for a in ANS) + " | Postes du recueil |")
+    print("| Emplois ou ressources | Opération | " + " | ".join(f"{a}" for a in ANS) + " | Postes du guide |")
     print("|---|---|" + "--:|" * len(ANS) + "---|")
     for k, _ in lignes_ref:
         i = info(k)
@@ -250,7 +250,7 @@ _SECT = {"menages": "S14", "snf": "S11", "sf": "S12", "rdm": "S2", "apu": "S13"}
 _CODE_SECT = {v: k for k, v in _SECT.items()}
 _cache = [l for l in pc.secteurs() if str(l["base"]) == "2015"]
 def _feuilles(an, ed):
-    """Opérations des comptes des secteurs que le recueil retient : le fichier engendré pour l'année de
+    """Opérations des comptes des secteurs que le guide retient : le fichier engendré pour l'année de
     référence ; la même sélection (reconstruire_secteurs.feuilles) pour les autres années du TEE."""
     if an == _REF and ed == _ED_REC:
         return [{"secteur": l["secteur"], "cote": l["cote"], "code": l["code_scn"], "operation": l["operation"],
@@ -265,7 +265,7 @@ def _couvre(code_tee, code):
     """La case du TEE (D.1, D.2-D.3, P.1…) regroupe-t-elle l'opération de ce code (D.11, D.29, P.13…) ?"""
     return any(code == c or (code.startswith(c) and code[len(c):][:1].isdigit()) for c in ct.composantes(code_tee))
 def _non_retenues(an, ed, sec, cote, code_tee, ops):
-    """Lignes des comptes des secteurs de la même case que la sélection du recueil ne retient pas."""
+    """Lignes des comptes des secteurs de la même case que la sélection du guide ne retient pas."""
     return [l for l in _cache if l["edition"] == ed and int(l["annee"]) == an and l["secteur"] == _CODE_SECT[sec]
             and l["cote"] == cote and l["code_scn2008"] and _couvre(code_tee, l["code_scn2008"])
             and l["operation"] not in ops and str(l["sous_ligne"]) in ("0", "1")]
@@ -346,17 +346,17 @@ _d21_res = [k for k in _cmp if k["sec"] == "S13" and k["cote"] == "ressources" a
 assert len(_d21_res) == len(ANS) and all(k["statut"] != "écart" for k in _d21_res), _d21_res
 ```
 
-Les sections précédentes rattachent les postes du recueil aux opérations des comptes des secteurs, et c'est sur ces opérations que se mesure la part du compte que le recueil chiffre. Le TEE publie les mêmes comptes sous une forme plus agrégée : une case y regroupe souvent plusieurs opérations des comptes des secteurs, par exemple les salaires bruts (D.11) et les cotisations sociales à la charge des employeurs (D.12) dans la rémunération des salariés (D.1). Le passage compare chaque case de secteur du TEE à la somme des opérations que le recueil retient des comptes des secteurs et que la case regroupe, dans la même édition, pour les `{python} nb_annees` années du TEE (`{python} an_premier`, `{python} an_ref` et `{python} an_dernier`). La tolérance est celle des identités : 0,05 million de dinars par terme.
+Les sections précédentes rattachent les postes du guide aux opérations des comptes des secteurs, et c'est sur ces opérations que se mesure la part du compte que le guide chiffre. Le TEE publie les mêmes comptes sous une forme plus agrégée : une case y regroupe souvent plusieurs opérations des comptes des secteurs, par exemple les salaires bruts (D.11) et les cotisations sociales à la charge des employeurs (D.12) dans la rémunération des salariés (D.1). Le passage compare chaque case de secteur du TEE à la somme des opérations que le guide retient des comptes des secteurs et que la case regroupe, dans la même édition, pour les `{python} nb_annees` années du TEE (`{python} an_premier`, `{python} an_ref` et `{python} an_dernier`). La tolérance est celle des identités : 0,05 million de dinars par terme.
 
 Sur `{python} nb_cases` cases comparées, `{python} nb_egales` concordent, aux arrondis près. Deux traitements d'écriture sont compris dans ce compte. Les intérêts versés par les administrations publiques sont imprimés par le TEE après la correction des services d'intermédiation financière indirectement mesurés (SIFIM), que les comptes des secteurs donnent sur une ligne à part (`{python} sifim_ref` millions de dinars en `{python} an_ref`). Les transferts en capital à payer, imprimés par le TEE en ressources et en négatif, se comparent aux transferts en capital inscrits en emplois.
 
-Les comptes des secteurs impriment parfois sous un même code le total d'une opération et certaines de ses composantes : la production (P.1) des sociétés financières porte ce code sur le total comme sur les services d'assurance et les SIFIM, celle des administrations publiques sur le total comme sur la production marchande. La sélection du recueil reconnaît le total comme la ligne qui égale, aux arrondis près, la somme des autres lignes de l'opération ; elle l'écarte et garde les composantes.
+Les comptes des secteurs impriment parfois sous un même code le total d'une opération et certaines de ses composantes : la production (P.1) des sociétés financières porte ce code sur le total comme sur les services d'assurance et les SIFIM, celle des administrations publiques sur le total comme sur la production marchande. La sélection du guide reconnaît le total comme la ligne qui égale, aux arrondis près, la somme des autres lignes de l'opération ; elle l'écarte et garde les composantes.
 
 Les `{python} nb_ecarts` cases qui s'écartent sont dans @tbl-csec-tee-passage-ecarts : `{python} ecarts_liste`. Les autres transferts courants (D.7) des administrations publiques s'écartent du même montant, aux arrondis près, en emplois et en ressources, et le revenu disponible des administrations publiques est le même dans les deux publications. <!-- TODO (comptable-national) : cause à établir ; question B6 du cahier de l'expert (docs/notes/questions-expert-comptabilite-nationale.md). -->
 
 Dans l'autre sens, chaque opération retenue des comptes des secteurs entre dans une case de secteur du TEE, pour les `{python} nb_annees` années.
 
-Les transferts sociaux en nature (D.63), que le TEE inscrit aux administrations publiques et aux ménages, ne figurent pas parmi les opérations que le recueil reprend des comptes des secteurs : leurs `{python} nb_sans` cases n'ont pas de terme de comparaison.
+Les transferts sociaux en nature (D.63), que le TEE inscrit aux administrations publiques et aux ménages, ne figurent pas parmi les opérations que le guide reprend des comptes des secteurs : leurs `{python} nb_sans` cases n'ont pas de terme de comparaison.
 
 Le cas établi est celui des impôts moins subventions sur les produits (D.21 − D.31). En emplois, le TEE les inscrit à la seule économie totale (`{python} d21_ref` millions de dinars en `{python} an_ref`) : aucune case de secteur ne les porte. C'est pourquoi la ligne des impôts nets sur la production et les importations (D.2 − D.3) de l'économie totale dépasse la somme des quatre secteurs d'un montant égal, à `{python} d21_ecart_max` million près, de `{python} d21_min` à `{python} d21_max` millions selon l'année (@tbl-csec-tee-ecarts). En ressources, le TEE les inscrit aux administrations publiques, et la case concorde chaque année, aux arrondis près, avec la somme de leurs composantes dans les comptes des secteurs : taxe sur la valeur ajoutée, impôts sur les importations et sur les exportations, autres impôts sur les produits et subventions sur les produits.
 
@@ -389,7 +389,7 @@ for col, code in _CV.items():
                     f"{r['operations_chiffrees']} / {r['operations']} ; {n(r['part_montant_couverte_pct'])} %")
     _lc.append([f"{NOMS_TEE[col]} ({col})"] + vals)
 print(_tab(["Secteur"] + [str(a) for a in ANS], _lc, "g" + "d" * len(ANS)))
-print("\n: Couverture des comptes des secteurs par les postes du recueil, années du tableau économique d'ensemble : "
+print("\n: Couverture des comptes des secteurs par les postes du guide, années du tableau économique d'ensemble : "
       "opérations chiffrées sur opérations retenues ; part du montant couverte (administrations publiques : somme des "
       "trois sous-secteurs, non consolidée) {#tbl-csec-tee-passage-couverture}")
 ```
