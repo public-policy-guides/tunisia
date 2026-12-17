@@ -287,3 +287,26 @@ main table .insecable {
   th, td { padding: 0.2rem 0.3rem; }
   td:first-child, th:first-child { min-width: 0; }
 }
+
+
+// TEXTE JUSTIFIÉ. Les paragraphes et les items de liste du corps de page sont justifiés, avec
+// césure selon la langue de la page (`lang`, posé par Quarto). Gardent l'alignement de début de
+// ligne : tableaux, légendes, infobulles, navigation, résumés de blocs repliables. Sur petit
+// écran (< 576 px), la justification ouvre de grands blancs entre les mots : on y renonce.
+#quarto-document-content p,
+#quarto-document-content li {
+  text-align: justify;
+  hyphens: auto;
+}
+#quarto-document-content :is(table, figcaption, nav, summary, .tippy-box, .callout-header,
+  .csl-entry) :is(p, li),
+#quarto-document-content nav li {
+  text-align: start;
+  hyphens: manual;
+}
+@media (max-width: 575.98px) {
+  #quarto-document-content p,
+  #quarto-document-content li {
+    text-align: start;
+  }
+}

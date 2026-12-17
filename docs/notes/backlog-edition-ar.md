@@ -77,6 +77,16 @@ Git laissé prêt, non committé.
   ajoutée à `docs/traduction-consignes-ar.md`, et les 7 mois égyptiens sont en `termes_interdits` (socle.toml).
   Puis les 1 173 « 1^er^ <mois arabe> » des 25 fichiers AR → « 1 <mois> ». Restent les `1^er^ janvier` en français dans
   l'AR (≈ 90, intitulés de textes cités ?) et 31 exposants « à surveiller » (parité).
+- **17/12** : texte justifié vérifié sur `ar/compensation` (RTL correct). Corrigé (non commité) : 13 références
+  collées à « و » (`و@sec-…`, restées en clair au rendu, ex. légende du tableau 5.1 de `_produits_base`) dans
+  10 fichiers, par un antijoncteur U+200C (le socle le fait désormais à la traduction : `detacher_references`) ;
+  dans `fiscalite/_tva`, ancre `{#sec-tva-en-بref}` et renvoi `@sec-tva-en-brefبref` réparés, ancre
+  `{#r-tva-forfaits-1991}` rétablie (le modèle avait recopié `r-tva-perimetre-1991`). `etat` : 0 ancre manquante.
+  **Reste, à relire** : `socle-traduire parite --csv` donne **113 divergences bloquantes** (56 cibles de liens,
+  30 numéros de textes absents « sous aucune écriture », 21 clés/renvois, 6 localisateurs « tableau « ب » »
+  traduits) ; 20 dans `marche_travail/_annexe_conventions` (ancres `#cc-assurances-avenant*` inventées), 12
+  `_tva`, 10 `_non_contributives`, 10 `_taxes_fonds_speciaux`. Les numéros de textes demandent un
+  arabophone (omission ou autre graphie ?) ; les liens et clés sont réparables à la main fichier par fichier.
 - **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
   `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
   الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés
