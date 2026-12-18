@@ -1,0 +1,178 @@
+# Tableaux bruts admis (cliquet de `ppg-check-tables`, socle.editorial) : {fichier: {classe: n}}.
+# Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
+site/ar/agriculture/_depense.qmd:
+  serie: 1
+site/ar/compensation/_carburants.qmd:
+  serie: 4
+site/ar/compensation/_depense.qmd:
+  serie: 4
+site/ar/compensation/_electricite_gaz.qmd:
+  serie: 6
+site/ar/compensation/_exterieurs.qmd:
+  serie: 3
+site/ar/compensation/_incidence.qmd:
+  serie: 1
+site/ar/compensation/_institution.qmd:
+  serie: 1
+site/ar/compensation/_produits_base.qmd:
+  serie: 2
+site/ar/compensation/_transport.qmd:
+  serie: 1
+site/ar/cotisations_sociales/_maladie.qmd:
+  serie: 1
+site/ar/finances_locales/_transferts.qmd:
+  serie: 2
+site/ar/fiscalite/_contributions_conjoncturelles.qmd:
+  serie: 1
+site/ar/fiscalite/_depenses_fiscales.qmd:
+  serie: 5
+site/ar/fiscalite/_regimes_incitation.qmd:
+  serie: 12
+site/ar/fiscalite/_taxes_fonds_speciaux.qmd:
+  serie: 2
+site/ar/fiscalite/_tva.qmd:
+  serie: 1
+site/ar/marche_travail/_politiques_emploi.qmd:
+  serie: 4
+site/ar/prestations_sociales/_autres_risques.qmd:
+  serie: 1
+site/ar/prestations_sociales/_logement_social.qmd:
+  serie: 3
+site/ar/prestations_sociales/_non_contributives.qmd:
+  serie: 5
+site/ar/remunerations_publiques/_regime_conventionnel.qmd:
+  serie: 2
+site/ar/remunerations_publiques/_regime_indiciaire.qmd:
+  serie: 7
+site/ar/remunerations_publiques/_regime_statutaire_autonome.qmd:
+  serie: 5
+site/ar/remunerations_publiques/index.qmd:
+  serie: 1
+site/ar/retraites/_secteur_public.qmd:
+  serie: 3
+site/ar/sante/_histoire.qmd:
+  serie: 3
+site/fr/agriculture/_depense.qmd:
+  serie: 1
+site/fr/annexe-budget-etat.qmd:
+  serie: 2
+site/fr/annexe-pib.qmd:
+  serie: 3
+site/fr/compensation/_carburants.qmd:
+  parametre_date: 2
+site/fr/compensation/_electricite_gaz.qmd:
+  parametre_date: 7
+  serie: 3
+site/fr/compensation/_incidence.qmd:
+  serie: 1
+site/fr/compensation/_produits_base.qmd:
+  serie: 2
+site/fr/compensation/_transport.qmd:
+  parametre_date: 3
+  serie: 1
+site/fr/cotisations_sociales/_maladie.qmd:
+  parametre_date: 1
+  serie: 1
+site/fr/cotisations_sociales/_pensions.qmd:
+  parametre_date: 1
+  serie: 1
+site/fr/dev-qa-annees.qmd:
+  serie: 3
+site/fr/dev-qa-d61.qmd:
+  serie: 3
+site/fr/dev-qa-d62-fin.qmd:
+  serie: 2
+site/fr/dev-qa-d62.qmd:
+  serie: 2
+site/fr/dev-qa-secteurs.qmd:
+  serie: 1
+site/fr/dev-qa-tva.qmd:
+  serie: 1
+site/fr/echanges/index.qmd:
+  serie: 2
+site/fr/education/_aides.qmd:
+  parametre_date: 1
+  serie: 9
+site/fr/education/_depense.qmd:
+  serie: 6
+site/fr/education/_formation_professionnelle.qmd:
+  serie: 1
+site/fr/education/_histoire.qmd:
+  serie: 2
+site/fr/education/_scolaire.qmd:
+  serie: 1
+site/fr/entreprises_publiques/_annexe_liste.qmd:
+  serie: 1
+site/fr/entreprises_publiques/_autres_entreprises.qmd:
+  serie: 1
+site/fr/entreprises_publiques/_cessions.qmd:
+  bareme: 5
+  serie: 1
+site/fr/entreprises_publiques/_emploi_comptes.qmd:
+  serie: 1
+site/fr/entreprises_publiques/_restructuration.qmd:
+  serie: 3
+site/fr/entreprises_publiques/_statut.qmd:
+  serie: 1
+site/fr/entreprises_publiques/_transports.qmd:
+  serie: 2
+site/fr/environnement/_depense.qmd:
+  serie: 3
+site/fr/environnement/_depollution.qmd:
+  serie: 2
+site/fr/finances_locales/_transferts.qmd:
+  serie: 3
+site/fr/fiscalite/_contributions_conjoncturelles.qmd:
+  serie: 2
+site/fr/fiscalite/_depenses_fiscales.qmd:
+  serie: 5
+site/fr/fiscalite/_droits_consommation.qmd:
+  parametre_date: 1
+site/fr/fiscalite/_impot_revenu.qmd:
+  bareme: 3
+site/fr/fiscalite/_regimes_incitation.qmd:
+  serie: 12
+site/fr/fiscalite/_taxes_fonds_speciaux.qmd:
+  serie: 2
+site/fr/fiscalite/_tva.qmd:
+  serie: 1
+site/fr/informel/_estimations.qmd:
+  serie: 1
+site/fr/investissement/index.qmd:
+  serie: 1
+site/fr/marche_travail/_negociations.qmd:
+  parametre_date: 1
+site/fr/marche_travail/_politiques_emploi.qmd:
+  serie: 4
+site/fr/prestations_sociales/_autres_risques.qmd:
+  bareme: 1
+  serie: 1
+site/fr/prestations_sociales/_logement_social.qmd:
+  serie: 3
+site/fr/prestations_sociales/_non_contributives.qmd:
+  bareme: 1
+  parametre_date: 4
+  serie: 4
+site/fr/remunerations_publiques/_fonctions_politiques.qmd:
+  parametre_date: 1
+site/fr/remunerations_publiques/_regime_conventionnel.qmd:
+  parametre_date: 1
+  serie: 2
+site/fr/remunerations_publiques/_regime_indiciaire.qmd:
+  bareme: 1
+  serie: 7
+site/fr/remunerations_publiques/_regime_marche_controle.qmd:
+  parametre_date: 4
+site/fr/remunerations_publiques/_regime_statutaire_autonome.qmd:
+  parametre_date: 2
+  serie: 4
+site/fr/remunerations_publiques/index.qmd:
+  serie: 1
+site/fr/retraites/_secteur_public.qmd:
+  serie: 3
+site/fr/sante/_histoire.qmd:
+  serie: 3
+site/fr/transport/_aerien_maritime.qmd:
+  serie: 2
+site/fr/transport/_depense.qmd:
+  serie: 2
