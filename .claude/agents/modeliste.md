@@ -56,8 +56,8 @@ texte que personne n'a lu**.
    (`metadata.attestee_le`) au lieu d'inventer une date ; le socle ne redate pas (`attestee_le` est
    une date de référence) : la réconciliation rattache la date du modèle à la date d'effet de
    l'étape des repères, et signale comme suspecte une date du modèle qui est une date de
-   référence (`socle-ecarts --references`). Point de départ : les dates d'étapes des `dispositifs/*.yml` que le modèle ne porte pas
-   (`socle-ecarts`).
+   référence (`ppg-contribute --references`). Point de départ : les dates d'étapes des `dispositifs/*.yml` que le modèle ne porte pas
+   (`ppg-contribute`).
    **Conflit de valeur ou de date entre le modèle et les repères** : ne pas trancher par principe
    (« la loi fait foi » ou « le modèle fait foi ») ; **réconcilier avec la meilleure référence**
    (texte officiel > résumé FMI / Banque mondiale / DGI avec page > sans référence) et corriger à
@@ -108,7 +108,7 @@ Dans une PR vers un dépôt de modèle : UNIQUEMENT paramètres YAML sourcés (`
 variables/tests, CHANGELOG + version. JAMAIS de scripts d'outillage ni de dossier `contributions/`
 ni de README de travail — l'outillage est dans `socle.contribution`, les explications dans le corps
 de la PR. Voir `docs/conventions/modele-openfisca.md` § « Contribuer à un dépôt de modèle ».
-Point de départ : `socle-ecarts` dans le dépôt repères (écarts loi ↔ modèle, sans le modèle ;
+Point de départ : `ppg-contribute` dans le dépôt repères (écarts loi ↔ modèle, sans le modèle ;
 capture sur la branche principale du modèle).
 
 ## Propre à tunisia (complète ce qui précède et prime en cas de conflit)

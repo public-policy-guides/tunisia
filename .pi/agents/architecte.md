@@ -73,7 +73,7 @@ si le matériau ne suffit pas à classer un texte, tu le dis (question au docume
    dit seul son contenu, `reformes`, `etat_du_droit`, `serie`) ou inclus (`inclusion` : fichier du
    pays, tel l'encadré des comptes), ses `todo` et `sous_sections`. Classe aussi chaque étape du
    dispositif (`portee`, `rupture_de`, `ce_que_cherche`, `avant`/`apres`) si le matériau le permet
-   — c'est le dispositif, pas la prose, qui porte ce classement. Contrôle : `uv run socle-squelette
+   — c'est le dispositif, pas la prose, qui porte ce classement. Contrôle : `uv run ppg-scaffold
    --plan … --sortie /tmp/x.qmd` doit passer sans avertissement.
 2. Une fiche `docs/notes/<volume>-<chapitre>-plan.md`, courte, pour ce que le YAML ne porte pas :
 - la frontière retenue et pourquoi ;

@@ -81,7 +81,7 @@ prouve jamais que le texte n'existe pas.
 ## Livrable (ton message final = la note documentaire, en Markdown)
 1. **Faits sourcés** : chacun avec sa source précise (clé existante, sinon entrée CSL-JSON
    proposée : type, titre, auteur, date, URL, `citation-key` suggérée).
-2. **Références candidates** (titre « Références candidates ») : UN bloc ```json (liste CSL-JSON, `id` en minuscules-tirets `émetteur-réf-année`) que `socle-bibliographie` verse ; signale en texte celles déjà présentes (`docs/conventions/bibliographie.md`).
+2. **Références candidates** (titre « Références candidates ») : UN bloc ```json (liste CSL-JSON, `id` en minuscules-tirets `émetteur-réf-année`) que `ppg-bibliography` verse ; signale en texte celles déjà présentes (`docs/conventions/bibliographie.md`).
 3. **Notions à glossaire** : termes dans les langues du site, avec la source canonique pressentie.
 4. **Lacunes** : ce qui n'a pu être sourcé de façon fiable (TODO, jamais inventé) ; pour les
    textes anciens introuvables en ligne, où les consulter (archives, microformes).

@@ -110,7 +110,7 @@ class TestReconstruction(unittest.TestCase):
         # poste sans administration : montant du reste du monde, jamais celui des administrations
         comp = rc.comparaison(rdm, cible, qui)
         txt = phrase(code_scn="D.7", libelle_operation="x", annee=2020, edition="e", flux=[], comparaison=comp,
-                     montant_reference=489.3)
+                     montant_reference=489.3, unite_flux="en millions de dinars", unite="millions de dinars")
         self.assertIn("Le reste du monde y inscrit 556,3 millions de dinars (ressources)", txt)
         self.assertNotIn("administrations publiques", txt)
         # montant du secteur absent des comptes : pas de comparaison

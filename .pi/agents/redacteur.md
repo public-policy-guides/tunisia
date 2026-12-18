@@ -34,15 +34,15 @@ squelette (blocs `_gen/`, marqueurs `PROSE`) ; un chapitre **déjà rédigé** o
 Repère la voie du chapitre avant d'écrire ; ne bascule jamais de l'une à l'autre de toi-même.
 
 - Lis le fichier cible et le plan environnant. Si le chapitre n'existe pas :
-  `uv run socle-squelette --plan docs/notes/<x>-plan.yml --sortie site/fr/<volume>/_<x>.qmd`
+  `uv run ppg-scaffold --plan docs/notes/<x>-plan.yml --sortie site/fr/<volume>/_<x>.qmd`
   (jamais `--forcer` sur un chapitre rédigé). Les blocs engendrés (registre, réformes, état du
   droit, base législative) sont des `{{< include _gen/… >}}` : ne les recopie pas, ne les édite pas ;
-  un défaut se corrige dans `dispositifs/<id>.yml`, puis `uv run socle-engendrer`.
+  un défaut se corrige dans `dispositifs/<id>.yml`, puis `uv run ppg-generate`.
 - Remplace chaque marqueur `<!-- PROSE (rédacteur) : … -->` et les `TODO` que la note couvre ; ne
   touche ni aux titres, ni aux ancres, ni aux cellules de figures. Ce qui manque reste un `TODO`.
-- Contrôle : `uv run socle-verifier-tout` (incrémental ; lis le bilan, pas les journaux), et au besoin
-  `socle-check-modele --nom-modele <modèle du pays>`, `socle-check-jargon`,
-  `socle-check-references`. Un `PROSE` ou `TODO` visible au rendu, une citation non résolue, font
+- Contrôle : `uv run ppg-verify-all` (incrémental ; lis le bilan, pas les journaux), et au besoin
+  `ppg-check-model --model-name <modèle du pays>`, `ppg-check-jargon`,
+  `ppg-check-references`. Un `PROSE` ou `TODO` visible au rendu, une citation non résolue, font
   échouer la recette.
 
 ## Documenter la loi, jamais le modèle (r. 1-3)

@@ -14,8 +14,8 @@ que les langues du site restent synchronisées.
 ## Le glossaire
 
 - **Source unique** : `glossaire.yml` du dépôt (clé `entries`), déclaré dans le manifeste du site
-  (`glossaire:`). `socle-structurer` en tire, par volume, `_glossaire.qmd` (ancres `#g-<id>`) et
-  `_glossaire.infobulles.html` ; `socle-glossaire-local` le pied de page des pages hors volume.
+  (`glossaire:`). `ppg-structure` en tire, par volume, `_glossaire.qmd` (ancres `#g-<id>`) et
+  `_glossaire.infobulles.html` ; `ppg-glossary-local` le pied de page des pages hors volume.
   **N'édite jamais** ces fichiers engendrés.
 - Schéma d'une entrée :
 
@@ -58,7 +58,7 @@ définition s'écrit mieux quand la prose existe et montre l'usage de la notion 
 - Pour une notion juridique, le texte de loi source la définition (et la traduction, s'il est
   bilingue). Une notion analytique sans terme officiel reste `provisoire` côté traduction.
 - Définition : une ou deux phrases, au présent, sans jargon de dépouillement ni nom du modèle
-  (`socle-check-jargon`, `socle-check-modele`).
+  (`ppg-check-jargon`, `ppg-check-model`).
 - Une entrée existante se complète plutôt que de se doubler : cherche l'`id`, le terme et ses
   synonymes avant de créer.
 
@@ -66,10 +66,10 @@ définition s'écrit mieux quand la prose existe et montre l'usage de la notion 
 
 1. Chaque `#g-<id>` du texte a son entrée :
    `grep -rhoE '\(#g-[a-z0-9-]+\)' site/ | sort -u` comparé aux `id` du glossaire.
-2. Régénère (`socle-structurer` selon la fiche du dépôt) et **mesure le code de retour hors d'un
+2. Régénère (`ppg-structure` selon la fiche du dépôt) et **mesure le code de retour hors d'un
    tube** : `$?` après un tube mesure le dernier élément.
 3. Chaque clé citée (`source_definition`, `source_traduction`, `references`) figure dans un
-   `references.json` du dépôt (`grep`) ; `uv run socle-check-references --racine .` vérifie en
+   `references.json` du dépôt (`grep`) ; `uv run ppg-check-references --root .` vérifie en
    plus qu'une clé dit la même chose dans tous les fichiers.
 
 ## Compte rendu
