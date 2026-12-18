@@ -610,7 +610,7 @@ Le manque à gagner fiscal — l'impôt que l'État ne perçoit pas — est mesu
 
 Le second chapitre du rapport annuel du ministère des Finances ne chiffre pas un manque à gagner : il relève des sommes, avantage par avantage, d'après ce que transmettent les organismes qui accordent et contrôlent les aides. Cinq rapports, annexés aux projets de loi de finances pour 2021 à 2025, couvrent les exercices 2018 à 2023 ; le total qu'ils publient va de 913 millions de dinars pour 2018 à 520,7 millions pour 2023 (@tbl-df-financiers). Ces cinq rapports ne forment pas une série : un même exercice y reçoit jusqu'à trois valeurs, et le périmètre du total change à partir du rapport annexé au projet de loi de finances pour 2023.
 
-: Total des avantages financiers par exercice, selon chacun des cinq rapports annexés aux projets de loi de finances pour 2021 à 2025 (millions de dinars courants) {#tbl-df-financiers}
+: Total des avantages financiers par exercice, selon chacun des cinq rapports annexés aux projets de loi de finances pour 2021 à 2025 (millions de dinars courants) {#tbl-df-financiers .controle-source}
 
 | Exercice | Rapport annexé au projet pour 2021 | pour 2022 | pour 2023 | pour 2024 | pour 2025 |
 |---|---:|---:|---:|---:|---:|
@@ -625,7 +625,7 @@ Source : @gbo-depenses-fiscales, rapports annexés aux projets de loi de finance
 
 **Les lignes des régimes d'incitation.** Chaque rapport détaille les avantages un par un, sous un code qui ne change pas d'un rapport à l'autre. Le tableau qui suit en retient les lignes du développement régional et l'ensemble des prises en charge de la contribution patronale de sécurité sociale, réparties selon leur fondement (@tbl-df-financiers-reperes).
 
-: Primes de développement régional et prises en charge de la contribution patronale, exercices 2018 à 2023 : une colonne par exercice et par rapport (millions de dinars courants) {#tbl-df-financiers-reperes}
+: Primes de développement régional et prises en charge de la contribution patronale, exercices 2018 à 2023 : une colonne par exercice et par rapport (millions de dinars courants) {#tbl-df-financiers-reperes .controle-source}
 
 | Ligne | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -675,7 +675,7 @@ Trois constats ressortent de ces lignes.
 
 **Par domaine.** La formation et l'emploi font le premier poste dans chacun des rapports, devant l'investissement — où se rangent les primes de la loi de l'investissement et les avantages du code de 1993 encore servis. Le rapport pour 2025 donne, pour 2021, 2022 et 2023, 285,7, 263,2 et 255,9 millions de dinars à la formation et à l'emploi, et 160,8, 91,9 et 108,4 millions à l'investissement (@tbl-df-financiers-domaines).
 
-: Avantages financiers par domaine, exercices 2018 à 2023 : une colonne par exercice et par rapport (millions de dinars courants) {#tbl-df-financiers-domaines}
+: Avantages financiers par domaine, exercices 2018 à 2023 : une colonne par exercice et par rapport (millions de dinars courants) {#tbl-df-financiers-domaines .controle-source}
 
 | Domaine | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -696,7 +696,7 @@ Source : @gbo-depenses-fiscales, rapports annexés aux projets de loi de finance
 
 Une colonne par exercice et par rapport, dans l'ordre des rapports ; montants en millions de dinars courants, tels qu'imprimés. Le tiret signale une ligne absente du tableau du rapport.
 
-: Avantages financiers par forme, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-formes}
+: Avantages financiers par forme, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-formes .controle-source}
 
 | Forme | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2023) | 2021<br>(rapport 2023) | 2020<br>(rapport 2024) | 2021<br>(rapport 2024) | 2022<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -709,7 +709,7 @@ Une colonne par exercice et par rapport, dans l'ordre des rapports ; montants en
 | Garanties de prêts | 20,000 | 0,000 | 0,000 | 0,000 | 0,000 | 23,000 | 0,000 | 23,000 | 0,000 | 23,000 | 0,000 | 10,000 |
 | **Total** | **913,000** | **932,000** | **922,705** | **701,795** | **631,726** | **641,700** | **627,969** | **645,456** | **543,500** | **645,456** | **545,462** | **520,684** |
 
-: Avantages financiers par domaine, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-domaines-complet}
+: Avantages financiers par domaine, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-domaines-complet .controle-source}
 
 | Domaine | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2023) | 2021<br>(rapport 2023) | 2020<br>(rapport 2024) | 2021<br>(rapport 2024) | 2022<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -728,7 +728,7 @@ Une colonne par exercice et par rapport, dans l'ordre des rapports ; montants en
 
 Le rapport pour 2025 imprime encore, dans son tableau détaillé, un « financement des petits projets » de 34,585, 38,334 et 43,711 millions de dinars pour 2021, 2022 et 2023, sans le compter dans son total ; il n'en dit pas la raison.
 
-: Le domaine « investissement » par programme, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-programmes}
+: Le domaine « investissement » par programme, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-programmes .controle-source}
 
 | Programme | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2023) | 2021<br>(rapport 2023) | 2020<br>(rapport 2024) | 2021<br>(rapport 2024) | 2022<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -761,7 +761,7 @@ Ces montants sont ceux que déclarent les organismes, non des crédits votés. L
 
 Une colonne par exercice et par rapport ; montants en millions de dinars courants. Les vingt lignes de prise en charge de la contribution patronale redonnent ensemble, dans chaque colonne, la ligne correspondante du tableau par forme. Les rapports emploient le code 041102 pour deux lignes distinctes. Le tiret signale une ligne absente du rapport ou sans valeur imprimée.
 
-: Avantages financiers : vingt-sept lignes par code, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-codes}
+: Avantages financiers : vingt-sept lignes par code, exercices 2018 à 2023, dans les cinq rapports {#tbl-df-financiers-codes .controle-source}
 
 | Code | Avantage | 2018<br>(rapport 2021) | 2019<br>(rapport 2021) | 2019<br>(rapport 2022) | 2020<br>(rapport 2022) | 2020<br>(rapport 2023) | 2021<br>(rapport 2023) | 2020<br>(rapport 2024) | 2021<br>(rapport 2024) | 2022<br>(rapport 2024) | 2021<br>(rapport 2025) | 2022<br>(rapport 2025) | 2023<br>(rapport 2025) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -845,7 +845,7 @@ Les éditions 2015 et 2016 du rapport de la Banque centrale ne portent pas le ta
 
 :::: {.chronologie-repliable titre="FOPRODI et FONAPRA aux états financiers de la Banque centrale : ressources, dotations budgétaires, emplois et soldes, montants des exercices 2016 à 2025"}
 
-: Le FOPRODI aux états financiers de la Banque centrale de Tunisie : ressources, emplois et soldes, exercices 2016 à 2025 {#tbl-df-foprodi}
+: Le FOPRODI aux états financiers de la Banque centrale de Tunisie : ressources, emplois et soldes, exercices 2016 à 2025 {#tbl-df-foprodi .controle-source}
 
 | Exercice | Solde initial<br>(MD) | Dotations budgétaires<br>(MD) | Recouvrements<br>(MD) | Emplois<br>(MD) | Solde final<br>(MD) |
 |---|---:|---:|---:|---:|---:|
@@ -864,7 +864,7 @@ Source : @bct-ra, éditions 2017 à 2025, états financiers, note sur les compte
 
 **Le Fonds national de promotion de l'artisanat et des petits métiers (FONAPRA).** Le même tableau des états financiers donne le compte du second fonds que la Banque centrale tient pour l'État.
 
-: Le FONAPRA aux états financiers de la Banque centrale de Tunisie, exercices 2016 à 2025 {#tbl-df-fonapra}
+: Le FONAPRA aux états financiers de la Banque centrale de Tunisie, exercices 2016 à 2025 {#tbl-df-fonapra .controle-source}
 
 | Exercice | Solde initial<br>(MD) | Dotations budgétaires<br>(MD) | Recouvrements<br>(MD) | Emplois<br>(MD) | Solde final<br>(MD) |
 |---|---:|---:|---:|---:|---:|
@@ -1176,7 +1176,7 @@ C'est la seule série annuelle disponible ici pour les années antérieures à 2
 
 :::: {.chronologie-repliable titre="Ghazouani (2011) : incitations du code de 1993 en % du PIB, des recettes fiscales et des dépenses de l'État, valeurs annuelles 1994-2007"}
 
-: Les incitations du code de 1993 rapportées au PIB et au budget de l'État, 1994-2007, selon Ghazouani (2011) {#tbl-df-ghazouani}
+: Les incitations du code de 1993 rapportées au PIB et au budget de l'État, 1994-2007, selon Ghazouani (2011) {#tbl-df-ghazouani .controle-source}
 
 | Année | % du PIB | % des recettes fiscales | % des dépenses de gestion et de développement |
 |---|---:|---:|---:|
