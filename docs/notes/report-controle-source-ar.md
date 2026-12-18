@@ -33,3 +33,15 @@ après son commit en cours :
 Le contrôle ne lit la légende placée au-dessus qu'à partir du socle `2a959eb` (correctif du 19/12) :
 monter le socle (`uv lock --upgrade-package socle-socio-fiscal`) avant `ppg-check-tables --record`.
 Cliquet à 231 au 19/12 (consigné avec le socle corrigé).
+
+## Fiscalité, coupes courtes, 19/12/2026
+
+5 tableaux de `site/fr/fiscalite` portent la classe `.tableau-prose` (groupe D du tri : coupes courtes ou
+ponctuelles, lues comme de la prose). À reporter de même dans `site/ar/fiscalite` :
+
+- `_droits_consommation` : `dc-emporter`
+- `_tva` : `tva-suspension-dgi`
+- `_regimes_incitation` : `ri-omc-2001`, `df-cout-2009-2011`
+- `_depenses_fiscales` : `df-domaines`
+
+Cliquet à 226 au 19/12 (socle `2a959eb`).

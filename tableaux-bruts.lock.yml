@@ -124,17 +124,9 @@ site/fr/finances_locales/_transferts.qmd:
   serie: 3
 site/fr/fiscalite/_contributions_conjoncturelles.qmd:
   serie: 1
-site/fr/fiscalite/_depenses_fiscales.qmd:
-  serie: 1
-site/fr/fiscalite/_droits_consommation.qmd:
-  parametre_date: 1
 site/fr/fiscalite/_impot_revenu.qmd:
   bareme: 3
-site/fr/fiscalite/_regimes_incitation.qmd:
-  serie: 2
 site/fr/fiscalite/_taxes_fonds_speciaux.qmd:
-  serie: 1
-site/fr/fiscalite/_tva.qmd:
   serie: 1
 site/fr/informel/_estimations.qmd:
   serie: 1
