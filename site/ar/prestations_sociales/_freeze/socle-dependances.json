@@ -1,11 +1,10 @@
 {
  "#resultats": {
   "_autres_risques.qmd": "eb52641e4990778ec6d96681f791ca04c5a8db6d",
-  "_logement_social.qmd": "cfc47d8da4629735ddac1bb32ec1f73a4c9110bd",
+  "_logement_social.qmd": "31acf00b44f5e8a7be74e08f454da7f2f2bf4948",
   "_non_contributives.qmd": "d933217a523685bb3be5127158e0d09243bfd5f0",
   "_prestations_familiales.qmd": "f162057792d48de9c9cc0d0e8eeacf4e9ba52655",
-  "_soins.qmd": "6690ff2f3c52ec82993b6860f5abb6206817cd20",
-  "index.qmd": "383edb32dbc03f542098d6fb8df809adccbb5438"
+  "_soins.qmd": "a67f4e32895b5014e0dce29774804b5545828a1e"
  },
  "_autres_risques.qmd": {},
  "_logement_social.qmd": {
@@ -74,8 +73,5 @@
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/ar/encadres-comptes/soins-assurance-maladie.md": "413a87795b0856481a47ed508727cbb38c3921b4",
   "site/ar/prestations_sociales/references.json": "136680aa242f3f8e7a6b3c3f1c2046a97265a3af"
- },
- "index.qmd": {
-  "site/ar/prestations_sociales/_encadre_caisses.qmd": "cdfcb28b6b25d2698f04aa90af8a3d7637d4e09b"
  }
 }

@@ -87,6 +87,22 @@ Git laissé prêt, non committé.
   traduits) ; 20 dans `marche_travail/_annexe_conventions` (ancres `#cc-assurances-avenant*` inventées), 12
   `_tva`, 10 `_non_contributives`, 10 `_taxes_fonds_speciaux`. Les numéros de textes demandent un
   arabophone (omission ou autre graphie ?) ; les liens et clés sont réparables à la main fichier par fichier.
+  **Décision (18/12)** : réparer liens, clés et localisateurs (FR fait foi) ; les 30 numéros de textes vont à
+  un relecteur arabophone (bloquants jusque-là). Réparation lancée le 18/12 (sous-agent), à vérifier.
+  **Fait (18/12, sous-agent)** : 113 → 35 divergences bloquantes restantes (29 fichiers `site/ar/**/*.qmd`
+  modifiés, non commités). Reste bloquant : 28 **numéros de textes** (inchangé, relecteur arabophone) ; 6
+  **localisateurs** `tableau « أ/ب »` (`_contributions_conjoncturelles`, `_taxes_fonds_speciaux`) : faux positifs
+  du contrôle — le FR source cite lui-même la page en écriture arabe (JORT arabe), l'AR est déjà identique au
+  FR, rien à corriger sans diverger du FR ; 1 **cible de lien** `../annexe-pib.html#sec-pib-ruptures`
+  (`fiscalite/_tva`) : même cause que les 63 liens `annexe-pib` déjà traités plus haut (pas d'annexe PIB en AR,
+  lien intentionnel vers le FR, chemin relatif légitimement différent). **Lacunes vues en passant** (hors
+  périmètre du lot) : `retraites/index.qmd`, paragraphe « 1948 : agents de l'électricité, du gaz et des
+  transports » entièrement absent de l'AR (remplacé par un TODO documentaliste obsolète) — traduit ici
+  pour rétablir la citation `@loi98-37`, à relire ; `prestations_sociales/_soins.qmd` l. 117, date « 1er
+  octobre 1973 » traduite par erreur en AR « 1 avril 1973 » (ancre retirée ; date corrigée « 1 أكتوبر 1973 » le
+  18/12 après vérification). Vérifié (18/12) : clés AR = FR (parité), paragraphe 1948 et TODO identiques au FR.
+  Faux positifs du contrôle (`tableau « أ »` présent dans le FR ; `_tva` lien de repli compté absent) : à corriger
+  au socle (`socle-traduire parite`).
 - **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
   `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
   الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés
@@ -141,6 +157,10 @@ Git laissé prêt, non committé.
     2013/2014, soins_assures_hopital) ; désignations douanières traduites sans le tarif arabe officiel →
     relecture arabophone ; les générateurs (`generate_douane_tables.py`, `generate_bareme_tables.py`) ne sont
     pas dans ce dépôt. Recette : liens morts `../annexe-pib.html` (pages sans édition AR, avertissement).
+    **Fait (18/12, décision utilisateur, `72aa79f5`)** : 63 liens AR renvoyés à `../../fr/annexe-pib.html`
+    (libellé « النسخة الفرنسية » sur les 46 qui nomment l'annexe), 0 lien mort au rendu. Reste : traduire
+    l'annexe PIB au lot des annexes ; chaînes restées en français dans l'AR vues au passage
+    (`remunerations_publiques/index.qmd` l. 118-124 et 156, `fiscalite/_tva.qmd` l. 1053 et 1131).
 - **Session du 14/12 (édition arabe, option A : clore le lot indexé)** — état NON COMMITÉ :
   - Index : `local_site/` (rendu local, 2 130 fichiers, 283 Mo, « non suivi » selon `pivots.lock.yml`)
     retiré de l'index et ajouté à `.gitignore` ; `uv.lock` monté au socle `e44e783` (le mode
