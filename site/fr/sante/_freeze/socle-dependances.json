@@ -1,8 +1,8 @@
 {
  "#resultats": {
-  "_couverture.qmd": "0bed3ce2e809b06de73dfaa058d5dc067165f958",
+  "_couverture.qmd": "a443418ac4fb2e7f5c75254d81429da0d37cd1a4",
   "_hopital.qmd": "8f86ac4cd2b6ac91ed847177cdf80ea859ecb457",
-  "_medecine_ville.qmd": "993d2f8d97f18fce0cc68f9c3f27cb3f89affbc8"
+  "_medecine_ville.qmd": "cb4a053a9b4373a642ae023f554b67e814f330e6"
  },
  "_couverture.qmd": {
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
@@ -14,7 +14,7 @@
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/oms-couverture-services-tunisie-2000-2023.csv": "0b8599b0502b131c949483701ec5a8aadd42fc75",
   "data/seriescache/oms-ghed-financement-sante-tunisie-2000-2023.csv": "52c572b7cdd66012e40b0be4e653d86218ad4294",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/sante/figdata/fig_couverture_services_essentiels.csv": "c244a300241e7f4b3cda60261f7a13b93528fbd4",
   "site/fr/sante/figdata/fig_couverture_services_essentiels.csv.yml": "5a6967745c965a35901ddf491b3ac0ca8fcf83c1",
   "site/fr/sante/figdata/fig_sante_budget.csv": "f828289b0896a35dc8105ffe0e5b66be179586da",
@@ -38,7 +38,7 @@
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/cnam-medecins-conventionnes-2007-2021.csv": "f6af7c771e6d241b8728765bbfcb76feaccb7787",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/sante/figdata/fig_medecins_conventionnes.csv": "88f4c7dfdb912515089e12b675bd1c6972ef9276",
   "site/fr/sante/figdata/fig_medecins_conventionnes.csv.yml": "f6de79ef33f341fcd44780b81398f474ed9058e4",
   "site/fr/sante/figures/medecins_conventionnes.py": "524da7defed66654331e26e1b354f18299cd271a"

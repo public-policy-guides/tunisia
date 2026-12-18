@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_logement_social.qmd": "7a9d2a98af64989254b3744ce9b947d2afb9f38b",
-  "_non_contributives.qmd": "a757a840f23ff1945dda9b54027d32a7b74ef0f0",
-  "_prestations_familiales.qmd": "dc7835169e450c4eb78f786eda485292c81a29f3",
-  "_soins.qmd": "55e91bf2fb059968cf9476f941a2af0989e4709b"
+  "_logement_social.qmd": "0cb539c99ef309daac33b67a02f49a59a31406d9",
+  "_non_contributives.qmd": "22e1afd21f3c92be0ff3e5629fbd4dba7bee56a7",
+  "_prestations_familiales.qmd": "d96a914be5ad81dda53fcb2d0ef06b3204f9aef9",
+  "_soins.qmd": "377a6ec2ccaf45a1efa21e8caa8f7eb56d438d8b"
  },
  "_logement_social.qmd": {
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
@@ -12,7 +12,7 @@
   "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/prestations_sociales/figdata/fig_log_prelevements.csv": "1beb1b212d2feb96af95c1598ced46e470d0278d",
   "site/fr/prestations_sociales/figdata/fig_log_prelevements.csv.yml": "fc8bc4c05ac0dd67a74279a4c4e8af0f52122caa",
   "site/fr/prestations_sociales/figures/logement.py": "2b6982ca665788d399b4bee08f51deb20b239324"
@@ -29,9 +29,9 @@
   "data/seriescache/pnafn-allocation.csv": "b52682adf4270afe877c84783ced9fd6788e6c2e",
   "data/seriescache/pnafn-montants-etudes.csv": "7375f5ea680cb6b42203189c4045a9ba4cf2eec8",
   "data/seriescache/pnafn-transfert-smig-banque-mondiale.csv": "300f6e94322db8e2e130ab066d372ca4e7b92eee",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/fr/encadres-comptes/assistance-sociale.md": "7c98b2da90b1ebaa011b22c0610e167ca69099b0",
+  "site/fr/encadres-comptes/assistance-sociale.md": "d7dfac11c8278cccd14572d7c9e109ac462922c4",
   "site/fr/prestations_sociales/figdata/fig_nc_beneficiaires.csv": "da8b51c7a100afd37890fa25d2bf7f6ad68918ba",
   "site/fr/prestations_sociales/figdata/fig_nc_beneficiaires.csv.yml": "ab8b8969c377ad537e16d81a11ab186681b3c5b6",
   "site/fr/prestations_sociales/figdata/fig_nc_credits.csv": "c03125d5ed31947c5e21a02fa62d17091714e73f",
@@ -52,9 +52,9 @@
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
   "data/seriescache/prestations-familiales-parametres.csv": "9960bd9bcf4b8c50fa571c96a6ad464bd3d4bccc",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/fr/encadres-comptes/prestations-familiales.md": "7c98b2da90b1ebaa011b22c0610e167ca69099b0",
+  "site/fr/encadres-comptes/prestations-familiales.md": "d7dfac11c8278cccd14572d7c9e109ac462922c4",
   "site/fr/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "e8b7eb7617f0a3b70165e0856a5f1b8af8489896",
   "site/fr/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv.yml": "50c8fc5e92efc7e386b82e6e2ed14618b6369da5",
   "site/fr/prestations_sociales/figdata/fig_pf_montant_max.csv": "646d4e8deb17959009a00f1c6e789c1e2183e415",
@@ -69,7 +69,7 @@
  },
  "_soins.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
-  "site/fr/encadres-comptes/soins-assurance-maladie.md": "06bff9cd7c66e4f5a9cd31662dac9a8949065fce",
+  "site/fr/encadres-comptes/soins-assurance-maladie.md": "5087b6fc63c23aedc52779a07cb872621e584f0b",
   "site/fr/prestations_sociales/references.json": "3f8a45d9844aa51ba7400899b59c01ce90c36211"
  }
 }
