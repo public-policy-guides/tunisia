@@ -18,7 +18,9 @@ import csv
 from pathlib import Path
 
 from qa_reconstruction_couverture import attendu_par_operation, fr
-from qa_commun import AVERTISSEMENT
+from socle.pages_controle import avertissement
+
+AVERTISSEMENT = avertissement(objet="si les comptes reconstruits retrouvent l'attendu de l'INS")
 
 RACINE = Path(__file__).resolve().parent.parent
 CACHE = RACINE / "data" / "seriescache"

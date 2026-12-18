@@ -1,6 +1,6 @@
 # Table PRODUCTEUR → MINISTÈRE / INSTITUTION DE TUTELLE, axe de premier niveau de l'annexe
-# engendrée « Les sources de données chiffrées » (precis/fr/annexe-sources.qmd, engendrée par
-# precis/fr/figures/annexe_sources.py).
+# engendrée « Les sources de données chiffrées » (site/fr/annexe-sources.qmd ; à l'origine
+# precis/fr/figures/annexe_sources.py, aujourd'hui socle.annexe_sources).
 #
 # POURQUOI. L'annexe est classée par ministère (ou institution) de tutelle du producteur, puis
 # — à l'intérieur de chaque tutelle — par producteur, puis par collection/source.

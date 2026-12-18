@@ -72,16 +72,3 @@ set_ui(
     rr_u_courants={"fr": "D courants", "ar": "د جارية", "en": "current D"},
     rr_u_constants={"fr": "D de {base}", "ar": "د {base}", "en": "{base} D"},
 )
-
-
-# --- gap socle : `abscisse_date` manque à `socle.figtools_riche` ---
-# Les figures du volume « Marché du travail » (figures/marche_travail.py) l'appellent pour
-# convertir une date d'effet en année décimale. Recopiée verbatim du précis
-# (scripts/figtools.py) en attendant sa remontée au socle.
-import datetime as _dt
-
-
-def abscisse_date(date_iso: str) -> float:
-    """Date d'effet -> année décimale : le 1er juillet 1988 tombe au milieu de 1988."""
-    d = _dt.date.fromisoformat(str(date_iso)[:10])
-    return d.year + (d.timetuple().tm_yday - 1) / (366 if d.year % 4 == 0 else 365)

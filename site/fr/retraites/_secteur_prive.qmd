@@ -1138,7 +1138,7 @@ $$
 P = (1 - \delta\,q)\cdot\min(\tau(n),\ \bar\tau)\cdot R
 $$
 
-où $q$ et $\delta$ sont ceux du régime non agricole (@sec-rsna-anticipes), l'âge normal étant ici de 65 ans, et $\delta = 0{,}5\,\%$. Comme pour le régime non agricole, l'articulation de la réduction avec la pension minimale n'est pas établie ici. Par le calcul, le taux atteint son plafond au terme de 100 trimestres au-delà du stage, soit 420 mois de cotisation.
+où $q$ et $\delta$ sont ceux du régime non agricole ([départs anticipés](#sec-rsna-anticipes)), l'âge normal étant ici de 65 ans, et $\delta = 0{,}5\,\%$. Comme pour le régime non agricole, l'articulation de la réduction avec la pension minimale n'est pas établie ici. Par le calcul, le taux atteint son plafond au terme de 100 trimestres au-delà du stage, soit 420 mois de cotisation.
 :::
 
 La pension d'invalidité est de 30 % du revenu de référence après 60 mois de cotisations, avec la même majoration au-delà de 120 mois et le même plafond [@decret82-1359, art. 21]. Le montant des pensions « sera révisé en cas de hausse sensible du niveau de vie », par décret [@decret82-1359, art. 23]. À titre transitoire, un trimestre par année écoulée entre 45 ans et l'âge de la retraite est validé forfaitairement, dans la limite de 18 trimestres ; lorsque le total ne dépasse pas 40 trimestres, la pension est servie au prorata, sans pension minimale [@decret82-1359, art. 24]. Les régimes conventionnels des non-salariés sont transférés à la CAVIS [@decret82-1359, art. 25].
@@ -1359,7 +1359,7 @@ Ces chiffres appellent quatre réserves, qui valent aussi pour les deux autres r
 
 **Les origines.** Le [régime des travailleurs tunisiens à l'étranger](#g-rtte), institué par le **décret n° 89-107 du 10 janvier 1989** [@decret89-107], suit la technique des régimes des non-salariés : il étend aux travailleurs tunisiens à l'étranger, salariés ou non, qui ne sont pas couverts par une convention bilatérale, les mêmes articles 20 à 38, 46 à 52, 54 et 57 du décret n° 74-499 [@decret89-107, art. 1]. L'adhésion est volontaire, mais elle couvre obligatoirement les pensions en même temps que les assurances sociales [@decret89-107, art. 3], et la gestion du régime de pensions est déléguée à la CAVIS [@decret89-107, art. 2]. Le décret ne porte pas de clause d'entrée en vigueur : publié le 17 janvier 1989, il devient obligatoire le 19, un jour franc après sa publication.
 
-**La pension de vieillesse a ses règles propres, que le renvoi ne couvre pas**, et ce sont celles du décret n° 82-1359 des non-salariés non agricoles (@sec-rtns-1982). L'âge est fixé à **65 ans**, avec une faculté de départ dès **60 ans**, la pension étant alors réduite de 0,5 % par trimestre restant à courir jusqu'à 65 ans [@decret89-107, art. 18]. Le taux est de **30 %** du revenu de référence après **120 mois** de cotisations, majoré de 0,5 % par trimestre supplémentaire, dans la limite de **80 %** [@decret89-107, art. 20]. La pension d'invalidité est de 30 % du même revenu, après 60 mois de cotisations, avec la même majoration et le même plafond [@decret89-107, art. 21]. Le plancher et la révision sont aussi ceux de 1982. Seule l'assiette est nouvelle : les classes exprimées en multiples du SMIG et appliquées au SMIG de l'ouverture du droit précèdent de neuf mois la réforme que le décret n° 89-1611 donne aux non-salariés non agricoles (@sec-rtns-reforme-1989).
+**La pension de vieillesse a ses règles propres, que le renvoi ne couvre pas**, et ce sont celles du décret n° 82-1359 des non-salariés non agricoles (@sec-rtns-1982). L'âge est fixé à **65 ans**, avec une faculté de départ dès **60 ans**, la pension étant alors réduite de 0,5 % par trimestre restant à courir jusqu'à 65 ans [@decret89-107, art. 18]. Le taux est de **30 %** du revenu de référence après **120 mois** de cotisations, majoré de 0,5 % par trimestre supplémentaire, dans la limite de **80 %** [@decret89-107, art. 20]. La pension d'invalidité est de 30 % du même revenu, après 60 mois de cotisations, avec la même majoration et le même plafond [@decret89-107, art. 21]. Le plancher et la révision sont aussi ceux de 1982. Seule l'assiette est nouvelle : les classes exprimées en multiples du SMIG et appliquées au SMIG de l'ouverture du droit précèdent de neuf mois la réforme que le décret n° 89-1611 donne aux non-salariés non agricoles ([réforme de 1989](#sec-rtns-reforme-1989)).
 
 ::: {.callout-note title="La formule de la pension des Tunisiens à l'étranger"}
 $$
@@ -1722,8 +1722,8 @@ Les formules du chapitre emploient une notation unique, qui reprend celle du cha
 | $\rho_t$ | salaire de référence de la période $t$ du régime complémentaire | @sec-complementaire-1978 |
 | $v$ | valeur du point du régime complémentaire | @sec-complementaire-1978 |
 | $\bar F$ | moyenne pondérée des revenus forfaitaires de la carrière (non-salariés non agricoles, 1982) | @sec-rtns-1982 |
-| $S_s$ | salaire minimum annuel du secteur de l'assuré : $S$ ou $S_A$ | @sec-rtns-reforme-1995 |
-| $\Delta S_s$ | hausse de $S_s$ | @sec-rtns-reforme-2002 |
+| $S_s$ | salaire minimum annuel du secteur de l'assuré : $S$ ou $S_A$ | [réforme de 1995](#sec-rtns-reforme-1995) |
+| $\Delta S_s$ | hausse de $S_s$ | [réforme de 2002](#sec-rtns-reforme-2002) |
 | $\beta$ | fraction du salaire minimum qui sert d'assiette aux cotisations | @sec-rtfr |
 
 : Notations du chapitre, dans l'ordre de leur introduction {#tbl-cnss-notations}

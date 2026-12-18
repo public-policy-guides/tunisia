@@ -1,12 +1,12 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "f05727053130dae5c202dd74cba7fb41c1ae8fc8",
+  "_accidents_travail.qmd": "8f7955aa591efe2414ec0cb05ec44258e6398800",
   "_assiette.qmd": "9256d684d720c6915061bad33444ac16b332e31c",
   "_autres_branches.qmd": "79bc0d9709fc3a4ab6cc12d5ceb5d836fe736bb7",
-  "_bilan.qmd": "32bdec22d991fd8aedebb031f60a3bdd899bcb63",
-  "_maladie.qmd": "f8571379d59daa2be4e2b9f8840c2f8a1f66c480",
-  "_pensions.qmd": "a0866849b5de209579c7514ca6f0af6c58c4789e",
-  "_prelevements_salaires.qmd": "cb34d3b4eb3729522a47489b5f17837b00367600",
+  "_bilan.qmd": "2629d2c1cea275896696706240e3aee497cf436e",
+  "_maladie.qmd": "be37b805c1970031012f16d4409716be16b1cafc",
+  "_pensions.qmd": "4e7d0c0a75d2dd0b5c1ac01ddc7774ba1cb4ef81",
+  "_prelevements_salaires.qmd": "48f5daf1a523e087cbf20db360155d74d9868d75",
   "_regimes.qmd": "17e97347e2a69d55f6d435d2db882e0bb584ddef",
   "_taux_global.qmd": "8cf114551ad83b5d0e99963fbedb35349a8f19ae",
   "index.qmd": "c11825752c27698b09d194d2ddd9bcd1b97af126"
@@ -16,7 +16,7 @@
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/figdata/fig_atmp_declares.csv": "5885db3b723250fcc24782c2145befcf349c5fcc",
   "site/fr/cotisations_sociales/figdata/fig_atmp_declares.csv.yml": "5601bac0011e8f63fab244a204d8797b2ac26bf1",
@@ -44,7 +44,7 @@
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
-  "scripts/figtools.py": "69ced34552bc5e869aa5a221df8bbfa60da9aeff",
+  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv": "595779e17f2d14d9e213a9a3e6d2c8fc5a893759",
   "site/fr/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv.yml": "4ff596913573abc13149ffc691a04fa5affe87ec",
@@ -59,12 +59,12 @@
   "site/fr/cotisations_sociales/figures/effectifs_par_regime.py": "ad185e6101a8e63394d5f591546ca8040c8369b1",
   "site/fr/cotisations_sociales/figures/pensions_vs_cotisations.py": "519b257a40ab21f19a39fa31b6b92cb7206df89a",
   "site/fr/cotisations_sociales/references.json": "f44b1845fbcd2ed8fdef7f45d140513b65c73232",
-  "site/fr/encadres-comptes/cotisations-sociales.md": "98a4c41ba976d65518358b885ebfcb6e035bedd2"
+  "site/fr/encadres-comptes/cotisations-sociales.md": "76c01dfa031210edaf06db5d6dc359d1f85ad826"
  },
  "_maladie.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/references.json": "f44b1845fbcd2ed8fdef7f45d140513b65c73232",
-  "site/fr/encadres-comptes/cotisations-cnam.md": "d8c8377a85fb6d94388be79dbe58dda54a84c0f3"
+  "site/fr/encadres-comptes/cotisations-cnam.md": "e373b5a944410b0c8eee3ed3fbd76daf72698130"
  },
  "_pensions.qmd": {
   "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
@@ -82,7 +82,7 @@
   "scripts/libelles_comptes.py": "f8d257551fdbdd864115602ba76c66d792f974bc",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "scripts/passage_comptes.py": "7f8d2a797e20490dd68e1b0d77b9052bdba43b11",
-  "scripts/reconstruire_comptes.py": "e91e402646202d6475286050c7c421b07f4c661c",
+  "scripts/reconstruire_comptes.py": "de7f36ef05f3c4166d9d1bcbcc1d0a6610e03c50",
   "site/ar/libelles-comptes.csv": "aa8a063951dfad7218336f0261b0a05b8290bab5",
   "site/fr/annee-reference.yml": "a9bc426d7c72ad682528bd18cfc05becbbfe2271",
   "site/fr/compte-apu-controles.csv": "5a91ae781cbb721d6d44db5db61e43735f8f4ba4",
@@ -95,15 +95,15 @@
   "site/fr/cotisations_sociales/references.json": "f44b1845fbcd2ed8fdef7f45d140513b65c73232",
   "site/fr/encadres-comptes/cotisations-cnrps-2014-2018.md": "cc235d1272d502e827ccc972fe55059c11bccd1a",
   "site/fr/encadres-comptes/cotisations-cnrps-2021-2023.md": "a700060657803566394e7a2b0ee9cfeaaacdf1a9",
-  "site/fr/encadres-comptes/cotisations-cnrps.md": "c0fee887b50b2497d56f7d436b7a3fdaf6058c28",
+  "site/fr/encadres-comptes/cotisations-cnrps.md": "d6b0c2316813e8d492724464fa2112ccdcfd4de3",
   "site/fr/postes-comptables.csv": "693a909fe74f7415efc0f50416213ee7d255bf7c",
   "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
  },
  "_prelevements_salaires.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/references.json": "f44b1845fbcd2ed8fdef7f45d140513b65c73232",
-  "site/fr/encadres-comptes/foprolos.md": "dd3f77c2487f9dc2177a6fcb04ab331b66272b34",
-  "site/fr/encadres-comptes/taxe-formation-professionnelle.md": "dd3f77c2487f9dc2177a6fcb04ab331b66272b34"
+  "site/fr/encadres-comptes/foprolos.md": "cfe830d2a652f738900e07ea33071e724fd19868",
+  "site/fr/encadres-comptes/taxe-formation-professionnelle.md": "cfe830d2a652f738900e07ea33071e724fd19868"
  },
  "_regimes.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",

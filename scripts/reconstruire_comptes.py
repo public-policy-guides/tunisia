@@ -40,6 +40,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import yaml
+from socle import encadre_comptes
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import couverture_comptes as cc  # noqa: E402
@@ -355,56 +356,40 @@ def annees_chiffrees(p: dict) -> list[int]:
 
 def liste_annees(annees: list[int]) -> str:
     """« 2021-2023 » si les années se suivent ; sinon la liste des plages : « 2008-2019 et 2022-2023 »,
-    « 2019, 2021 et 2023 »."""
-    plages = []
-    for y in annees:
-        if plages and y == plages[-1][1] + 1:
-            plages[-1][1] = y
-        else:
-            plages.append([y, y])
-    noms = [str(a) if a == b else f"{a}-{b}" for a, b in plages]
-    return ", ".join(noms[:-1]) + f" et {noms[-1]}" if len(noms) > 1 else noms[0]
+    « 2019, 2021 et 2023 » (`socle.encadre_comptes.liste_annees`)."""
+    return encadre_comptes.liste_annees(annees)
 
 
-def fin_encadre(p: dict, an: int, chiffrees: list[int] | None = None) -> str:
+def fin_encadre(p: dict, an: int, chiffrees: list[int] | None = None, langue: str = "fr") -> str:
     """Fin de la phrase de l'encadré : montant de l'année de référence ; pour un poste sans valeur cette
-    année-là mais chiffré d'autres années, ces années ; « ne chiffre pas encore » pour un poste sans aucune valeur."""
-    if p["montant_reference"]:
-        return f" ; le recueil en chiffre {fr(p['montant_reference'])} pour ce dispositif."
-    if chiffrees is None:
+    année-là mais chiffré d'autres années, ces années ; « ne chiffre pas encore » pour un poste sans aucune
+    valeur (`socle.encadre_comptes.fin_phrase`)."""
+    m = float(p["montant_reference"]) if p["montant_reference"] else None
+    if m is None and chiffrees is None:
         chiffrees = annees_chiffrees(p)
-    if len(chiffrees) == 1:
-        return f" ; ce poste chiffre l'année {chiffrees[0]}, non l'année de référence {an}."
-    if chiffrees:
-        return f" ; ce poste chiffre les années {liste_annees(chiffrees)}, non l'année de référence {an}."
-    return " ; le recueil ne chiffre pas encore ce dispositif."
+    return encadre_comptes.fin_phrase(an, montant_reference=m, annees_chiffrees=chiffrees or (), langue=langue)
 
 
-SECTEURS_APU = {"apu", "apu_centrale", "apu_locale", "apu_secu"}
-SUJETS = {"snf": "Les sociétés non financières y inscrivent", "sf": "Les sociétés financières y inscrivent",
-          "menages": "Les ménages y inscrivent", "rdm": "Le reste du monde y inscrit"}
+def _secteurs(champ: str) -> list[str]:
+    return [s for s in champ.split(";") if s]
 
 
-def phrase_montant(p: dict, cible_s13: dict, qui: list[dict], an: int) -> str:
-    """Comparaison de l'encadré. Poste payé ou reçu par une administration : montant des administrations
-    publiques (S13). Sinon : montant du secteur du poste du côté du poste (le payeur pour un emploi, le
-    receveur pour une ressource), s'il est seul de ce côté et que les comptes le publient ; sinon rien."""
-    secs = {s for s in (p["secteur_verse"] + ";" + p["secteur_recoit"]).split(";") if s}
-    if secs & SECTEURS_APU:
+def comparaison(p: dict, cible_s13: dict, qui: list[dict]) -> encadre_comptes.Comparaison | None:
+    """Montant que l'encadré compare au poste. Poste payé ou reçu par une administration : montant des
+    administrations publiques (S13). Sinon : montant du secteur du poste du côté du poste (le payeur pour un
+    emploi, le receveur pour une ressource), s'il est seul de ce côté et que les comptes le publient ; sinon None."""
+    cle = encadre_comptes.secteur_compare(p["cote"], _secteurs(p["secteur_verse"]), _secteurs(p["secteur_recoit"]))
+    if cle is None:
+        return None
+    if cle == "apu":
         l = cible_s13.get((p["cote"], p["operation"]))
-        if not l:
-            return ""
-        return (f" Les administrations publiques y inscrivent {fr(l['cible_ins_md'])} millions de dinars ({p['cote']})"
-                + fin_encadre(p, an))
-    cote_secs = [s for s in (p["secteur_verse"] if p["cote"] == "emplois" else p["secteur_recoit"]).split(";") if s]
-    if len(cote_secs) != 1 or cote_secs[0] not in SUJETS:
-        return ""
-    nom = dict(PRINCIPAUX)[cote_secs[0]]
+        return encadre_comptes.Comparaison("apu", float(l["cible_ins_md"]), p["cote"]) if l else None
+    nom = dict(PRINCIPAUX).get(cle)
     v = [x for x in qui if x["operation"] == p["operation"] and x["secteur"] == nom and x["cote"] == p["cote"]
          and x["niveau"] == "secteur"]
     if not v or v[0]["valeur_md"] in (None, ""):
-        return ""
-    return f" {SUJETS[cote_secs[0]]} {fr(v[0]['valeur_md'])} millions de dinars ({p['cote']})" + fin_encadre(p, an)
+        return None
+    return encadre_comptes.Comparaison(cle, float(v[0]["valeur_md"]), p["cote"])
 
 
 def source_serie(serie: str, snapshot: dict, inscrite: str = "") -> str:
@@ -512,63 +497,39 @@ def calculer(an: int, ed: str, secteurs: list[dict], snapshot: dict):
 
 
 ENCADRES_AR = RACINE / "site" / "ar" / "encadres-comptes"
-SUJETS_AR = {"snf": "وتسجّل فيها الشركات غير المالية", "sf": "وتسجّل فيها الشركات المالية",
-             "menages": "وتسجّل فيها الأسر", "rdm": "ويسجّل فيها بقية العالم"}
 
 
-def fin_encadre_ar(p: dict, an: int) -> str:
-    """fin_encadre() en arabe."""
-    if p["montant_reference"]:
-        return f"؛ ويقدّر المؤلَّف هذه الآلية بـ{fr(p['montant_reference'])}."
-    chiffrees = annees_chiffrees(p)
-    if len(chiffrees) == 1:
-        return f"؛ ويقدّر هذا البند سنة {chiffrees[0]}، لا السنة المرجعية {an}."
-    if chiffrees:
-        ans = liste_annees(chiffrees).replace(", ", "، ").replace(" et ", " و")
-        return f"؛ ويقدّر هذا البند السنوات {ans}، لا السنة المرجعية {an}."
-    return "؛ ولا يقدّر المؤلَّف هذه الآلية بالأرقام بعد."
-
-
-def ecrire_encadres_ar(postes: list[dict], qui: list[dict], cible_s13: dict, an: int, ed: str) -> None:
-    """Encadrés « في الحسابات » de l'édition arabe (site/ar/encadres-comptes/), mêmes chiffres que les
-    encadrés français ; libellés d'opérations, de secteurs et de côtés lus dans site/ar/libelles-comptes.csv
-    (scripts/libelles_comptes.py). Une clé absente de la table lève KeyError : aucun libellé français ne passe."""
-    from libelles_comptes import Libelles
-    L = Libelles("libelles-comptes.csv")
-    ENCADRES_AR.mkdir(parents=True, exist_ok=True)
+def ecrire_encadres(postes: list[dict], qui: list[dict], cible_s13: dict, an: int, ed: str, langue: str) -> None:
+    """Encadrés « Dans les comptes » (`socle.encadre_comptes`), un par poste, inclus dans la section domicile :
+    opération, secteurs principaux qui versent et qui reçoivent, montant de l'INS, montant du guide. En arabe
+    (site/ar/encadres-comptes/), mêmes chiffres ; libellés d'opérations et de secteurs lus dans
+    site/ar/libelles-comptes.csv (scripts/libelles_comptes.py) : une clé absente lève KeyError, aucun libellé
+    français ne passe."""
+    if langue == "ar":
+        from libelles_comptes import Libelles
+        L = Libelles("libelles-comptes.csv")
+        dossier, lien_texte = ENCADRES_AR, "الحساب المعاد بناؤه"
+    else:
+        L, dossier, lien_texte = None, ENCADRES, "le compte reconstruit"
+    dossier.mkdir(parents=True, exist_ok=True)
     for p in postes:
         profondeur = "../" if (FR / p["volume"]).is_dir() else ""
-        lien = f"{profondeur}compte-apu.html#sec-capu-flux"
         niveau = "sous-secteur" if p["operation"] == "transferts_entre_administrations" else "secteur"
         q = [x for x in qui if x["operation"] == p["operation"] and x["niveau"] == niveau]
-        lib = L.operation(p["operation"])
-        verse = "؛ ".join(f"{L.secteur(x['secteur'])} {fr(x['valeur_md'])}" for x in q if x["cote"] == "emplois" and x["valeur_md"])
-        recoit = "؛ ".join(f"{L.secteur(x['secteur'])} {fr(x['valeur_md'])}" for x in q if x["cote"] == "ressources" and x["valeur_md"])
-        if p["code_scn"].startswith("P."):
-            flux = f"استعمالات القطاعات: {verse or recoit}"
+        if L:
+            lib = L.operation(p["operation"])
         else:
-            flux = (f"تدفع: {verse or 'لا قطاع رئيسي'}؛ وتقبض: {recoit or 'لا قطاع رئيسي'}")
-        phrase = (f"تندرج هذه الآلية ضمن العملية **{p['code_scn']} «{lib}»** من الحسابات الوطنية. "
-                  f"في سنة {an} (طبعة {ed})، بملايين الدنانير، {flux}.")
-        # comparaison : même règle que phrase_montant()
-        secs = {s for s in (p["secteur_verse"] + ";" + p["secteur_recoit"]).split(";") if s}
-        if secs & SECTEURS_APU:
-            l = cible_s13.get((p["cote"], p["operation"]))
-            if l:
-                phrase += (f" وتسجّل فيها الإدارات العمومية {fr(l['cible_ins_md'])} مليون دينار ({L.cote(p['cote'])})"
-                           + fin_encadre_ar(p, an))
-        else:
-            cote_secs = [s for s in (p["secteur_verse"] if p["cote"] == "emplois" else p["secteur_recoit"]).split(";") if s]
-            if len(cote_secs) == 1 and cote_secs[0] in SUJETS_AR:
-                nom = dict(PRINCIPAUX)[cote_secs[0]]
-                v = [x for x in qui if x["operation"] == p["operation"] and x["secteur"] == nom
-                     and x["cote"] == p["cote"] and x["niveau"] == "secteur"]
-                if v and v[0]["valeur_md"] not in (None, ""):
-                    phrase += (f" {SUJETS_AR[cote_secs[0]]} {fr(v[0]['valeur_md'])} مليون دينار ({L.cote(p['cote'])})"
-                               + fin_encadre_ar(p, an))
-        (ENCADRES_AR / f"{p['poste']}.md").write_text(
-            f"::: {{.callout-tip title=\"في الحسابات\"}}\n{phrase} انظر [الحساب المعاد بناؤه]({lien}).\n:::\n",
-            encoding="utf-8")
+            lib = q[0]["libelle_ins"] if q else p["operation"].replace("_", " ")
+        flux = [encadre_comptes.Flux(L.secteur(x["secteur"]) if L else x["secteur"],
+                                     float(x["valeur_md"]) if x["valeur_md"] not in (None, "") else None, x["cote"])
+                for x in q]
+        comp = comparaison(p, cible_s13, qui)
+        m = float(p["montant_reference"]) if p["montant_reference"] else None
+        texte = encadre_comptes.encadre(
+            code_scn=p["code_scn"], libelle_operation=lib, annee=an, edition=ed, flux=flux, comparaison=comp,
+            montant_reference=m, annees_chiffrees=annees_chiffrees(p) if comp and m is None else (),
+            langue=langue, lien=f"{profondeur}compte-apu.html#sec-capu-flux", lien_texte=lien_texte)
+        (dossier / f"{p['poste']}.md").write_text(texte, encoding="utf-8")
 
 
 def main(argv=None) -> int:
@@ -629,9 +590,7 @@ def main(argv=None) -> int:
         w = csv.DictWriter(f, fieldnames=list(postes[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(postes)
-    # Encadrés « Dans les comptes », un par poste, inclus dans la section domicile : opération,
-    # tableau « qui verse à qui » des secteurs principaux, montant de l'INS, montant du recueil.
-    ENCADRES.mkdir(parents=True, exist_ok=True)
+    # Encadrés « Dans les comptes » (ecrire_encadres) : tableau « qui verse à qui » des secteurs principaux.
     cible_s13 = {(l["cote"], l["operation"]): l for l in lignes if l["secteur"] == "S13"}
     secteurs = [l for l in lire_csv(CACHE / "cnat-secteurs.csv")
                 if l["edition"] == ed and str(l["annee"]) == str(an) and str(l["sous_ligne"]) in ("0", "1")]
@@ -648,25 +607,8 @@ def main(argv=None) -> int:
         w = csv.DictWriter(f, fieldnames=list(qui[0]), lineterminator="\n")
         w.writeheader()
         w.writerows(qui)
-    for p in postes:
-        profondeur = "../" if (FR / p["volume"]).is_dir() else ""
-        lien = f"{profondeur}compte-apu.html#sec-capu-flux"
-        niveau = "sous-secteur" if p["operation"] == "transferts_entre_administrations" else "secteur"
-        q = [x for x in qui if x["operation"] == p["operation"] and x["niveau"] == niveau]
-        lib = q[0]["libelle_ins"] if q else p["operation"].replace("_", " ")
-        verse = " ; ".join(f"{x['secteur']} {fr(x['valeur_md'])}" for x in q if x["cote"] == "emplois" and x["valeur_md"])
-        recoit = " ; ".join(f"{x['secteur']} {fr(x['valeur_md'])}" for x in q if x["cote"] == "ressources" and x["valeur_md"])
-        if p["code_scn"].startswith("P."):  # opération sur produits : des emplois, pas un versement
-            flux = f"emplois des secteurs : {verse or recoit}"
-        else:
-            flux = f"versent : {verse or 'aucun secteur principal'} ; reçoivent : {recoit or 'aucun secteur principal'}"
-        phrase = (f"Ce dispositif relève de l'opération **{p['code_scn']} « {lib} »** des comptes de la nation. "
-                  f"En {an} (édition {ed}), en millions de dinars, {flux}.")
-        phrase += phrase_montant(p, cible_s13, qui, an)
-        (ENCADRES / f"{p['poste']}.md").write_text(
-            f"::: {{.callout-tip title=\"Dans les comptes\"}}\n{phrase} Voir [le compte reconstruit]({lien}).\n:::\n",
-            encoding="utf-8")
-    ecrire_encadres_ar(postes, qui, cible_s13, an, ed)
+    ecrire_encadres(postes, qui, cible_s13, an, ed, "fr")
+    ecrire_encadres(postes, qui, cible_s13, an, ed, "ar")
     chiffres = sum(1 for p in postes if p["montant_reference"])
     s13 = [l for l in lignes if l["secteur"] == "S13"]
     couverts = sum(1 for l in s13 if l["somme_postes_md"] != "")

@@ -1,0 +1,50 @@
+# Paramètres tunisiens de socle.annexe_sources (synonymes des titres et lignées des producteurs),
+# repris de l'ancien figures/annexe_sources.py (15/12/2026).
+synonymes:
+- - \bannexe\s*(?:n\s*[o\u00b0]|no|numero)?\s*\d+
+  - annexe
+- - \b(?:au|aux|a\s+la|du|de\s+la|de|des|a\s+l|a)?\s*projets?\s+de\s+loi\s+de\s+finances
+  - loi de finances
+- - \b(?:au|aux|a\s+la|du|de\s+la|a\s+l|a)\s+loi\s+de\s+finances
+  - loi de finances
+- - \bplf\b
+  - loi de finances
+- - \bpour\s+(?:la\s+gestion|l\s*annee|l\s*exercice|le\s+titre|l\s*exercise)
+  - pour
+- - \b(?:au\s+titre\s+de\s+l?\s*annee)
+  - pour
+- - \bentreprises\s+publiques\b
+  - ep
+- - \b\d+\s*(?:emes?|ers?|eres?|es?)\b
+  - ''
+- - \b(?:n\s*[o\u00b0]|no|numero)\s*\d+
+  - ''
+- - \b(?:annee|annees|exercice|exercices)\b
+  - ''
+- - '[\u00b0\u00b7.,;:/\-\u2013\u2014()\[\]{}«»\"''\u2019]'
+  - ' '
+lignees:
+  ministere-finances:
+  - ministere des finances
+  - ministere de l'economie, des finances
+  - ministere de l economie, des finances
+  - ministere de l'economie et des finances
+  - ministere de l economie et des finances
+  - ministere de l'economie
+  - ministere de l economie
+  institut-national-statistique:
+  - institut national de la statistique
+  cnss:
+  - caisse nationale de securite sociale
+  cnam:
+  - caisse nationale d'assurance maladie
+  cnrps:
+  - caisse nationale de retraite et de prevoyance sociale
+  ministere-industrie:
+  - ministere de l'industrie
+  banque-mondiale:
+  - banque mondiale
+  - world bank
+  - banque internationale pour la reconstruction
+  fonds-monetaire-international:
+  - fonds monetaire international

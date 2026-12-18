@@ -38,7 +38,7 @@ La **période couverte** et les **réserves** d'emploi d'une source ne figurent 
 ```{python}
 #| echo: false
 #| output: asis
-import sys; sys.path.insert(0, ".")
-from figures import annexe_sources
-annexe_sources.rendre()
+from socle import annexe_sources
+annexe_sources.rendre(".", tutelles="sources_tutelles.yml", collections="sources_collections.yml",
+                      parametres="sources_parametres.yml", langue="fr")
 ```
