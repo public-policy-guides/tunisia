@@ -8328,6 +8328,16 @@
   - minfin-repartition-depenses-xls
   source_ligne: Ministère des Finances, répartition économique des dépenses (colonnes
     lois de finances initiales et rectificatives, et réalisations).
+- id: budget-recettes-vote-realise
+  titre: 'Recettes de l''État, fiscales et non fiscales : voté (LF), rectifié (LFC)
+    et réalisé (2012-2026)'
+  sources:
+  - minfin-recettes-fiscales
+  - minfin-recettes-non-fiscales-xls
+  source_ligne: Ministère des Finances, séries des recettes fiscales et des recettes
+    non fiscales (colonnes lois de finances initiales et rectificatives, et réalisations).
+  remarque: série portée du précis (tunisia f5b4300d) avec son CSV ; entrée de catalogue
+    ajoutée ici le 19/12/2026, chaîne de construction à verser dans tunisia-data.
 - id: budget-recettes-totales
   titre: 'Recettes totales de l''État : fiscales et non fiscales (1986-2025)'
   sources:

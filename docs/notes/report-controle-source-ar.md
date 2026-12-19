@@ -189,3 +189,7 @@ Cliquet à 160 au 19/12.
   ajouter à `fig-bud-execution`). Cliquet à 86.
 - (19/12, après-midi) rémunérations : `_regime_statutaire_autonome` `statutaire-credits` (années repères, calcul en
   dinars de 2015) et `index` `remu-effectifs-autorises` (six lois de finances) en `.tableau-prose`. Cliquet à 84.
+- (19/12, fin d'après-midi) `annexe-budget-etat` : nouvelle `fig-bud-recettes-execution` (fonctions
+  `vues_execution_recettes`/`table_execution_recettes` de `figures/annexe_budget.py`, libellés fr/ar ; série
+  `budget-recettes-vote-realise`, entrée ajoutée au catalogue figé) ; `tbl-bud-recettes-execution` en
+  `.controle-source`. Cliquet à 83.

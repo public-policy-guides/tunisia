@@ -881,6 +881,75 @@ def table_execution() -> pd.DataFrame:
     return figtools.series(SERIE_VOTE_REALISE)
 
 
+# --- figure 8 bis : du voté au réalisé, côté recettes ---------------------------
+SERIE_RECETTES_VOTE_REALISE = "budget-recettes-vote-realise"
+_EXEC_REC_L = {
+    "v_total":   {"fr": "écart au voté, recettes totales (%)", "ar": "الفارق عن المصوّت، جملة المداخيل (٪)"},
+    "v_nature":  {"fr": "écart au voté, par nature (%)",        "ar": "الفارق عن المصوّت حسب الطبيعة (٪)"},
+    "l_total":   {"fr": "recettes totales",                     "ar": "جملة المداخيل"},
+    "l_fisc":    {"fr": "recettes fiscales",                    "ar": "المداخيل الجبائية"},
+    "l_nonfisc": {"fr": "recettes non fiscales",                "ar": "المداخيل غير الجبائية"},
+}
+
+
+def _xrl(key):
+    st = _EXEC_REC_L[key]
+    return st.get(figtools.lang(), st["fr"])
+
+
+def _ecarts_recettes() -> pd.DataFrame:
+    """Écart réalisé − LF en % du LF, recettes totales, fiscales et non fiscales (années où les deux existent)."""
+    d = figtools.series(SERIE_RECETTES_VOTE_REALISE)
+    cols = ["recettes_totales_MDT", "recettes_fiscales_MDT", "recettes_non_fiscales_MDT"]
+    lf = d[d["etat"] == "LF"].set_index("annee")[cols]
+    re = d[d["etat"] == "realise"].set_index("annee")[cols]
+    annees = lf.index.intersection(re.index)
+    return (100 * (re.loc[annees] - lf.loc[annees]) / lf.loc[annees]).sort_index()
+
+
+def fig_execution_recettes_total():
+    e = _ecarts_recettes()["recettes_totales_MDT"]
+    fig, ax = plt.subplots(figsize=(9.5, 5.2))
+    barres = ax.bar(e.index, e.values, color=["#1a9850" if v > 0 else "#c0392b" for v in e.values])
+    for b, a, v in zip(barres, e.index, e.values):
+        figtools.infobulle(b, f"{a} : {v:+.1f} %".replace(".", ","))
+    ax.axhline(0, color="grey", lw=0.8)
+    ax.set_xlabel(_ft("x_annee"))
+    ax.set_ylabel(figtools.fig_text(_xl("y_ecart")))
+    ax.grid(alpha=0.25, axis="y")
+    fig.tight_layout()
+    return fig
+
+
+def fig_execution_recettes_nature():
+    e = _ecarts_recettes()
+    spec = [("recettes_fiscales_MDT", "l_fisc", "#1f4e79", "-"),
+            ("recettes_non_fiscales_MDT", "l_nonfisc", "#c0392b", "-"),
+            ("recettes_totales_MDT", "l_total", "#555555", "--")]
+    fig, ax = plt.subplots(figsize=(9.5, 5.2))
+    for col, k, c, ls in spec:
+        ax.plot(e.index, e[col], color=c, lw=1.8, ls=ls, marker="o", ms=3,
+                label=figtools.fig_text(_xrl(k)))
+    ax.axhline(0, color="grey", lw=0.8)
+    ax.set_xlabel(_ft("x_annee"))
+    ax.set_ylabel(figtools.fig_text(_xl("y_ecart")))
+    ax.grid(alpha=0.25)
+    ax.legend(fontsize=9, loc="upper left")
+    fig.tight_layout()
+    return fig
+
+
+def vues_execution_recettes():
+    return [
+        (_xrl("v_total"), fig_execution_recettes_total()),
+        (_xrl("v_nature"), fig_execution_recettes_nature()),
+    ]
+
+
+def table_execution_recettes() -> pd.DataFrame:
+    return figtools.series(SERIE_RECETTES_VOTE_REALISE)
+
+
 def table_service() -> pd.DataFrame:
     d = _service().merge(
         figtools.series(SERIE_NATURE)[["annee", "total_hors_dette_MDT"]], on="annee", how="left")
