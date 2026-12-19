@@ -1036,31 +1036,30 @@ figtools.figure_tabs(
     fig_tva.fig_rendement(), fig_tva.table(),
     *fig_tva.SERIES_RENDEMENT,
     slug="fig_tva_rendement",
-    caption="Rendement de la taxe sur la valeur ajoutée rapporté au PIB de chaque base des comptes nationaux et aux dépenses de l'État, 1986-2025",
+    caption="مردود الأداء على القيمة المضافة منسوباً إلى الناتج الداخلي الخام لكل قاعدة من قواعد الحسابات الوطنية وإلى نفقات الدولة، 1986-2025",
     note_lecture=(
-        "**La zone grisée, à gauche de 1988, ne mesure pas la TVA.** La rubrique « TVA » du "
-        "ministère des Finances est continue depuis 1986 — l'intitulé est le sien —, mais la "
-        "taxe n'existe qu'à compter du 1^er^ juillet 1988 : les deux premiers exercices "
-        "portent les taxes sur le chiffre d'affaires que le code de 1988 remplace. Les deux "
-        "segments ne se comparent donc pas. Les années suivantes elles-mêmes ne sont pas "
-        "homogènes : l'exercice 1988 n'est taxé qu'au second semestre, et le champ des "
-        "assujettis s'élargit jusqu'en 1996. "
-        "**Le PIB est celui de chacune des trois bases des comptes nationaux, 1983, 1997 et "
-        "2015, tracées séparément.** Aucun raccord n'est calculé, l'écart entre deux bases "
-        "n'étant pas constant : une année publiée dans deux bases porte deux points (1997 à "
-        "2009 : bases 1983 et 1997 ; 2010 à 2017 : bases 1997 et 2015), chacun rapporté au "
-        "PIB de sa base. Un trait vertical pointillé marque l'année où la série passe à une "
-        "base plus récente (voir l'[annexe sur le PIB](../../fr/annexe-pib.html#sec-pib-ruptures)). "
-        "Un marqueur plein est un PIB publié dans sa base, ou dont la source ne dit pas s'il "
-        "est recalculé pour le passé (base 1983) ; un marqueur creux, un PIB que "
-        "l'Institut national de la statistique a recalculé pour le passé. De 1986 à 1991, le "
-        "PIB est présumé de base 1983, aucune série de base connue n'existant avant 1992 "
-        "(points pâles). Les losanges gris sont des valeurs du ministère des Finances, pour "
-        "2002 à 2004 et pour 2025, que la source ne rattache à aucune base. "
-        "La courbe **rouge** (échelle de droite) rapporte la taxe aux **dépenses totales de "
-        "l'État**, publiées à partir de 1990 : aucun PIB n'y intervient, et elle traverse les "
-        "changements de base sans rupture. Les quatre bandes claires, R1 à R4, sont les "
-        "réformes de 1995-1996, de 1998-1999, de 2007 et de 2016-2018 (@sec-tva-reformes)."
+        "**المنطقة المظللة، على يسار سنة 1988، لا تقيس الأداء على القيمة المضافة.** فبند "
+        "«الأداء على القيمة المضافة» لوزارة المالية متصل منذ سنة 1986 — والتسمية تسميتها —، "
+        "غير أن الأداء لا يوجد إلا ابتداءً من 1 جويلية 1988: إذ تحمل السنتان الماليتان "
+        "الأوليان الأداءات على رقم المعاملات التي عوّضتها مجلة 1988. فلا تُقارَن القطعتان "
+        "إذن. ولا تتجانس السنوات اللاحقة نفسها: فالسنة المالية 1988 لا يُفرض فيها الأداء "
+        "إلا في السداسي الثاني، ويتسع مجال الخاضعين للأداء حتى سنة 1996. "
+        "**الناتج الداخلي الخام هو ناتج كل قاعدة من قواعد الحسابات الوطنية الثلاث، 1983 "
+        "و1997 و2015، مرسومةً كلٌّ على حدة.** ولا يُحتسب أي ربط، إذ إن الفارق بين قاعدتين "
+        "غير ثابت: فالسنة المنشورة في قاعدتين تحمل نقطتين (1997 إلى 2009: قاعدتا 1983 و1997؛ "
+        "2010 إلى 2017: قاعدتا 1997 و2015)، كلٌّ منهما منسوبة إلى الناتج الداخلي الخام "
+        "لقاعدتها. ويُعلِّم خط عمودي متقطع السنة التي تنتقل فيها السلسلة إلى قاعدة أحدث "
+        "(انظر [الملحق المتعلق بالناتج الداخلي الخام](../../fr/annexe-pib.html#sec-pib-ruptures)). "
+        "والعلامة الممتلئة ناتج داخلي خام منشور في قاعدته، أو لا يذكر مصدره هل أُعيد "
+        "احتسابه للماضي (قاعدة 1983)؛ والعلامة المجوفة ناتج داخلي خام أعاد المعهد الوطني "
+        "للإحصاء احتسابه للماضي. ومن 1986 إلى 1991، يُفترض أن الناتج الداخلي الخام بقاعدة "
+        "1983، إذ لا توجد أي سلسلة معلومة القاعدة قبل سنة 1992 (نقاط باهتة). والمعيّنات "
+        "الرمادية قيم لوزارة المالية، للسنوات 2002 إلى 2004 ولسنة 2025، لا يربطها المصدر "
+        "بأي قاعدة. "
+        "ويَنسب المنحنى **الأحمر** (السلم الأيمن) الأداء إلى **مجموع نفقات الدولة**، "
+        "المنشورة ابتداءً من سنة 1990: فلا يتدخل فيه أي ناتج داخلي خام، ويعبر تغييرات "
+        "القاعدة دون انقطاع. والأشرطة الفاتحة الأربعة، R1 إلى R4، هي إصلاحات 1995-1996 "
+        "و1998-1999 و2007 و2016-2018 (@sec-tva-reformes)."
     ),
     generated="{{< meta date >}}",
 )
@@ -1083,16 +1082,16 @@ figtools.figure_tabs(
     fig_tva.fig_indirects(), fig_tva.table_indirects(),
     "recettes-fiscales-composition",
     slug="fig_tva_indirects",
-    caption="La TVA dans les recettes indirectes de l'État : part de chaque rubrique, 1986-2025",
+    caption="الأداء على القيمة المضافة ضمن المقابيض غير المباشرة للدولة: نصيب كل بند، 1986-2025",
     note_lecture=(
-        "Les quatre bandes se somment à 100 % des recettes indirectes de l'État : la TVA, les "
-        "droits de douane, les droits de consommation et la rubrique « autres impôts indirects » du "
-        "ministère des Finances, dont les lignes sont les fonds spéciaux du Trésor, les fonds de "
-        "concours et « autres », que le classeur ne détaille pas. **La zone pâle, à gauche de 1988, ne "
-        "mesure pas la TVA :** la rubrique « TVA » du ministère porte alors les taxes sur le "
-        "chiffre d'affaires que le code de 1988 remplace, et l'exercice 1988 n'est taxé qu'au "
-        "second semestre. Les parts sont calculées sur les montants en dinars courants de "
-        "l'onglet « Données » ; aucune base de PIB n'intervient."
+        "تبلغ الأشرطة الأربعة مجتمعةً 100 % من المقابيض غير المباشرة للدولة: الأداء على "
+        "القيمة المضافة، والمعاليم الديوانية، ومعاليم الاستهلاك، وبند «أداءات غير مباشرة "
+        "أخرى» لوزارة المالية، الذي تتكون سطوره من الحسابات الخاصة للخزينة والأموال المشاركة "
+        "و«أخرى»، ولا يفصّلها الملف. **المنطقة الباهتة، على يسار سنة 1988، لا تقيس الأداء "
+        "على القيمة المضافة:** إذ يحمل بند «الأداء على القيمة المضافة» للوزارة حينئذ "
+        "الأداءات على رقم المعاملات التي عوّضتها مجلة 1988، والسنة المالية 1988 لا يُفرض "
+        "فيها الأداء إلا في السداسي الثاني. وتُحتسب الأنصبة على المبالغ بالدينار الجاري "
+        "الواردة في علامة التبويب «البيانات»؛ ولا تتدخل أي قاعدة للناتج الداخلي الخام."
     ),
     generated="{{< meta date >}}",
 )
@@ -1114,37 +1113,35 @@ import figtools
 figtools.figure_tabs(
     fig_tvar.fig_prevu_realise(), fig_tvar.table_prevu_realise(), *fig_tvar.SERIES_PREVU_REALISE,
     slug="fig_tva_prevu_realise",
-    caption="Taxe sur la valeur ajoutée : prévision de la loi de finances initiale et recette constatée, 2001-2026, en millions de dinars courants, en part du PIB et des dépenses de l'État, et écart de la recette à la prévision en millions de dinars, en % de la prévision et en % du PIB de chaque base",
+    caption="الأداء على القيمة المضافة: تقدير قانون المالية الأصلي والمقبوض المسجل، 2001-2026، بملايين الدنانير الجارية، وكنصيب من الناتج الداخلي الخام ومن نفقات الدولة، وفارق المقبوض عن التقدير بملايين الدنانير، وكنسبة من التقدير وكنسبة من الناتج الداخلي الخام لكل قاعدة",
     note_lecture=(
-        "La première vue place, pour chaque exercice, la prévision de la loi de finances initiale "
-        "(gris : somme des deux lignes de TVA du tableau A, ci-dessus) à côté de la recette "
-        "constatée (bleu : rubrique « TVA » des recettes fiscales de l'État du ministère des "
-        "Finances, celle de la figure du rendement). 2026 n'a que sa prévision. Les deuxième "
-        "et troisième vues rapportent la prévision et la recette au PIB et aux dépenses totales "
-        "de l'État de la même année, pour 2001 à 2025 ; le PIB est celui du ministère des "
-        "Finances, dont la base passe de 1997 à 2015 en 2010 (trait vertical pointillé). La "
-        "trois dernières vues donnent l'écart de la recette à la prévision, recette moins "
-        "prévision : en millions de dinars courants ; en % de la prévision, qui ne dépend d'aucun "
-        "dénominateur ; en % du PIB, une courbe par base des comptes nationaux (1983, 1997, "
-        "2015), jamais raccordées : une année publiée dans deux bases porte deux points, chacun "
-        "rapporté au PIB de sa base, et le trait pointillé marque l'année où la série passe à la "
-        "base 2015 (voir l'[annexe sur le PIB](../../fr/annexe-pib.html#sec-pib-ruptures)) ; la valeur "
-        "du ministère que la source ne rattache à aucune base (2002 à 2004 et 2025) n'est pas "
-        "tracée, l'onglet « Données » la donne. Bleu quand la recette dépasse la prévision, rouge "
-        "quand elle lui reste inférieure ; les écarts d'au moins 500 millions de dinars, ou de "
-        "10 %, sont chiffrés. "
-        "La prévision est celle de la loi de finances initiale, jamais celle de la loi de "
-        "finances complémentaire, que l'onglet « Données » donne quand le classeur du ministère "
-        "la porte (2013 à 2023) : en 2020, la loi de finances initiale prévoit 8 975 millions de "
-        "dinars avant la crise sanitaire, la complémentaire 6 773. La recette est celle du "
-        "ministère des Finances, rubrique « TVA » des recettes fiscales de l'État, par exercice. "
-        "Contrôles : la colonne « loi de finances » du classeur égale la somme des deux lignes du "
-        "tableau A de 2014 à 2026 ; les recettes de 2009 et 2010 égalent celles du bulletin "
-        "d'exécution du budget de mars 2013, celle de 2011 s'en écarte de 0,8 % (3 848,4 dans le "
-        "classeur, 3 818,2 au bulletin). Le périmètre exact de la rubrique n'est pas décrit par la "
-        "source : les deux séries portent la même rubrique « TVA » du budget de l'État, sans que "
-        "leur identité de périmètre soit établie. Les valeurs de l'écart sont recalculées par un "
-        "test à partir des sources."
+        "يضع العرض الأول، لكل سنة مالية، تقدير قانون المالية الأصلي (رمادي: مجموع سطري "
+        "الأداء على القيمة المضافة في الجدول «أ»، أعلاه) بجانب المقبوض المسجل (أزرق: بند "
+        "«الأداء على القيمة المضافة» من المداخيل الجبائية للدولة لدى وزارة المالية، وهو "
+        "بند رسم المردود). ولا تملك سنة 2026 سوى تقديرها. وينسب العرضان الثاني والثالث "
+        "التقدير والمقبوض إلى الناتج الداخلي الخام وإلى مجموع نفقات الدولة للسنة نفسها، "
+        "من 2001 إلى 2025؛ والناتج الداخلي الخام هو ناتج وزارة المالية، الذي تنتقل قاعدته "
+        "من 1997 إلى 2015 سنة 2010 (خط عمودي متقطع). "
+        "وتعطي العروض الثلاثة الأخيرة فارق المقبوض عن التقدير، أي المقبوض ناقص التقدير: "
+        "بملايين الدنانير الجارية؛ وكنسبة من التقدير، وهي لا تتوقف على أي مقام؛ وكنسبة من "
+        "الناتج الداخلي الخام، بمنحنى لكل قاعدة من قواعد الحسابات الوطنية (1983، 1997، "
+        "2015)، لا تُربط أبداً: فالسنة المنشورة في قاعدتين تحمل نقطتين، كلٌّ منهما منسوبة "
+        "إلى الناتج الداخلي الخام لقاعدتها، ويُعلِّم الخط المتقطع السنة التي تنتقل فيها "
+        "السلسلة إلى قاعدة 2015 (انظر [الملحق المتعلق بالناتج الداخلي الخام](../../fr/annexe-pib.html#sec-pib-ruptures))؛ "
+        "أما قيمة الوزارة التي لا يربطها المصدر بأي قاعدة (2002 إلى 2004 و2025) فلا تُرسم، "
+        "وتعطيها علامة التبويب «البيانات». أزرق حين يتجاوز المقبوض التقدير، وأحمر حين يقل "
+        "عنه؛ وتُرقَّم الفوارق التي تبلغ 500 مليون دينار على الأقل، أو 10 %. "
+        "والتقدير هو تقدير قانون المالية الأصلي، لا تقدير قانون المالية التكميلي أبداً، "
+        "الذي تعطيه علامة التبويب «البيانات» حين يحمله ملف الوزارة (2013 إلى 2023): ففي "
+        "سنة 2020، يتوقع قانون المالية الأصلي 8 975 مليون دينار قبل الأزمة الصحية، "
+        "والتكميلي 6 773. والمقبوض هو مقبوض وزارة المالية، بند «الأداء على القيمة المضافة» "
+        "من المداخيل الجبائية للدولة، حسب السنة المالية. "
+        "عمليات المراقبة: يساوي عمود «قانون المالية» في الملف مجموع سطري الجدول «أ» من "
+        "2014 إلى 2026؛ وتساوي مقابيض 2009 و2010 مقابيض نشرية تنفيذ الميزانية لشهر مارس "
+        "2013، ويبتعد عنها مقبوض 2011 بنسبة 0,8 % (3 848,4 في الملف، و3 818,2 في النشرية). "
+        "ولا يصف المصدر النطاق الدقيق للبند: فالسلسلتان تحملان البند نفسه «الأداء على "
+        "القيمة المضافة» من ميزانية الدولة، دون أن يثبت تطابق نطاقيهما. وتُعاد حساب قيم "
+        "الفارق باختبار انطلاقاً من المصادر."
     ),
     generated="{{< meta date >}}",
 )
@@ -1162,20 +1159,19 @@ import figtools
 figtools.figure_tabs(
     fig_tvar.fig_regimes(), fig_tvar.table(), *fig_tvar.SERIES,
     slug="fig_tva_regimes_recettes",
-    caption="Taxe sur la valeur ajoutée : prévisions des lois de finances initiales par régime, importation et intérieur, 2001-2026, en millions de dinars courants, en part du PIB et des dépenses de l'État, et part du régime d'importation",
+    caption="الأداء على القيمة المضافة: تقديرات قوانين المالية الأصلية حسب النظام، التوريد والداخلي، 2001-2026، بملايين الدنانير الجارية، وكنصيب من الناتج الداخلي الخام ومن نفقات الدولة، ونصيب نظام التوريد",
     note_lecture=(
-        "Chaque barre est la prévision d'une loi de finances initiale, lue au tableau A : le "
-        "régime d'importation (bleu) et le régime intérieur (vert) s'empilent. La seconde vue "
-        "donne la part du régime d'importation dans la somme des deux lignes. Le tableau A "
-        "renomme en 2020 le « régime importation » en « régime douanier » et renumérote les "
-        "articles (22-01 et 22-02 deviennent 14-01 et 14-02) : les lignes ont le même objet. "
-        "En 2020 et en 2022, le tableau imprime chaque valeur un rang au-dessus de son libellé ; "
-        "l'attribution retenue est la seule où les deux valeurs somment au total imprimé. "
-        "Les deuxième et troisième vues rapportent les mêmes prévisions au PIB et aux dépenses "
-        "totales de l'État de l'année, pour 2001 à 2025 (2026 n'a pas encore de dénominateur) : "
-        "le PIB est celui du ministère des Finances, dont la base passe de 1997 à 2015 en 2010, "
-        "rupture que la vue en part du PIB marque par un trait vertical pointillé. "
-        "Ce sont des prévisions, non des recettes encaissées."
+        "كل عمود هو تقدير قانون مالية أصلي، مقروء في الجدول «أ»: يتراكب نظام التوريد "
+        "(أزرق) والنظام الداخلي (أخضر). ويعطي العرض الثاني نصيب نظام التوريد من مجموع "
+        "السطرين. ويعيد الجدول «أ» سنة 2020 تسمية «نظام التوريد» بـ«النظام الديواني» "
+        "ويعيد ترقيم الفصول (22-01 و22-02 تصبحان 14-01 و14-02): وللسطور الموضوع نفسه. "
+        "وفي سنتي 2020 و2022، يطبع الجدول كل قيمة في الصف الذي يعلو تسميتها؛ والإسناد "
+        "المعتمد هو الوحيد الذي تبلغ فيه القيمتان المجموع المطبوع. "
+        "وينسب العرضان الثاني والثالث التقديرات نفسها إلى الناتج الداخلي الخام وإلى مجموع "
+        "نفقات الدولة للسنة، من 2001 إلى 2025 (لا مقام بعدُ لسنة 2026): والناتج الداخلي "
+        "الخام هو ناتج وزارة المالية، الذي تنتقل قاعدته من 1997 إلى 2015 سنة 2010، وهو "
+        "انقطاع يُعلِّمه عرض النصيب من الناتج الداخلي الخام بخط عمودي متقطع. "
+        "وهذه تقديرات، لا مقابيض محصّلة."
     ),
     generated="{{< meta date >}}",
 )

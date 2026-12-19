@@ -48,7 +48,7 @@
 
 ```{python}
 #| label: fig-effectifs-fp
-#| fig-cap: "Effectifs de la fonction publique tunisienne, 2015-2025 (source INS)."
+#| fig-cap: "أعداد أعوان الوظيفة العمومية التونسية، 2015-2025 (المصدر: المعهد الوطني للإحصاء)."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -58,20 +58,18 @@ figtools.figure_tabs(
     efp.fig_effectifs(), efp.effectifs_table(), "fonction-publique-effectifs",
     "fonction-publique-effectifs-2018-2025",
     slug="fig_effectifs_fonction_publique",
-    caption="Effectifs de la fonction publique tunisienne, 2015-2025",
+    caption="أعداد أعوان الوظيفة العمومية التونسية، 2015-2025",
     note_lecture=(
-        "Chaque courbe est un périmètre : la **série bleue** (hors collectivités "
-        "locales) est la trajectoire homogène à privilégier. La bande grisée signale "
-        "la **rupture de série** des collectivités locales entre 2016 et 2017 "
-        "(changement de périmètre de comptage) : le saut n'y traduit pas un "
-        "recrutement réel, et la variation ne doit pas être lue à travers cette zone. "
-        "À partir de 2018, la progression des collectivités locales mêle recrutements "
-        "et **extension de la couverture** de la base administrative, que la source "
-        "signale elle-même.\n\n"
-        "**Deux publications raccordées.** Les années 2015-2017 viennent de l'enquête "
-        "2010-2021, les années 2018-2025 du rapport 2018-2025. Les deux concordent au "
-        "millier près sur 2018-2021 ; sur ces années communes, la plus récente fait foi. "
-        "L'onglet Données indique la source de chaque ligne."
+        "كل منحنى نطاق: **السلسلة الزرقاء** (دون الجماعات المحلية) هي المسار المتجانس "
+        "الذي يُفضَّل اعتماده. ويشير الشريط الرمادي إلى **انقطاع السلسلة** الخاصة "
+        "بالجماعات المحلية بين 2016 و2017 (تغيير في نطاق الإحصاء): فالقفزة لا تعكس "
+        "انتداباً فعلياً، ولا ينبغي قراءة التغير عبر هذه المنطقة. "
+        "وابتداءً من 2018، يجمع تطور أعداد الجماعات المحلية بين الانتدابات و**توسيع "
+        "تغطية** القاعدة الإدارية، وهو ما يشير إليه المصدر نفسه.\n\n"
+        "**منشوران موصولان.** تأتي سنوات 2015-2017 من المسح 2010-2021، وسنوات 2018-2025 "
+        "من التقرير 2018-2025. ويتطابق المنشوران في حدود الألف على 2018-2021؛ وفي هذه "
+        "السنوات المشتركة، يُعتمد الأحدث. "
+        "وتبيّن علامة التبويب «البيانات» مصدر كل سطر."
     ),
     generated="{{< meta date >}}",
 )
@@ -93,7 +91,7 @@ figtools.figure_tabs(
 
 ```{python}
 #| label: fig-masse-salariale-ratios
-#| fig-cap: "Masse salariale du budget de l'État rapportée au PIB et aux dépenses de l'État, 1990-2025."
+#| fig-cap: "كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي وإلى نفقات الدولة، 1990-2025."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -102,26 +100,26 @@ import figtools
 figtools.figure_tabs(
     ms.fig_A(), ms.ratios_table(), "masse-salariale-ratios",
     slug="fig_masse_salariale_ratios",
-    caption="Masse salariale du budget de l'État rapportée au PIB et aux dépenses de l'État, 1990-2025",
+    caption="كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي وإلى نفقات الدولة، 1990-2025",
     note_lecture=(
-        "**En bas**, la part de la masse salariale dans les **dépenses totales** de "
-        "l'État : elle ne fait intervenir aucun PIB, c'est la mesure à comparer d'abord, "
-        "sous la réserve de deux reclassements de la masse salariale, en 1996 et en 2000, "
-        "décrits dans le texte. **En haut**, la part du **PIB** : le trait s'interrompt "
-        "chaque fois que le PIB change de source ou de base, et la base de chaque segment "
-        "est écrite au-dessus du cadre.\n\n"
-        "**Le PIB employé.** 1990-1996 : ministère des Finances, base 1983 (présumée pour "
-        "1990-1991). 1997-2001 : base 1997, rétropolée par l'INS. 2002-2004 et 2025 : "
-        "valeurs propres au ministère des Finances, base non précisée par la source "
-        "(« n. r. »). 2005-2009 : base 1997. 2010-2024 : INS, base 2015, rétropolée par "
-        "l'INS pour 2010-2014. Un point creux signale un PIB rétropolé.\n\n"
-        "**Les ruptures de série** (traits verticaux : 1997, 2002, 2005, 2010, 2025) ne "
-        "sont pas corrigées, et les bases ne sont pas raccordées : la part du PIB se "
-        "compare à l'intérieur d'un segment, non de part et d'autre d'un trait. La baisse "
-        "de 1996 à 1997 et le creux de 2010 tiennent au relèvement du PIB par le changement "
-        "de base (+ 9,8 % puis + 4,9 %) ; voir l'[annexe sur le PIB]"
+        "**في الأسفل**، حصة كتلة الأجور من **إجمالي نفقات** الدولة: لا يدخل فيها أي "
+        "ناتج محلي إجمالي، وهي المقياس الذي يُقارَن أولاً، مع التحفظ المتعلق بإعادتي "
+        "تصنيف كتلة الأجور، في 1996 و2000، المذكورتين في النص. **في الأعلى**، حصة "
+        "**الناتج المحلي الإجمالي**: ينقطع الخط كلما تغيّر مصدر الناتج المحلي الإجمالي "
+        "أو سنة أساسه، وسنة أساس كل مقطع مكتوبة فوق الإطار.\n\n"
+        "**الناتج المحلي الإجمالي المعتمد.** 1990-1996: وزارة المالية، أساس 1983 (مفترض "
+        "بالنسبة إلى 1990-1991). 1997-2001: أساس 1997، أعاد المعهد الوطني للإحصاء "
+        "احتسابه للماضي. 2002-2004 و2025: قيم خاصة بوزارة المالية، لا يحدد المصدر "
+        "سنة أساسها («غ. م.»). 2005-2009: أساس 1997. 2010-2024: المعهد الوطني للإحصاء، "
+        "أساس 2015، أعاد المعهد احتسابه للماضي بالنسبة إلى 2010-2014. وتشير النقطة "
+        "المجوفة إلى ناتج محلي إجمالي مُعاد احتسابه للماضي.\n\n"
+        "**انقطاعات السلسلة** (خطوط عمودية: 1997، 2002، 2005، 2010، 2025) غير مصححة، "
+        "والأساسات غير موصولة: فحصة الناتج المحلي الإجمالي تُقارَن داخل المقطع الواحد، "
+        "لا على جانبي الخط. ويعود تراجع 1996 إلى 1997 وانخفاض 2010 إلى ارتفاع الناتج "
+        "المحلي الإجمالي بفعل تغيير سنة الأساس (+ 9,8 % ثم + 4,9 %)؛ انظر [الملحق المتعلق "
+        "بالناتج المحلي الإجمالي]"
         "(../../fr/annexe-pib.html#sec-pib-ruptures).\n\n"
-        "Périmètre : budget de l'État, hors entreprises publiques ; valeurs courantes."
+        "النطاق: ميزانية الدولة، دون المنشآت العمومية؛ قيم جارية."
     ),
     generated="{{< meta date >}}",
 )
@@ -133,27 +131,28 @@ figtools.figure_tabs(
 
 ```{python}
 #| label: fig-masse-salariale-reconciliation
-#| fig-cap: "Masse salariale du budget de l'État rapportée au PIB de la base 1997 et au PIB de la base 2015, et parts rapportées par la Banque mondiale et le FMI, 2010-2020."
+#| fig-cap: "كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي بأساس 1997 وإلى الناتج المحلي الإجمالي بأساس 2015، والحصص التي أوردها البنك الدولي وصندوق النقد الدولي، 2010-2020."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import masse_salariale as ms
 ms.figure_B(
-    caption="Masse salariale du budget de l'État rapportée au PIB de la base 1997 et au PIB de la base 2015, et parts rapportées par la Banque mondiale et le FMI, 2010-2020",
+    caption="كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي بأساس 1997 وإلى الناتج المحلي الإجمالي بأساس 2015، والحصص التي أوردها البنك الدولي وصندوق النقد الدولي، 2010-2020",
     note_lecture=(
-        "Les deux courbes rapportent la **même masse salariale** — celle du budget de "
-        "l'État — au PIB que l'INS a publié dans chacune des deux bases : base 1997 "
-        "(dite « 2010 » par le FMI) de 2010 à 2017, base 2015 de 2010 à 2020, rétropolée "
-        "par l'INS pour 2010-2014 (points creux). Rien n'est calculé en base 1997 après "
-        "2017 (zone grisée) : l'INS n'a rien publié dans cette base pour ces années.\n\n"
-        "**FMI** (croix rouge, 2020, administration centrale) : le Fonds rapporte la masse "
-        "salariale au PIB que l'INS publiait aux prix courants et aux prix constants de "
-        "2010, selon le système de comptabilité nationale de 1993, c'est-à-dire la base "
-        "1997 — il n'existe pas de PIB aux prix courants « en base 2010 » ; pour 2020, ce "
-        "PIB est une estimation, l'INS n'ayant rien publié dans cette base.\n\n"
-        "**Banque mondiale** (plus rouge, 2017, administration centrale et régionale) : la "
-        "base du PIB employé n'est pas précisée ici.\n\n"
-        "Voir l'[annexe sur le PIB](../../fr/annexe-pib.html#pib-base-2015)."
+        "ينسب المنحنيان **كتلة الأجور نفسها** — كتلة أجور ميزانية الدولة — إلى الناتج "
+        "المحلي الإجمالي الذي نشره المعهد الوطني للإحصاء بكل من الأساسين: أساس 1997 "
+        "(الذي يسميه صندوق النقد الدولي «2010») من 2010 إلى 2017، وأساس 2015 من 2010 "
+        "إلى 2020، أعاد المعهد احتسابه للماضي بالنسبة إلى 2010-2014 (نقاط مجوفة). ولا "
+        "يُحتسب شيء بأساس 1997 بعد 2017 (المنطقة الرمادية): إذ لم ينشر المعهد شيئاً "
+        "بهذا الأساس لهذه السنوات.\n\n"
+        "**صندوق النقد الدولي** (علامة × حمراء، 2020، الإدارة المركزية): ينسب الصندوق كتلة "
+        "الأجور إلى الناتج المحلي الإجمالي الذي كان المعهد الوطني للإحصاء ينشره بالأسعار "
+        "الجارية وبالأسعار الثابتة لسنة 2010، وفق نظام الحسابات القومية لسنة 1993، أي "
+        "أساس 1997 — فلا يوجد ناتج محلي إجمالي بالأسعار الجارية «بأساس 2010»؛ وبالنسبة "
+        "إلى 2020، فهذا الناتج تقدير، إذ لم ينشر المعهد شيئاً بهذا الأساس.\n\n"
+        "**البنك الدولي** (علامة + حمراء، 2017، الإدارة المركزية والجهوية): لا تُحدَّد هنا "
+        "سنة أساس الناتج المحلي الإجمالي المعتمد.\n\n"
+        "انظر [الملحق المتعلق بالناتج المحلي الإجمالي](../../fr/annexe-pib.html#pib-base-2015)."
     ),
     generated="{{< meta date >}}",
 )

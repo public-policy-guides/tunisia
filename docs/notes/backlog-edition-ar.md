@@ -5,6 +5,64 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **18/12 — Inventaire du français resté visible dans l'AR rendu** (désormais `socle-traduire controle --rendu
+  --csv F`, sur `site/_site/ar` ; hors code, bibliographie, glossaires, navigation). `socle-traduire controle` dit
+  « 0 bloc non traduit » : **angle mort** — il ne voit ni les cellules de tableaux, ni les chaînes Python
+  (`caption=`, `note_lecture=`), ni le contenu engendré depuis les données. Constat : **3 584 éléments dans
+  37 pages** : 3 331 `td`, 16 `th`, 237 `p`/`li` (162 uniques ; liste : `--csv`).
+  - Prose (`p`/`li`) : surtout `marche_travail/_annexe_conventions` (62) et `_conventions` (32),
+    `compensation/_electricite_gaz` (27), `_timbre_enregistrement` (18), `compensation/_transport` (16),
+    `_produits_base` (15) ; notes de lecture des figures (`remunerations_publiques/index` l. 105-124, 143-156 :
+    blocs `note_lecture` entiers, pas seulement les lignes déjà notées ; `fiscalite/_tva` l. 1040-1140).
+  - Tableaux tenus à la main, colonnes 1-3 (date, nature, texte) en français : ≈ 95 lignes dans
+    `_timbre_enregistrement` (530-539, 588-593, 651-666, 688-693, 713-723 — toute la table r-te-tua, pas la
+    seule ligne 2020), `remunerations_publiques/_fonctions_politiques`, `marche_travail/_negociations`,
+    `prestations_sociales/_autres_risques`.
+  - Tableaux engendrés (`td`, l'essentiel) : `compensation/*` (≈ 2 200), `retraites/_secteur_prive` (196),
+    `_tva` (155) : intitulés de textes (« Décret n° … fixant … ») et sources des onglets « Données », tirés
+    des paramètres et CSV à libellés français → demande des libellés arabes dans les données (même problème
+    que `vue-comptes` et les pages A1).
+  - **Décision attendue** : ordre et moyens — (A) prose et tableaux à la main d'abord (redacteur, ≈ 260
+    éléments), engendrés ensuite ; (B) d'abord l'outil au socle (`controle --rendu`) pour mesurer et bloquer
+    les régressions, puis A ; (C) admettre le français des intitulés de textes engendrés (titres officiels
+    FR), ne traduire que prose et sources. Recommandé : B puis A, C pour les intitulés JORT sans version
+    arabe relevée.
+  - **Décision utilisateur (18/12) : B puis A.** Fait, non commité :
+    - B : socle `socle-traduire controle --rendu [--csv F] [--seuil N]` (`src/socle/traduction/rendu.py`,
+      clés `[traduction] rendu*`, `seuil_rendu` = -1 par défaut ; 6 tests ; 1 007 passed). Retrouve 3 586 / 37.
+      Limites : cible latine = critère de ratio de mots-outils (listes fr/en/es/pt/it/de seulement) ; cellules
+      de moins de 6 mots jamais signalées ; ruff : 7 erreurs antérieures (dont `terminologie.py` UP033, `cli.py`).
+      Après le lot A et rendu des 6 volumes : **3 563 éléments (3 338 tableau, 225 prose) dans 36 pages**, tous
+      engendrés ; golden recapturé (10 pages AR, texte de cellules seulement) ; socle-verifier-tout OK.
+    - A (sources AR écrites à la main) : `_timbre_enregistrement` (8 tableaux, ≈ 85 lignes), `_tva` et
+      `remunerations_publiques/index` (légendes et notes de lecture), `_fonctions_politiques` (25 dates),
+      `_impot_revenu` (3 lignes Source), `_regime_indiciaire`, `_negociations`, `_autres_risques`,
+      `_secteur_prive` (colonne décret des tableaux de revalorisation), `_produits_base`, `_electricite_gaz`.
+      Corrections au passage : mots corrompus (cyrillique « الحні », hébreu « الأجירים »), « juin » rendu جويلية
+      (3 fois), `_negociations` l. 99 « 0,124 » → 0,224, l. 90 phrase fausse « تمت الترجمة لغاية المجموعة »
+      retraduite, l. 97 « المُزالة » → « التي زيدت » ; **contresens « au plus tôt » = « في أقصى تقدير » (= au plus
+      tard)** corrigé en « على أقرب تقدير » (19 occurrences : `_droits_douane`, `_timbre_enregistrement`,
+      `_logement_social`, `_regime_statutaire_autonome`) ; laissé là où le FR dit « au plus tard » ou « au plus ».
+      Parité inchangée sur tous les chapitres touchés.
+  - **Reste : contenu engendré (≈ 3 300 éléments, aucun dans les .qmd AR).** Sources :
+    - modules de figures copies identiques du FR (le registre de traduction les suit comme dépendances) :
+      `compensation/figures/{tableaux,compensation,transcriptions,electricite,produits_base,transport}.py`,
+      `fiscalite/figures/{timbre_montants,timbre_enregistrement,tva,tva_ecart,tva_regimes,droits_douane,
+      depenses_fiscales_total}.py`, `figures/conventions.py`, `prestations_sociales/figures/assistance.py` :
+      titres d'onglets « Sources », libellés de vues, notes « Dinars de 2025 … », légendes par défaut.
+      → il faut un mécanisme de langue (paramètre `lang`/clé `ar`, ou arguments `caption=`/`note_lecture=`
+      passés par la cellule AR), à faire FR et AR ensemble ; voir `figtools._lang()`.
+    - données : `figdata/*.yml` / `*.csv.yml` (titre, champ, réserves, notes de monnaie),
+      `data/seriescache/catalog.snapshot.yml` (`_salaire_minimum`, `_temps_travail`, `_regimes_incitation`
+      FOPRODI/FONAPRA, `_patrimoine_immobilier` via `figtools_riche.py` du socle) ; tableaux instantanés
+      `tables/droit_consommation_{specifiques_1988,alcools,petroliers}.md` ; intitulés de paramètres (liens
+      parameters.tn.tax-benefit.org) ; notices `references.json` AR (décret 2026-63, titres de textes).
+    - Choix C (intitulés officiels FR gardés faute de version arabe relevée) toujours à trancher pour ce lot.
+  - **Relecture arabophone** : (ط.م.ب) / (أ.ط.م.ب) pour tep / ktep, « (محسوبة) », « دون اعتبار الأداءات »
+    (hors taxes), « زيادة تُعتبر » (hausse assimilée), « المرسوم » dans `_secteur_prive` contre « الأمر » ailleurs
+    (à harmoniser), mise en place التركيز / إرساء (à harmoniser), constat معاينة, étape d'ensemble المرحلة
+    الشاملة, fonds de concours الأموال المشاركة, n. r. « غ. م. », idem نفس القاعدة, « على أقرب تقدير ».
+
 - **15/12 (non commité : git bloqué dans la session)** — défauts trouvés par les nouveaux contrôles du socle :
   - `finances_locales/_histoire` : ouverture de la chronologie « Loi organique des communes… 1985-2008 » remplacée
     par un titre `## … {#sec-fl-hist-modifs-communes}` (cause des 2 avertissements « fenced div » du rendu AR) →
