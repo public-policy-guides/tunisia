@@ -172,3 +172,13 @@ Cliquet à 160 au 19/12.
   `figures/fne_budget.py`, dinars courants et de 2025) et `tbl-mt-pe-fne-lf` en `.controle-source` ; `mt-pe-fne-postes`,
   `mt-pe-contrats`, `mt-pe-indemnites` en `.tableau-prose` ; `_negociations` `mt-non-couverts` en `.tableau-prose`
   (majorations par round, en fourchettes : pas une série de niveaux). Cliquet à 124.
+- (19/12, après-midi) petits volumes fr. `.tableau-prose` : cotisations `_maladie` `amu-rsna`, `amu-regimes`,
+  `_pensions` `pensions-rsna`, `quote-part-rsna` (taux courts, colonnes de texte et de lecture) ; santé `_histoire`
+  `sante-histoire-structures`, `-personnel` ; retraites `_secteur_public` `cnrps-rav-financement`, `-excedents`,
+  `-departs` ; transport `_aerien_maritime` `transport-am-sonotrak`, `-ommp`, et `_depense` deux tableaux sans légende
+  (crédits par nature 2017-2021, crédits 2011-2013) entourés de `::: {.tableau-prose}` ; finances locales
+  `_transferts` `fl-fccl-prelevements`, `fl-fccl-criteres`, `fl-perequation-base` ; agriculture `_depense` tableau
+  sans légende 2014-2018 entouré de `::: {.tableau-prose}` ; informel `_estimations` `inf-est-femmes-salaires`.
+  `.controle-source` : échanges `echanges-facon`, `echanges-d7` (passage et rapprochement) ; investissement
+  `invest-etat-rubriques` (passage du budget aux comptes) ; santé `sante-histoire-cnss` (extrait de la série tracée au
+  livre Retraites, lien `../retraites/index.html#fig-effectifs-cnss` ajouté à la légende). Cliquet à 102.

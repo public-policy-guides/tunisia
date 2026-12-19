@@ -52,18 +52,10 @@ site/ar/retraites/_secteur_public.qmd:
   serie: 3
 site/ar/sante/_histoire.qmd:
   serie: 3
-site/fr/agriculture/_depense.qmd:
-  serie: 1
 site/fr/annexe-budget-etat.qmd:
   serie: 2
 site/fr/annexe-pib.qmd:
   serie: 3
-site/fr/cotisations_sociales/_maladie.qmd:
-  parametre_date: 1
-  serie: 1
-site/fr/cotisations_sociales/_pensions.qmd:
-  parametre_date: 1
-  serie: 1
 site/fr/dev-qa-annees.qmd:
   serie: 3
 site/fr/dev-qa-d61.qmd:
@@ -76,27 +68,11 @@ site/fr/dev-qa-secteurs.qmd:
   serie: 1
 site/fr/dev-qa-tva.qmd:
   serie: 1
-site/fr/echanges/index.qmd:
-  serie: 2
 site/fr/education/_aides.qmd:
   serie: 1
 site/fr/entreprises_publiques/_restructuration.qmd:
-  serie: 1
-site/fr/finances_locales/_transferts.qmd:
-  serie: 3
-site/fr/informel/_estimations.qmd:
-  serie: 1
-site/fr/investissement/index.qmd:
   serie: 1
 site/fr/remunerations_publiques/_regime_statutaire_autonome.qmd:
   serie: 1
 site/fr/remunerations_publiques/index.qmd:
   serie: 1
-site/fr/retraites/_secteur_public.qmd:
-  serie: 3
-site/fr/sante/_histoire.qmd:
-  serie: 3
-site/fr/transport/_aerien_maritime.qmd:
-  serie: 2
-site/fr/transport/_depense.qmd:
-  serie: 2

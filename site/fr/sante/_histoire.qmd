@@ -23,7 +23,7 @@ L'extension du réseau se mesure aux structures publiques. Selon Ben Cheikh et A
 | Hôpitaux de circonscription | 31 | 99 | 121 |
 | Ensemble | 52 | 141 | 182 |
 
-: Évolution du nombre de structures hospitalières du ministère de la Santé publique, 1956, 1987 et 2004. Source : Ben Cheikh et Achour, d'après « 50 ans d'indépendance », ministère de la Santé publique [@bencheikh-achour2006-indicateurs, p. 10]. {#tbl-sante-histoire-structures}
+: Évolution du nombre de structures hospitalières du ministère de la Santé publique, 1956, 1987 et 2004. Source : Ben Cheikh et Achour, d'après « 50 ans d'indépendance », ministère de la Santé publique [@bencheikh-achour2006-indicateurs, p. 10]. {#tbl-sante-histoire-structures .tableau-prose}
 
 L'effort de formation des IV^e^ et V^e^ plans se lit dans les effectifs de santé. Toujours selon la même source, le nombre de médecins — secteurs public et privé réunis — est multiplié par près de quatre entre 1976 et 1991, et celui des personnels paramédicaux par trois ; la répartition entre public et privé n'est pas donnée pour ces années [@bencheikh-achour2006-indicateurs, p. 10].
 
@@ -34,7 +34,7 @@ L'effort de formation des IV^e^ et V^e^ plans se lit dans les effectifs de sant�
 | Pharmaciens | 326 | 700 | 1 120 | 1 304 | 1 998 | 2 069 |
 | Dentistes | 176 | 320 | 525 | 811 | 1 380 | 1 884 |
 
-: Évolution des effectifs de santé, secteurs public et privé, 1976-2004. Source : Ben Cheikh et Achour, d'après « 50 ans d'indépendance », ministère de la Santé publique [@bencheikh-achour2006-indicateurs, p. 10]. {#tbl-sante-histoire-personnel}
+: Évolution des effectifs de santé, secteurs public et privé, 1976-2004. Source : Ben Cheikh et Achour, d'après « 50 ans d'indépendance », ministère de la Santé publique [@bencheikh-achour2006-indicateurs, p. 10]. {#tbl-sante-histoire-personnel .tableau-prose}
 
 La répartition de l'équipement lourd et des structures soumises aux normes du ministère relève d'un autre instrument, la [carte sanitaire](#g-carte-sanitaire), qui autorise et répartit scanners, appareils d'imagerie par résonance magnétique et postes d'hémodialyse. Les éditions mobilisées ici sont celles de 2002 et de 2004 [@bencheikh-achour2006-indicateurs, pp. 11-12].
 
@@ -60,7 +60,7 @@ La seule série annuelle continue pour cette période porte sur les assurés soc
 | 2007 | 1 673 047 | 454 605 |
 | 2008 | 1 828 995 | 478 666 |
 
-: Évolution des assurés sociaux actifs et des pensionnés de la CNSS, tous régimes, 2000-2008. Source : CNSS, *La CNSS en chiffres*, série « évolution des assurés sociaux, tous régimes ». {#tbl-sante-histoire-cnss}
+: Évolution des assurés sociaux actifs et des pensionnés de la CNSS, tous régimes, 2000-2008. Source : CNSS, *La CNSS en chiffres*, série « évolution des assurés sociaux, tous régimes ». Extrait de la série 2000-2020 tracée au livre « Retraites » ([figure des effectifs de la CNSS](../retraites/index.html#fig-effectifs-cnss)). {#tbl-sante-histoire-cnss .controle-source}
 
 <!-- TODO (bibliographe) : créer une entrée CSL (producteur CNSS, type dataset/report) pour la série « La CNSS en chiffres » ; en attendant, la série d'assurés et de pensionnés 2000-2008 est citée sans clé Pandoc (source : tunisia-data, data/processed/caisses/cnss_effectifs_2000_2020.csv ; fiche sources/cnss-donnees-statistiques.md). -->
 
