@@ -114,3 +114,20 @@ Même méthode que l'indemnité parlementaire (relevé `site/fr/remunerations_pu
   `tbl-ri-emplois-fonctionnels-evolution` → `.controle-source`.
 
 À reporter en ar : relevés traduits (colonne `texte`), cellules, classes. Cliquet à 200 au 19/12.
+
+## Éducation et entreprises publiques (19/12)
+
+Classes posées en fr (légende seule ; aucune donnée changée) — à reporter sur les tableaux ar homologues, s'ils
+existent (pas de volume ar `education` ni `entreprises_publiques` au 19/12 : report sans objet pour l'instant).
+
+- `.controle-source` (provenance de la figure citée) : `tbl-educ-boursiers` (`fig-educ-boursiers`),
+  `tbl-educ-superieur-contribution-1997` et `-2016` (`fig-educ-superieur-contribution`), `tbl-educ-ministeres`
+  (`fig-educ-depense-ministeres`), `tbl-educ-nature-educ` et `-sup` (`fig-educ-depense-nature`),
+  `tbl-educ-enseignants` (`fig-educ-enseignants`), `tbl-educ-eleves-court` et `-annuel` (`fig-educ-eleves`),
+  `tbl-ep-cdf` (`fig-ep-cdf`) ; `tbl-ep-cessions-ecarts` (rapprochement, sans figure).
+- `.tableau-prose` : `tbl-educ-droits-inscription`, `-repas-lit`, `-credits-offices`, `-nature-fp`, `-programmes`,
+  `-fp-cheque-programmes`, `-scolaire-cours` ; `tbl-ep-liste-rapports`, `-ttn-comptes-publies`,
+  `-liquidateurs-{patrimoine-foncier,stock,creances,materiels,reste}`, `-editions`, `-restr-banques`,
+  `-restr-transport`.
+
+Cliquet à 172 au 19/12.

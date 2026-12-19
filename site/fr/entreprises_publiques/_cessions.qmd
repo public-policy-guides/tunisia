@@ -73,7 +73,7 @@ Les annexes donnent, pour chaque tranche de recettes de la liquidation, le plafo
 | 800 001 à 1 250 000 | 1 % | 4 500 | 20 700 | 2 % | 9 000 | 33 500 | 3 % | 13 500 | 46 000 |
 | plus de 1 250 000 | 0,5 % |  |  | 1,5 % |  |  | 2,5 % |  |  |
 
-: Annexe I : patrimoine foncier du décret n° 2000-2280 {#tbl-ep-liquidateurs-patrimoine-foncier}
+: Annexe I : patrimoine foncier du décret n° 2000-2280 {#tbl-ep-liquidateurs-patrimoine-foncier .tableau-prose}
 
 | Recettes (D) | Normale : taux | montant | cumul | Moyenne : taux | montant | cumul | Difficile : taux | montant | cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -85,7 +85,7 @@ Les annexes donnent, pour chaque tranche de recettes de la liquidation, le plafo
 | 350 001 à 550 000 | 0,75 % | 1 500 | 6 125 | 1,75 % | 3 500 | 11 625 | 2,75 % | 5 500 | 13 888 |
 | plus de 550 000 | 0,5 % |  |  | 1 % |  |  | 2 % |  |  |
 
-: Annexe II : stock de marchandises du décret n° 2000-2280 {#tbl-ep-liquidateurs-stock}
+: Annexe II : stock de marchandises du décret n° 2000-2280 {#tbl-ep-liquidateurs-stock .tableau-prose}
 
 | Recettes (D) | Normale : taux | montant | cumul | Moyenne : taux | montant | cumul | Difficile : taux | montant | cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -98,7 +98,7 @@ Les annexes donnent, pour chaque tranche de recettes de la liquidation, le plafo
 | 250 001 à 400 000 | 2 % | 3 000 | 11 050 | 3 % | 4 500 | 10 050 | 5 % | 7 500 | 23 050 |
 | plus de 400 000 | 1,5 % |  |  | 2,5 % |  |  | 4,5 % |  |  |
 
-: Annexe III : recouvrement des créances du décret n° 2000-2280 {#tbl-ep-liquidateurs-creances}
+: Annexe III : recouvrement des créances du décret n° 2000-2280 {#tbl-ep-liquidateurs-creances .tableau-prose}
 
 | Recettes (D) | Normale : taux | montant | cumul | Moyenne : taux | montant | cumul | Difficile : taux | montant | cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -111,7 +111,7 @@ Les annexes donnent, pour chaque tranche de recettes de la liquidation, le plafo
 | 330 001 à 440 000 | 1,5 % | 1 650 | 8 938 | 2,5 % | 2 750 | 13 338 | 3,5 % | 3 850 | 17 738 |
 | plus de 440 000 | 1 % |  |  | 2 % |  |  | 3 % |  |  |
 
-: Annexe IV : matériels et équipements du décret n° 2000-2280 {#tbl-ep-liquidateurs-materiels}
+: Annexe IV : matériels et équipements du décret n° 2000-2280 {#tbl-ep-liquidateurs-materiels .tableau-prose}
 
 | Recettes (D) | Normale : taux | montant | cumul | Moyenne : taux | montant | cumul | Difficile : taux | montant | cumul |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -123,7 +123,7 @@ Les annexes donnent, pour chaque tranche de recettes de la liquidation, le plafo
 | 350 001 à 520 000 | 1,75 % | 2 975 | 11 250 | 2,25 % | 3 825 | 13 850 | 2,75 % | 4 675 | 16 450 |
 | plus de 520 000 | 1 % |  |  | 1,5 % |  |  | 2 % |  |  |
 
-: Annexe V : reste des recettes de liquidation du décret n° 2000-2280 {#tbl-ep-liquidateurs-reste}
+: Annexe V : reste des recettes de liquidation du décret n° 2000-2280 {#tbl-ep-liquidateurs-reste .tableau-prose}
 
 :::::
 
@@ -176,7 +176,7 @@ ep.tableau_cessions_annees(
 | 2007 | + 3 224 | BH + 4 027 ; SODASS, ferme Sidi Saâd 1, 799, absente du recueil ; arrondis − 4 |
 | 2008 | − 148 639 | absentes du recueil : STAR, augmentation de capital de 35 % au profit de Groupama, 132 000 ; Sousse Center (hôtel Boujaafar), bloc de 99,93 % du capital, 12 597 ; CST, usine de betterave à sucre, 2 200 ; EDIM, 99,874 % du capital, 1 020 ; Mateur Jalta, ferme 3, 822 |
 
-: Écarts du recueil des opérations avec le relevé annuel arrêté à 2009, 1998-2008, en milliers de dinars courants, et opérations qui les expliquent, d'après la liste des opérations de 1986 à 2009. Sources : Direction générale de la privatisation [@dgpv-recueil-operations ; @dgpv-recettes-annuelles-1987-2009 ; @dgpv-operations-1986-2009-ar] {#tbl-ep-cessions-ecarts}
+: Écarts du recueil des opérations avec le relevé annuel arrêté à 2009, 1998-2008, en milliers de dinars courants, et opérations qui les expliquent, d'après la liste des opérations de 1986 à 2009. Sources : Direction générale de la privatisation [@dgpv-recueil-operations ; @dgpv-recettes-annuelles-1987-2009 ; @dgpv-operations-1986-2009-ar] {#tbl-ep-cessions-ecarts .controle-source}
 
 ```{python}
 #| echo: false

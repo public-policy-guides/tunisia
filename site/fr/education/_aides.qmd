@@ -236,7 +236,7 @@ La scolarité publique est [gratuite](#g-gratuite-enseignement), mais la famille
 | 2010, au plus tôt le [18 août]{.insecable} ([décret de 2010](#r-educ-a-dr-2010)) | 2 | 5 | 4,2 | 10,6 |
 | année scolaire 2019-2020 ([décret de 2019](#r-educ-a-dr-2019)) | 4 | 8,600 | 5,3 | 11,4 |
 
-: Droits d'inscription, d'assurance et de bibliothèque dans l'enseignement scolaire public, par élève, 1992-2019 {#tbl-educ-droits-inscription tbl-colwidths="[32,17,17,17,17]"}
+: Droits d'inscription, d'assurance et de bibliothèque dans l'enseignement scolaire public, par élève, 1992-2019 {#tbl-educ-droits-inscription .tableau-prose tbl-colwidths="[32,17,17,17,17]"}
 
 Au primaire, le droit est un droit d'inscription ; au collège et au lycée, un droit unique d'inscription, d'assurance et de bibliothèque. Dinars de 2023 : voir @sec-educ-aides-vue. Les droits de l'École internationale de Tunis, fixés par des décrets propres ([décret n° 99-2025 du 13 septembre 1999](#r-educ-a-dr-eit-1999) ; [décret gouvernemental n° 2018-787 du 21 septembre 2018](#r-educ-a-dr-eit-2018), frais d'inscription, de scolarité et de demi-pension), relèvent d'un régime particulier, hors du droit commun.
 
@@ -345,7 +345,7 @@ Le régime de sécurité sociale des étudiants (soins et allocations familiales
 | II : sciences fondamentales | 40 | 60 | 130 | 150 | 128,8 | 193,1 | 418,5 | 482,8 |
 | III : ingénieur, techniques, médicales, agronomiques, architecture, beaux-arts | 60 | 80 | 200 | 200 | 193,1 | 257,5 | 643,8 | 643,8 |
 
-: Contribution des étudiants à compter de l'année universitaire 1997-1998, par groupe de disciplines ; inscription exceptionnelle : 40 D (128,8 D de 2023) ; concours de réorientation : 30 D (96,6 D de 2023) ([décret de 1997](./_superieur.html#r-educ-h-1997), art. 2, 6 et 6 bis nouveaux) {#tbl-educ-superieur-contribution-1997}
+: Contribution des étudiants à compter de l'année universitaire 1997-1998, par groupe de disciplines ; inscription exceptionnelle : 40 D (128,8 D de 2023) ; concours de réorientation : 30 D (96,6 D de 2023) ([décret de 1997](./_superieur.html#r-educ-h-1997), art. 2, 6 et 6 bis nouveaux) : provenance de @fig-educ-superieur-contribution {#tbl-educ-superieur-contribution-1997 .controle-source}
 
 | Domaine | Licence<br>(D par an) | Premier cycle<br>(D par an) | Deuxième cycle<br>(D par an) | Mastère<br>(D par an) | Doctorat<br>(D par an) | Licence<br>(D de 2023) | Premier cycle<br>(D de 2023) | Deuxième cycle<br>(D de 2023) | Mastère<br>(D de 2023) | Doctorat<br>(D de 2023) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -355,7 +355,7 @@ Le régime de sécurité sociale des étudiants (soins et allocations familiales
 | 7 : médecine, médecine dentaire, paramédical | 70 | 70 | 90 | 210 | 210 | 111,9 | 111,9 | 143,8 | 335,6 | 335,6 |
 | 8 : sciences agricoles, biotechnologie, environnement | 70 | 70 | 90 | 210 | 210 | 111,9 | 111,9 | 143,8 | 335,6 | 335,6 |
 
-: Contribution des étudiants à compter du décret de 2016, par domaine ; inscription exceptionnelle : 70 D (111,9 D de 2023) ; concours de réorientation : 50 D (79,9 D de 2023) ([décret de 2016](./_superieur.html#r-educ-h-2016-contribution), art. 2, 6 et 6 bis nouveaux) {#tbl-educ-superieur-contribution-2016}
+: Contribution des étudiants à compter du décret de 2016, par domaine ; inscription exceptionnelle : 70 D (111,9 D de 2023) ; concours de réorientation : 50 D (79,9 D de 2023) ([décret de 2016](./_superieur.html#r-educ-h-2016-contribution), art. 2, 6 et 6 bis nouveaux) : provenance de @fig-educ-superieur-contribution {#tbl-educ-superieur-contribution-2016 .controle-source}
 
 ::::
 
@@ -641,7 +641,7 @@ Trois [offices des œuvres universitaires](#g-office-oeuvres-universitaires), po
 | année universitaire 1992-1993 ([arrêté du 20 août 1992](#r-educ-a-ou-1992)) | non établi | | non établi | | 20 | 80,1 |
 | [2 février 2016]{.insecable} ([arrêtés du 18 janvier 2016](#r-educ-a-ou-2016)) | 0,200 | 0,320 | 10 | 16,0 | 30 | 47,9 |
 
-: Repas, lit et bourse d'hébergement des œuvres universitaires, 1992 et 2016 {#tbl-educ-repas-lit tbl-colwidths="[28,11,11,11,11,14,14]"}
+: Repas, lit et bourse d'hébergement des œuvres universitaires, 1992 et 2016 {#tbl-educ-repas-lit .tableau-prose tbl-colwidths="[28,11,11,11,11,14,14]"}
 
 Dinars de 2023 : voir @sec-educ-aides-vue. Les prix du repas et du lit avant 2016 ne sont pas identifiés ici.
 
@@ -732,7 +732,7 @@ fd.onglets(
 | 2015-2016 | 278 777 | 103 319 | 37,1 % |
 | 2016-2017\* | 250 000 | 84 000 | 33,6 % |
 
-: Étudiants et boursiers de la bourse nationale en Tunisie, 2008-2009 à 2016-2017 {#tbl-educ-boursiers}
+: Étudiants et boursiers de la bourse nationale en Tunisie, 2008-2009 à 2016-2017 : provenance de @fig-educ-boursiers {#tbl-educ-boursiers .controle-source}
 
 Source : budget de 2017 du ministère de l'Enseignement supérieur et de la Recherche scientifique, tableau de l'évolution du nombre d'étudiants et de bourses universitaires en Tunisie [@budget-mesrs-2017, p. 33] ; le budget de 2016 donne la même table jusqu'en 2015-2016 [@budget-mesrs-2016, p. 25]. \* Chiffres ronds, absents du budget de 2016 : probablement une prévision. Le régime de 2012, en vigueur à partir de l'année universitaire 2011-2012, s'applique rétroactivement à cette année-là (@sec-educ-bourse-nationale).
 
@@ -764,7 +764,7 @@ Sources : budgets du ministère de l'Enseignement supérieur et de la Recherche 
 | Centre | 4,600 | 3,882 | 7,35 | 5,89 |
 | Sud | 3,740 | 3,977 | 5,98 | 6,03 |
 
-: Subventions de gestion aux offices des œuvres universitaires, programme des services universitaires, budget de 2017 {#tbl-educ-credits-offices}
+: Subventions de gestion aux offices des œuvres universitaires, programme des services universitaires, budget de 2017 {#tbl-educ-credits-offices .tableau-prose}
 
 Source : @budget-mesrs-2017 [p. 91].
 

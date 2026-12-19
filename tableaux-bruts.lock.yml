@@ -92,27 +92,8 @@ site/fr/echanges/index.qmd:
   serie: 2
 site/fr/education/_aides.qmd:
   parametre_date: 1
-  serie: 9
-site/fr/education/_depense.qmd:
-  serie: 6
-site/fr/education/_formation_professionnelle.qmd:
-  serie: 1
-site/fr/education/_histoire.qmd:
-  serie: 2
-site/fr/education/_scolaire.qmd:
-  serie: 1
-site/fr/entreprises_publiques/_annexe_liste.qmd:
-  serie: 1
-site/fr/entreprises_publiques/_autres_entreprises.qmd:
-  serie: 1
-site/fr/entreprises_publiques/_cessions.qmd:
-  bareme: 5
-  serie: 1
-site/fr/entreprises_publiques/_emploi_comptes.qmd:
-  serie: 1
-site/fr/entreprises_publiques/_restructuration.qmd:
   serie: 3
-site/fr/entreprises_publiques/_statut.qmd:
+site/fr/entreprises_publiques/_restructuration.qmd:
   serie: 1
 site/fr/entreprises_publiques/_transports.qmd:
   serie: 2

@@ -173,7 +173,7 @@ fd.onglets(
 | 2022 | 6 562 366 | 271 430 | 1 738 859 | 92 336 | « - » | 79 570 | 339 931 | 405 | 84 665 | 8 782 | avant-dernière année de l'édition | 2019-2023 (269 / 271) |
 | 2023 | 6 525 584 | 497 932 | 1 857 135 | 194 533 | « - » | 10 887 | 376 030 | 1 917 | 94 851 | 12 674 | provisoire (dernière année de l'édition) | 2019-2023 (269 / 271) |
 
-: Dépense de l'État par ministère, gestion (G, tableau 16.8) et développement (D, tableau 16.10), en milliers de dinars courants, 1997-2023 ; recherche hors total {#tbl-educ-ministeres}
+: Dépense de l'État par ministère, gestion (G, tableau 16.8) et développement (D, tableau 16.10), en milliers de dinars courants, 1997-2023 ; recherche hors total : provenance de @fig-educ-depense-ministeres {#tbl-educ-ministeres .controle-source}
 
 Source : [@ins-annuaire-statistique]. « - » : tiret imprimé dans la source ; case vide : la ligne n'existe pas dans l'édition retenue. Les colonnes de la recherche sont hors total : elles n'entrent dans aucune somme ni aucune part du chapitre. Libellés et périmètres au @tbl-educ-perimetre. Les montants en dinars de 2023 sont dans l'onglet « Données » de la @fig-educ-depense-ministeres.
 
@@ -238,7 +238,7 @@ fd.onglets(
 | 2022 | « Education » | 6 118 380 | 347 711 | 96 275 | 2018-2022 (268) |
 | 2023 | « Education » | 6 093 395 | 360 448 | 71 741 | 2019-2023 (270) |
 
-: Éducation : dépense de gestion par nature, en milliers de dinars courants {#tbl-educ-nature-educ}
+: Éducation : dépense de gestion par nature, en milliers de dinars courants : provenance de @fig-educ-depense-nature {#tbl-educ-nature-educ .controle-source}
 
 | Année | Libellé imprimé | Rémunérations<br>publiques | Biens et services<br>(moyens des services) | Autres dépenses<br>(interventions) | Édition (p.) |
 |---|---|---:|---:|---:|---|
@@ -261,7 +261,7 @@ fd.onglets(
 | 2022 | « Enseignement supérieur » | 1 411 034 | 88 034 | 239 791 | 2018-2022 (268) |
 | 2023 | « Enseignement supérieur » | 1 484 608 | 131 059 | 241 469 | 2019-2023 (270) |
 
-: Enseignement supérieur : dépense de gestion par nature, en milliers de dinars courants {#tbl-educ-nature-sup}
+: Enseignement supérieur : dépense de gestion par nature, en milliers de dinars courants : provenance de @fig-educ-depense-nature {#tbl-educ-nature-sup .controle-source}
 
 | Année | Libellé imprimé | Rémunérations<br>publiques | Biens et services<br>(moyens des services) | Autres dépenses<br>(interventions) | Édition (p.) |
 |---|---|---:|---:|---:|---|
@@ -269,7 +269,7 @@ fd.onglets(
 | 2012 | « Formation Professionnelle » | 152 254 | 10 817 | 531 | 2008-2012 (278) |
 | 2020 | « Formation Professionnelle » | 391 531 | 21 028 | 958 | 2016-2020 (268) |
 
-: Formation professionnelle : dépense de gestion par nature, en milliers de dinars courants {#tbl-educ-nature-fp}
+: Formation professionnelle : dépense de gestion par nature, en milliers de dinars courants {#tbl-educ-nature-fp .tableau-prose}
 
 Source : [@ins-annuaire-statistique], tableau 16.9 « Dépenses du titre I par catégorie et département ». Chaque année est la plus récente de son édition. Les parts calculées, et la ligne de la recherche scientifique (2005-2017), hors total, sont dans l'onglet « Données » de la @fig-educ-depense-nature.
 
@@ -292,7 +292,7 @@ Dans le budget par [programmes](#g-programme-budgetaire), le ministère de l'Éd
 | Ens. sup., P4 : pilotage et appui | 44 305 | 86 082 | 60 328 | 110 459 | 57 331 | 99 522 |
 | Formation professionnelle et emploi : formation | 228 275 | 443 524 | 263 043 | 481 627 | 254 639 | 442 033 |
 
-: Dépense des ministères de l'Éducation, de l'Enseignement supérieur et de la Formation professionnelle par programme, crédits de paiement, en milliers de dinars courants et de 2023, 2012-2014 {#tbl-educ-programmes}
+: Dépense des ministères de l'Éducation, de l'Enseignement supérieur et de la Formation professionnelle par programme, crédits de paiement, en milliers de dinars courants et de 2023, 2012-2014 {#tbl-educ-programmes .tableau-prose}
 
 Sources : [@mineducation-pap-2014, tableau 2, p. 6; @mesrs-pap-2014, tableau 2, p. 14; @mfpe-pap-2014, p. 7] ; dinars de 2023 : indice des prix à la consommation [@bct-ra; @ins-annuaire]. Le programme de la recherche scientifique est donné hors total : il n'entre dans aucune somme ni aucune part du chapitre. Les crédits de l'Éducation et de l'Enseignement supérieur sont hors ressources propres ; ceux du programme de la formation professionnelle comprennent le Fonds national de l'emploi et les ressources propres des établissements (note du tableau de la mission).
 
@@ -389,7 +389,7 @@ fd.onglets(
 | 2022-2023 | 73 672 | 73 567 | 23 526 | 2019-2023 (43) |
 | 2023-2024 | 72 213 | 70 695 | 23 545 | 2019-2023 (43) |
 
-: Enseignants de l'enseignement public par cycle, 1995-1996 à 2023-2024 {#tbl-educ-enseignants}
+: Enseignants de l'enseignement public par cycle, 1995-1996 à 2023-2024 : provenance de @fig-educ-enseignants {#tbl-educ-enseignants .controle-source}
 
 Source : [@ins-annuaire-statistique], chapitre « Enseignement et culture » (chapitre 3 avant 2005), tableau des données générales de l'enseignement ; sources citées : ministère de l'Éducation, ministère de l'Enseignement supérieur et de la Recherche scientifique. Chaque année scolaire est prise dans l'édition la plus récente qui la contient. Le préscolaire et la formation professionnelle ne sont pas dans ce tableau.
 
