@@ -1,13 +1,52 @@
-# Relevé : Fonds national de l'emploi et fonds de la formation au budget de l'État, 2011-2025.
-# Valeurs lues (jamais calculées) dans le tableau des comptes spéciaux du Trésor des lois de finances
-# (prévisions), les rapports du ministère des Finances sur le budget de l'État (dotations) et les lois
-# de règlement (excédents transférés). Transcrit du tableau tbl-mt-pe-fne-lf de _politiques_emploi.qmd
-# (19/12/2026). Pages des lois de finances 2012-2020 non relevées (TODO documentaliste du chapitre).
-source: tbl-mt-pe-fne-lf
+# Manifeste du relevé du Fonds national de l'emploi et du fonds de la formation au budget de l'État.
+#
+# Fichier TENU À LA MAIN — il n'est produit par aucun générateur. Il accompagne fne-lf.csv, que
+# lit site/fr/marche_travail/figures/fne_budget.py (figure fig-mt-pe-fne-lf).
+#
+# D'OÙ VIENNENT LES VALEURS. Transcrites le 19/12/2026 du tableau tbl-mt-pe-fne-lf de
+# _politiques_emploi.qmd, qui les lit dans le tableau des comptes spéciaux du Trésor des lois de
+# finances (prévisions), les rapports du ministère des Finances sur le budget de l'État
+# (dotations) et les lois de règlement (excédents transférés). Valeurs lues, jamais calculées.
+
+format: long
+cle_de_ligne: [annee, mesure]
+
 colonnes:
-  annee: exercice
-  mesure: fne_prevision_lf | formation_prevision_lf | fne_dotation_rapport | fne_excedent_transfere
+  annee: exercice budgétaire
+  mesure: fne_prevision_lf (prévision de la loi de finances), formation_prevision_lf, fne_dotation_rapport (dotation citée par le rapport sur le budget), fne_excedent_transfere (excédent transféré au budget par la loi de règlement ; dans les données, non tracé)
   valeur_md: millions de dinars courants
   cle: clé de citation
-  page: page ou article
+  page: page ou article, vide si la page n'est pas relevée
   remarque: réserve de la source
+
+sources:
+  - lf-2011
+  - lf-2012
+  - lf-2013
+  - lf-2014
+  - lf-2015
+  - lf-2016
+  - lf-2017
+  - lf-2018
+  - loi2018-56-lf2019
+  - lf-2020
+  - minfin-rapport-budget-2022
+  - minfin-rapport-budget-2024
+  - minfin-rapport-budget-2025
+  - loi2018-49
+  - loi2024-18
+  - loi2024-19
+
+couverture: PARTIELLE dans le temps
+couverture_detail: >-
+  Prévisions des lois de finances 2011-2020 ; dotations des rapports sur le budget 2022, 2024 et
+  2025 ; aucune valeur pour 2021 et 2023, ni pour le fonds de la formation en 2016 ; excédents
+  transférés 2016-2018.
+
+reserves:
+  pages_lf: >-
+    Les pages des tableaux des lois de finances 2012 à 2020 ne sont connues qu'à une page près
+    et ne sont pas relevées (TODO documentaliste du chapitre).
+  excedent_2016: >-
+    L'excédent de 2016 (324,1 MD) est donné « sous réserve » : l'intitulé de la colonne de la
+    loi n° 2018-49 reste à vérifier.
