@@ -51,7 +51,7 @@ Depuis le 5 janvier 1999, l'État prend à sa charge, dans la limite de 549 MD, 
 
 ## 2003-2011 : le fonds financé par les jetons de présence, puis sans dépense {#sec-ep-restr-fonds-serie}
 
-De 2003 à 2010, la loi de finances verse chaque année au fonds une part du compte où l'État encaisse les frais de contrôle financier, les jetons de présence et les tantièmes qui lui reviennent : 13 MD en 2003, 30 MD en 2005, 43, 34, 33 et 20 MD de 2007 à 2010. Le fonds dépense de 31 à 98 MD par an de 2004 à 2011 (@tbl-ep-restr-fonds) ; aucune dépense n'est inscrite à son compte ensuite.
+De 2003 à 2010, la loi de finances verse chaque année au fonds une part du compte où l'État encaisse les frais de contrôle financier, les jetons de présence et les tantièmes qui lui reviennent : 13 MD en 2003, 30 MD en 2005, 43, 34, 33 et 20 MD de 2007 à 2010. Le fonds dépense de 31 à 98 MD par an de 2004 à 2011, de 1,1 % de la dépense de l'État hors dette en 2004 à 0,25 % en 2011 (@fig-ep-restr-fonds) ; aucune dépense n'est inscrite à son compte ensuite.
 
 | Gestion | Prélèvement autorisé sur le compte des jetons de présence | Texte |
 |---|---:|---|
@@ -66,20 +66,32 @@ De 2003 à 2010, la loi de finances verse chaque année au fonds une part du com
 
 <!-- RECHERCHE r-ep-fonds-restructuration-prelevements : prélèvements des gestions 2004, 2006 et 2011 (voir docs/recherches.yml) -->
 
+```{python}
+#| label: fig-ep-restr-fonds
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import fonds_restructuration as frc
+frc.figure(
+    caption=("Fonds de restructuration du capital des entreprises publiques : recettes de l'année et dépenses ordonnancées, en part de la dépense de l'État, gestions 2004-2011"),
+    note_lecture=("Recettes de l'année hors excédent reporté et dépenses ordonnancées du fonds, lues dans les rapports de la Cour des comptes sur le projet de loi de règlement, rapportées à la dépense réalisée de l'État hors service de la dette de la même année. Les montants en millions de dinars courants, les prévisions et les excédents sont dans l'onglet « Données »."),
+)
+```
+
 | Gestion | Prévisions finales | Recettes de l'année | Prélèvement compté dans les recettes | Dépenses ordonnancées | Excédent en fin de gestion |
 |---|---:|---:|---|---:|---:|
 | 2004 | | 50,126 | — | 97,502 | 3,780 |
 | 2005 | 98,875 | 119,918 | oui : 30, avec 89,918 de privatisation | 98,875 | 24,823 |
 | 2006 | 63,863 | 61,949 | aucun transfert ; 60,146 de privatisation | 63,847 | 22,925 |
-| 2007 | 75,686 | 26,883 | non dit | 50,972 | |
+| 2007 | 75,686 | 26,883 | 43 annoncés (p. 30), supérieurs aux recettes de l'année | 50,972 | |
 | 2008 | | 64,450 | non dit | 84,635 | |
 | 2009 | 84,000 | 8,289 | non : le rapport l'exclut | 62,774 | |
 | 2010 | | 32,147 | non dit | 30,955 | |
 | 2011 | 93,000 | 44,043 | — | 42,784 | |
 
-: Fonds de restructuration du capital des entreprises publiques : prévisions, recettes de l'année hors excédent reporté, dépenses ordonnancées et excédent, en millions de dinars courants, gestions 2004-2011. La Cour des comptes intitule le fonds « des entreprises à participations publiques » à partir du rapport de 2007. Sources : Cour des comptes [@cdc-cloture-2005, p. 59, 69, 73-74 et 190 ; @cdc-cloture-2006, p. 52, 61, 63, 65 et 178 ; @cdc-cloture-2007, p. 29 et 93 ; @cdc-cloture-2009, p. 86 et 99 ; @cdc-cloture-2011, p. 103 et 120] {#tbl-ep-restr-fonds}
+: Fonds de restructuration du capital des entreprises publiques : prévisions, recettes de l'année hors excédent reporté, dépenses ordonnancées et excédent, en millions de dinars courants, gestions 2004-2011. La Cour des comptes intitule le fonds « des entreprises à participations publiques » à partir du rapport de 2007. Sources : Cour des comptes [@cdc-cloture-2005, p. 59, 69, 73-74 et 190 ; @cdc-cloture-2006, p. 52, 61, 63, 65 et 178 ; @cdc-cloture-2007, p. 29, 30 et 93 ; @cdc-cloture-2009, p. 86 et 99 ; @cdc-cloture-2011, p. 103 et 120]. Provenance de la @fig-ep-restr-fonds {#tbl-ep-restr-fonds .controle-source}
 
-<!-- TODO (documentaliste) : les pages citées du rapport de clôture de 2005 sont celles du fichier, le rapport n'imprimant pas de numéro sur ces pages ; à vérifier. Recettes 2012-2016 : annexes de recettes non lues (rapport 2012 à couche texte déformée, à lire à l'image). Voir docs/notes/restructuration-textes-2026-10-28.md, § 3.1. -->
+<!-- TODO (documentaliste) : pages du rapport de clôture de 2005 = pages du fichier (le rapport n'imprime pas de numéro sur ces pages), vérifié le 19/12/2026 ; relevé valeur → page : releves/ep-restr-fonds.csv. Recettes 2012-2016 : annexes de recettes non lues (rapport 2012 à couche texte déformée, à lire à l'image). Voir docs/notes/restructuration-textes-2026-10-28.md, § 3.1. -->
 
 - **Deux définitions des recettes.** En 2005, les recettes comprennent le transfert de 30 MD ; en 2009, le rapport les donne « sans tenir compte » du transfert de 33 MD ; pour 2007, 2008 et 2010, il ne le dit pas. La colonne des recettes ne se lit donc pas comme une série : seules les dépenses se comparent d'une année à l'autre.
 - **Le produit des cessions.** En 2005, le fonds reçoit 89,918 MD des 169,618 MD de recettes de privatisation répartis cette année-là ; en 2006, 60,146 MD [@cdc-cloture-2005, p. 59 ; @cdc-cloture-2006, p. 52].

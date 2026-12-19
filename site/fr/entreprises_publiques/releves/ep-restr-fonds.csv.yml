@@ -1,0 +1,44 @@
+# Manifeste du relevé du fonds de restructuration du capital des entreprises publiques.
+#
+# Fichier TENU À LA MAIN — il n'est produit par aucun générateur. Il accompagne ep-restr-fonds.csv,
+# que lit site/fr/entreprises_publiques/figures/fonds_restructuration.py (figure fig-ep-restr-fonds).
+#
+# D'OÙ VIENNENT LES VALEURS. Lues le 19/12/2026, valeur par valeur, dans les rapports de la Cour
+# des comptes sur le projet de loi de règlement (tunisia-data/data/raw/cour-des-comptes/18/) :
+# gestions 2004-2005 dans Rapport_18_2018-08-16-11-40-59.pdf (rapport 2005), 2006 dans …12-02-59,
+# 2007 dans …11-54-39, 2008-2009 dans …11-57-14 (rapport 2009), 2010-2011 dans
+# Rapport_18_2019-03-07-09-24-43.pdf (rapport 2011). Valeurs lues, jamais calculées ; recoupées par
+# pdftotext sur le rapport 2005 (p. 74) et le rapport 2009 (p. 86 et 99). Elles s'accordent toutes,
+# à l'arrondi, avec le tableau tbl-ep-restr-fonds de _restructuration.qmd.
+
+format: long
+cle_de_ligne: [annee, mesure]
+
+colonnes:
+  annee: gestion
+  mesure: previsions_finales, recettes (recettes de l'année hors excédent reporté), depenses_ordonnancees, excedent_fin_gestion
+  valeur_md: millions de dinars courants (le rapport imprime les dinars)
+  cle: clé de citation du rapport
+  page: page imprimée ; rapport 2005 : page du fichier, le rapport n'imprimant pas de numéro sur ces pages
+  remarque: réserve ou précision de la source
+
+sources:
+  - cdc-cloture-2005
+  - cdc-cloture-2006
+  - cdc-cloture-2007
+  - cdc-cloture-2009
+  - cdc-cloture-2011
+
+couverture: PARTIELLE
+couverture_detail: >-
+  Recettes et dépenses ordonnancées 2004-2011 ; prévisions finales 2005-2007, 2009 et 2011 ;
+  excédent de fin de gestion 2004-2006. Réalisation avant 2004 et après 2011 non relevée.
+
+reserves:
+  pagination: >-
+    Rapport 2006 : page imprimée = page du fichier + 1 ; rapport 2007 : page du fichier − 1 ;
+    rapports 2009 et 2011 : identiques. Rapports 2007 et 2011 lus à l'image (couche texte déformée).
+  prelevements: >-
+    Prélèvement sur le compte des jetons de présence : 30 MD compris dans les recettes de 2005 ;
+    aucun en 2006 ; 43 MD annoncés en 2007 (p. 30), non compris dans des recettes de 26,9 MD ;
+    33 MD exclus par le rapport en 2009 ; non dit pour 2008 et 2010 (silence non vérifié).
