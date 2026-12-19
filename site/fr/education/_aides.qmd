@@ -42,7 +42,7 @@ Trois ruptures règlent les aides aux élèves : la bourse scolaire en 1966, les
 
 : Les ruptures des aides aux élèves, 1966-2016 {#tbl-educ-aides-eleves-ruptures tbl-colwidths="[24,20,30,26]"}
 
-La bourse scolaire est la plus ancienne de ces aides, et la plus légère dans le budget ; les cantines et les foyers en sont le poste le plus lourd (@tbl-educ-cantines-credits). Les droits d'inscription sont l'envers de la gratuité : leurs montants vivent dans ce chapitre, et la gratuité elle-même dans [l'histoire des lois scolaires](./_histoire.html#sec-educ-reformes).
+La bourse scolaire est la plus ancienne de ces aides, et la plus légère dans le budget ; les cantines et les foyers en sont le poste le plus lourd (@fig-educ-cantines-credits). Les droits d'inscription sont l'envers de la gratuité : leurs montants vivent dans ce chapitre, et la gratuité elle-même dans [l'histoire des lois scolaires](./_histoire.html#sec-educ-reformes).
 
 ### Les bourses scolaires {#sec-educ-bourses-scolaires}
 
@@ -132,6 +132,28 @@ Source : [décret n° 71-356, annexe](#r-educ-a-bs-1971). En 1972 et en 1974, le
 
 Depuis le 31 décembre 2016, l'[office des services scolaires](#g-office-oeuvres-scolaires) gère toutes les [cantines](#g-cantine-scolaire) et tous les [foyers](#g-foyer-scolaire) des établissements éducatifs publics. C'est un [établissement public à caractère administratif](#g-epa), sous la tutelle du ministère de l'Éducation, dont le budget est rattaché pour ordre au budget de l'État. Il doit en particulier renforcer le réseau des cantines dans les écoles primaires dont les résultats sont faibles, pour prévenir l'abandon scolaire. Les crédits de l'État sont connus de 2013 à 2020, en prévision seulement.
 
+```{python}
+#| label: fig-educ-cantines-credits
+#| fig-cap: "Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation (2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020)."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import fig_educ_depense as fd, fig_educ_credits_aides as fca
+fd.onglets(
+    fca.vues_cantines(), fca.CANTINES,
+    caption=("Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation "
+             "(2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020)"),
+    source=("Source : budgets du ministère de l'Éducation de 2013 à 2017 ; annexe des budgets des "
+            "établissements publics aux lois de finances pour 2017, 2019 et 2020 (pages au tableau replié)"),
+    note_lecture=("Prévisions, non dépenses constatées. Barres pleines : le ministère, dont le total "
+                  "(contour) comprend d'autres interventions que les trois lignes tracées ; barres "
+                  "hachurées : l'office, qui gère cantines et foyers depuis le 31 décembre 2016. 2018 : "
+                  "lignes décalées dans l'annexe, valeur de l'office non établie. Onglet « Dinars de "
+                  "2023 » : valeurs calculées avec l'indice des prix du précis."))
+```
+
+:::: {.chronologie-repliable titre="Cantines et foyers scolaires : tableau des crédits, 2013-2020"}
+
 | Année | Bourses scolaires et de formation<br>(MD) | Cantines des écoles primaires<br>(MD) | Aides scolaires<br>(MD) | Subvention de l'État<br>(MD) | Ressources propres<br>(MD) | Total<br>(MD) | Total<br>(MD de 2023) |
 |---|---|---|---|---|---|---|---|
 | **Ministère de l'Éducation : crédits d'intervention, projet de budget** | | | | | | | |
@@ -146,9 +168,11 @@ Depuis le 31 décembre 2016, l'[office des services scolaires](#g-office-oeuvres
 | 2019 | | | | 71,973 | 5,600 | 77,573 | 102,6 |
 | 2020 | | | | 69,981 | 5,600 | 75,581 | 94,6 |
 
-: Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation (2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020), en millions de dinars {#tbl-educ-cantines-credits tbl-colwidths="[10,14,14,12,13,12,12,13]"}
+: Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation (2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020), en millions de dinars : provenance de @fig-educ-cantines-credits {#tbl-educ-cantines-credits .controle-source tbl-colwidths="[10,14,14,12,13,12,12,13]"}
 
 Sources : pour le ministère, les budgets de 2013 à 2017 [@budget-men-2013, p. 29 ; @budget-men-2014, p. 32 ; @budget-men-2015, p. 31 ; @budget-men-2016, p. 30 ; @budget-men-2017, p. 30] ; le total est celui de toutes les interventions du ministère, qui comprennent d'autres lignes. Pour l'office, l'annexe des budgets des établissements publics du ministère aux lois de finances [pour 2017](#r-educ-a-cant-lf2017), [pour 2018](#r-educ-a-cant-lf2018), [pour 2019](#r-educ-a-cant-lf2019) et [pour 2020](#r-educ-a-cant-lf2020) ; le total des ressources y égale celui des dépenses. MD de 2023 : voir @sec-educ-aides-vue.
+
+::::
 
 Les deux familles de chiffres sont des prévisions, non des dépenses constatées. Les crédits du ministère identiques d'une année à l'autre sont des crédits reconduits. Le tableau de l'annexe de la loi de finances pour 2018 porte des lignes décalées : la ligne de l'office y donne 22 000, 1 000 et 23 000 dinars, et des montants de l'ordre de ceux de l'office (36 791 000, 5 600 000 et 42 391 000 dinars) figurent sur la ligne de l'internat primaire de Menaqaa .
 
@@ -775,6 +799,30 @@ Source : budget de 2017 du ministère de l'Enseignement supérieur et de la Rech
 - **Le périmètre.** La source ne dit pas si les étudiants comptés sont ceux du seul enseignement public.
 - **Une évaluation compte autrement.** Une étude d'incidence fondée sur l'enquête des ménages de 2010 retient un autre nombre de boursiers pour 2010 ; sa méthode et l'écart avec cette série sont exposés au [chapitre de la dépense](./_depense.html#sec-educ-depense-evaluations).
 
+Les crédits des bourses universitaires se lisent sur la figure (@fig-educ-credits-bourses), le tableau imprimé est replié dessous.
+
+```{python}
+#| label: fig-educ-credits-bourses
+#| fig-cap: "Crédits des bourses universitaires en Tunisie et à l'étranger au budget du ministère de l'Enseignement supérieur, 2012-2017."
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import fig_educ_depense as fd, fig_educ_credits_aides as fca
+fd.onglets(
+    fca.vues_bourses(), fca.BOURSES,
+    caption=("Crédits des bourses universitaires en Tunisie et à l'étranger au budget du ministère "
+             "de l'Enseignement supérieur, 2012-2017"),
+    source=("Source : budgets du ministère de l'Enseignement supérieur et de la Recherche scientifique "
+            "pour 2013 à 2017, titre I, intervention publique (pages au tableau replié)"),
+    note_lecture=("Prévisions, non dépenses constatées. Pour une année, deux colonnes de deux budgets : "
+                  "trait plein, la prévision du budget de l'année (« تقديرات ») ; tirets, la loi de "
+                  "finances de l'année, reprise par le budget suivant (« ق . م »). Les prêts "
+                  "universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié. Onglet "
+                  "« Dinars de 2023 » : valeurs calculées avec l'indice des prix du précis."))
+```
+
+:::: {.chronologie-repliable titre="Crédits des bourses et des prêts universitaires : tableau imprimé, 2012-2017"}
+
 | Document | Colonne de la source | Bourses en Tunisie<br>(MD) | Bourses à l'étranger<br>(MD) | Prêts en Tunisie<br>(MD) | Prêts à l'étranger<br>(MD) | Bourses en Tunisie<br>(MD de 2023) |
 |---|---|---|---|---|---|---|
 | Budget de 2013 | « ق . م 2012 » | 86,0 | 32,0 | 4,5 | 1,1 | 167,1 |
@@ -788,9 +836,11 @@ Source : budget de 2017 du ministère de l'Enseignement supérieur et de la Rech
 | Budget de 2017 | « ق . م 2016 » | 110,0 | 30,0 | 3,0 | 1,2 | 175,8 |
 | | « تقديرات 2017 » | 130,0 | 29,0 | 3,0 | 1,2 | 197,3 |
 
-: Crédits des bourses et des prêts universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017, en millions de dinars {#tbl-educ-credits-bourses tbl-colwidths="[14,20,13,13,13,13,14]"}
+: Crédits des bourses et des prêts universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017, en millions de dinars : provenance de @fig-educ-credits-bourses {#tbl-educ-credits-bourses .controle-source tbl-colwidths="[14,20,13,13,13,13,14]"}
 
 Sources : budgets du ministère de l'Enseignement supérieur et de la Recherche scientifique pour 2013 à 2017, titre I, intervention publique [@budget-mesrs-2013-gbo, p. 57 ; @budget-mesrs-2014-gbo ; @budget-mesrs-2015 ; @budget-mesrs-2016 ; @budget-mesrs-2017, p. 91-92]. Les intitulés de colonne sont ceux de la source : la colonne « تقديرات » porte les prévisions de l'année du budget, la colonne « ق . م » celles de l'année précédente. Une case vide : montant non établi ici. Famille budgétaire ; prévisions, non dépenses constatées. MD de 2023 : voir @sec-educ-aides-vue.
+
+::::
 
 | Office des œuvres universitaires | « ق . م 2016 »<br>(MD) | « تقديرات 2017 »<br>(MD) | « ق . م 2016 »<br>(MD de 2023) | « تقديرات 2017 »<br>(MD de 2023) |
 |---|---|---|---|---|

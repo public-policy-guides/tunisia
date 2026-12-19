@@ -149,3 +149,7 @@ Cliquet à 160 au 19/12.
 - (19/12, suite) éducation `_aides` : `fig-educ-tarifs-pension` (relevé `releves/tarifs-pension.csv`, quatre tarifs,
   1966-1988, trait arrêté fin 1988 par une ligne de suppression : arrêtés postérieurs non relevés ; base 2023) ;
   `tbl-educ-tarifs-pension` replié en `.controle-source`. Cliquet à 156.
+- (19/12, suite) éducation `_aides` : `fig-educ-cantines-credits` et `fig-educ-credits-bourses` (module
+  `figures/fig_educ_credits_aides.py`, figdata extraits de `fig_educ_aides_dinars_constants.csv`, qui gagne les
+  bourses à l'étranger) ; `tbl-educ-cantines-credits` et `tbl-educ-credits-bourses` repliés en `.controle-source`.
+  Cliquet à 154.

@@ -1,6 +1,6 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
 # séries (tunisia_data) : educ-aides-montants-du-droit, ipc-longue-periode, bct-ipc-base2015, marche-travail-smig-smag
-# sources (citation) : @bct-ra, @ins-annuaire
+# sources (citation) : @bct-ra; @ins-annuaire
 # fiches : sources/bct-archives.md
 # méthode/hypothèses : Montants relevés dans les textes et documents budgétaires cités ligne par ligne (colonne texte : clé de citation, article ou page). Montant en dinars de 2023 = montant courant × IPC 2023 / IPC de l'année d'effet ; pour une année scolaire ou universitaire, l'année où elle commence. Aucun montant antérieur à 1976 n'est converti., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation., Montants du SMIG exposés au livre « Le marché du travail », tableau du SMIG (precis/fr/marche_travail/_salaire_minimum.qmd, @tbl-mt-smig), avec leurs décrets.
 tableau,grandeur,date_effet,annee_indice,montant_courant,unite,ipc_annee,ipc_2023,montant_dinars_2023,texte
@@ -138,6 +138,16 @@ credits,"bourses en Tunisie, colonne « ق . م 2013 »",2013,2013,97.8,MD,1013.
 credits,"bourses en Tunisie, colonne « ق . م 2014 »",2014,2014,103.6,MD,1069.0,1855.7,179.841,"budget-mesrs-2015, page du fichier 102"
 credits,"bourses en Tunisie, colonne « ق . م 2015 »",2015,2015,110.0,MD,1119.5,1855.7,182.338,"budget-mesrs-2016, page du fichier 100"
 credits,"bourses en Tunisie, colonne « ق . م 2016 »",2016,2016,110.0,MD,1161.2,1855.7,175.79,"budget-mesrs-2017, p. 91"
+credits,"bourses à l'étranger, prévision 2013",2013,2013,34.0,MD,1013.5,1855.7,62.253,"budget-mesrs-2013-gbo, p. 57"
+credits,"bourses à l'étranger, prévision 2014",2014,2014,30.0,MD,1069.0,1855.7,52.078,"budget-mesrs-2014-gbo, page du fichier 92"
+credits,"bourses à l'étranger, prévision 2015",2015,2015,30.0,MD,1119.5,1855.7,49.728,"budget-mesrs-2015, page du fichier 102"
+credits,"bourses à l'étranger, prévision 2016",2016,2016,30.0,MD,1161.2,1855.7,47.943,"budget-mesrs-2016, page du fichier 100"
+credits,"bourses à l'étranger, prévision 2017",2017,2017,29.0,MD,1223.0,1855.7,44.003,"budget-mesrs-2017, p. 91"
+credits,"bourses à l'étranger, colonne « ق . م 2012 »",2012,2012,32.0,MD,955.1,1855.7,62.174,"budget-mesrs-2013-gbo, p. 57"
+credits,"bourses à l'étranger, colonne « ق . م 2013 »",2013,2013,34.0,MD,1013.5,1855.7,62.253,"budget-mesrs-2014-gbo, page du fichier 92"
+credits,"bourses à l'étranger, colonne « ق . م 2014 »",2014,2014,30.0,MD,1069.0,1855.7,52.078,"budget-mesrs-2015, page du fichier 102"
+credits,"bourses à l'étranger, colonne « ق . م 2015 »",2015,2015,30.0,MD,1119.5,1855.7,49.728,"budget-mesrs-2016, page du fichier 100"
+credits,"bourses à l'étranger, colonne « ق . م 2016 »",2016,2016,30.0,MD,1161.2,1855.7,47.943,"budget-mesrs-2017, p. 91"
 offices,"subvention de gestion, office du Nord, colonne « ق . م 2016 »",2016,2016,2.66,MD,1161.2,1855.7,4.251,"budget-mesrs-2017, p. 91"
 offices,"subvention de gestion, office du Nord, prévision 2017",2017,2017,3.122,MD,1223.0,1855.7,4.737,"budget-mesrs-2017, p. 91"
 offices,"subvention de gestion, office du Centre, colonne « ق . م 2016 »",2016,2016,4.6,MD,1161.2,1855.7,7.351,"budget-mesrs-2017, p. 91"
