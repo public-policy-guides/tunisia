@@ -881,7 +881,33 @@ Les textes de l'aide médicale emploient les listes du programme. [Le décret n�
 
 Trois aides s'adressent à des publics proches de ceux de l'assistance : les aides aux **personnes âgées**, les aides aux **personnes handicapées** et les **primes complémentaires aux faibles pensions**. Les pensions minimales fixées par les régimes de retraite sont exposées dans le volume [« Retraites »](../retraites/index.html).
 
-Deux de ces aides ont un montant propre, fixé par arrêté : celle que reçoit la famille qui accueille une personne âgée nécessiteuse, et celle que reçoit la famille qui accueille une personne handicapée sans soutien (@tbl-nc-familles-accueil).
+Deux de ces aides ont un montant propre, fixé par arrêté : celle que reçoit la famille qui accueille une personne âgée nécessiteuse, et celle que reçoit la famille qui accueille une personne handicapée sans soutien (@fig-nc-familles-accueil).
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/familles-accueil.csv",
+    {"agee": "Famille d'accueil d'une personne âgée", "handicap": "Famille d'accueil d'une personne handicapée"},
+    slug="nc-familles-accueil", fin=2026, base=2023, etiquettes_valeurs="extremes",
+    caption="Aides mensuelles aux familles d'accueil d'une personne âgée nécessiteuse et d'une personne handicapée sans soutien, montants fixés par les arrêtés, 1997-2026",
+    titre="Aides mensuelles aux familles d'accueil",
+    source_ligne="arrêtés de 1997 à 2022 (texte de chaque étape dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois",
+    note_lecture=("Deux vues : montants en dinars courants fixés par chaque arrêté ; montants en dinars "
+                  "de 2023, moyenne annuelle des montants en vigueur au 1er de chaque mois, déflatée "
+                  "par l'indice des prix de l'INS (base 1970), jusqu'en 2023, dernière année de "
+                  "l'indice : valeurs calculées. L'aide à la famille "
+                  "d'accueil d'une personne handicapée naît en 2006. Dates d'effet : exécution des "
+                  "arrêtés après leur dépôt au Journal officiel (registre replié plus bas)."),
+    generated="{{< meta date >}}")
+```
+
+:::: {.chronologie-repliable titre="Aides aux familles d'accueil : tableau des montants, 1997-2023"}
 
 | Date d'effet | Famille d'accueil<br>d'une personne âgée<br>(D par mois) | Famille d'accueil<br>d'une personne handicapée<br>(D par mois) |
 |---|---:|---:|
@@ -893,10 +919,9 @@ Deux de ces aides ont un montant propre, fixé par arrêté : celle que reçoit 
 | [[9 janvier 2018]{.insecable}](#r-nc-fa-2018) | 200 | |
 | [[4 janvier 2023]{.insecable}](#r-nc-fa-2023) | 350 | |
 
-: Aides mensuelles aux familles d'accueil d'une personne âgée nécessiteuse et d'une personne handicapée sans soutien : montants fixés par les arrêtés de 1997 à 2022 {#tbl-nc-familles-accueil}
+: Aides mensuelles aux familles d'accueil d'une personne âgée nécessiteuse et d'une personne handicapée sans soutien : montants fixés par les arrêtés de 1997 à 2022 : provenance de @fig-nc-familles-accueil {#tbl-nc-familles-accueil .controle-source}
 
-<!-- TODO (rédacteur) : remplacer par un tableau engendré, avec une colonne en dinars constants, quand ces deux séries
-seront portées en amont (docs/notes/backlog-modele.md). -->
+::::
 
 - **La famille d'accueil d'une personne âgée.** L'aide n'est pas due si la personne âgée dispose d'un revenu mensuel régulier supérieur à la moitié du salaire minimum jusqu'au 8 janvier 2018 ; [depuis le 9 janvier 2018](#r-nc-fa-2018), le seuil est le salaire minimum lui-même.
 - **Les aides sans montant propre.** L'aide à la personne handicapée nécessiteuse est égale à l'allocation du programme d'aide aux familles nécessiteuses, dont elle suit le montant (@sec-nc-pnafn-allocation) ; l'aide à la personne âgée nécessiteuse restée à son domicile est celle que sert le programme d'aide aux personnes âgées à domicile.

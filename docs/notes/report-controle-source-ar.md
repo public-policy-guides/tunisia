@@ -143,3 +143,6 @@ Classes posées en fr (légende seule) — à reporter dans `site/ar/prestations
   `tbl-nc-suivi-projet`.
 
 Cliquet à 160 au 19/12.
+- (19/12, suite) `_non_contributives` : `fig-nc-familles-accueil` (relevé `releves/familles-accueil.csv`, deux aides,
+  1997-2026, base 2023 : l'indice s'arrête en 2023) ; `tbl-nc-familles-accueil` replié en `.controle-source` ;
+  le renvoi de la prose passe à la figure. Cliquet à 157.
