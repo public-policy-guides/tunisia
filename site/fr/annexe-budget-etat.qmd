@@ -461,7 +461,7 @@ figtools.figure_tabs(
 
 Le même classeur du ministère des Finances donne les recettes sous trois états : la loi de finances initiale (LF), la loi de finances complémentaire (LFC) quand il y en a une, et le réalisé [@minfin-recettes-non-fiscales-xls]. Les recettes réalisées s'écartent du voté dans les deux sens. Le total est en deçà de la LF de 6 % en 2015, 2016 et 2023, de 15 % en 2020 (année de la LFC de crise), et au-dessus de 5 à 6 % en 2018, 2019 et 2022. Les recettes fiscales se tiennent à moins de 10 % du voté hors 2020. Les recettes non fiscales s'écartent bien davantage, jusqu'à +58 % en 2022 : elles comprennent les dons extérieurs, la privatisation et les revenus confisqués, dont le montant dépend d'opérations ponctuelles.
 
-La @fig-bud-recettes-execution trace l'écart du réalisé au voté, pour le total puis par nature ; le tableau qui suit en donne les montants.
+La @fig-bud-recettes-execution rapporte d'abord les recettes votées et réalisées au PIB, puis trace l'écart du réalisé au voté, pour le total puis par nature ; le tableau qui suit en donne les montants.
 
 ```{python}
 #| label: fig-bud-recettes-execution
@@ -472,14 +472,18 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_execution_recettes(), annexe_budget.table_execution_recettes(),
-    "budget-recettes-vote-realise",
+    "budget-recettes-vote-realise", "denominateurs-depenses-etat-pib",
     slug="fig_bud_recettes_execution",
-    caption=("L'écart entre le voté et le réalisé : recettes de l'État, totales, fiscales et "
-             "non fiscales, 2014-2025"),
+    caption=("Les recettes de l'État, votées et réalisées : en % du PIB, puis l'écart du "
+             "réalisé au voté, totales, fiscales et non fiscales, 2014-2025"),
     note_lecture=(
-        "Première vue : les recettes réalisées moins les recettes de la loi de finances "
+        "Première vue : les recettes totales de la loi de finances initiale, de la loi de "
+        "finances complémentaire et réalisées, rapportées au PIB publié de l'année (base 2015 ; "
+        "point creux en 2025, PIB propre au ministère non rattaché à une base) : un montant voté "
+        "rapporté à un PIB constaté situe la prévision, sans être une prévision de pression "
+        "fiscale. Deuxième vue : les recettes réalisées moins les recettes de la loi de finances "
         "initiale, en % de celles-ci — vert quand l'État encaisse plus que prévu, rouge "
-        "moins. Seconde vue : le même écart pour les recettes fiscales et non fiscales ; "
+        "moins. Troisième vue : le même écart pour les recettes fiscales et non fiscales ; "
         "les recettes non fiscales, plus petites, s'écartent bien davantage. Les lois de "
         "finances complémentaires, quand elles existent, sont dans l'onglet des données ; "
         "la loi de finances de 2026 n'a pas encore de réalisé."),

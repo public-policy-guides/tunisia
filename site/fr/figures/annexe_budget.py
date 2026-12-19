@@ -889,6 +889,13 @@ _EXEC_REC_L = {
     "l_total":   {"fr": "recettes totales",                     "ar": "جملة المداخيل"},
     "l_fisc":    {"fr": "recettes fiscales",                    "ar": "المداخيل الجبائية"},
     "l_nonfisc": {"fr": "recettes non fiscales",                "ar": "المداخيل غير الجبائية"},
+    "v_pib":     {"fr": "en % du PIB",                          "ar": "٪ من الناتج"},
+    "y_pib":     {"fr": "recettes totales, en % du PIB",        "ar": "جملة المداخيل، ٪ من الناتج"},
+    "l_lf":      {"fr": "loi de finances initiale (voté)",      "ar": "قانون المالية الأصلي (المصوّت)"},
+    "l_lfc":     {"fr": "loi de finances complémentaire",       "ar": "قانون المالية التكميلي"},
+    "l_real":    {"fr": "réalisé",                              "ar": "المنجز"},
+    "l_creux":   {"fr": "point creux : PIB non rattaché à une base (2025)",
+                  "ar": "نقطة فارغة: ناتج غير ملحق بقاعدة (2025)"},
 }
 
 
@@ -905,6 +912,47 @@ def _ecarts_recettes() -> pd.DataFrame:
     re = d[d["etat"] == "realise"].set_index("annee")[cols]
     annees = lf.index.intersection(re.index)
     return (100 * (re.loc[annees] - lf.loc[annees]) / lf.loc[annees]).sort_index()
+
+
+def _recettes_vote_pib() -> pd.DataFrame:
+    """Recettes totales par état (LF, LFC, réalisé) en % du PIB de l'année (même PIB et même base
+    que `_recettes_pib`) ; numérateur voté ou réalisé, dénominateur toujours le PIB publié."""
+    d = figtools.series(SERIE_RECETTES_VOTE_REALISE)[["annee", "etat", "recettes_totales_MDT"]]
+    pib = _reel()[["annee", "pib_MDT", "base_pib"]]
+    d = d.merge(pib, on="annee", how="inner").dropna(subset=["recettes_totales_MDT", "pib_MDT"])
+    d = d[d["annee"] >= d.loc[d["etat"] == "LF", "annee"].min()]   # années où le voté existe
+    d["pct_pib"] = (100 * d["recettes_totales_MDT"] / d["pib_MDT"]).round(2)
+    d["base_cle"] = d["base_pib"].map(_base_cle)
+    return d.sort_values(["etat", "annee"])
+
+
+def fig_execution_recettes_pib():
+    d = _recettes_vote_pib()
+    fig, ax = plt.subplots(figsize=(9.5, 5.2))
+    # La LFC n'existe pas chaque année : des marques seules, sans trait qui sauterait les trous.
+    spec = [("realise", "l_real", "#1f4e79", "-", "o"), ("LF", "l_lf", "#c0392b", "--", "s"),
+            ("LFC", "l_lfc", "#e67e22", "none", "^")]
+    creux = False
+    for etat, k, c, ls, mk in spec:
+        e = d[d["etat"] == etat]
+        ax.plot(e["annee"], e["pct_pib"], color=c, lw=1.6, ls=ls, marker=mk if ls == "none" else None,
+                label=figtools.fig_text(_xrl(k)))
+        for r in e.itertuples():
+            plein = r.base_cle != "autre"
+            creux = creux or not plein
+            (p,) = ax.plot(r.annee, r.pct_pib, marker=mk, ms=5, ls="none", color=c,
+                           markerfacecolor=c if plein else "white")
+            figtools.infobulle(p, f"{r.annee} · {_xrl(k)} : {r.pct_pib:.1f} % du PIB".replace(".", ","))
+    if creux:
+        ax.plot([], [], marker="o", ls="none", color="#555555", markerfacecolor="white",
+                label=figtools.fig_text(_xrl("l_creux")))
+    ax.set_xlabel(_ft("x_annee"))
+    ax.set_ylabel(figtools.fig_text(_xrl("y_pib")))
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
+    ax.grid(alpha=0.25)
+    ax.legend(fontsize=9, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, frameon=False)
+    fig.tight_layout()
+    return fig
 
 
 def fig_execution_recettes_total():
@@ -941,13 +989,17 @@ def fig_execution_recettes_nature():
 
 def vues_execution_recettes():
     return [
+        (_xrl("v_pib"), fig_execution_recettes_pib()),
         (_xrl("v_total"), fig_execution_recettes_total()),
         (_xrl("v_nature"), fig_execution_recettes_nature()),
     ]
 
 
 def table_execution_recettes() -> pd.DataFrame:
-    return figtools.series(SERIE_RECETTES_VOTE_REALISE)
+    d = figtools.series(SERIE_RECETTES_VOTE_REALISE)
+    p = _recettes_vote_pib()[["annee", "etat", "pib_MDT", "base_pib", "pct_pib"]].rename(
+        columns={"pct_pib": "recettes_totales_pct_pib"})
+    return d.merge(p, on=["annee", "etat"], how="left")
 
 
 def table_service() -> pd.DataFrame:
