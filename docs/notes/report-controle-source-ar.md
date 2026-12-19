@@ -193,3 +193,5 @@ Cliquet à 160 au 19/12.
   `vues_execution_recettes`/`table_execution_recettes` de `figures/annexe_budget.py`, libellés fr/ar ; série
   `budget-recettes-vote-realise`, entrée ajoutée au catalogue figé) ; `tbl-bud-recettes-execution` en
   `.controle-source`. Cliquet à 83.
+- (19/12, soir) éducation `_aides` : `educ-pret-montants` en `.tableau-prose` (décision de l'utilisateur : la nomenclature
+  des niveaux change à chaque arrêté, aucune correspondance établie par les textes). Cliquet à 82.
