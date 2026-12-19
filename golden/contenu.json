@@ -5159,12 +5159,6 @@
    ]
   },
   "fr/education/_aides.html": {
-   "empreinte": "c6c50676208a2bdea9dfeb1b382670d08caee960",
-   "empreinte_cellules": "37778ecd47896cc9c608ad478305d65288bbaa73",
-   "empreinte_titres": "b14275f9aa0fa72377def562a91ce79be0580d61",
-   "figures": 0,
-   "mots_prose": 7685,
-   "n_cellules": 2073,
    "titres": [
     "Table des matières",
     "6 Les aides aux élèves et aux étudiants",
@@ -5181,7 +5175,13 @@
     "6.3.4 La restauration et le logement universitaires",
     "6.4 Les aides servies par d'autres dispositifs",
     "6.5 Les boursiers et les crédits des aides"
-   ]
+   ],
+   "n_cellules": 2775,
+   "figures": 3,
+   "empreinte": "ec6a9abe44788c057ac873e4af2539b66d124c1f",
+   "empreinte_titres": "b14275f9aa0fa72377def562a91ce79be0580d61",
+   "empreinte_cellules": "38659df4a86f92c7d53f6b4a3bfe1e6cb68f51ef",
+   "mots_prose": 8576
   },
   "fr/education/_depense.html": {
    "empreinte": "4df5db4fcdb55ce9a157286a9ef2ccbb7c112d82",
@@ -5979,12 +5979,6 @@
    ]
   },
   "fr/entreprises_publiques/_transports.html": {
-   "empreinte": "123e10b038ce54fa183edc326f9113f425cd9117",
-   "empreinte_cellules": "ac5508448ff86bd16c1a32c3bdfbfb1f6c5eda4e",
-   "empreinte_titres": "aa411a677c7cf34fbd19883d199aa7c1343fb8d3",
-   "figures": 1,
-   "mots_prose": 60654,
-   "n_cellules": 28234,
    "titres": [
     "Table des matières",
     "11 Les transports",
@@ -6005,7 +5999,13 @@
     "11.12.1 La Société régionale de transport de Sfax",
     "11.12.2 La Société régionale de transport de Bizerte",
     "11.12.3 Les autres sociétés régionales de transport"
-   ]
+   ],
+   "n_cellules": 28997,
+   "figures": 5,
+   "empreinte": "149e19b0135d56c7e01408251f4e930a6617e0cc",
+   "empreinte_titres": "aa411a677c7cf34fbd19883d199aa7c1343fb8d3",
+   "empreinte_cellules": "1a03149ae1a672d7324b1880d25d4f52440c77f5",
+   "mots_prose": 61454
   },
   "fr/entreprises_publiques/index.html": {
    "empreinte": "1743543bde65d27df1f3b1809399a466348050e4",
@@ -8136,12 +8136,6 @@
    ]
   },
   "fr/prestations_sociales/_logement_social.html": {
-   "empreinte": "b7d8176d5b50c34a6e66e6d47943cb82d71b50b4",
-   "empreinte_cellules": "59ee2504ec95886c8243a13ec7531e057bd442ef",
-   "empreinte_titres": "d97292b9960631eb165547ed826156cbc7097b3e",
-   "figures": 0,
-   "mots_prose": 11092,
-   "n_cellules": 1562,
    "titres": [
     "Table des matières",
     "7 Le logement social : le fonds de promotion du logement pour les salariés et les programmes publics",
@@ -8171,7 +8165,13 @@
     "7.10.2 Le suivi du ministère des Finances rapporté par une étude, 2009-2013",
     "7.10.3 Ce qu'estime une étude de 2014",
     "7.11 Ce qu'en dit l'économie"
-   ]
+   ],
+   "n_cellules": 1622,
+   "figures": 0,
+   "empreinte": "de2878619d5c4b9d5342cf626032956eb0b2a6bb",
+   "empreinte_titres": "d97292b9960631eb165547ed826156cbc7097b3e",
+   "empreinte_cellules": "d1adff722f7af14de74cd6149e374615932c899b",
+   "mots_prose": 11867
   },
   "fr/prestations_sociales/_matrice.html": {
    "empreinte": "464ed7a75dc3c64d4eb61b9be873293aa02b8514",
@@ -8189,12 +8189,6 @@
    ]
   },
   "fr/prestations_sociales/_non_contributives.html": {
-   "empreinte": "6f347c16f18cd012a20542ec425f589a479bc59a",
-   "empreinte_cellules": "0b52f44e467f28e8e6b61b0809e32b406df2f65f",
-   "empreinte_titres": "f153754375e60177622d178ad64ccd73b14702af",
-   "figures": 5,
-   "mots_prose": 20418,
-   "n_cellules": 1901,
    "titres": [
     "Table des matières",
     "6 L'assistance sociale : du programme d'aide aux familles nécessiteuses à l'Amen social",
@@ -8239,7 +8233,13 @@
     "6.12.3 Le coût rapporté au PIB",
     "6.12.4 Le transfert rapporté au salaire minimum et à la consommation",
     "6.12.5 L'allocation des 6 à 18 ans : l'enquête de l'UNICEF, 2023-2024"
-   ]
+   ],
+   "n_cellules": 2141,
+   "figures": 6,
+   "empreinte": "22e5336732b48cf08efc24525d6e25ba28b68b7a",
+   "empreinte_titres": "f153754375e60177622d178ad64ccd73b14702af",
+   "empreinte_cellules": "ad469cc6108a93c1e32c7548fba5edec653f63b2",
+   "mots_prose": 21033
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
    "empreinte": "e4830db4f4a9d9d7073c3ed670698b7598806ffc",
