@@ -153,3 +153,6 @@ Cliquet à 160 au 19/12.
   `figures/fig_educ_credits_aides.py`, figdata extraits de `fig_educ_aides_dinars_constants.csv`, qui gagne les
   bourses à l'étranger) ; `tbl-educ-cantines-credits` et `tbl-educ-credits-bourses` repliés en `.controle-source`.
   Cliquet à 154.
+- (19/12, suite) prestations `_logement_social` : `fig-log-previsions` (relevé `releves/log-previsions.csv`, module
+  `figures/logement_previsions.py`, dinars courants et de 2025, arrondi commercial comme le tableau) ;
+  `tbl-log-previsions` replié en `.controle-source` ; deux renvois de la prose passent à la figure. Cliquet à 153.

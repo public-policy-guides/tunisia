@@ -550,7 +550,29 @@ Trois familles de chiffres portent sur le fonds et ne se mêlent pas : les prév
 
 ### Les prévisions des lois de finances et les prélèvements sur le fonds, 1987-2020 {#sec-log-previsions}
 
-De 2011 à 2020, les lois de finances prévoient chaque année pour le fonds entre 10 et 58 MD de recettes (@tbl-log-previsions). Pour 1986, la loi de finances prévoit 25 MD, que [l'arrêté du 5 janvier 1987](#r-log-prev-1986) porte à 33 MD. Ce sont des prévisions des lois de finances initiales — révisée par la loi de finances complémentaire pour 2012 —, des ressources du fonds et non le produit brut de la contribution, en dinars courants. Les prélèvements opérés sur les disponibilités du fonds, de 1987 à 1990 et de 2011 à 2013, sont d'une autre nature : ils portent sur l'avoir accumulé du fonds, non sur ses recettes de l'année ; le transfert de [29 MD en 2002](#r-log-prel-2002) porte, lui, sur ses recettes fiscales. De 1987 à 1994, le fonds figure à [la liste de l'article 92 de la loi de finances pour 1987](#r-log-integration-1987), dont les recettes fiscales reviennent au budget de l'État ; [la loi de finances pour 1995](#r-log-integration-1995) l'en retire. Les lois de finances de 1991 à 2001, de 2003, 2005, 2006, 2009, 2010 et de 2014 à 2026 ne contiennent aucune disposition de prélèvement sur le fonds, et quatre lois de finances complémentaires transfèrent au budget des recettes de l'ensemble des fonds spéciaux du Trésor, sans désigner le fonds ([2004](#r-log-tg-2004), [2007](#r-log-tg-2007), [2008](#r-log-tg-2008), [2013](#r-log-tg-2013)) (@fig-log-prelevements).
+De 2011 à 2020, les lois de finances prévoient chaque année pour le fonds entre 10 et 58 MD de recettes (@fig-log-previsions). Pour 1986, la loi de finances prévoit 25 MD, que [l'arrêté du 5 janvier 1987](#r-log-prev-1986) porte à 33 MD. Ce sont des prévisions des lois de finances initiales — révisée par la loi de finances complémentaire pour 2012 —, des ressources du fonds et non le produit brut de la contribution, en dinars courants. Les prélèvements opérés sur les disponibilités du fonds, de 1987 à 1990 et de 2011 à 2013, sont d'une autre nature : ils portent sur l'avoir accumulé du fonds, non sur ses recettes de l'année ; le transfert de [29 MD en 2002](#r-log-prel-2002) porte, lui, sur ses recettes fiscales. De 1987 à 1994, le fonds figure à [la liste de l'article 92 de la loi de finances pour 1987](#r-log-integration-1987), dont les recettes fiscales reviennent au budget de l'État ; [la loi de finances pour 1995](#r-log-integration-1995) l'en retire. Les lois de finances de 1991 à 2001, de 2003, 2005, 2006, 2009, 2010 et de 2014 à 2026 ne contiennent aucune disposition de prélèvement sur le fonds, et quatre lois de finances complémentaires transfèrent au budget des recettes de l'ensemble des fonds spéciaux du Trésor, sans désigner le fonds ([2004](#r-log-tg-2004), [2007](#r-log-tg-2007), [2008](#r-log-tg-2008), [2013](#r-log-tg-2013)) (@fig-log-prelevements).
+
+```{python}
+#| label: fig-log-previsions
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+sys.path.insert(0, ".")
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+from figures import logement_previsions as fig_prev
+
+fig_prev.figure(
+    caption=("Prévisions de recettes du fonds de promotion du logement pour les salariés dans les "
+             "lois de finances, 2011-2020, en millions de dinars courants et de 2025"),
+    note_lecture=("Montants du tableau des recettes des fonds spéciaux du Trésor de chaque loi de "
+                  "finances initiale ; 2012 (hachures) : prévision révisée par la loi de finances "
+                  "complémentaire. Prévisions des ressources du fonds, non produit brut de la "
+                  "contribution. Onglet « Dinars de 2025 » : valeurs calculées avec l'indice des prix "
+                  "du précis."))
+```
+
+:::: {.chronologie-repliable titre="Prévisions de recettes du fonds : tableau, 2011-2020"}
 
 | Budget | Prévision de recettes<br>(MD courants) | Prévision<br>(MD de 2025) | Loi de finances |
 |:---|---:|---:|:---|
@@ -565,7 +587,9 @@ De 2011 à 2020, les lois de finances prévoient chaque année pour le fonds ent
 | 2019 | 38 | 57 | [LF 2019, p. 5474](#r-log-prev-2019) |
 | 2020 | 38 | 54 | [LF 2020, p. 4717](#r-log-prev-2020) |
 
-: Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de finances, 2011-2020, en millions de dinars courants : tableau des recettes des fonds spéciaux du Trésor {#tbl-log-previsions}
+: Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de finances, 2011-2020, en millions de dinars courants : tableau des recettes des fonds spéciaux du Trésor : provenance de @fig-log-previsions {#tbl-log-previsions .controle-source}
+
+::::
 
 ```{python}
 #| label: fig-log-prelevements
@@ -652,7 +676,7 @@ La colonne en dinars de 2025 du tableau des prévisions suit la règle : montant
 
 ### Le suivi du ministère des Finances rapporté par une étude, 2009-2013 {#sec-log-suivi-mef}
 
-La direction du financement du ministère de l'Économie et des Finances a communiqué, pour 2009 à 2013, les ressources, les dépenses et les prêts du fonds ; une étude d'H. Zaafrane réalisée en 2014 pour le ministère de l'Équipement les rapporte [@zaafrane-2014-habitat, pp. 62-63]. Ce sont des chiffres budgétaires dont l'étude est le relais. Ils sont d'un autre ordre que les prévisions des lois de finances : les ressources de l'année y sont de quatre à dix fois plus élevées de 2011 à 2013 (@tbl-log-previsions). L'étude signale elle-même des « différences assez significatives » avec le rapport d'exécution du budget et les tableaux de suivi des fonds du Trésor [@zaafrane-2014-habitat, p. 62]. Les deux séries ne se cumulent pas.
+La direction du financement du ministère de l'Économie et des Finances a communiqué, pour 2009 à 2013, les ressources, les dépenses et les prêts du fonds ; une étude d'H. Zaafrane réalisée en 2014 pour le ministère de l'Équipement les rapporte [@zaafrane-2014-habitat, pp. 62-63]. Ce sont des chiffres budgétaires dont l'étude est le relais. Ils sont d'un autre ordre que les prévisions des lois de finances : les ressources de l'année y sont de quatre à dix fois plus élevées de 2011 à 2013 (@fig-log-previsions). L'étude signale elle-même des « différences assez significatives » avec le rapport d'exécution du budget et les tableaux de suivi des fonds du Trésor [@zaafrane-2014-habitat, p. 62]. Les deux séries ne se cumulent pas.
 
 | | 2010 | 2011 | 2012 | 2013 |
 |:---|---:|---:|---:|---:|
