@@ -1,0 +1,19 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : augmentations-fonction-publique, bct-ipc-base2015
+# sources (citation) : @decret2015-462; @decret2016-1; @decret2019-209; @decret2019-1133; @decret2020-767; @decret-2022-797; @decret2026-63; @bct-ra
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : Les décrets fixent des montants en dinars, jamais des pourcentages. Le cumul tracé additionne les tranches acquises : il est calculé, et ne figure comme tel dans aucun texte. Le décret n° 2015-462 n'énonce aucune date d'effet et reste hors de la série. Avant 2015, les augmentations étaient accordées par corps et ne se rangent pas par catégorie., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# note : Augmentations générales cumulées par catégorie, en dinars constants de 2015
+Date d'effet,A1,A2,A3,B,C,D
+1er janvier 2016,57.9,57.9,53.1,48.3,48.3,48.3
+1er juillet 2016,106.2,106.2,96.5,91.7,82.0,82.0
+1er janvier 2017,155.8,155.8,142.1,132.9,123.7,123.7
+1er avril 2017,201.6,201.6,183.3,174.2,155.8,155.8
+1er avril 2018,230.6,230.6,209.2,200.7,175.1,175.1
+1er mars 2019,288.0,288.0,260.0,248.0,220.0,220.0
+1er juillet 2019,320.0,320.0,292.0,276.0,244.0,244.0
+1er janvier 2020,340.9,340.9,314.4,295.5,257.6,257.6
+1er août 2020,409.1,409.1,371.2,348.5,310.6,310.6
+1er octobre 2022,423.6,416.9,372.6,350.8,314.4,314.4
+1er janvier 2024,418.6,407.2,359.7,339.4,305.4,305.4
+1er janvier 2025,450.9,434.8,381.1,359.6,324.7,324.7

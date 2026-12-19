@@ -1,0 +1,46 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : finances-locales-communes-agregats
+# sources (citation) : @dgct-donnees-ouvertes; @hifl-rapport-annuel-2020
+# fiches : sources/finances-locales-communes.md
+# méthode/hypothèses : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants.
+# note : أجور البلديات منسوبة إلى إيرادات العنوان الأول، وسقف النصف لمجلة الجماعات المحلية، بالـ %، 2008-2023
+السنة,المقدار,المصدر,القيمة (%),الوضعية
+2008,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,44.0,definitif
+2008,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,43.9,definitif
+2009,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,46.0,definitif
+2009,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,46.1,definitif
+2009,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,48.3,definitif
+2010,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,43.0,definitif
+2010,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,43.6,definitif
+2010,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,48.6,definitif
+2011,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,49.0,definitif
+2011,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,49.4,definitif
+2011,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,51.8,definitif
+2012,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,50.0,definitif
+2012,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,50.0,definitif
+2012,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,57.2,definitif
+2013,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,45.0,definitif
+2013,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,45.3,definitif
+2013,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,48.9,definitif
+2014,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,43.0,definitif
+2014,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,43.0,definitif
+2014,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,45.9,definitif
+2015,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,45.0,definitif
+2015,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,45.3,definitif
+2015,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,49.9,definitif
+2016,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,47.0,definitif
+2016,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,47.5,definitif
+2016,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,49.8,definitif
+2017,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,47.0,definitif
+2017,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,46.7,definitif
+2017,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,50.4,definitif
+2018,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,43.0,definitif
+2018,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,43.0,definitif
+2018,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,48.9,definitif
+2019,نسبة «التأجير» المنشورة,الإدارة العامة، المجاميع المنشورة,46.0,definitif
+2019,التأجير / موارد العنوان الأوّل لنفس السنة,الإدارة العامة، المجاميع المنشورة,46.5,definitif
+2019,التأجير / موارد العنوان الأوّل للسنة السابقة,الإدارة العامة، المجاميع المنشورة,52.0,definitif
+2022,التأجير / موارد العنوان الأوّل لنفس السنة,مجموع ميزانيات البلديات,50.1,definitif
+2022,التأجير / موارد العنوان الأوّل للسنة السابقة,مجموع ميزانيات البلديات,59.4,situation_au_2021-12-25
+2023,التأجير / موارد العنوان الأوّل لنفس السنة,مجموع ميزانيات البلديات,47.4,provisoire_au_2024-01-10
+2023,التأجير / موارد العنوان الأوّل للسنة السابقة,مجموع ميزانيات البلديات,49.8,provisoire_au_2024-01-10

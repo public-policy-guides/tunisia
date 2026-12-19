@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ar" xml:lang="ar" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>الفهرس حسب الحسابات</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="sommaire-comptes_files/libs/clipboard/clipboard.min.js"></script>
+<script src="sommaire-comptes_files/libs/quarto-html/quarto.js"></script>
+<script src="sommaire-comptes_files/libs/quarto-html/popper.min.js"></script>
+<script src="sommaire-comptes_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="sommaire-comptes_files/libs/quarto-html/anchor.min.js"></script>
+<link href="sommaire-comptes_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="sommaire-comptes_files/libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="sommaire-comptes_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="sommaire-comptes_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="sommaire-comptes_files/libs/bootstrap/bootstrap-23434218f3d7f848c990c761cca73399.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<!-- Style de la page d'accueil engendrée par ppg-structure (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
+     Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
+<style>
+  .lien-langue {
+    text-align: end;
+    font-size: 0.95rem;
+    margin-block: -0.5rem 1rem;
+  }
+  .lien-langue a {
+    text-decoration: none;
+    padding-block: 0.15rem;
+    padding-inline: 0.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+  }
+  .lien-langue a:hover,
+  .lien-langue a:focus-visible {
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.08);
+  }
+
+  .objet-precis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-block-end: 1.5rem;
+  }
+
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
+    list-style: none;
+    padding: 0;
+    margin-block: 0.25rem 1.5rem;
+  }
+  .sommaire-parties ul > li {
+    position: relative;
+    padding: 0.6rem 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li > p {
+    margin: 0;
+  }
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .sommaire-parties ul > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-parties ul > li a {
+    text-decoration: none;
+  }
+  .sommaire-parties ul > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+  .sommaire-parties .a-venir {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
+  }
+
+  /* Sommaire numéroté des volumes */
+  .sommaire-volumes > ol {
+    list-style: none;
+    counter-reset: volume;
+    padding: 0;
+    margin-block: 0.5rem 1.5rem;
+  }
+  .sommaire-volumes > ol > li {
+    counter-increment: volume;
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    padding-inline: 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease-in-out;
+  }
+  .sommaire-volumes > ol > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-volumes > ol > li::before {
+    content: counter(volume, upper-roman);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    text-align: end;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color, #6c757d);
+    font-variant-numeric: lining-nums;
+  }
+  .sommaire-volumes > ol > li > p {
+    grid-column: 2;
+    margin: 0;
+  }
+  .sommaire-volumes > ol > li > p:first-of-type {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .sommaire-volumes > ol > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-volumes > ol > li a {
+    text-decoration: none;
+  }
+  /* Toute la ligne du volume est cliquable. */
+  .sommaire-volumes > ol > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-volumes > ol > li:hover,
+  .sommaire-volumes > ol > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+
+  .lecture-precis ul {
+    padding-inline-start: 1.25rem;
+  }
+  .lecture-precis li {
+    margin-block-end: 0.35rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .sommaire-volumes > ol > li {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.5rem;
+      padding-inline: 0.4rem;
+    }
+    .sommaire-volumes > ol > li::before {
+      font-size: 1.15rem;
+    }
+    .sommaire-volumes > ol > li > p:first-of-type {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<!-- La page d'accueil est rendue seule, hors des `_quarto.yml` qui portent `dir: rtl` pour les
+     livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
+     L'orientation se déduit donc de l'URL. -->
+<script>
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
+    document.documentElement.setAttribute("dir", "rtl");
+  }
+</script>
+
+
+<style id="socle-optimise-css">.tab-pane:not(.active){content-visibility:auto;contain-intrinsic-size:auto 600px}</style></head>
+
+<body>
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="أنت هنا"><ol><li><a href="index.html">دليل السياسات العمومية — تونس</a></li><li><span aria-current="page">الفهرس حسب الحسابات</span></li></ol></nav>
+
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-full">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">المحتويات</h2>
+   
+  <ul>
+  <li><a href="#حساب-الإنتاج" id="toc-حساب-الإنتاج" class="nav-link active" data-scroll-target="#حساب-الإنتاج">حساب الإنتاج</a></li>
+  <li><a href="#حساب-الإنتاج-أو-الحساب-الخارجي-للسلع-والخدمات" id="toc-حساب-الإنتاج-أو-الحساب-الخارجي-للسلع-والخدمات" class="nav-link" data-scroll-target="#حساب-الإنتاج-أو-الحساب-الخارجي-للسلع-والخدمات">حساب الإنتاج أو الحساب الخارجي للسلع والخدمات</a></li>
+  <li><a href="#حساب-الاستغلال" id="toc-حساب-الاستغلال" class="nav-link" data-scroll-target="#حساب-الاستغلال">حساب الاستغلال</a></li>
+  <li><a href="#حساب-تخصيص-الدخل-الأولي" id="toc-حساب-تخصيص-الدخل-الأولي" class="nav-link" data-scroll-target="#حساب-تخصيص-الدخل-الأولي">حساب تخصيص الدخل الأولي</a></li>
+  <li><a href="#حساب-التوزيع-الثانوي-للدخل" id="toc-حساب-التوزيع-الثانوي-للدخل" class="nav-link" data-scroll-target="#حساب-التوزيع-الثانوي-للدخل">حساب التوزيع الثانوي للدخل</a></li>
+  <li><a href="#حساب-استعمال-الدخل-المتاح" id="toc-حساب-استعمال-الدخل-المتاح" class="nav-link" data-scroll-target="#حساب-استعمال-الدخل-المتاح">حساب استعمال الدخل المتاح</a></li>
+  <li><a href="#حساب-رأس-المال" id="toc-حساب-رأس-المال" class="nav-link" data-scroll-target="#حساب-رأس-المال">حساب رأس المال</a></li>
+  <li><a href="#الحساب-الخارجي-للسلع-والخدمات" id="toc-الحساب-الخارجي-للسلع-والخدمات" class="nav-link" data-scroll-target="#الحساب-الخارجي-للسلع-والخدمات">الحساب الخارجي للسلع والخدمات</a></li>
+  <li><a href="#المراجع" id="toc-المراجع" class="nav-link" data-scroll-target="#المراجع">المراجع</a></li>
+  </ul>
+</nav>
+</div>
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">الفهرس حسب الحسابات</h1>
+<p class="subtitle lead">كلّ عملية من عمليات الحسابات الوطنية، وقطاعاتها، ومبالغها، وفقرات الدليل التي توثّقها</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="compte-apu.html">الحساب المعاد بناؤه للإدارات العمومية</a> · <a href="compte-secteurs.html">حسابات القطاعات</a> · <a href="correspondance-comptes.html">الحسابات الوطنية والأجزاء</a></p>
+<!-- Édition arabe : traduction de site/fr/sommaire-comptes.qmd. Registre sommaire-comptes.csv
+     lu dans site/fr ; opérations, comptes, secteurs et côtés libellés par libelles-comptes.csv. -->
+<p>يقرأ هذا الفهرس الدليل حسب ترتيب الحسابات الوطنية، دون أن يغيّر شيئًا في خطّته. فهو يعطي، لكلّ عملية من عمليات حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>، القطاعات التي تقيّدها في الاستعمالات وفي الموارد، ومبلغها سنة 2020، وهي سنة الأساس، وسنة 2023، و<strong>البنود</strong> التي ترتبط بها في الدليل، مع رابط إلى الفقرة التي تتناولها.</p>
+<ul>
+<li><strong>مبلغ العملية</strong> هو مجموع القطاعات المقيمة (الشركات غير المالية، والشركات المالية، والإدارات العمومية، والأسر) في جانب الاستعمالات، أو في جانب الموارد حين لا يقيّدها أيّ قطاع مقيم في الاستعمالات. أمّا بالنسبة إلى صادرات السلع والخدمات وواردات السلع والخدمات، فهو مبلغ بقية العالم، من وجهة نظره.</li>
+<li><strong>المبلغ المعاد بناؤه</strong> هو مجموع البنود المرقّمة للعملية، يُحتسب كلّ منها مرّة واحدة. و<strong>الحصّة المعاد بناؤها</strong> هي نسبة هذا المبلغ إلى مبلغ العملية، و<strong>الباقي</strong> هو الفرق بينهما.</li>
+<li>يُقارَن البند المرتبط بمجمّع، مثل البند «الأداءات غير المباشرة الأخرى» المرتبط بـالأداءات على الإنتاج والتوريد (D.2)، بالمجمّع كلّه: فحصّته لا تبيّن ما تغطّيه المكوّنات.</li>
+</ul>
+<p>يُستخرج الفهرس من سجلّ البنود ومن حسابات القطاعات التي يعدّها المعهد الوطني للإحصاء؛ والمبالغ بملايين الدنانير الجارية، حسب أحدث طبعة تكون فيها السنة نهائية. وتظهر البنود بتسمياتها العربية بدل معرّفاتها في سجلّ البنود، وتحيل روابط الفقرات التي لا نسخة عربية لها إلى النسخة الفرنسية.</p>
+<section id="حساب-الإنتاج" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-الإنتاج">حساب الإنتاج</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P.1</td>
+<td>الإنتاج (إنتاج السلع والخدمات)</td>
+<td></td>
+<td>الإدارات العمومية، الأسر</td>
+<td style="text-align: right;">91 556,5</td>
+<td style="text-align: right;">111 508,2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P.1</td>
+<td>إنتاج السلع والخدمات المسوَّقة</td>
+<td></td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية</td>
+<td style="text-align: right;">108 543,1</td>
+<td style="text-align: right;">160 124,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>P.11</td>
+<td>الإنتاج المسوَّق</td>
+<td></td>
+<td>الشركات المالية، الأسر</td>
+<td style="text-align: right;">57 836,9</td>
+<td style="text-align: right;">73 662,7</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P.13</td>
+<td>الإنتاج غير المسوَّق</td>
+<td></td>
+<td>الشركات المالية، الإدارات العمومية، الأسر</td>
+<td style="text-align: right;">34 440,5</td>
+<td style="text-align: right;">38 939,9</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>P.2</td>
+<td>الاستهلاك الوسيط</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td></td>
+<td style="text-align: right;">88 512,7</td>
+<td style="text-align: right;">126 610,6</td>
+<td style="text-align: right;">2 537,3</td>
+<td style="text-align: right;">2,9 %</td>
+<td style="text-align: right;">85 975,4</td>
+<td><a href="../fr/annexe-budget-etat.html#sec-bud-desagregation" hreflang="fr">وسائل مصالح الدولة</a>، <a href="finances_locales/_budgets.html#sec-fl-budg-comptes-moyens">وسائل مصالح الجماعات المحلية</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-الإنتاج-أو-الحساب-الخارجي-للسلع-والخدمات" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-الإنتاج-أو-الحساب-الخارجي-للسلع-والخدمات">حساب الإنتاج أو الحساب الخارجي للسلع والخدمات</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+<col style="width: 10%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P.1</td>
+<td>إنتاج خدمات التأمين</td>
+<td></td>
+<td>الشركات المالية</td>
+<td style="text-align: right;">994,1</td>
+<td style="text-align: right;">1 295,8</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P.1</td>
+<td>إنتاج خدمات الوساطة المالية المقاسة بصورة غير مباشرة</td>
+<td></td>
+<td>الشركات المالية</td>
+<td style="text-align: right;">3 325,0</td>
+<td style="text-align: right;">4 126,5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-الاستغلال" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-الاستغلال">حساب الاستغلال</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D.1</td>
+<td>تأجير الأجراء</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الأسر، بقية العالم</td>
+<td style="text-align: right;">51 558,6</td>
+<td style="text-align: right;">66 060,4</td>
+<td style="text-align: right;">23 182,7</td>
+<td style="text-align: right;">45,0 %</td>
+<td style="text-align: right;">28 375,9</td>
+<td><a href="remunerations_publiques/_regime_indiciaire.html#sec-ri-reperes-budgetaires">تأجير أعوان الدولة</a>، <a href="../fr/echanges/index.html#sec-echanges-d1-recue" hreflang="fr">تأجير الأجراء المتأتي من بقية العالم</a>، <a href="../fr/echanges/index.html#sec-echanges-d1-versee" hreflang="fr">تأجير الأجراء المدفوع إلى بقية العالم</a>، <a href="finances_locales/_budgets.html#sec-fl-budg-comptes-remunerations">تأجير أعوان الجماعات المحلية</a>، <a href="../fr/entreprises_publiques/_emploi_comptes.html#sec-ep-comptes" hreflang="fr">تأجير أعوان المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>D.11</td>
+<td>الأجور والمرتبات الخام</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td>الأسر</td>
+<td style="text-align: right;">41 963,8</td>
+<td style="text-align: right;">52 428,9</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.12</td>
+<td>المساهمات الاجتماعية المحمولة على المؤجر</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td>الأسر</td>
+<td style="text-align: right;">9 594,7</td>
+<td style="text-align: right;">13 631,4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D.29</td>
+<td>أداءات أخرى على الإنتاج</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">1 775,8</td>
+<td style="text-align: right;">2 472,9</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td><a href="cotisations_sociales/_prelevements_salaires.html#sec-cot-tfp">الأداء على التكوين المهني</a>، <a href="cotisations_sociales/_prelevements_salaires.html#sec-cot-foprolos">المساهمة الراجعة لصندوق النهوض بالمسكن لفائدة الأجراء</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-تخصيص-الدخل-الأولي" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-تخصيص-الدخل-الأولي">حساب تخصيص الدخل الأولي</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D.2</td>
+<td>الأداءات على الإنتاج والتوريد</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">14 938,9</td>
+<td style="text-align: right;">20 896,8</td>
+<td style="text-align: right;">3 760,3</td>
+<td style="text-align: right;">25,2 %</td>
+<td style="text-align: right;">11 178,6</td>
+<td><a href="fiscalite/_taxes_fonds_speciaux.html#sec-fst-serie">الأداءات غير المباشرة الأخرى</a></td>
+</tr>
+<tr class="even">
+<td>D.211</td>
+<td>الأداء على القيمة المضافة (غير القابل للطرح)</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">7 174,4</td>
+<td style="text-align: right;">10 404,7</td>
+<td style="text-align: right;">7 200,9</td>
+<td style="text-align: right;">100,4 %</td>
+<td style="text-align: right;">-26,5</td>
+<td><a href="fiscalite/_tva.html#sec-tva">الأداء على القيمة المضافة</a></td>
+</tr>
+<tr class="odd">
+<td>D.212</td>
+<td>المعاليم والأداءات على التوريد (باستثناء الأداء على القيمة المضافة)</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">1 505,2</td>
+<td style="text-align: right;">2 293,5</td>
+<td style="text-align: right;">1 228,4</td>
+<td style="text-align: right;">81,6 %</td>
+<td style="text-align: right;">276,8</td>
+<td><a href="fiscalite/_droits_douane.html#sec-dd">المعاليم الديوانية</a></td>
+</tr>
+<tr class="even">
+<td>D.213</td>
+<td>الأداءات على التصدير</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">58,3</td>
+<td style="text-align: right;">104,4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.214</td>
+<td>أداءات أخرى على المنتجات</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">4 425,2</td>
+<td style="text-align: right;">5 621,2</td>
+<td style="text-align: right;">2 889,1</td>
+<td style="text-align: right;">65,3 %</td>
+<td style="text-align: right;">1 536,1</td>
+<td><a href="fiscalite/_droits_consommation.html#sec-droits-consommation">معاليم الاستهلاك</a></td>
+</tr>
+<tr class="even">
+<td>D.3</td>
+<td>الدعم</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">-3 977,8</td>
+<td style="text-align: right;">-12 153,0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.31</td>
+<td>الدعم على المنتجات</td>
+<td></td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">-3 714,8</td>
+<td style="text-align: right;">-11 926,3</td>
+<td style="text-align: right;">-4 486,0</td>
+<td style="text-align: right;">120,8 %</td>
+<td style="text-align: right;">771,2</td>
+<td><a href="compensation/_depense.html#sec-compensation-longue-periode">الدعم</a></td>
+</tr>
+<tr class="even">
+<td>D.39</td>
+<td>دعم آخر على الإنتاج</td>
+<td>الشركات غير المالية، الأسر</td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">-263,0</td>
+<td style="text-align: right;">-226,7</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.4</td>
+<td>مداخيل الملكية</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">23 416,7</td>
+<td style="text-align: right;">33 075,8</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D.41</td>
+<td>تصحيح خدمات الوساطة المالية المقاسة بصورة غير مباشرة</td>
+<td>الإدارات العمومية</td>
+<td></td>
+<td style="text-align: right;">-66,1</td>
+<td style="text-align: right;">-92,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.41</td>
+<td>الفوائض</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">14 783,0</td>
+<td style="text-align: right;">21 862,9</td>
+<td style="text-align: right;">3 757,4</td>
+<td style="text-align: right;">25,4 %</td>
+<td style="text-align: right;">11 025,6</td>
+<td><a href="../fr/annexe-dette-publique.html#sec-dette-service" hreflang="fr">فوائض دين الدولة</a>، <a href="finances_locales/_budgets.html#sec-fl-budg-comptes-interets">فوائض دين الجماعات المحلية</a></td>
+</tr>
+<tr class="even">
+<td>D.42</td>
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات غير المالية، الشركات المالية، بقية العالم</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">7 934,1</td>
+<td style="text-align: right;">9 973,4</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.44</td>
+<td>مداخيل الملكية الراجعة للمؤمَّن لهم</td>
+<td>الشركات المالية</td>
+<td>الأسر</td>
+<td style="text-align: right;">248,0</td>
+<td style="text-align: right;">439,2</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D.45</td>
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الشركات غير المالية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">517,6</td>
+<td style="text-align: right;">892,5</td>
+<td style="text-align: right;">332,2</td>
+<td style="text-align: right;">64,2 %</td>
+<td style="text-align: right;">185,4</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-redevance-gaz" hreflang="fr">إتاوة أنبوب الغاز</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-التوزيع-الثانوي-للدخل" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-التوزيع-الثانوي-للدخل">حساب التوزيع الثانوي للدخل</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D.5</td>
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">11 313,5</td>
+<td style="text-align: right;">16 166,1</td>
+<td style="text-align: right;">12 068,3</td>
+<td style="text-align: right;">106,7 %</td>
+<td style="text-align: right;">-754,8</td>
+<td><a href="fiscalite/_impot_revenu.html#sec-irpp">الضريبة على دخل الأشخاص الطبيعيين</a>، <a href="fiscalite/_impot_societes.html#sec-impot-societes">الضريبة على الشركات</a></td>
+</tr>
+<tr class="even">
+<td>D.61</td>
+<td>المساهمات الاجتماعية</td>
+<td>الأسر</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td style="text-align: right;">13 272,2</td>
+<td style="text-align: right;">16 594,3</td>
+<td style="text-align: right;">12 200,7</td>
+<td style="text-align: right;">91,9 %</td>
+<td style="text-align: right;">1 071,5</td>
+<td><a href="cotisations_sociales/_bilan.html#sec-cot-rendement">المساهمات الاجتماعية لفائدة الصندوق الوطني للضمان الاجتماعي</a>، <a href="cotisations_sociales/_pensions.html#sec-cot-pensions-longue-periode">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية</a>، <a href="cotisations_sociales/_maladie.html#sec-cot-maladie-comptes">المساهمات الاجتماعية لفائدة الصندوق الوطني للتأمين على المرض</a>، <a href="caisses/_comptes_longue_periode.html#sec-caisses-cnss-post-2004">المساهمات الاجتماعية لفائدة الصندوق الوطني للضمان الاجتماعي، 2021-2023</a>، <a href="cotisations_sociales/_pensions.html#sec-cot-pensions-passage">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2021-2023</a>، <a href="cotisations_sociales/_pensions.html#sec-cot-pensions-comptes">المساهمات الاجتماعية لفائدة الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2014-2018</a></td>
+</tr>
+<tr class="odd">
+<td>D.62</td>
+<td>المنافع الاجتماعية النقدية</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td>الأسر</td>
+<td style="text-align: right;">12 393,2</td>
+<td style="text-align: right;">15 430,4</td>
+<td style="text-align: right;">9 862,9</td>
+<td style="text-align: right;">79,6 %</td>
+<td style="text-align: right;">2 530,3</td>
+<td><a href="retraites/_secteur_prive.html#sec-vue-ensemble">جرايات الصندوق الوطني للضمان الاجتماعي</a>، <a href="prestations_sociales/_prestations_familiales.html#sec-pf-longue-periode">المنح العائلية</a>، <a href="prestations_sociales/_non_contributives.html#sec-nc-vue-ensemble">المساعدة الاجتماعية</a>، <a href="retraites/_secteur_public.html#sec-cnrps-equilibre">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية</a>، <a href="retraites/_secteur_public.html#sec-cnrps-equilibre-comptes">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية، 2014-2018</a>، <a href="retraites/_secteur_public.html#sec-cnrps-equilibre-passage">جرايات الصندوق الوطني للتقاعد والحيطة الاجتماعية، جميع الأنظمة، 2000-2013</a></td>
+</tr>
+<tr class="even">
+<td>D.7</td>
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">7 323,7</td>
+<td style="text-align: right;">12 014,6</td>
+<td style="text-align: right;">489,3</td>
+<td style="text-align: right;">6,7 %</td>
+<td style="text-align: right;">6 834,4</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-d7-versee" hreflang="fr">التحويلات الجارية المدفوعة إلى بقية العالم</a></td>
+</tr>
+<tr class="odd">
+<td>D.71</td>
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات المالية، بقية العالم</td>
+<td style="text-align: right;">829,1</td>
+<td style="text-align: right;">1 111,8</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D.72</td>
+<td>تعويضات التأمين ضد الأضرار</td>
+<td>الشركات المالية، بقية العالم</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">894,6</td>
+<td style="text-align: right;">1 298,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.73</td>
+<td>التحويلات الجارية بين الإدارات العمومية</td>
+<td>الإدارات العمومية</td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">2 231,1</td>
+<td style="text-align: right;">5 872,0</td>
+<td style="text-align: right;">490,1</td>
+<td style="text-align: right;">22,0 %</td>
+<td style="text-align: right;">1 741,0</td>
+<td><a href="finances_locales/_transferts.html#sec-fl-transferts">تحويلات الدولة إلى الجماعات المحلية</a></td>
+</tr>
+<tr class="even">
+<td>D.74</td>
+<td>التعاون الدولي الجاري</td>
+<td>الإدارات العمومية، بقية العالم</td>
+<td>الإدارات العمومية، بقية العالم</td>
+<td style="text-align: right;">70,7</td>
+<td style="text-align: right;">57,5</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.75</td>
+<td>تحويلات جارية متنوعة</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">3 298,2</td>
+<td style="text-align: right;">3 675,0</td>
+<td style="text-align: right;">5 105,1</td>
+<td style="text-align: right;">154,8 %</td>
+<td style="text-align: right;">-1 806,9</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-d75-recue" hreflang="fr">التحويلات الشخصية المتأتية من بقية العالم</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-استعمال-الدخل-المتاح" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-استعمال-الدخل-المتاح">حساب استعمال الدخل المتاح</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P.3</td>
+<td>الإنفاق الاستهلاكي النهائي</td>
+<td>الإدارات العمومية، الأسر</td>
+<td></td>
+<td style="text-align: right;">114 317,6</td>
+<td style="text-align: right;">146 510,2</td>
+<td style="text-align: right;">2 094,3</td>
+<td style="text-align: right;">1,8 %</td>
+<td style="text-align: right;">112 223,3</td>
+<td><a href="sante/_couverture.html#sec-sante-couverture">الإنفاق الاستهلاكي النهائي على الصحة</a>، <a href="../fr/education/_depense.html#sec-educ-depense" hreflang="fr">الإنفاق الاستهلاكي النهائي على التربية</a>، <a href="prestations_sociales/_soins.html#sec-soins-vue">منافع العلاج للصندوق الوطني للتأمين على المرض</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="حساب-رأس-المال" class="level2">
+<h2 class="anchored" data-anchor-id="حساب-رأس-المال">حساب رأس المال</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>D.9</td>
+<td>التحويلات الرأسمالية</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">2 628,8</td>
+<td style="text-align: right;">3 942,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td><a href="../fr/investissement/index.html#sec-invest-transferts-capital" hreflang="fr">التحويلات الرأسمالية للدولة</a></td>
+</tr>
+<tr class="even">
+<td>D.91</td>
+<td>الأداءات على رأس المال</td>
+<td>الأسر</td>
+<td>الإدارات العمومية</td>
+<td style="text-align: right;">52,3</td>
+<td style="text-align: right;">50,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>D.92</td>
+<td>منح الاستثمار</td>
+<td>الإدارات العمومية</td>
+<td>الشركات غير المالية، الأسر</td>
+<td style="text-align: right;">933,3</td>
+<td style="text-align: right;">1 011,8</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>D.99</td>
+<td>التحويلات الرأسمالية الأخرى</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر، بقية العالم</td>
+<td style="text-align: right;">1 643,3</td>
+<td style="text-align: right;">2 880,1</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>NP</td>
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الشركات غير المالية، الإدارات العمومية، الأسر</td>
+<td></td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P.51g</td>
+<td>تكوين رأس المال الثابت الإجمالي</td>
+<td>الشركات غير المالية، الشركات المالية، الإدارات العمومية، الأسر</td>
+<td></td>
+<td style="text-align: right;">18 935,8</td>
+<td style="text-align: right;">23 537,2</td>
+<td style="text-align: right;">7 207,3</td>
+<td style="text-align: right;">38,1 %</td>
+<td style="text-align: right;">11 728,5</td>
+<td><a href="../fr/investissement/index.html#sec-invest-etat" hreflang="fr">نفقات التجهيز للدولة</a></td>
+</tr>
+<tr class="odd">
+<td>P.52</td>
+<td>تغيّر المخزون</td>
+<td>الشركات غير المالية، الأسر</td>
+<td></td>
+<td style="text-align: right;">-3 773,1</td>
+<td style="text-align: right;">-11 194,8</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="الحساب-الخارجي-للسلع-والخدمات" class="level2">
+<h2 class="anchored" data-anchor-id="الحساب-الخارجي-للسلع-والخدمات">الحساب الخارجي للسلع والخدمات</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>الرمز</th>
+<th>العملية</th>
+<th>الاستعمالات</th>
+<th>الموارد</th>
+<th style="text-align: right;">2020</th>
+<th style="text-align: right;">2023</th>
+<th style="text-align: right;">المبلغ المعاد بناؤه 2020</th>
+<th style="text-align: right;">الحصّة 2020</th>
+<th style="text-align: right;">الباقي 2020</th>
+<th>الفقرات</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>P.6</td>
+<td>صادرات السلع والخدمات</td>
+<td>بقية العالم</td>
+<td></td>
+<td style="text-align: right;">45 401,0</td>
+<td style="text-align: right;">79 417,9</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="even">
+<td>P.61</td>
+<td>صادرات السلع</td>
+<td>بقية العالم</td>
+<td></td>
+<td style="text-align: right;">38 830,9</td>
+<td style="text-align: right;">62 824,1</td>
+<td style="text-align: right;">38 705,9</td>
+<td style="text-align: right;">99,7 %</td>
+<td style="text-align: right;">125,0</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p61" hreflang="fr">صادرات السلع</a></td>
+</tr>
+<tr class="odd">
+<td>P.62</td>
+<td>صادرات الخدمات</td>
+<td>بقية العالم</td>
+<td></td>
+<td style="text-align: right;">6 570,2</td>
+<td style="text-align: right;">16 593,8</td>
+<td style="text-align: right;">6 270,8</td>
+<td style="text-align: right;">95,4 %</td>
+<td style="text-align: right;">299,4</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p62" hreflang="fr">صادرات الخدمات</a></td>
+</tr>
+<tr class="even">
+<td>P.7</td>
+<td>واردات السلع والخدمات</td>
+<td></td>
+<td>بقية العالم</td>
+<td style="text-align: right;">55 379,1</td>
+<td style="text-align: right;">88 476,9</td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"></td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>P.71</td>
+<td>واردات السلع</td>
+<td></td>
+<td>بقية العالم</td>
+<td style="text-align: right;">50 031,1</td>
+<td style="text-align: right;">77 435,9</td>
+<td style="text-align: right;">48 849,8</td>
+<td style="text-align: right;">97,6 %</td>
+<td style="text-align: right;">1 181,3</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p71" hreflang="fr">واردات السلع</a></td>
+</tr>
+<tr class="even">
+<td>P.72</td>
+<td>واردات الخدمات</td>
+<td></td>
+<td>بقية العالم</td>
+<td style="text-align: right;">5 348,0</td>
+<td style="text-align: right;">11 041,1</td>
+<td style="text-align: right;">5 949,3</td>
+<td style="text-align: right;">111,2 %</td>
+<td style="text-align: right;">-601,3</td>
+<td><a href="../fr/echanges/index.html#sec-echanges-p72" hreflang="fr">واردات الخدمات</a></td>
+</tr>
+</tbody>
+</table>
+<p>لـ23 عملية من بين 48 فقرة واحدة على الأقلّ في الدليل.</p>
+</section>
+<section id="المراجع" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="المراجع">المراجع</h2>
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-ins-cnat-2015" class="csl-entry" role="listitem">
+Institut National de la Statistique (INS), Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025</a>.
+</div>
+</div>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "تم النسخ");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "تم النسخ");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+<!-- socle-optimise v1 etapes=css,glossaire,itables,polices,polyfill,styles_itables,svg,svg_externe -->
+</body></html>

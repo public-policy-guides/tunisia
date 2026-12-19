@@ -1,0 +1,99 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : finances-locales-communes-agregats, finances-locales-fccl-lois-de-finances, finances-locales-bm-1985-2012, finances-locales-bm-1992, finances-locales-bm-1997, cnat-pib-nominal
+# sources (citation) : @dgct-donnees-ouvertes; @hifl-rapport-annuel-2020; @wb-pforr-pad-2014; @wb-msip-1992; @wb-mdp2-1997; @ins-cnat-2015
+# fiches : sources/finances-locales-communes.md, sources/finances-locales-fccl-lois-de-finances.md, sources/finances-locales-banque-mondiale.md, docs/croissances-revenus-prix.md
+# méthode/hypothèses : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants., Montants votés avec la loi de finances initiale, non montants versés : ni les lois de finances complémentaires ni les lois de règlement ne sont reprises. Deux définitions, jamais reliées : parts d'impôts jusqu'en 1986, subvention du budget à partir de 1987. Aucune valeur pour 1979. À partir de la loi de finances pour 1996, le tableau n'imprime plus le montant du fonds : la série s'arrête en 1995, le fonds dure jusqu'au 1er janvier 2018. Aucune année commune avec les agrégats de la Direction générale des collectivités locales (2008-2023) : les deux séries ne sont pas raccordées. Série séparée des rapports de la Banque mondiale, dont elle s'écarte en 1985, 1986 et 1990., Valeurs saisies depuis la page du document ; face aux agrégats de la Direction générale des collectivités locales de 2008 à 2012, recettes du titre I concordantes, écarts de 10 à 14 MD sur les dépenses du titre I et les ressources du titre II. Série séparée, jamais fusionnée avec les autres., Valeurs saisies à la main ; 1990-1991 vraisemblablement estimées par la mission. Série séparée, jamais fusionnée avec les autres., Valeurs saisies à la main ; la ligne de la taxe locative manque au tableau imprimé. Série séparée, jamais fusionnée avec les autres., LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes.
+# note : Le fonds commun des collectivités locales, puis les subventions annuelles du budget de l'État, en millions de dinars courants et en % du PIB, 1976-2023
+Année,Grandeur,Source,Montant (MD),% du PIB,Statut
+1976,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",13.0,,vote
+1977,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",15.0,,vote
+1978,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",23.0,,vote
+1980,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",30.0,,vote
+1981,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",35.0,,vote
+1982,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",40.0,,vote
+1983,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",50.0,,vote
+1984,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",60.0,,vote
+1985,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",70.0,,vote
+1986,"Fonds commun voté, fonds entier : évaluation des recettes affectées (parts d'impôts)","Lois de finances, montant voté (fonds spéciaux du Trésor)",70.0,,vote
+1987,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",72.5,,vote
+1988,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",75.0,,vote
+1989,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",78.3,,vote
+1990,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",80.0,,vote
+1991,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",87.0,,vote
+1992,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",96.0,,vote
+1993,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",100.0,,vote
+1994,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",103.0,,vote
+1995,"Fonds commun voté, fonds entier : total des recettes (subvention du budget et recettes propres)","Lois de finances, montant voté (fonds spéciaux du Trésor)",109.0,,vote
+2008,Fonds commun : crédit global,"DGCT, agrégats publiés",162.0,0.293,definitif
+2008,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",114.0,0.206,definitif
+2008,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",19.0,0.034,definitif
+2008,Fonds commun : réserve,"DGCT, agrégats publiés",29.0,0.052,definitif
+2009,Fonds commun : crédit global,"DGCT, agrégats publiés",172.0,0.293,definitif
+2009,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",121.0,0.206,definitif
+2009,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",20.0,0.034,definitif
+2009,Fonds commun : réserve,"DGCT, agrégats publiés",31.0,0.053,definitif
+2010,Fonds commun : crédit global,"DGCT, agrégats publiés",189.0,0.3,definitif
+2010,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",133.0,0.211,definitif
+2010,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",22.0,0.035,definitif
+2010,Fonds commun : réserve,"DGCT, agrégats publiés",34.0,0.054,definitif
+2011,Fonds commun : crédit global,"DGCT, agrégats publiés",208.0,0.323,definitif
+2011,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",147.0,0.228,definitif
+2011,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",24.0,0.037,definitif
+2011,Fonds commun : réserve,"DGCT, agrégats publiés",37.0,0.057,definitif
+2012,Fonds commun : crédit global,"DGCT, agrégats publiés",250.0,0.355,definitif
+2012,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",176.0,0.25,definitif
+2012,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",29.0,0.041,definitif
+2012,Fonds commun : réserve,"DGCT, agrégats publiés",45.0,0.064,definitif
+2013,Fonds commun : crédit global,"DGCT, agrégats publiés",280.0,0.373,definitif
+2013,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",198.0,0.263,definitif
+2013,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",32.0,0.043,definitif
+2013,Fonds commun : réserve,"DGCT, agrégats publiés",50.0,0.067,definitif
+2014,Fonds commun : crédit global,"DGCT, agrégats publiés",325.0,0.402,definitif
+2014,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",229.0,0.283,definitif
+2014,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",37.0,0.046,definitif
+2014,Fonds commun : réserve,"DGCT, agrégats publiés",59.0,0.073,definitif
+2015,Fonds commun : crédit global,"DGCT, agrégats publiés",365.0,0.406,definitif
+2015,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",257.0,0.286,definitif
+2015,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",42.0,0.047,definitif
+2015,Fonds commun : réserve,"DGCT, agrégats publiés",66.0,0.073,definitif
+2016,Fonds commun : crédit global,"DGCT, agrégats publiés",370.0,0.388,definitif
+2016,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",261.0,0.274,definitif
+2016,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",42.0,0.044,definitif
+2016,Fonds commun : réserve,"DGCT, agrégats publiés",67.0,0.07,definitif
+2017,Fonds commun : crédit global,"DGCT, agrégats publiés",394.0,0.386,definitif
+2017,Fonds commun : quote-part des communes,"DGCT, agrégats publiés",278.0,0.273,definitif
+2017,Fonds commun : quote-part des conseils régionaux,"DGCT, agrégats publiés",45.0,0.044,definitif
+2017,Fonds commun : réserve,"DGCT, agrégats publiés",71.0,0.07,definitif
+2018,Subventions annuelles : crédit global,"DGCT, agrégats publiés",440.0,0.389,definitif
+2018,Subventions annuelles : part des communes,"DGCT, agrégats publiés",333.0,0.295,definitif
+2018,Subventions annuelles : part des conseils régionaux,"DGCT, agrégats publiés",41.0,0.036,definitif
+2018,Subventions annuelles : ligne que la source intitule encore « réserve »,"DGCT, agrégats publiés",66.0,0.058,definitif
+2019,Subventions annuelles : crédit global,"DGCT, agrégats publiés",480.0,0.39,definitif
+2019,Subventions annuelles : part des communes,"DGCT, agrégats publiés",363.0,0.295,definitif
+2019,Subventions annuelles : part des conseils régionaux,"DGCT, agrégats publiés",45.0,0.037,definitif
+2019,Subventions annuelles : ligne que la source intitule encore « réserve »,"DGCT, agrégats publiés",72.0,0.059,definitif
+2022,Subvention annuelle : quote-parts inscrites aux budgets des communes,Somme des budgets des communes,590.6,0.424,definitif
+2023,Subvention annuelle : quote-parts inscrites aux budgets des communes,Somme des budgets des communes,611.2,0.408,provisoire_au_2024-01-10
+2002,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",86.0,0.287,publie
+2003,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",90.0,0.28,publie
+2004,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",92.0,0.261,publie
+2005,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",95.0,0.227,publie
+2006,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",98.0,0.214,publie
+2007,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",105.0,0.211,publie
+2008,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",112.0,0.203,publie
+2009,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",119.0,0.203,publie
+2010,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",131.0,0.208,publie
+2011,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",145.0,0.225,publie
+2012,Fonds commun (ligne du rapport),"Banque mondiale, document de 2014",176.0,0.25,publie
+1990,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1997",50.8,,publie
+1992,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1997",62.5,,publie
+1994,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1997",66.3,,publie
+1995,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1997",70.2,,publie
+1996,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1997",71.5,,publie
+1985,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",65.0,0.941,publie
+1986,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",66.0,0.94,publie
+1987,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",70.0,0.882,publie
+1988,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",75.0,0.865,publie
+1989,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",78.0,0.869,publie
+1990,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",82.0,0.858,publie
+1991,Fonds commun (ligne du rapport),"Banque mondiale, rapport de 1992",87.0,0.867,publie

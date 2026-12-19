@@ -1,0 +1,30 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : compensation-recettes-carburants-2012-2018, compensation-parts
+# sources (citation) : @minfin-resultats-provisoires-2017-01; @minfin-resultats-provisoires-2018-07; @lfc-2015; @minfin-note-execution-2018-12
+# fiches : docs/compensation-depense-par-poste.md
+# méthode/hypothèses : La ligne des revenus de commercialisation n'existe pas avant 2015., Les séries ne se raccordent pas. La part du PIB se lit par segments : le PIB change de source ou de base en 1986, 1997, 2002, 2005, 2010 et 2025. Les dépenses de l'État sont hors service de la dette. Carburants : périmètre élargi en 2015. 2025 et 2026 sont des lois de finances.
+# note : الموارد غير الجبائية المقابلة لدعم المحروقات، 2012-2018 (ملايين الدنانير الجارية)
+السنة,المقدار,الأفق,المبلغ (ملايين الدنانير الجارية),المصدر,الموضع
+2012,إتاوة أنبوب الغاز، المقبوضة,encaissé,210.5,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2012,دعم المحروقات: سطر المحروقات بالميزانية,colonne « 2012 » non qualifiée,2111.0,minfin-resultats-provisoires-2017-01,
+2013,إتاوة أنبوب الغاز، المقبوضة,encaissé,109.7,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2013,دعم المحروقات: سطر المحروقات بالميزانية,colonne « 2013 » non qualifiée,3734.0,minfin-resultats-provisoires-2017-01,
+2014,إتاوة أنبوب الغاز، المقبوضة,encaissé,121.5,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2014,دعم المحروقات: سطر المحروقات بالميزانية,« نتائج » (résultats),2353.0,minfin-note-execution-2018-12,
+2015,إتاوة أنبوب الغاز، المقبوضة,encaissé,38.4,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2015,دعم المحروقات: سطر المحروقات بالميزانية,« نتائج » (résultats),918.0,minfin-note-execution-2018-12,
+2015,مداخيل الترويج، المتوقّعة بقانون المالية التكميلي,loi de finances complémentaire,487.0,lfc-2015,tableau A
+2015,مداخيل ترويج المحروقات، المقبوضة,encaissé,150.0,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2016,إتاوة أنبوب الغاز، المقبوضة,encaissé,293.0,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2016,دعم المحروقات: سطر المحروقات بالميزانية,« نتائج » (résultats),197.0,minfin-note-execution-2018-12,
+2016,مداخيل ترويج المحروقات، المقبوضة,encaissé,0.0,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2017,إتاوة أنبوب الغاز، المقبوضة,encaissé,555.1,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2017,دعم المحروقات: سطر المحروقات بالميزانية,« نتائج » (résultats),1550.0,minfin-note-execution-2018-12,
+2017,مداخيل الترويج، المتوقّعة بقانون المالية,loi de finances,500.0,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2017,مداخيل الترويج، المتوقّعة بقانون المالية التكميلي,loi de finances complémentaire,615.0,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2017,مداخيل ترويج المحروقات، المقبوضة,encaissé,609.5,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2018,إتاوة أنبوب الغاز، المقبوضة,encaissé,605.4,minfin-note-execution-2018-12,
+2018,دعم المحروقات: سطر المحروقات بالميزانية,« نتائج » (résultats),2700.0,minfin-note-execution-2018-12,
+2018,مداخيل الترويج، المتوقّعة بقانون المالية,loi de finances,401.5,minfin-resultats-provisoires-2017-01 ; minfin-resultats-provisoires-2018-07,
+2018,مداخيل الترويج، المتوقّعة بقانون المالية التكميلي,loi de finances complémentaire,600.0,minfin-note-execution-2018-12,
+2018,مداخيل ترويج المحروقات، المقبوضة,encaissé,635.0,minfin-note-execution-2018-12,

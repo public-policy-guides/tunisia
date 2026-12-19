@@ -1,0 +1,15 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
+# séries (tunisia_data) : entreprises-publiques-transferts-par-etablissement
+# sources (citation) : @minfin-transferts-garanties
+# fiches : sources/minfin-transferts-par-etablissement.md
+# méthode/hypothèses : LE RESTE N'EST PAS « HORS COMPENSATION » : il contient le transport public (dont la subvention de transport de la dépense de compensation), et l'Office des céréales et l'Office de l'huile reçoivent moins que le poste « produits de base » de la compensation (écart de 190 à 775 MD par an, 2018-2024) ; l'Office de l'huile reçoit aussi autre chose que la subvention. STIR + STEG égale exactement le poste « carburants » de la dépense de compensation, 2017-2024 (recoupement entre familles, constaté par un test). AUCUN CHAÎNAGE : chaque soustraction vient du tableau de l'édition dont vient le total de l'année. 2017 SANS BLOC DU COMMERCE (traduction LF 2021 lacunaire) : pas de reste en 2017. 2016 (ancien périmètre, édition LF 2020) non repris. Écarts imprimés déclarés : ligne du ministère des Affaires sociales 2017 supérieure de 9 000 milliers à la somme de ses entités (LF 2021) ; secteur social 2017 du tableau 3.1 supérieur de 400 milliers à celui du résumé (LF 2021). Divergences entre éditions gardées : secteur social 2019 (2 049 770 ou 2 049 896) et 2020 (2 932 391 ou 2 930 991). 2024 : loi de finances. SAISI À LA MAIN.
+# note : Transferts du budget à la STIR et à la STEG, 2017-2024 (millions de dinars courants ; 2024 : loi de finances)
+Année,STIR et STEG (MD),Nature
+2017,1550.0,réalisations
+2018,2700.0,réalisations
+2019,2538.0,réalisations
+2020,1470.0,réalisations
+2021,3327.0,réalisations
+2022,7628.0,réalisations
+2023,7030.0,réalisations
+2024,7086.0,loi de finances

@@ -1,0 +1,45 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : entreprises-publiques-transferts-par-entreprise, entreprises-publiques-resultats-nets-dix-premieres, entreprises-publiques-effectifs-par-entreprise
+# sources (citation) : @minfin-ep; @minfin-ep-2022; @minfin-ep-2023; @minfin-ep-2024; @minfin-ep-2025; @minfin-ep-2020
+# fiches : sources/entreprises-publiques.md
+# méthode/hypothèses : LES ÉDITIONS SE CONTREDISENT ET LE FICHIER NE CHOISIT PAS : STIR 2019, 1 296 (LF 2021, LF 2022) puis 1 905,3 (LF 2023) ; STIR 2018, 1 500 puis 1 846,1 ; Office des céréales 2019, 1 324,1 puis 1 800,2 ; 2021, 213,5 (provisoire) puis 1 687,5 ; ONAS 2018, 59,4 puis 155,9. Les révisions vont presque toutes à la hausse : la subvention d'une année est soldée les années suivantes. La CPSCL figure en 2017-2020 (LF 2021, LF 2022) puis est ramenée à zéro (LF 2023 : financements destinés aux collectivités, non une subvention de l'État). La CNSS, absente de la LF 2023, entre en LF 2024 (1 321,6 en 2020). LIGNES NULLES NON REPRISES (banques, ETAP, etc.) : une entité absente d'une édition y est imprimée à zéro ou n'est pas dans l'échantillon — consulter le rapport avant de conclure. `statut` provisoire pour la dernière année de chaque édition. Contenu de la ligne non détaillé : elle ne concorde ni avec la subvention d'exploitation des comptes, ni avec les interventions de l'annexe 8 (transport-transferts-par-entreprise) — AUCUN RACCORD. Somme des lignes = total imprimé (contrôlé, écarts d'un dixième déclarés) ; le total de 2022 est 14 560,6, quand le tableau d'ensemble imprime 14 506,6. Mêmes identifiants d'entité que la série du transport (transtu, sncft). SAISI À LA MAIN., DES CLASSEMENTS, PAS DES SÉRIES : une entreprise absente du classement d'une année n'a pas de valeur — ce n'est ni zéro ni une lacune. Chaque exercice de 2018 à 2021 est donné par deux éditions, qui divergent parfois beaucoup : STIR 2018, − 1 159,5 puis − 813,4 ; Tunisair 2018, − 96,8 puis − 192,6 ; Groupe chimique 2020, − 205,0 puis − 593,3 ; CPG 2019, 637,6 puis 640,58. Signe restitué (les éditions LF 2023 et LF 2024 impriment les pertes sans signe). D'après les fiches par entreprise de l'édition LF 2025 : la valeur de la STEG est son résultat avant « modifications comptables », et Tunisair comme la société des transports de Tunis n'ont pas d'états financiers approuvés pour 2021-2023. Doublon imprimé : l'édition LF 2022 imprime deux fois la même société aux rangs 8 et 9 des bénéfices de 2019. Somme des dix = total imprimé (contrôlé ; quatre écarts de 0,1 à 0,3 déclarés). NON REPRIS : les classements par produits, charges, charges de personnel et résultat d'exploitation ; les fiches par entreprise (dette, effectifs, subvention d'exploitation)., AUCUN RACCORD : un exercice figure dans une à quatre éditions ; toutes les valeurs sont gardées ; 90 lignes diffèrent d'une édition à l'autre (Société générale d'entreprises de matériel et de travaux, SOMATRA-GET, en 2020 : 212 puis 1 194 agents ; Tunisair en 2017 : 3 765 puis 3 565 ; RNTA en 2018 : 1 336 puis 1 130 ; CTN en 2018 : 1 195 puis 734). Statut : le dernier exercice de chaque édition est le plus souvent provisoire, estimé ou probable — NE PAS le tracer comme une réalisation ; Tunisair n'a que des chiffres provisoires pour 2021-2023, la Transtu des chiffres probables. LES BANQUES, LE SECTEUR FINANCIER ET LES CAISSES SOCIALES NE SONT PAS DANS L'ÉCHANTILLON DES 40 : toute somme se fait sur une même catégorie d'entreprises. Le nombre d'agents n'est pas défini par le rapport (permanents, contractuels, équivalents temps plein : non dit) ; la hausse de la CPG en 2019 (6 098 puis 7 421) y est attribuée au programme de recrutement. PREUVES DE LECTURE : 391 variations imprimées d'un exercice à l'autre (éditions LF 2024 et LF 2025) redonnent la différence des niveaux, douze écarts d'arrondi ou d'impression déclarés (dont Groupe chimique, LF 2024 : −278 imprimé pour −287) ; la somme des 40 fiches redonne exactement la ligne « total des 40 » pour 2019 et 2022. L'édition LF 2023 n'est pas reprise (exercices 2019-2021, déjà couverts par deux autres éditions), ni les charges de personnel des éditions françaises, ni l'édition arabe de la LF 2020. Lu sur l'image des pages, valeurs recoupées avec leur texte.
+# note : RNTA : transferts du budget, résultat net, effectif et charges de personnel, exercices 2016-2023, d'après le rapport sur les entreprises publiques. Source : ministère des Finances [@minfin-ep-2020, p. 50 ; @minfin-ep, p. 29 et 55 ; @minfin-ep-2022, p. 19, 50 et 105 ; @minfin-ep-2023, p. 26-27 et 200 ; @minfin-ep-2024, p. 29, 73 et 154 ; @minfin-ep-2025, p. 20 et 50]
+Grandeur,Exercice,Édition,Statut,Valeur,Unité,Imprimé,Localisation
+Transferts du budget,2018,LF 2022,réalisé,0.0,MD courants,0,"tableau 38, page du fichier 104-105"
+Transferts du budget,2019,LF 2022,réalisé,0.0,MD courants,0,"tableau 38, page du fichier 104-105"
+Transferts du budget,2019,LF 2023,réalisé,0.0,MD courants,"0,0","tableau 40, page du fichier 201-202"
+Transferts du budget,2020,LF 2022,provisoire,90.0,MD courants,90,"tableau 38, page du fichier 104-105"
+Transferts du budget,2020,LF 2023,réalisé,90.0,MD courants,"90,0","tableau 40, page du fichier 201-202"
+Transferts du budget,2020,LF 2024,réalisé,90.0,MD courants,"90,0","tableau 45, page du fichier 155-156"
+Transferts du budget,2021,LF 2023,provisoire,0.0,MD courants,"0,0","tableau 40, page du fichier 201-202"
+Transferts du budget,2021,LF 2024,réalisé,0.0,MD courants,"0,0","tableau 45, page du fichier 155-156"
+Transferts du budget,2022,LF 2024,provisoire,127.9,MD courants,"127,9","tableau 45, page du fichier 155-156"
+Résultat net (classement),2017,LF 2021,non dit,-49.6,MD courants,"-49,6",p. 29
+Résultat net (classement),2019,LF 2022,non dit,-54.73,MD courants,"-54,73",p. 19
+Résultat net (classement),2019,LF 2023,non dit,-54.73,MD courants,"54,73",p. 27
+Résultat net (classement),2020,LF 2023,non dit,12.03,MD courants,"12,03",p. 26
+Résultat net (classement),2020,LF 2024,non dit,12.0,MD courants,12,p. 29
+Résultat net (classement),2021,LF 2024,non dit,96.9,MD courants,"96,9",p. 29
+Résultat net (classement),2021,LF 2025,non dit,96.9,MD courants,"96,9",p. 20
+Résultat net (classement),2022,LF 2025,non dit,130.7,MD courants,"130,7",p. 20
+Effectif,2017,LF 2020,non dit,1447.0,agents,1447,page du fichier 50
+Effectif,2018,LF 2021,non dit,1336.0,agents,1336,p. 55
+Effectif,2018,LF 2022,non dit,1130.0,agents,1130,p. 50
+Charges de personnel,2018,LF 2022,non dit,56.1,MD courants,"56,1",p. 50
+Effectif,2019,LF 2021,probable,1359.0,agents,1359,p. 55
+Effectif,2019,LF 2022,non dit,1352.0,agents,1352,p. 50
+Charges de personnel,2019,LF 2022,non dit,55.8,MD courants,"55,8",p. 50
+Effectif,2020,LF 2022,non dit,1296.0,agents,1296,p. 50
+Charges de personnel,2020,LF 2022,non dit,59.0,MD courants,"59,0",p. 50
+Effectif,2020,LF 2024,réalisé,1529.0,agents,1529,p. 73
+Charges de personnel,2020,LF 2024,réalisé,59.1,MD courants,"59,1",p. 73
+Effectif,2021,LF 2024,réalisé,1515.0,agents,1515,p. 73
+Charges de personnel,2021,LF 2024,réalisé,68.6,MD courants,"68,6",p. 73
+Effectif,2021,LF 2025,réalisé,1515.0,agents,1515,p. 50
+Charges de personnel,2021,LF 2025,réalisé,68.6,MD courants,"68,6",p. 50
+Effectif,2022,LF 2024,provisoire,1448.0,agents,1448,p. 73
+Charges de personnel,2022,LF 2024,provisoire,74.3,MD courants,"74,3",p. 73
+Effectif,2022,LF 2025,réalisé,1448.0,agents,1448,p. 50
+Charges de personnel,2022,LF 2025,réalisé,74.3,MD courants,"74,3",p. 50
+Effectif,2023,LF 2025,provisoire,1366.0,agents,1366,p. 50
+Charges de personnel,2023,LF 2025,provisoire,65.0,MD courants,"65,0",p. 50

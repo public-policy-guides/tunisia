@@ -1,0 +1,190 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : bct-ra-bdp-1978-1996, bct-ra-bdp-1978-1996-controles, bct-ra-bdp-1978-1996-raccord
+# sources (citation) : @bct-ra-1982; @bct-ra-1984; @bct-ra-1985; @bct-ra-1986; @bct-ra-1988; @bct-ra-1989; @bct-ra-1990; @bct-ra-1992; @bct-ra-1994; @bct-ra-1995; @bct-ra-1996; @bct-balance-paiements
+# fiches : sources/bct-balance-paiements.md
+# méthode/hypothèses : SÉRIE DE TABLEAUX, NON CHAÎNÉE ET SANS RACCORD AU MBP5 : la présentation change (ajustements scindés en 1984-1987, « invisibles » dans la publication 106 de 1991, détail des capitaux à partir de 1993) ; les rubriques des recettes et dépenses courantes changent de périmètre (« économies sur salaires » 1982, « revenus du travail » 1984-1986, « revenus de facteurs » 1988-1992 ; redevance-gaz isolée à partir de 1986). Valeurs vérifiées sur la page imprimée : le texte numérique perd les signes ; une colonne dit si le nombre s'y retrouve (54 valeurs sur 1 509 absentes ou altérées). Rapports annuels 1983, 1987, 1991, 1993 non versés (couche chiffrée). Révisions entre éditions et entre les deux publications gardées : voir bct-ra-bdp-1978-1996-raccord. Ratios au PIB non repris., Ne corrige rien. 344 contrôles : 329 égaux, 14 écarts d'arrondi (un million), 1 écart (rapport 1982, année 1980 : recettes 1 377 − dépenses 1 562 = −185 contre des paiements courants de −180)., Ne corrige rien. Publication 106 : 284 valeurs égales sur 310 à édition égale, 124 sur 133 entre valeurs retenues ; écart le plus fort en 1996 (paiements courants −554 contre −510). MBP5 : présentation différente, l'écart mesure aussi le changement de manuel (transferts : 32 à 48 MD ; paiements courants : 50 et 88 MD en 1995 et 1996) ; dépenses courantes de 1994 absentes de la série MBP5 versée (référence absente).
+# note : الأرصدة الرئيسية لميزان المدفوعات، من 1978 إلى 1996، حسب التقارير السنوية للبنك المركزي، بملايين الدنانير الجارية
+السنة,البند,التسمية كما طُبعت في المصدر,القيمة (مليون دينار),الطبعة,صفحة الملف,الصفحة المطبوعة
+1978,التعديلات,III. Ajustements,-3,1982,94,97
+1978,البضائع (فوب),A. Marchandises,-364,1982,94,97
+1978,حركة رؤوس الأموال,II. Mouvements de capitaux,237,1982,94,97
+1978,المدفوعات الجارية,I. Paiements courants,-221,1982,94,97
+1978,المداخيل,C. Revenus,29,1982,94,97
+1978,الخدمات,B. Services,113,1982,94,97
+1978,الرصيد العام,Solde général,13,1982,94,97
+1978,التحويلات,D. Transferts courants sans contrepartie,1,1982,94,97
+1979,التعديلات,III. Ajustements,-8,1982,94,97
+1979,البضائع (فوب),A. Marchandises,-406,1982,94,97
+1979,حركة رؤوس الأموال,II. Mouvements de capitaux,234,1982,94,97
+1979,المدفوعات الجارية,I. Paiements courants,-175,1982,94,97
+1979,المداخيل,C. Revenus,44,1982,94,97
+1979,الخدمات,B. Services,182,1982,94,97
+1979,الرصيد العام,Solde général,51,1982,94,97
+1979,التحويلات,D. Transferts courants sans contrepartie,5,1982,94,97
+1980,التعديلات,III. Ajustements,-4,1982,94,97
+1980,فارق الصرف,C - Différence de change,0,1984,115,117
+1980,البضائع (فوب),- Marchandises,-396,1984,115,117
+1980,حركة رؤوس الأموال,B - Mouvements de capitaux,213,1984,115,117
+1980,عمليات في طور التسوية,D - Opérations en cours,-4,1984,115,117
+1980,المدفوعات الجارية,A - Paiements courants,-180,1984,115,117
+1980,المداخيل,- Revenus,53,1984,115,117
+1980,الخدمات,- Services,157,1984,115,117
+1980,الرصيد العام,Solde général,29,1984,115,117
+1980,التحويلات,- Transferts courants sans contrepartie,6,1984,115,117
+1981,التعديلات,III. Ajustements,-2,1982,94,97
+1981,فارق الصرف,C - Différence de change,-2,1985,109,111
+1981,البضائع (فوب),- Marchandises,-478,1985,109,111
+1981,حركة رؤوس الأموال,B - Mouvements de capitaux,289,1985,109,111
+1981,المدفوعات الجارية,A - Paiements courants,-241,1985,109,111
+1981,المداخيل,- Revenus,69,1985,109,111
+1981,الخدمات,- Services,159,1985,109,111
+1981,الرصيد العام,Solde général,46,1985,109,111
+1981,التحويلات,- Transferts courants sans contrepartie,9,1985,109,111
+1982,التعديلات,III. Ajustements,-5,1982,94,97
+1982,فارق الصرف,C - Différence de change,0,1986,102,105
+1982,البضائع (فوب),- Marchandises,-686,1986,102,105
+1982,حركة رؤوس الأموال,B - Mouvements de capitaux,429,1986,102,105
+1982,عمليات في طور التسوية,D - Opérations en cours,-5,1986,102,105
+1982,المدفوعات الجارية,A - Paiements courants,-408,1986,102,105
+1982,المداخيل,- Revenus,101,1986,102,105
+1982,الخدمات,- Services,163,1986,102,105
+1982,الرصيد العام,Solde général,16,1986,102,105
+1982,التحويلات,- Transferts courants sans contrepartie,14,1986,102,105
+1983,فارق الصرف,C - Différence de change,12,1986,102,105
+1983,البضائع (فوب),- Marchandises,-729,1986,102,105
+1983,حركة رؤوس الأموال,B - Mouvements de capitaux,392,1986,102,105
+1983,عمليات في طور التسوية,D - Opérations en cours,1,1986,102,105
+1983,المدفوعات الجارية,A - Paiements courants,-415,1986,102,105
+1983,المداخيل,- Revenus,102,1986,102,105
+1983,الخدمات,- Services,204,1986,102,105
+1983,الرصيد العام,Solde général,-10,1986,102,105
+1983,التحويلات,- Transferts courants sans contrepartie,8,1986,102,105
+1984,التعديلات,C - Opérations d'ajustement,50,1988,96,99
+1984,فارق الصرف,C - Différence de change,15,1986,102,105
+1984,البضائع (فوب),- Marchandises,-896,1988,96,99
+1984,حركة رؤوس الأموال,B - Mouvements de capitaux,455,1988,96,99
+1984,عمليات في طور التسوية,D - Opérations en cours,35,1986,102,105
+1984,المدفوعات الجارية,A - Paiements courants,-621,1988,96,99
+1984,المداخيل,- Revenus,57,1988,96,99
+1984,الخدمات,- Services,209,1988,96,99
+1984,الرصيد العام,Solde général,-116,1988,96,99
+1984,التحويلات,- Transferts unilatéraux,9,1988,96,99
+1985,التعديلات,C - Opérations d'ajustement,49,1989,109,112
+1985,فارق الصرف,C - Différence de change,12,1986,102,105
+1985,البضائع (فوب),-Marchandises (FOB),-722,1989,109,112
+1985,حركة رؤوس الأموال,B - Mouvements de capitaux,376,1989,109,112
+1985,عمليات في طور التسوية,D - Opérations en cours,37,1986,102,105
+1985,المدفوعات الجارية,A - Paiements courants,-519,1989,109,112
+1985,المداخيل,-Revenus,-27,1989,109,112
+1985,الخدمات,-Services,221,1989,109,112
+1985,الرصيد العام,Solde général,-94,1989,109,112
+1985,التحويلات,-Transferts unilatéraux,9,1989,109,112
+1986,التعديلات,C - Opérations d'ajustement,39,1990,108,112
+1986,فارق الصرف,C - Différence de change,15,1986,102,105
+1986,البضائع (فوب),-Marchandises (FOB),-742,1990,108,112
+1986,حركة رؤوس الأموال,B - Mouvements de capitaux,330,1990,108,112
+1986,عمليات في طور التسوية,D - Opérations en cours,27,1986,102,105
+1986,المدفوعات الجارية,A - Paiements courants,-522,1990,108,112
+1986,المداخيل,-Revenus,-10,1990,108,112
+1986,الخدمات,-Services,225,1990,108,112
+1986,الرصيد العام,Solde général,-153,1990,108,112
+1986,التحويلات,-Transferts unilatéraux,5,1990,108,112
+1987,التعديلات,C - Opérations d'ajustement,-18,1990,108,112
+1987,البضائع (فوب),-Marchandises (FOB),-602,1990,108,112
+1987,حركة رؤوس الأموال,B - Mouvements de capitaux,192,1990,108,112
+1987,المدفوعات الجارية,A - Paiements courants,-78,1990,108,112
+1987,المداخيل,-Revenus,43,1990,108,112
+1987,الخدمات,-Services,478,1990,108,112
+1987,الرصيد العام,Solde général,96,1990,108,112
+1987,التحويلات,-Transferts unilatéraux,3,1990,108,112
+1988,التعديلات,C - Opérations d'ajustement(flux nets),3,1992,111,113
+1988,البضائع (فوب),-Marchandises (FOB),-941,1992,111,113
+1988,حركة رؤوس الأموال,B - Mouvements de capitaux,194,1992,111,113
+1988,المدفوعات الجارية,A - Paiements courants,128,1992,111,113
+1988,المداخيل,-Revenus de facteurs,63,1992,111,113
+1988,الخدمات,-Services,991,1992,111,113
+1988,الرصيد العام,Solde général,325,1992,111,113
+1988,التحويلات,-Transferts unilatéraux,15,1992,111,113
+1989,التعديلات,C - Opérations d'ajustement(flux nets),26,1992,111,113
+1989,البضائع (فوب),-Marchandises (FOB),-1146,1992,111,113
+1989,حركة رؤوس الأموال,B - Mouvements de capitaux,378,1992,111,113
+1989,المدفوعات الجارية,A - Paiements courants,-312,1992,111,113
+1989,المداخيل,-Revenus de facteurs,32,1992,111,113
+1989,الخدمات,-Services,793,1992,111,113
+1989,الرصيد العام,Solde général,92,1992,111,113
+1989,التحويلات,-Transferts unilatéraux,9,1992,111,113
+1990,التعديلات,C - Opérations d'ajustement(flux nets),16,1994,122,114
+1990,منها: المساهمات,dont : -Participations,69,1994,122,114
+1990,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,-28,1994,122,114
+1990,البضائع (فوب),-Marchandises (FOB),-1474,1994,122,114
+1990,حركة رؤوس الأموال,B - Mouvements de capitaux,520,1994,122,114
+1990,المدفوعات الجارية,A - Paiements courants,-598,1994,122,114
+1990,المداخيل,-Revenus de facteurs,120,1994,122,114
+1990,الخدمات,-Services,738,1994,122,114
+1990,الرصيد العام,Solde général,-62,1994,122,114
+1990,التحويلات,-Transferts unilatéraux,18,1994,122,114
+1991,التعديلات,C - Opérations d'ajustement(flux nets),27,1995,116,109
+1991,منها: المساهمات,dont : -Participations,116,1995,116,109
+1991,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,194,1995,116,109
+1991,البضائع (فوب),-Marchandises (FOB),-1108,1995,116,109
+1991,حركة رؤوس الأموال,B - Mouvements de capitaux(1),432,1995,116,109
+1991,المدفوعات الجارية,A - Paiements courants,-554,1995,116,109
+1991,المداخيل,-Revenus de facteurs,8,1995,116,109
+1991,الخدمات,-Services,523,1995,116,109
+1991,الرصيد العام,Solde général,-95,1995,116,109
+1991,التحويلات,-Transferts unilatéraux,23,1995,116,109
+1992,التعديلات,C - Opérations d'ajustement(flux nets),35,1996,142,132
+1992,منها: الهبات,dont : -Dons,72,1996,142,132
+1992,منها: المساهمات,dont : -Participations,518,1996,142,132
+1992,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,185,1996,142,132
+1992,البضائع (فوب),-Marchandises (FOB),-1802,1996,142,132
+1992,حركة رؤوس الأموال,B - Mouvements de capitaux(1),1079,1996,142,132
+1992,المدفوعات الجارية,A - Paiements courants,-1041,1996,142,132
+1992,المداخيل,-Revenus de facteurs,15,1996,142,132
+1992,الخدمات,-Services,731,1996,142,132
+1992,الرصيد العام,Solde général,73,1996,142,132
+1992,التحويلات,-Transferts unilatéraux,15,1996,142,132
+1993,التعديلات,C - Opérations d'ajustement(flux nets),41,1996,142,132
+1993,منها: الهبات,dont : -Dons,104,1996,142,132
+1993,منها: المساهمات,dont : -Participations,595,1996,142,132
+1993,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,360,1996,142,132
+1993,البضائع (فوب),-Marchandises (FOB),-2071,1996,142,132
+1993,حركة رؤوس الأموال,B - Mouvements de capitaux(1),1337,1996,142,132
+1993,المدفوعات الجارية,A - Paiements courants,-1342,1996,142,132
+1993,المداخيل,-Revenus de facteurs,33,1996,142,132
+1993,الخدمات,-Services,682,1996,142,132
+1993,الرصيد العام,Solde général,36,1996,142,132
+1993,التحويلات,-Transferts unilatéraux,14,1996,142,132
+1994,التعديلات,C - Opérations d'ajustement(flux nets),27,1996,142,132
+1994,منها: الهبات,dont : -Dons,104,1996,142,132
+1994,منها: المساهمات,dont : -Participations,460,1996,142,132
+1994,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,619,1996,142,132
+1994,البضائع (فوب),-Marchandises (FOB),-1585,1996,142,132
+1994,حركة رؤوس الأموال,B - Mouvements de capitaux(1),971,1996,142,132
+1994,المدفوعات الجارية,A - Paiements courants,-661,1996,142,132
+1994,المداخيل,-Revenus de facteurs,0,1996,142,132
+1994,الخدمات,-Services,911,1996,142,132
+1994,الرصيد العام,Solde général,337,1996,142,132
+1994,التحويلات,-Transferts unilatéraux,13,1996,142,132
+1995,التعديلات,C - Opérations d'ajustement(flux nets),19,1996,142,132
+1995,منها: الهبات,dont : -Dons,67,1996,142,132
+1995,منها: المساهمات,dont : -Participations,300,1996,142,132
+1995,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,563,1996,142,132
+1995,البضائع (فوب),-Marchandises (FOB),-1881,1996,142,132
+1995,حركة رؤوس الأموال,B - Mouvements de capitaux(1),747,1996,142,132
+1995,المدفوعات الجارية,A - Paiements courants,-785,1996,142,132
+1995,المداخيل,-Revenus de facteurs,10,1996,142,132
+1995,الخدمات,-Services,1081,1996,142,132
+1995,الرصيد العام,Solde général,-19,1996,142,132
+1995,التحويلات,-Transferts unilatéraux,5,1996,142,132
+1996,التعديلات,C - Opérations d'ajustement(flux nets),-15,1996,142,132
+1996,منها: الهبات,dont : -Dons,68,1996,142,132
+1996,منها: المساهمات,dont : -Participations,385,1996,142,132
+1996,منها: القروض المتوسطة والطويلة الأجل,dont : -Prêts-emprunts à MLT termes,419,1996,142,132
+1996,البضائع (فوب),-Marchandises (FOB),-1756,1996,142,132
+1996,حركة رؤوس الأموال,B - Mouvements de capitaux(1),869,1996,142,132
+1996,المدفوعات الجارية,A - Paiements courants,-554,1996,142,132
+1996,المداخيل,-Revenus de facteurs,-155,1996,142,132
+1996,الخدمات,-Services,1336,1996,142,132
+1996,الرصيد العام,Solde général,300,1996,142,132
+1996,التحويلات,-Transferts unilatéraux,21,1996,142,132

@@ -1,0 +1,107 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : compensation-prix-administres, compensation-prix-produits-base, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @arrete-1975-06-03-prix-huile; @arrete-1979-05-07-prix-huile; @arrete-1980-01-21-prix-huile; @arrete-1986-12-29-prix-huile; @arrete-1989-11-11-prix-huile; @arrete-1991-08-15-prix-huile; @loi91-64; @arrete-1982-11-21-prix-lait; @arrete-1989-11-11-prix-lait; @arrete-1991-07-30-prix-lait; @arrete-1974-05-24-prix-sucre; @arrete-1975-06-03-prix-sucre; @arrete-1980-02-20-prix-sucre; @arrete-1986-11-22-prix-sucre; @arrete-1988-09-08-prix-sucre; @arrete-1989-11-11-prix-sucre; @arrete-1990-07-18-prix-sucre; @arrete-1991-06-25-prix-sucre; @bct-ra-1975; @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : Dinars de 2025 : valeurs calculées, non observées. Le coefficient d'une année est l'indice des prix à la consommation de 2025 divisé par celui de l'année (moyennes annuelles) ; la valeur d'une année est la moyenne des prix en vigueur au premier jour de chacun des douze mois, ramenée par l'indice annuel moyen de cette année ; une année dont un mois n'a pas de prix établi n'a pas de point. L'indice est la série longue base 100 en 1970 : jusqu'en 1975, l'indice du coût de la vie que publie la Banque centrale (base 1962, raccordée en 1970), d'un périmètre différent de celui de l'INS ; de 1976 à 2023, l'indice des prix à la consommation familiale de l'INS ; prolongé en 2024 et 2025 par la variation de l'indice en base 2015 que relaie la Banque centrale (indice de 2025 : 2 092,7 en base 1970, par ce raccord). Aucune valeur n'est ramenée au-delà de 2025., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# note : Le prix de vente au public du sucre en poudre et en morceaux, de l'huile mélangée et du lait régénéré, 1974-1991 : en millimes courants et en millimes de 2025 (calculés)
+Série,Ligne,Date d'effet,Année,Règle de date,Valeur courante,Unité,Poids (g),Prix de la pièce (millimes),Coefficient de 2025 (calculé),Valeur de 2025 (calculée),Texte,Statut,Remarque
+Sucre en poudre,valeur du texte,1974-05-24,1974,,170.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 24 mai 1974, portant fixation des prix du sucre",texte,sucre_poudre
+Sucre en poudre,valeur du texte,1975-05-31,1975,,200.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 3 juin 1975, portant fixation des prix du sucre",texte,sucre_poudre
+Sucre en poudre,valeur du texte,1980-01-23,1980,,240.0,millimes le kilo,,,,,Arrêté du ministre du commerce du 20 février 1980 portant fixation des prix de vente du sucre et du café,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1986-11-25,1986,,270.0,millimes le kilo,,,,,Arrêté du ministre de l'industrie et du commerce du 22 novembre 1986 portant fixation du prix de vente maximum du sucre,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1988-07-01,1988,,300.0,millimes le kilo,,,,,Arrêté du ministre de l'industrie et du commerce du 8 septembre 1988 portant fixation du prix de vente du sucre,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1989-08-12,1989,,350.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 11 novembre 1989 portant fixation du prix de vente du sucre,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1990-07-13,1990,,400.0,millimes le kilo,,,,,Arrêté du ministre de l'économie et des finances du 18 juillet 1990 portant fixation des prix de vente du sucre,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1991-06-17,1991,,430.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 25 juin 1991 portant fixation des prix de vente du sucre,texte,sucre_poudre
+Sucre en poudre,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,sucre_poudre
+Sucre en poudre,moyenne annuelle (calculée),,1975,,187.5,millimes le kilo,,,16.2352,3044.1,,,
+Sucre en poudre,moyenne annuelle (calculée),,1976,,200.0,millimes le kilo,,,15.4103,3082.1,,,
+Sucre en poudre,moyenne annuelle (calculée),,1977,,200.0,millimes le kilo,,,14.4425,2888.5,,,
+Sucre en poudre,moyenne annuelle (calculée),,1978,,200.0,millimes le kilo,,,13.6779,2735.6,,,
+Sucre en poudre,moyenne annuelle (calculée),,1979,,200.0,millimes le kilo,,,12.6143,2522.9,,,
+Sucre en poudre,moyenne annuelle (calculée),,1980,,236.667,millimes le kilo,,,11.5812,2740.9,,,
+Sucre en poudre,moyenne annuelle (calculée),,1981,,240.0,millimes le kilo,,,10.596,2543.0,,,
+Sucre en poudre,moyenne annuelle (calculée),,1982,,240.0,millimes le kilo,,,9.2886,2229.3,,,
+Sucre en poudre,moyenne annuelle (calculée),,1983,,240.0,millimes le kilo,,,8.4794,2035.1,,,
+Sucre en poudre,moyenne annuelle (calculée),,1984,,240.0,millimes le kilo,,,7.8086,1874.1,,,
+Sucre en poudre,moyenne annuelle (calculée),,1985,,240.0,millimes le kilo,,,7.2664,1743.9,,,
+Sucre en poudre,moyenne annuelle (calculée),,1986,,242.5,millimes le kilo,,,6.8389,1658.4,,,
+Sucre en poudre,moyenne annuelle (calculée),,1987,,270.0,millimes le kilo,,,6.3243,1707.6,,,
+Sucre en poudre,moyenne annuelle (calculée),,1988,,285.0,millimes le kilo,,,5.8983,1681.0,,,
+Sucre en poudre,moyenne annuelle (calculée),,1989,,316.667,millimes le kilo,,,5.4755,1733.9,,,
+Sucre en poudre,moyenne annuelle (calculée),,1990,,370.833,millimes le kilo,,,5.1368,1904.9,,,
+Sucre en poudre,moyenne annuelle (calculée),,1991,,415.0,millimes le kilo,,,4.767,1978.3,,,
+Sucre en morceaux,valeur du texte,1975-05-31,1975,,300.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 3 juin 1975, portant fixation des prix du sucre",texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1980-01-23,1980,,340.0,millimes le kilo,,,,,Arrêté du ministre du commerce du 20 février 1980 portant fixation des prix de vente du sucre et du café,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1986-11-25,1986,,370.0,millimes le kilo,,,,,Arrêté du ministre de l'industrie et du commerce du 22 novembre 1986 portant fixation du prix de vente maximum du sucre,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1988-07-01,1988,,400.0,millimes le kilo,,,,,Arrêté du ministre de l'industrie et du commerce du 8 septembre 1988 portant fixation du prix de vente du sucre,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1989-08-12,1989,,500.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 11 novembre 1989 portant fixation du prix de vente du sucre,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1990-07-13,1990,,560.0,millimes le kilo,,,,,Arrêté du ministre de l'économie et des finances du 18 juillet 1990 portant fixation des prix de vente du sucre,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1991-06-17,1991,,620.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 25 juin 1991 portant fixation des prix de vente du sucre,texte,sucre_morceaux
+Sucre en morceaux,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,sucre_morceaux
+Sucre en morceaux,moyenne annuelle (calculée),,1976,,300.0,millimes le kilo,,,15.4103,4623.1,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1977,,300.0,millimes le kilo,,,14.4425,4332.7,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1978,,300.0,millimes le kilo,,,13.6779,4103.4,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1979,,300.0,millimes le kilo,,,12.6143,3784.3,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1980,,336.667,millimes le kilo,,,11.5812,3899.0,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1981,,340.0,millimes le kilo,,,10.596,3602.7,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1982,,340.0,millimes le kilo,,,9.2886,3158.1,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1983,,340.0,millimes le kilo,,,8.4794,2883.0,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1984,,340.0,millimes le kilo,,,7.8086,2654.9,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1985,,340.0,millimes le kilo,,,7.2664,2470.6,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1986,,342.5,millimes le kilo,,,6.8389,2342.3,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1987,,370.0,millimes le kilo,,,6.3243,2340.0,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1988,,385.0,millimes le kilo,,,5.8983,2270.8,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1989,,433.333,millimes le kilo,,,5.4755,2372.7,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1990,,525.0,millimes le kilo,,,5.1368,2696.8,,,
+Sucre en morceaux,moyenne annuelle (calculée),,1991,,590.0,millimes le kilo,,,4.767,2812.5,,,
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,non établie,1975,non établie,180.0,millimes le litre,,,,,rapport annuel de la Banque centrale de Tunisie pour 1975,rapport BCT,"prix antérieur au 31 mai 1975, le litre"
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1975-05-31,1975,,200.0,millimes le litre,,,,,"Arrêté du ministre de l'économie nationale du 3 juin 1975, portant fixation du prix de l'huile mélangée",texte,huile_melange
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1979-05-03,1979,,250.0,millimes le litre,,,,,Arrêté du ministre du commerce du 7 mai 1979 portant fixation du prix de l'huile mélangée,texte,huile_melange
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1980-01-23,1980,,300.0,millimes le litre,,,,,Arrêté du ministre du commerce du 21 janvier 1980 portant fixation du prix de l'huile mélangée,texte,huile_melange
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1986-12-07,1986,,320.0,millimes le litre,,,,,Arrêté du ministre de l'industrie et du commerce du 29 décembre 1986 portant fixation du prix de vente maximum de l'huile de mélange vrac,texte,huile_melange
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1989-08-12,1989,,340.0,millimes le litre,,,,,Arrêté du 11 novembre 1989 fixant le prix de l'huile de mélange vrac,texte,huile_melange
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1991-08-17,1991,,370.0,millimes le litre,,,,,Arrêté du ministre de l'économie nationale du 15 août 1991 portant fixation des prix de vente de l'huile de graines en vrac,texte,huile_graines_vrac
+"Huile mélangée, puis huile de graines (1991)",valeur du texte,1992-01-01,1992,,,millimes le litre,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,huile_melange
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1976,,200.0,millimes le litre,,,15.4103,3082.1,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1977,,200.0,millimes le litre,,,14.4425,2888.5,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1978,,200.0,millimes le litre,,,13.6779,2735.6,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1979,,229.167,millimes le litre,,,12.6143,2890.8,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1980,,295.833,millimes le litre,,,11.5812,3426.1,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1981,,300.0,millimes le litre,,,10.596,3178.8,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1982,,300.0,millimes le litre,,,9.2886,2786.6,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1983,,300.0,millimes le litre,,,8.4794,2543.8,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1984,,300.0,millimes le litre,,,7.8086,2342.6,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1985,,300.0,millimes le litre,,,7.2664,2179.9,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1986,,300.0,millimes le litre,,,6.8389,2051.7,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1987,,320.0,millimes le litre,,,6.3243,2023.8,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1988,,320.0,millimes le litre,,,5.8983,1887.5,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1989,,326.667,millimes le litre,,,5.4755,1788.6,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1990,,340.0,millimes le litre,,,5.1368,1746.5,,,
+"Huile mélangée, puis huile de graines (1991)",moyenne annuelle (calculée),,1991,,350.0,millimes le litre,,,4.767,1668.5,,,
+"Lait régénéré, UHT",valeur du texte,1982-11-22,1982,,260.0,millimes le litre,,,,,Arrêté du ministre de l'économie nationale du 21 novembre 1982 fixant le prix de vente public du lait régénéré,texte,lait_regenere_uht_1l
+"Lait régénéré, UHT",valeur du texte,1989-08-12,1989,,380.0,millimes le litre,,,,,"Arrêté du ministre de l'économie nationale du 11 novembre 1989, portant fixation du prix de vente du lait régénéré demi-écrémé",texte,lait_demi_ecreme_uht_1l
+"Lait régénéré, UHT",valeur du texte,1991-07-22,1991,,440.0,millimes le litre,,,,,"Arrêté du ministre de l'économie nationale du 30 juillet 1991, fixant les prix de vente du lait régénéré demi-écrémé",texte,lait_demi_ecreme_uht_1l
+"Lait régénéré, UHT",valeur du texte,1992-01-01,1992,,,millimes le litre,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,lait_regenere_uht_1l
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1983,,260.0,millimes le litre,,,8.4794,2204.6,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1984,,260.0,millimes le litre,,,7.8086,2030.2,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1985,,260.0,millimes le litre,,,7.2664,1889.3,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1986,,260.0,millimes le litre,,,6.8389,1778.1,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1987,,260.0,millimes le litre,,,6.3243,1644.3,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1988,,260.0,millimes le litre,,,5.8983,1533.6,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1989,,300.0,millimes le litre,,,5.4755,1642.6,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1990,,380.0,millimes le litre,,,5.1368,1952.0,,,
+"Lait régénéré, UHT",moyenne annuelle (calculée),,1991,,405.0,millimes le litre,,,4.767,1930.6,,,
+"Lait régénéré, pasteurisé",valeur du texte,1982-11-22,1982,,240.0,millimes le litre,,,,,Arrêté du ministre de l'économie nationale du 21 novembre 1982 fixant le prix de vente public du lait régénéré,texte,lait_regenere_pasteurise_1l
+"Lait régénéré, pasteurisé",valeur du texte,1989-08-12,1989,,310.0,millimes le litre,,,,,"Arrêté du ministre de l'économie nationale du 11 novembre 1989, portant fixation du prix de vente du lait régénéré demi-écrémé",texte,lait_demi_ecreme_pasteurise_1l
+"Lait régénéré, pasteurisé",valeur du texte,1991-07-22,1991,,350.0,millimes le litre,,,,,"Arrêté du ministre de l'économie nationale du 30 juillet 1991, fixant les prix de vente du lait régénéré demi-écrémé",texte,lait_demi_ecreme_pasteurise_1l
+"Lait régénéré, pasteurisé",valeur du texte,1992-01-01,1992,,,millimes le litre,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,lait_regenere_pasteurise_1l
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1983,,240.0,millimes le litre,,,8.4794,2035.1,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1984,,240.0,millimes le litre,,,7.8086,1874.1,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1985,,240.0,millimes le litre,,,7.2664,1743.9,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1986,,240.0,millimes le litre,,,6.8389,1641.3,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1987,,240.0,millimes le litre,,,6.3243,1517.8,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1988,,240.0,millimes le litre,,,5.8983,1415.6,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1989,,263.333,millimes le litre,,,5.4755,1441.9,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1990,,310.0,millimes le litre,,,5.1368,1592.4,,,
+"Lait régénéré, pasteurisé",moyenne annuelle (calculée),,1991,,326.667,millimes le litre,,,4.767,1557.2,,,

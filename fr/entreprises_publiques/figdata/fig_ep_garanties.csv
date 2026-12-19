@@ -1,0 +1,16 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : garanties-etat, entreprises-publiques-denominateurs
+# sources (citation) : @minfin-dette-2022; @minfin-dette-2025; @minfin-transferts-garanties; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015
+# fiches : sources/entreprises-publiques.md
+# méthode/hypothèses : TROIS GRANDEURS À NE PAS CONFONDRE : plafond (paramètre légal), garanties accordées (flux), encours garanti (stock). La période distingue l'année, le premier semestre (« -S1 », flux) et la fin juin (« -06 », encours estimé) : NE PAS TRACER UN SEMESTRE COMME UNE ANNÉE. AUCUNE ÉDITION PRÉFÉRÉE : 2019 et 2020 figurent dans les deux annexes 7, d'accord sur l'encours ; trois divergences gardées — garanties de 2020, 4 603,4 (annexe 7 ; annexe 8 LF 2022 et LF 2023) et 4 603,7 (annexe 8 LF 2024) ; plafond de 2020 après loi de finances rectificative, 7 500 (traduction française de l'annexe 8 LF 2021) et 7 000 (éditions arabes) — NON TRANCHÉ, faute du texte de la loi rectificative ; encours de 2020 en % du PIB, 14,70 (LF 2022) puis 14,4 (LF 2025), PIB révisé sans que la base soit dite. Plafond de 2019 : 4 500 en loi initiale, 4 790 après loi complémentaire. Écarts imprimés déclarés : extérieur + intérieur dépasse le total de 0,1 au premier semestre 2024 ; les trois banques font 1 357,3 pour un total imprimé de 1 357,7 en 2019. Les garanties de l'audit des banques sont données pour un an au titre des engagements de l'année écoulée. Rien avant 2016 ; plafonds des lois de finances antérieures non repris., Mêmes dénominateurs que le volume « La compensation ». Les bases du PIB ne sont pas raccordées : la part du PIB se lit par segment, chaque changement de base est une rupture du seul dénominateur. Dépenses de l'État non disponibles de 1988 à 1990. Un encours rapporté aux dépenses ou au PIB de l'année rapporte un stock à un flux.
+# note : Garanties de l'État aux entreprises et établissements publics : garanties accordées dans l'année et plafond de la loi de finances, en dinars courants, en % des dépenses de l'État hors service de la dette et en % du PIB, 2016-2023
+Année,Plafond (MD),Garanties accordées (MD courants),Garanties accordées (% des dépenses de l'État hors service de la dette),"Garanties accordées (% du PIB, base 2015)",dont prêts extérieurs (MD),dont prêts intérieurs (MD)
+2016,3000.0,2362.2,9.796,2.479,877.3,1484.9
+2017,3000.0,2659.2,9.745,2.607,1818.2,841.0
+2018,3000.0,2592.7,8.694,2.295,734.9,1857.8
+2019,4790.0,4589.0,14.045,3.732,2198.7,2390.3
+2020,7000.0,4603.4,12.21,3.852,1730.6,2872.8
+2021,7000.0,2487.6,6.183,1.891,2232.9,254.7
+2022,7000.0,2558.8,5.536,1.835,568.7,1990.1
+2023,8000.0,5155.0,10.602,3.441,2099.3,3055.7
+"2024, premier semestre",8000.0,1840.7,,,1165.0,675.8

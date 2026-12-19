@@ -1,0 +1,336 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : bna-engagements-entreprises-publiques
+# sources (citation) : @bvmt-ef-bna-2017-individuel; @bvmt-ef-bna-2018-individuel; @bvmt-ef-bna-2019-individuel; @bvmt-ef-bna-2020-individuel; @bvmt-ef-bna-2021-individuel; @bvmt-ef-bna-2022-individuel; @bvmt-ef-bna-2023-individuel; @bvmt-ef-bna-2024-individuel
+# fiches : 
+# méthode/hypothèses : Les entités nommées changent d'un exercice à l'autre (STIR et Tunisair jusqu'en 2020, puis ETAP, OCT et Transtu) : l'ensemble « autres entités nommées » n'est pas constant. Une somme n'est pas un total consolidé de l'État. Chaque exercice vient de l'état de cet exercice ; 2016, qui vient de l'état de 2017, ne donne que les engagements.
+# note : Les engagements de la BNA envers les entreprises publiques, fin d'exercice, 2016-2024, en millions de dinars courants : Office des céréales, autres entités nommées par la note et reste des entreprises publiques, et part garantie par l'État. Source : [@bvmt-ef-bna-2017-individuel ; @bvmt-ef-bna-2018-individuel ; @bvmt-ef-bna-2019-individuel ; @bvmt-ef-bna-2020-individuel ; @bvmt-ef-bna-2021-individuel ; @bvmt-ef-bna-2022-individuel ; @bvmt-ef-bna-2023-individuel ; @bvmt-ef-bna-2024-individuel]
+exercice,entite,grandeur,valeur_kdt,page_pdf,source
+2016,Total des entreprises publiques,engagements,1127547,17,bvmt-ef-bna-2017-individuel
+2016,Office des céréales,engagements,523958,17,bvmt-ef-bna-2017-individuel
+2016,STIR,engagements,58581,17,bvmt-ef-bna-2017-individuel
+2016,Tunisair,engagements,55300,17,bvmt-ef-bna-2017-individuel
+2016,O.T.D,engagements,94525,17,bvmt-ef-bna-2017-individuel
+2016,O.N.H,engagements,60641,17,bvmt-ef-bna-2017-individuel
+2016,El Fouledh,engagements,51104,17,bvmt-ef-bna-2017-individuel
+2017,Total des entreprises publiques,engagements,1359880,17,bvmt-ef-bna-2017-individuel
+2017,Office des céréales,engagements,544357,17,bvmt-ef-bna-2017-individuel
+2017,STIR,engagements,151605,17,bvmt-ef-bna-2017-individuel
+2017,Tunisair,engagements,52490,17,bvmt-ef-bna-2017-individuel
+2017,O.T.D,engagements,107650,17,bvmt-ef-bna-2017-individuel
+2017,O.N.H,engagements,108536,17,bvmt-ef-bna-2017-individuel
+2017,El Fouledh,engagements,52600,17,bvmt-ef-bna-2017-individuel
+2017,Total des entreprises publiques,garanties de l'État,902390,17,bvmt-ef-bna-2017-individuel
+2017,Office des céréales,garanties de l'État,524000,17,bvmt-ef-bna-2017-individuel
+2017,STIR,garanties de l'État,,17,bvmt-ef-bna-2017-individuel
+2017,Tunisair,garanties de l'État,52320,17,bvmt-ef-bna-2017-individuel
+2017,O.T.D,garanties de l'État,98251,17,bvmt-ef-bna-2017-individuel
+2017,O.N.H,garanties de l'État,76202,17,bvmt-ef-bna-2017-individuel
+2017,El Fouledh,garanties de l'État,46238,17,bvmt-ef-bna-2017-individuel
+2017,Total des entreprises publiques,agios et intérêts réservés,-19795,17,bvmt-ef-bna-2017-individuel
+2017,Office des céréales,agios et intérêts réservés,,17,bvmt-ef-bna-2017-individuel
+2017,STIR,agios et intérêts réservés,,17,bvmt-ef-bna-2017-individuel
+2017,Tunisair,agios et intérêts réservés,,17,bvmt-ef-bna-2017-individuel
+2017,O.T.D,agios et intérêts réservés,-9246,17,bvmt-ef-bna-2017-individuel
+2017,O.N.H,agios et intérêts réservés,,17,bvmt-ef-bna-2017-individuel
+2017,El Fouledh,agios et intérêts réservés,-6362,17,bvmt-ef-bna-2017-individuel
+2017,Total des entreprises publiques,classe de risque,,17,bvmt-ef-bna-2017-individuel
+2017,Office des céréales,classe de risque,0,17,bvmt-ef-bna-2017-individuel
+2017,STIR,classe de risque,0,17,bvmt-ef-bna-2017-individuel
+2017,Tunisair,classe de risque,0,17,bvmt-ef-bna-2017-individuel
+2017,O.T.D,classe de risque,0,17,bvmt-ef-bna-2017-individuel
+2017,O.N.H,classe de risque,0,17,bvmt-ef-bna-2017-individuel
+2017,El Fouledh,classe de risque,4,17,bvmt-ef-bna-2017-individuel
+2017,Total des entreprises publiques,provisions,-7,17,bvmt-ef-bna-2017-individuel
+2017,Office des céréales,provisions,,17,bvmt-ef-bna-2017-individuel
+2017,STIR,provisions,,17,bvmt-ef-bna-2017-individuel
+2017,Tunisair,provisions,,17,bvmt-ef-bna-2017-individuel
+2017,O.T.D,provisions,,17,bvmt-ef-bna-2017-individuel
+2017,O.N.H,provisions,,17,bvmt-ef-bna-2017-individuel
+2017,El Fouledh,provisions,,17,bvmt-ef-bna-2017-individuel
+2018,Total des entreprises publiques,engagements,1765383,16,bvmt-ef-bna-2018-individuel
+2018,Office des céréales,engagements,904044,16,bvmt-ef-bna-2018-individuel
+2018,STIR,engagements,150410,16,bvmt-ef-bna-2018-individuel
+2018,Tunisair,engagements,38247,16,bvmt-ef-bna-2018-individuel
+2018,O.T.D,engagements,113223,16,bvmt-ef-bna-2018-individuel
+2018,O.N.H,engagements,56528,16,bvmt-ef-bna-2018-individuel
+2018,El Fouledh,engagements,58684,16,bvmt-ef-bna-2018-individuel
+2018,Total des entreprises publiques,garanties de l'État,1506642,16,bvmt-ef-bna-2018-individuel
+2018,Office des céréales,garanties de l'État,903900,16,bvmt-ef-bna-2018-individuel
+2018,STIR,garanties de l'État,150410,16,bvmt-ef-bna-2018-individuel
+2018,Tunisair,garanties de l'État,37969,16,bvmt-ef-bna-2018-individuel
+2018,O.T.D,garanties de l'État,95100,16,bvmt-ef-bna-2018-individuel
+2018,O.N.H,garanties de l'État,56528,16,bvmt-ef-bna-2018-individuel
+2018,El Fouledh,garanties de l'État,50237,16,bvmt-ef-bna-2018-individuel
+2018,Total des entreprises publiques,agios et intérêts réservés,-14034,16,bvmt-ef-bna-2018-individuel
+2018,Office des céréales,agios et intérêts réservés,,16,bvmt-ef-bna-2018-individuel
+2018,STIR,agios et intérêts réservés,,16,bvmt-ef-bna-2018-individuel
+2018,Tunisair,agios et intérêts réservés,,16,bvmt-ef-bna-2018-individuel
+2018,O.T.D,agios et intérêts réservés,,16,bvmt-ef-bna-2018-individuel
+2018,O.N.H,agios et intérêts réservés,,16,bvmt-ef-bna-2018-individuel
+2018,El Fouledh,agios et intérêts réservés,-8446,16,bvmt-ef-bna-2018-individuel
+2018,Total des entreprises publiques,classe de risque,,16,bvmt-ef-bna-2018-individuel
+2018,Office des céréales,classe de risque,0,16,bvmt-ef-bna-2018-individuel
+2018,STIR,classe de risque,0,16,bvmt-ef-bna-2018-individuel
+2018,Tunisair,classe de risque,0,16,bvmt-ef-bna-2018-individuel
+2018,O.T.D,classe de risque,0,16,bvmt-ef-bna-2018-individuel
+2018,O.N.H,classe de risque,0,16,bvmt-ef-bna-2018-individuel
+2018,El Fouledh,classe de risque,4,16,bvmt-ef-bna-2018-individuel
+2018,Total des entreprises publiques,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,Office des céréales,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,STIR,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,Tunisair,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,O.T.D,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,O.N.H,provisions,,16,bvmt-ef-bna-2018-individuel
+2018,El Fouledh,provisions,,16,bvmt-ef-bna-2018-individuel
+2019,Total des entreprises publiques,engagements,2748611,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,engagements,1805239,16,bvmt-ef-bna-2019-individuel
+2019,STIR,engagements,152239,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,engagements,25269,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,engagements,110233,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,engagements,74510,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,engagements,75218,16,bvmt-ef-bna-2019-individuel
+2019,Total des entreprises publiques,garanties de l'État,1759268,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,garanties de l'État,1172900,16,bvmt-ef-bna-2019-individuel
+2019,STIR,garanties de l'État,150000,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,garanties de l'État,24992,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,garanties de l'État,98614,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,garanties de l'État,74448,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,garanties de l'État,74984,16,bvmt-ef-bna-2019-individuel
+2019,Total des entreprises publiques,autres garanties,462039,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,autres garanties,460000,16,bvmt-ef-bna-2019-individuel
+2019,STIR,autres garanties,,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,autres garanties,,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,autres garanties,152,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,autres garanties,,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,autres garanties,,16,bvmt-ef-bna-2019-individuel
+2019,Total des entreprises publiques,agios et intérêts réservés,33030,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,agios et intérêts réservés,,16,bvmt-ef-bna-2019-individuel
+2019,STIR,agios et intérêts réservés,,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,agios et intérêts réservés,,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,agios et intérêts réservés,11119,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,agios et intérêts réservés,,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,agios et intérêts réservés,11881,16,bvmt-ef-bna-2019-individuel
+2019,Total des entreprises publiques,classe de risque,,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,classe de risque,0,16,bvmt-ef-bna-2019-individuel
+2019,STIR,classe de risque,0,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,classe de risque,0,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,classe de risque,0,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,classe de risque,0,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,classe de risque,4,16,bvmt-ef-bna-2019-individuel
+2019,Total des entreprises publiques,provisions,3854,16,bvmt-ef-bna-2019-individuel
+2019,Office des céréales,provisions,,16,bvmt-ef-bna-2019-individuel
+2019,STIR,provisions,,16,bvmt-ef-bna-2019-individuel
+2019,Tunisair,provisions,,16,bvmt-ef-bna-2019-individuel
+2019,O.T.D,provisions,,16,bvmt-ef-bna-2019-individuel
+2019,O.N.H,provisions,,16,bvmt-ef-bna-2019-individuel
+2019,El Fouledh,provisions,,16,bvmt-ef-bna-2019-individuel
+2020,Total des entreprises publiques,engagements,4288918,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,engagements,3303107,19,bvmt-ef-bna-2020-individuel
+2020,STIR,engagements,1342,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,engagements,23438,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,engagements,142178,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,engagements,84343,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,engagements,84581,19,bvmt-ef-bna-2020-individuel
+2020,Total des entreprises publiques,garanties de l'État,2708879,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,garanties de l'État,2283372,19,bvmt-ef-bna-2020-individuel
+2020,STIR,garanties de l'État,1342,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,garanties de l'État,23438,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,garanties de l'État,98800,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,garanties de l'État,72524,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,garanties de l'État,67835,19,bvmt-ef-bna-2020-individuel
+2020,Total des entreprises publiques,autres garanties,1012476,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,autres garanties,1000000,19,bvmt-ef-bna-2020-individuel
+2020,STIR,autres garanties,,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,autres garanties,,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,autres garanties,500,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,autres garanties,,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,autres garanties,,19,bvmt-ef-bna-2020-individuel
+2020,Total des entreprises publiques,agios et intérêts réservés,26372,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,agios et intérêts réservés,,19,bvmt-ef-bna-2020-individuel
+2020,STIR,agios et intérêts réservés,,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,agios et intérêts réservés,,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,agios et intérêts réservés,,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,agios et intérêts réservés,,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,agios et intérêts réservés,16746,19,bvmt-ef-bna-2020-individuel
+2020,Total des entreprises publiques,classe de risque,,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,classe de risque,0,19,bvmt-ef-bna-2020-individuel
+2020,STIR,classe de risque,0,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,classe de risque,0,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,classe de risque,0,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,classe de risque,0,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,classe de risque,4,19,bvmt-ef-bna-2020-individuel
+2020,Total des entreprises publiques,provisions,3987,19,bvmt-ef-bna-2020-individuel
+2020,Office des céréales,provisions,,19,bvmt-ef-bna-2020-individuel
+2020,STIR,provisions,,19,bvmt-ef-bna-2020-individuel
+2020,Tunisair,provisions,,19,bvmt-ef-bna-2020-individuel
+2020,O.T.D,provisions,,19,bvmt-ef-bna-2020-individuel
+2020,O.N.H,provisions,,19,bvmt-ef-bna-2020-individuel
+2020,El Fouledh,provisions,,19,bvmt-ef-bna-2020-individuel
+2021,Total des entreprises publiques,engagements,5176212,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,engagements,3940881,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,engagements,70540,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,engagements,94412,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,engagements,162221,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,engagements,180469,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,engagements,94242,19,bvmt-ef-bna-2021-individuel
+2021,Total des entreprises publiques,garanties de l'État,2992416,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,garanties de l'État,2344881,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,garanties de l'État,,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,garanties de l'État,94412,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,garanties de l'État,161722,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,garanties de l'État,180469,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,garanties de l'État,72185,19,bvmt-ef-bna-2021-individuel
+2021,Total des entreprises publiques,autres garanties,1630332,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,autres garanties,1596000,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,autres garanties,25000,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,autres garanties,,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,autres garanties,500,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,autres garanties,,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,autres garanties,,19,bvmt-ef-bna-2021-individuel
+2021,Total des entreprises publiques,agios et intérêts réservés,33388,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,agios et intérêts réservés,,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,agios et intérêts réservés,,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,agios et intérêts réservés,,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,agios et intérêts réservés,,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,agios et intérêts réservés,,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,agios et intérêts réservés,21395,19,bvmt-ef-bna-2021-individuel
+2021,Total des entreprises publiques,classe de risque,,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,classe de risque,0,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,classe de risque,0,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,classe de risque,0,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,classe de risque,0,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,classe de risque,0,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,classe de risque,4,19,bvmt-ef-bna-2021-individuel
+2021,Total des entreprises publiques,provisions,4069,19,bvmt-ef-bna-2021-individuel
+2021,Office des céréales,provisions,,19,bvmt-ef-bna-2021-individuel
+2021,ETAP,provisions,,19,bvmt-ef-bna-2021-individuel
+2021,Transtu,provisions,,19,bvmt-ef-bna-2021-individuel
+2021,O.T.D,provisions,,19,bvmt-ef-bna-2021-individuel
+2021,O.N.H,provisions,,19,bvmt-ef-bna-2021-individuel
+2021,El Fouledh,provisions,,19,bvmt-ef-bna-2021-individuel
+2022,Total des entreprises publiques,engagements,5945280,19,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,engagements,4768074,19,bvmt-ef-bna-2022-individuel
+2022,ETAP,engagements,65383,19,bvmt-ef-bna-2022-individuel
+2022,Transtu,engagements,102365,19,bvmt-ef-bna-2022-individuel
+2022,O.T.D,engagements,189259,19,bvmt-ef-bna-2022-individuel
+2022,O.N.H,engagements,201704,19,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,engagements,105613,19,bvmt-ef-bna-2022-individuel
+2022,Total des entreprises publiques,garanties de l'État,5543139,19,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,garanties de l'État,4768074,19,bvmt-ef-bna-2022-individuel
+2022,ETAP,garanties de l'État,,19,bvmt-ef-bna-2022-individuel
+2022,Transtu,garanties de l'État,94776,19,bvmt-ef-bna-2022-individuel
+2022,O.T.D,garanties de l'État,188757,19,bvmt-ef-bna-2022-individuel
+2022,O.N.H,garanties de l'État,201704,19,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,garanties de l'État,76761,19,bvmt-ef-bna-2022-individuel
+2022,Total des entreprises publiques,autres garanties,111469,20,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,autres garanties,,20,bvmt-ef-bna-2022-individuel
+2022,ETAP,autres garanties,65000,20,bvmt-ef-bna-2022-individuel
+2022,Transtu,autres garanties,,20,bvmt-ef-bna-2022-individuel
+2022,O.T.D,autres garanties,502,20,bvmt-ef-bna-2022-individuel
+2022,O.N.H,autres garanties,,20,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,autres garanties,,20,bvmt-ef-bna-2022-individuel
+2022,Total des entreprises publiques,agios et intérêts réservés,43624,20,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,agios et intérêts réservés,,20,bvmt-ef-bna-2022-individuel
+2022,ETAP,agios et intérêts réservés,,20,bvmt-ef-bna-2022-individuel
+2022,Transtu,agios et intérêts réservés,,20,bvmt-ef-bna-2022-individuel
+2022,O.T.D,agios et intérêts réservés,,20,bvmt-ef-bna-2022-individuel
+2022,O.N.H,agios et intérêts réservés,,20,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,agios et intérêts réservés,28852,20,bvmt-ef-bna-2022-individuel
+2022,Total des entreprises publiques,classe de risque,,20,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,classe de risque,0,20,bvmt-ef-bna-2022-individuel
+2022,ETAP,classe de risque,0,20,bvmt-ef-bna-2022-individuel
+2022,Transtu,classe de risque,0,20,bvmt-ef-bna-2022-individuel
+2022,O.T.D,classe de risque,0,20,bvmt-ef-bna-2022-individuel
+2022,O.N.H,classe de risque,0,20,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,classe de risque,4,20,bvmt-ef-bna-2022-individuel
+2022,Total des entreprises publiques,provisions,12123,20,bvmt-ef-bna-2022-individuel
+2022,Office des céréales,provisions,,20,bvmt-ef-bna-2022-individuel
+2022,ETAP,provisions,,20,bvmt-ef-bna-2022-individuel
+2022,Transtu,provisions,,20,bvmt-ef-bna-2022-individuel
+2022,O.T.D,provisions,,20,bvmt-ef-bna-2022-individuel
+2022,O.N.H,provisions,,20,bvmt-ef-bna-2022-individuel
+2022,El Fouledh,provisions,0,20,bvmt-ef-bna-2022-individuel
+2023,Total des entreprises publiques,engagements,6442355,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,engagements,5070054,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,engagements,65383,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,engagements,116963,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,engagements,240220,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,engagements,217656,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,engagements,119504,20,bvmt-ef-bna-2023-individuel
+2023,Total des entreprises publiques,garanties de l'État,5941060,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,garanties de l'État,5070054,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,garanties de l'État,,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,garanties de l'État,108762,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,garanties de l'État,229289,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,garanties de l'État,200994,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,garanties de l'État,81663,20,bvmt-ef-bna-2023-individuel
+2023,Total des entreprises publiques,autres garanties,115650,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,autres garanties,,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,autres garanties,65000,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,autres garanties,308,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,autres garanties,502,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,autres garanties,,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,autres garanties,,20,bvmt-ef-bna-2023-individuel
+2023,Total des entreprises publiques,agios et intérêts réservés,56025,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,agios et intérêts réservés,,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,agios et intérêts réservés,,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,agios et intérêts réservés,,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,agios et intérêts réservés,,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,agios et intérêts réservés,,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,agios et intérêts réservés,37842,20,bvmt-ef-bna-2023-individuel
+2023,Total des entreprises publiques,classe de risque,,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,classe de risque,0,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,classe de risque,0,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,classe de risque,1,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,classe de risque,0,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,classe de risque,0,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,classe de risque,4,20,bvmt-ef-bna-2023-individuel
+2023,Total des entreprises publiques,provisions,12746,20,bvmt-ef-bna-2023-individuel
+2023,Office des céréales,provisions,,20,bvmt-ef-bna-2023-individuel
+2023,ETAP,provisions,,20,bvmt-ef-bna-2023-individuel
+2023,Transtu,provisions,,20,bvmt-ef-bna-2023-individuel
+2023,O.T.D,provisions,,20,bvmt-ef-bna-2023-individuel
+2023,O.N.H,provisions,,20,bvmt-ef-bna-2023-individuel
+2023,El Fouledh,provisions,,20,bvmt-ef-bna-2023-individuel
+2024,Total des entreprises publiques,engagements,7046024,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,engagements,5519608,21,bvmt-ef-bna-2024-individuel
+2024,OCT,engagements,151554,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,engagements,124989,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,engagements,275903,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,engagements,211435,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,engagements,131879,21,bvmt-ef-bna-2024-individuel
+2024,Total des entreprises publiques,garanties de l'État,6494907,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,garanties de l'État,5519608,21,bvmt-ef-bna-2024-individuel
+2024,OCT,garanties de l'État,151503,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,garanties de l'État,117490,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,garanties de l'État,234666,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,garanties de l'État,211435,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,garanties de l'État,82300,21,bvmt-ef-bna-2024-individuel
+2024,Total des entreprises publiques,autres garanties,82781,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,autres garanties,,21,bvmt-ef-bna-2024-individuel
+2024,OCT,autres garanties,,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,autres garanties,,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,autres garanties,502,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,autres garanties,,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,autres garanties,,21,bvmt-ef-bna-2024-individuel
+2024,Total des entreprises publiques,agios et intérêts réservés,71589,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,agios et intérêts réservés,,21,bvmt-ef-bna-2024-individuel
+2024,OCT,agios et intérêts réservés,,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,agios et intérêts réservés,,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,agios et intérêts réservés,,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,agios et intérêts réservés,,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,agios et intérêts réservés,49246,21,bvmt-ef-bna-2024-individuel
+2024,Total des entreprises publiques,classe de risque,,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,classe de risque,0,21,bvmt-ef-bna-2024-individuel
+2024,OCT,classe de risque,0,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,classe de risque,1,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,classe de risque,0,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,classe de risque,0,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,classe de risque,4,21,bvmt-ef-bna-2024-individuel
+2024,Total des entreprises publiques,provisions,13923,21,bvmt-ef-bna-2024-individuel
+2024,Office des céréales,provisions,,21,bvmt-ef-bna-2024-individuel
+2024,OCT,provisions,,21,bvmt-ef-bna-2024-individuel
+2024,Transtu,provisions,,21,bvmt-ef-bna-2024-individuel
+2024,O.T.D,provisions,,21,bvmt-ef-bna-2024-individuel
+2024,O.N.H,provisions,,21,bvmt-ef-bna-2024-individuel
+2024,El Fouledh,provisions,333,21,bvmt-ef-bna-2024-individuel

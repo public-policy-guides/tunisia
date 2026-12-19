@@ -1,0 +1,39 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : finances-locales-communes-agregats, cnat-pib-nominal
+# sources (citation) : @dgct-donnees-ouvertes; @hifl-rapport-annuel-2020; @ins-cnat-2015
+# fiches : sources/finances-locales-communes.md, docs/croissances-revenus-prix.md
+# méthode/hypothèses : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants., LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes.
+# note : Produit de la taxe sur les immeubles bâtis et de la taxe sur les terrains non bâtis des communes, en millions de dinars courants, en part des recettes de fonctionnement et en % du PIB, 2008-2023
+Année,Grandeur,Source,Montant (MD),% des recettes de fonctionnement,% du PIB,Base du PIB ou du compte,Statut
+2008,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",33.0,7.2,0.06,1997.0,definitif
+2008,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",11.0,2.4,0.02,1997.0,definitif
+2009,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",36.0,7.5,0.061,1997.0,definitif
+2009,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",14.0,2.9,0.024,1997.0,definitif
+2010,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",39.0,7.3,0.062,1997.0,definitif
+2010,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",15.0,2.8,0.024,1997.0,definitif
+2011,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",20.0,3.6,0.031,1997.0,definitif
+2011,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",12.0,2.1,0.019,1997.0,definitif
+2012,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",30.0,4.7,0.043,1997.0,definitif
+2012,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",14.0,2.2,0.02,1997.0,definitif
+2013,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",31.0,4.5,0.041,1997.0,definitif
+2013,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",17.0,2.5,0.023,1997.0,definitif
+2014,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",35.0,4.7,0.043,1997.0,definitif
+2014,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",20.0,2.7,0.025,1997.0,definitif
+2015,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",36.0,4.4,0.04,2015.0,definitif
+2015,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",22.0,2.7,0.024,2015.0,definitif
+2016,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",41.0,4.8,0.043,2015.0,definitif
+2016,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",25.0,2.9,0.026,2015.0,definitif
+2017,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",43.0,4.7,0.042,2015.0,definitif
+2017,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",27.0,2.9,0.026,2015.0,definitif
+2018,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",46.0,4.4,0.041,2015.0,definitif
+2018,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",27.0,2.6,0.024,2015.0,definitif
+2019,Taxe sur les immeubles bâtis,"DGCT, agrégats publiés",76.0,6.5,0.062,2015.0,definitif
+2019,Taxe sur les terrains non bâtis,"DGCT, agrégats publiés",33.0,2.8,0.027,2015.0,definitif
+2020,Taxe sur les immeubles bâtis,Somme des budgets des communes,,,,,definitif
+2020,Taxe sur les terrains non bâtis,Somme des budgets des communes,,,,,definitif
+2021,Taxe sur les immeubles bâtis,Somme des budgets des communes,,,,,situation_au_2021-12-25
+2021,Taxe sur les terrains non bâtis,Somme des budgets des communes,,,,,situation_au_2021-12-25
+2022,Taxe sur les immeubles bâtis,Somme des budgets des communes,44.4,3.2,0.032,2015.0,definitif
+2022,Taxe sur les terrains non bâtis,Somme des budgets des communes,43.5,3.1,0.031,2015.0,definitif
+2023,Taxe sur les immeubles bâtis,Somme des budgets des communes,42.9,2.9,0.029,2015.0,provisoire_au_2024-01-10
+2023,Taxe sur les terrains non bâtis,Somme des budgets des communes,36.3,2.5,0.024,2015.0,provisoire_au_2024-01-10
