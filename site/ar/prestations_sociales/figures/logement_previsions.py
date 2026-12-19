@@ -2,7 +2,7 @@
 finances, 2011-2020 : figure riche (part des recettes de l'État) — édition arabe.
 
 Les montants sont lus dans le tableau des recettes des fonds spéciaux du Trésor de chaque loi de
-finances (relevé de l'édition française `site/fr/prestations_sociales/releves/log-previsions.csv` :
+finances (relevé `releves/log-previsions.csv`, copie de celui de l'édition française :
 loi, clé de citation, page, ancre du registre replié du chapitre ; libellés traduits ici). Chaque
 prévision est rapportée aux recettes totales réalisées de l'État de la même année (série
 `budget-recettes-totales`) : un agrégat budgétaire se lit en part, jamais en monnaie constante
@@ -25,7 +25,7 @@ ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI.parents[3] / "scripts"))
 import figtools  # noqa: E402
 
-RELEVE = ICI.parents[2] / "fr" / "prestations_sociales" / "releves" / "log-previsions.csv"
+RELEVE = ICI.parent / "releves" / "log-previsions.csv"
 SLUG = "fig_log_previsions"
 SERIE_RECETTES = "budget-recettes-totales"
 BLEU, GRIS = "#08519c", "#657487"

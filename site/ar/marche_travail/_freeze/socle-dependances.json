@@ -3,7 +3,7 @@
   "_annexe_conventions.qmd": "8015cb4294ccc5af5a1666ba2eb02873d872fa03",
   "_conventions.qmd": "0e0dd5c39dd11a678b88d10b68ba0a218ef53cce",
   "_employeurs.qmd": "1d554a6b20bac22285486bb174ba6a4b921e6afd",
-  "_politiques_emploi.qmd": "1c4c3fe6f46752df646df836559f2807caf0473e",
+  "_politiques_emploi.qmd": "763c6ca4502e3fd8ab9bb8b2a2ee9341153d55e2",
   "_rupture_contrat.qmd": "735b01dd049a2b11e2929ab67fe412f3ebac4be1",
   "_salaire_minimum.qmd": "93edb01f199b58223ee213260a4c773b738bd227",
   "_temps_travail.qmd": "6810260b65642ae0a672d20e99025a8a9eb6187c"
@@ -60,6 +60,7 @@
  },
  "_politiques_emploi.qmd": {
   "data/seriescache/bct-programmes-emploi-dotations.csv": "ad0ee54830d811989b322edb1b46caa5c8f65cfe",
+  "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
   "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cnss-pyramide-dinars-reperes.csv": "58222e48c011d9e4f39b43a36fe120f4fdc1369b",
   "data/seriescache/cnss-pyramide-smig-2000-2018.csv": "1e81b0e894cd41c4bb25a4b95e9790265d679de1",
@@ -78,8 +79,13 @@
   "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/ar/marche_travail/figdata/fig_mt_emploi_dotations.csv": "s1:d718b89699b32ba5788a126dbb0b3e926d21ca5e",
   "site/ar/marche_travail/figdata/fig_mt_emploi_dotations.csv.yml": "s1:29a9ab24f3630c1cfbd0e4215b1147b37a359d26",
+  "site/ar/marche_travail/figdata/fig_mt_pe_fne_lf.csv": "s1:f0dede38623d9b51efc91267b205fdb3b6add431",
+  "site/ar/marche_travail/figdata/fig_mt_pe_fne_lf.csv.yml": "s1:f39ee45846eabd5bf2507c3919f2a30da10c9f28",
   "site/ar/marche_travail/figures/deflateur.py": "9f9d5bfc3ad0bbb7acd837b343937e86783cd358",
-  "site/ar/marche_travail/figures/marche_travail.py": "7cd4946c4bd18f9753045028c744f72cdc47c6a7"
+  "site/ar/marche_travail/figures/fne_budget.py": "0a042c771b8f532ff5caa67ee5058aaf9d37fdf0",
+  "site/ar/marche_travail/figures/marche_travail.py": "7cd4946c4bd18f9753045028c744f72cdc47c6a7",
+  "site/ar/marche_travail/releves/fne-lf.csv": "02d0df53f8ff70d528a385627182967787d90288",
+  "site/ar/marche_travail/releves/fne-lf.csv.yml": "e3252bea5318d984dcb14208f9c3a0069c6e9988"
  },
  "_rupture_contrat.qmd": {
   "data/seriescache/banque-mondiale-2004-licenciements-economiques.csv": "ece9cecd3e93ac3df16b24b8a202baf352278127",

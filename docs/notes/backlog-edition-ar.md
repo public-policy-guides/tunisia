@@ -16,11 +16,12 @@ Git laissé prêt, non committé.
   - Classes `.controle-source` / `.tableau-prose` portées à parité du FR dans **tous** les volumes AR (balayage
     FR → AR par identifiant, ≈ 100 tableaux), sauf `tbl-mt-pe-fne-lf` (le FR l'a en provenance de la figure FNE,
     absente de l'AR). Cliquet `tableaux-bruts.lock.yml` consigné : 6 tableaux bruts dans 4 fichiers.
-  - **Reste** : (1) porter en AR la figure FNE (`fig-mt-pe-fne-lf`, FR b0166efe puis 4dc79929/6dd0f7fd) sous sa forme
-    finale (part de la dépense de l'État), puis classer `tbl-mt-pe-fne-lf` ; (2) **FR d'abord** : `_timbre_enregistrement`
-    l. ≈ 782 et 786, la prose donne encore le rendement en dinars de 2025 alors que la figure n'a plus cette vue
-    (l'AR, l. ≈ 786-790, idem) ; (3) le module AR `logement_previsions.py` lit le relevé FR
-    (`site/fr/prestations_sociales/releves/log-previsions.csv`) : copier dans `site/ar` comme en compensation ?
+  - **Fait (19/12, suite)** : figure FNE portée en AR (`figures/fne_budget.py`, relevé copié dans
+    `site/ar/marche_travail/releves/`, `tbl-mt-pe-fne-lf` classé `.controle-source`, cliquet 5) ; timbre : la prose
+    FR et AR ne donne plus le rendement en dinars de 2025 (prévision 2001-2025, encaissements 2018-2023) ;
+    `logement_previsions.py` AR lit sa copie `site/ar/prestations_sociales/releves/log-previsions.csv`.
+    Lacune : la provenance de la série `budget-vote-realise` s'affiche en français dans la figure FNE AR (catalogue
+    de séries, lot engendré). Termes : « على وجه الاحتياط », « الأعمدة المخطّطة », « غير مرسومة ».
   - Relecture arabophone : « مجمّع » (agrégat, absent du glossaire), « اعتمادات مجمّعة », « إيرادات الدولة الجملية
     المنجزة », « البسط مُصادق عليه والمقام مُنجز », « تهشير » (hachures), « والمردود مجمّع: يُقرأ كنسبة، لا بالدينار القار ».
 
