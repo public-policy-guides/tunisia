@@ -1,0 +1,52 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : transport-transferts-par-entreprise
+# sources (citation) : @minfin-transferts-garanties
+# fiches : sources/minfin-transferts-transport.md
+# méthode/hypothèses : « INTERVENTIONS » N'EST PAS « COMPENSATION » : la colonne dépasse chaque année le poste « transport » (réseau ferroviaire rapide, météorologie, entretien du réseau ferré, apurements de dettes en 2017) ; rapprochement établi pour 2016 seulement, à 0,5 MD près. AUCUN RACCORD avec le soutien du transport public par société (crédits du budget du ministère du Transport, 2012-2017). Toutes les éditions sont gardées, sans préférer la dernière ; loi de finances et réalisations d'une même année diffèrent. Édition LF 2020 relue sur l'image : groupes de chiffres imprimés à l'envers, restaurés et prouvés par les sommes ; en-têtes déplacés dans ses tableaux de 2018 et 2019 (l'intitulé imprimé ne correspond pas toujours à la nature). Éditions arabes : chiffres contrôlés par les identités comptables (ligne et bloc), deux pages relues sur l'image. Écarts imprimés d'un millier de dinars déclarés. Les éditions LF 2021 et LF 2023 ne sont pas reprises.
+# note : Transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, par nature, 2016-2024, en millions de dinars courants
+entite,libelle,annee,etat,nature,valeur_md,imprime,edition,document,page_pdf
+sntri,Société nationale de transport interurbain,2016,réalisations,interventions,3.0,3 000,LF2020,minfin-transferts-2020,76
+sntri,Société nationale de transport interurbain,2016,réalisations,total,3.0,3 000,LF2020,minfin-transferts-2020,76
+sntri,Société nationale de transport interurbain,2017,réalisations,interventions,32.7,32 700,LF2020,minfin-transferts-2020,92
+sntri,Société nationale de transport interurbain,2017,réalisations,total,32.7,32 700,LF2020,minfin-transferts-2020,92
+sntri,Société nationale de transport interurbain,2018,réalisations,interventions,1.0,1 000,LF2022,minfin-transferts-2022,66
+sntri,Société nationale de transport interurbain,2018,réalisations,total,1.0,1 000,LF2022,minfin-transferts-2022,66
+sntri,Société nationale de transport interurbain,2019,réalisations,interventions,1.0,1 000,LF2022,minfin-transferts-2022,75
+sntri,Société nationale de transport interurbain,2019,réalisations,total,1.0,1 000,LF2022,minfin-transferts-2022,75
+sntri,Société nationale de transport interurbain,2020,réalisations,interventions,7.5,7 500,LF2024,minfin-transferts-2024,71
+sntri,Société nationale de transport interurbain,2020,réalisations,total,7.5,7 500,LF2024,minfin-transferts-2024,71
+sntri,Société nationale de transport interurbain,2021,réalisations,interventions,2.5,2 500,LF2025,minfin-transferts-2025,76
+sntri,Société nationale de transport interurbain,2021,réalisations,total,2.5,2 500,LF2025,minfin-transferts-2025,76
+sntri,Société nationale de transport interurbain,2022,réalisations,interventions,5.0,5 000,LF2025,minfin-transferts-2025,86
+sntri,Société nationale de transport interurbain,2022,réalisations,total,5.0,5 000,LF2025,minfin-transferts-2025,86
+sntri,Société nationale de transport interurbain,2023,réalisations,interventions,3.0,3 000,LF2025,minfin-transferts-2025,98
+sntri,Société nationale de transport interurbain,2023,réalisations,total,3.0,3 000,LF2025,minfin-transferts-2025,98
+sntri,Société nationale de transport interurbain,2024,loi de finances,interventions,3.0,3 000,LF2025,minfin-transferts-2025,109
+sntri,Société nationale de transport interurbain,2024,loi de finances,total,3.0,3 000,LF2025,minfin-transferts-2025,109
+societes_regionales,Sociétés régionales de transport,2016,réalisations,interventions,241.955,241 955,LF2020,minfin-transferts-2020,76
+societes_regionales,Sociétés régionales de transport,2016,réalisations,investissements,12.0,12 000,LF2020,minfin-transferts-2020,76
+societes_regionales,Sociétés régionales de transport,2016,réalisations,total,253.955,955 253,LF2020,minfin-transferts-2020,76
+societes_regionales,Sociétés régionales de transport,2017,réalisations,interventions,258.755,258 755,LF2020,minfin-transferts-2020,92
+societes_regionales,Sociétés régionales de transport,2017,réalisations,investissements,9.82,9 820,LF2020,minfin-transferts-2020,92
+societes_regionales,Sociétés régionales de transport,2017,réalisations,total,268.575,268 575,LF2020,minfin-transferts-2020,92
+societes_regionales,Sociétés régionales de transport,2018,réalisations,interventions,255.0,255 000,LF2022,minfin-transferts-2022,66
+societes_regionales,Sociétés régionales de transport,2018,réalisations,investissements,7.5,7 500,LF2022,minfin-transferts-2022,66
+societes_regionales,Sociétés régionales de transport,2018,réalisations,total,262.5,262 500,LF2022,minfin-transferts-2022,66
+societes_regionales,Sociétés régionales de transport,2019,réalisations,interventions,255.0,255 000,LF2022,minfin-transferts-2022,75
+societes_regionales,Sociétés régionales de transport,2019,réalisations,investissements,2.258,2 258,LF2022,minfin-transferts-2022,75
+societes_regionales,Sociétés régionales de transport,2019,réalisations,total,257.258,257 258,LF2022,minfin-transferts-2022,75
+societes_regionales,Sociétés régionales de transport,2020,réalisations,interventions,325.0,325 000,LF2024,minfin-transferts-2024,71
+societes_regionales,Sociétés régionales de transport,2020,réalisations,investissements,10.0,10 000,LF2024,minfin-transferts-2024,71
+societes_regionales,Sociétés régionales de transport,2020,réalisations,total,335.0,335 000,LF2024,minfin-transferts-2024,71
+societes_regionales,Sociétés régionales de transport,2021,réalisations,interventions,288.5,288 500,LF2025,minfin-transferts-2025,76
+societes_regionales,Sociétés régionales de transport,2021,réalisations,investissements,15.235,15 235,LF2025,minfin-transferts-2025,76
+societes_regionales,Sociétés régionales de transport,2021,réalisations,total,303.735,303 735,LF2025,minfin-transferts-2025,76
+societes_regionales,Sociétés régionales de transport,2022,réalisations,interventions,361.0,361 000,LF2025,minfin-transferts-2025,86
+societes_regionales,Sociétés régionales de transport,2022,réalisations,investissements,10.551,10 551,LF2025,minfin-transferts-2025,86
+societes_regionales,Sociétés régionales de transport,2022,réalisations,total,371.551,371 551,LF2025,minfin-transferts-2025,86
+societes_regionales,Sociétés régionales de transport,2023,réalisations,interventions,393.0,393 000,LF2025,minfin-transferts-2025,97
+societes_regionales,Sociétés régionales de transport,2023,réalisations,investissements,29.3,29 300,LF2025,minfin-transferts-2025,97
+societes_regionales,Sociétés régionales de transport,2023,réalisations,total,422.3,422 300,LF2025,minfin-transferts-2025,97
+societes_regionales,Sociétés régionales de transport,2024,loi de finances,interventions,400.0,400 000,LF2025,minfin-transferts-2025,109
+societes_regionales,Sociétés régionales de transport,2024,loi de finances,investissements,27.3,27 300,LF2025,minfin-transferts-2025,109
+societes_regionales,Sociétés régionales de transport,2024,loi de finances,total,427.3,427 300,LF2025,minfin-transferts-2025,109

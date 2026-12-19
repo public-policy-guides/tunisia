@@ -425,6 +425,21 @@ Les éditions LF 2022, LF 2024 et LF 2025 du rapport sur les entreprises publiqu
 
 <!-- TODO (documentaliste) : convention de concession du domaine public ferroviaire (art. 2 du décret n° 2015-957) et décret gouvernemental qui l'approuve : non cherchés ; décret de nomination du président-directeur général ; statut particulier du personnel. Fiches du rapport : la société n'en a pas dans les éditions LF 2022, LF 2024 et LF 2025 ; tableaux du rapport pour 2021 où elle figure (fonds propres, résultat) à identifier. -->
 
+```{python}
+#| label: fig-ep-transferts-rfr-sfax
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import transferts_transport as tt
+tt.figure(
+    "rfr_sfax",
+    caption=("Transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, par nature, 2016-2024, en millions de dinars courants"),
+    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants."),
+)
+```
+
+:::: {.chronologie-repliable titre="Transferts du budget au RFR et au métro léger de Sfax : tableau imprimé, 2016-2024"}
+
 | Exercice | État | RFR, total | dont investissements | dont interventions | Métro de Sfax, total | dont investissements | dont fonctionnement | dont rémunérations |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | 2016 | réalisations | 42,000 | 30,000 | 12,000 | 0,453 | 0,240 | 0,125 | 0,088 |
@@ -437,9 +452,9 @@ Les éditions LF 2022, LF 2024 et LF 2025 du rapport sur les entreprises publiqu
 | 2023 | réalisations | 132,855 | 82,942 | 49,913 | 0,744 | 0,031 | 0,182 | 0,531 |
 | 2024 | loi de finances | 141,329 | 81,329 | 60,000 | 7,089 | 5,747 | 0,277 | 1,065 |
 
-: Les transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, 2016-2024, en millions de dinars. Source : ministère des Finances, rapports sur les transferts et les garanties, dernière édition qui donne chaque exercice [@minfin-transferts-2020, p. 76 et 92 ; @minfin-transferts-2022, p. 66 et 75 ; @minfin-transferts-2024, p. 71 ; @minfin-transferts-2025, p. 76, 86, 98 et 109] {#tbl-ep-transferts-rfr-sfax}
+: Les transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, 2016-2024, en millions de dinars. Source : ministère des Finances, rapports sur les transferts et les garanties, dernière édition qui donne chaque exercice [@minfin-transferts-2020, p. 76 et 92 ; @minfin-transferts-2022, p. 66 et 75 ; @minfin-transferts-2024, p. 71 ; @minfin-transferts-2025, p. 76, 86, 98 et 109]. Provenance de @fig-ep-transferts-rfr-sfax. {#tbl-ep-transferts-rfr-sfax .controle-source}
 
-<!-- TODO (rédacteur) : remplacer par un tableau engendré depuis la série transport_transferts_par_entreprise_2016_2024 de tunisia-data (entités rfr et metro_sfax) quand la série sera versée au catalogue du guide. Pages : numéros de page du fichier PDF de chaque annexe (à confirmer comme page imprimée). -->
+::::
 
 ::::: {.chronologie-repliable titre="La Société du métro léger de Sfax : source"}
 
@@ -1424,6 +1439,21 @@ ge.tableau_fiche_detail("srt_bizerte", ("LF2024", "LF2025"),
 
 : Les sociétés régionales de transport dont les capitaux propres sont négatifs fin 2018, en millions de dinars. Source : ministère des Finances, rapport annexé au projet de loi de finances pour 2021, tableau 32, besoins minimaux en capitaux propres des sociétés anonymes selon l'article 388 du code des sociétés commerciales [@minfin-entreprises-publiques-lf2021, p. 152] {#tbl-ep-srt-fonds-propres}
 
+```{python}
+#| label: fig-ep-transferts-srt-sntri
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import transferts_transport as tt
+tt.figure(
+    "srt_sntri",
+    caption=("Transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, par nature, 2016-2024, en millions de dinars courants"),
+    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants."),
+)
+```
+
+:::: {.chronologie-repliable titre="Transferts du budget aux sociétés régionales et à la SNTRI : tableau imprimé, 2016-2024"}
+
 | Exercice | État | Sociétés régionales, total | dont investissements | dont interventions | SNTRI, total |
 |---|---|---:|---:|---:|---:|
 | 2016 | réalisations | 253,955 | 12,000 | 241,955 | 3,0 |
@@ -1436,9 +1466,11 @@ ge.tableau_fiche_detail("srt_bizerte", ("LF2024", "LF2025"),
 | 2023 | réalisations | 422,300 | 29,300 | 393,000 | 3,0 |
 | 2024 | loi de finances | 427,300 | 27,300 | 400,000 | 3,0 |
 
-: Les transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, 2016-2024, en millions de dinars. Source : ministère des Finances, rapports sur les transferts et les garanties, dernière édition qui donne chaque exercice [@minfin-transferts-2020, p. 76 et 92 ; @minfin-transferts-2022, p. 66 et 75 ; @minfin-transferts-2024, p. 71 ; @minfin-transferts-2025, p. 76, 86, 97, 98 et 109] {#tbl-ep-transferts-srt-sntri}
+: Les transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, 2016-2024, en millions de dinars. Source : ministère des Finances, rapports sur les transferts et les garanties, dernière édition qui donne chaque exercice [@minfin-transferts-2020, p. 76 et 92 ; @minfin-transferts-2022, p. 66 et 75 ; @minfin-transferts-2024, p. 71 ; @minfin-transferts-2025, p. 76, 86, 97, 98 et 109]. Provenance de @fig-ep-transferts-srt-sntri. {#tbl-ep-transferts-srt-sntri .controle-source}
 
-<!-- TODO (rédacteur) : tableaux de transferts et de capital à remplacer par des tableaux engendrés depuis la série transport_transferts_par_entreprise_2016_2024 de tunisia-data (entités societes_regionales et sntri) et depuis le tableau de capital du rapport, quand elles seront versées au catalogue du guide. Pages des annexes : numéros de page du fichier PDF, à confirmer comme pages imprimées. -->
+::::
+
+<!-- TODO (rédacteur) : transferts : FAIT (fig-ep-transferts-srt-sntri, série transport-transferts-par-entreprise) ; tableau de capital du rapport à remplacer par un tableau engendré quand il sera versé au catalogue du guide. Pages des annexes : numéros de page du fichier PDF, à confirmer comme pages imprimées. -->
 
 :::: {.chronologie-repliable titre="Sociétés régionales de transport et SNTRI : réquisitions du personnel, 2014, 2015 et 2019"}
 
