@@ -3789,12 +3789,6 @@
    ]
   },
   "fr/annexe-budget-etat.html": {
-   "empreinte": "92045b1941653c85965d2b9e794dfbab7598b85e",
-   "empreinte_cellules": "c753118c05065131f9eefb55f290fef8790c5b7d",
-   "empreinte_titres": "b8daaab0443e87be38856355dd760f700811b128",
-   "figures": 24,
-   "mots_prose": 8931,
-   "n_cellules": 7302,
    "titres": [
     "Sommaire",
     "Le budget de l'État et son évolution",
@@ -3821,7 +3815,13 @@
     "Sources et périmètres",
     "Comment lire une part du budget",
     "Les références"
-   ]
+   ],
+   "n_cellules": 7492,
+   "figures": 25,
+   "empreinte": "7788d4f99cb4c15bcd38720abb680d37d76dc089",
+   "empreinte_titres": "b8daaab0443e87be38856355dd760f700811b128",
+   "empreinte_cellules": "fc3fa5b876b8e2e38bfb76cebd6937f87aa1edbf",
+   "mots_prose": 9135
   },
   "fr/annexe-comptes-nation.html": {
    "empreinte": "aedb8aee06f133373e17a3678582c0c5d459ce87",
@@ -5105,14 +5105,7 @@
    ]
   },
   "fr/dev-qa-tva.html": {
-   "empreinte": "ec8200e07df2fdddb3b261cfe7b49801e520d668",
-   "empreinte_cellules": "48453ebe6dd12f4d14df5c5f72343f338dced733",
-   "empreinte_titres": "5a71a3a7b70ba762df7ddb30aaa6c10dada58a00",
-   "figures": 0,
-   "mots_prose": 391,
-   "n_cellules": 69,
    "titres": [
-    "Table des matières",
     "QA · Reconstruction de la TVA (D.211) — les comptes se font-ils ?",
     "Verdict",
     "Le « 69 % » est un artefact de millésime, pas un trou",
@@ -5120,7 +5113,13 @@
     "Cascade de contrôle — attendu INS vs reconstruit budgétaire, par année",
     "Limites — ne pas surconclure",
     "Correctif suggéré (hors de cette sonde)"
-   ]
+   ],
+   "n_cellules": 69,
+   "figures": 0,
+   "empreinte": "4d36e3a831522e9dab8dd9f98486ed446f80cd46",
+   "empreinte_titres": "24bd7de6e227ac01a8d42b1634cf6f65f6e6780d",
+   "empreinte_cellules": "48453ebe6dd12f4d14df5c5f72343f338dced733",
+   "mots_prose": 391
   },
   "fr/echanges/_glossaire.html": {
    "empreinte": "8bbfc01ada3141a6ac9ff41a5687dcabbccef8e6",
@@ -7775,12 +7774,6 @@
    ]
   },
   "fr/marche_travail/_politiques_emploi.html": {
-   "empreinte": "66406e55b3e2d88143cc5a6f716540fea566a4be",
-   "empreinte_cellules": "2dc0e4660912d577a0e7f5dd572d41ed896a8678",
-   "empreinte_titres": "877a33378904dbd4a5d106c09de58cc85dbcb179",
-   "figures": 2,
-   "mots_prose": 17621,
-   "n_cellules": 1636,
    "titres": [
     "Table des matières",
     "10 Les politiques de l'emploi",
@@ -7831,7 +7824,13 @@
     "10.6.2.3 Après 2013 : des périodes partielles",
     "10.6.3 Les rapports de la Banque mondiale",
     "10.6.4 Les évaluations"
-   ]
+   ],
+   "n_cellules": 1776,
+   "figures": 2,
+   "empreinte": "41836719f3187251a40bd061b298da3c2cfdbcae",
+   "empreinte_titres": "877a33378904dbd4a5d106c09de58cc85dbcb179",
+   "empreinte_cellules": "fa5a8eb3880f5d945883ade3b1e61b3292370dc5",
+   "mots_prose": 18478
   },
   "fr/marche_travail/_rupture_contrat.html": {
    "empreinte": "5d905e9899c4199a1969294b10f288504c6f9ef7",
