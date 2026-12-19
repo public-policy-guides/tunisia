@@ -23,20 +23,17 @@ LA TAXE UNIQUE EN 2021 ET 2022. Le tableau A imprime 2 MD en regard de la taxe, 
 probablement permutée avec celle des formalités : elle reste dans les données (`trace = non`)
 et la courbe s'interrompt.
 
-QUATRE VUES, une à la fois. (1) Millions de dinars courants. (2) Part des dépenses de l'État :
+TROIS VUES, une à la fois (pas de dinars constants : un rendement est un agrégat, il se lit en
+part, règle du 19/12). (1) Part des dépenses de l'État :
 dénominateur `denominateurs-depenses-etat-pib`, colonne `depenses_etat_hors_dette_MDT`, dépenses
 de l'État hors service de la dette, RÉALISATIONS du classeur du ministère des Finances, 1986-2025,
 une seule série sans changement de périmètre ; le numérateur est voté (prévision) ou réalisé
-(Cour des comptes), le dénominateur réalisé : la part donne un ordre de grandeur. (3) Part du
+(Cour des comptes), le dénominateur réalisé : la part donne un ordre de grandeur. (2) Part du
 PIB, une courbe par base des comptes nationaux (1983, 1997, 2015, série `pib-courant-par-base`),
 jamais raccordées : une année publiée dans deux bases porte deux points, chacun rapporté au PIB
 de sa base ; les trois valeurs du ministère que la source ne rattache à aucune base (2002-2004,
 2025) ne sont pas tracées, elles sont dans l'onglet « Données » ; la rupture de base renvoie à
-l'annexe sur le PIB. (4) Millions de dinars de 2025 : indice des prix à la consommation de
-l'INS, base 1970 = 100, moyenne annuelle, `scripts/dinars_constants.py` ; 2024 et 2025 prolongés
-par la variation de l'indice en base 2015 que relaie la Banque centrale (seul raccord de la
-période) ; sans 2026, dont l'indice n'est pas publié. Un montant d'exercice se déflate par
-l'indice annuel moyen de l'exercice.
+l'annexe sur le PIB. (3) Millions de dinars courants.
 """
 from __future__ import annotations
 
@@ -59,7 +56,7 @@ NOM = "rendement-timbre-enregistrement"
 SERIE = "timbre-enregistrement-rendement"
 SERIE_DEP = "denominateurs-depenses-etat-pib"
 SERIE_PIB = "pib-courant-par-base"
-SERIES = (SERIE, SERIE_DEP, SERIE_PIB, *dinars_constants.SERIES_IPC)
+SERIES = (SERIE, SERIE_DEP, SERIE_PIB)
 BASES = {1983: ("o", "#57606a"), 1997: ("s", "#57606a"), 2015: ("^", "#57606a")}
 BASE = dinars_constants.ANNEE_BASE
 RUPTURE = 2020
@@ -285,19 +282,17 @@ def _trace_pib(fin: int = 2025):
 
 
 def fig_rendement():
-    """Quatre vues : dinars courants ; part des dépenses ; part du PIB par base ; dinars de 2025."""
+    """Trois vues : part des dépenses ; part du PIB par base ; dinars courants."""
     return [
-        (_l("vue_cour"), _trace("valeur_md", _l("y_cour"), 2026)),
         (_l("vue_dep"), _trace_dep()),
         (_l("vue_pib"), _trace_pib()),
-        (_l("vue_cst"), _trace("constants", _l("y_cst"), BASE)),
+        (_l("vue_cour"), _trace("valeur_md", _l("y_cour"), 2026)),
     ]
 
 
 def table() -> pd.DataFrame:
     """Une ligne par exercice, par ligne du tableau A et par vue (et par base pour le PIB)."""
     df = lire()
-    ipc = dinars_constants.ipc()
     dep = _depenses()
     pib = _pib()
     lignes = []
@@ -322,12 +317,6 @@ def table() -> pd.DataFrame:
             ajoute(r, "vue_pib", round(100 * r.valeur_md / q.pib_MD, 3), "% du PIB",
                    round(q.pib_MD, 1), _base_nom(q) + (" ; non tracée" if q.minfin else ""),
                    q.publication)
-        if r.annee in ipc and r.annee <= BASE:
-            ajoute(r, "vue_cst", round(r.valeur_md * ipc[BASE] / ipc[r.annee], 1),
-                   f"MD de {BASE}", round(ipc[r.annee], 2),
-                   "IPC INS base 1970 = 100, moyenne annuelle" + (
-                       " ; prolongé par la variation de l'indice base 2015 (BCT)" if r.annee > 2023 else ""),
-                   "ipc-longue-periode ; bct-ipc-base2015")
     out = pd.DataFrame(lignes)
     return out.fillna("")
 

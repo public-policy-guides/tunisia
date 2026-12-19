@@ -5,6 +5,25 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **19/12 — Reports `report-agregats-constants-ar.md` et `report-controle-source-ar.md` appliqués** (non commité
+  au moment d'écrire) :
+  - Agrégats sans monnaie constante, 7 pages AR : timbre (module `timbre_enregistrement.py` recopié du FR, trois
+    vues), `_logement_social` (figure `fig-log-previsions` **créée** en AR, jamais portée depuis 76a187cd ; module
+    `figures/logement_previsions.py` ; ligne « prêts accordés (MD de 2025) » retirée), `_prestations_familiales`
+    (vue en dinars de 2025 retirée, 0,62 % → 0,19 % du PIB), `_regime_statutaire_autonome` (crédits en part des
+    rémunérations votées), `sante/_couverture` (DTS sans MD de 2025). Annexe budget de l'État et éducation : pas
+    d'édition AR, rien à porter.
+  - Classes `.controle-source` / `.tableau-prose` portées à parité du FR dans **tous** les volumes AR (balayage
+    FR → AR par identifiant, ≈ 100 tableaux), sauf `tbl-mt-pe-fne-lf` (le FR l'a en provenance de la figure FNE,
+    absente de l'AR). Cliquet `tableaux-bruts.lock.yml` consigné : 6 tableaux bruts dans 4 fichiers.
+  - **Reste** : (1) porter en AR la figure FNE (`fig-mt-pe-fne-lf`, FR b0166efe puis 4dc79929/6dd0f7fd) sous sa forme
+    finale (part de la dépense de l'État), puis classer `tbl-mt-pe-fne-lf` ; (2) **FR d'abord** : `_timbre_enregistrement`
+    l. ≈ 782 et 786, la prose donne encore le rendement en dinars de 2025 alors que la figure n'a plus cette vue
+    (l'AR, l. ≈ 786-790, idem) ; (3) le module AR `logement_previsions.py` lit le relevé FR
+    (`site/fr/prestations_sociales/releves/log-previsions.csv`) : copier dans `site/ar` comme en compensation ?
+  - Relecture arabophone : « مجمّع » (agrégat, absent du glossaire), « اعتمادات مجمّعة », « إيرادات الدولة الجملية
+    المنجزة », « البسط مُصادق عليه والمقام مُنجز », « تهشير » (hachures), « والمردود مجمّع: يُقرأ كنسبة، لا بالدينار القار ».
+
 - **18/12 — Inventaire du français resté visible dans l'AR rendu** (désormais `socle-traduire controle --rendu
   --csv F`, sur `site/_site/ar` ; hors code, bibliographie, glossaires, navigation). `socle-traduire controle` dit
   « 0 bloc non traduit » : **angle mort** — il ne voit ni les cellules de tableaux, ni les chaînes Python

@@ -1,14 +1,14 @@
 {
  "#resultats": {
-  "_budgets.qmd": "dfb3032c7da6de6b5720819ca3a36282c94031c5",
-  "_histoire.qmd": "8d2f2452c055a35ae3039d2a6ba8959d07d8e339",
-  "_impots_activite.qmd": "a66e8d4cc3cf1682db3fcf64bfb86d41e03fcc2e",
-  "_impots_immeubles.qmd": "bde705adb4aa2746ac0d25def8d78c6d70a71216",
-  "_taxes_redevances.qmd": "bae68626b8a70863aaa11d020f63ef1b6000aa25",
-  "_transferts.qmd": "894cfea5fc28ad7e9f97bf9d17b2eba5dccdc7b0"
+  "_budgets.qmd": "145ef6524b7888524491d6fb5845372191f02fc6",
+  "_histoire.qmd": "e91b78b8564e916a3e171c743c2d9a1d22fb028d",
+  "_impots_activite.qmd": "2fe7b915e6664aa7dc7226a2029561d8ee2bc9d0",
+  "_impots_immeubles.qmd": "66a982629530fab72846d0fb4b8daaa73325a2ad",
+  "_taxes_redevances.qmd": "d9e24a91171b9eca35e672befd899727b00eb3e8",
+  "_transferts.qmd": "9ca5e2a86874441e28530dac89e5ec8dfff69011"
  },
  "_budgets.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
   "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
@@ -62,7 +62,7 @@
   "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
  },
  "_histoire.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/population-milieu-communal-recensements.csv": "54b5b3a126733c0551e1221ee0578d71fa63170f",
   "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
@@ -72,7 +72,7 @@
  },
  "_impots_activite.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
   "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
@@ -114,7 +114,7 @@
  },
  "_impots_immeubles.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
   "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",
@@ -158,7 +158,7 @@
  },
  "_taxes_redevances.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/fl-parkings.csv": "950c3c455bd96dca1034e57932172373d34e10d3",
   "data/seriescache/fl-tcl-maximum.csv": "e31a6bd8146188983b9cb7c6800d3dd1931bfa72",
   "data/seriescache/fl-tcl-minimum.csv": "152e1bb2aa2452383ec9c33f603fcf08dc8ffe96",
@@ -185,7 +185,7 @@
   "site/ar/finances_locales/references.json": "b1ad58b53a77d2b8564a2f70aa78108037930c32"
  },
  "_transferts.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/finances-locales-bm-1985-2012.csv": "54b93a53ab6624cb754703ff3dc74e84e7d793ef",
   "data/seriescache/finances-locales-bm-1992.csv": "0ba64688bb112958020963bcce17973da985b60e",

@@ -1,18 +1,18 @@
 {
  "#resultats": {
-  "_depenses_fiscales.qmd": "567fe3bcfcf358e21bd2a80821307450e9380929",
-  "_droits_consommation.qmd": "bf46cb4c348c5fefd729ddea170d48d236f83b48",
-  "_droits_douane.qmd": "0617daed5e2b4fe4acb86bff1367a66cc805e833",
-  "_impot_revenu.qmd": "bf2347538232f7d4497ad2c136999ef74c9e3115",
-  "_impot_societes.qmd": "9633bdd7ac836d6620f82155e0468dcc887a212a",
-  "_patrimoine_immobilier.qmd": "34895fdab88e7a59b60b2ffcabff9324513dd190",
-  "_regimes_incitation.qmd": "8e5b9c9fc8c1b08ccea7262a33cfcf1c8c0a8a0e",
-  "_timbre_enregistrement.qmd": "362aee27659e07f610fb391bc7495213adf9e928",
-  "_tva.qmd": "c3647881ee0a11897b75c1240c9a960ef16ee8f6",
-  "index.qmd": "09e4142487f8823a3918a59d4e77ba2614d37804"
+  "_depenses_fiscales.qmd": "5371e39e1f6d7238bbf4e431d47df8af42fc8a38",
+  "_droits_consommation.qmd": "f7f4d92c93b4610e4a893cdeeaac9d69b2e354f8",
+  "_droits_douane.qmd": "157220e84b30b1a2ffadf56c9b0a3853272e2ddf",
+  "_impot_revenu.qmd": "9979a6a6d4401b45bd79fb0f5fcb5375a97ec60b",
+  "_impot_societes.qmd": "737c7902bf82a504f910eebc401efa95ba6c1b6e",
+  "_patrimoine_immobilier.qmd": "aa2a63ad0e8bacd2253bbc347f29600d76a4d3d6",
+  "_regimes_incitation.qmd": "f7075c77aaf5bbdeeade1c52e1f4bc0cb964a7d5",
+  "_timbre_enregistrement.qmd": "9c22d3abf776baebc74c83818bd62c6d4c4fe484",
+  "_tva.qmd": "b06e8896910430c2cc7919f5c15f9dce6f6a3a71",
+  "index.qmd": "6dee9c2ae919ecf8bbb8f7a790308ccf3e0bad2d"
  },
  "_depenses_fiscales.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/compensation-parts.csv": "d4f17375512688e5f49271e765891ae75114c617",
   "data/seriescache/depenses-fiscales-detail.csv": "f7018223afcff074ab688cf9953973723123fb5d",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -27,7 +27,7 @@
   "site/ar/fiscalite/incitations/depenses-fiscales-agregats-rapports.csv.yml": "ecfb3db3c252a4e65f96317ce0982b6789424ae0"
  },
  "_droits_consommation.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
@@ -50,7 +50,7 @@
  },
  "_droits_douane.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-commerce-exterieur-par-regime.csv": "e7a021a879241b5d48cbdd3475be3fea85ef7842",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -91,7 +91,7 @@
   "data/seriescache/bic-forfait-tarifs.csv": "6f162109fdb87fa7f23a9de8f6b260860131f272",
   "data/seriescache/bic-hypotheses-benefice.csv": "7a64fa0f7e2121e38afdb80530770a5dce579d38",
   "data/seriescache/bic-minimum-impot.csv": "8fc543ecfcd42266f8744241082e4c764d3a198e",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/cpe-bareme.csv": "c34ae93797e218505cf528a348217b7637dc80aa",
   "data/seriescache/depenses-fiscales-detail.csv": "f7018223afcff074ab688cf9953973723123fb5d",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -131,7 +131,7 @@
   "site/ar/fiscalite/references.json": "3e481076b1fa03265e31784d7c61b47997dfa7a7"
  },
  "_impot_societes.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
@@ -148,7 +148,7 @@
  },
  "_patrimoine_immobilier.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ins-ipim-trimestriel-methode-anterieure.csv": "f99b2c4afe3a62277ead9a00fe93fa7ff9242a34",
   "data/seriescache/ins-ipim-trimestriel.csv": "59e5f3347dab3e19890c864c79af14df95f0344b",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -169,7 +169,7 @@
  },
  "_regimes_incitation.qmd": {
   "data/seriescache/bct-foprodi-fonapra.csv": "ed9db6b709d364ab43634ee9ed220ec4267b6777",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-commerce-exterieur-par-regime.csv": "e7a021a879241b5d48cbdd3475be3fea85ef7842",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -215,7 +215,7 @@
  },
  "_timbre_enregistrement.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
@@ -236,13 +236,13 @@
   "site/ar/fiscalite/figdata/fig_te_minimum.csv.yml": "s1:424eb8bc1928ffd69d60e482002b92bf61e38956",
   "site/ar/fiscalite/figdata/fig_te_passeport.csv": "s1:694e8f0fa0bab35691406cc9b0e463769c2e392d",
   "site/ar/fiscalite/figdata/fig_te_passeport.csv.yml": "s1:424eb8bc1928ffd69d60e482002b92bf61e38956",
-  "site/ar/fiscalite/figdata/fig_te_rendement.csv": "s1:8736c6338e65c7d95224bbab4af106cddade5bc4",
-  "site/ar/fiscalite/figdata/fig_te_rendement.csv.yml": "s1:71264f903f63b9e8f836115c52431d0ea0436954",
+  "site/ar/fiscalite/figdata/fig_te_rendement.csv": "s1:42770096ea745d23ee34385d124a8bfe20cd6fd0",
+  "site/ar/fiscalite/figdata/fig_te_rendement.csv.yml": "s1:673a63d5342545c67c1bae6246d604d19d78a4ba",
   "site/ar/fiscalite/figdata/fig_te_telephone.csv": "s1:3c53b383ffb39c9af2ace92561fe231031dc21aa",
   "site/ar/fiscalite/figdata/fig_te_telephone.csv.yml": "s1:424eb8bc1928ffd69d60e482002b92bf61e38956",
   "site/ar/fiscalite/figdata/fig_te_titre_credit.csv": "s1:6612a90ef4427dc019ea8d32215e8bfc4a4f692d",
   "site/ar/fiscalite/figdata/fig_te_titre_credit.csv.yml": "s1:424eb8bc1928ffd69d60e482002b92bf61e38956",
-  "site/ar/fiscalite/figures/timbre_enregistrement.py": "042f8701cc96eea48c3ee9451ff3b97700f75ca1",
+  "site/ar/fiscalite/figures/timbre_enregistrement.py": "0b453f6d3d6b29bde10fcf42b94d966bfdfa2a9e",
   "site/ar/fiscalite/figures/timbre_montants.py": "2badfeafad825861cbd1bf526499090a1a14ecdf",
   "site/ar/fiscalite/timbre/rendement-timbre-enregistrement.csv": "7874b97c3b6e07226495bad0f3e16c84006998ce",
   "site/ar/fiscalite/timbre/rendement-timbre-enregistrement.csv.yml": "95aa0d79624112c1e95a47bd2b0dc02e41b08306",
@@ -250,7 +250,7 @@
   "site/fr/fiscalite/timbre/rendement-timbre-enregistrement.csv.yml": "95aa0d79624112c1e95a47bd2b0dc02e41b08306"
  },
  "_tva.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
@@ -294,7 +294,7 @@
   "site/fr/fiscalite/tva/recettes-tva-par-regime.csv.yml": "1773c45c4a4c8072d5fa7802e559d66919d21074"
  },
  "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-deductions-famille.csv": "d09e87d96ba5da7723ecd57d408c85a5b60e4a1e",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",

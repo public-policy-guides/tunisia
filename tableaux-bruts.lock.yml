@@ -2,53 +2,9 @@
 # Ne peut que décroître : réécrire par `ppg-check-tables --record` après avoir converti des tableaux.
 site/ar/agriculture/_depense.qmd:
   serie: 1
-site/ar/compensation/_carburants.qmd:
-  serie: 4
-site/ar/compensation/_depense.qmd:
-  serie: 4
-site/ar/compensation/_electricite_gaz.qmd:
-  serie: 6
-site/ar/compensation/_exterieurs.qmd:
-  serie: 3
-site/ar/compensation/_incidence.qmd:
-  serie: 1
-site/ar/compensation/_institution.qmd:
-  serie: 1
-site/ar/compensation/_produits_base.qmd:
-  serie: 2
-site/ar/compensation/_transport.qmd:
-  serie: 1
-site/ar/cotisations_sociales/_maladie.qmd:
-  serie: 1
-site/ar/finances_locales/_transferts.qmd:
-  serie: 2
-site/ar/fiscalite/_contributions_conjoncturelles.qmd:
-  serie: 1
-site/ar/fiscalite/_depenses_fiscales.qmd:
-  serie: 5
-site/ar/fiscalite/_regimes_incitation.qmd:
-  serie: 12
 site/ar/fiscalite/_taxes_fonds_speciaux.qmd:
-  serie: 2
-site/ar/fiscalite/_tva.qmd:
   serie: 1
 site/ar/marche_travail/_politiques_emploi.qmd:
-  serie: 4
-site/ar/prestations_sociales/_autres_risques.qmd:
   serie: 1
-site/ar/prestations_sociales/_logement_social.qmd:
-  serie: 3
 site/ar/prestations_sociales/_non_contributives.qmd:
-  serie: 5
-site/ar/remunerations_publiques/_regime_conventionnel.qmd:
-  serie: 2
-site/ar/remunerations_publiques/_regime_indiciaire.qmd:
-  serie: 7
-site/ar/remunerations_publiques/_regime_statutaire_autonome.qmd:
-  serie: 5
-site/ar/remunerations_publiques/index.qmd:
-  serie: 1
-site/ar/retraites/_secteur_public.qmd:
-  serie: 3
-site/ar/sante/_histoire.qmd:
   serie: 3

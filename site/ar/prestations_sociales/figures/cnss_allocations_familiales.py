@@ -2,10 +2,9 @@
 
     from figures import cnss_allocations_familiales as caf
     caf.fig_allocations()   # composantes en MD courants
-    caf.fig_allocations("reel")        # composantes en MD de 2025
     caf.fig_allocations("pib")         # composantes en % du PIB
     caf.fig_allocations("ressources")  # en % des ressources de la CNSS, toutes branches
-    caf.vues()              # les quatre, pour figtools.figure_tabs
+    caf.vues()              # les trois (PIB, ressources, MD courants), pour figtools.figure_tabs
     caf.table()             # les montants et les ratios de la figure (onglet Données)
 
 D'OÙ VIENNENT LES DONNÉES. La Rétrospective financière 1990-2004 de la CNSS (série
@@ -24,13 +23,11 @@ milliers de dinars courants convertis en millions :
 Les congés de naissance (0,1 MD par an au plus) et les actions sociales de la branche ne sont
 pas des allocations et ne sont pas tracés.
 
-LE DÉFLATEUR. Celui du précis (`scripts/dinars_constants.py`) : l'indice des prix à la
-consommation de longue période, base 100 en 1970 (série `ipc-longue-periode`), prolongé
-jusqu'à l'année de base par l'indice que relaie la Banque centrale (`bct-ipc-base2015`) ;
-dinars de 2025 = montant × IPC(2025) / IPC(année). Les dinars courants et les dinars de 2025
-ont chacun leur vue : un facteur de trois à cinq les sépare sur la période, et un seul axe
-écraserait les premiers. Le document de la CNSS ne compte ni les allocataires ni les
-enfants : le total déflaté mesure la dépense, non le montant par enfant.
+PAS DE DINARS CONSTANTS. La dépense de la caisse est un agrégat : elle se lit en part du PIB et
+des ressources de la caisse, jamais en monnaie constante (règle du 19/12). Le chemin "reel" de
+`fig_allocations` (déflateur du précis, `scripts/dinars_constants.py`) reste pour mémoire, hors
+des vues. Le document de la CNSS ne compte ni les allocataires ni les enfants : la dépense ne
+dit rien du montant par enfant.
 
 LES DÉNOMINATEURS DES VUES EN POURCENTAGE. Elles se passent de déflateur : numérateur et
 dénominateur sont en dinars courants de la même année.
@@ -76,7 +73,9 @@ SERIE = "cnss-retrospective-ressources-emplois"
 PAGE_CAISSE = 78  # ensemble des régimes, toutes branches, avec CTF et RC
 SERIE_PIB = "irpp-ratios"
 RUPTURE_PIB = 1997  # base 1983 → base 1997 des comptes nationaux (voir l'en-tête)
-MESURES = ("md", "reel", "pib", "ressources")
+# Pas de vue en dinars constants : la dépense de la caisse est un agrégat, qui se lit en part du
+# PIB et des ressources de la caisse (règle du 19/12) ; le chemin "reel" reste pour mémoire.
+MESURES = ("pib", "ressources", "md")
 
 BLEU, ORANGE, GRIS, VERT, VIOLET = "#08519c", "#bc4c00", "#6e7781", "#1a7f37", "#8250df"
 BLEU_CLAIR = "#6baed6"
@@ -258,11 +257,8 @@ def table():
                 estimes.append(f"{_lab(nom)} : {_nombre(v, 2)}")
         v, est = tot[a]
         ligne[_lab("col_total")] = None if est else round(v, 2)
-        ligne[_lab("col_indice")] = round(ind[a], 1)
-        ligne[_lab("col_reel")] = None if est else round(100 * v / ind[a], 2)
         if est:
-            estimes.append(f"{_lab('col_total').split(',')[0]} : {_nombre(v, 2)} ; "
-                           f"{_lab('col_reel').split(' (')[0]} : {_nombre(100 * v / ind[a], 2)}")
+            estimes.append(f"{_lab('col_total').split(',')[0]} : {_nombre(v, 2)}")
         ligne[_lab("col_estimations")] = " ; ".join(estimes)
         ligne[_lab("col_pib")] = round(pib[a], 1)
         ligne[_lab("col_caisse")] = None if caisse[a][1] else round(caisse[a][0], 1)
@@ -280,7 +276,7 @@ def table():
 
 
 def vues() -> list[tuple[str, object]]:
-    """Les quatre vues de la figure, pour `figtools.figure_tabs`."""
+    """Les trois vues de la figure, pour `figtools.figure_tabs`."""
     return [(_lab(f"vue_{m}"), fig_allocations(m)) for m in MESURES]
 
 
