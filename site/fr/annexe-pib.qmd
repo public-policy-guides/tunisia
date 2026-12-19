@@ -152,7 +152,7 @@ La première vue de la @fig-pib-bases trace ces niveaux, base par base, avec leu
 | 2008 | 50 440,5 | 55 267,8 | 4 827,3 | 9,57 |
 | 2009 | 53 419,1 | 58 677,2 | 5 258,1 | 9,84 |
 
-: PIB aux prix courants dans la base 1983 et dans la base 1997, années publiées dans les deux bases, 1997-2009 {#tbl-pib-ecart-1983-1997}
+: PIB aux prix courants dans la base 1983 et dans la base 1997, années publiées dans les deux bases, 1997-2009. Provenance de la @fig-pib-bases. {#tbl-pib-ecart-1983-1997 .controle-source}
 
 Source : chiffres de l'INS transmis aux Nations unies, séries du système de 1968 (1992-2009) et du système de 1993 (1997-2017) [@undata-sna]. L'écart en pourcentage est rapporté à la base 1983. Les années 1997 à 2004 de la base 1997 sont recalculées (voir [la rétropolation](#sec-pib-retropolation)). Pour 2001, un autre tableau de la même source porte 28 729 MD en base 1983. Dans les seules éditions des *Comptes de la nation*, le recouvrement se limite à 2005-2008, avec les mêmes écarts [@ins-cnat-2015].
 
@@ -171,7 +171,7 @@ Source : chiffres de l'INS transmis aux Nations unies, séries du système de 19
 | 2016 | 89 792,2 | 95 286,9 | 5 494,7 | 6,12 | établie directement |
 | 2017 | 96 324,7 | 102 011,5 | 5 686,8 | 5,90 | établie directement |
 
-: PIB aux prix courants dans la base 1997 et dans la base 2015, années publiées dans les deux bases, 2010-2017 {#tbl-pib-ecart-1997-2015}
+: PIB aux prix courants dans la base 1997 et dans la base 2015, années publiées dans les deux bases, 2010-2017. Provenance de la @fig-pib-bases. {#tbl-pib-ecart-1997-2015 .controle-source}
 
 Source : pour la base 1997, la dernière édition des *Comptes de la nation* qui porte l'année [@ins-cnat-2015] ; pour la base 2015, le classeur de l'INS du 15 août 2021 pour 2010-2014 [@ins-pib-base-2015-2010-2020] et les éditions pour 2015-2017 [@ins-cnat-2015]. L'écart en pourcentage est rapporté à la base 1997. L'écart de 2015, 5 113 MD, est celui que publie le communiqué de l'INS.
 
@@ -227,7 +227,7 @@ L'effet croît avec la taille de la grandeur. Sur une grandeur de l'ordre de 15 
 | 2019 | 122 578,4 | établi directement, révisé depuis |
 | 2020 | 119 526,4 | établi directement, révisé depuis |
 
-: PIB aux prix courants en base 2015, tel que publié par l'INS le 15 août 2021, 2010-2020 {#tbl-pib-base-2015-retropole}
+: PIB aux prix courants en base 2015, tel que publié par l'INS le 15 août 2021, 2010-2020 {#tbl-pib-base-2015-retropole .controle-source}
 
 Source : [@ins-pib-base-2015-2010-2020]. Les valeurs de 2019 et de 2020 sont celles du 15 août 2021 ; les éditions suivantes des *Comptes de la nation* les portent à 122 969,3 et 119 502,1 MD [@ins-cnat-2015].
 

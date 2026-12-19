@@ -182,3 +182,8 @@ Cliquet à 160 au 19/12.
   `.controle-source` : échanges `echanges-facon`, `echanges-d7` (passage et rapprochement) ; investissement
   `invest-etat-rubriques` (passage du budget aux comptes) ; santé `sante-histoire-cnss` (extrait de la série tracée au
   livre Retraites, lien `../retraites/index.html#fig-effectifs-cnss` ajouté à la légende). Cliquet à 102.
+- (19/12, après-midi) pages de contrôle interne `dev-qa-{annees,d61,d62,d62-fin,secteurs,tva}.qmd` : corps entouré de
+  `::: {.controle-source}` (pages hors menus ; pas de pendant ar connu). Annexes : `annexe-pib` `pib-ecart-1983-1997`,
+  `pib-ecart-1997-2015` (→ `fig-pib-bases`), `pib-base-2015-retropole` ; `annexe-budget-etat` `bud-confisques`
+  (bouclage du déficit) en `.controle-source`. Reste `bud-recettes-execution` (pas de figure : vue « recettes » à
+  ajouter à `fig-bud-execution`). Cliquet à 86.

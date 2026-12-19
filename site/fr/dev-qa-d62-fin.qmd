@@ -6,6 +6,8 @@ format:
     include-in-header: _socle_accueil.html
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne"}
 Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l'attendu de l'INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du guide.
 :::
@@ -34,3 +36,5 @@ Crédits affectés du programme Amen social, sous-total des transferts directs (
 - **Autres régimes de sécurité sociale** (régimes spéciaux, caisses non couvertes) : non reconstruits.
 - **Indemnités de la CNAM** : seules les indemnités de maladie et de couches sont lues ; les prestations en espèces des accidents du travail et maladies professionnelles sont introuvables (S3).
 - **Verdict** : sur 2018-2020 l'écart à la ligne de l'INS est d'un petit nombre de points ; il reste à classer entre autres régimes, AT-MP et part non strictement en espèces des dépenses de la CNRPS.
+
+:::

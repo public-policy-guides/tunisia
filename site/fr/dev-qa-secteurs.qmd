@@ -6,6 +6,8 @@ format:
     include-in-header: _socle_accueil.html
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne"}
 Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l'attendu de l'INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du guide.
 :::
@@ -40,3 +42,5 @@ Page **hors menu**, sonde du chantier 1 (décision de l'auteur du 29/11, QC28). 
 | transferts_courants_divers | emplois | rdm | — | — | — | — | 68 % | 78 % | 87 % | 82 % | 78 % | 89 % * | — | instable |
 | transferts_entre_administrations | ressources | apu_locale | — | — | — | 94 % | 98 % | 101 % | 90 % | 96 % | 97 % | — | — | stable mais éloignée |
 | tva | ressources | apu_centrale | 101 % | 100 % | 99 % | 99 % | 98 % | 100 % | 100 % | 98 % | 101 % | 99 % * | 100 % * | bouclée |
+
+:::

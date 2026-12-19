@@ -6,6 +6,8 @@ format:
     toc: true
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne (mode dev)"}
 Artefact de **dogfooding comptable**, pas une page de lecture. Non reliée au menu. But unique : *la reconstruction de la TVA boucle-t-elle sur l'attendu de l'INS ?*
 :::
@@ -60,3 +62,5 @@ La ligne `tva` de `postes-comptables.csv` porte `montant_reference = 7 200,9` (a
 
 ---
 *Engendré par `scripts/qa_reconstruction_tva.py`. Données : `postes-comptables.csv`, `_seriescache/cnat-secteurs.csv`, `_seriescache/recettes-fiscales-composition.csv`.*
+
+:::

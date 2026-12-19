@@ -6,6 +6,8 @@ format:
     include-in-header: _socle_accueil.html
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne"}
 Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l'attendu de l'INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du guide.
 :::
@@ -37,3 +39,5 @@ Montants en millions de dinars courants.
 - **La CNAM n'est pas dans D.62** : ses remboursements de soins sont des prestations sociales en nature (D.632 en comptabilité nationale) ; seules ses indemnités journalières relèvent de D.62. La colonne « hors CNAM » est donc le périmètre le plus proche, par défaut.
 - **Hors CNAM, le proxy tombe sous l'attendu** (de l'ordre de 86 à 92 %) : manquent les prestations en espèces des autres régimes, les indemnités journalières de la CNAM et l'assistance sociale en espèces de l'État (programmes sociaux, transferts non contributifs).
 - **Verdict** : D.62 ne boucle pas ; l'écart est un périmètre et se classe en trois blocs nommés (autres régimes, IJ de la CNAM, assistance). Il faut les prestations seules des caisses (rapports d'activité) et les lignes d'assistance du budget pour les chiffrer.
+
+:::

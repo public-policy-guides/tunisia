@@ -6,6 +6,8 @@ format:
     include-in-header: _socle_accueil.html
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne"}
 Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l'attendu de l'INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du guide.
 :::
@@ -131,3 +133,5 @@ Page **hors menu**, sonde du chantier 1. Pour chaque base de l'INS (2015, 1997, 
 
 - **autres_impots_production** : 0 ligne(s) résoluble(s) sur 0 chiffrée(s)
 - **transferts_capital** : 0 ligne(s) résoluble(s) sur 0 chiffrée(s)
+
+:::

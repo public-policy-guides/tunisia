@@ -6,6 +6,8 @@ format:
     include-in-header: _socle_accueil.html
 ---
 
+::: {.controle-source}
+
 ::: {.callout-warning title="Page de contrôle interne"}
 Page de développement, hors du parcours de lecture et reliée à aucun menu : elle mesure si les comptes reconstruits retrouvent l'attendu de l'INS. Ses montants et ses écarts sont des résultats de travail, révisables ; ils ne valent pas affirmation du guide.
 :::
@@ -50,3 +52,5 @@ Les deux colonnes de couverture encadrent les cotisations effectives : les recet
 - **Millésime** : le registre fige CNSS et CNAM sur 2020 et le CNRPS sur 2019-2020 ; cette page lit chaque caisse à l'année de l'attendu.
 - **Imputées** : l'écart à l'attendu contient les cotisations sociales imputées (1 001 MD en 2020, soit 7,5 %), publiées par l'INS ; avec elles écartées, les caisses couvrent les cotisations effectives à 92-96 % (cotisations seules) et 101-106 % (recettes techniques).
 - **Verdict** : en recettes techniques la couverture est de 92 à 96 % (majorant) ; ramenée aux cotisations seules du CNRPS elle tombe à 83-87 % (2020 mesuré, 2021-2023 sous hypothèse de part constante). Le reste, de l'ordre de 13 à 17 % de l'attendu, tient à un périmètre : régimes hors CNSS, CNRPS et CNAM, cotisations imputées. D.61 ne boucle PAS à tolérance faible ; ces deux blocs sont à chiffrer (annuaires des régimes, compte des administrations).
+
+:::
