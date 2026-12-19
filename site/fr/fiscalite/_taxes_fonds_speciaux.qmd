@@ -314,28 +314,31 @@ Les recettes des fonds spéciaux ne sont publiées, en réalisations, qu'en agr�
 
 ### La ligne « Fonds spéciaux de Trésor » des recettes fiscales, 1991-2025 {#sec-fst-serie}
 
-Les recettes des fonds spéciaux du Trésor passent de 36,7 millions de dinars en 1991 à 3 587,8 millions en 2024 (@tbl-fst-serie). La série a une case vide en 2000 et une rupture en 2014-2015, et sa valeur de 2025 est une prévision.
+Les recettes des fonds spéciaux du Trésor passent de 36,7 millions de dinars en 1991 à 3 587,8 millions en 2024 (@fig-fst-serie). La série a une case vide en 2000 et une rupture en 2014-2015, et sa valeur de 2025 est une prévision.
 
-: Recettes des fonds spéciaux du Trésor, 1991-2025 {#tbl-fst-serie}
+```{python}
+#| label: fig-fst-serie
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import fonds_speciaux as fig_fst
+import figtools
+figtools.figure_tabs(
+    fig_fst.figure(), fig_fst.table(), *fig_fst.SERIES,
+    slug="fig_fst_serie",
+    caption="Recettes des fonds spéciaux du Trésor, en millions de dinars courants et en part des recettes fiscales de l'État, 1991-2025",
+    note_lecture=(
+        "Une barre par année de réalisation, ligne « Fonds Spéciaux de Trésor » de la rubrique "
+        "« Autres impôts indirects » du classeur des recettes fiscales du ministère des Finances. "
+        "La case de 2000 est vide. Les barres hachurées de 2014 et 2015 marquent une rupture : "
+        "la sous-ligne « Autres » bondit les mêmes années, reclassement probable dont le classeur "
+        "ne donne pas la cause. La barre creuse de 2025 est égale à la prévision de la loi de "
+        "finances pour 2025 : valeur provisoire, non une réalisation. La part est calculée sur le "
+        "total des recettes fiscales de la même colonne du classeur."),
+)
+```
 
-| Année | Fonds spéciaux<br>(millions de dinars) | Année | Fonds spéciaux<br>(millions de dinars) | Année | Fonds spéciaux<br>(millions de dinars) |
-|---|---:|---|---:|---|---:|
-| 1991 | 36,7 | 2003 | 392,4 | 2015 | 615,1 |
-| 1992 | 41,8 | 2004 | 345,3 | 2016 | 1 704,9 |
-| 1993 | 43,3 | 2005 | 333,7 | 2017 | 1 759,6 |
-| 1994 | 44,9 | 2006 | 512,5 | 2018 | 2 038,0 |
-| 1995 | 96,8 | 2007 | 462,4 | 2019 | 2 102,8 |
-| 1996 | 175,5 | 2008 | 447,8 | 2020 | 1 989,8 |
-| 1997 | 187,2 | 2009 | 652,5 | 2021 | 2 125,6 |
-| 1998 | 199,9 | 2010 | 887,6 | 2022 | 3 001,0 |
-| 1999 | 271,7 | 2011 | 892,1 | 2023 | 3 246,2 |
-| 2000 | | 2012 | 1 109,0 | 2024 | 3 587,8 |
-| 2001 | 364,5 | 2013 | 1 228,5 | 2025 | 4 119,0 |
-| 2002 | 384,1 | 2014 | 627,7 | | |
-
-Source : @minfin-recettes-fiscales, rubrique « Autres impôts indirects », sous-ligne « Fonds Spéciaux de Trésor », réalisations en dinars courants.
-
-<!-- TODO (rédacteur) : remplacer par un tableau engendré, puis par une figure tirée de figtools.series() quand la colonne fonds_speciaux_tresor_MDT existera dans tunisia-data (plan, § 4) ; y ajouter la part des recettes fiscales, les dinars constants de l'année de référence du chapitre et un ratio au PIB par segments de base, avec renvoi à l'annexe sur le PIB. -->
+<!-- TODO (rédacteur) : ajouter les dinars constants de l'année de référence du chapitre et un ratio au PIB par segments de base, avec renvoi à l'annexe sur le PIB. -->
 
 Six précautions commandent la lecture de cette série.
 

@@ -25,6 +25,30 @@ Le chapitre couvre trois fonctions, qui relèvent de deux **sous-secteurs juridi
 
 L'[indemnité parlementaire](#g-indemnite-parlementaire) est une somme forfaitaire mensuelle versée aux membres de l'assemblée pendant leur mandat. De 1960 à 1988, la loi en fixe le montant ; depuis 1989, elle renvoie à un décret.
 
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/indemnite-parlementaire.csv", "membre", "Membre de l'assemblée",
+    slug="fp-indemnite-parlementaire", fin=2015, base=2015,
+    caption="Indemnité parlementaire mensuelle d'un membre de l'assemblée, montants fixés par les textes, 1960-2012",
+    titre="Indemnité parlementaire mensuelle d'un membre de l'assemblée",
+    source_ligne="décret-loi de 1960, lois de 1967 à 1979, loi de finances pour 1989, arrêté de 2012 (texte de chaque étape dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois",
+    note_lecture=("Deux vues : montants en dinars courants fixés par chaque texte ; montants en dinars "
+                  "de 2015, moyenne annuelle des montants en vigueur au 1er de chaque mois, déflatée "
+                  "par l'indice des prix de l'INS (base 1970, depuis 1962) : valeurs calculées. Le "
+                  "trait s'interrompt de 1989 à novembre 2011 : la loi de finances pour 1989 renvoie "
+                  "le montant à un décret non identifié ; le montant de 2012 est celui des membres de "
+                  "l'Assemblée nationale constituante élus sur le territoire. Les dates de 1960, 1968 "
+                  "et 1989, que les textes n'énoncent pas, sont expliquées dans l'onglet Données."),
+    generated="{{< meta date >}}")
+```
+
 | Date d'effet | Montant mensuel<br>d'un membre<br>(D courants) | Montant mensuel<br>(D de 2015) | Texte |
 |---|---:|---:|---|
 | — | 150 | 2 210<br>(prix de 1962) | [décret-loi de 1960](#r-fp-parl-1960) |
@@ -34,9 +58,9 @@ L'[indemnité parlementaire](#g-indemnite-parlementaire) est une somme forfaitai
 | [1^er^ janvier 1979]{.insecable} | 500 | 3 374 | [loi de 1979](#r-fp-parl-1979) |
 | [15 novembre 2011]{.insecable} | 4 905 | 5 749<br>(prix de 2012) | [arrêté de 2012](#r-fp-anc-2012), Assemblée nationale constituante, membre élu sur le territoire |
 
-: Indemnité parlementaire mensuelle d'un membre de l'assemblée, 1960-2012 {#tbl-fp-indemnite-parlementaire}
+: Indemnité parlementaire mensuelle d'un membre de l'assemblée, 1960-2012 : provenance de @fig-fp-indemnite-parlementaire {#tbl-fp-indemnite-parlementaire .controle-source}
 
-Note de lecture : un tiret signale une date d'effet que le texte n'énonce pas ; le décret-loi est du 18 février 1960. La loi du 30 décembre 1967 n'énonce pas de date d'effet : la date est celle du jour franc après la publication, le 30 décembre 1967 (fascicule des 29 et 30 décembre, texte du 30), et le montant est déflaté aux prix de 1968. Dinars de 2015 : montant × indice des prix de 2015 / indice de l'année ; indice de l'INS en base 1970 [@ins-annuaire], qui commence en 1962 : le montant fixé en 1960 est déflaté aux prix de 1962. Le montant de 2012 est le total de l'indemnité spécifique et de l'indemnité compensatrice des frais (@tbl-fp-anc-2012).
+Note de lecture : un tiret signale une date d'effet que le texte n'énonce pas ; le décret-loi est du 18 février 1960. La loi du 30 décembre 1967 n'énonce pas de date d'effet : la date retenue, le 1^er^ janvier 1968, est celle du jour franc qui suit sa publication au fascicule des 29 et 30 décembre 1967, et le montant est déflaté aux prix de 1968. Dinars de 2015 : montant × indice des prix de 2015 / indice de l'année ; indice de l'INS en base 1970 [@ins-annuaire], qui commence en 1962 : le montant fixé en 1960 est déflaté aux prix de 1962. Le montant de 2012 est le total de l'indemnité spécifique et de l'indemnité compensatrice des frais (@tbl-fp-anc-2012).
 
 - **1960 : une indemnité fixée par la loi.** Le membre de l'Assemblée nationale perçoit une indemnité forfaitaire de 150 dinars par mois ; le président, 200 dinars et une indemnité de représentation de 150 dinars. Le fonctionnaire élu ne cumule pas : si l'indemnité dépasse son traitement, ce traitement est versé au Trésor ; dans le cas contraire, il perçoit une indemnité égale à son traitement, et ses droits à pension courent comme s'il le touchait ([décret-loi de 1960, art. 1 à 3](#r-fp-parl-1960)).
 - **1967 : 175 dinars.** La loi du 30 décembre 1967 remplace l'article 1^er^ du décret-loi : l'indemnité forfaitaire mensuelle, payable à terme échu, est de 175 dinars ([loi de 1967](#r-fp-parl-1967)).

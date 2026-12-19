@@ -122,12 +122,6 @@ site/fr/environnement/_depollution.qmd:
   serie: 2
 site/fr/finances_locales/_transferts.qmd:
   serie: 3
-site/fr/fiscalite/_contributions_conjoncturelles.qmd:
-  serie: 1
-site/fr/fiscalite/_impot_revenu.qmd:
-  bareme: 3
-site/fr/fiscalite/_taxes_fonds_speciaux.qmd:
-  serie: 1
 site/fr/informel/_estimations.qmd:
   serie: 1
 site/fr/investissement/index.qmd:
@@ -145,19 +139,15 @@ site/fr/prestations_sociales/_non_contributives.qmd:
   bareme: 1
   parametre_date: 4
   serie: 4
-site/fr/remunerations_publiques/_fonctions_politiques.qmd:
-  parametre_date: 1
 site/fr/remunerations_publiques/_regime_conventionnel.qmd:
   parametre_date: 1
-  serie: 2
 site/fr/remunerations_publiques/_regime_indiciaire.qmd:
-  bareme: 1
-  serie: 7
+  serie: 1
 site/fr/remunerations_publiques/_regime_marche_controle.qmd:
-  parametre_date: 4
+  parametre_date: 1
 site/fr/remunerations_publiques/_regime_statutaire_autonome.qmd:
   parametre_date: 2
-  serie: 4
+  serie: 1
 site/fr/remunerations_publiques/index.qmd:
   serie: 1
 site/fr/retraites/_secteur_public.qmd:

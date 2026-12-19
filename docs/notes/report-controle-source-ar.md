@@ -45,3 +45,52 @@ ponctuelles, lues comme de la prose). À reporter de même dans `site/ar/fiscali
 - `_depenses_fiscales` : `df-domaines`
 
 Cliquet à 226 au 19/12 (socle `2a959eb`).
+
+## Rémunérations publiques, 19/12/2026
+
+13 tableaux de `site/fr/remunerations_publiques` sont classés (tri : socle
+`docs/notes/tri-tableaux-bruts-tunisie-remunerations.md`, groupes A et C). À reporter dans
+`site/ar/remunerations_publiques` (préfixe `tbl-`) :
+
+- `.controle-source` : `_regime_indiciaire` `ugtt-2022` ; `_regime_statutaire_autonome` `statutaire-credits-registre`
+- `.tableau-prose` : `_regime_conventionnel` `conventionnel-dirigeants-decomposition`, `conventionnel-montants-2026` ;
+  `_regime_indiciaire` `ri-diplomates-poste`, `ri-ec-indemnites`, `ri-grille-reperes`, `ri-grille-fonctionnaires`,
+  `ri-grille-temporaires`, `ri-grille-ouvriers` ; `_regime_marche_controle` `marche-controle-assurances-grille` ;
+  `_regime_statutaire_autonome` `statutaire-effectifs`, `statutaire-recrutements`
+
+Cliquet à 213 au 19/12.
+
+## Fiscalité, barèmes et série des fonds spéciaux, 19/12/2026
+
+Groupe C du tri fiscalité (barèmes légaux reproduits tels que publiés, en attendant leur datation au dispositif
+puis `bareme_reel`) : 4 tableaux de `site/fr/fiscalite` portent `.tableau-prose`. À reporter dans
+`site/ar/fiscalite` (préfixe `tbl-`) :
+
+- `_impot_revenu` : `forfait-annexe-2-1990-services`, `forfait-annexe-2-1990-autres`, `forfait-annexe-2`
+- `_contributions_conjoncturelles` : `ccj-banques`
+
+`_taxes_fonds_speciaux` : le tableau `tbl-fst-serie` (1991-2025, trois colonnes) est remplacé en français par la
+figure riche `fig-fst-serie` (module `site/fr/fiscalite/figures/fonds_speciaux.py`, libellés fr/ar déjà écrits ;
+série `minfin-fonds-speciaux-tresor` snapshotée dans `data/seriescache/`). À reporter dans
+`site/ar/fiscalite/_taxes_fonds_speciaux.qmd` : copier le module dans `site/ar/fiscalite/figures/`, même cellule, renvoi
+`@tbl-fst-serie` → `@fig-fst-serie` dans la phrase qui précède, légende et note de lecture en arabe.
+
+Cliquet à 208 au 19/12 (volume fiscalité fr : 0 tableau brut).
+
+## Rémunérations publiques, grille des assurances, 19/12/2026
+
+`_regime_marche_controle` : `tbl-marche-controle-assurances-dates` et `tbl-marche-controle-assurances-1983-1992`
+(tableaux repliés de la chronologie de la convention) passent en `.controle-source` : provenance, texte par texte,
+de la figure `fig-mt-cc-annexe-assurances` de l'annexe du volume « Le marché du travail ». Une phrase de renvoi
+vers cette figure est ajoutée après la note du tableau `tbl-marche-controle-assurances-grille`. À reporter dans
+`site/ar/remunerations_publiques/_regime_marche_controle.qmd` (classes et phrase).
+
+Cliquet à 206 au 19/12.
+
+## Rémunérations publiques : indemnité parlementaire en escalier (19/12)
+
+`site/fr/remunerations_publiques/_fonctions_politiques.qmd` : nouvelle figure `fig-fp-indemnite-parlementaire`
+(cellule `figtools.figure_escalier_csv`, relevé `releves/indemnite-parlementaire.csv`, dinars courants et de 2015 ;
+trait interrompu de 1989 à novembre 2011 et après 2014 par des lignes `suppression`) ; le tableau
+`tbl-fp-indemnite-parlementaire` passe en `.controle-source` (provenance de la figure) et sa note de lecture de 1967
+est reformulée. À reporter en ar : relevé traduit (colonne `texte`), cellule, classe. Cliquet à 205 au 19/12.
