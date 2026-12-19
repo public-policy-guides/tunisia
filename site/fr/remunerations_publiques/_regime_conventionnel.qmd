@@ -56,7 +56,6 @@ Le décret gouvernemental n° 2015-2217 laisse inchangés, dans chaque catégori
 
 Pour la catégorie exceptionnelle, le décret de 2015 ne donne aucun montant dans la première modalité ; le décret de 2014 prévoit l'indemnité spéciale pour les catégories G à C seulement. [Le décret de 2014](#r-conventionnel-dirigeants-2014) est exécutoire le [25 janvier 2014]{.insecable}, celui de 2015 le [24 décembre 2015]{.insecable} : la grille de 2014 s'applique pendant près de deux ans.
 
-<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
 <!-- TODO (rédacteur) : montants de 2015 à 2026 en dinars constants de 2015 : ils restent identiques en dinars courants (aucune revalorisation trouvée), la colonne se prolonge dans le tableau engendré -->
 
 - **Le montant brut de la deuxième modalité ne change pas.** Le décret de 2015 fond quatre indemnités en une seule, et laisse inchangés le traitement de base et l'indemnité de logement.
@@ -114,6 +113,32 @@ Le régime de 2015 règle aussi les avantages, les congés et le cumul de direct
 
 De 1984 à 2006, un dirigeant reçoit un traitement de base, une indemnité de logement, une indemnité de représentation selon la catégorie de l'entreprise, puis, depuis 1990, une indemnité de gestion mensuelle ; l'indemnité de représentation des catégories A, B et C, de 150, 120 et 100 dinars depuis le [décret de 1978](#r-conventionnel-dirigeants-1978), est relevée en 1982, en 1983 (deux fois), en 1984 et en 1991, et les catégories G et M s'ajoutent en 1990.
 
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/dirigeants-representation.csv",
+    {"G": "Catégorie G", "M": "Catégorie M", "A": "Catégorie A", "B": "Catégorie B",
+     "C": "Catégorie C"},
+    slug="conventionnel-dirigeants-representation", fin=2016, base=2015,
+    caption="Indemnité de représentation mensuelle des chefs d'entreprises publiques, par catégorie de classement de l'entreprise, 1978-2015",
+    titre="Indemnité de représentation mensuelle des chefs d'entreprises publiques, par catégorie",
+    source_ligne="décrets de 1978 à 2014 (texte de chaque étape dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois",
+    note_lecture=("Deux vues : montants en dinars courants fixés par chaque décret ; montants en "
+                  "dinars de 2015, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
+                  "déflatée par l'indice des prix de l'INS (base 1970) : valeurs calculées. Les "
+                  "catégories G et M naissent en 1990. Le trait s'interrompt d'octobre 2006 à "
+                  "janvier 2014 : le décret de 2006 renvoie les montants à un décret non identifié ; "
+                  "il s'arrête en décembre 2015, quand le décret de 2015 remplace le régime. La date "
+                  "de 1984, que le décret n'énonce pas, est expliquée dans l'onglet Données."),
+    generated="{{< meta date >}}")
+```
+
 | Date d'effet | G | M | A | B | C |
 |:---|---:|---:|---:|---:|---:|
 | [1^er^ avril 1978](#r-conventionnel-dirigeants-1978) | — | — | 150 | 120 | 100 |
@@ -125,9 +150,8 @@ De 1984 à 2006, un dirigeant reçoit un traitement de base, une indemnité de l
 | [1^er^ janvier 1991](#r-conventionnel-dirigeants-1992) | 850 | 570 | 400 | 320 | 240 |
 | [2014](#r-conventionnel-dirigeants-2014) | 1 580 | 1 120 | 795 | 625 | 525 |
 
-: Indemnité de représentation mensuelle des chefs d'entreprises publiques, par catégorie de classement de l'entreprise, 1978-2014, en dinars par mois (— : catégorie non prévue) {#tbl-conventionnel-dirigeants-representation}
+: Indemnité de représentation mensuelle des chefs d'entreprises publiques, par catégorie de classement de l'entreprise, 1978-2014, en dinars par mois (— : catégorie non prévue) : provenance de @fig-conventionnel-dirigeants-representation {#tbl-conventionnel-dirigeants-representation .controle-source}
 
-<!-- TODO (rédacteur) : remplacer par un tableau engendré -->
 
 - **La composition.** En 1984, quatre éléments : un traitement de base de 500 D, une indemnité de logement de 200 D, l'indemnité de représentation et une indemnité de résultat annuelle, fixée par décision du Premier ministre ; la représentation et le résultat ne sont pas imposables. En 1990, l'indemnité de résultat laisse la place à une indemnité de gestion de 350 D par mois, et les quatre éléments sont soumis aux retenues fiscales et sociales. Le traitement de base, de 500 D en 1984 et en 1990, est de 900 D dans le décret de 2014 ; l'indemnité de logement et l'indemnité de gestion, de 200 D et de 350 D en 1990, ont les mêmes montants en 2014.
 - **Le champ.** En 1984, les établissements publics à caractère industriel et commercial, les sociétés nationales et les sociétés d'économie mixte dont l'État, une collectivité ou un établissement public détient 34 % du capital au moins. En 1990, toutes les entreprises publiques et les sociétés dont des participants publics et des entreprises publiques détiennent 50 % du capital ou plus. En 1992, les directeurs généraux des groupements d'utilité publique s'y ajoutent. En 2006, les établissements et entreprises publics au sens des articles 8 et 33 (7°) de la loi n° 89-9 et les sociétés à majorité publique.

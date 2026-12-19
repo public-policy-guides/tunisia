@@ -8342,12 +8342,6 @@
    ]
   },
   "fr/remunerations_publiques/_fonctions_politiques.html": {
-   "empreinte": "01c7bbf7dc5fceff805b9e4ba64c627558f32296",
-   "empreinte_cellules": "e22eb3e9a986183531d6bf4b2045d9111df832dc",
-   "empreinte_titres": "741b249568ab3bcb0b4b69a296bc3fd721ccb31c",
-   "figures": 1,
-   "mots_prose": 2691,
-   "n_cellules": 333,
    "titres": [
     "Table des matières",
     "4 Les fonctions politiques",
@@ -8357,7 +8351,13 @@
     "4.4 Les membres du gouvernement",
     "4.5 Les anciens présidents de la République, Premiers ministres et présidents des chambres",
     "4.6 Les prélèvements"
-   ]
+   ],
+   "n_cellules": 333,
+   "figures": 1,
+   "empreinte": "01c7bbf7dc5fceff805b9e4ba64c627558f32296",
+   "empreinte_titres": "741b249568ab3bcb0b4b69a296bc3fd721ccb31c",
+   "empreinte_cellules": "e22eb3e9a986183531d6bf4b2045d9111df832dc",
+   "mots_prose": 2691
   },
   "fr/remunerations_publiques/_glossaire.html": {
    "empreinte": "dc7711984aae9831465d64cb53e570d9d825afcf",
@@ -8456,12 +8456,6 @@
    ]
   },
   "fr/remunerations_publiques/_regime_conventionnel.html": {
-   "empreinte": "3f7dcf9a8cac520c783c5ce8be0f4282c37f50f9",
-   "empreinte_cellules": "a8653166ac46f24f0a12cc8ed899e71586bfb985",
-   "empreinte_titres": "04fcfe8f6ee9c239cddecba70faa8366c37efba4",
-   "figures": 0,
-   "mots_prose": 4413,
-   "n_cellules": 381,
    "titres": [
     "Table des matières",
     "5 Le régime conventionnel public",
@@ -8480,15 +8474,15 @@
     "5.7 Repères historiques",
     "5.8 Repères budgétaires",
     "5.9 Les organismes de sécurité sociale : des statuts approuvés par décret"
-   ]
+   ],
+   "n_cellules": 966,
+   "figures": 1,
+   "empreinte": "72c5e7ddd910e86240415518b4be39fec86185ea",
+   "empreinte_titres": "04fcfe8f6ee9c239cddecba70faa8366c37efba4",
+   "empreinte_cellules": "efde6d1e0f68288e1f6119f4821b0f76fae3f4c3",
+   "mots_prose": 4768
   },
   "fr/remunerations_publiques/_regime_indiciaire.html": {
-   "empreinte": "84fc216309394b2746a60bf3afcd26243ff39c6a",
-   "empreinte_cellules": "d8a3a79a54f10fb6c463d127050ff7c3ca941125",
-   "empreinte_titres": "fd55013969a8ec04a92a50fd70a49d0f954bd519",
-   "figures": 8,
-   "mots_prose": 16806,
-   "n_cellules": 2633,
    "titres": [
     "Table des matières",
     "2 Le régime indiciaire",
@@ -8525,15 +8519,15 @@
     "2.6.4 La ventilation par ministère",
     "2.6.5 Dans les comptes",
     "2.6.6 De la masse salariale au chiffre des comptes"
-   ]
+   ],
+   "n_cellules": 3343,
+   "figures": 9,
+   "empreinte": "3a9727008a9f640f0932f3e6957362b4ffcad07d",
+   "empreinte_titres": "fd55013969a8ec04a92a50fd70a49d0f954bd519",
+   "empreinte_cellules": "8585666c55f3be33d6e042c2cc4ee347804a75d1",
+   "mots_prose": 17181
   },
   "fr/remunerations_publiques/_regime_marche_controle.html": {
-   "empreinte": "8a3bd2e6681a3e5e7b609ff3d1e3e71be36cb2e7",
-   "empreinte_cellules": "834d187474ec39743402beb6634ac5772bb3d1ae",
-   "empreinte_titres": "a3a117c116f74a85bb6b00644b14daf5c4631f0d",
-   "figures": 0,
-   "mots_prose": 3526,
-   "n_cellules": 535,
    "titres": [
     "Table des matières",
     "6 Le régime de marché contrôlé",
@@ -8546,15 +8540,15 @@
     "6.5 Les prélèvements sur la rémunération",
     "6.6 Repères historiques",
     "6.7 Repères budgétaires et statistiques"
-   ]
+   ],
+   "n_cellules": 630,
+   "figures": 1,
+   "empreinte": "aeb390bb014a6830381d0517e1b19a2b627ea1da",
+   "empreinte_titres": "a3a117c116f74a85bb6b00644b14daf5c4631f0d",
+   "empreinte_cellules": "4d7730a006c776a58fb501fd63e4d92ccc0ea7db",
+   "mots_prose": 3933
   },
   "fr/remunerations_publiques/_regime_statutaire_autonome.html": {
-   "empreinte": "a877e201747c4663c0f5cb8fb7a3d1a6899525c7",
-   "empreinte_cellules": "3387efe40597f1a1ddb9edb1e24b3e91d2d5d8e4",
-   "empreinte_titres": "dbf15204f07ab9c09569958e6ab73eb441870c72",
-   "figures": 0,
-   "mots_prose": 9337,
-   "n_cellules": 1907,
    "titres": [
     "Table des matières",
     "3 Le régime statutaire autonome",
@@ -8585,7 +8579,13 @@
     "3.10.5 La statistique de l'INS par ministère",
     "3.10.6 Les rapports extérieurs",
     "3.11 Ce qu'en dit l'économie"
-   ]
+   ],
+   "n_cellules": 2332,
+   "figures": 1,
+   "empreinte": "226a63dfd1b169ea8f4d5523154de33ae9b944f1",
+   "empreinte_titres": "dbf15204f07ab9c09569958e6ab73eb441870c72",
+   "empreinte_cellules": "fcf787a06a0442e9e776709e78558eaec50125d4",
+   "mots_prose": 9709
   },
   "fr/remunerations_publiques/index.html": {
    "empreinte": "0ffd6888a3ff8c2e27906f5a06cb868e41b2f618",

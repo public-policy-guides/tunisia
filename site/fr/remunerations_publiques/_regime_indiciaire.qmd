@@ -402,6 +402,36 @@ Sources : [indemnité de fonction](#r-ri-ef-2009) ; [indemnité de cabinet](#r-r
 
 <!-- TODO (documentaliste) : jour exact d'entrée en vigueur des décrets n° 76-843 (fascicule des 24-28 septembre 1976) et n° 88-188 (fascicule des 16-19 février 1988), donnés en fourchette (un jour franc après la parution, fascicule couvrant plusieurs jours) ; textes postérieurs au 1er août 2009 sur ces montants : aucun trouvé dans l'index ; texte qui règle la procédure de retrait depuis l'abrogation de l'article 9 du décret n° 2006-1245 par le décret n° 2023-592 (le visa du décret de 2023 ne cite aucun autre texte de retrait) ; décret n° 83-576 et ses modificatifs de 1998 (n° 98-1873) et 2003 (n° 2003-2387), qui portent les montants de 1983 à 2006 ; décrets n° 98-1872 et 2003-2386, modificatifs du décret n° 88-188 ; décrets d'application du décret n° 91-802 (n° 92-1177, 92-1488, 92-2126, 93-875 et 96-2159 à 96-2160, abrogés en 1997) ; décret n° 80-526 (chargés de mission) ; secrétaire général du gouvernement (décrets n° 71-385 à 79-931). -->
 
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/emplois-fonctionnels-indemnite.csv",
+    {"SG": "Secrétaire général de ministère", "DG": "Directeur général", "D": "Directeur",
+     "SD": "Sous-directeur", "CS": "Chef de service",
+     "DGX": "Directeur général, classe exceptionnelle",
+     "CSX": "Chef de service, classe exceptionnelle"},
+    slug="ri-emplois-fonctionnels-evolution", ncol=3, fin=2015, base=2015,
+    caption="Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale, 1972-2015",
+    titre="Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale",
+    source_ligne="décrets de 1971 à 2009 (texte de chaque étape dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois",
+    note_lecture=("Deux vues : montants en dinars courants fixés par chaque décret ; montants en "
+                  "dinars de 2015, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
+                  "déflatée par l'indice des prix de l'INS (base 1970) : valeurs calculées. Le trait "
+                  "s'interrompt de juin 1983 à septembre 1990 (taux du décret de 1983 non lus) et "
+                  "de septembre 1998 au décret suivant (décrets de 1998 et de 2003 non lus) ; les "
+                  "classes exceptionnelles n'ont de montant connu qu'à partir de 2006. Aucun texte "
+                  "postérieur au décret de 2009 n'a été trouvé : ses montants sont prolongés "
+                  "jusqu'en 2015. Les dates de 1983 et 1998, que les textes non lus ne donnent "
+                  "pas, sont celles des décrets."),
+    generated="{{< meta date >}}")
+```
+
 | Emploi | 1^er^ janvier 1972 | 1^er^ octobre 1990 | 1^er^ juillet 1991 | 1^er^ juillet 1992 | 2006 | 1^er^ août 2009 |
 |---|---:|---:|---:|---:|---:|---:|
 | Secrétaire général de ministère | 75 | 190 | 210 | 230 | 350 | 500 |
@@ -412,11 +442,10 @@ Sources : [indemnité de fonction](#r-ri-ef-2009) ; [indemnité de cabinet](#r-r
 | Directeur général, classe exceptionnelle | | | | | 300 | 450 |
 | Chef de service, classe exceptionnelle | | | | | 132 | 225 |
 
-: Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale, en dinars, 1972-2009 {#tbl-ri-emplois-fonctionnels-evolution}
+: Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale, en dinars, 1972-2009 : provenance de @fig-ri-emplois-fonctionnels-evolution {#tbl-ri-emplois-fonctionnels-evolution .controle-source}
 
 Sources : [1972](#r-ri-ef-1972) (taux annuels divisés par douze) ; [1990-1992](#r-ri-ef-1991) ; [2006](#r-ri-ef-2006-1719), dont le décret ne reproduit que trois lignes du tableau ; [2009](#r-ri-ef-2009). Une case vide : aucun montant n'est donné pour cet emploi à cette date.
 
-<!-- TODO (rédacteur) : remplacer par un tableau engendré, avec les montants en dinars constants de 2015. -->
 
 :::: {.chronologie-repliable titre="Emplois fonctionnels et cabinets ministériels : attribution, retrait, indemnité de fonction, indemnité de cabinet et indemnités complémentaires, textes, 1971-2023"}
 

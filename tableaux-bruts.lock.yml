@@ -139,14 +139,7 @@ site/fr/prestations_sociales/_non_contributives.qmd:
   bareme: 1
   parametre_date: 4
   serie: 4
-site/fr/remunerations_publiques/_regime_conventionnel.qmd:
-  parametre_date: 1
-site/fr/remunerations_publiques/_regime_indiciaire.qmd:
-  serie: 1
-site/fr/remunerations_publiques/_regime_marche_controle.qmd:
-  parametre_date: 1
 site/fr/remunerations_publiques/_regime_statutaire_autonome.qmd:
-  parametre_date: 2
   serie: 1
 site/fr/remunerations_publiques/index.qmd:
   serie: 1

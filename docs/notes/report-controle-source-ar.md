@@ -94,3 +94,23 @@ Cliquet à 206 au 19/12.
 trait interrompu de 1989 à novembre 2011 et après 2014 par des lignes `suppression`) ; le tableau
 `tbl-fp-indemnite-parlementaire` passe en `.controle-source` (provenance de la figure) et sa note de lecture de 1967
 est reformulée. À reporter en ar : relevé traduit (colonne `texte`), cellule, classe. Cliquet à 205 au 19/12.
+
+## Rémunérations publiques : quatre escaliers et une provenance (19/12, matin)
+
+Même méthode que l'indemnité parlementaire (relevé `site/fr/remunerations_publiques/releves/*.csv`, cellule
+`figtools.figure_escalier_csv`, dinars courants et de 2015) ; plusieurs courbes par relevé (colonne `courbe`) :
+
+- `_regime_marche_controle` : `fig-marche-controle-banques-grilles` (relevé `banques-grilles.csv`, bas et haut de la
+  grille, 2012-2021, `jusqu_a=2021`) ; `tbl-marche-controle-banques-avenants-grilles` → `.controle-source`.
+- `_regime_statutaire_autonome` : `fig-statutaire-magistrature-niveau` (relevé `magistrature-niveau.csv`, niveau
+  calculé à chaque majoration, 1995-2028, trois grades ; `etiquettes_valeurs="extremes"`) ;
+  `tbl-statutaire-magistrature-niveau` → `.controle-source` ; `tbl-statutaire-mil-solde` → `.controle-source`
+  (registre texte par texte, sans figure : taux 1979-1987 incertains, décrets modificatifs non identifiés).
+- `_regime_conventionnel` : `fig-conventionnel-dirigeants-representation` (relevé `dirigeants-representation.csv`,
+  catégories G à C, 1978-2015 ; trou d'octobre 2006 à janvier 2014, fin au décret de 2015) ;
+  `tbl-conventionnel-dirigeants-representation` → `.controle-source`.
+- `_regime_indiciaire` : `fig-ri-emplois-fonctionnels-evolution` (relevé `emplois-fonctionnels-indemnite.csv`, sept
+  emplois, 1972-2015 ; trous de juin 1983 à septembre 1990 et de septembre 1998 au décret suivant) ;
+  `tbl-ri-emplois-fonctionnels-evolution` → `.controle-source`.
+
+À reporter en ar : relevés traduits (colonne `texte`), cellules, classes. Cliquet à 200 au 19/12.

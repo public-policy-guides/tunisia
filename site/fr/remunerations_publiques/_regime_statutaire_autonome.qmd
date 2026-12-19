@@ -326,6 +326,32 @@ Aucun texte ne redonne le niveau de l'indemnité de magistrature après le taux 
 
 Le calcul compte l'augmentation générale et l'augmentation spécifique de 2016-2018, toutes deux intégrées à l'indemnité ; il écarte l'indemnité occasionnelle de 2019, versée une fois.
 
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/magistrature-niveau.csv",
+    {"g3": "3e grade", "g2": "2e grade", "g1": "1er grade"},
+    slug="statutaire-magistrature-niveau", etiquettes_valeurs="extremes", fin=2028, base=2015, jusqu_a=2028,
+    caption="Niveau mensuel calculé de l'indemnité de magistrature (ordre judiciaire), par grade, 1995-2028",
+    titre="Niveau mensuel calculé de l'indemnité de magistrature (ordre judiciaire), par grade",
+    source_ligne="calcul : taux du 1er octobre 1995 (décret n° 93-2455) et majorations publiées depuis (décret et montant de chaque étape dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois (niveau calculé)",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois (niveau calculé)",
+    note_lecture=("Aucun texte n'énonce ces niveaux : chaque marche ajoute au taux du 1er octobre "
+                  "1995 la majoration publiée à cette date, sous les trois hypothèses du texte ; "
+                  "l'indemnité occasionnelle de 2019, versée une fois, n'est pas comptée. Deux vues : "
+                  "dinars courants, jusqu'aux majorations déjà fixées pour 2026 à 2028 ; dinars de "
+                  "2015, moyenne annuelle des montants en vigueur au 1er de chaque mois, déflatée par "
+                  "l'indice des prix de l'INS (base 1970), tant que l'indice est publié : valeurs "
+                  "calculées, qui diffèrent de celles du tableau, où chaque montant est déflaté par "
+                  "l'indice de l'année de sa date d'effet."),
+    generated="{{< meta date >}}")
+```
+
 | Date d'effet | 3^e^ grade<br>(D courants) | 3^e^ grade<br>(D de 2015) | 2^e^ grade<br>(D courants) | 2^e^ grade<br>(D de 2015) | 1^er^ grade<br>(D courants) | 1^er^ grade<br>(D de 2015) |
 |---|---:|---:|---:|---:|---:|---:|
 | [1^er^ octobre 1995]{.insecable} | 802,5 | 1 676 | 680 | 1 420 | 595 | 1 243 |
@@ -344,7 +370,7 @@ Le calcul compte l'augmentation générale et l'augmentation spécifique de 2016
 | [1^er^ janvier 2026]{.insecable} | 4 933,5 | | 4 352 | | 3 918 | |
 | [1^er^ janvier 2028]{.insecable} | 5 173,5 | | 4 592 | | 4 158 | |
 
-: Niveau mensuel calculé de l'indemnité de magistrature (ordre judiciaire), par grade, en dinars courants et en dinars constants de 2015, 1995-2028 {#tbl-statutaire-magistrature-niveau}
+: Niveau mensuel calculé de l'indemnité de magistrature (ordre judiciaire), par grade, en dinars courants et en dinars constants de 2015, 1995-2028 : provenance de @fig-statutaire-magistrature-niveau {#tbl-statutaire-magistrature-niveau .controle-source}
 
 *Note de lecture.* Calcul : taux du 1^er^ octobre 1995 et majorations du registre, sous les trois hypothèses ci-dessus ; aucun texte n'énonce ces niveaux. Dinars constants : chaque montant est divisé par l'indice annuel moyen des prix à la consommation de l'année de la date d'effet, ramené à 100 en 2015 — indice de l'Institut national de la statistique jusqu'en 2014 [@ins-annuaire-statistique], indice en base 2015 de la Banque centrale à partir de 2015 [@bct-ra] ; les deux séries se raccordent en 2015, qui vaut 100 par définition de la base. Les dates en cours d'année sont déflatées par l'indice annuel moyen, ce qui est une approximation. Les cases de 2026 et 2028 sont vides : l'indice de ces années n'est pas publié.
 
@@ -475,7 +501,7 @@ Solde spéciale : appelés et soldats pendant la durée légale. Taux journalier
 | []{#r-statutaire-solde-2010}publication du [12 novembre 2010]{.insecable} | ajustement | décret n° 2010-2935 [@decret2010-2935, art. 1-2] | 1,070 | 1,010 | 0,950 | 1,217 |
 | []{#r-statutaire-appeles-2011}[1^er^ juillet 2011]{.insecable} | rupture | décret n° 2011-626 [@decret2011-626, art. 1-5] | | | | |
 
-: Solde spéciale des appelés : taux journaliers par grade, 1975-2011 {#tbl-statutaire-mil-solde}
+: Solde spéciale des appelés : taux journaliers par grade, 1975-2011, texte par texte {#tbl-statutaire-mil-solde .controle-source}
 
 Le décret de 2010 ajoute deux lignes pour les officiers qui servent pendant la durée légale — lieutenant 6,041 dinars, sous-lieutenant 4,866 dinars par jour — et remplace, dans le titre du décret de 1979, la « grille indiciaire » par la « grille des salaires mensuels de la fonction publique ». En 2011, la solde spéciale des appelés laisse la place à une indemnité de 200 dinars par mois (diplômés de l'enseignement supérieur) ou de 100 dinars (autres).
 

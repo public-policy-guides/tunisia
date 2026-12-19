@@ -216,6 +216,31 @@ Intitulés traduits par le guide ; « sous-directeur » rend كاهية مدير
 
 L'augmentation de l'avenant n° 5 s'exprime par catégorie : 126 dinars par mois pour 2020 et 164 pour 2021 dans la catégorie 1 (agent de services, agent de suivi), 134 et 176 dans la catégorie 2 (agent de bureau, secrétaire, secrétaire principal), 160 et 208 dans la catégorie 3 (chef de division, chef de division hors classe, rédacteur), 184 et 239 dans la catégorie 4 (rédacteur principal, chef de service adjoint, chef de service, chef de service principal), 230 et 298 dans la catégorie 5 (délégué d'autorité, sous-directeur, directeur adjoint, directeur) [@cc-banques-avenant5-2022, art. 2, p. 3441-3442]. La première grille de l'avenant ajoute l'augmentation de 2020 à celle du 1^er^ mai 2019, la seconde ajoute celle de 2021 à la première : la ligne de l'agent de services en stage passe de 1 397,106 dinars à 1 523,106, puis à 1 687,106, et celle du directeur de première classe au 19^e^ degré de 3 009,826 à 3 239,826, puis à 3 537,826.
 
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/banques-grilles.csv",
+    {"bas": "Agent de services, 3e classe, stage (bas de la grille)",
+     "haut": "Directeur, 1re classe, 19e degré (haut de la grille)"},
+    slug="marche-controle-banques-grilles", fin=2021, base=2015, jusqu_a=2021,
+    caption="Bas et haut de la grille de la convention collective des banques, 2012-2021, en dinars par mois",
+    titre="Bas et haut de la grille de la convention collective des banques",
+    source_ligne="convention collective des banques de 2014 et avenants n° 1 à 5 (texte et page de chaque grille dans l'onglet Données)",
+    unite="dinars par mois", ylabel="dinars par mois",
+    format_valeur=lambda v: f"{v:,.0f}".replace(",", "\u202f"),
+    constants=True, ylabel_constants="dinars de {base} par mois",
+    note_lecture=("Deux vues : montants en dinars courants des grilles, de la convention de 2014 "
+                  "(grille au 1er mai 2012) à l'avenant n° 5 (grille au 1er mai 2021) ; montants en "
+                  "dinars de 2015, moyenne annuelle des montants en vigueur au 1er de chaque mois, "
+                  "déflatée par l'indice des prix de l'INS (base 1970) : valeurs calculées, à partir "
+                  "de 2013, première année entière. Les montants comprennent la prime complémentaire "
+                  "provisoire des décrets de 1981 et 1982."),
+    generated="{{< meta date >}}")
+```
+
 | Date d'application | Avenant | Agent de services, 3^e^ classe, stage<br>(D par mois) | Directeur, 1^re^ classe, 19^e^ degré<br>(D par mois) | Rapport du haut au bas |
 |---|---|---:|---:|---:|
 | [1^er^ mai 2012]{.insecable} | convention de 2014 [@cc-banques-texte-2014, grille p. 716] | 739,106 | 1 843,826 | 2,49 |
@@ -228,7 +253,7 @@ L'augmentation de l'avenant n° 5 s'exprime par catégorie : 126 dinars par mois
 | [1^er^ septembre 2020]{.insecable} | n° 5 [@cc-banques-avenant5-2022, grille n° 1, p. 3443] | 1 523,106 | 3 239,826 | 2,13 |
 | [1^er^ mai 2021]{.insecable} | n° 5 [@cc-banques-avenant5-2022, grille n° 2, p. 3444] | 1 687,106 | 3 537,826 | 2,10 |
 
-: Bas et haut de la grille de la convention collective des banques, de 1^er^ mai 2012 à 1^er^ mai 2021, en dinars par mois {#tbl-marche-controle-banques-avenants-grilles}
+: Bas et haut de la grille de la convention collective des banques, de 1^er^ mai 2012 à 1^er^ mai 2021, en dinars par mois : provenance de @fig-marche-controle-banques-grilles {#tbl-marche-controle-banques-avenants-grilles .controle-source}
 
 Chaque grille porte, sous la grille, la même note : ses montants comprennent la prime complémentaire provisoire des décrets de 1981 et 1982, relevée de 15 dinars par l'avenant n° 1 de 1989 à la convention nationale (@tbl-marche-controle-banques-grille).
 
