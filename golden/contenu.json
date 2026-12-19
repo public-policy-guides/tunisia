@@ -5158,12 +5158,12 @@
    ]
   },
   "fr/education/_aides.html": {
-   "empreinte": "133bc46f72b4625672d3b4692b588f0cec0af057",
-   "empreinte_cellules": "7fb14e3ee4cb47834c662fa0d0f4df3e02f4b1a7",
+   "empreinte": "e6ddf148bd13d279f1714702bc97f6ca849b48d8",
+   "empreinte_cellules": "716f8a1e722bfeae7da5bf8531f6a9f2c6a0981f",
    "empreinte_titres": "b14275f9aa0fa72377def562a91ce79be0580d61",
    "figures": 2,
-   "mots_prose": 8626,
-   "n_cellules": 2775,
+   "mots_prose": 8642,
+   "n_cellules": 2747,
    "titres": [
     "Table des matières",
     "6 Les aides aux élèves et aux étudiants",
@@ -5183,12 +5183,12 @@
    ]
   },
   "fr/education/_depense.html": {
-   "empreinte": "4df5db4fcdb55ce9a157286a9ef2ccbb7c112d82",
-   "empreinte_cellules": "95605ab566758ecc50e8a492958eb22bb58317d2",
+   "empreinte": "31c2a37f1d6b56a3f61ad9ee16af5c85e98b5cb9",
+   "empreinte_cellules": "03c796689f2bc01301fb4378e1ebbae588e4a9cf",
    "empreinte_titres": "a36094d85344ff876c70a9201418fc3a142dd2d1",
    "figures": 1,
-   "mots_prose": 7282,
-   "n_cellules": 6975,
+   "mots_prose": 7328,
+   "n_cellules": 7123,
    "titres": [
     "Table des matières",
     "7 La dépense d'éducation",
@@ -7074,12 +7074,12 @@
    ]
   },
   "fr/fiscalite/_timbre_enregistrement.html": {
-   "empreinte": "fdbcc473d5f8dc4ff9186404e373a03163b02ef8",
-   "empreinte_cellules": "021f0cf1667a7baf0408433e9e64898e51f5a5b3",
+   "empreinte": "671fe5594439e638d100e3cc7293256becdf0378",
+   "empreinte_cellules": "5fb7e6d3a316c5afd601e45b8956ab3bc222866e",
    "empreinte_titres": "a21e3ca30957a410f53413f3dad4717c11fd982e",
-   "figures": 12,
-   "mots_prose": 25955,
-   "n_cellules": 9593,
+   "figures": 11,
+   "mots_prose": 25407,
+   "n_cellules": 8271,
    "titres": [
     "Table des matières",
     "7 Le droit de timbre et les droits d'enregistrement",
@@ -8135,12 +8135,12 @@
    ]
   },
   "fr/prestations_sociales/_logement_social.html": {
-   "empreinte": "6284a680bc33e8a40e43e1ee78388a377a599c2c",
-   "empreinte_cellules": "56337823da66f9a50134f6b1b1870a7bafb85980",
+   "empreinte": "159e32b3088a11649d099505d31ef77de896f826",
+   "empreinte_cellules": "ac0c91c023671d472022cf7f3e821616c48e2e1c",
    "empreinte_titres": "d97292b9960631eb165547ed826156cbc7097b3e",
    "figures": 0,
    "mots_prose": 11470,
-   "n_cellules": 1622,
+   "n_cellules": 1616,
    "titres": [
     "Table des matières",
     "7 Le logement social : le fonds de promotion du logement pour les salariés et les programmes publics",
@@ -8241,12 +8241,12 @@
    "mots_prose": 21033
   },
   "fr/prestations_sociales/_prestations_familiales.html": {
-   "empreinte": "e4830db4f4a9d9d7073c3ed670698b7598806ffc",
-   "empreinte_cellules": "61445acd48ed9e2dabc4d7e51a28955b2a0aa0ee",
+   "empreinte": "b5b6c9adae62e50e641326229f7f356243eb8caf",
+   "empreinte_cellules": "eebdb83c31f6b6ca62b024659c8e013ea05fa7ac",
    "empreinte_titres": "a359469d25f0ca6b93712348371ab0db495cf84b",
-   "figures": 9,
-   "mots_prose": 11658,
-   "n_cellules": 2844,
+   "figures": 8,
+   "mots_prose": 11086,
+   "n_cellules": 2812,
    "titres": [
     "Table des matières",
     "3 Les prestations familiales",
@@ -8548,6 +8548,12 @@
    "mots_prose": 3933
   },
   "fr/remunerations_publiques/_regime_statutaire_autonome.html": {
+   "empreinte": "243b40d92c35f1c89ad522346d6c176cbc14803b",
+   "empreinte_cellules": "a07e430d790faf57d87f87fd33b663aab855b975",
+   "empreinte_titres": "dbf15204f07ab9c09569958e6ab73eb441870c72",
+   "figures": 1,
+   "mots_prose": 9652,
+   "n_cellules": 2306,
    "titres": [
     "Table des matières",
     "3 Le régime statutaire autonome",
@@ -8578,13 +8584,7 @@
     "3.10.5 La statistique de l'INS par ministère",
     "3.10.6 Les rapports extérieurs",
     "3.11 Ce qu'en dit l'économie"
-   ],
-   "n_cellules": 2332,
-   "figures": 1,
-   "empreinte": "226a63dfd1b169ea8f4d5523154de33ae9b944f1",
-   "empreinte_titres": "dbf15204f07ab9c09569958e6ab73eb441870c72",
-   "empreinte_cellules": "fcf787a06a0442e9e776709e78558eaec50125d4",
-   "mots_prose": 9709
+   ]
   },
   "fr/remunerations_publiques/index.html": {
    "empreinte": "0ffd6888a3ff8c2e27906f5a06cb868e41b2f618",
@@ -8836,12 +8836,12 @@
    ]
   },
   "fr/sante/_couverture.html": {
-   "empreinte": "7d1d451b742409fa248821c8f896f0c86f4fd9ad",
-   "empreinte_cellules": "85516db9859ec31215e2f8355dae0c1fef656ad7",
+   "empreinte": "e5b9bad11510b74e7dc3430faa24625c807796d5",
+   "empreinte_cellules": "0751ef2d0cf9f8201ee5e2c822b0a4ee43ffdba1",
    "empreinte_titres": "4d0571282b567122a4984b2c59839f1043670e98",
    "figures": 0,
-   "mots_prose": 8415,
-   "n_cellules": 1162,
+   "mots_prose": 8446,
+   "n_cellules": 1158,
    "titres": [
     "Table des matières",
     "3 L'étendue de la couverture et la dépense de soins",
