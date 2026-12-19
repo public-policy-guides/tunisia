@@ -1,32 +1,32 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
-# séries (tunisia_data) : ipc-longue-periode, bct-ipc-base2015
-# sources (citation) : @bct-ra; @ins-annuaire
+# séries (tunisia_data) : budget-vote-realise, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @minfin-repartition-depenses-xls; @bct-ra; @ins-annuaire
 # fiches : sources/bct-archives.md
 # méthode/hypothèses : DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
-# note : Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, 2011-2025 : prévisions des lois de finances et dotations des rapports sur le budget, en millions de dinars courants et de 2025
-annee,libelle,valeur_md,valeur_md_2025,cle,page,remarque
-2011,Fonds national de l'emploi : prévision de la loi de finances,200.0,462.6,lf-2011,3481,
-2012,Fonds national de l'emploi : prévision de la loi de finances,420.0,920.3,lf-2012,,
-2013,Fonds national de l'emploi : prévision de la loi de finances,520.0,1073.7,lf-2013,,
-2014,Fonds national de l'emploi : prévision de la loi de finances,350.0,685.2,lf-2014,,
-2015,Fonds national de l'emploi : prévision de la loi de finances,330.0,616.9,lf-2015,,
-2016,Fonds national de l'emploi : prévision de la loi de finances,330.0,594.7,lf-2016,,
-2017,Fonds national de l'emploi : prévision de la loi de finances,330.0,564.7,lf-2017,,
-2018,Fonds national de l'emploi : prévision de la loi de finances,300.0,477.7,lf-2018,,
-2019,Fonds national de l'emploi : prévision de la loi de finances,450.0,671.0,loi2018-56-lf2019,,
-2020,Fonds national de l'emploi : prévision de la loi de finances,420.0,592.8,lf-2020,,
-2022,Fonds national de l'emploi : dotation au rapport sur le budget,420.0,517.8,minfin-rapport-budget-2022,115-116,
-2024,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,443.1,minfin-rapport-budget-2024,159-160,
-2025,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,420.5,minfin-rapport-budget-2025,165-167,
-2011,Fonds de la formation : prévision de la loi de finances,60.0,138.8,lf-2011,3481,
-2012,Fonds de la formation : prévision de la loi de finances,60.0,131.5,lf-2012,,
-2013,Fonds de la formation : prévision de la loi de finances,60.0,123.9,lf-2013,,
-2014,Fonds de la formation : prévision de la loi de finances,50.0,97.9,lf-2014,,
-2015,Fonds de la formation : prévision de la loi de finances,50.0,93.5,lf-2015,,
-2017,Fonds de la formation : prévision de la loi de finances,37.0,63.3,lf-2017,,
-2018,Fonds de la formation : prévision de la loi de finances,25.0,39.8,lf-2018,,
-2019,Fonds de la formation : prévision de la loi de finances,40.0,59.6,loi2018-56-lf2019,,
-2020,Fonds de la formation : prévision de la loi de finances,70.0,98.8,lf-2020,,
-2016,Fonds national de l'emploi : excédent transféré au budget (non tracé),324.1,584.1,loi2018-49,,sous réserve
-2017,Fonds national de l'emploi : excédent transféré au budget (non tracé),266.4,455.8,loi2024-18,art. 5,
-2018,Fonds national de l'emploi : excédent transféré au budget (non tracé),244.7,389.7,loi2024-19,art. 5,
+# note : Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, 2011-2025 : prévisions des lois de finances et dotations des rapports sur le budget, en part de la dépense de l'État et en millions de dinars de 2025
+annee,libelle,valeur_md,part_depense_etat_pct,valeur_md_2025,depense_etat_hors_dette_md,cle,page,remarque
+2011,Fonds national de l'emploi : prévision de la loi de finances,200.0,1.17,462.6,17143.3,lf-2011,3481,
+2012,Fonds national de l'emploi : prévision de la loi de finances,420.0,2.19,920.3,19141.9,lf-2012,,
+2013,Fonds national de l'emploi : prévision de la loi de finances,520.0,2.36,1073.7,22011.6,lf-2013,,
+2014,Fonds national de l'emploi : prévision de la loi de finances,350.0,1.56,685.2,22452.7,lf-2014,,
+2015,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.48,616.9,22248.5,lf-2015,,
+2016,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.37,594.7,24112.7,lf-2016,,
+2017,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.21,564.7,27286.7,lf-2017,,
+2018,Fonds national de l'emploi : prévision de la loi de finances,300.0,1.01,477.7,29822.5,lf-2018,,
+2019,Fonds national de l'emploi : prévision de la loi de finances,450.0,1.38,671.0,32672.9,loi2018-56-lf2019,,
+2020,Fonds national de l'emploi : prévision de la loi de finances,420.0,1.11,592.8,37702.9,lf-2020,,
+2022,Fonds national de l'emploi : dotation au rapport sur le budget,420.0,0.91,517.8,46219.2,minfin-rapport-budget-2022,115-116,
+2024,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,0.82,443.1,51180.57,minfin-rapport-budget-2024,159-160,
+2025,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,0.8,420.5,52494.96,minfin-rapport-budget-2025,165-167,
+2011,Fonds de la formation : prévision de la loi de finances,60.0,0.35,138.8,17143.3,lf-2011,3481,
+2012,Fonds de la formation : prévision de la loi de finances,60.0,0.31,131.5,19141.9,lf-2012,,
+2013,Fonds de la formation : prévision de la loi de finances,60.0,0.27,123.9,22011.6,lf-2013,,
+2014,Fonds de la formation : prévision de la loi de finances,50.0,0.22,97.9,22452.7,lf-2014,,
+2015,Fonds de la formation : prévision de la loi de finances,50.0,0.22,93.5,22248.5,lf-2015,,
+2017,Fonds de la formation : prévision de la loi de finances,37.0,0.14,63.3,27286.7,lf-2017,,
+2018,Fonds de la formation : prévision de la loi de finances,25.0,0.08,39.8,29822.5,lf-2018,,
+2019,Fonds de la formation : prévision de la loi de finances,40.0,0.12,59.6,32672.9,loi2018-56-lf2019,,
+2020,Fonds de la formation : prévision de la loi de finances,70.0,0.19,98.8,37702.9,lf-2020,,
+2016,Fonds national de l'emploi : excédent transféré au budget (non tracé),324.1,1.34,584.1,24112.7,loi2018-49,,sous réserve
+2017,Fonds national de l'emploi : excédent transféré au budget (non tracé),266.4,0.98,455.8,27286.7,loi2024-18,art. 5,
+2018,Fonds national de l'emploi : excédent transféré au budget (non tracé),244.7,0.82,389.7,29822.5,loi2024-19,art. 5,

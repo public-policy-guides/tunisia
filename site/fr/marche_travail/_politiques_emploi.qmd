@@ -1132,7 +1132,7 @@ Le total du tableau passe de 94,5 MD en 1994 à 285,9 MD en 2008 dans sa derniè
 <!-- TODO (rédacteur) : remplacer par un tableau engendré, une fois les prévisions des comptes
 spéciaux versées en série dans l'entrepôt (note, annexe C). -->
 
-Le @fig-mt-pe-fne-lf trace ces montants en dinars courants et en dinars de 2025 ; le tableau qui suit en donne la source, année par année.
+Le @fig-mt-pe-fne-lf rapporte ces montants à la dépense de l'État, puis les donne en dinars de 2025 ; le tableau qui suit en donne la source, année par année.
 
 ```{python}
 #| label: fig-mt-pe-fne-lf
@@ -1147,7 +1147,7 @@ from figures import fne_budget as fne
 fne.figure(
     caption=("Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, "
              "2011-2025 : prévisions des lois de finances et dotations des rapports sur le "
-             "budget, en millions de dinars courants et de 2025"),
+             "budget, en part de la dépense de l'État et en millions de dinars de 2025"),
     note_lecture=("Ce sont des prévisions et des dotations, non des dépenses exécutées. Barres "
                   "bleues pleines : prévision du Fonds national de l'emploi au tableau des comptes "
                   "spéciaux du Trésor de la loi de finances (2011-2020) ; barres hachurées : dotation "
@@ -1157,7 +1157,11 @@ fne.figure(
                   "2023, ni pour le fonds de la formation en 2016. Les excédents transférés au "
                   "budget par les lois de règlement (2016-2018) sont des soldes accumulés : ils sont "
                   "dans les données, non tracés. Onglet « Dinars de 2025 » : valeurs calculées avec "
-                  "l'indice des prix du précis."))
+                  "l'indice des prix du précis. Onglet « Part de la dépense de l'État » : chaque "
+                  "montant rapporté à la dépense réalisée de l'État hors service de la dette de la "
+                  "même année ; numérateur voté et dénominateur réalisé ne se confondent pas, et la "
+                  "part situe le poids du fonds sans mesurer son exécution. Les montants en dinars "
+                  "courants sont dans les données."))
 ```
 
 
