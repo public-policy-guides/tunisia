@@ -409,7 +409,7 @@ Le montant par habitant est une **moyenne**, non la facture d'un assuré ou d'un
 
 Les tableaux de l'OMS de ce chapitre commencent en 2018. Pour les années antérieures, la répartition du financement de la santé entre l'État, l'assurance maladie et les ménages se lit aussi dans les comptes de la santé qu'établit le ministère de la Santé. Ces comptes portent sur les **[dépenses totales de santé](#g-depenses-totales-de-sante)** (DTS) : la dépense courante **plus** l'investissement en bâtiments et équipements. La [série de l'OMS](#sec-soins-paiements-directs), elle, ne retient que la dépense courante. Les deux ne se raccordent donc pas : un écart entre 2014 et 2018 peut tenir au dénominateur autant qu'au financement.
 
-**En 2012-2014**, les comptes de la santé sont calculés par un groupe multisectoriel du pôle d'économie de la santé du ministère, selon la méthode des comptes de la santé de l'OMS, à partir des données des ministères, de la CNAM, des assurances et mutuelles et des enquêtes de l'INS auprès des ménages. Six auteurs, dont deux membres du comité des comptes de la santé et de la CNAM, en publient la synthèse en 2018 [@benabdelaziz2018-financement, p. 789-792]. Les DTS passent de **4 985,2 MD en 2012 à 5 715,5 MD en 2014**, soit de 10 923 à 11 189 MD de 2025. Dans les dépenses courantes, la part financée par les ménages passe de **41,0 % à 38,0 %** ; celle de la CNAM est de 33,9 % en 2012, 36,4 % en 2013 et 33,4 % en 2014 ; celle du ministère de la Santé, de 23,9 % à 25,2 % [@benabdelaziz2018-financement, p. 794, tabl. 2]. Rapportés cette fois aux DTS, les paiements directs des ménages passent de 38,2 % à 36,6 % (@tbl-soins-comptes-nationaux). Selon les auteurs, les DTS représentent « 7,1 % » du PIB chacune des trois années, et les dépenses publiques de santé « 3,87 % », « 4,13 % » et « 4,04 % » [@benabdelaziz2018-financement, p. 794, tabl. 1]. Une note du CRES de décembre 2015 donne pour 2013 la même part des ménages que les paiements directs de ce tableau, 37,5 % [@cres2015-lettre7-socles, p. 3].
+**En 2012-2014**, les comptes de la santé sont calculés par un groupe multisectoriel du pôle d'économie de la santé du ministère, selon la méthode des comptes de la santé de l'OMS, à partir des données des ministères, de la CNAM, des assurances et mutuelles et des enquêtes de l'INS auprès des ménages. Six auteurs, dont deux membres du comité des comptes de la santé et de la CNAM, en publient la synthèse en 2018 [@benabdelaziz2018-financement, p. 789-792]. Les DTS passent de **4 985,2 MD en 2012 à 5 715,5 MD en 2014** (dinars courants), soit, selon les auteurs, 7,1 % du PIB chacune des trois années. Dans les dépenses courantes, la part financée par les ménages passe de **41,0 % à 38,0 %** ; celle de la CNAM est de 33,9 % en 2012, 36,4 % en 2013 et 33,4 % en 2014 ; celle du ministère de la Santé, de 23,9 % à 25,2 % [@benabdelaziz2018-financement, p. 794, tabl. 2]. Rapportés cette fois aux DTS, les paiements directs des ménages passent de 38,2 % à 36,6 % (@tbl-soins-comptes-nationaux). Selon les auteurs, les DTS représentent « 7,1 % » du PIB chacune des trois années, et les dépenses publiques de santé « 3,87 % », « 4,13 % » et « 4,04 % » [@benabdelaziz2018-financement, p. 794, tabl. 1]. Une note du CRES de décembre 2015 donne pour 2013 la même part des ménages que les paiements directs de ce tableau, 37,5 % [@cres2015-lettre7-socles, p. 3].
 
 ::: {#tbl-soins-comptes-nationaux}
 
@@ -417,18 +417,18 @@ Les tableaux de l'OMS de ce chapitre commencent en 2018. Pour les années antér
 
 ### Tableau
 
-| Année | DTS<br>(MD courants) | DTS<br>(MD de 2025) | DTS par habitant<br>(D courants) | DTS par habitant<br>(D de 2025) | Dépenses publiques<br>(% des DTS) | Paiements directs<br>(% des DTS) |
-|---|---:|---:|---:|---:|---:|---:|
-| 2012 | 4 985,2 | 10 923 | 463 | 1 015 | 54,6 | 38,2 |
-| 2013 | 5 362,7 | 11 073 | 493 | 1 018 | 58,2 | 37,5 |
-| 2014 | 5 715,5 | 11 189 | 519 | 1 016 | 57,0 | 36,6 |
+| Année | DTS<br>(MD courants) | DTS par habitant<br>(D courants) | DTS par habitant<br>(D de 2025) | Dépenses publiques<br>(% des DTS) | Paiements directs<br>(% des DTS) |
+|---|---:|---:|---:|---:|---:|
+| 2012 | 4 985,2 | 463 | 1 015 | 54,6 | 38,2 |
+| 2013 | 5 362,7 | 493 | 1 018 | 58,2 | 37,5 |
+| 2014 | 5 715,5 | 519 | 1 016 | 57,0 | 36,6 |
 
 ::: {.figure-source}
 Source : comptes de la santé 2012-2014 du ministère de la Santé, selon la synthèse de Ben Abdelaziz et al. [@benabdelaziz2018-financement, p. 794, tabl. 1] ; dinars de 2025 calculés ici avec l'indice des prix à la consommation [@ins-annuaire ; @bct-ra-ipc-sante].
 :::
 
 ::: {.callout-note appearance="simple" title="Comment lire ce tableau"}
-Les **DTS** comprennent l'investissement : elles ne se comparent pas à la dépense **courante** du [tableau de l'OMS](#tbl-soins-comptes-publics). Les deux dernières colonnes sont des parts des DTS ; la répartition par financeur de l'onglet « Données » porte, elle, sur les dépenses courantes.
+Les DTS totales, agrégat, sont en dinars courants : leur poids se lit au ratio au PIB que citent les auteurs (texte ci-dessus), non en dinars de 2025 ; seules les moyennes par habitant sont aussi en dinars de 2025. Les **DTS** comprennent l'investissement : elles ne se comparent pas à la dépense **courante** du [tableau de l'OMS](#tbl-soins-comptes-publics). Les deux dernières colonnes sont des parts des DTS ; la répartition par financeur de l'onglet « Données » porte, elle, sur les dépenses courantes.
 :::
 
 ### Données
