@@ -56,7 +56,7 @@ Sans outil, à la main d'un agent rédacteur chapitre par chapitre, c'est plusie
    `docs/notes/relecture-ar-comptes.md`. Le prompt doit les recevoir, et la parité vérifier qu'ils
    sont employés.
 3. **Contrôles** à chaque chapitre : parité (`check_translation_parity` porté), 0 ancre FR manquante,
-   rapport AR/FR ≥ 0,7, rendu du volume arabe, `socle-recette`, golden recapturé, relecture humaine
+   rapport AR/FR ≥ 0,7, rendu du volume arabe, `ppg-acceptance`, golden recapturé, relecture humaine
    par échantillon (numéros de lois et articles, montants, taux).
 4. **Pilotes** pour calibrer avant le lot : un chapitre M court (`cotisations_sociales/_bilan`,
    14 lignes changées) et un R court (`caisses/_comptes_longue_periode`, 36 lignes).
@@ -87,12 +87,12 @@ Sans outil, à la main d'un agent rédacteur chapitre par chapitre, c'est plusie
 
 ## Étape 1 faite (2026-12-06, socle non commité)
 
-Outillage branché au socle : `socle-traduire` (`etat`, `parite`, `chapitre`, `difference`),
+Outillage branché au socle : `ppg-translate` (`etat`, `parite`, `chapitre`, `difference`),
 réglé par `[traduction]` de `socle.toml` (terminologie `glossaire.yml` + termes des comptes de
 `site/ar/libelles-comptes.csv`, archive du précis, consignes `docs/traduction-consignes-ar.md`).
-Doc : `socle-socio-fiscal/docs/traduction.md`. `socle-traduire etat` redonne les chiffres
+Doc : `socle-socio-fiscal/docs/traduction.md`. `ppg-translate status` redonne les chiffres
 ci-dessus (41 traduits : R 16, M 12, à jour 13). Essai à blanc du pilote M :
-`socle-traduire difference cotisations_sociales/_bilan --a-blanc` → base « archive »,
+`ppg-translate diff cotisations_sociales/_bilan --dry-run` → base « archive »,
 4 changements (3 remplacer, 1 insérer), tous alignés, 10 blocs, 4 140 caractères, 1 appel.
 `scripts/etat_traduction_ar.py` est désormais un doublon (à retirer une fois le socle poussé).
 Reste : clé `GEMINI_API_KEY`, puis pilotes réels (M `_bilan`, R `caisses/_comptes_longue_periode`).

@@ -1,6 +1,6 @@
-# Backlog — `socle-verifier-tout` au vert (2026-12-10)
+# Backlog — `ppg-verify-all` au vert (2026-12-10)
 
-Commande : `uv run socle-verifier-tout` depuis la racine du dépôt (environnement du dépôt). Lancée avec
+Commande : `uv run ppg-verify-all` depuis la racine du dépôt (environnement du dépôt). Lancée avec
 `uv run --project ../../socle-socio-fiscal …`, l'assemblage échoue faute de `nbformat` dans
 l'environnement du socle : ce n'est pas une panne du dépôt.
 
@@ -37,7 +37,7 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
   4653-4665, `lfc-2014` 2183-2232, `loi82-71` 1869, `lfc-2016` 51-64, `lfc-2017` 3931-3940,
   `lfc-2018` 5180-5188, `lfc-2019` 4540-4548 (tableaux budgétaires compris). Le catalogue JORT
   donne la même pagination pour les deux langues : il n'est pas fiable pour l'édition arabe.
-  `references_tolerances.yml` supprimé ; `socle-check-references` passe sans tolérance.
+  `references_tolerances.yml` supprimé ; `ppg-check-references` passe sans tolérance.
 - [ ] **Pour la session de l'édition arabe** : les retouches `RETOUCHES_AR` de l'ancien
   `test_identite_precis.py` ont disparu avec lui ; plus aucun contrôle de recopie verbatim. Les
   notes des 9 notices disent que leurs pages citées en texte sont celles de l'édition française.
@@ -57,7 +57,7 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
   3. **Reste** ≈ 2 à 6 % au-dessus de la limite pour ces deux pages : contenu réel (≈ 0,9 Mo de
      tableaux de données). Décision humaine (2026-12-10) : les admettre à 2 000 ko par une limite
      propre à la page. Socle : `[recette] budget_pages` (motif fnmatch → ko) dans `socle.toml`, lu
-     par `socle-recette` (`recette.py`, testé). Repères : `socle.toml` porte les deux pages à 2 000.
+     par `ppg-acceptance` (`recette.py`, testé). Repères : `socle.toml` porte les deux pages à 2 000.
   Socle commité et poussé (a1dda9b), `uv.lock` relevé. Reste à re-rendre les pages à figures sourcées (le `_freeze`
   ne s'invalide pas sur un changement de module) — attention aux SVG de ces volumes, modifiés par
   d'autres sessions.
@@ -68,14 +68,14 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
 
 ## Clôture (2026-12-10)
 
-- Re-rendu (accord de l'humain) : `_freeze` des 5 pages purgé, puis `socle-assembler --volumes
+- Re-rendu (accord de l'humain) : `_freeze` des 5 pages purgé, puis `ppg-assemble --volumes
   energie,entreprises_publiques,industrie --optimiser`. Poids : `_energie` 1 159 ko, `_offices` 1 388,
   `_industrie` 1 204, `_secteur_financier` 1 907, `_transports` 1 837. Recette ✓.
 - Golden recapturé (346 pages, format 2), accord de l'humain avant le commit de `glossaire.yml` par
   les autres sessions : il fige l'état du glossaire non commité au 2026-12-10. La « prose perdue »
   signalée (`_energie`, `_industrie`, `_secteur_financier`) ne vient que des citations retirées : hors
   bibliographie, citations et onglets, le texte est identique au mot près à celui du 2026-12-08.
-- `uv run socle-verifier-tout --sans-rendu` : **BILAN OK** (numérotation 6, non bloquant).
+- `uv run ppg-verify-all --no-render` : **BILAN OK** (numérotation 6, non bloquant).
 - [ ] Les `_freeze` et SVG re-rendus des volumes energie, entreprises_publiques et industrie restent
   non commités : ils se mêlent aux modifications en cours d'autres sessions, qui les committeront
   avec leur travail.

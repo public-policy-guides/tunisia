@@ -4,7 +4,7 @@ Objet : préparer la décision humaine sur le volume (brouillon du précis, fran
 avec la mention « brouillon », retravailler la forme, ou retirer le volume du site. Un dossier par
 chapitre (23 dossiers ; le glossaire, engendré, n'est pas relu). Relecture faite par 10 agents
 Sonnet en lecture seule, consolidée et corrigée par la session coordinatrice. Consigne :
-`controles/consigne.md`. Coût mesuré par `socle-tokens` : **13,78 $** pour les 10 agents (plus que les
+`controles/consigne.md`. Coût mesuré par `ppg-tokens` : **13,78 $** pour les 10 agents (plus que les
 « quelques dollars » prévus : 136 000 à 224 000 jetons par agent).
 
 ## Contrôles par script (`controles/`)

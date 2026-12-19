@@ -15,7 +15,7 @@ Outil : `diff3 -m ours base theirs` (`git merge-file` est bloqué par la garde d
 repères est identique à la base, on copie simplement `theirs`.
 
 **Fichiers engendrés, ne pas fusionner** : `site/fr/index.qmd` et `site/<lg>/<vol>/_quarto.yml` sont
-écrits par `socle-structurer` depuis `structure-fr.yml`. Les changements du précis sur ces fichiers se
+écrits par `ppg-structure` depuis `structure-fr.yml`. Les changements du précis sur ces fichiers se
 reportent dans le manifeste (lot C).
 
 **Vocabulaire** : le précis a remplacé « précis » par « ouvrage » ; les repères disent « recueil ».
@@ -75,7 +75,7 @@ SCN, couverture, justesse, identités du TEE) pourra être extrait au socle plus
 
 Découpage : **A1** = la chaîne proprement dite ; **A2** = `engendrer_plans`, `vues`,
 `qa_reconstruction_couverture` et pages `plan-comptes`, `plan-thematique`, `vue-comptes`, reporté au
-lot C (`engendrer_plans` écrit `index.qmd`, engendré par `socle-structurer`, et lit `parties.yml`).
+lot C (`engendrer_plans` écrit `index.qmd`, engendré par `ppg-structure`, et lit `parties.yml`).
 
 Fait (A1) :
 - `scripts/` : 10 scripts + `fichiers_entrepot.py` ; chemins `precis/fr` → `site/fr`,
@@ -107,7 +107,7 @@ porter d'abord les volumes du lot C cités (tous sauf `synthese`), ou de neutral
 Décision (humaine) : porter les volumes du lot C que cite la chaîne des comptes, sans refaire les
 parties. Fait : `cadre`, `consommation`, `investissement`, `echanges` copiés de `origin/master`
 (sources seules, sans `_site`, `_freeze`, `figdata`) ; ajoutés à `structure-fr.yml` dans une partie
-**provisoire** « VI. Le cadre et les comptes de la nation » ; `socle-structurer` relancé (seuls leurs
+**provisoire** « VI. Le cadre et les comptes de la nation » ; `ppg-structure` relancé (seuls leurs
 `_quarto.yml` et l'accueil changent). Reste après ce pas : `energie/`, `industrie/`, `logement/`
 visés par `correspondance-comptes.csv`, et l'ancre `sec-ep-comptes`.
 
@@ -151,20 +151,20 @@ Ordre suivi :
    `_etudes`, `_glossaire` et infobulles, `figures/` dont `ep.py`, `references.json`) ; filtres,
    légendes et CSL copiés de `cadre/` ; glossaires : liens arabes → texte (volumes sans édition
    arabe). Manifeste : les trois volumes ajoutés à la **partie IV** (politiques sectorielles),
-   place provisoire commentée ; `socle-structurer` relancé.
+   place provisoire commentée ; `ppg-structure` relancé.
 5. « recueil » : 3 occurrences dans le volume EP (`_transports`, `_cessions`, `_emploi_comptes`) ;
    « l'ouvrage » de `energie/_energie.qmd` (ouvrage d'art, canalisations) gardé.
 
 Vérification : `reconstruire_comptes.py --verifier` OK (plus d'ancre absente) ;
 `generate_correspondance_comptes.py` sans page manquante ; pytest **67 OK** (les 2 échecs attendus
-ont disparu) ; rendu complet (`socle-assembler --manifeste structure-fr.yml --racine site --sortie
+ont disparu) ; rendu complet (`ppg-assemble --manifest structure-fr.yml --root site --output
 site/_site`, 45 min, puis `--sans-rendu --optimiser`) ; **recette OK** (319 pages, plus
 d'avertissement de lien) ; golden recapturé (319 pages). Avertissement hérité : `?@tbl-ep-enr-jalons`
 (`energie/_energie`, déjà noté dans `bascule-socle-generaliste.md`).
 
-N.B. le README (« `socle-rendre --racine . --site site` ») est périmé pour le site multi-livres :
+N.B. le README (« `ppg-render --root . --site site` ») est périmé pour le site multi-livres :
 il échoue (« not a Quarto project ») et laisse `site/_glossaire.qmd`, `site/precis.csl`. La commande
-est `socle-assembler` (ci-dessus).
+est `ppg-assemble` (ci-dessus).
 
 ### A2 et parties (2026-12-05, suite) : plan par les comptes, `synthese`, plans et vue
 
@@ -192,11 +192,11 @@ Fait :
   lot B, non portés). pytest 78 OK.
 
 Rendu complet + `--sans-rendu --optimiser` : **recette OK (331 pages)** ; golden recapturé
-(`socle-golden capturer --site site/_site --sortie golden/contenu.json`, 331 pages : 12 nouvelles,
+(`ppg-golden capture --site site/_site --output golden/contenu.json`, 331 pages : 12 nouvelles,
 accueil et `compte-secteurs` modifiés). Avertissement hérité : `?@tbl-ep-enr-jalons`.
 
 Régénération : `uv run python scripts/engendrer_plans.py && uv run python scripts/vues.py`
-(`--verifier` pour contrôler), après `socle-structurer` si le manifeste change.
+(`--verifier` pour contrôler), après `ppg-structure` si le manifeste change.
 
 ## Lot B : `_dev` et pages `dev-qa-*` (26 fichiers FR, 7 AR)
 
@@ -263,7 +263,7 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [ ] Branche `chantier/entreprises-publiques` fusionnée : supprimer la copie de travail
       `~/projets/reperes-wt-ep` (rendu non commité seulement) et la sauvegarde
       `~/projets/reperes-ep-sauvegarde/`, après accord de la session EP.
-- [x] README : build du site par `socle-structurer`/`socle-assembler`/`socle-recette`.
+- [x] README : build du site par `ppg-structure`/`ppg-assemble`/`ppg-acceptance`.
 - [ ] Script de réécriture des renvois d'un chapitre déplacé (`@sec-…` → lien vers un autre livre) :
       candidat au socle si d'autres déplacements suivent (plan A, lot E).
 - [x] Parties de `structure-fr.yml` refondues : plan par les comptes du précis (9 parties).
@@ -283,7 +283,7 @@ noms de fichiers et ancres des repères à ce moment-là. Questions 2 à 8 et 11
 - [x] Questions « Réglée » (11 sur 41) : aucune n'a d'issue (vérifié) ; les 30 issues sont les questions au comptable.
 - [x] Pages `dev-qa-*` arabes : non (pages internes de contrôle, décidé au lot D).
 - [x] Recette avec le socle local : le contrôle de jargon échouait sur les pages internes `dev-qa-*`.
-      Fait (2026-12-05) : `socle-recette` exempte du jargon et du vocabulaire les pages qui répondent
+      Fait (2026-12-05) : `ppg-acceptance` exempte du jargon et du vocabulaire les pages qui répondent
       à `[recette] pages_internes` du `socle.toml` (ou `--pages-internes`), commité ;
       `socle.toml` des repères : `pages_internes = ["dev-qa-*"]`. Recette socle local : OK, 339 pages
       dont 8 internes. Commité au socle (`d796e39`). (Suite du socle : 2 échecs préexistants dans
@@ -333,7 +333,7 @@ commite sur sa branche ; fusion dans `main` quand le pilote est relu ; puis dép
 ### Rendu et recette du 2026-12-05 (socle local)
 
 - Volumes nouveaux : `filtres/insecables.lua`, `legendes.{scss,html}`, `precis.csl` copiés d'un volume
-  existant (le socle ne les pose pas : évolution possible de `socle-structurer`).
+  existant (le socle ne les pose pas : évolution possible de `ppg-structure`).
 - Jargon corrigé (recette) : règles ajoutées à `data/reserves-lecteur.yml` (`cnat-tof`,
   `echanges-rapprochement`, `bct-ra-bdp-1978-1996`, `-raccord`, `bct-ra-recettes-ordinaires`) ; prose
   de `compte-apu`, `sommaire-comptes`, `compte-secteurs` (slugs `ins-*` remplacés par leur titre).

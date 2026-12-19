@@ -25,8 +25,8 @@ Git laissé prêt, non committé.
   - Relecture arabophone : « مجمّع » (agrégat, absent du glossaire), « اعتمادات مجمّعة », « إيرادات الدولة الجملية
     المنجزة », « البسط مُصادق عليه والمقام مُنجز », « تهشير » (hachures), « والمردود مجمّع: يُقرأ كنسبة، لا بالدينار القار ».
 
-- **18/12 — Inventaire du français resté visible dans l'AR rendu** (désormais `socle-traduire controle --rendu
-  --csv F`, sur `site/_site/ar` ; hors code, bibliographie, glossaires, navigation). `socle-traduire controle` dit
+- **18/12 — Inventaire du français resté visible dans l'AR rendu** (désormais `ppg-translate check --render
+  --csv F`, sur `site/_site/ar` ; hors code, bibliographie, glossaires, navigation). `ppg-translate check` dit
   « 0 bloc non traduit » : **angle mort** — il ne voit ni les cellules de tableaux, ni les chaînes Python
   (`caption=`, `note_lecture=`), ni le contenu engendré depuis les données. Constat : **3 584 éléments dans
   37 pages** : 3 331 `td`, 16 `th`, 237 `p`/`li` (162 uniques ; liste : `--csv`).
@@ -48,12 +48,12 @@ Git laissé prêt, non committé.
     FR), ne traduire que prose et sources. Recommandé : B puis A, C pour les intitulés JORT sans version
     arabe relevée.
   - **Décision utilisateur (18/12) : B puis A.** Fait, non commité :
-    - B : socle `socle-traduire controle --rendu [--csv F] [--seuil N]` (`src/socle/traduction/rendu.py`,
+    - B : socle `ppg-translate check --render [--csv F] [--seuil N]` (`src/socle/traduction/rendu.py`,
       clés `[traduction] rendu*`, `seuil_rendu` = -1 par défaut ; 6 tests ; 1 007 passed). Retrouve 3 586 / 37.
       Limites : cible latine = critère de ratio de mots-outils (listes fr/en/es/pt/it/de seulement) ; cellules
       de moins de 6 mots jamais signalées ; ruff : 7 erreurs antérieures (dont `terminologie.py` UP033, `cli.py`).
       Après le lot A et rendu des 6 volumes : **3 563 éléments (3 338 tableau, 225 prose) dans 36 pages**, tous
-      engendrés ; golden recapturé (10 pages AR, texte de cellules seulement) ; socle-verifier-tout OK.
+      engendrés ; golden recapturé (10 pages AR, texte de cellules seulement) ; ppg-verify-all OK.
     - A (sources AR écrites à la main) : `_timbre_enregistrement` (8 tableaux, ≈ 85 lignes), `_tva` et
       `remunerations_publiques/index` (légendes et notes de lecture), `_fonctions_politiques` (25 dates),
       `_impot_revenu` (3 lignes Source), `_regime_indiciaire`, `_negociations`, `_autres_risques`,
@@ -90,14 +90,14 @@ Git laissé prêt, non committé.
     citation `[@r-fl-hist-2014-controle]` rendue au lien `[…](#r-fl-hist-2014-controle)`.
   - `fiscalite/_patrimoine_immobilier` l. 261 : clé `lf-2026` réécrite `lf-2025-17` par le modèle, localisateur
     traduit → `[@lf-2026, art. 48, 49 et 110, éd. ar. p. 4242 et 4258]`.
-  - **23 notices FR copiées** dans les `references.json` AR (`socle-traduire notices --copier`) : elles manquaient
+  - **23 notices FR copiées** dans les `references.json` AR (`ppg-translate notices --copy`) : elles manquaient
     (≈ 32 « citation not found » au rendu AR). Titres français : **à traduire / relever en arabe** (fascicule
     arabe) : decret2024-86, loi2018-56-lf2019-ar, dl63-8-snt, decret-1956-03-29-budget-annexe-monopoles,
     gatt-l559-1956, dgi-nc-15-2020/2021/2026, pnud-oit2022-bencheikh-informel, loi83-81-lfc1983, etc.
     (`git diff site/ar/**/references.json`).
   - Titres de chronologies repliables restés en français dans l'AR (ex. `_histoire` l. 204, 257, 275, 308, 357).
   - `controle` : exceptions « خدمة » bornées à leurs fichiers (`socle.toml`) ; `[publication]` déclare
-    manifestes, optimiser, budget_ko et l'ajout `/qa/` (`assemble_extra`) : `socle-deployer installer` sans
+    manifestes, optimiser, budget_ko et l'ajout `/qa/` (`assemble_extra`) : `ppg-deploy install` sans
     argument redonne le workflow à l'identique.
   - **DÉCISION ATTENDUE — localisateurs de citation dans l'AR.** Constat : 4 403 citations ont un localisateur
     de forme source (`[@k, art. 4, 42-43 et 94]` → rendu « (…, art. 4, 42-43 et 94) », français dans la page
@@ -130,7 +130,7 @@ Git laissé prêt, non committé.
   sections), relectures listées ci-dessous ; monter le verrou sur le socle ≥ `3201aa9` (gardes expressions).
   **Déploiement de `929b01a` en échec** : garde-fou golden en CI sur `ar/prestations_sociales/_non_contributives.html`
   (empreinte différente, mêmes titres et même nombre de cellules) alors que le rendu local est identique au golden.
-  Cause non établie. Outil de diagnostic écrit au socle (`socle-golden verifier --detail`, `extraire`), pas encore
+  Cause non établie. Outil de diagnostic écrit au socle (`ppg-golden verify --detail`, `extraire`), pas encore
   commité (mêlé au travail d'une autre session dans `verification.py`).
   **Cause établie (14/12 soir, reproduite avec Quarto 1.11.9 en local)** : `1^[ير]^ سبتمبر` (ordinal « 1^er^ » traduit,
   18 occurrences dans `_non_contributives`). Le Pandoc de Quarto 1.11 (CI, non épinglé) y lit une note en ligne `^[…]`,
@@ -142,7 +142,7 @@ Git laissé prêt, non committé.
   **Fait** : socle `a9b4c32` (`[publication] quarto_version`, artefact HTML en cas d'échec, parité « exposant traduit » et
   « notes en ligne ») ; 71 exposants arabes retirés (`_droits_douane` 1^أول^, `_matrice` 1^مج^, `_regime_statutaire_autonome`) ;
   CI épinglé sur Quarto 1.6.39 ; commit `56ba0a2`, **déploiement vert**. Le flux porte un ajout manuel (`/qa/`) à remettre
-  après chaque `socle-deployer installer` (report au socle).
+  après chaque `ppg-deploy install` (report au socle).
 - **`fiscalite/_impot_revenu` traduit (14/12 soir, R complet, 253 k car.)** : aucun bloc non traduit, aucun interdit.
   Exposants corrigés à la main (1^أول^ → 1, « 1^أبريل^ 2017 » → « 1 أفريل 2017 »). La section Protectorat traduite à la
   main est remplacée par la traduction machine du FR actuel (vigne, décimes) : **à relire en priorité**. Restent
@@ -160,7 +160,7 @@ Git laissé prêt, non committé.
   10 fichiers, par un antijoncteur U+200C (le socle le fait désormais à la traduction : `detacher_references`) ;
   dans `fiscalite/_tva`, ancre `{#sec-tva-en-بref}` et renvoi `@sec-tva-en-brefبref` réparés, ancre
   `{#r-tva-forfaits-1991}` rétablie (le modèle avait recopié `r-tva-perimetre-1991`). `etat` : 0 ancre manquante.
-  **Reste, à relire** : `socle-traduire parite --csv` donne **113 divergences bloquantes** (56 cibles de liens,
+  **Reste, à relire** : `ppg-translate parity --csv` donne **113 divergences bloquantes** (56 cibles de liens,
   30 numéros de textes absents « sous aucune écriture », 21 clés/renvois, 6 localisateurs « tableau « ب » »
   traduits) ; 20 dans `marche_travail/_annexe_conventions` (ancres `#cc-assurances-avenant*` inventées), 12
   `_tva`, 10 `_non_contributives`, 10 `_taxes_fonds_speciaux`. Les numéros de textes demandent un
@@ -180,7 +180,7 @@ Git laissé prêt, non committé.
   octobre 1973 » traduite par erreur en AR « 1 avril 1973 » (ancre retirée ; date corrigée « 1 أكتوبر 1973 » le
   18/12 après vérification). Vérifié (18/12) : clés AR = FR (parité), paragraphe 1948 et TODO identiques au FR.
   Faux positifs du contrôle (`tableau « أ »` présent dans le FR ; `_tva` lien de repli compté absent) : à corriger
-  au socle (`socle-traduire parite`).
+  au socle (`ppg-translate parity`).
 - **Lot C (14/12 après-midi)**, verrou socle `6f20428` (includes morts, dépendances de volume, purge du gel) :
   `compensation/_carburants`, `_incidence`, `sante/index` traduits (R) ; lien ajouté par le modèle sur « المنافع
   الاجتماعية » retiré de `sante/index`. `retraites/_secteur_prive` : M partiel, puis les 11 blocs non alignés
@@ -249,13 +249,13 @@ Git laissé prêt, non committé.
     (`/tmp/ci-lot`). Le golden de l'index n'est pas encore recapturé (voir relais de fin de session).
   - L'assemblage purge le gel de 32 pages FR et 15 AR (« donnée lue modifiée ») : la CI les re-rendra.
     Mieux : commiter les `_freeze` rafraîchis par un rendu local.
-  - Traduit à la main (clé GEMINI présente dans `.env`, ignoré par git, mais non exportée : `socle-traduire` ne lit que l'environnement → `uv run --env-file .env socle-traduire …` ; travail dans l'arbre, **pas dans l'index**) :
+  - Traduit à la main (clé GEMINI présente dans `.env`, ignoré par git, mais non exportée : `ppg-translate` ne lit que l'environnement → `uv run --env-file .env ppg-translate …` ; travail dans l'arbre, **pas dans l'index**) :
     `ar/fiscalite/_impot_revenu.qmd` (héritage colonial + toute la section `#sec-irpp-foncier-protectorat`,
     vigne, décimes, Fonds viticole ; ancre `{#sec-irpp-agricole}` ajoutée au titre AR de la catégorie III ;
     `figures/protectorat_poids.py` copié de FR ; 23 notices FR copiées dans `site/ar/references.json`) ;
     mode « différence » par des rédacteurs : `cotisations_sociales/_maladie,_pensions,_regimes`,
     `caisses/_histoire,_statut_cadre,index,_etat_caisses`, `fiscalite/index,_impot_societes`.
-    `socle-traduire difference` continue de les lister (base = archive) : recaler la base.
+    `ppg-translate diff` continue de les lister (base = archive) : recaler la base.
   - Termes JORT arabe relevés (terminologue, pièces dans `~/projets/PDFs-legislation-tunisie/PDFs/JORT/`) :
     décime = **دسيم** (décret 30/6/1956 art. 13, JORT ar n° 52 p. 1176-1177 ; « ديسيم » LF 1965 p. 1812) ;
     demi-décime = « زيادة خمسة في المائة » (LF 1968 art. 7, p. 2246 ; LF 1981 art. 38) ; Fonds viticole =
@@ -290,7 +290,7 @@ Git laissé prêt, non committé.
     (lien retiré du FR, resté dans `ar/fiscalite/_tva.qmd`) ; contourné en retirant le lien AR (aligné sur
     le FR, indexé). Correctif socle : bascule avec lien seulement pour les ids présents dans les ancres
     de l'édition de référence, sinon équivalent sans lien.
-  - **Traduction machine (14/12, options 1 puis 2 choisies par l'humain)** : `socle-traduire` lancé
+  - **Traduction machine (14/12, options 1 puis 2 choisies par l'humain)** : `ppg-translate` lancé
     avec `uv run --env-file .env --with google-genai` (l'extra `traduction` manque au `.venv`), 3 en
     parallèle. Pilote `_matrice` : 19 k car. → 10 k jetons en entrée, 6,6 k en sortie (≈ 0,02 $) ;
     consigne ajoutée (« prestation » = منفعة, jamais خدمة) dans `docs/traduction-consignes-ar.md`.
@@ -318,7 +318,7 @@ Git laissé prêt, non committé.
     Comptes « مساهم » élevés (rémunérations, retraites publiques, prestations) : vérifier cotisation
     vs contribution (loi 85-12) à la relecture. Rien de ceci n'est rendu ni indexé.
   - **Audit des outils de traduction** (agent opus) : `../../socle-socio-fiscal/docs/notes/audit-outils-traduction-2026-12-14.md`.
-  - **Reste à traduire** (`socle-traduire etat`, 14/12) : 59 pages-relais (volumes agriculture,
+  - **Reste à traduire** (`ppg-translate status`, 14/12) : 59 pages-relais (volumes agriculture,
     marche_travail, compensation, finances_locales, sante sans traduction) ; chapitres R à retraduire :
     remunerations_publiques (5), fiscalite `_droits_consommation`, `_impot_revenu` (reste du chapitre),
     `_tva`, prestations_sociales (5) ; M : retraites `_secteur_prive`, `_secteur_public` ; 13 volumes FR
@@ -501,7 +501,7 @@ Git laissé prêt, non committé.
       (`structure-*.yml` avec vues/menu/groupe, suppression de `site/*/parties.yml`,
       `scripts/engendrer_plans.py`, `site/accueil.html` ; `vues.py`, `qa_*`, `plan-*.qmd`, `index.qmd`,
       en-têtes `_socle_accueil.html`, `tests/test_plans_vues.py` en erreur de collecte).
-      `structure-ar.yml` de l'arbre exige ce socle : `socle-assembler` échoue avec le verrou actuel.
+      `structure-ar.yml` de l'arbre exige ce socle : `ppg-assemble` échoue avec le verrou actuel.
       Rendu arabe fait avec la version commitée du manifeste (`git show HEAD:structure-ar.yml`).
       Incident : deux premiers commits (`be61aae`, `5783fa3`) avaient emporté ces fichiers ; refaits
       sans eux (`52ca585`, `515e855`), ancienne version gardée sur la branche
@@ -530,7 +530,7 @@ Git laissé prêt, non committé.
   et `caisses/_comptes_longue_periode`, `fiscalite` après la réponse à la question C.
   - [x] **Décisions humaines (2026-12-06)** : modèle Gemini ; outillage du précis branché au socle
     avec mode différence.
-  - [x] **Outillage branché (2026-12-06, non commité)** : socle `socle-traduire`
+  - [x] **Outillage branché (2026-12-06, non commité)** : socle `ppg-translate`
     (`etat`/`parite`/`chapitre`/`difference`, `src/socle/traduction/`, doc `docs/traduction.md`,
     reports dans `socle/docs/notes/backlog-traduction.md`) ; repères : `[traduction]` de
     `socle.toml`, `docs/traduction-consignes-ar.md`. Tests traduction 145 OK. À blanc sur
@@ -572,7 +572,7 @@ Git laissé prêt, non committé.
     que ce chantier ne touche pas (fiscalite, prestations, retraites) : déjà présent dans les rendus
     commités (itables dans `_bilan` et `_comptes_longue_periode`). À traiter : liste blanche ou
     itables en local (2026-12-08).
-  - [ ] Socle : `socle-traduire` corrige les guillemets droits dans les chaînes des cellules, pas dans
+  - [ ] Socle : `ppg-translate` corrige les guillemets droits dans les chaînes des cellules, pas dans
     les attributs Quarto (`title="… "x" …"`) : à ajouter à la restitution (versé au
     `backlog-traduction.md` du socle le 2026-12-08).
   - [x] Pilote R `caisses/_comptes_longue_periode` (non commité) : 1 appel (26 298 jetons, sortie
@@ -581,7 +581,7 @@ Git laissé prêt, non committé.
     8 cellules identique au FR, chaînes et commentaires mis à part ; volume rendu, recette OK.
     Relecture du terminologue : environ 50 retouches (القومية → الوطنية, التقني → الفني, الموازنة pour
     « bilan », fautes de frappe, 2 contresens).
-  - [ ] Calibrer les consignes de `socle-traduire` d'après ce pilote :
+  - [ ] Calibrer les consignes de `ppg-translate` d'après ce pilote :
     - le modèle développe un sigle lié au glossaire et perd le lien (`la [CNSS](#g-cnss)` donne
       « للـ صندوق … ») ;
     - il emploie الحسابات القومية au lieu de الوطنية, et التقني au lieu de الفني ;
@@ -617,7 +617,7 @@ Git laissé prêt, non committé.
     FR et la table ; aucune modification du script.
   - [ ] `_comptes_longue_periode` : passe de style à faire sur les notes de lecture longues, puis
     relecture humaine.
-  - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `socle-traduire etat`) après accord.
+  - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `ppg-translate status`) après accord.
   - [ ] Contrôle terminologique naïf (sans flexions, 698 écarts sur 41 chapitres) : à affiner.
   - [ ] CI de traduction ou local seulement : à décider.
   - [ ] En suspens : budget ; sort des 59 pages-relais ; relecteur des chapitres retraduits.
@@ -632,7 +632,7 @@ Git laissé prêt, non committé.
     `structure-ar.yml` « Annexes » → « ملاحق », « Les comptes nationaux » → « الحسابات الوطنية »
     (laisser vides « Lire le recueil » et `titre_pages`) ; annoter les notes citant
     `engendrer_plans.py` (portage-precis.md, backlog-edition-ar.md, lot-d-titres-parties-ar.md) ;
-    `comment-lire.qmd` → inclusion du gabarit (`socle-structurer --page comment-lire`,
+    `comment-lire.qmd` → inclusion du gabarit (`ppg-structure --page comment-lire`,
     `_socle_rangement.md` au `.gitignore`), au choix ; `postes-comptables.csv` →
     `plan.Rattachement` puis `vues.py` / `sommaire_comptes.py` sur `vue_par_operation_md` ;
     `structure-fr.yml` : résumé du volume agriculture dit « partie IV », rangé en partie II.
@@ -695,7 +695,7 @@ Git laissé prêt, non committé.
     `remunerations_publiques` (cnrps_retraite) ont reçu la même retouche, **volumes non re-rendus**.
   - [ ] Restes du chantier « cotisation » : (1) [fait 2026-12-08, voir plus bas] les `_glossaire.qmd` et infobulles des volumes AR
     sont des copies de l'ancien `build_glossary.py` du précis (sous-ensemble par volume), non
-    régénérées par `socle-structurer` (pas de clé `glossaire:` dans `structure-ar.yml`) : le
+    régénérées par `ppg-structure` (pas de clé `glossaire:` dans `structure-ar.yml`) : le
     glossaire publié garde l'ancien terme tant que la régénération par volume n'est pas branchée ;
     (2) [fait] titres dans `structure-ar.yml` ; (3) « مساهمة
     الأعراف » des programmes d'emploi (glossaire : cides, contrat-emploi-formation,
@@ -707,7 +707,7 @@ Git laissé prêt, non committé.
   - [x] **Glossaire par volume branché (2026-12-08, non commité)** : `glossaire: ../glossaire.yml`
     + `glossaire_annexe: par_volume` dans `structure-fr.yml` et `structure-ar.yml` ; le socle
     (`socle.glossaire.synchroniser_volume`, non commité) régénère `_glossaire.qmd` et infobulles de
-    chaque volume à chaque `socle-assembler`, même `--sans-rendu` : notions ancrées par le volume FR
+    chaque volume à chaque `ppg-assemble`, même `--sans-rendu` : notions ancrées par le volume FR
     (`.qmd` + `tables/*.md`) et par le volume lui-même, bascule FR ⇄ AR (équivalent sans lien si
     l'autre édition du volume n'existe pas : cadre, consommation, echanges, investissement avaient
     des liens morts). `glossaire.yml` complété depuis le précis : 985 champs `source_definition` /
@@ -715,7 +715,7 @@ Git laissé prêt, non committé.
     identique à l'ancien `build_glossary.py` à l'en-tête près, hors notions modifiées dans les
     repères. **Attention** : le venv des repères prend le socle sur git ; tant que le socle n'est pas
     poussé et le verrou mis à jour, rendre avec `uv run --with-editable ../../socle-socio-fiscal
-    socle-assembler …` (sinon l'ancien socle ignore `glossaire_annexe` et écrit le glossaire complet
+    ppg-assemble …` (sinon l'ancien socle ignore `glossaire_annexe` et écrit le glossaire complet
     dans chaque volume). Volumes AR rendus avec le nouveau socle : cotisations_sociales, retraites,
     caisses, prestations_sociales, remunerations_publiques, fiscalite (seul avertissement : le connu
     `@tbl-cot-avantages-exclus`). **Volumes FR non re-rendus** (glossaires FR régénérés).

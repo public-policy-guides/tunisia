@@ -5,7 +5,7 @@
 > leurs tests verts). `site/figtools.py` et `site-ar/figtools.py` sont des **shims de 45 lignes**
 > (`from socle.figtools_riche import *` + injections langue/cache/police/IPC/en-tête figdata) ;
 > `_helpers.py` ramené à 58 lignes (table/tableau_onglets délégués à `socle.vues`, barèmes IRPP
-> conservés). Builds FR+AR **identiques** (socle-verifier sur 5 pages/langue), **zéro figdata**
+> conservés). Builds FR+AR **identiques** (ppg-verify sur 5 pages/langue), **zéro figdata**
 > modifié (identité à l'octet). ⚠️ `pyproject.toml` pointe TEMPORAIREMENT le socle en
 > `{ path = "../../socle-socio-fiscal", editable = true }` : **rebasculer sur la source git** après
 > que l'humain aura relu et poussé le socle.
@@ -69,7 +69,7 @@ l'i18n manque » est fausse.
 4. `site/figtools.py` → `from socle.figtools import *` + reliquat TN (détection `-ar`, chemin police,
    `IPC_ESCALIER`, `_UI` surchargé). Idem `site-ar/figtools.py`. `_helpers.py` → `socle.vues`.
 5. Garde-fou d'identité : avant/après, rendre `--strict` FR+AR, comparer pages clés via
-   `socle-verifier --type rendu` (impôt-revenu FR, un chapitre caisses, l'arabe correspondant).
+   `ppg-verify --type rendu` (impôt-revenu FR, un chapitre caisses, l'arabe correspondant).
    Identité byte/contenu exigée.
 6. Après push du socle par l'humain : rebasculer `pyproject` sur la source git.
 
@@ -85,4 +85,4 @@ l'i18n manque » est fausse.
   HTML sans données dans `site/fr/sante/_couverture.qmd` (#fig-sante-perimetres, #fig-sante-comptes-institutions).
   Classe `.figure-schema` ajoutée (non commité, arbre partagé avec la session arabe).
 - [ ] Après la session arabe : tirer origin/main, `uv lock --upgrade-package socle-socio-fiscal` (≥ e908928), rendre le
-  volume santé, golden, `socle-verifier-tout` (figures_riches : 0), commit puis déploiement sur accord.
+  volume santé, golden, `ppg-verify-all` (figures_riches : 0), commit puis déploiement sur accord.

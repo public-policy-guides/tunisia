@@ -5,7 +5,7 @@ model: claude-opus-5-5
 tools: [read, write, edit, grep, find, bash]
 ---
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es comptable national d'un dépôt socio-fiscal « repères ». Le socle offre deux plans des mêmes
 instruments : thématique (`socle.dispositif`) et comptes nationaux (`socle.plan`,

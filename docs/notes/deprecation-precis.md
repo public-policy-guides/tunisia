@@ -36,7 +36,7 @@ question de l'humain : les repères sont-ils au niveau du précis, et peut-on d�
 3. **Les 12 notions de glossaire** des pages générales (`fr/annexe-comptes-nation`, 11 notions)
    et `g-chiffre-affaires-imposable` (`ar/fiscalite`) : elles existent dans le `glossaire.yml` du
    précis, pas dans celui des repères. Tant qu'elles manquent, la vérification du site
-   (`socle-recette`) échoue avec le nouveau socle.
+   (`ppg-acceptance`) échoue avec le nouveau socle.
 4. **Volume « Entreprises publiques »** : présent mais **non commité** (757 fichiers sous
    `site/fr/entreprises_publiques`). C'est le chantier de la session programme-socle (restructuration,
    pilote « industrie ») : **ne pas y toucher sans la coordonner** (`collie walky who`).
@@ -99,7 +99,7 @@ question de l'humain : les repères sont-ils au niveau du précis, et peut-on d�
 
 - Rendu des repères :
   `RUN="uv run --extra site --with-editable ../../socle-socio-fiscal --with-editable ../../openfisca-tunisia"`,
-  puis `$RUN socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser`
+  puis `$RUN ppg-assemble --manifest structure-fr.yml --root site --output site/_site --optimize`
   (et de même pour `structure-ar.yml`).
 - Vérification du site (recette) et capture de référence (golden) : `bascule-socle-generaliste.md`, § 3.
 - Écart d'une branche du précis : `git -C ../../precis-socio-fiscal-tunisie diff --stat master <branche> -- precis/`.
@@ -124,10 +124,10 @@ question de l'humain : les repères sont-ils au niveau du précis, et peut-on d�
     `-execution`, `-charge-interet`, `change-dinar`, `dette-exterieure-echeancier` et
     `-creanciers` (noms de colonnes et renvois `docs/…`). Le script a été relancé.
 - **Vérifications** :
-  - `socle-recette` : OK, avec le socle local et avec le socle épinglé ;
+  - `ppg-acceptance` : OK, avec le socle local et avec le socle épinglé ;
   - golden recapturé (284 pages) : seules les 9 pages nouvelles avaient changé. Le golden contenait
     déjà des changements non commités du volume EP (session programme-socle) : ils sont conservés ;
-  - `socle-deployer verifier --rendu` : OK ;
+  - `ppg-deploy verify --render` : OK ;
   - `pytest` : 3/3 ;
   - site réassemblé avec `--sans-rendu --optimiser`.
 - **À commiter** (après relecture) : les `.qmd`, `.html` et `_files/` des 9 pages, les fichiers

@@ -30,7 +30,7 @@ socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.g
 # Modèle OpenFisca de la Tunisie (dépôt local) — pour lire le barème de la page IRPP.
 # Le modèle OpenFisca de la Tunisie n'est PAS une dépendance du site : les figures qui en
 # dérivent sont figées dans le cache _freeze (versionné). Pour les rafraîchir en local :
-#   uv run --with-editable ../../openfisca-tunisia socle-rendre --racine . --site site
+#   uv run --with-editable ../../openfisca-tunisia ppg-render --root . --site site
 
 [tool.ruff]
 line-length = 100

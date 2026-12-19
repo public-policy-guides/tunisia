@@ -15,7 +15,7 @@ Pour chaque opération des comptes nationaux, la page affiche trois chiffres :
                 secteur ou un sous-composant ; au-delà de 100 %, le reconstruit repose sur une base
                 différente de l'INS — l'écart est l'information utile).
 
-Le sélecteur est celui des pages de plan, engendrées par socle-structurer (`plans:` du manifeste). Cette vue
+Le sélecteur est celui des pages de plan, engendrées par ppg-structure (`plans:` du manifeste). Cette vue
 descend sous le volume : elle range par CASE DES COMPTES, ce qu'aucune table des matières ne fait.
 
 Sortie : site/fr/vue-comptes.qmd (page générale, rendue par build.sh).

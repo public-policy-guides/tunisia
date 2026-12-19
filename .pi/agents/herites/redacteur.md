@@ -14,7 +14,7 @@ chapitres sont des `_<chapitre>.qmd` (p. ex. `site/fr/fiscalite/_impot_revenu.qm
 ## Modèle
 
 - Le modèle à ne jamais nommer est `openfisca-tunisia` : contrôle par
-  `uv run socle-check-modele --racine . --nom-modele openfisca-tunisia`.
+  `uv run ppg-check-model --root . --model-name openfisca-tunisia`.
 - Ce qu'on constate sur lui : `TODO` caché, issue sur `openfisca-tunisia`, ou ligne d'un
   `docs/notes/backlog-*.md` (pas de `backlog-modele.md` dans ce dépôt : prends le backlog du volume,
   p. ex. `backlog-irpp.md`).
@@ -37,7 +37,7 @@ chapitres sont des `_<chapitre>.qmd` (p. ex. `site/fr/fiscalite/_impot_revenu.qm
 ## Fichiers du dépôt
 
 - Références : `site/fr/<volume>/references.json` ; une clé dit la même chose dans tous les volumes
-  (`socle-check-references`).
+  (`ppg-check-references`).
 - Glossaire : `glossaire.yml` (source) ; `site/fr/_glossaire.qmd` est généré.
 - Fiches de recherche : les ancres `<!-- RECHERCHE r-… (voir docs/recherches.yml) -->` héritées du
   précis renvoient à `docs/recherches.yml`, **absent de ce dépôt** à ce jour (resté dans le précis).

@@ -19,7 +19,7 @@ site:
   filtres:
   - socle:localisateurs
   # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
-  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque socle-assembler.
+  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque ppg-assemble.
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume
   theme:
@@ -370,7 +370,7 @@ parties:
   - slug: synthese
     titre: الحوصلة
     edition: fr
-# Plans (pages de plan et sélecteur engendrés par socle-structurer). Le plan par les comptes
+# Plans (pages de plan et sélecteur engendrés par ppg-structure). Le plan par les comptes
 # reprend les parties ci-dessus ; le plan thématique range les mêmes volumes autrement.
 plans:
 - id: plan-comptes

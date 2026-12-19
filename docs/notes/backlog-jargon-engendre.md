@@ -1,6 +1,6 @@
 # Jargon du texte engendré — étape 7 du helper de section (2026-12-07, non commité)
 
-Suite de `backlog-anti-jargon.md` (§ « Jargon du texte engendré »). `socle-check-jargon` sur le
+Suite de `backlog-anti-jargon.md` (§ « Jargon du texte engendré »). `ppg-check-jargon` sur le
 site assemblé : **399 → 1** tournure. Détail et méthode :
 `socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md`, « Étape 7 ».
 
@@ -22,7 +22,7 @@ site assemblé : **399 → 1** tournure. Détail et méthode :
   (colonne « Édition » = langue seule), `education/figdata/fig_educ_scolaire_{flux,bac}.csv(.yml)`
   (mentions de fabrication retirées) et trois sidecars régénérés par `fig_educ_*_montants.py` /
   `fig_educ_aides_dinars_constants.py`.
-- Rendu fr (`socle-assembler`, socle local `--with-editable`), recette OK, pytest 89 OK. Golden :
+- Rendu fr (`ppg-assemble`, socle local `--with-editable`), recette OK, pytest 89 OK. Golden :
   seule `series-longues` régresse en cellules (4683 → 4239 = colonnes retirées, attendu).
 
 ## Reste

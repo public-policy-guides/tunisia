@@ -98,7 +98,7 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   dur hors `SEUIL_TE_MF`, provenance republiée sans le chemin de la fiche). Identifiants stables ajoutés au commentaire
   de tête ; sous-titre et introduction élargis. 10 références ajoutées à `site/fr/references.json` (documentaliste) :
   les 8 clés du catalogue + `bct-ra-1959`, `bct-ra-1960`. Chiffres relus par un sous-agent (conformes ; ratio des
-  monopoles corrigé ; fiche tunisia-data alignée sur la note : « réfutée » retiré). `socle-verifier-tout --sans-rendu` :
+  monopoles corrigé ; fiche tunisia-data alignée sur la note : « réfutée » retiré). `ppg-verify-all --no-render` :
   tout vert après mise à jour de la seule entrée `fr/series-longues.html` de `golden/contenu.json`.
 - Fichiers à commiter (repères) : `site/fr/series-longues.qmd`, `site/fr/series-longues.html`,
   `site/fr/figures/series_longues.py`, `site/fr/references.json`, `site/fr/_fig/fig_sl_protectorat.png`,
@@ -120,7 +120,7 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   renvoi à `../series-longues.html#sec-sl-protectorat` ; série Cogneau citée. Valeurs lues par `protectorat()` (fin de
   `site/fr/fiscalite/figures/timbre_enregistrement.py`, séries `protectorat-monopoles-cogneau` et
   `protectorat-recettes-publiees`), aucun nombre en dur. Relu par un sous-agent (recalcul depuis les saisies : conforme).
-  `socle-verifier-tout --sans-rendu` : OK (golden inchangé). Fichiers : les deux ci-dessus (+ `_site/` rendu local,
+  `ppg-verify-all --no-render` : OK (golden inchangé). Fichiers : les deux ci-dessus (+ `_site/` rendu local,
   à ne pas commiter sauf usage du dépôt). Nuance non exploitée : 1918, chapitre I imprimé 13,50 MF contre 18,50 MF en
   somme d'articles (n'affecte pas les bornes).
 - **Constat pour la suite de A** : les autres antécédents (douane, impôts directs, monopoles, taxe sur les transactions)
@@ -158,7 +158,7 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   3 références ajoutées à `site/fr/references.json` (`gatt-l559-1956`, `best-1950-42-taxe-transactions`,
   `decret-1956-03-29-budget-annexe-monopoles`). Aucun nombre en dur. Chiffres relus par un sous-agent (14 valeurs
   recalculées depuis les saisies : conformes ; pages GATT et BEST, dénominateur et 3 formulations corrigés).
-  `socle-verifier-tout --sans-rendu` : OK ; rendu local des 4 chapitres : OK (`_site/`, `_freeze/` : à ne pas commiter).
+  `ppg-verify-all --no-render` : OK ; rendu local des 4 chapitres : OK (`_site/`, `_freeze/` : à ne pas commiter).
 - **Commit** : par chemins explicites. `_droits_consommation.qmd` porte aussi un hunk d'un autre chantier (l. ~340,
   visas des décrets 91-550/551) : n'indexer que le hunk « Sous le Protectorat » (`git add -p` ou patch partiel).
 - **Reports (A, suite)** :
@@ -190,7 +190,7 @@ publiés du Protectorat (travail fait dans `~/projets/sources-afrique-ouest`).
   (titres en اشتراك) ; s'y ajoutaient les glossaires et des entrées périmées (`fr/annexe-sources`,
   `entreprises_publiques/_autres_entreprises` et `_eau_communications`, dont la prose actuelle est identique au
   rendu local complet). Golden recapturé en entier (77 entrées) sur une reconstruction identique à la CI
-  (`git archive HEAD` + lot, `socle-assembler` ×2, socle verrouillé `a1dda9b`). **Report → chantier édition
+  (`git archive HEAD` + lot, `ppg-assemble` ×2, socle verrouillé `a1dda9b`). **Report → chantier édition
   arabe** : en commitant son lot indexé (glossaire par volume, اشتراك), recapturer le golden et monter le verrou
   du socle (≥ `e23e1ba`) si le mode `par_volume` l'exige.
 
@@ -363,7 +363,7 @@ décision humaine :
          `sources/protectorat-finances-publiques.md` (§ Précautions) mises à jour ; la « lacune » de la fin du ch. V,
          périmée, est complétée.
        - **Repères.** Instantané `data/seriescache/protectorat-recettes-articles.csv` et `catalog.snapshot.yml`
-         rafraîchis ; mesures de `protectorat_poids.py` identiques à 4 décimales. `socle-verifier-tout --sans-rendu` :
+         rafraîchis ; mesures de `protectorat_poids.py` identiques à 4 décimales. `ppg-verify-all --no-render` :
          tout vert sauf `references` (3 fichiers de `local_site/` d'autres chantiers).
        - **Reste (reports de D3)** : document retenu fautif mais non versé dans la colonne, faute d'appariement ligne à
          ligne vérifié : 1910 (alcool, phosphates, eau potable, routes ; rapports 1910 et 1912) et 1905 I (ch. III, ports
@@ -607,7 +607,7 @@ décision humaine :
            des majorations. Porté au site : phrase après la LF 1971 (`_impot_revenu.qmd`), notes de `lf-1981` et
            `lf-1984` complétées. Édition arabe de la phrase → `backlog-edition-ar.md`.
            **Fait (13/12, 7e tour)** : reports d'édition arabe versés à `backlog-edition-ar.md` (bloc « vigne et
-           décimes ») ; rendu complet (`uv run socle-verifier-tout`, depuis le venv du dépôt : celui du socle n'a pas
+           décimes ») ; rendu complet (`uv run ppg-verify-all`, depuis le venv du dépôt : celui du socle n'a pas
            `nbformat`) ; entrée `fr/fiscalite/_impot_revenu.html` seule mise à jour dans `golden/contenu.json`
            (renumérotation 2.1.2 → 2.1.6 due à `#sec-irpp-foncier-protectorat`). Écarts golden restants, hors chantier :
            `fr/annexe-sources.html` (titre « Autres / non rattaché (37) »), `fr/entreprises_publiques/_autres_entreprises`
@@ -700,7 +700,7 @@ décision humaine :
 
 - Citer les sources publiées (page imprimée), pas le classeur ; données Cogneau : citer JEH 2021 + openICPSR 133361.
 - Dépôt partagé : ~1 600 changements non commités d'autres sessions → ne commiter que ses propres chemins.
-- `uv sync --all-extras` ; `socle-verifier-tout --sans-rendu` avant commit.
+- `uv sync --all-extras` ; `ppg-verify-all --no-render` avant commit.
 
 13/12/2026 — Nettoyage du backlog : D1-D4 portées (décisions prises, état appliqué), revue Cogneau et coquille SGT 1918 ajoutées, point juriste (OCR agricole) précisé ; 0 retrait, 1 resserré, 0 renvoyé ; question 1918 laissée à l'humain.
 13/12/2026 — Nettoyage du backlog : point 5 « Juriste » : lois 66-79, 68-41, 70-66, 74-101, 75-83, 88-145 et décret 69-458 passés en « lus le 13/12 », OCR « en cours » retiré ; 0 retrait, 1 resserré, 0 renvoyé.

@@ -5,7 +5,7 @@ model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
 ---
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 

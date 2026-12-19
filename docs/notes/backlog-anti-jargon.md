@@ -1,6 +1,6 @@
 # Backlog — garde-fou anti-jargon du socle (ouvert 2026-12-04, traité le même jour)
 
-`socle-recette` (socle local, non encore épinglé par `uv.lock`) bannit, dans le texte visible, les
+`ppg-acceptance` (socle local, non encore épinglé par `uv.lock`) bannit, dans le texte visible, les
 identifiants de la chaîne : slugs de séries (`` `xx-slug` ``), identifiants `snake_case`, appels
 `module.fonction`, chemins de dépôt (`docs/…`, `*.yml`, `*.md`). Sur le `_site` du 2 décembre :
 **34 pages en échec** (1 ar, 33 fr). Bilan détaillé : `docs/notes/bascule-socle-generaliste.md`.
@@ -18,7 +18,7 @@ identifiants de la chaîne : slugs de séries (`` `xx-slug` ``), identifiants `s
 - **Figdata de l'éducation** régénérés (`site/fr/education/figures/fig_educ_{aides_dinars_constants,scolaire_montants,superieur_montants}.py`) :
   leurs sidecars portaient les anciennes réserves ; données identiques, seule la ligne
   « méthode/hypothèses » change.
-- Résultat : **0 page en jargon** (`socle-recette`, sans `--jargon-non-bloquant`).
+- Résultat : **0 page en jargon** (`ppg-acceptance`, sans `--jargon-non-bloquant`).
 
 ## Reste
 
@@ -40,6 +40,6 @@ Plan de relecture (contrôles par script, échantillon de sources, dossiers par 
 
 ## Jargon du texte engendré (socle, 2026-12-06)
 
-`socle-check-jargon` lit désormais le site assemblé : 399 tournures dans les pages rendues (227 dans
+`ppg-check-jargon` lit désormais le site assemblé : 399 tournures dans les pages rendues (227 dans
 `series-longues` : « couche texte », « non lue », « NON TRANSCRIT », « lus à l'image »), invisibles dans les
 `.qmd` (texte engendré par les blocs Python). Détail : socle-socio-fiscal/docs/notes/plan-helper-section-dispositif.md, « Étape 5 ».

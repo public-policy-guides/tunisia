@@ -1,6 +1,6 @@
 # Consignes de traduction FR → AR propres à la Tunisie
 
-Ajoutées par `socle-traduire` aux consignes génériques du socle (`[traduction] consignes` de
+Ajoutées par `ppg-translate` aux consignes génériques du socle (`[traduction] consignes` de
 `socle.toml`). Reprises de `translation_guidelines.md` du précis (copie au socle :
 `docs/heritage/precis-traduction/conventions/`), sans ce qui est devenu générique (préservation
 de la structure, jetons, localisateurs, identifiants : consignes du socle) ni le glossaire (la
@@ -57,7 +57,7 @@ est sans doute suggérée par le sens d'écriture, mais un numéro de texte n'es
 expression arabe : c'est une référence, et son ordre est celui du français. `2007-1406`
 reste `2007-1406`.
 
-Reproduire le numéro tel quel supprime ces deux risques. le contrôle de parité (`socle-traduire parite`)
+Reproduire le numéro tel quel supprime ces deux risques. le contrôle de parité (`ppg-translate parity`)
 accepte les deux écritures légitimes et ne signale que ce qui est réellement fautif — il a
 attrapé les 142 occurrences ci-dessus.
 

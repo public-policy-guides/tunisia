@@ -1,4 +1,4 @@
-"""Pages de plan (engendrées par socle-structurer depuis `plans:` du manifeste) et vue par opération
+"""Pages de plan (engendrées par ppg-structure depuis `plans:` du manifeste) et vue par opération
 (scripts/vues.py) : à jour du manifeste et des registres."""
 import sys
 from pathlib import Path
@@ -16,7 +16,7 @@ import vues  # noqa: E402
 
 @pytest.mark.parametrize("langue", ["fr", "ar"])
 def test_plans_a_jour(langue):
-    """Chaque page de plan est celle qu'engendre le socle (sinon : relancer socle-structurer)."""
+    """Chaque page de plan est celle qu'engendre le socle (sinon : relancer ppg-structure)."""
     m = structure.charger(RACINE / f"structure-{langue}.yml")
     ids = [p.id for p in m.plans]
     assert ids == ["plan-comptes", "plan-thematique"]

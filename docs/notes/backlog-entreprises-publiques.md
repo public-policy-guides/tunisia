@@ -8,7 +8,7 @@ Relecture du 2026-12-04 : `relecture-entreprises-publiques/README.md` (tableau d
   publication : scission au-delà de 25 000 mots, « En bref » en tête, ruptures au premier plan
   (ce qui allège aussi les pages). Les deux signaux 1 ci-dessous sont corrigés dans ce même chantier.
 - [x] Plan du chantier de forme — **décidé le 2026-12-05** (programme-socle) :
-  - **Restructuration conservatrice**, pas `socle-squelette` (fait pour les chapitres de dispositif, il
+  - **Restructuration conservatrice**, pas `ppg-scaffold` (fait pour les chapitres de dispositif, il
     réécrirait des chapitres existants, figures Python comprises) : aucun fait ajouté ni retiré ; on
     déplace, on replie ; seule la prose d'encadrement est neuve (« En bref » du chapitre, phrase-clé en
     tête de chaque entité, synthèse des ruptures du secteur). Contrôle par script
@@ -24,7 +24,7 @@ Relecture du 2026-12-04 : `relecture-entreprises-publiques/README.md` (tableau d
     alcools, MTK, PCT) ; secteur financier → banques (STB, BH, BNA, BTE) / financement ciblé et
     assurance (BFPME, BTS, CPSCL, STAR, Tunis Re). Énergie et industrie : pas de scission.
   - **Ordre** : pilote industrie (gabarit seul), puis transports (scission), offices, secteur
-    financier, énergie. Architecte et rédacteur Opus ; script, rendu, recette Sonnet ; coût par `socle-tokens`.
+    financier, énergie. Architecte et rédacteur Opus ; script, rendu, recette Sonnet ; coût par `ppg-tokens`.
   - **Source de vérité** : ce dépôt pour ce volume ; le volume du précis reste figé (l'humain a suivi les
     recommandations, 2026-12-05).
 - [x] Le volume reste en ligne tel quel en attendant (2026-12-05).

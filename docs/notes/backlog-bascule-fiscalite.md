@@ -1,7 +1,7 @@
 # Backlog — bascule du volume fiscalité (précis → reperes/socle)
 
 État : volume fiscalité (13 chapitres + 2 annexes) basculé dans `site/`, build OK par
-`uv run socle-rendre --racine . --site site`. Tables snapshots byte-identiques au précis
+`uv run ppg-render --root . --site site`. Tables snapshots byte-identiques au précis
 (0/40), 0 citation `[?]`, 0 mention du modèle dans le publié, 78 figures + 42 figdata rendus.
 
 ## Reports / lacunes à traiter

@@ -10,7 +10,7 @@ site:
   langue_defaut: fr
   csl: precis.csl
   # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
-  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque socle-assembler.
+  # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque ppg-assemble.
   glossaire: ../glossaire.yml
   glossaire_annexe: par_volume
   filtres:
@@ -80,7 +80,7 @@ site:
   freeze: true
 parties:
 # Parties : le plan par les comptes du guide (plan A). Le plan thématique et les pages de plan
-# (plan-comptes, plan-thematique) sont engendrés par socle-structurer depuis `plans:` (en fin de fichier).
+# (plan-comptes, plan-thematique) sont engendrés par ppg-structure depuis `plans:` (en fin de fichier).
 - titre: I. Le cadre
   resume: 'Les grandeurs contre lesquelles se lisent tous les volumes : la population, les comptes de la
     nation, les finances publiques.'
@@ -530,7 +530,7 @@ parties:
     - _etat_art.qmd
     annexes:
     - _glossaire.qmd
-# Plans (pages de plan et sélecteur engendrés par socle-structurer). Le plan par les comptes
+# Plans (pages de plan et sélecteur engendrés par ppg-structure). Le plan par les comptes
 # reprend les parties ci-dessus ; le plan thématique range les mêmes volumes autrement.
 plans:
 - id: plan-comptes

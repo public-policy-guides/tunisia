@@ -2,7 +2,7 @@
 
 État : volume retraites basculé dans `site/` (chapitres `_retraites_index.qmd`,
 `_secteur_public.qmd`, `_secteur_prive.qmd`, `_regard_banque_mondiale.qmd`, include
-`_encadre_caisses.qmd`), build OK par `uv run socle-rendre --racine . --site site --strict`.
+`_encadre_caisses.qmd`), build OK par `uv run ppg-render --root . --site site --strict`.
 Tables snapshots octet-identiques au précis (24/24, vérifié par `cmp` et par
 `tests/test_identite_precis.py`), 0 citation `[?]` et 0 renvoi croisé non résolu dans les
 pages retraites, 0 mention « openfisca » dans le publié. Références OK (944 admissibles).
@@ -46,7 +46,7 @@ comme pour la fiscalité).
 3. **Glossaire fiscalité toujours incomplet (lacune fiscalité, pas retraites).**
    `glossaire.yml` ne porte que le sous-ensemble IRPP + les **61 notions retraites ajoutées
    ici** (toutes les ancres `#g-…` du volume retraites résolvent). Les termes propres à la
-   fiscalité (TVA, droits de douane…) n'y sont toujours pas : `socle-rendre` régénère
+   fiscalité (TVA, droits de douane…) n'y sont toujours pas : `ppg-render` régénère
    `_glossaire.qmd` depuis `glossaire.yml`, donc leurs infobulles/liens restent cassés dans les
    pages fiscalité — voir `backlog-bascule-fiscalite.md`, point 2, à traiter en même temps.
 

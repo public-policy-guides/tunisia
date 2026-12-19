@@ -3,7 +3,7 @@
 État : volume caisses basculé dans `site/` (chapitres `_caisses_index.qmd`, `_histoire.qmd`,
 `_statut_cadre.qmd`, `_comptes_regimes.qmd`, `_etat_caisses.qmd`, `_comptes_longue_periode.qmd` ;
 annexe `_chronologie.qmd`), ajouté au `_quarto.yml` comme partie « Caisses » + annexe. Build OK
-par `uv run socle-rendre --racine . --site site --strict` : **références OK (992 admissibles)**,
+par `uv run ppg-render --root . --site site --strict` : **références OK (992 admissibles)**,
 **0 citation `[?]`** et **0 renvoi croisé non résolu** dans les 7 pages caisses, **0 mention
 « openfisca » dans tout le publié** (`grep` sur `site/_site/**/*.html`). `uv run --extra dev
 pytest -q` : 3/3 (identité références + barèmes + dispositif IRPP).

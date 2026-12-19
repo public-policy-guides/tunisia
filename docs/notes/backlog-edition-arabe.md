@@ -2,7 +2,7 @@
 
 État : édition arabe RTL créée dans `site-ar/`, en miroir de `site/`, pour les 3 volumes FR
 (fiscalité, retraites, caisses). Build OK par
-`uv run --no-sync socle-rendre --racine . --site site-ar --lang ar --strict` :
+`uv run --no-sync ppg-render --root . --site site-ar --lang ar --strict` :
 références OK (996 admissibles), 0 citation `[?]`, 0 mention interdite, 26 pages publiées,
 glossaire + infobulles régénérés en arabe, `precis-ar.csl` sélectionnée. Les 60 tables
 `site-ar/tables/*.md` sont byte-identiques à `precis/ar/{fiscalite,retraites}/tables/` (60/60).
@@ -42,7 +42,7 @@ interne` / `réf. interne` dans `_impot_revenu`, `_secteur_prive`, `_secteur_pub
    la convention précis `precis/<lang>/`. Pour la convention reperes (un dossier par langue,
    `site-ar/`), j'ai patché la **copie locale** `site-ar/figtools.py` (`-ar/` → `ar`). À remonter
    dans `socle` (figtools générique devrait recevoir la langue explicitement, p. ex. via
-   `socle-rendre --lang` / variable d'env, plutôt que par heuristique de chemin).
+   `ppg-render --lang` / variable d'env, plutôt que par heuristique de chemin).
 3. **Dépendances figures arabes.** Les figures AR exigent `arabic-reshaper` et `python-bidi`
    (reshaping + bidi) et la police `site-ar/fonts/NotoNaskhArabic-Regular.ttf`. Deps ajoutées à
    l'extra `site` de `pyproject.toml` ; police copiée depuis `precis/scripts/fonts/`. Un shim

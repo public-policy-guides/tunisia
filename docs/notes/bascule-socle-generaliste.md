@@ -8,12 +8,12 @@ Commande de rendu (celle du workflow, socle et modèle en editable) :
 
 ```bash
 P=..; RUN="uv run --extra site --with-editable $P/socle-socio-fiscal --with-editable $P/openfisca-tunisia"
-$RUN socle-assembler --manifeste structure-ar.yml --racine site --sortie site/_site --optimiser
-$RUN socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser
+$RUN ppg-assemble --manifest structure-ar.yml --root site --output site/_site --optimize
+$RUN ppg-assemble --manifest structure-fr.yml --root site --output site/_site --optimize
 ```
 
-Mesures : `scripts/mesurer_rendu.py` (retiré le 15/12/2026 : `socle-golden comparer` et le contrôle
-« références » de `socle-recette` le remplacent ; `rendu` : mots du contenu principal hors SVG en ligne,
+Mesures : `scripts/mesurer_rendu.py` (retiré le 15/12/2026 : `ppg-golden compare` et le contrôle
+« références » de `ppg-acceptance` le remplacent ; `rendu` : mots du contenu principal hors SVG en ligne,
 titres, tableaux, figures numérotées, citations résolues, citations et renvois non résolus, liens
 internes morts ; `sources` : mêmes grandeurs sur les `.qmd`, inclusions dépliées ; `comparer`).
 L'état « avant » est le `_site` du 2 décembre (identique au golden de 256 pages), copié avec tout
@@ -24,7 +24,7 @@ le dépôt dans `/tmp/bascule-tn/avant/` (copie de travail, non durable).
 | Étape | Résultat |
 |---|---|
 | **Bascule pure** (socle local, sources inchangées, copie du dépôt) | golden **identique** (256/256 pages) ; **0 écart** sur mots, titres, tableaux, figures, citations, renvois, liens morts. Le dépôt n'emploie ni `socle.bareme` (fin du défaut FCFA), ni `plan`/`macro`/`connecteurs.eden` : **aucune rupture d'API**. `figtools_riche`, `optimisation`, `verification` sont inchangés depuis la révision épinglée (`82ef464`). |
-| `socle-structurer` (nouveau socle) | tous les `_quarto.yml` gagnent `execute: {echo: false, warning: false}` — sans effet mesurable. |
+| `ppg-structure` (nouveau socle) | tous les `_quarto.yml` gagnent `execute: {echo: false, warning: false}` — sans effet mesurable. |
 | **Gel par dépendances** (`socle.gel`) | premier passage : empreintes écrites dans `site/<langue>/<volume>/_freeze/socle-dependances.json` (**à versionner**). Correctif **socle** (générique, testé) : le catalogue d'un dossier de séries (`catalog.snapshot.yml`) devient une dépendance des pages qui lisent une série de ce dossier — sans quoi des réserves réécrites n'apparaissaient pas. Pages ré-exécutées au dernier passage : 72 fr et 15 ar, plus 3 pages de l'éducation et 1 du marché du travail purgées à la main (dépendances invisibles, § 4). |
 | **Anti-jargon** (34 pages) | traité : voir `docs/notes/backlog-anti-jargon.md` (règles `data/reserves-lecteur.yml`, script `scripts/reserves_lecteur.py`, 4 sources, figdata de l'éducation). **0 page en jargon.** |
 | **Accueil FR** | un `<!-- TODO … partie VI` mal capturé dans le résumé du volume « Entreprises publiques » s'affichait en clair (nouveau contrôle « TODO visibles ») ; retiré, et la partie VI vide (« La synthèse », masquée dans le précis) supprimée du manifeste. |
@@ -89,16 +89,16 @@ Ce que les repères n'ont toujours pas (pertes héritées, non causées par la b
 
 ## 3. Recette, golden, déploiement, tests
 
-- `socle-recette --site site/_site --max-page-ko 4500` (socle local, **sans**
+- `ppg-acceptance --site site/_site --max-page-kb 4500` (socle local, **sans**
   `--jargon-non-bloquant`) : tout passe **sauf « ancres de glossaire orphelines »** (contrôle
   ajouté au socle pendant cette session) : 12 liens `#g-…` sans ancre, **identiques dans le
   précis** — `fr/annexe-comptes-nation` (11 notions de comptabilité nationale : aucune page de
   glossaire ne couvre les pages générales) et `ar/fiscalite/_tva` (`g-chiffre-affaires-imposable`,
   absent du glossaire arabe de la fiscalité). Les 12 notions existent dans le `glossaire.yml` du
   précis, pas dans celui des repères. Avertissement non bloquant : 12 liens `.html` morts (ci-dessus).
-- Avec le socle épinglé (`uv run socle-recette`) : **OK**.
-- `socle-golden verifier` : identique au golden recapturé (275 pages), avec les deux socles.
-- `socle-deployer verifier --racine . --manifeste structure-fr.yml --manifeste structure-ar.yml --rendu` : **OK**
+- Avec le socle épinglé (`uv run ppg-acceptance`) : **OK**.
+- `ppg-golden verify` : identique au golden recapturé (275 pages), avec les deux socles.
+- `ppg-deploy verify --root . --manifest structure-fr.yml --manifest structure-ar.yml --render` : **OK**
   (245 sorties figées ; rendu CI sans modèle des deux éditions). NB : cette simulation tourne avec
   le socle **épinglé** et réécrit `_site` sans `--optimiser` ; le site a été réassemblé ensuite
   (`--sans-rendu --optimiser`, 0 écart).
@@ -131,7 +131,7 @@ Ce que les repères n'ont toujours pas (pertes héritées, non causées par la b
   figdata écrits hors rendu (point 6).
 - `structure` : un manifeste ne sait pas porter les parties imbriquées d'un volume ; le
   générateur précis → manifeste a perdu en silence 19 chapitres. Proposer un contrôle « chapitre
-  orphelin » (`.qmd` d'un volume absent du manifeste) dans `socle-structurer` ou la recette.
+  orphelin » (`.qmd` d'un volume absent du manifeste) dans `ppg-structure` ou la recette.
 - `recette` glossaire orphelin : les pages générales n'ont pas de page de glossaire ;
   `include_after_body: _glossaire.infobulles.html` du niveau langue pointe vers un fichier absent.
 - `deploiement verifier --rendu` : utilise le socle épinglé et n'optimise pas (déjà noté).
