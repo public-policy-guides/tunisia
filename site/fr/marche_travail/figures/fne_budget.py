@@ -1,5 +1,5 @@
 """Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, 2011-2025 :
-figure riche (dinars courants, dinars de 2025).
+figure riche (part de la dépense de l'État).
 
 Les montants sont lus (relevé `releves/fne-lf.csv`, transcrit du tableau `tbl-mt-pe-fne-lf`) :
 prévisions du tableau des comptes spéciaux du Trésor des lois de finances (2011-2020), dotations
@@ -8,8 +8,8 @@ transférés au budget par les lois de règlement (2016-2018, dans les données,
 des soldes, non des dépenses). Première vue : chaque montant rapporté à la dépense réalisée de l'État hors service de la dette
 de la même année (série `budget-vote-realise`, lignes `realise`, colonne `total_hors_dette_MDT`,
 même dénominateur que les fonds de l'environnement) : numérateur voté, dénominateur réalisé, la
-part situe le poids du fonds, ce n'est pas un ratio d'exécution. Seconde vue : dinars de 2025,
-calculés avec l'indice du précis (`scripts/dinars_constants.py`).
+part situe le poids du fonds, ce n'est pas un ratio d'exécution. Pas de vue en monnaie
+constante : ce sont des crédits budgétaires, non des montants reçus par un ménage.
 
     fne.figure(caption=…, note_lecture=…)
 """
@@ -27,7 +27,6 @@ import pandas as pd  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI.parents[3] / "scripts"))
-import dinars_constants  # noqa: E402
 import figtools  # noqa: E402
 
 RELEVE = ICI.parent / "releves" / "fne-lf.csv"
@@ -51,10 +50,6 @@ def _nb(v: float, dec: int = 0) -> str:
 
 def donnees() -> pd.DataFrame:
     d = pd.read_csv(RELEVE, dtype={"page": str, "remarque": str}).fillna({"page": "", "remarque": ""})
-    ipc = dinars_constants.ipc()
-    base = dinars_constants.ANNEE_BASE
-    d[f"valeur_md_{base}"] = [round(v * ipc[base] / ipc[a], 1)
-                              for a, v in zip(d["annee"], d["valeur_md"])]
     dep = figtools.series(SERIE_DEPENSES)
     dep = dep[dep["etat"].astype(str) == "realise"].set_index("annee")["total_hors_dette_MDT"]
     d["depense_etat_hors_dette_md"] = d["annee"].map(dep)
@@ -100,28 +95,24 @@ def _vue(d: pd.DataFrame, col: str, ylabel: str):
 
 def vues():
     d = donnees()
-    base = dinars_constants.ANNEE_BASE
     return [("Part de la dépense de l'État", _vue(d, "part_depense_etat_pct",
-                                                   "% de la dépense de l'État hors dette (réalisée)")),
-            (f"Dinars de {base}", _vue(d, f"valeur_md_{base}", f"millions de dinars de {base}"))]
+                                                   "% de la dépense de l'État hors dette (réalisée)"))]
 
 
 def figure(caption: str, note_lecture: str | None = None) -> None:
     d = donnees()
-    base = dinars_constants.ANNEE_BASE
     cles = list(dict.fromkeys(d["cle"]))
     sources = " ; ".join(f"@{c}" for c in cles)
     figtools.figure_tabs(
-        vues(), d[["annee", "libelle", "valeur_md", "part_depense_etat_pct", f"valeur_md_{base}",
+        vues(), d[["annee", "libelle", "valeur_md", "part_depense_etat_pct",
                    "depense_etat_hors_dette_md", "cle", "page", "remarque"]],
-        SERIE_DEPENSES, *dinars_constants.SERIES_IPC, slug=SLUG,
+        SERIE_DEPENSES, slug=SLUG,
         caption=caption, note_lecture=note_lecture,
         sources_md=("Tableau des comptes spéciaux du Trésor des lois de finances, rapports du "
                     "ministère des Finances sur le budget de l'État, lois de règlement "
                     f"[{sources}]."),
         colonnes_table={"annee": "Exercice", "libelle": "Grandeur", "valeur_md": "MD courants",
                         "part_depense_etat_pct": "% de la dépense de l'État hors dette",
-                        f"valeur_md_{base}": f"MD de {base}",
                         "depense_etat_hors_dette_md": "Dépense de l'État hors dette, réalisée (MD)",
                         "cle": "Source", "page": "Page",
                         "remarque": "Remarque"})
