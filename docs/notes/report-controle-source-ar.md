@@ -187,3 +187,5 @@ Cliquet à 160 au 19/12.
   `pib-ecart-1997-2015` (→ `fig-pib-bases`), `pib-base-2015-retropole` ; `annexe-budget-etat` `bud-confisques`
   (bouclage du déficit) en `.controle-source`. Reste `bud-recettes-execution` (pas de figure : vue « recettes » à
   ajouter à `fig-bud-execution`). Cliquet à 86.
+- (19/12, après-midi) rémunérations : `_regime_statutaire_autonome` `statutaire-credits` (années repères, calcul en
+  dinars de 2015) et `index` `remu-effectifs-autorises` (six lois de finances) en `.tableau-prose`. Cliquet à 84.
