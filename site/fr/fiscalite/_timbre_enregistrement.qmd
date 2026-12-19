@@ -750,8 +750,8 @@ figtools.figure_tabs(
     slug="fig_te_rendement",
     caption=("Droit de timbre, autres droits d'enregistrement et taxe unique sur les "
              "assurances : prévisions des lois de finances, 2001-2026, et réalisations, "
-             "2018-2023, en millions de dinars courants, en part des dépenses de l'État, en part du "
-             "PIB de chaque base des comptes nationaux et en millions de dinars de 2025"),
+             "2018-2023, en part des dépenses de l'État, en part du PIB de chaque base des comptes "
+             "nationaux et en millions de dinars courants"),
     note_lecture=(
         "Les traits relient les prévisions du tableau A des lois de finances initiales ; les "
         "cercles creux sont les réalisations que publie la Cour des comptes. Une couleur par "
@@ -762,7 +762,7 @@ figtools.figure_tabs(
         "du timbre dans les deux nomenclatures : deux cercles. La prévision de la taxe "
         "unique sur les assurances pour 2021 et 2022 n'est pas tracée : le tableau A imprime "
         "2 MD, valeur probablement permutée avec celle des formalités administratives ; "
-        "l'onglet « Données » la donne telle qu'imprimée. Quatre vues se choisissent par les "
+        "l'onglet « Données » la donne telle qu'imprimée. Trois vues se choisissent par les "
         "boutons au-dessus du graphique. **Part des dépenses de l'État** : dépenses de l'État hors "
         "service de la dette, réalisations du classeur du ministère des Finances, une seule série "
         "de 1986 à 2025 ; le numérateur est voté (prévision) ou réalisé (Cour des comptes), le "
@@ -772,12 +772,8 @@ figtools.figure_tabs(
         "trait pointillé marque l'année où la série passe à la base 2015 (voir l'[annexe sur le "
         "PIB](../annexe-pib.html#sec-pib-ruptures)) ; les valeurs du ministère que la source ne "
         "rattache à aucune base (2002 à 2004 et 2025) ne sont pas tracées, l'onglet « Données » "
-        "les donne. **Dinars de 2025** : chaque montant est divisé par l'indice annuel moyen des "
-        "prix à la consommation de son exercice (INS, base 1970 = 100), multiplié par l'indice de "
-        "2025 ; 2024 et 2025 prolongent cet indice par la variation de l'indice en base 2015 que "
-        "relaie la Banque centrale, seul raccord de la période ; la vue s'arrête en 2025, dernier "
-        "indice publié. L'onglet « Données » donne une ligne par exercice, par ligne du tableau A "
-        "et par vue, avec le dénominateur ou l'indice, sa base et sa source."
+        "les donne. Un rendement est un agrégat : il se lit en part, non en dinars constants. L'onglet « Données » donne une ligne par exercice, par ligne du tableau A "
+        "et par vue, avec le dénominateur, sa base et sa source."
     ),
     generated="{{< meta date >}}",
 )
