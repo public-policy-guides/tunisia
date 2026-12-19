@@ -449,7 +449,7 @@ Deux décrets de 1998 remplacent le livret par une carte et changent le mode d'a
 | 3 à 5 personnes | 1,5 |
 | plus de 5 personnes | 2 |
 
-: Carte de soins à tarifs réduits : plafond de revenu annuel de la famille, [décret n° 98-409](#r-nc-am-1998-reduit) {#tbl-nc-amg2-plafonds}
+: Carte de soins à tarifs réduits : plafond de revenu annuel de la famille, [décret n° 98-409](#r-nc-am-1998-reduit) {#tbl-nc-amg2-plafonds .tableau-prose}
 
 <!-- TODO (rédacteur) : remplacer par un tableau engendré quand ces plafonds auront un paramètre daté et sourcé en amont
 (constat inscrit à docs/notes/backlog-modele.md). -->
@@ -640,7 +640,7 @@ Le tableau donne les montants **fixés en 2022** ; l'arrêté de 2025 n'en chang
 | [décembre 2022](#r-nc-rs-2022) | 50 | les mêmes, et les enfants inscrits dans un établissement public de formation ou d'apprentissage professionnel ou dans un centre d'éducation spécialisée, public ou associatif |
 | [[1^er^ septembre 2024]{.insecable}](#r-nc-rs-2024) | 100 | les mêmes, et les enfants inscrits en classe préparatoire publique, dans un kouttab ou dans un centre d'éducation spécialisée, de réadaptation ou de formation professionnelle des personnes handicapées |
 
-: Aide de rentrée scolaire de l'Amen social : montant par enfant et enfants visés, aux trois dates d'effet, 2020-2024 {#tbl-nc-rentree-scolaire tbl-colwidths="[23,17,60]"}
+: Aide de rentrée scolaire de l'Amen social : montant par enfant et enfants visés, aux trois dates d'effet, 2020-2024 {#tbl-nc-rentree-scolaire .tableau-prose tbl-colwidths="[23,17,60]"}
 
 :::: {.chronologie-repliable titre="Aide de rentrée scolaire de l'Amen social : arrêtés, articles et pages du Journal officiel, montants de 2020, 2022 et 2024"}
 
@@ -829,7 +829,7 @@ L'allocation est une somme mensuelle versée aux familles inscrites au programme
 | [29 août 2025](#r-nc-pn-2025) | — | 260 | [1^er^ janvier 2025]{.insecable} |
 | [5 août 2026](#r-nc-pn-2026) | 260 | 280 | [1^er^ janvier 2026]{.insecable} |
 
-: Allocation monétaire mensuelle attribuée aux catégories pauvres : montant constaté et limite du relèvement, arrêtés conjoints de 2024 à 2026 {#tbl-nc-pnafn-arretes}
+: Allocation monétaire mensuelle attribuée aux catégories pauvres : montant constaté et limite du relèvement, arrêtés conjoints de 2024 à 2026 {#tbl-nc-pnafn-arretes .tableau-prose}
 
 L'arrêté conjoint du 10 juillet 2024 constate que l'allocation est fixée à 180 dinars à la date de sa publication et autorise son augmentation dans la limite du transfert monétaire de l'Amen social, alors fixé à 240 dinars. Il ne fixe donc pas à lui seul le montant effectivement servi après ce relèvement. L'arrêté conjoint du 29 août 2025 porte de 240 à 260 dinars le montant auquel l'allocation peut être alignée, avec effet au 1^er^ janvier 2025. L'arrêté conjoint du 5 août 2026 remplace à son tour l'article premier de l'arrêté de 2024 : l'allocation, « fixée à 260 dinars à la date de la publication du présent arrêté conjoint », est augmentée « sans que le montant de cette allocation ne dépasse le montant des transferts monétaires mensuels directs attribués dans le cadre du programme « AMEN SOCIAL », fixé à 280 dinars » ; l'arrêté entre en application à partir du 1^er^ janvier 2026. D'un arrêté à l'autre, le montant constaté de l'allocation passe ainsi de 180 dinars en juillet 2024 à 260 dinars en août 2026, et la limite de son relèvement de 240 dinars à 260 puis à 280 dinars, chaque limite étant le montant de base du transfert de l'Amen social pour l'année considérée (@tbl-amen-base). Comme celui de 2024, l'arrêté de 2026 fixe une limite et non le montant servi après le relèvement.
 
@@ -1013,7 +1013,7 @@ figtools.figure_tabs(
 | octobre 2025 | | 383 192 | [@banquemondiale2025isr04716, p. 2 et 5] |
 | avril 2026 | | 386 351 ; 387 668 | [@banquemondiale2026isr08116, p. 2, 5 et 9] |
 
-: Allocataires de l'aide monétaire permanente, par date et par source, 2010-2026 : stocks de décembre du ministère des Affaires sociales et décomptes rapportés par la Banque mondiale {#tbl-nc-effectifs tbl-colwidths="[22,18,21,39]"}
+: Allocataires de l'aide monétaire permanente, par date et par source, 2010-2026 : stocks de décembre du ministère des Affaires sociales et décomptes rapportés par la Banque mondiale : provenance de @fig-nc-beneficiaires {#tbl-nc-effectifs .controle-source tbl-colwidths="[22,18,21,39]"}
 
 <!-- TODO (rédacteur) : la série `amen-social-effectifs-suivi` est versée au cache et tracée à la figure de la montée en charge
 (ménages du transfert, enfants de 0 à 5 ans et de 6 à 18 ans). Restent des tableaux faits main, à engendrer depuis la même série :
@@ -1045,7 +1045,7 @@ Le rapport du ministère pour 2023 compte les allocataires actifs inscrits en d�
 | 2022 | 1 587 | 16,5 | 85,6 |
 | 2023 | 485 | 18,6 | 86,1 |
 
-: Retours, renouvellement et continuité des allocataires du transfert mensuel, 2019-2023 [@mas-amen-social-2023, tabl. 5] {#tbl-nc-continuite}
+: Retours, renouvellement et continuité des allocataires du transfert mensuel, 2019-2023 [@mas-amen-social-2023, tabl. 5] {#tbl-nc-continuite .tableau-prose}
 
 Les définitions de ces indicateurs sont au tableau 3 du rapport.
 
@@ -1110,7 +1110,7 @@ Trois sources comptent les enfants pour lesquels une allocation est versée : le
 | [31 octobre 2025]{.insecable} | 143 806 | | [@banquemondiale2025isr04716, p. 4] |
 | 22 mai 2026 | 137 014 | 463 903 | [@banquemondiale2026isr08116, p. 4-5] |
 
-: Enfants allocataires des allocations de l'Amen social, par date et par source, 2022-2026 {#tbl-nc-enfants tbl-colwidths="[22,18,18,42]"}
+: Enfants allocataires des allocations de l'Amen social, par date et par source, 2022-2026 {#tbl-nc-enfants .controle-source tbl-colwidths="[22,18,18,42]"}
 
 - **Avant six ans.** 138 266 enfants de 96 366 familles en décembre 2022 et 156 418 enfants de 110 848 familles en décembre 2023, selon le ministère [@mas-amen-social-2023] ; 137 014 en mai 2026. La Banque mondiale rapporte que la baisse tient au passage d'enfants à l'allocation des 6 à 18 ans et à la baisse de la natalité [@banquemondiale2026isr08116, p. 4] ; en octobre 2025, les 143 806 enfants aidés sont 73,3 % des 196 202 enfants de cet âge inscrits au registre, l'écart tenant aux contrôles croisés avec les caisses de sécurité sociale [@banquemondiale2025isr04716, p. 7-8].
 - **De 6 à 18 ans.** 422 542 enfants de 217 157 familles en décembre 2023 selon le ministère, soit en moyenne deux allocations par famille, et 463 903 en mai 2026, pour une cible de 450 000 [@banquemondiale2026isr08116, p. 5]. Ce dernier indicateur part de zéro au 27 mars 2026 : il ne compte que l'allocation instituée en 2025, non le programme pilote.
@@ -1145,7 +1145,7 @@ Les rapports d'exécution du projet donnent, à trois dates, des indicateurs que
 | Ménages payés par un moyen numérique | | 198 400 | 209 600 | 300 000 |
 | Ménages ayant reçu un transfert temporaire | 896 675 | 896 675 | | 900 000 |
 
-: Indicateurs de suivi du projet d'appui à la protection sociale, 2024-2026 : décomptes du ministère des Affaires sociales rapportés par la Banque mondiale [@banquemondiale2025isr04716, p. 2 à 8 ; @banquemondiale2026isr08116, p. 2 à 9] {#tbl-nc-suivi-projet tbl-colwidths="[36,17,17,15,15]"}
+: Indicateurs de suivi du projet d'appui à la protection sociale, 2024-2026 : décomptes du ministère des Affaires sociales rapportés par la Banque mondiale [@banquemondiale2025isr04716, p. 2 à 8 ; @banquemondiale2026isr08116, p. 2 à 9] {#tbl-nc-suivi-projet .tableau-prose tbl-colwidths="[36,17,17,15,15]"}
 
 - **Les dates.** Le nombre de ménages du transfert est celui d'octobre 2025 et d'avril 2026 ; les mêmes rapports donnent aussi 385 231 pour septembre 2025 et 387 668 pour avril 2026 (@tbl-nc-effectifs). Les ménages payés par un moyen numérique sont ceux d'août 2025, soit 46 % des ménages, contre 43 % au 30 novembre 2024.
 - **Les cibles.** Celles du rapport de juillet 2026, fixées pour mars 2030 ; le rapport de novembre 2025 visait 310 000 ménages au transfert, dont 248 000 vérifiés par la nouvelle procédure, et 80 % de ménages payés par un moyen numérique. La cible de 900 000 ménages pour les transferts temporaires est celle du projet d'origine.
@@ -1246,7 +1246,7 @@ Les trois documents de la Banque mondiale rapportent le coût du transfert perma
 | 2022 | 0,61 | [@banquemondiale2026ppiaf000292, § 55] |
 | 2025 | 0,91 | [@banquemondiale2026ppiaf000292, § 55] |
 
-: Coût du transfert permanent en part du PIB, selon trois documents de la Banque mondiale ; estimations de ses services {#tbl-nc-pib}
+: Coût du transfert permanent en part du PIB, selon trois documents de la Banque mondiale ; estimations de ses services {#tbl-nc-pib .controle-source}
 
 Le document de 2022 écrit aussi « environ 0,56 % du PIB », sans année, et estime à 0,75 % le coût d'un transfert étendu à 310 000 ménages et porté à 200 dinars [@banquemondiale2022pad4815, § 61] ; celui de 2021 estimait à 0,7 % le coût d'une couverture de 10 % de la population [@banquemondiale2021pad4414, § 86]. Pour l'allocation de 30 dinars aux enfants de moins de six ans, le document de 2021 donne deux coûts : 0,05 % du PIB dans un paragraphe, 0,03 % dans un autre [@banquemondiale2021pad4414, § 80 et 88].
 

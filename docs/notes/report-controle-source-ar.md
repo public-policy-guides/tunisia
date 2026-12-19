@@ -131,3 +131,15 @@ existent (pas de volume ar `education` ni `entreprises_publiques` au 19/12 : rep
   `-restr-transport`.
 
 Cliquet à 172 au 19/12.
+
+## Prestations sociales (19/12)
+
+Classes posées en fr (légende seule) — à reporter dans `site/ar/prestations_sociales` (volume ar existant) :
+
+- `.controle-source` : `tbl-nc-effectifs` (provenance de `fig-nc-beneficiaires`), `tbl-nc-enfants` et `tbl-nc-pib`
+  (rapprochements de sources, sans figure).
+- `.tableau-prose` : `tbl-ar-capital-deces-age`, `tbl-ar-versements`, `tbl-log-mef-ressources`, `tbl-log-mef-prets`,
+  `tbl-nc-amg2-plafonds`, `tbl-nc-rentree-scolaire`, `tbl-nc-pnafn-arretes`, `tbl-nc-continuite`,
+  `tbl-nc-suivi-projet`.
+
+Cliquet à 160 au 19/12.
