@@ -189,6 +189,38 @@ Les deux familles de chiffres sont des prévisions, non des dépenses constatée
 
 Le [décret du 18 juin 1917](#r-educ-a-pension-1967) donne aux services et aux établissements publics de l'État la faculté de relever le prix des pensions à payer. Sur ce fondement, un arrêté conjoint des ministres de l'éducation et des finances fixe, pour chaque catégorie d'établissement public, les tarifs trimestriels de [pension et de demi-pension](#g-pension-demi-pension) que paient les familles. Ces tarifs sont exclusifs de toute autre rétribution, sauf les dépenses personnelles de l'élève ; l'élève pensionnaire ou demi-pensionnaire est dispensé de l'abonnement au blanchissage, que seuls paient les commensaux et leurs enfants. La [bourse scolaire](#g-bourse-scolaire) couvre une fraction de ces frais.
 
+Les tarifs fixés par les arrêtés de 1967 à 1988 sont tracés en @fig-educ-tarifs-pension.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import figtools
+figtools.figure_escalier_csv(
+    "releves/tarifs-pension.csv",
+    {"lycee_p": "Lycées et collèges, 2e cycle : pension",
+     "lycee_dp": "Lycées et collèges, 2e cycle : demi-pension",
+     "primaire_p": "Internats primaires : pension",
+     "primaire_dp": "Internats primaires : demi-pension"},
+    slug="educ-tarifs-pension", fin=1990, base=2023, etiquettes_valeurs="extremes",
+    caption="Tarifs trimestriels de pension et de demi-pension dans les établissements publics, premier trimestre, fixés par les arrêtés conjoints, 1966-1988",
+    titre="Tarifs trimestriels de pension et de demi-pension",
+    source_ligne="arrêtés conjoints de 1967 à 1988 (texte de chaque étape dans l'onglet Données)",
+    unite="dinars par trimestre", ylabel="dinars par trimestre",
+    format_valeur=lambda v: (f"{v:,.0f}".replace(",", "\u202f") if v >= 100 or v == int(v)
+                          else f"{v:.3f}".replace(".", ",")),
+    constants=True, ylabel_constants="dinars de {base} par trimestre",
+    note_lecture=("Deux vues : tarifs en dinars courants fixés par chaque arrêté ; tarifs en dinars "
+                  "de 2023, moyenne annuelle des tarifs en vigueur au 1er de chaque mois, déflatée "
+                  "par l'indice des prix de l'INS (base 1970) : valeurs calculées. Premier trimestre "
+                  "seulement (trois tarifs par an depuis 1977). Le trait s'arrête fin 1988 : les "
+                  "arrêtés postérieurs n'ont pas été relevés ; celui de 2022 modifie l'arrêté "
+                  "de 1988 sans toucher aux tarifs des élèves."),
+    generated="{{< meta date >}}")
+```
+
+:::: {.chronologie-repliable titre="Tarifs de pension et de demi-pension : tableau des tarifs, 1966-1988"}
+
 | Date d'effet | Lycées et collèges, 2^e^ cycle<br>demi-pension | Lycées et collèges, 2^e^ cycle<br>pension | Internats primaires<br>demi-pension | Internats primaires<br>pension |
 |---|---|---|---|---|
 | [1^er^ octobre 1966]{.insecable} ([arrêté de 1967](#r-educ-a-pension-1967)) | 13,050 | 25,380 | 8,280 | 18,000 |
@@ -199,7 +231,9 @@ Le [décret du 18 juin 1917](#r-educ-a-pension-1967) donne aux services et aux �
 | [14 septembre 1987]{.insecable} ([arrêté de 1987](#r-educ-a-pension-1987)) | 24,000 | 48,000 | 18,500 | 37,000 |
 | [14 septembre 1988]{.insecable} ([arrêté de 1988](#r-educ-a-pension-1988)) | 29,000 | 58,000 | 23,000 | 46,000 |
 
-: Tarifs trimestriels de demi-pension et de pension dans les établissements publics, premier trimestre, en dinars courants, 1966-1988 {#tbl-educ-tarifs-pension tbl-colwidths="[32,17,17,17,17]"}
+: Tarifs trimestriels de demi-pension et de pension dans les établissements publics, premier trimestre, en dinars courants, 1966-1988 : provenance de @fig-educ-tarifs-pension {#tbl-educ-tarifs-pension .controle-source tbl-colwidths="[32,17,17,17,17]"}
+
+::::
 
 - **Une longue stabilité.** Pour le 2^e^ cycle, l'arrêté de 1967 reprend les nombres de l'arrêté de 1957, qui les donnait en francs, et le tarif des commensaux est le même : la demi-pension et la pension du 2^e^ cycle ne changent pas entre le texte de 1957, qui prend effet le 1^er^ octobre 1956, et celui de 1967 ([1957](#r-educ-a-pension-1957), [1967](#r-educ-a-pension-1967)).
 - **Un tarif par trimestre, puis par période.** Jusqu'en 1973, un seul tarif trimestriel est fixé par catégorie d'établissement. À partir de 1977, il y a trois tarifs par an : le premier trimestre, de janvier à fin mars ; le deuxième, d'avril à mi-juin ; le quatrième, de septembre à fin décembre ; le tableau donne le premier.

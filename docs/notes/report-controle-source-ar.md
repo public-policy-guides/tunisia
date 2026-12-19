@@ -146,3 +146,6 @@ Cliquet à 160 au 19/12.
 - (19/12, suite) `_non_contributives` : `fig-nc-familles-accueil` (relevé `releves/familles-accueil.csv`, deux aides,
   1997-2026, base 2023 : l'indice s'arrête en 2023) ; `tbl-nc-familles-accueil` replié en `.controle-source` ;
   le renvoi de la prose passe à la figure. Cliquet à 157.
+- (19/12, suite) éducation `_aides` : `fig-educ-tarifs-pension` (relevé `releves/tarifs-pension.csv`, quatre tarifs,
+  1966-1988, trait arrêté fin 1988 par une ligne de suppression : arrêtés postérieurs non relevés ; base 2023) ;
+  `tbl-educ-tarifs-pension` replié en `.controle-source`. Cliquet à 156.
