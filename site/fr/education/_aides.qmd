@@ -142,14 +142,15 @@ from figures import fig_educ_depense as fd, fig_educ_credits_aides as fca
 fd.onglets(
     fca.vues_cantines(), fca.CANTINES,
     caption=("Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation "
-             "(2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020)"),
+             "(2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020), "
+             "en part de la dépense de l'État"),
     source=("Source : budgets du ministère de l'Éducation de 2013 à 2017 ; annexe des budgets des "
             "établissements publics aux lois de finances pour 2017, 2019 et 2020 (pages au tableau replié)"),
     note_lecture=("Prévisions, non dépenses constatées. Barres pleines : le ministère, dont le total "
                   "(contour) comprend d'autres interventions que les trois lignes tracées ; barres "
                   "hachurées : l'office, qui gère cantines et foyers depuis le 31 décembre 2016. 2018 : "
-                  "lignes décalées dans l'annexe, valeur de l'office non établie. Onglet « Dinars de "
-                  "2023 » : valeurs calculées avec l'indice des prix du précis."))
+                  "lignes décalées dans l'annexe, valeur de l'office non établie. "
+                  "Chaque crédit est rapporté à la dépense réalisée de l'État hors service de la dette de la même année : numérateur voté, dénominateur réalisé, la part situe le poids du crédit. Les montants en millions de dinars courants sont dans les données."))
 ```
 
 :::: {.chronologie-repliable titre="Cantines et foyers scolaires : tableau des crédits, 2013-2020"}
@@ -811,14 +812,14 @@ from figures import fig_educ_depense as fd, fig_educ_credits_aides as fca
 fd.onglets(
     fca.vues_bourses(), fca.BOURSES,
     caption=("Crédits des bourses universitaires en Tunisie et à l'étranger au budget du ministère "
-             "de l'Enseignement supérieur, 2012-2017"),
+             "de l'Enseignement supérieur, 2012-2017, en part de la dépense de l'État"),
     source=("Source : budgets du ministère de l'Enseignement supérieur et de la Recherche scientifique "
             "pour 2013 à 2017, titre I, intervention publique (pages au tableau replié)"),
     note_lecture=("Prévisions, non dépenses constatées. Pour une année, deux colonnes de deux budgets : "
                   "trait plein, la prévision du budget de l'année (« تقديرات ») ; tirets, la loi de "
                   "finances de l'année, reprise par le budget suivant (« ق . م »). Les prêts "
-                  "universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié. Onglet "
-                  "« Dinars de 2023 » : valeurs calculées avec l'indice des prix du précis."))
+                  "universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié. "
+                  "Chaque crédit est rapporté à la dépense réalisée de l'État hors service de la dette de la même année : numérateur voté, dénominateur réalisé, la part situe le poids du crédit. Les montants en millions de dinars courants sont dans les données."))
 ```
 
 :::: {.chronologie-repliable titre="Crédits des bourses et des prêts universitaires : tableau imprimé, 2012-2017"}

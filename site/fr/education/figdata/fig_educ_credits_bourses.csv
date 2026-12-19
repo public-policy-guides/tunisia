@@ -1,27 +1,27 @@
 # Figure-data du précis socio-fiscal tunisien
-# séries (tunisia_data) : ipc-longue-periode
-# sources (citation) : @budget-mesrs-2013-gbo, @budget-mesrs-2014-gbo, @budget-mesrs-2015, @budget-mesrs-2016, @budget-mesrs-2017, @bct-ra, @ins-annuaire
+# séries (tunisia_data) : budget-vote-realise
+# sources (citation) : @budget-mesrs-2013-gbo, @budget-mesrs-2014-gbo, @budget-mesrs-2015, @budget-mesrs-2016, @budget-mesrs-2017, @minfin-repartition-depenses-xls
 # fiches : site/fr/education/figures/fig_educ_aides_dinars_constants.py
-# méthode/hypothèses : Prévisions, non dépenses constatées. Pour une année, deux colonnes de deux budgets : la prévision du budget de l'année (« تقديرات ») et la loi de finances de l'année, reprise par le budget suivant (« ق . م »). Les prêts universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié. MD de 2023 : montant courant × IPC 2023 / IPC de l'année (indice du précis, base 1970)
+# méthode/hypothèses : Prévisions, non dépenses constatées. Pour une année, deux colonnes de deux budgets : la prévision du budget de l'année (« تقديرات ») et la loi de finances de l'année, reprise par le budget suivant (« ق . م »). Les prêts universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié. % de la dépense de l'État : crédit voté rapporté à la dépense réalisée de l'État hors service de la dette de la même année ; numérateur voté, dénominateur réalisé
 # note : Crédits des bourses universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017
-Lieu,Colonne,Année,MD courants,MD de 2023,Source
-Bourses en Tunisie,prévision de l'année (« تقديرات »),2013,97.8,179.07,"budget-mesrs-2013-gbo, p. 57"
-Bourses en Tunisie,prévision de l'année (« تقديرات »),2014,103.6,179.841,"budget-mesrs-2014-gbo, page du fichier 92"
-Bourses en Tunisie,prévision de l'année (« تقديرات »),2015,100.0,165.762,"budget-mesrs-2015, page du fichier 102"
-Bourses en Tunisie,prévision de l'année (« تقديرات »),2016,110.0,175.79,"budget-mesrs-2016, page du fichier 100"
-Bourses en Tunisie,prévision de l'année (« تقديرات »),2017,130.0,197.253,"budget-mesrs-2017, p. 91"
-Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2012,86.0,167.093,"budget-mesrs-2013-gbo, p. 57"
-Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2013,97.8,179.07,"budget-mesrs-2014-gbo, page du fichier 92"
-Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2014,103.6,179.841,"budget-mesrs-2015, page du fichier 102"
-Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2015,110.0,182.338,"budget-mesrs-2016, page du fichier 100"
-Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2016,110.0,175.79,"budget-mesrs-2017, p. 91"
-Bourses à l'étranger,prévision de l'année (« تقديرات »),2013,34.0,62.253,"budget-mesrs-2013-gbo, p. 57"
-Bourses à l'étranger,prévision de l'année (« تقديرات »),2014,30.0,52.078,"budget-mesrs-2014-gbo, page du fichier 92"
-Bourses à l'étranger,prévision de l'année (« تقديرات »),2015,30.0,49.728,"budget-mesrs-2015, page du fichier 102"
-Bourses à l'étranger,prévision de l'année (« تقديرات »),2016,30.0,47.943,"budget-mesrs-2016, page du fichier 100"
-Bourses à l'étranger,prévision de l'année (« تقديرات »),2017,29.0,44.003,"budget-mesrs-2017, p. 91"
-Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2012,32.0,62.174,"budget-mesrs-2013-gbo, p. 57"
-Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2013,34.0,62.253,"budget-mesrs-2014-gbo, page du fichier 92"
-Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2014,30.0,52.078,"budget-mesrs-2015, page du fichier 102"
-Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2015,30.0,49.728,"budget-mesrs-2016, page du fichier 100"
-Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2016,30.0,47.943,"budget-mesrs-2017, p. 91"
+Lieu,Colonne,Année,MD courants,% de la dépense de l'État,Source
+Bourses en Tunisie,prévision de l'année (« تقديرات »),2013,97.8,0.444,"budget-mesrs-2013-gbo, p. 57"
+Bourses en Tunisie,prévision de l'année (« تقديرات »),2014,103.6,0.461,"budget-mesrs-2014-gbo, page du fichier 92"
+Bourses en Tunisie,prévision de l'année (« تقديرات »),2015,100.0,0.449,"budget-mesrs-2015, page du fichier 102"
+Bourses en Tunisie,prévision de l'année (« تقديرات »),2016,110.0,0.456,"budget-mesrs-2016, page du fichier 100"
+Bourses en Tunisie,prévision de l'année (« تقديرات »),2017,130.0,0.476,"budget-mesrs-2017, p. 91"
+Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2012,86.0,0.449,"budget-mesrs-2013-gbo, p. 57"
+Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2013,97.8,0.444,"budget-mesrs-2014-gbo, page du fichier 92"
+Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2014,103.6,0.461,"budget-mesrs-2015, page du fichier 102"
+Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2015,110.0,0.494,"budget-mesrs-2016, page du fichier 100"
+Bourses en Tunisie,"loi de finances, reprise au budget suivant (« ق . م »)",2016,110.0,0.456,"budget-mesrs-2017, p. 91"
+Bourses à l'étranger,prévision de l'année (« تقديرات »),2013,34.0,0.154,"budget-mesrs-2013-gbo, p. 57"
+Bourses à l'étranger,prévision de l'année (« تقديرات »),2014,30.0,0.134,"budget-mesrs-2014-gbo, page du fichier 92"
+Bourses à l'étranger,prévision de l'année (« تقديرات »),2015,30.0,0.135,"budget-mesrs-2015, page du fichier 102"
+Bourses à l'étranger,prévision de l'année (« تقديرات »),2016,30.0,0.124,"budget-mesrs-2016, page du fichier 100"
+Bourses à l'étranger,prévision de l'année (« تقديرات »),2017,29.0,0.106,"budget-mesrs-2017, p. 91"
+Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2012,32.0,0.167,"budget-mesrs-2013-gbo, p. 57"
+Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2013,34.0,0.154,"budget-mesrs-2014-gbo, page du fichier 92"
+Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2014,30.0,0.134,"budget-mesrs-2015, page du fichier 102"
+Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2015,30.0,0.135,"budget-mesrs-2016, page du fichier 100"
+Bourses à l'étranger,"loi de finances, reprise au budget suivant (« ق . م »)",2016,30.0,0.124,"budget-mesrs-2017, p. 91"

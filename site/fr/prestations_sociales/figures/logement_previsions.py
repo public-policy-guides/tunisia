@@ -1,10 +1,11 @@
 """Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de
-finances, 2011-2020 : figure riche (dinars courants, dinars de 2025).
+finances, 2011-2020 : figure riche (part des recettes de l'État).
 
 Les montants sont lus dans le tableau des recettes des fonds spéciaux du Trésor de chaque loi de
 finances (relevé `releves/log-previsions.csv` : loi, clé de citation, page, ancre du registre
-replié du chapitre). Les dinars de 2025 sont calculés avec l'indice du précis
-(`scripts/dinars_constants.py`). Aucune valeur n'est calculée en dinars courants.
+replié du chapitre). Chaque prévision est rapportée aux recettes totales réalisées de l'État de
+la même année (série `budget-recettes-totales`) : un agrégat budgétaire se lit en part, jamais en
+monnaie constante (règle du 19/12). Aucune valeur n'est calculée en dinars courants.
 
     fig_prev.figure(caption=…, note_lecture=…)
 """
@@ -20,11 +21,11 @@ import pandas as pd  # noqa: E402
 
 ICI = Path(__file__).resolve().parent
 sys.path.insert(0, str(ICI.parents[3] / "scripts"))
-import dinars_constants  # noqa: E402
 import figtools  # noqa: E402
 
 RELEVE = ICI.parent / "releves" / "log-previsions.csv"
 SLUG = "fig_log_previsions"
+SERIE_RECETTES = "budget-recettes-totales"
 BLEU, GRIS = "#08519c", "#657487"
 
 
@@ -37,10 +38,9 @@ def _nb(v: float, dec: int = 0) -> str:
 
 def donnees() -> pd.DataFrame:
     d = pd.read_csv(RELEVE, dtype={"remarque": str}).fillna({"remarque": ""})
-    ipc = dinars_constants.ipc()
-    base = dinars_constants.ANNEE_BASE
-    d[f"prevision_md_{base}"] = [round(v * ipc[base] / ipc[a], 1)
-                                 for a, v in zip(d["annee"], d["prevision_md"])]
+    rec = figtools.series(SERIE_RECETTES).set_index("annee")["recettes_totales_MDT"]
+    d["recettes_etat_md"] = d["annee"].map(rec)
+    d["part_recettes_etat_pct"] = (100 * d["prevision_md"] / d["recettes_etat_md"]).round(3)
     return d
 
 
@@ -50,11 +50,13 @@ def _vue(d: pd.DataFrame, col: str, ylabel: str):
         revise = "révisée" in r
         (b,) = ax.bar(a, v, width=0.65, color="white" if revise else BLEU, edgecolor=BLEU,
                       hatch="//" if revise else None, lw=1)
-        ax.annotate(_nb(v), (a, v), xytext=(0, 3), textcoords="offset points", ha="center",
+        ax.annotate(_nb(v, 2), (a, v), xytext=(0, 3), textcoords="offset points", ha="center",
                     fontsize=8)
-        figtools.infobulle(b, f"{a} : {_nb(v, 1)} MD" + (" (prévision révisée)" if revise else ""))
+        figtools.infobulle(b, f"{a} : {_nb(v, 3)} % des recettes de l'État"
+                           + (" (prévision révisée)" if revise else ""))
     ax.set_xticks(list(d["annee"]))
     ax.set_ylabel(figtools.fig_text(ylabel))
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
     ax.grid(axis="y", color="#d7dce2", lw=0.8)
     ax.set_axisbelow(True)
     ax.spines[["top", "right"]].set_visible(False)
@@ -65,19 +67,19 @@ def _vue(d: pd.DataFrame, col: str, ylabel: str):
 
 def vues():
     d = donnees()
-    base = dinars_constants.ANNEE_BASE
-    return [("Dinars courants", _vue(d, "prevision_md", "millions de dinars courants")),
-            (f"Dinars de {base}", _vue(d, f"prevision_md_{base}", f"millions de dinars de {base}"))]
+    return [("Part des recettes de l'État", _vue(d, "part_recettes_etat_pct",
+                                                  "% des recettes totales réalisées de l'État"))]
 
 
 def figure(caption: str, note_lecture: str | None = None) -> None:
     d = donnees()
-    base = dinars_constants.ANNEE_BASE
     sources = " ; ".join(f"{l} [@{c}, p. {p}]" for l, c, p in zip(d["loi"], d["cle"], d["page"]))
     figtools.figure_tabs(
-        vues(), d.drop(columns=["ancre"]), *dinars_constants.SERIES_IPC, slug=SLUG,
+        vues(), d.drop(columns=["ancre"]), SERIE_RECETTES, slug=SLUG,
         caption=caption, note_lecture=note_lecture,
         sources_md=f"Tableau des recettes des fonds spéciaux du Trésor : {sources}.",
         colonnes_table={"annee": "Budget", "prevision_md": "MD courants",
-                        f"prevision_md_{base}": f"MD de {base}", "loi": "Loi de finances",
+                        "part_recettes_etat_pct": "% des recettes de l'État",
+                        "recettes_etat_md": "Recettes totales réalisées de l'État (MD)",
+                        "loi": "Loi de finances",
                         "page": "Page", "remarque": "Remarque"})

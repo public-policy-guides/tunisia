@@ -1,17 +1,17 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
-# séries (tunisia_data) : ipc-longue-periode, bct-ipc-base2015
-# sources (citation) : @bct-ra; @ins-annuaire
-# fiches : sources/bct-archives.md
-# méthode/hypothèses : DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
-# note : Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de finances, 2011-2020, en millions de dinars courants et de 2025
-annee,prevision_md,loi,cle,page,remarque,prevision_md_2025
-2011,32,"loi n° 2010-58, loi de finances pour 2011",lf-2011,3482,,74.0
-2012,25,"loi n° 2012-1, loi de finances complémentaire pour 2012",lfc-2012,938,prévision révisée,54.8
-2013,20,"loi n° 2012-27, loi de finances pour 2013",lf-2013,33,,41.3
-2014,20,"loi n° 2013-54, loi de finances pour 2014",lf-2014,3704,,39.2
-2015,25,"loi n° 2014-59, loi de finances pour 2015",lf-2015,3478,,46.7
-2016,10,"loi n° 2015-53, loi de finances pour 2016",lf-2016,3628,édition arabe,18.0
-2017,58,"loi n° 2016-78, loi de finances pour 2017",lf-2017,3856,,99.2
-2018,38,"loi n° 2017-66, loi de finances pour 2018",lf-2018,4297,,60.5
-2019,38,"loi n° 2018-56, loi de finances pour 2019",loi2018-56-lf2019-ar,5474,édition arabe,56.7
-2020,38,"loi n° 2019-78, loi de finances pour 2020",lf-2020,4717,édition arabe,53.6
+# séries (tunisia_data) : budget-recettes-totales
+# sources (citation) : @minfin-recettes-fiscales; @minfin-recettes-non-fiscales-xls
+# fiches : 
+# méthode/hypothèses : 
+# note : Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de finances, 2011-2020, en part des recettes totales réalisées de l'État
+annee,prevision_md,loi,cle,page,remarque,recettes_etat_md,part_recettes_etat_pct
+2011,32,"loi n° 2010-58, loi de finances pour 2011",lf-2011,3482,,16753.1,0.191
+2012,25,"loi n° 2012-1, loi de finances complémentaire pour 2012",lfc-2012,938,prévision révisée,18488.4,0.135
+2013,20,"loi n° 2012-27, loi de finances pour 2013",lf-2013,33,,19992.5,0.1
+2014,20,"loi n° 2013-54, loi de finances pour 2014",lf-2014,3704,,20360.2,0.098
+2015,25,"loi n° 2014-59, loi de finances pour 2015",lf-2015,3478,,20185.8,0.124
+2016,10,"loi n° 2015-53, loi de finances pour 2016",lf-2016,3628,édition arabe,21245.2,0.047
+2017,58,"loi n° 2016-78, loi de finances pour 2017",lf-2017,3856,,23891.4,0.243
+2018,38,"loi n° 2017-66, loi de finances pour 2018",lf-2018,4297,,27942.3,0.136
+2019,38,"loi n° 2018-56, loi de finances pour 2019",loi2018-56-lf2019-ar,5474,édition arabe,32366.8,0.117
+2020,38,"loi n° 2019-78, loi de finances pour 2020",lf-2020,4717,édition arabe,30652.9,0.124

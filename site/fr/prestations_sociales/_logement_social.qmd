@@ -564,28 +564,30 @@ from figures import logement_previsions as fig_prev
 
 fig_prev.figure(
     caption=("Prévisions de recettes du fonds de promotion du logement pour les salariés dans les "
-             "lois de finances, 2011-2020, en millions de dinars courants et de 2025"),
+             "lois de finances, 2011-2020, en part des recettes totales réalisées de l'État"),
     note_lecture=("Montants du tableau des recettes des fonds spéciaux du Trésor de chaque loi de "
                   "finances initiale ; 2012 (hachures) : prévision révisée par la loi de finances "
                   "complémentaire. Prévisions des ressources du fonds, non produit brut de la "
-                  "contribution. Onglet « Dinars de 2025 » : valeurs calculées avec l'indice des prix "
-                  "du précis."))
+                  "contribution. Chaque prévision est rapportée aux recettes totales réalisées de "
+                  "l'État de la même année : numérateur voté, dénominateur réalisé, la part situe le "
+                  "poids du fonds. Les montants en millions de dinars courants sont dans les données "
+                  "et au tableau qui suit."))
 ```
 
 :::: {.chronologie-repliable titre="Prévisions de recettes du fonds : tableau, 2011-2020"}
 
-| Budget | Prévision de recettes<br>(MD courants) | Prévision<br>(MD de 2025) | Loi de finances |
-|:---|---:|---:|:---|
-| 2011 | 32 | 74 | [LF 2011, p. 3482](#r-log-prev-2011) |
-| 2012 | 25 | 55 | [LFC 2012, p. 938](#r-log-prev-2012) (prévision révisée) |
-| 2013 | 20 | 41 | [LF 2013, p. 33](#r-log-prev-2013) |
-| 2014 | 20 | 39 | [LF 2014, p. 3704](#r-log-prev-2014) |
-| 2015 | 25 | 47 | [LF 2015, p. 3478](#r-log-prev-2015) |
-| 2016 | 10 | 18 | [LF 2016, p. 3628](#r-log-prev-2016) |
-| 2017 | 58 | 99 | [LF 2017, p. 3856](#r-log-prev-2017) |
-| 2018 | 38 | 61 | [LF 2018, p. 4297](#r-log-prev-2018) |
-| 2019 | 38 | 57 | [LF 2019, p. 5474](#r-log-prev-2019) |
-| 2020 | 38 | 54 | [LF 2020, p. 4717](#r-log-prev-2020) |
+| Budget | Prévision de recettes<br>(MD courants) | Loi de finances |
+|:---|---:|:---|
+| 2011 | 32 | [LF 2011, p. 3482](#r-log-prev-2011) |
+| 2012 | 25 | [LFC 2012, p. 938](#r-log-prev-2012) (prévision révisée) |
+| 2013 | 20 | [LF 2013, p. 33](#r-log-prev-2013) |
+| 2014 | 20 | [LF 2014, p. 3704](#r-log-prev-2014) |
+| 2015 | 25 | [LF 2015, p. 3478](#r-log-prev-2015) |
+| 2016 | 10 | [LF 2016, p. 3628](#r-log-prev-2016) |
+| 2017 | 58 | [LF 2017, p. 3856](#r-log-prev-2017) |
+| 2018 | 38 | [LF 2018, p. 4297](#r-log-prev-2018) |
+| 2019 | 38 | [LF 2019, p. 5474](#r-log-prev-2019) |
+| 2020 | 38 | [LF 2020, p. 4717](#r-log-prev-2020) |
 
 : Prévisions de recettes du fonds de promotion du logement pour les salariés dans les lois de finances, 2011-2020, en millions de dinars courants : tableau des recettes des fonds spéciaux du Trésor : provenance de @fig-log-previsions {#tbl-log-previsions .controle-source}
 

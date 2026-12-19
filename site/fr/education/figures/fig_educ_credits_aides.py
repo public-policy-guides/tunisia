@@ -2,9 +2,10 @@
 de l'enseignement supérieur.
 
 Les montants sont ceux du figdata `figdata/fig_educ_aides_dinars_constants.csv` (relevés ligne
-à ligne, avec clé de citation et page, dans `fig_educ_aides_dinars_constants.py`, qui calcule
-aussi les dinars de 2023). `donnees()` en extrait deux figdata propres aux figures, avec leur
-en-tête de provenance ; `vues_*()` les lisent ; `fig_educ_depense.onglets` les met en onglets.
+à ligne, avec clé de citation et page, dans `fig_educ_aides_dinars_constants.py`). `donnees()` en
+extrait deux figdata propres aux figures, avec leur en-tête de provenance, et rapporte chaque
+crédit à la dépense réalisée de l'État hors dette de l'année (série `budget-vote-realise`) : un
+agrégat budgétaire se lit en part, jamais en monnaie constante (règle du 19/12) ; `vues_*()` les lisent ; `fig_educ_depense.onglets` les met en onglets.
 Aucune valeur saisie ici. Relancer après une correction des relevés :
 
     .venv/bin/python site/fr/education/figures/fig_educ_aides_dinars_constants.py
@@ -33,12 +34,17 @@ FIGDATA = ICI.parent / "figdata"
 SOURCE = FIGDATA / "fig_educ_aides_dinars_constants.csv"
 CANTINES = "fig_educ_cantines_credits"
 BOURSES = "fig_educ_credits_bourses"
-IPC = ("@bct-ra", "@ins-annuaire")
-COLONNES = {"montant_courant": "MD courants", "montant_dinars_2023": "MD de 2023"}
+SERIE_DEPENSES = "budget-vote-realise"
+PART = "% de la dépense de l'État"
+COLONNES = {"montant_courant": "MD courants", "part_depense_etat": PART}
 
 
 def _lire() -> pd.DataFrame:
-    return pd.read_csv(SOURCE, comment="#")
+    d = pd.read_csv(SOURCE, comment="#")
+    dep = figtools.series(SERIE_DEPENSES)
+    dep = dep[dep["etat"].astype(str) == "realise"].set_index("annee")["total_hors_dette_MDT"]
+    d["part_depense_etat"] = (100 * d["montant_courant"] / d["annee_indice"].map(dep)).round(3)
+    return d
 
 
 def _cles(textes) -> list[str]:
@@ -46,10 +52,10 @@ def _cles(textes) -> list[str]:
 
 
 def _ecrire(slug: str, df: pd.DataFrame, caveats: list[str], note: str) -> None:
-    cles = _cles(df["Source"]) + [c.lstrip("@") for c in IPC]
+    cles = _cles(df["Source"]) + ["minfin-repartition-depenses-xls"]
     head = [
         "# Figure-data du précis socio-fiscal tunisien",
-        "# séries (tunisia_data) : ipc-longue-periode",
+        f"# séries (tunisia_data) : {SERIE_DEPENSES}",
         f"# sources (citation) : {', '.join('@' + k for k in cles)}",
         "# fiches : site/fr/education/figures/fig_educ_aides_dinars_constants.py",
         f"# méthode/hypothèses : {'. '.join(caveats)}",
@@ -73,7 +79,8 @@ def donnees() -> None:
              "lignes que les trois tracées",
              "2018 : le tableau de l'annexe de la loi de finances porte des lignes décalées, valeur de "
              "l'office non établie",
-             "MD de 2023 : montant courant × IPC 2023 / IPC de l'année (indice du précis, base 1970)"],
+             "% de la dépense de l'État : crédit voté rapporté à la dépense réalisée de l'État hors "
+             "service de la dette de la même année ; numérateur voté, dénominateur réalisé"],
             "Cantines et foyers scolaires : crédits de l'État, 2013-2020")
     b = d[d["tableau"].eq("credits")].copy()
     b["Lieu"] = b["grandeur"].str.split(",").str[0].str.replace("bourses ", "Bourses ", regex=False)
@@ -86,7 +93,8 @@ def donnees() -> None:
              "Pour une année, deux colonnes de deux budgets : la prévision du budget de l'année "
              "(« تقديرات ») et la loi de finances de l'année, reprise par le budget suivant (« ق . م »)",
              "Les prêts universitaires, de 1 à 5 MD, ne sont pas tracés : voir le tableau replié",
-             "MD de 2023 : montant courant × IPC 2023 / IPC de l'année (indice du précis, base 1970)"],
+             "% de la dépense de l'État : crédit voté rapporté à la dépense réalisée de l'État hors "
+             "service de la dette de la même année ; numérateur voté, dénominateur réalisé"],
             "Crédits des bourses universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017")
 
 
@@ -110,7 +118,7 @@ def _vue_cantines(d: pd.DataFrame, col: str, ylabel: str):
             h = v(m, g, a)
             ax.bar(x, h, bottom=bas, width=0.38, color=coul)
             bas += h
-        ax.annotate(_nb(tot), (x, tot), xytext=(0, 3), textcoords="offset points",
+        ax.annotate(_nb(tot, 2), (x, tot), xytext=(0, 3), textcoords="offset points",
                     ha="center", fontsize=7.5)
     for a in sorted(o["Année"].unique()):
         x = a + 0.2 if a in set(m["Année"]) else a
@@ -119,11 +127,12 @@ def _vue_cantines(d: pd.DataFrame, col: str, ylabel: str):
             h = v(o, g, a)
             ax.bar(x, h, bottom=bas, width=0.38, color=coul, hatch="//", edgecolor="white", lw=0.3)
             bas += h
-        ax.annotate(_nb(v(o, "total", a)), (x, bas), xytext=(0, 3), textcoords="offset points",
+        ax.annotate(_nb(v(o, "total", a), 2), (x, bas), xytext=(0, 3), textcoords="offset points",
                     ha="center", fontsize=7.5)
     ax.annotate(figtools.fig_text("non établi"), (2018, 0), xytext=(0, 4), textcoords="offset points",
                 ha="center", fontsize=7.5, color=GRIS, rotation=90, va="bottom")
     _habille(ax, ylabel, 2013, 2020, pas=1)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda y, _: f"{y:g}".replace(".", ",")))
     poignees = [Patch(facecolor="white", edgecolor=GRIS, label=figtools.fig_text(
         "Ministère : total des interventions"))]
     poignees += [Patch(color=c, label=figtools.fig_text(f"dont {g}")) for g, c in DONT]
@@ -138,8 +147,7 @@ def _vue_cantines(d: pd.DataFrame, col: str, ylabel: str):
 
 def vues_cantines():
     d = fd.lire(CANTINES)
-    return [("Dinars courants", _vue_cantines(d, "MD courants", "millions de dinars courants")),
-            ("Dinars de 2023", _vue_cantines(d, "MD de 2023", "millions de dinars de 2023"))]
+    return [("Part de la dépense de l'État", _vue_cantines(d, PART, "% de la dépense de l'État hors dette (réalisée)"))]
 
 
 # --------------------------------------------------------------------------- bourses
@@ -156,8 +164,9 @@ def _vue_bourses(d: pd.DataFrame, col: str, ylabel: str):
                     mfc=mfc or coul)
             for a, y in s.items():
                 (pt,) = ax.plot([a], [y], ls="none", marker="o", ms=5, color=coul, mfc=mfc or coul)
-                figtools.infobulle(pt, f"{a} · {lieu}, {colonne} : {_nb(y)} MD")
+                figtools.infobulle(pt, f"{a} · {lieu}, {colonne} : {_nb(y, 3)} % de la dépense de l'État")
     _habille(ax, ylabel, 2012, 2017, pas=1)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda y, _: f"{y:g}".replace(".", ",")))
     poignees = [Line2D([], [], color=c, lw=2, label=figtools.fig_text(lieu)) for lieu, c in LIEUX]
     poignees += [Line2D([], [], color=GRIS, ls="-", marker="o", label=figtools.fig_text(
                      "prévision du budget de l'année")),
@@ -171,8 +180,7 @@ def _vue_bourses(d: pd.DataFrame, col: str, ylabel: str):
 
 def vues_bourses():
     d = fd.lire(BOURSES)
-    return [("Dinars courants", _vue_bourses(d, "MD courants", "millions de dinars courants")),
-            ("Dinars de 2023", _vue_bourses(d, "MD de 2023", "millions de dinars de 2023"))]
+    return [("Part de la dépense de l'État", _vue_bourses(d, PART, "% de la dépense de l'État hors dette (réalisée)"))]
 
 
 if __name__ == "__main__":
