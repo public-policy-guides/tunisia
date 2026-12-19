@@ -1,0 +1,13 @@
+# Relevé : Fonds national de l'emploi et fonds de la formation au budget de l'État, 2011-2025.
+# Valeurs lues (jamais calculées) dans le tableau des comptes spéciaux du Trésor des lois de finances
+# (prévisions), les rapports du ministère des Finances sur le budget de l'État (dotations) et les lois
+# de règlement (excédents transférés). Transcrit du tableau tbl-mt-pe-fne-lf de _politiques_emploi.qmd
+# (19/12/2026). Pages des lois de finances 2012-2020 non relevées (TODO documentaliste du chapitre).
+source: tbl-mt-pe-fne-lf
+colonnes:
+  annee: exercice
+  mesure: fne_prevision_lf | formation_prevision_lf | fne_dotation_rapport | fne_excedent_transfere
+  valeur_md: millions de dinars courants
+  cle: clé de citation
+  page: page ou article
+  remarque: réserve de la source

@@ -384,7 +384,7 @@ Les sigles sont ceux de l'usage : CRVA, contrat de réinsertion dans la vie acti
 | [décret gouvernemental n° 2019-542](#r-mt-pe-indemnites-2019) (juillet 2019) |  |  | 200, stages en cours compris | 150, contrats en cours compris | 200 |  | la moitié du salaire net, 400 au plus | 150 (diplômés du supérieur ou brevet de technicien supérieur) ; 100 (autres) |
 | [décret n° 2023-461](#r-mt-pe-indemnites-2023) (juin 2023) |  | 300 |  |  |  |  |  |  |
 
-: Indemnité mensuelle versée par l'État au bénéficiaire, par programme, en dinars, 2009-2023 {#tbl-mt-pe-indemnites}
+: Indemnité mensuelle versée par l'État au bénéficiaire, par programme, en dinars, 2009-2023 {#tbl-mt-pe-indemnites .tableau-prose}
 
 Chaque ligne ne porte que les montants que le texte fixe ou modifie ; une case vide laisse le montant antérieur inchangé, en l'état des textes identifiés. Dans le CIVP de 2019, comme dans FORSATI et le contrat de service civil, et dans le contrat de réinsertion de 2023, l'indemnité est majorée de 50 dinars pour les personnes handicapées. Le contrat emploi-solidarité sert de 150 à 250 dinars par mois aux diplômés et 130 dinars au plus aux autres bénéficiaires (@sec-mt-pe-ces) ; le CIDES, 150 dinars, majorés de 50 dinars hors du gouvernorat de résidence, auxquels s'ajoute une prime de recrutement de 1 000 dinars versée à l'entreprise (@sec-mt-pe-2009). Pour le contrat de réinsertion recréé en 2023, l'entreprise d'accueil verse en outre une indemnité complémentaire de 300 dinars au moins (@sec-mt-pe-renvoi).
 
@@ -1132,6 +1132,35 @@ Le total du tableau passe de 94,5 MD en 1994 à 285,9 MD en 2008 dans sa derniè
 <!-- TODO (rédacteur) : remplacer par un tableau engendré, une fois les prévisions des comptes
 spéciaux versées en série dans l'entrepôt (note, annexe C). -->
 
+Le @fig-mt-pe-fne-lf trace ces montants en dinars courants et en dinars de 2025 ; le tableau qui suit en donne la source, année par année.
+
+```{python}
+#| label: fig-mt-pe-fne-lf
+#| echo: false
+#| output: asis
+import sys
+from pathlib import Path
+sys.path.insert(0, ".")
+sys.path.insert(0, str(Path.cwd().parents[2] / "scripts"))
+from figures import fne_budget as fne
+
+fne.figure(
+    caption=("Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, "
+             "2011-2025 : prévisions des lois de finances et dotations des rapports sur le "
+             "budget, en millions de dinars courants et de 2025"),
+    note_lecture=("Ce sont des prévisions et des dotations, non des dépenses exécutées. Barres "
+                  "bleues pleines : prévision du Fonds national de l'emploi au tableau des comptes "
+                  "spéciaux du Trésor de la loi de finances (2011-2020) ; barres hachurées : dotation "
+                  "du Fonds citée par le rapport du ministère des Finances sur le budget (2022, "
+                  "2024, 2025), qui ne se raccorde pas à la série précédente ; barres grises : "
+                  "prévision du fonds de la formation. Aucune valeur n'est établie pour 2021 et "
+                  "2023, ni pour le fonds de la formation en 2016. Les excédents transférés au "
+                  "budget par les lois de règlement (2016-2018) sont des soldes accumulés : ils sont "
+                  "dans les données, non tracés. Onglet « Dinars de 2025 » : valeurs calculées avec "
+                  "l'indice des prix du précis."))
+```
+
+
 | Exercice | Fonds national de l'emploi : prévision de la loi de finances | Fonds de la formation : prévision de la loi de finances | Fonds national de l'emploi : dotation au rapport sur le budget | Excédent du Fonds national de l'emploi transféré au budget | Sources |
 |---|---:|---:|---:|---:|---|
 | 2011 | 200 | 60 | | | [@lf-2011, p. 3481] |
@@ -1148,7 +1177,7 @@ spéciaux versées en série dans l'entrepôt (note, annexe C). -->
 | 2024 | | | 420,5 | | [@minfin-rapport-budget-2024, p. 159-160] |
 | 2025 | | | 420,5 | | [@minfin-rapport-budget-2025, p. 165-167] |
 
-: Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, en millions de dinars, 2011-2025 {#tbl-mt-pe-fne-lf}
+: Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, en millions de dinars, 2011-2025. Provenance de la @fig-mt-pe-fne-lf. {#tbl-mt-pe-fne-lf .controle-source}
 
 Une case vide signale une valeur qui n'est pas établie ici ; les années 2021 et 2023 n'ont aucune valeur établie. Trois précisions commandent la lecture de ce tableau.
 
@@ -1181,7 +1210,7 @@ Les rapports sur le budget citent, pour chaque exercice, les principaux postes d
 | Chèque de départ des ouvriers de chantiers | | | 30, pour environ 1 500 chèques |
 | *Budget de développement de la mission, pour mémoire* | environ 515 | 507,2 | environ 489 |
 
-: Postes de la dotation du Fonds national de l'emploi cités par les rapports sur le budget de l'État, en millions de dinars, et effectifs visés [@minfin-rapport-budget-2022, p. 115-116; @minfin-rapport-budget-2024, p. 159-160; @minfin-rapport-budget-2025, p. 165-167] {#tbl-mt-pe-fne-postes}
+: Postes de la dotation du Fonds national de l'emploi cités par les rapports sur le budget de l'État, en millions de dinars, et effectifs visés [@minfin-rapport-budget-2022, p. 115-116; @minfin-rapport-budget-2024, p. 159-160; @minfin-rapport-budget-2025, p. 165-167] {#tbl-mt-pe-fne-postes .tableau-prose}
 
 Une case vide signale un poste que le rapport de l'année ne cite pas. Entre 2022 et 2025, le poste du contrat-dignité passe de 140 MD à 41 MD, et l'effectif visé de 25 000 diplômés à environ 6 000 nouveaux contrats, tandis que celui du CIVP se maintient entre 175 et 191 MD.
 
@@ -1226,7 +1255,7 @@ L'Observatoire national de l'emploi et des qualifications (ONEQ), qui relève du
 | *Bénéficiaires en cours en fin d'année* | 70 537 | 72 002 | 96 425 | 94 989 |
 | *Sortants dans l'année* | 95 549 | 107 696 | 106 246 | 148 681 |
 
-: Nouveaux contrats par programme, 2010-2013 [@oneq-suivi-pae-2012, p. 5; @oneq-suivi-pae-2013, p. 7, 8 et 17] {#tbl-mt-pe-contrats}
+: Nouveaux contrats par programme, 2010-2013 [@oneq-suivi-pae-2012, p. 5; @oneq-suivi-pae-2013, p. 7, 8 et 17] {#tbl-mt-pe-contrats .tableau-prose}
 
 Un tiret signale un programme qui n'existe pas encore ; la case vide de 2010, une valeur qui n'est pas établie ici. Le total des nouveaux contrats imprimé par ces rapports n'est pas repris : son périmètre change entre 2012 et 2013, où il inclut le programme d'encouragement à l'emploi. Les mêmes rapports donnent la part des contrats résiliés parmi les contrats terminés : 29,1 % en 2010, 30 % en 2011 et 35,2 % en 2012 [@oneq-suivi-pae-2012].
 

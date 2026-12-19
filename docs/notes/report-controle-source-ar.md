@@ -165,3 +165,10 @@ Cliquet à 160 au 19/12.
   (→ `transport-tarifs-arretes`), `transport-ins` (→ `transport-tarifs`), `transport-scolaire`
   (→ `transport-abonnements-prix`). `.tableau-prose` : `eg-recette-moyenne`, `produits-2009-2011`, `bm-2013`
   (`_incidence`), `transport-comptes`. Compensation fr : 0 tableau brut. Cliquet à 134.
+- (19/12, après-midi) environnement : `_depense` `env-transferts` (→ `fig-env-transferts`), `env-onas-concordance`
+  (rapprochement de deux annexes) en `.controle-source`, `env-mission` en `.tableau-prose` ; `_depollution`
+  `env-fodep-previsions` (→ `fig-env-fodep`), `env-esthetique-previsions` (→ `fig-env-esthetique`) en `.controle-source`.
+  Marché du travail : `_politiques_emploi` nouvelle `fig-mt-pe-fne-lf` (relevé `releves/fne-lf.csv`, module
+  `figures/fne_budget.py`, dinars courants et de 2025) et `tbl-mt-pe-fne-lf` en `.controle-source` ; `mt-pe-fne-postes`,
+  `mt-pe-contrats`, `mt-pe-indemnites` en `.tableau-prose` ; `_negociations` `mt-non-couverts` en `.tableau-prose`
+  (majorations par round, en fourchettes : pas une série de niveaux). Cliquet à 124.
