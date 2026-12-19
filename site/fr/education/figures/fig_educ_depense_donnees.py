@@ -1,18 +1,21 @@
 """Données des figures du chapitre « La dépense d'éducation » : copie sourcée des séries.
 
 Copie, ligne à ligne, les séries d'éducation du catalogue de `tunisia-data`, lues par
-`figtools.series()` (entrepôt s'il est installé, sinon snapshot `precis/_seriescache/`) — une
+`figtools.series()` (entrepôt s'il est installé, sinon snapshot `data/seriescache/`) — une
 ligne par valeur avec sa source et sa page, la colonne `serie` nommant le relevé d'origine de la
 note documentaire — dans les figdata `figdata/fig_educ_depense_*.csv` du livre, avec leur
-en-tête de provenance et leur sidecar `.csv.yml`. Aucune valeur n'est saisie à la main ; seules s'ajoutent les conversions en
-dinars de 2023 par l'indice `ipc-longue-periode` du catalogue, et les deux parts, recalculées
+en-tête de provenance et leur sidecar `.csv.yml`. Aucune valeur n'est saisie à la main ; seules s'ajoutent les parts dans la dépense
+réalisée de l'État hors dette (série `budget-vote-realise`) des agrégats — dépense par
+ministère, masse salariale : un agrégat budgétaire se lit en part, jamais en monnaie constante
+(règle du 19/12) —, la rémunération par agent en dinars de 2023 (indice `ipc-longue-periode`,
+montant moyen par personne), et les deux parts du chapitre, recalculées
 HORS RECHERCHE (décision du 17 octobre 2026 : la recherche scientifique n'entre ni dans les
 totaux ni dans les ratios ; ses lignes identifiables sont copiées « hors total »). Les parts
 de la note, qui comprennent la recherche, ne servent plus que de contrôle de la copie. Les chunks du chapitre ne lancent PAS ce script : ils lisent les figdata qu'il a
 écrits (`fig_educ_depense.py`). Le relancer après une correction des séries (dans
 `tunisia-data`, puis `figtools.refresh_cache()`) :
 
-    uv run python precis/fr/education/figures/fig_educ_depense_donnees.py [tableaux.md]
+    uv run python site/fr/education/figures/fig_educ_depense_donnees.py [tableaux.md]
 
 L'argument facultatif reçoit les tableaux Markdown des blocs repliés du chapitre.
 """
@@ -27,7 +30,7 @@ ROOT = Path(__file__).resolve().parents[4]
 sys.path.insert(0, str(ROOT / "scripts"))
 import figtools  # noqa: E402
 
-OUT = ROOT / "precis/fr/education/figdata"
+OUT = ROOT / "site/fr/education/figdata"
 DATE = "2026-10-29"
 FICHE = "docs/notes/education-depense-2026-10-17.md, sources/education-depense-series.md"
 # Séries d'éducation du catalogue lues ici ; la colonne `serie` nomme le relevé de la note.
@@ -37,10 +40,23 @@ SERIES = ("education-depense-ministeres", "education-depense-nature", "education
           "education-boursiers-bourse-nationale")
 _RELEVES: dict[str, pd.DataFrame] = {}
 
-ipc = pd.read_csv(ROOT / "precis/_seriescache/ipc-longue-periode.csv").set_index("annee")["indice_base1970"]
+ipc = pd.read_csv(ROOT / "data/seriescache/ipc-longue-periode.csv").set_index("annee")["indice_base1970"]
 IPC23 = ipc[2023]
 # PIB nominal (millions de dinars) de la série dont la note tire sa part du PIB
-DENOM = pd.read_csv(ROOT / "precis/_seriescache/denominateurs-depenses-etat-pib.csv").set_index("annee")
+DENOM = pd.read_csv(ROOT / "data/seriescache/denominateurs-depenses-etat-pib.csv").set_index("annee")
+# Agrégats (dépense par ministère, masse salariale) : part de la dépense réalisée de l'État hors
+# service de la dette de la même année, jamais en monnaie constante (règle du 19/12).
+SERIE_DEPENSES = "budget-vote-realise"
+PART = "Part de la dépense de l'État hors dette (%)"
+PART_CAVEAT = ("part de la dépense de l'État : montant rapporté à la dépense réalisée de l'État hors "
+               "service de la dette de la même année (budget-vote-realise, ministère des Finances)")
+_dep = figtools.series(SERIE_DEPENSES)
+DEPENSES = _dep[_dep["etat"].astype(str) == "realise"].set_index("annee")["total_hors_dette_MDT"]
+
+
+def part_etat(milliers: float, annee: int):
+    """Part (%) d'un montant en milliers de dinars dans la dépense de l'État hors dette."""
+    return round(100 * milliers / (DEPENSES[annee] * 1000), 3) if annee in DEPENSES.index else ""
 HORS_TOTAL = "hors total (recherche)"
 
 
@@ -132,11 +148,11 @@ def main() -> None:
                     "Périmètre": HORS_TOTAL if cle == "recherche-scientifique" else "",
                     "Titre": "gestion" if titre == "gestion" else "développement",
                     "Montant (milliers D courants)": int(r.valeur),
-                    "Montant (milliers D de 2023)": round(r.valeur * IPC23 / ipc[int(r.annee)]),
+                    PART: part_etat(r.valeur, int(r.annee)),
                     "Stade": stade(r.source), "Édition": edition(r.source),
                     "Tableau": tab, "Page": int(r.page), "Source": r.source})
     mins = pd.DataFrame(rows).sort_values(["Titre", "Ministère", "Année"], ascending=[False, True, True])
-    ecrire("fig_educ_depense_ministeres", mins, ["ins-annuaire-statistique", "bct-ra", "ins-annuaire"], [
+    ecrire("fig_educ_depense_ministeres", mins, ["ins-annuaire-statistique", "minfin-repartition-depenses-xls"], [
         "INS, Annuaire statistique de la Tunisie, chapitre 16, tableaux 16.8 (gestion hors intérêts) et 16.10 "
         "(développement hors principal de la dette), source citée : ministère des Finances",
         "pour chaque année, édition la plus récente qui la contient ; stade lu dans la position de l'année "
@@ -148,10 +164,10 @@ def main() -> None:
         "2009, deux segments jamais chaînés ; 2017 provisoire, au-dessus du réalisé 2018",
         "lignes de la recherche scientifique (2005-2023) : hors total ; la recherche n'entre dans "
         "aucun total ni aucune part du chapitre, elle n'est pas tracée sur la figure",
-        "dinars de 2023 : indice des prix ipc-longue-periode (base 1970), rapport de l'indice 2023 à "
-        "celui de l'année"],
+        PART_CAVEAT],
         "Dépense de l'État par ministère, gestion et développement, 1997-2023, en milliers de dinars "
-        "courants et de 2023", series=["education-depense-ministeres", "ipc-longue-periode"])
+        "courants et en part de la dépense de l'État hors dette",
+        series=["education-depense-ministeres", SERIE_DEPENSES])
 
     # tableau replié : large
     w = mins.pivot_table(index="Année", columns=["Ministère", "Titre"],
@@ -303,7 +319,7 @@ def main() -> None:
         for r in d.itertuples():
             rows.append({"Série": nom, "Période": str(int(r.annee)), "Valeur": int(r.valeur),
                          "Unité": "milliers de dinars courants",
-                         "Valeur en milliers D de 2023": round(r.valeur * IPC23 / ipc[int(r.annee)]),
+                         "Valeur en milliers D de 2023": "", PART: part_etat(r.valeur, int(r.annee)),
                          "Édition": edition(r.source), "Page": int(r.page), "Source": r.source})
     # agents de la fonction publique du ministère (INS, base INSAF) : annexes annuelles jusqu'en
     # 2017, rapport d'août 2026 depuis 2018 (l'édition la plus récente pour 2018-2020, où les
@@ -365,11 +381,12 @@ def main() -> None:
         "la même année, seulement les années où les deux existent (ni 2013, 2018, 2019, 2021) ; Éducation "
         "2010 exclue, le tableau 16.9 y comprenant la formation professionnelle ; ni rémunération "
         "d'enseignant ni équivalent temps plein",
-        "dinars de 2023 : indice des prix ipc-longue-periode (base 1970)"],
+        "dinars de 2023 (rémunération par agent seulement, montant moyen par personne) : indice des "
+        "prix ipc-longue-periode (base 1970)", PART_CAVEAT + " (masse salariale)"],
         "Enseignants du public par cycle (1995-1996 à 2023-2024), rémunérations des ministères "
         "(2001-2023), agents des ministères (2010-2025) et rémunération par agent (2010-2023)",
         series=["education-effectifs-annuaire", "education-depense-nature",
-                "education-personnels-fonction-publique", "ipc-longue-periode"])
+                "education-personnels-fonction-publique", "ipc-longue-periode", SERIE_DEPENSES])
 
     md.append("\n## Tableau enseignants\n")
     e1, e2, e3 = (lire(k).set_index("annee") for k in ("enseignants-public-premier-cycle-base",
@@ -424,7 +441,7 @@ def main() -> None:
                      ("programme-esrs-recherche-scientifique", "ES P2"), ("programme-esrs-services-universitaires", "ES P3"),
                      ("programme-esrs-pilotage", "ES P4"), ("programme-fpe-formation-professionnelle", "FPE")):
         d = lire(cle)
-        md.append(f"| {nom} | " + " | ".join(f"{nb(r.valeur)} | {nb(r.valeur * IPC23 / ipc[int(r.annee)])}" for r in d.itertuples()) + f" | p. {d.page.iloc[0]} |")
+        md.append(f"| {nom} | " + " | ".join(f"{nb(r.valeur)}" for r in d.itertuples()) + f" | p. {d.page.iloc[0]} |")
     md.append("\n## Ménages\n")
     a = lire("menages-depense-education-par-personne"); b = lire("menages-coefficient-budgetaire-education")
     for r, q in zip(a.itertuples(), b.itertuples()):

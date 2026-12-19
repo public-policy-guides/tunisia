@@ -105,11 +105,11 @@ L'édition 1998-2002 de l'*Annuaire* porte, au tableau 16.8, des libellés déca
 
 ## La dépense par ministère, 1997-2023 {#sec-educ-depense-ministeres}
 
-La dépense de gestion du ministère de l'Éducation passe de **956 millions de dinars courants en 1997 à 6 526 millions en 2023** (chiffre provisoire), soit de 3 078 à 6 526 millions de dinars de 2023 ; celle de l'Enseignement supérieur, de 204 à 1 857 millions de dinars courants (657 à 1 857 millions de dinars de 2023) (@fig-educ-depense-ministeres). Les lignes sont celles de l'*Annuaire statistique*, dont les périmètres changent (@tbl-educ-perimetre) ; la ligne de la recherche scientifique, hors total, n'est pas tracée.
+La dépense de gestion du ministère de l'Éducation passe de **956 millions de dinars courants en 1997 à 6 526 millions en 2023** (chiffre provisoire), soit de 18,1 % à 13,4 % de la dépense réalisée de l'État hors dette ; celle de l'Enseignement supérieur, de 204 à 1 857 millions de dinars courants (3,9 % puis 3,8 %) (@fig-educ-depense-ministeres). Les lignes sont celles de l'*Annuaire statistique*, dont les périmètres changent (@tbl-educ-perimetre) ; la ligne de la recherche scientifique, hors total, n'est pas tracée.
 
 ```{python}
 #| label: fig-educ-depense-ministeres
-#| fig-cap: "Dépense de l'État par ministère : gestion et développement, en dinars courants et en dinars de 2023, 1997-2023."
+#| fig-cap: "Dépense de l'État par ministère : gestion et développement, en dinars courants, et gestion en part de la dépense de l'État hors dette, 1997-2023."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -117,10 +117,10 @@ from figures import fig_educ_depense as fd
 fd.onglets(
     fd.vues_ministeres(), "fig_educ_depense_ministeres",
     caption=("Dépense de l'État par ministère, 1997-2023 : gestion et développement, en millions de "
-             "dinars courants et de 2023"),
+             "dinars courants, et gestion en part de la dépense de l'État hors dette"),
     source=("Source : [@ins-annuaire-statistique], tableaux 16.8 (gestion) et 16.10 (développement), "
-            "édition et page de chaque année dans l'onglet « Données » ; dinars de 2023 : indice des "
-            "prix à la consommation [@bct-ra; @ins-annuaire]"),
+            "édition et page de chaque année dans l'onglet « Données » ; dépense réalisée de l'État hors "
+            "service de la dette : ministère des Finances [@minfin-repartition-depenses-xls]"),
     note_lecture=(
         "Chaque ligne est celle d'un ministère dans l'*Annuaire statistique*. Les traits verticaux "
         "marquent les changements de périmètre : la formation professionnelle est dans l'Éducation "
@@ -175,7 +175,7 @@ fd.onglets(
 
 : Dépense de l'État par ministère, gestion (G, tableau 16.8) et développement (D, tableau 16.10), en milliers de dinars courants, 1997-2023 ; recherche hors total : provenance de @fig-educ-depense-ministeres {#tbl-educ-ministeres .controle-source}
 
-Source : [@ins-annuaire-statistique]. « - » : tiret imprimé dans la source ; case vide : la ligne n'existe pas dans l'édition retenue. Les colonnes de la recherche sont hors total : elles n'entrent dans aucune somme ni aucune part du chapitre. Libellés et périmètres au @tbl-educ-perimetre. Les montants en dinars de 2023 sont dans l'onglet « Données » de la @fig-educ-depense-ministeres.
+Source : [@ins-annuaire-statistique]. « - » : tiret imprimé dans la source ; case vide : la ligne n'existe pas dans l'édition retenue. Les colonnes de la recherche sont hors total : elles n'entrent dans aucune somme ni aucune part du chapitre. Libellés et périmètres au @tbl-educ-perimetre. Les parts de chaque ministère dans la dépense de l'État hors dette sont dans l'onglet « Données » de la @fig-educ-depense-ministeres.
 
 ::::
 
@@ -281,20 +281,20 @@ Les services universitaires — restauration, hébergement, bourses — sont dé
 
 Dans le budget par [programmes](#g-programme-budgetaire), le ministère de l'Éducation sépare le primaire du « préparatoire et secondaire ». **En 2012, le second coûte près du double du premier** : 2 050 millions de dinars contre 1 079 millions, en [crédits de paiement](#g-credits-de-paiement) réalisés (@tbl-educ-programmes). Les trois colonnes du tableau ne sont pas du même stade : réalisations de 2012, loi de finances pour 2013, propositions pour 2014, telles que les donnent les projets annuels de performance de 2014.
 
-| Programme | 2012<br>réalisations | 2012<br>(dinars de 2023) | 2013<br>loi de finances | 2013<br>(dinars de 2023) | 2014<br>propositions | 2014<br>(dinars de 2023) |
-|---|---:|---:|---:|---:|---:|---:|
-| Éducation, P1 : primaire | 1 079 074 | 2 096 574 | 1 167 454 | 2 137 587 | 1 212 059 | 2 104 039 |
-| Éducation, P2 : préparatoire et secondaire | 2 049 506 | 3 982 063 | 2 151 340 | 3 939 064 | 2 257 288 | 3 918 475 |
-| Éducation, P3 : pilotage et appui | 155 178 | 301 501 | 188 541 | 345 215 | 189 366 | 328 724 |
-| Ens. sup., P1 : enseignement supérieur | 808 057 | 1 570 005 | 894 469 | 1 637 756 | 974 090 | 1 690 944 |
-| Ens. sup., P2 : recherche scientifique<br>(hors total) | 81 011 | 157 399 | 105 530 | 193 224 | 97 932 | 170 002 |
-| Ens. sup., P3 : services universitaires | 247 991 | 481 831 | 278 747 | 510 381 | 275 927 | 478 988 |
-| Ens. sup., P4 : pilotage et appui | 44 305 | 86 082 | 60 328 | 110 459 | 57 331 | 99 522 |
-| Formation professionnelle et emploi : formation | 228 275 | 443 524 | 263 043 | 481 627 | 254 639 | 442 033 |
+| Programme | 2012<br>réalisations | 2013<br>loi de finances | 2014<br>propositions |
+|---|---:|---:|---:|
+| Éducation, P1 : primaire | 1 079 074 | 1 167 454 | 1 212 059 |
+| Éducation, P2 : préparatoire et secondaire | 2 049 506 | 2 151 340 | 2 257 288 |
+| Éducation, P3 : pilotage et appui | 155 178 | 188 541 | 189 366 |
+| Ens. sup., P1 : enseignement supérieur | 808 057 | 894 469 | 974 090 |
+| Ens. sup., P2 : recherche scientifique<br>(hors total) | 81 011 | 105 530 | 97 932 |
+| Ens. sup., P3 : services universitaires | 247 991 | 278 747 | 275 927 |
+| Ens. sup., P4 : pilotage et appui | 44 305 | 60 328 | 57 331 |
+| Formation professionnelle et emploi : formation | 228 275 | 263 043 | 254 639 |
 
-: Dépense des ministères de l'Éducation, de l'Enseignement supérieur et de la Formation professionnelle par programme, crédits de paiement, en milliers de dinars courants et de 2023, 2012-2014 {#tbl-educ-programmes .tableau-prose}
+: Dépense des ministères de l'Éducation, de l'Enseignement supérieur et de la Formation professionnelle par programme, crédits de paiement, en milliers de dinars courants, 2012-2014 {#tbl-educ-programmes .tableau-prose}
 
-Sources : [@mineducation-pap-2014, tableau 2, p. 6; @mesrs-pap-2014, tableau 2, p. 14; @mfpe-pap-2014, p. 7] ; dinars de 2023 : indice des prix à la consommation [@bct-ra; @ins-annuaire]. Le programme de la recherche scientifique est donné hors total : il n'entre dans aucune somme ni aucune part du chapitre. Les crédits de l'Éducation et de l'Enseignement supérieur sont hors ressources propres ; ceux du programme de la formation professionnelle comprennent le Fonds national de l'emploi et les ressources propres des établissements (note du tableau de la mission).
+Sources : [@mineducation-pap-2014, tableau 2, p. 6; @mesrs-pap-2014, tableau 2, p. 14; @mfpe-pap-2014, p. 7]. Le programme de la recherche scientifique est donné hors total : il n'entre dans aucune somme ni aucune part du chapitre. Les crédits de l'Éducation et de l'Enseignement supérieur sont hors ressources propres ; ceux du programme de la formation professionnelle comprennent le Fonds national de l'emploi et les ressources propres des établissements (note du tableau de la mission).
 
 - **Un découpage par cycle.** Le ministère de l'Éducation a choisi de découper ses programmes par cycle plutôt que par fonction [@mineducation-pap-2014, p. 5] : le primaire et le « préparatoire et secondaire » sont donc des niveaux d'enseignement. Le préscolaire public n'a pas de programme propre.
 - **Les services universitaires forment un programme distinct** de celui de l'enseignement supérieur : 248 millions de dinars en 2012, pour 808 millions au programme de l'enseignement supérieur.
@@ -308,7 +308,7 @@ Aucune publication des ministères donnant un [coût](#g-cout-unitaire) public p
 
 La rémunération des enseignants — grilles, indemnités, statuts — relève du volume [« Rémunérations publiques »](../remunerations_publiques/_regime_indiciaire.html#sec-regime-indiciaire) ; les effectifs d'élèves, du [chapitre des lois du système éducatif](./_histoire.html#sec-educ-eleves).
 
-L'enseignement public compte, en 2023-2024, **72 213 enseignants au premier cycle de l'[enseignement de base](#g-enseignement-de-base), 70 695 au second cycle de la base et au [secondaire](#g-enseignement-secondaire), et 23 545 dans le supérieur**, contre 59 432, 30 170 et 6 481 en 1995-1996 [@ins-annuaire-statistique]. Les rémunérations du ministère de l'Éducation atteignent 6 093 millions de dinars en 2023, chiffre provisoire, contre 1 250 millions en 2001 (3 622 millions de dinars de 2023) (@fig-educ-enseignants).
+L'enseignement public compte, en 2023-2024, **72 213 enseignants au premier cycle de l'[enseignement de base](#g-enseignement-de-base), 70 695 au second cycle de la base et au [secondaire](#g-enseignement-secondaire), et 23 545 dans le supérieur**, contre 59 432, 30 170 et 6 481 en 1995-1996 [@ins-annuaire-statistique]. Les rémunérations du ministère de l'Éducation atteignent 6 093 millions de dinars en 2023, chiffre provisoire, contre 1 250 millions en 2001 ; elles passent de 17,3 % à 12,5 % de la dépense réalisée de l'État hors dette (@fig-educ-enseignants).
 
 ```{python}
 #| label: fig-educ-enseignants
@@ -321,11 +321,13 @@ fd.onglets(
     fd.vues_enseignants(), "fig_educ_depense_enseignants",
     caption=("Enseignants du public par cycle (1995-1996 à 2023-2024) ; rémunérations des ministères "
              "de l'Éducation et de l'Enseignement supérieur (2001-2023) et rémunération par agent du "
-             "ministère (2010-2023), en dinars courants et de 2023"),
+             "ministère (2010-2023) : rémunérations en dinars courants et en part de la dépense de "
+             "l'État hors dette ; rémunération par agent en dinars courants et de 2023"),
     source=("Source : [@ins-annuaire-statistique], chapitre « Enseignement et culture », tableau des "
             "données générales (effectifs) et tableau 16.9 (rémunérations) ; agents des ministères, "
             "base INSAF : annexes annuelles 2010-2017, tableau 1 [@ins-fonction-publique-2021], puis "
-            "2018-2023 [@ins-fonction-publique-2025, tableau 8, p. 11] ; dinars de 2023 : indice "
+            "2018-2023 [@ins-fonction-publique-2025, tableau 8, p. 11] ; dépense réalisée de l'État "
+            "hors dette : [@minfin-repartition-depenses-xls] ; dinars de 2023 (par agent) : indice "
             "des prix à la consommation [@bct-ra; @ins-annuaire]"),
     note_lecture=(
         "Les effectifs sont ceux des enseignants du **public**, par année scolaire (l'abscisse est "

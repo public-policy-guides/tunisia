@@ -227,10 +227,14 @@ MINISTERES = [("Éducation", BLEU), ("Enseignement supérieur", VERT),
               ("Formation professionnelle", ORANGE), ("Emploi", GRIS)]
 
 
+PART = "Part de la dépense de l'État hors dette (%)"
+
+
 def _serie_min(d, ministere, titre, colonne):
     s = d[(d["Ministère"] == ministere) & (d["Titre"] == titre)].set_index("Année")
     prov = [a for a, st in s["Stade"].items() if str(st).startswith("provisoire")]
-    return s[colonne] / 1000, prov
+    v = pd.to_numeric(s[colonne], errors="coerce")
+    return (v if colonne == PART else v / 1000), prov
 
 
 def vues_ministeres():
@@ -242,15 +246,16 @@ def vues_ministeres():
          "Gestion, dinars courants", ()),
         ("développement", "Montant (milliers D courants)", "millions de dinars courants",
          "Développement, dinars courants (deux segments)", (2009,)),
-        ("gestion", "Montant (milliers D de 2023)", "millions de dinars de 2023",
-         "Gestion, dinars de 2023", ()),
+        ("gestion", PART, "% de la dépense de l'État hors dette (réalisée)",
+         "Gestion, part de la dépense de l'État", ()),
     ):
         fig, ax = plt.subplots(figsize=(9.3, 5.0))
         for m, c in MINISTERES:
             s, prov = _serie_min(d, m, titre, colonne)
             if s.empty:
                 continue
-            _courbe(ax, s, c, m, "MD", dec=1, provisoires=prov, coupures=coupures)
+            _courbe(ax, s, c, m, "%" if colonne == PART else "MD", dec=2 if colonne == PART else 1,
+                    provisoires=prov, coupures=coupures)
         if titre == "développement":
             _rupture(ax, 2009, "changement de périmètre", 0)
         else:
@@ -261,7 +266,9 @@ def vues_ministeres():
             _rupture(ax, 2019, "recherche dans le supérieur", 1)
             _rupture(ax, 2020, "formation à part", 3)
         _rupture(ax, 2005, "recherche à part", 2)
-        _habille(ax, unite.capitalize(), 1997, 2023, ymin=0, pas=2)
+        _habille(ax, unite[0].upper() + unite[1:], 1997, 2023, ymin=0, pas=2)
+        if colonne == PART:
+            ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
         _legende(ax, 3)
         fig.tight_layout()
         vues.append((nom, fig))
@@ -350,18 +357,21 @@ def vues_enseignants():
     vues.append(("Effectifs", fig))
 
     for colonne, unite, nom in (("Valeur", "millions de dinars courants", "Rémunérations, dinars courants"),
-                                ("Valeur en milliers D de 2023", "millions de dinars de 2023",
-                                 "Rémunérations, dinars de 2023")):
+                                (PART, "% de la dépense de l'État hors dette (réalisée)",
+                                 "Rémunérations, part de la dépense de l'État")):
         fig, ax = plt.subplots(figsize=(9.3, 4.8))
         for serie, libelle, c in (("Rémunérations, ministère de l'Éducation", "Ministère de l'Éducation", BLEU),
                                   ("Rémunérations, ministère de l'Enseignement supérieur",
                                    "Ministère de l'Enseignement supérieur", VERT)):
             s = d[d["Série"] == serie].copy()
             s.index = s["Période"].astype(int)
-            s = pd.to_numeric(s[colonne]) / 1000
-            _courbe(ax, s, c, libelle, "MD", dec=1, provisoires=list(s.index))
+            s = pd.to_numeric(s[colonne]) / (1 if colonne == PART else 1000)
+            _courbe(ax, s, c, libelle, "%" if colonne == PART else "MD", dec=2 if colonne == PART else 1,
+                    provisoires=list(s.index))
         _rupture(ax, 2005, "recherche hors du supérieur", 0)
-        _habille(ax, unite.capitalize(), 2001, 2023, ymin=0)
+        _habille(ax, unite[0].upper() + unite[1:], 2001, 2023, ymin=0)
+        if colonne == PART:
+            ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
         _legende(ax, 2)
         fig.tight_layout()
         vues.append((nom, fig))

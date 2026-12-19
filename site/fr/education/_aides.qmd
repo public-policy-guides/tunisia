@@ -28,7 +28,7 @@ Les montants de cette carte sont en dinars courants ; chaque section les donne d
 - **Deux publics, deux histoires.** La bourse scolaire existe depuis 1966 et n'est chiffrée en dinars dans aucun texte identifié : c'est une fraction des frais de pension. La bourse nationale existe depuis 1957 et se paie en dinars par mois. Leurs ruptures ne coïncident pas : celles des élèves sont 1966, 1991 et 2016 (@tbl-educ-aides-eleves-ruptures), celles des étudiants 1957, 1970, 1986, 1999 et 2009 (@tbl-educ-aides-etudiants-ruptures).
 - **Une [condition de ressources](#g-condition-de-ressources) d'abord chiffrée en dinars, puis rattachée au SMIG.** Le plafond de revenu des parents est d'abord un montant fixé chaque année, ou un barème de points (bourses scolaires de 1971 à 1974). Il devient le SMIG : en 1992 pour l'exonération des droits d'inscription, en 2009 pour la bourse nationale ; le prêt des caisses de sécurité sociale l'exprime en multiples du SMIG dès 1999.
 
-**Les dinars de 2023.** Dans tout le chapitre, un montant en dinars de 2023 est le montant courant multiplié par le rapport de l'indice des prix à la consommation de 2023 à celui de l'année d'effet ; pour une année scolaire ou universitaire, l'année d'effet est celle où elle commence. L'indice est celui que publient les annuaires statistiques de l'Institut national de la statistique (INS) [@ins-annuaire-statistique]. Il n'est pas employé avant 1976 : un montant antérieur n'est donné qu'en dinars courants.
+**Les dinars de 2023.** Dans tout le chapitre, un montant en dinars de 2023 est le montant courant multiplié par le rapport de l'indice des prix à la consommation de 2023 à celui de l'année d'effet ; pour une année scolaire ou universitaire, l'année d'effet est celle où elle commence. L'indice est celui que publient les annuaires statistiques de l'Institut national de la statistique (INS) [@ins-annuaire-statistique]. Il n'est pas employé avant 1976 : un montant antérieur n'est donné qu'en dinars courants. Il ne s'applique qu'aux montants individuels (tarifs, droits, bourses, prix) : les crédits budgétaires, agrégats, se lisent en part de la dépense réalisée de l'État hors dette, jamais en dinars de 2023.
 
 ## Les aides aux élèves {#sec-educ-aides-eleves}
 
@@ -155,23 +155,23 @@ fd.onglets(
 
 :::: {.chronologie-repliable titre="Cantines et foyers scolaires : tableau des crédits, 2013-2020"}
 
-| Année | Bourses scolaires et de formation<br>(MD) | Cantines des écoles primaires<br>(MD) | Aides scolaires<br>(MD) | Subvention de l'État<br>(MD) | Ressources propres<br>(MD) | Total<br>(MD) | Total<br>(MD de 2023) |
-|---|---|---|---|---|---|---|---|
-| **Ministère de l'Éducation : crédits d'intervention, projet de budget** | | | | | | | |
-| 2013 | 7,394 | 14,560 | 1,020 | | | 35,285 | 64,6 |
-| 2014 | 7,394 | 24,000 | 1,020 | | | 44,725 | 77,6 |
-| 2015 | 7,394 | 24,000 | 1,020 | | | 44,725 | 74,1 |
-| 2016 | 7,394 | 24,000 | 2,002 | | | 44,725 | 71,5 |
-| 2017 | 0,872 | 24,000 | 2,252 | | | 38,753 | 58,8 |
-| **Office des services scolaires : budget prévisionnel, annexe de la loi de finances** | | | | | | | |
-| 2017 | | | | 36,550 | 5,616 | 42,166 | 64,0 |
-| 2018 | | | | non établi | non établi | non établi | |
-| 2019 | | | | 71,973 | 5,600 | 77,573 | 102,6 |
-| 2020 | | | | 69,981 | 5,600 | 75,581 | 94,6 |
+| Année | Bourses scolaires et de formation<br>(MD) | Cantines des écoles primaires<br>(MD) | Aides scolaires<br>(MD) | Subvention de l'État<br>(MD) | Ressources propres<br>(MD) | Total<br>(MD) |
+|---|---|---|---|---|---|---|
+| **Ministère de l'Éducation : crédits d'intervention, projet de budget** | | | | | | |
+| 2013 | 7,394 | 14,560 | 1,020 | | | 35,285 |
+| 2014 | 7,394 | 24,000 | 1,020 | | | 44,725 |
+| 2015 | 7,394 | 24,000 | 1,020 | | | 44,725 |
+| 2016 | 7,394 | 24,000 | 2,002 | | | 44,725 |
+| 2017 | 0,872 | 24,000 | 2,252 | | | 38,753 |
+| **Office des services scolaires : budget prévisionnel, annexe de la loi de finances** | | | | | | |
+| 2017 | | | | 36,550 | 5,616 | 42,166 |
+| 2018 | | | | non établi | non établi | non établi |
+| 2019 | | | | 71,973 | 5,600 | 77,573 |
+| 2020 | | | | 69,981 | 5,600 | 75,581 |
 
-: Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation (2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020), en millions de dinars : provenance de @fig-educ-cantines-credits {#tbl-educ-cantines-credits .controle-source tbl-colwidths="[10,14,14,12,13,12,12,13]"}
+: Cantines et foyers scolaires : crédits d'intervention du ministère de l'Éducation (2013-2017) et budget prévisionnel de l'office des services scolaires (2017-2020), en millions de dinars : provenance de @fig-educ-cantines-credits {#tbl-educ-cantines-credits .controle-source tbl-colwidths="[10,16,16,14,15,14,15]"}
 
-Sources : pour le ministère, les budgets de 2013 à 2017 [@budget-men-2013, p. 29 ; @budget-men-2014, p. 32 ; @budget-men-2015, p. 31 ; @budget-men-2016, p. 30 ; @budget-men-2017, p. 30] ; le total est celui de toutes les interventions du ministère, qui comprennent d'autres lignes. Pour l'office, l'annexe des budgets des établissements publics du ministère aux lois de finances [pour 2017](#r-educ-a-cant-lf2017), [pour 2018](#r-educ-a-cant-lf2018), [pour 2019](#r-educ-a-cant-lf2019) et [pour 2020](#r-educ-a-cant-lf2020) ; le total des ressources y égale celui des dépenses. MD de 2023 : voir @sec-educ-aides-vue.
+Sources : pour le ministère, les budgets de 2013 à 2017 [@budget-men-2013, p. 29 ; @budget-men-2014, p. 32 ; @budget-men-2015, p. 31 ; @budget-men-2016, p. 30 ; @budget-men-2017, p. 30] ; le total est celui de toutes les interventions du ministère, qui comprennent d'autres lignes. Pour l'office, l'annexe des budgets des établissements publics du ministère aux lois de finances [pour 2017](#r-educ-a-cant-lf2017), [pour 2018](#r-educ-a-cant-lf2018), [pour 2019](#r-educ-a-cant-lf2019) et [pour 2020](#r-educ-a-cant-lf2020) ; le total des ressources y égale celui des dépenses.
 
 ::::
 
@@ -824,30 +824,30 @@ fd.onglets(
 
 :::: {.chronologie-repliable titre="Crédits des bourses et des prêts universitaires : tableau imprimé, 2012-2017"}
 
-| Document | Colonne de la source | Bourses en Tunisie<br>(MD) | Bourses à l'étranger<br>(MD) | Prêts en Tunisie<br>(MD) | Prêts à l'étranger<br>(MD) | Bourses en Tunisie<br>(MD de 2023) |
-|---|---|---|---|---|---|---|
-| Budget de 2013 | « ق . م 2012 » | 86,0 | 32,0 | 4,5 | 1,1 | 167,1 |
-| | « تقديرات 2013 » (prévisions) | 97,8 | 34,0 | 4,5 | 1,1 | 179,1 |
-| Budget de 2014 | « ق . م 2013 » | 97,8 | 34,0 | | | 179,1 |
-| | « تقديرات 2014 » | 103,6 | 30,0 | | | 179,8 |
-| Budget de 2015 | « ق . م 2014 » | 103,6 | 30,0 | | | 179,8 |
-| | « تقديرات 2015 » | 100,0 | 30,0 | | | 165,8 |
-| Budget de 2016 | « ق . م 2015 » | 110,0 | 30,0 | | | 182,3 |
-| | « تقديرات 2016 » | 110,0 | 30,0 | | | 175,8 |
-| Budget de 2017 | « ق . م 2016 » | 110,0 | 30,0 | 3,0 | 1,2 | 175,8 |
-| | « تقديرات 2017 » | 130,0 | 29,0 | 3,0 | 1,2 | 197,3 |
+| Document | Colonne de la source | Bourses en Tunisie<br>(MD) | Bourses à l'étranger<br>(MD) | Prêts en Tunisie<br>(MD) | Prêts à l'étranger<br>(MD) |
+|---|---|---|---|---|---|
+| Budget de 2013 | « ق . م 2012 » | 86,0 | 32,0 | 4,5 | 1,1 |
+| | « تقديرات 2013 » (prévisions) | 97,8 | 34,0 | 4,5 | 1,1 |
+| Budget de 2014 | « ق . م 2013 » | 97,8 | 34,0 | | |
+| | « تقديرات 2014 » | 103,6 | 30,0 | | |
+| Budget de 2015 | « ق . م 2014 » | 103,6 | 30,0 | | |
+| | « تقديرات 2015 » | 100,0 | 30,0 | | |
+| Budget de 2016 | « ق . م 2015 » | 110,0 | 30,0 | | |
+| | « تقديرات 2016 » | 110,0 | 30,0 | | |
+| Budget de 2017 | « ق . م 2016 » | 110,0 | 30,0 | 3,0 | 1,2 |
+| | « تقديرات 2017 » | 130,0 | 29,0 | 3,0 | 1,2 |
 
-: Crédits des bourses et des prêts universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017, en millions de dinars : provenance de @fig-educ-credits-bourses {#tbl-educ-credits-bourses .controle-source tbl-colwidths="[14,20,13,13,13,13,14]"}
+: Crédits des bourses et des prêts universitaires au budget du ministère de l'Enseignement supérieur, 2012-2017, en millions de dinars : provenance de @fig-educ-credits-bourses {#tbl-educ-credits-bourses .controle-source tbl-colwidths="[16,24,15,15,15,15]"}
 
-Sources : budgets du ministère de l'Enseignement supérieur et de la Recherche scientifique pour 2013 à 2017, titre I, intervention publique [@budget-mesrs-2013-gbo, p. 57 ; @budget-mesrs-2014-gbo ; @budget-mesrs-2015 ; @budget-mesrs-2016 ; @budget-mesrs-2017, p. 91-92]. Les intitulés de colonne sont ceux de la source : la colonne « تقديرات » porte les prévisions de l'année du budget, la colonne « ق . م » celles de l'année précédente. Une case vide : montant non établi ici. Famille budgétaire ; prévisions, non dépenses constatées. MD de 2023 : voir @sec-educ-aides-vue.
+Sources : budgets du ministère de l'Enseignement supérieur et de la Recherche scientifique pour 2013 à 2017, titre I, intervention publique [@budget-mesrs-2013-gbo, p. 57 ; @budget-mesrs-2014-gbo ; @budget-mesrs-2015 ; @budget-mesrs-2016 ; @budget-mesrs-2017, p. 91-92]. Les intitulés de colonne sont ceux de la source : la colonne « تقديرات » porte les prévisions de l'année du budget, la colonne « ق . م » celles de l'année précédente. Une case vide : montant non établi ici. Famille budgétaire ; prévisions, non dépenses constatées.
 
 ::::
 
-| Office des œuvres universitaires | « ق . م 2016 »<br>(MD) | « تقديرات 2017 »<br>(MD) | « ق . م 2016 »<br>(MD de 2023) | « تقديرات 2017 »<br>(MD de 2023) |
-|---|---|---|---|---|
-| Nord | 2,660 | 3,122 | 4,25 | 4,74 |
-| Centre | 4,600 | 3,882 | 7,35 | 5,89 |
-| Sud | 3,740 | 3,977 | 5,98 | 6,03 |
+| Office des œuvres universitaires | « ق . م 2016 »<br>(MD) | « تقديرات 2017 »<br>(MD) |
+|---|---|---|
+| Nord | 2,660 | 3,122 |
+| Centre | 4,600 | 3,882 |
+| Sud | 3,740 | 3,977 |
 
 : Subventions de gestion aux offices des œuvres universitaires, programme des services universitaires, budget de 2017 {#tbl-educ-credits-offices .tableau-prose}
 
