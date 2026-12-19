@@ -351,7 +351,7 @@ tr.figure(
 | [non établie (arrêté du 26 août 1993)](#r-tr-t-1993) | 230 | 350 | 142,000 | 174,000 |
 | [[6 mai 1998]{.insecable}](#r-tr-t-1998) | 260 | 390 | 167,000 | 205,000 |
 
-: Les tarifs repères des réseaux urbains fixés par arrêté, à leur date d'effet, 1987-1998 (prix courants). Réseaux urbains et suburbains des sociétés de transport routier, métro léger de Tunis et TGM, hors colonnes propres aux sociétés de Sfax et du Sahel. Les textes sont au registre replié de la section. {#tbl-compensation-transport-tarifs-reperes}
+: Les tarifs repères des réseaux urbains fixés par arrêté, à leur date d'effet, 1987-1998 (prix courants). Réseaux urbains et suburbains des sociétés de transport routier, métro léger de Tunis et TGM, hors colonnes propres aux sociétés de Sfax et du Sahel. Les textes sont au registre replié de la section. Provenance de la @fig-compensation-transport-tarifs-arretes. {#tbl-compensation-transport-tarifs-reperes .controle-source}
 
 ```{python}
 #| echo: false
@@ -385,7 +385,7 @@ L'INS relève chaque mois, parmi les prix moyens de détail à Tunis, un billet 
 | août 2010 – mai 2021 | 470 | 8 000 |
 | juin 2021 – juillet 2026 | 500 | 8 000 |
 
-: Le billet d'autobus et le billet de train de deuxième classe au relevé des prix de détail de l'INS à Tunis, novembre 2007 – juillet 2026 (millimes, prix courants). Une case vide est un mois où la ligne n'est pas relevée. Source : INS, *Bulletin mensuel de la statistique* [@ins-bms]. En millimes de 2025, le billet d'autobus vaut 1 165 en moyenne en 2008, 1 098 en 2010, 651 en 2021 et 500 en 2025 (@fig-compensation-transport-tarifs). {#tbl-compensation-transport-ins}
+: Le billet d'autobus et le billet de train de deuxième classe au relevé des prix de détail de l'INS à Tunis, novembre 2007 – juillet 2026 (millimes, prix courants). Une case vide est un mois où la ligne n'est pas relevée. Source : INS, *Bulletin mensuel de la statistique* [@ins-bms]. En millimes de 2025, le billet d'autobus vaut 1 165 en moyenne en 2008, 1 098 en 2010, 651 en 2021 et 500 en 2025 (@fig-compensation-transport-tarifs). Provenance de la @fig-compensation-transport-tarifs. {#tbl-compensation-transport-ins .controle-source}
 
 - **Deux relèvements en dix-neuf ans.** Le billet d'autobus passe de 450 à 470 millimes en août 2010, puis à 500 en juin 2021 ; le billet de train, de 7 700 à 8 000 millimes en août 2010, et ne bouge plus.
 - **Un gel de onze ans.** Le ministère des Finances écrit, dans son rapport annexé au projet de loi de finances pour 2020, que la société des transports de Tunis subit « le gel des tarifs depuis l'année 2010 » [@minfin-entreprises-publiques-lf2020, p. 72] ; la Cour des comptes relève de même des tarifs non actualisés depuis 2010 [@cour-comptes-2016-ministere-transport, p. 281].
@@ -439,7 +439,7 @@ L'abonnement scolaire est le tarif préférentiel qui commande le poste : l'él�
 | [non établie (arrêté du 26 août 1993)](#r-tr-t-1993) | 17,200 | 25,700 | 142,000 | 12,1 |
 | [[1^er^ août 1998]{.insecable}](#r-tr-s-1998) | 19,400 | 28,900 | 167,000 | 11,6 |
 
-: L'abonnement scolaire annuel fixé par arrêté, 1989-1998, en regard de l'abonnement annuel ordinaire d'une ligne à une section. La dernière colonne rapporte l'abonnement scolaire d'une ligne urbaine à l'abonnement ordinaire d'une section. L'abonnement ordinaire de 1998 est celui de l'arrêté du 27 avril 1998, en vigueur le 6 mai. Les textes sont aux registres repliés de cette section et de la précédente. {#tbl-compensation-transport-scolaire}
+: L'abonnement scolaire annuel fixé par arrêté, 1989-1998, en regard de l'abonnement annuel ordinaire d'une ligne à une section. La dernière colonne rapporte l'abonnement scolaire d'une ligne urbaine à l'abonnement ordinaire d'une section. L'abonnement ordinaire de 1998 est celui de l'arrêté du 27 avril 1998, en vigueur le 6 mai. Les textes sont aux registres repliés de cette section et de la précédente. Provenance de la @fig-compensation-transport-abonnements-prix. {#tbl-compensation-transport-scolaire .controle-source}
 
 - **L'élève paie environ un huitième du prix ordinaire, ou moins.** En 1998, 19,400 D pour un abonnement ordinaire de 167 D sur une section, soit 11,6 %, et de 205 D sur deux sections, soit 9,5 %. La Cour des comptes écrit de son côté que les réductions consenties aux élèves et aux étudiants atteignent 90 % du tarif normal [@cour-comptes-2008-transport-terrestre, p. 99].
 - **L'abonnement scolaire monte moins vite que le ticket.** De 1989 à 1998, il augmente de 31 %, quand le ticket d'une section passe de 150 à 260 millimes, soit 73 % de plus (@tbl-compensation-transport-tarifs-reperes). En dinars de 2025, il recule de 76,0 D en 1990 à 66,5 D en 1999 (@fig-compensation-transport-abonnements-prix).
@@ -663,7 +663,7 @@ Le rapport sur les entreprises publiques du ministère des Finances donne, pour 
 | Charges d'exploitation<br>(MD) | | 228,5 | 226,2 | |
 | Produits d'exploitation<br>(MD) | 165,8 | 164,1 | 157,8 | |
 
-: Le trafic et les comptes d'exploitation de la société des transports de Tunis et de la SNCFT, 2016-2019 (millions de voyageurs ; millions de dinars courants, MD). Une case vide est une grandeur que le rapport ne donne pas pour l'année. Le rapport des produits aux charges est calculé ici. Source : ministère des Finances, rapport sur les entreprises publiques [@minfin-entreprises-publiques-lf2020, p. 70-75 ; @minfin-entreprises-publiques-lf2021, p. 69-72]. {#tbl-compensation-transport-comptes}
+: Le trafic et les comptes d'exploitation de la société des transports de Tunis et de la SNCFT, 2016-2019 (millions de voyageurs ; millions de dinars courants, MD). Une case vide est une grandeur que le rapport ne donne pas pour l'année. Le rapport des produits aux charges est calculé ici. Source : ministère des Finances, rapport sur les entreprises publiques [@minfin-entreprises-publiques-lf2020, p. 70-75 ; @minfin-entreprises-publiques-lf2021, p. 69-72]. {#tbl-compensation-transport-comptes .tableau-prose}
 
 - **Subventions comprises, les produits de la société des transports de Tunis couvrent 61 % de ses charges en 2017 et 56 % en 2018.**
 - **Le trafic recule.** La société perd 4 % de ses voyageurs en 2017 et 1,3 % en 2018 ; le rapport précise que le nombre d'élèves et d'étudiants transportés baisse plus vite, de 9,7 % puis de 6,1 %. Pour 2019, il prévoit 223 millions de voyageurs, dont 122 millions de payants hors élèves et étudiants, 59 millions d'élèves et d'étudiants et 42 millions « au titre du transport collectif ».

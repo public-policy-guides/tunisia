@@ -156,3 +156,12 @@ Cliquet à 160 au 19/12.
 - (19/12, suite) prestations `_logement_social` : `fig-log-previsions` (relevé `releves/log-previsions.csv`, module
   `figures/logement_previsions.py`, dinars courants et de 2025, arrondi commercial comme le tableau) ;
   `tbl-log-previsions` replié en `.controle-source` ; deux renvois de la prose passent à la figure. Cliquet à 153.
+- (19/12, après-midi) compensation, fin du volume fr : les grilles datées avaient déjà leur figure en escalier
+  (prix courants et 2025) ; les tableaux en sont la provenance → `.controle-source` + « Provenance de la @fig-… » à
+  la légende : `_carburants` `prix-arretes`, `prix-one` (→ `fig-compensation-prix-pompe`) ; `_electricite_gaz`
+  `eg-mt-jo`, `eg-mt-1994`, `eg-mt-2004`, `eg-mt-2014` (→ `eg-tarifs-mt`), `eg-ht-jo`, `eg-ht-1994`, `eg-ht-2004`
+  (→ `eg-tarifs-ht`), `eg-cout-2008-2012` (→ `eg-cout-prix-kwh`), `eg-cout-one` (→ `eg-cout-prix-kwh` et
+  `eg-cout-prix-gaz`) ; `_produits_base` `charges-produits` (→ `par-produit`) ; `_transport` `transport-tarifs-reperes`
+  (→ `transport-tarifs-arretes`), `transport-ins` (→ `transport-tarifs`), `transport-scolaire`
+  (→ `transport-abonnements-prix`). `.tableau-prose` : `eg-recette-moyenne`, `produits-2009-2011`, `bm-2013`
+  (`_incidence`), `transport-comptes`. Compensation fr : 0 tableau brut. Cliquet à 134.

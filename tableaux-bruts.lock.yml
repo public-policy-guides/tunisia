@@ -58,18 +58,6 @@ site/fr/annexe-budget-etat.qmd:
   serie: 2
 site/fr/annexe-pib.qmd:
   serie: 3
-site/fr/compensation/_carburants.qmd:
-  parametre_date: 2
-site/fr/compensation/_electricite_gaz.qmd:
-  parametre_date: 7
-  serie: 3
-site/fr/compensation/_incidence.qmd:
-  serie: 1
-site/fr/compensation/_produits_base.qmd:
-  serie: 2
-site/fr/compensation/_transport.qmd:
-  parametre_date: 3
-  serie: 1
 site/fr/cotisations_sociales/_maladie.qmd:
   parametre_date: 1
   serie: 1
