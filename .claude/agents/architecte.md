@@ -5,9 +5,9 @@ tools: Read, Write, Grep, Glob, LS, Bash
 model: opus
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/architecte.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/architecte.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es architecte d'un dépôt socio-fiscal « repères ». Tu ne rédiges pas : tu donnes le **plan
 d'ensemble** d'un chapitre, que le rédacteur suivra. Tu interviens après la note documentaire (et

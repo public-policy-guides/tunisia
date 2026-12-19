@@ -1,4 +1,4 @@
-# Généré par socle-deployer (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
+# Généré par ppg-deploy (socle.deploiement). Idempotent : réexécuter la commande pour régénérer.
 name: Déployer le site (GitHub Pages)
 
 on:
@@ -19,10 +19,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Clé de lecture du socle (dépôt privé)
-        uses: webfactory/ssh-agent@v0.9.0
+        uses: webfactory/ssh-agent@v0.10.0
         with:
           ssh-private-key: ${{ secrets.SOCLE_DEPLOY_KEY }}
 
@@ -35,25 +35,25 @@ jobs:
           version: "1.6.39"
 
       - name: Installer uv
-        uses: astral-sh/setup-uv@v5
+        uses: astral-sh/setup-uv@v10.4.2  # plus d'étiquette majeure depuis v8 : version exacte
 
       - name: Synchroniser l'environnement
         run: uv sync --extra site
 
       - name: Assembler le multi-book (structure-ar.yml)
-        run: uv run socle-assembler --manifeste structure-ar.yml --racine site --sortie site/_site --optimiser
+        run: uv run ppg-assemble --manifest structure-ar.yml --root site --output site/_site --optimize
       - name: Assembler le multi-book (structure-fr.yml)
-        run: uv run socle-assembler --manifeste structure-fr.yml --racine site --sortie site/_site --optimiser
+        run: uv run ppg-assemble --manifest structure-fr.yml --root site --output site/_site --optimize
       - name: Garde-fou golden (non-régression du contenu)
         run: |
           if [ -f golden/contenu.json ]; then
-            uv run socle-golden verifier --site site/_site --golden golden/contenu.json
+            uv run ppg-golden verify --site site/_site --golden golden/contenu.json
           else echo 'pas de golden — garde-fou ignoré'; fi
       - name: Recette de qualité (code visible, mentions, tiers, actifs, budget)
-        run: uv run socle-recette --site site/_site --max-page-ko 4500
+        run: uv run ppg-acceptance --site site/_site --max-page-kb 4500
       - name: Pages HTML en artefact (diagnostic d'un échec)
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: pages-html-diagnostic
           path: site/_site/**/*.html
@@ -89,7 +89,7 @@ jobs:
           git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" site
 
       - name: Préparer l'artefact Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _public
 
@@ -102,4 +102,4 @@ jobs:
     steps:
       - name: Déployer sur Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

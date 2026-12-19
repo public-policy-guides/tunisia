@@ -40,3 +40,4 @@ local_site/
 # candidats de traduction refusés (socle-traduire)
 *.qmd.refus
 *.qmd.refus.csv
+**/.render-times.json

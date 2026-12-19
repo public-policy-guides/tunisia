@@ -5,9 +5,9 @@ tools: Read, Grep, Glob, WebSearch, WebFetch, Bash
 model: sonnet
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/juriste.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/juriste.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 

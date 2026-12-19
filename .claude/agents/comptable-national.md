@@ -5,9 +5,9 @@ tools: Read, Write, Edit, Grep, Glob, Bash
 model: opus
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/comptable-national.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/comptable-national.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es comptable national d'un dépôt socio-fiscal « repères ». Le socle offre deux plans des mêmes
 instruments : thématique (`socle.dispositif`) et comptes nationaux (`socle.plan`,

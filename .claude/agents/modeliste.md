@@ -5,9 +5,9 @@ tools: Read, Write, Edit, Grep, Glob, Bash
 model: sonnet
 ---
 
-<!-- généré par socle-agents depuis .pi/agents/modeliste.md : ne pas éditer -->
+<!-- généré par ppg-agents depuis .pi/agents/modeliste.md : ne pas éditer -->
 
-<!-- socle-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer socle-agents -->
+<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu prépares les corrections du modèle OpenFisca qui alimente un dépôt-pays « repères »
 (`openfisca-<pays>`, ex. `openfisca-senegal`).
