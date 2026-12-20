@@ -185,14 +185,20 @@ def unite(parametre: dict, langue: str = "fr") -> str:
     return f"{m['currency']} {m['par']} {m['periodes'].get(periode, periode)}"
 
 
-def serie(parametre: dict) -> list[tuple[str, float | None, str, str, str]]:
+def serie(parametre: dict, ancetres: tuple[dict, ...] = ()
+          ) -> list[tuple[str, float | None, str, str, str]]:
     """(date d'effet, valeur ou None, titre, lien, note) d'un paramètre chargé. Pure.
 
     Le titre, le lien et la note sont ceux de la première référence que le paramètre
-    attache à la date ; vides s'il n'en attache pas.
+    attache à la date ; à défaut, de celle que son ancêtre le plus proche (`ancetres`, du
+    plus haut au plus bas) date à ce jour — le modèle porte au nœud d'une grille les
+    références que ses cases partagent ; vides si aucun n'en attache.
     """
-    references = (parametre.get("metadata") or {}).get("reference") or {}
-    par_date = {str(cle)[:10]: ref for cle, ref in references.items()}
+    par_date: dict = {}
+    for noeud in (*ancetres, parametre):          # le plus proche l'emporte
+        references = (noeud.get("metadata") or {}).get("reference") or {}
+        if isinstance(references, dict):
+            par_date.update({str(cle)[:10]: ref for cle, ref in references.items()})
     sortie = []
     for cle in sorted(parametre.get("values") or {}, key=lambda c: str(c)[:10]):
         brut = parametre["values"][cle]
@@ -216,7 +222,7 @@ def fiche_case(chemin: tuple[str, ...], lignee: tuple[dict, ...], langue: str = 
     `chemin` : (branche, grandeur, …, case). `lignée` : les nœuds de mêmes rangs.
     """
     parametre = lignee[-1]
-    s = serie(parametre)
+    s = serie(parametre, lignee[:-1])
     valuees = [d for d, v, *_ in s if v is not None]
     return {
         "cle": ".".join(chemin[1:]),
@@ -503,7 +509,7 @@ def fiche_grille(branche: str, noeud: dict, grille: dict, trouvees: list, langue
     """
     par_cle = {".".join(c[1:]): (c, l) for c, l in trouvees}
     membres = {cle: par_cle[cle] for cle in grille["cases"]}
-    series = {cle: serie(l[-1]) for cle, (_c, l) in membres.items()}
+    series = {cle: serie(l[-1], l[:-1]) for cle, (_c, l) in membres.items()}
     etat = etat_grille(series)
     # Une colonne hors rang se juge parmi les colonnes de SA ligne.
     freres: dict[tuple, list[str]] = {}
@@ -546,7 +552,7 @@ def entree_branche(branche: str, noeud: dict, langue: str = "fr") -> tuple[dict,
     if not trouvees:
         return None
     for chemin, lignee in trouvees:
-        if not serie(lignee[-1]):
+        if not serie(lignee[-1], lignee[:-1]):
             print(f"✗ {langue}/{branche}, {'.'.join(chemin[1:])} : paramètre sans valeur datée.")
             return None
     nom_branche = libelle(noeud)

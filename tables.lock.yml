@@ -672,7 +672,7 @@ generateurs:
       empreinte: c8b6a69f5f9c4a8b
   conventions_collectives:
     script: scripts/generate_conventions_collectives_tables.py
-    empreinte_script: fd3d8dfada022285
+    empreinte_script: 193b18f98370a899
     sorties:
       data/seriescache/cc-grille-assurances-salaire-base.csv: 258e5acff3bd91cc
       data/seriescache/cc-grille-assurances-salaire-base.liens.ar.yml: 36a5a9b53b890962
