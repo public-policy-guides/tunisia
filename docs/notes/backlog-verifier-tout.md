@@ -97,3 +97,13 @@ Texte complet (socle, inchangé) :
 > - [ ] **Tunisie** (session Tunisie) : 18 divergences entre `references.json` arabes
 >   (`loi68-8`, `bct-ra-2024`, `lfc-2008`…`lfc-2019`, `loi82-71`, `lf-1978` : title, URL, page…) à
 >   trancher, puis `[verifier] editorial_bloquant = true`. Backlog et jargon : 0 avec le nouveau socle.
+
+## Contrôle CI non bloquant (signalé par la session policy-lab-deploy, 20/12/2026, chantier D11 du socle)
+
+- [ ] `references` en échec dans l'étape « Contrôles du guide (ppg-verify-all --no-render) » du CI
+  (run 50606320396) : « 2 nouvelle(s) référence(s) ; 76 ligne(s) connue(s), 5 baisse(s) à consigner ». Consigner
+  les nouvelles références et les baisses (relancer `ppg-verify-all` en local pour la liste), puis vert. Même run :
+  `editorial` passe mais compte `references_coherentes : 12`, `jargon_depouillement : 36` (cf. § 2 ci-dessus).
+  Bloque le passage de l'étape en bloquant dans les huit guides : prévenir la session policy-lab-deploy une fois vert.
+- [ ] D14 (socle `param_tables`) : les 6 tableaux `amen_*` du précis ne sont reproduits ni par le script tunisien
+  (`openfisca_tables`) ni par le socle ; à régénérer ou retirer lors de la migration des générateurs du précis.
