@@ -185,7 +185,7 @@ generateurs:
       empreinte: 7c5a136bf5658a06
   marche_travail:
     script: scripts/generate_marche_travail_tables.py
-    empreinte_script: cb23d0832c6380ef
+    empreinte_script: 10abdd1a7ba896cd
     sorties:
       data/seriescache/marche-travail-smig-smag.csv: 9517a11e790f8847
       data/seriescache/marche-travail-smig-smag.liens.ar.yml: 093d760fe2f4e59d
@@ -248,8 +248,8 @@ generateurs:
       site/fr/marche_travail/tables/smig_2000_2028.md: 9a9ff0b4e6042d22
     historiques:
       source: modele
-      nombre: 51
-      empreinte: 4e502958df50a64f
+      nombre: 52
+      empreinte: 53185fe896007cbf
   cotisations:
     script: scripts/generate_cotisations_tables.py
     empreinte_script: 9fbfa2da4f4cc911
@@ -587,7 +587,7 @@ generateurs:
       empreinte: 15ce96339372f6b5
   compensation:
     script: scripts/generate_compensation_tables.py
-    empreinte_script: 775053d07e64fc7e
+    empreinte_script: 9e04c644ac500bae
     sorties:
       data/seriescache/compensation-cereales-parametres.csv: 21ffead871280900
       data/seriescache/compensation-cereales-parametres.liens.fr.yml: 1141ec35214e633a
@@ -627,8 +627,8 @@ generateurs:
       site/fr/compensation/tables/prix_administres_sucre_cafe.md: f1a8fc65ff5e05e1
     historiques:
       source: modele
-      nombre: 38
-      empreinte: d54197033282787f
+      nombre: 76
+      empreinte: d0a1b7c38c245588
   circulaire_42:
     script: scripts/generate_circulaire_42_tables.py
     empreinte_script: b909f902e08903ed

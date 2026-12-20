@@ -93,11 +93,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, SITE, cles_manquantes, ecrire_csv, ecrire_liens_serie, ecrire_tableau,
-    formate_date, histoire, lien, modele, modele_utilisable,
+    formate_date, histoire, lien, metadonnees_brutes, modele_utilisable,
 )
 
 PS = "parameters/produits_subventionnes"
@@ -272,10 +271,7 @@ PRIX_ADMINISTRES = {
 
 def metadonnees(chemin: str) -> dict:
     """`metadata` brut d'un paramètre du modèle (références, notes, unité) ; {} s'il manque."""
-    try:
-        return getattr(ofp.parametre_brut(modele(), chemin), "metadata", None) or {}
-    except (KeyError, AttributeError):
-        return {}
+    return metadonnees_brutes(chemin)
 
 
 def _du_jour(entrees: dict, date: str) -> list:

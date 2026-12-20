@@ -54,6 +54,7 @@ formate_date, lien, url_parametre = _C.format_date, _C.link, _C.parameter_url
 formate_dinars, formate_taux = _C.format_amount, _C.format_rate
 modele, histoire, dates_effet, etat_a_la_date = _C.model, _C.history, _C.effective_dates, _C.state_at
 lignes_bareme, bareme_a_la_date = _C.scale_rows, _C.scale_at
+metadonnees_brutes, serie_brute = _C.raw_metadata, _C.raw_series   # lectures capturables (D14 T7)
 formateur_nomme, ecrire_dans_livres = _C.named_formatter, _C.write_in_books
 compte, annees, cles_manquantes, ecrire_csv = gen.count, gen.years, gen.missing_citation_keys, gen.write_csv
 gabarit = pt.template
