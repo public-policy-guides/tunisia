@@ -74,7 +74,7 @@ etat_connu = "docs/notes/references-interdites.csv"
 # Version de Quarto du CI = celle du poste (golden capturé en local ; Pandoc récent lit autrement `^[…]`).
 quarto_version = "1.6.39"
 # Paramètres de `ppg-deploy install` (sans argument, il redonne le workflow du dépôt).
-manifestes = ["structure-fr.yml", "structure-ar.yml"]   # le 1er porte la redirection racine
+manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
 optimiser = true
 budget_ko = 4500
 # Lignes propres au dépôt ajoutées à « Assembler le site public » (préservées par ppg-deploy install).
