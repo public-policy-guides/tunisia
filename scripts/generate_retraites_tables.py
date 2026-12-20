@@ -95,22 +95,20 @@ chiffrées sont engendrées à côté.
 
 from __future__ import annotations
 
-import csv
 import datetime
-import json
-import re
 import sys
 from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import format as fmt  # noqa: E402
 from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, UNITE_DINAR, VIDE, ParametreDate, ecrire_serie_parametres, ecrire_tableau,
-    formate_date, histoire, lien, modele, modele_utilisable, tableau_evolution_datee, url_parametre,
+    CACHE, LANGUES, VIDE, Formateurs, Lecture, ParametreDate, annees, bareme_a_la_date,
+    compte, ecrire_csv, ecrire_dans_livres, ecrire_serie, formate_date, formate_dinars, formate_taux,
+    gabarit, histoire, modele, modele_utilisable, tableau_a_la_date, tableau_evolution_datee,
+    tableau_gabarit, url_parametre,
 )
 
 VERSION_MINIMALE = (0, 171)
@@ -263,108 +261,9 @@ MOTS = {
 # `tableau_a_la_date`, `bareme_a_la_date`). Une case sans valeur rend « — », jamais « 0 » :
 # l'absence de règle n'est pas une valeur nulle.
 
-# Le salaire minimum auquel une fraction se rapporte, tel que l'écrivent les textes.
-DU_SMIG = {"fr": "du SMIG", "ar": "من الأجر الأدنى المضمون"}
-_UNITES_COMPTEES = {"ans": "years", "mois": "months", "trimestres": "quarters", "jours": "days",
-                    "heures": "hours"}
-
-
-def compte(n: int, unite: str, langue: str = "fr") -> str:
-    """« 120 mois », « 1 an », « 40 ثلاثية », « 10 ثلاثيات » (`fmt.counted`)."""
-    return fmt.counted(n, _UNITES_COMPTEES[unite], langue)
-
-
-def annees(n: int, langue: str = "fr") -> str:
-    return compte(n, "ans", langue)
-
-
-def formate_dinars(montant: float) -> str:
-    """1500.0 -> « 1 500 » ; 52.5 -> « 52,5 » : trois décimales au plus, zéros de queue élagués."""
-    return fmt.number(montant, decimals=3, trim=True, thousands=" ")
-
-
-def formate_taux(taux: float) -> str:
-    """0.15 -> « 15 % » ; 0.005 -> « 0,5 % »."""
-    return fmt.rate(taux, percent=" %", thousands="")
-
-
-class Formateurs:
-    """Les formateurs de cellules du livre, dans sa langue : `dinars` élague les zéros de queue
-    (« 1 500 D »), `millimes` garde trois décimales (« 7,600 D »), comme le Journal officiel
-    écrit les indemnités et les pensions."""
-
-    def __init__(self, langue: str = "fr"):
-        self.langue = langue
-        self.unite = UNITE_DINAR[langue]
-
-    def taux(self, v):
-        return VIDE if v is None else formate_taux(v)
-
-    def dinars(self, v):
-        return VIDE if v is None else formate_dinars(v) + self.unite
-
-    def millimes(self, v):
-        return VIDE if v is None else fmt.number(v, decimals=3, thousands=" ") + self.unite
-
-    def entier(self, v):
-        return VIDE if v is None else str(int(v))
-
-    def age(self, v):
-        return VIDE if v is None else annees(int(v), self.langue)
-
-    def duree(self, unite: str):
-        return lambda v: VIDE if v is None else compte(int(v), unite, self.langue)
-
-    def part_smig(self, v):
-        """« 2/3 du SMIG » : les textes écrivent « les deux tiers », non « 66,67 % »."""
-        if v is None:
-            return VIDE
-        fraction = Fraction(v).limit_denominator(12)
-        return f"{fraction.numerator}/{fraction.denominator} {DU_SMIG[self.langue]}"
-
-    def coefficient(self, v):
-        """Un multiple d'un salaire minimum : « 2/3 », « 1 », « 1,5 », « 18 »."""
-        if v is None:
-            return VIDE
-        fraction = Fraction(v).limit_denominator(12)
-        if fraction.denominator == 1:
-            return str(fraction.numerator)
-        if fraction.denominator == 3:
-            return f"{fraction.numerator}/3"
-        return f"{v:g}".replace(".", ",")
-
-
-def formateurs(langue: str = "fr") -> Formateurs:
-    return Formateurs(langue)
-
-
 def cellule(*segments):
     """Case d'une grandeur lue le long de séries successives (`pt.chain_cell`)."""
     return pt.chain_cell(*segments, missing=VIDE)
-
-
-def Lecture(chemin: str, date: str, formateur="taux", libelle=None) -> pt.Reading:
-    """Valeur d'un paramètre à une date, pour un gabarit. `formateur` : une fonction
-    `(valeur, langue) -> texte`, le nom d'un formateur (« taux », « age »…) ou « duree:<unité> »."""
-    if not callable(formateur):
-        nom = formateur
-
-        def formateur(v, langue):
-            f = formateurs(langue)
-            if nom.startswith("duree:"):
-                return f.duree(nom.split(":", 1)[1])(v)
-            return getattr(f, nom)(v)
-    return pt.Reading(chemin, date, formateur, libelle)
-
-
-gabarit = pt.template
-
-
-def tableau_gabarit(entetes, lignes, langue="fr"):
-    """Tableau mixte (`pt.template_table`) : chaque lecture est lue dans le modèle."""
-    chemins = {r.path for cases in lignes for c in cases if isinstance(c, pt.Template)
-               for r in c.readings.values()}
-    return pt.template_table(entetes, lignes, {c: histoire(c) for c in chemins}, lang=langue)
 
 
 def tableau_enchaine(lectures, colonnes, cles, langue="fr", colonne_periode="Effet",
@@ -380,30 +279,13 @@ def tableau_enchaine(lectures, colonnes, cles, langue="fr", colonne_periode="Eff
         return None
 
 
-def tableau_a_la_date(specs, date, cles=None, entetes=("Paramètre", "Valeur", "Texte"),
-                      colonne_effet=None, langue="fr"):
-    """Un paramètre par ligne, à `date` (`pt.state_table`) ; un tuple de chemins fait une seule
-    ligne (les classes de revenus d'un régime). None si un paramètre manque."""
-    items = [tuple(pt.ParameterSpec(c, e, f) for c in chemins) if isinstance(chemins, tuple)
-             else pt.ParameterSpec(chemins, e, f) for chemins, e, f in specs]
-    cles_lues = [c for chemins, *_ in specs
-                 for c in (chemins if isinstance(chemins, tuple) else (chemins,))]
-    try:
-        return pt.state_table(items, {c: histoire(c) for c in cles_lues}, date, lang=langue,
-                              citations=cles, headers=entetes, effect_column=colonne_effet,
-                              date_format=formate_date, link=lien)
-    except ValueError:
-        return None
-
-
-def bareme_a_la_date(chemin: str, date: datetime.date):
+def bareme_en_vigueur(chemin: str, date: datetime.date):
     """Barème en vigueur à `date` : [(seuil, taux)] par seuil croissant, ou None."""
     try:
-        tranches = pt.scale_at(ofp.scale_rows(modele(), chemin, "bareme"), date.isoformat())
+        tranches = bareme_a_la_date(chemin, date)
     except (KeyError, AttributeError):
         return None
     return tranches or None
-
 
 
 # Clés de citation du précis, par date d'effet : elles raccrochent chaque rupture à la
@@ -571,7 +453,7 @@ LIENS = {
 
 def tableaux(langue):
     m = MOTS[langue]
-    f = formateurs(langue)
+    f = Formateurs(langue)
     age, taux, dinars, part_smig = f.age, f.taux, f.millimes, f.part_smig
     en_vigueur, enchaine = pt.in_force, pt.chained_value
     datee = dict(langue=langue, colonne_periode=m["effet"], colonne_texte=m["texte"])
@@ -603,7 +485,7 @@ def tableaux(langue):
         n'est pas un oubli : c'est ainsi que le barème rencontre le plafond de 90 % au
         terme de quarante années, sans qu'aucun autre paramètre ait à l'imposer.
         """
-        tranches = bareme_a_la_date(
+        tranches = bareme_en_vigueur(
             f"{CNRPS}/bareme_annuite.yaml", datetime.date(1985, 9, 12)
         )
         pt.note(f"{CNRPS}/bareme_annuite.yaml", m["bareme_annuites"])
@@ -1061,7 +943,7 @@ def _fraction(v):
 def tableaux_lot_a(langue):
     m = MOTS_LOT_A[langue]
     mm = MOTS[langue]
-    f = formateurs(langue)
+    f = Formateurs(langue)
     mois, trimestres = f.duree("mois"), f.duree("trimestres")
     fiche = dict(entetes=(m["grandeur"], m["valeur"], m["texte"]), langue=langue)
     datee = dict(langue=langue, colonne_periode=m["effet"], colonne_texte=m["texte"])
@@ -1636,22 +1518,6 @@ def verifie_texte(lignes, colonne: str) -> str | None:
     return None
 
 
-_CITATION = re.compile(r"@([\w:.#$%&+?<>~/-]+?)(?=[,;\]\s]|$)")
-
-
-def cles_manquantes(lignes, dossier_livre: Path) -> list[str]:
-    """Clés `[@clé]` du tableau absentes de la bibliographie du livre (son `references.json`
-    et celui, partagé, de sa langue) : sinon la citation s'imprime telle quelle dans la page."""
-    connues: set[str] = set()
-    for fichier in (dossier_livre / "references.json", dossier_livre.parent / "references.json"):
-        if fichier.is_file():
-            donnees = json.loads(fichier.read_text(encoding="utf-8"))
-            entrees = donnees.get("items", []) if isinstance(donnees, dict) else donnees
-            connues |= {e.get("id") for e in entrees}
-    citees = {c for ligne in lignes for v in ligne.values() for c in _CITATION.findall(str(v))}
-    return sorted(citees - connues)
-
-
 # Livres où chaque tableau est écrit, quand ce n'est pas celui des retraites seul : la
 # fabrique reste unique, le tableau est émis dans chaque livre (`main`).
 LIVRE = "retraites"
@@ -1682,17 +1548,11 @@ def main() -> int:
                 return 1
             # Le tableau est émis dans chaque livre qui le reçoit, une fois ses clés de
             # citation résolues dans la bibliographie de chacun.
-            livres = LIVRES.get(nom, (LIVRE,))
-            for livre in livres:
-                absentes = cles_manquantes(lignes, SITE / langue / livre)
-                if absentes:
-                    print(f"✗ {langue}/{livre}/{nom} : clés absentes de la bibliographie — "
-                          f"{', '.join(absentes)}")
-                    return 1
-            for livre in livres:
-                sortie = SITE / langue / livre / "tables"
-                sortie.mkdir(parents=True, exist_ok=True)
-                ecrire_tableau(sortie / nom, lignes, releve.links, langue)
+            erreur = ecrire_dans_livres(langue, LIVRES.get(nom, (LIVRE,)), nom, lignes,
+                                        releve.links)
+            if erreur:
+                print(erreur)
+                return 1
         print(f"✓ {langue} : {len(fabriques)} tableaux")
     # Chaque série est émise quoi qu'il arrive aux autres, et le code de retour les
     # combine : une série vide ne doit pas en masquer une autre.
@@ -1757,18 +1617,6 @@ LIBELLES_SERIES = {
 }
 
 
-def ecrire_csv(fichier: Path, colonnes: list[str], lignes) -> None:
-    """Une série brute en CSV, écrite comme `pandas.DataFrame.to_csv(index=False)` l'écrivait :
-    une valeur absente en case vide, un nombre par sa représentation Python."""
-    fichier.parent.mkdir(parents=True, exist_ok=True)
-    with fichier.open("w", encoding="utf-8", newline="") as f:
-        ecrivain = csv.writer(f, lineterminator="\n")
-        ecrivain.writerow(colonnes)
-        for ligne in lignes:
-            valeurs = [ligne[c] for c in colonnes] if isinstance(ligne, dict) else ligne
-            ecrivain.writerow(["" if v is None else v for v in valeurs])
-
-
 def serie_avec_liens(nom: str, fabrique) -> int:
     """Émet une série sous relevé, puis ses liens `data/seriescache/<nom>.liens.<langue>.yml`.
 
@@ -1814,8 +1662,8 @@ def serie_actualisation() -> int:
         print("✗ rsna-actualisation-salaires : série vide, snapshot conservé.")
         return 1
     lignes.sort()
-    ecrire_csv(CACHE / "rsna-actualisation-salaires.csv",
-               ["bareme", "annee_salaires", "coefficient", "arrete", "lien"], lignes)
+    ecrire_csv(CACHE / "rsna-actualisation-salaires.csv", lignes,
+               ["bareme", "annee_salaires", "coefficient", "arrete", "lien"])
     print(f"✓ série rsna-actualisation-salaires : {len(lignes)} coefficients, "
           f"{len({l[0] for l in lignes})} barèmes")
     return 0
@@ -1889,7 +1737,7 @@ def serie_taux_liquidation() -> int:
         references = ofp.metadonnees(modele(), bareme).get("reference") or {}
         dates = sorted({datetime.date.fromisoformat(cle[:10]) for cle in references})
         for date in dates:
-            tranches = bareme_a_la_date(bareme, date)
+            tranches = bareme_en_vigueur(bareme, date)
             if not tranches:
                 continue
             titre, lien = ofp.reference_at(ofp.parametre_brut(modele(), bareme),
@@ -1897,12 +1745,12 @@ def serie_taux_liquidation() -> int:
             p = _valeur(plafond, date)
             n0 = _valeur(minimum, date)
             n1 = _valeur(courte, date) if courte else None
-            for annees in range(DUREE_MAX_ANNEES + 1):
-                brut = _taux_cumule(tranches, 4 * annees)
+            for nb_annees in range(DUREE_MAX_ANNEES + 1):
+                brut = _taux_cumule(tranches, 4 * nb_annees)
                 lignes.append({
                     "regime": regime,
                     "annee_bareme": date.year,
-                    "duree_annees": annees,
+                    "duree_annees": nb_annees,
                     "taux_bareme": round(brut, 6),
                     "plafond": None if p is None else round(p, 6),
                     "taux": round(brut if p is None else min(brut, p), 6),
@@ -1914,7 +1762,7 @@ def serie_taux_liquidation() -> int:
     if not lignes:
         print("✗ retraites-taux-liquidation : série vide, snapshot conservé.")
         return 1
-    ecrire_csv(CACHE / "retraites-taux-liquidation.csv", list(lignes[0]), lignes)
+    ecrire_csv(CACHE / "retraites-taux-liquidation.csv", lignes)
     print(f"✓ série retraites-taux-liquidation : "
           f"{len({(l['regime'], l['annee_bareme']) for l in lignes})} barèmes")
     return 0
@@ -1992,7 +1840,7 @@ def serie_smig_planchers() -> int:
         ligne["texte_smig"] = titre
         ligne["lien_smig"] = _lien_pist(lien)
         lignes.append(ligne)
-    ecrire_csv(CACHE / "retraites-smig-planchers.csv", list(lignes[0]), lignes)
+    ecrire_csv(CACHE / "retraites-smig-planchers.csv", lignes)
     print(f"✓ série retraites-smig-planchers : {len(lignes)} dates, "
           f"{lignes[0]['date']} → {lignes[-1]['date']}")
     return 0
@@ -2017,7 +1865,7 @@ def serie_deputes() -> int:
             {"fr": "Contribution de l'État au régime de retraite des députés",
              "ar": "مساهمة الدولة في نظام تقاعد النواب"}),
     ]
-    return ecrire_serie_parametres(SERIE_DEPUTES, parametres, CACHE)
+    return ecrire_serie(SERIE_DEPUTES, parametres)
 
 
 if __name__ == "__main__":

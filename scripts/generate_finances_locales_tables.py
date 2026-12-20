@@ -15,10 +15,9 @@ le `.venv` du guide n’ayant ni openfisca ni un socle à jour) :
 conventions tunisiennes de `tables_tn.py` : il remplace la version du précis, écrite sur
 `openfisca_tables.py`, dont il reproduit les sorties à l'octet. Les histoires sont lues dans le
 modèle instancié (`CountryTaxBenefitSystem`), non plus dans les YAML. Restent ici, faute
-d'équivalent au socle ou dans `tables_tn` : le paramètre daté à formateur et libellé par langue
-(`ParametreDate`, `ParametreSupprimable`), le barème côte à côte (`tableau_cote_a_cote`), le
-tableau en long des grandeurs datées (`tableau_grandeurs_datees`) et l'écriture d'un snapshot
-précédé de son commentaire d'en-tête (`ecrire_snapshot`). Le contrôle des clés de citation du
+d'équivalent au socle ou dans `tables_tn` : le paramètre dont l'absence se dit en clair
+(`ParametreSupprimable`, sur `tables_tn.ParametreDate`), le barème côte à côte
+(`tableau_cote_a_cote`) et le tableau en long des grandeurs datées (`tableau_grandeurs_datees`). Le contrôle des clés de citation du
 précis (`cles_manquantes`) n'est pas repris : ces tableaux ne citent aucune clé. Les mentions
 `ot.…` ci-dessous désignent les composants de l'ancien `openfisca_tables.py`.
 
@@ -119,8 +118,8 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, VIDE, ecrire_serie_parametres, formate_date, histoire,
-    modele_utilisable, url_parametre,
+    LANGUES, SITE, ParametreDate, ecrire_serie, ecrire_tableau, etat_a_la_date,
+    formate_date, modele_utilisable,
 )
 
 FL = "parameters/fiscalite_locale"
@@ -477,36 +476,6 @@ MOTS = {
 }
 
 
-class ParametreDate:
-    """Un paramètre numérique daté, pour la série longue et les tableaux aux dates d'effet.
-
-    `cle` : identifiant court dans la série ; `chemin` : `parameters/…/x.yaml` ; `libelle` :
-    {langue: libellé de ligne} ; `format` : `(valeur, langue) -> texte` ; `lien` : {langue: libellé
-    du lien « Base législative »}, à défaut le libellé de ligne. Parité :
-    `openfisca_tables.ParametreDate` (seul le formateur explicite est repris : le livre n'en a
-    pas d'autre). Compatible avec `tables_tn.ecrire_serie_parametres` (`cle`, `chemin`, `lien`).
-    """
-
-    def __init__(self, cle: str, chemin: str, libelle: dict[str, str], format,
-                 lien: dict[str, str] | None = None):
-        self.cle, self.chemin, self.libelle = cle, chemin, libelle
-        self.format, self.lien = format, lien or libelle
-
-    def rendre(self, valeur, langue: str) -> str:
-        """La case : la valeur dans son unité, ou « — » quand le paramètre n'existe pas."""
-        return VIDE if valeur is None else self.format(valeur, langue)
-
-    def serie(self) -> list:
-        """(date d'effet, valeur, titre, lien), lus dans le modèle instancié."""
-        return histoire(self.chemin)
-
-
-def etat_a_la_date(serie, date: str):
-    """Valeur en vigueur à `date`, ou None : pas encore créé, ou abrogé (valeur nulle)."""
-    point = pt.in_force(serie, date)
-    return None if point is None else point[1]
-
-
 def pourcentage_nu(valeur: float, _langue: str) -> str:
     """Un taux sans son signe : « 8 », l'unité étant dans l'en-tête de la colonne."""
     return f"{valeur * 100:.4f}".rstrip("0").rstrip(".").replace(".", ",")
@@ -840,14 +809,6 @@ def entete_snapshot(dates: list[str], chemins: list[str], effet: str = "d'effet 
             f"     Paramètres : {', '.join(chemins)} -->\n\n")
 
 
-def ecrire_snapshot(chemin: Path, lignes, liens, langue: str, entete: str) -> None:
-    """Le snapshot Markdown précédé de son commentaire d'en-tête, et ses liens à côté
-    (parité : `openfisca_tables.ecrire_tableau(..., entete=…)`, qui finit par une ligne vide)."""
-    chemin.parent.mkdir(parents=True, exist_ok=True)
-    chemin.write_text(f"{entete}{pt.to_markdown(lignes)}\n", encoding="utf-8")
-    pt.write_links(chemin.with_suffix(".liens.yml"), liens, url_for=url_parametre, lang=langue)
-
-
 def ecrire_cote_a_cote(nom: str, fabrique, ancres: dict[str, str]) -> int:
     for langue in LANGUES:
         try:
@@ -860,7 +821,7 @@ def ecrire_cote_a_cote(nom: str, fabrique, ancres: dict[str, str]) -> int:
             print(f"✗ {langue}/{nom} : paramètre introuvable ou vide.")
             return 1
         liens = releve.links
-        ecrire_snapshot(SITE / langue / LIVRE / "tables" / nom, lignes, liens, langue,
+        ecrire_tableau(SITE / langue / LIVRE / "tables" / nom, lignes, liens, langue,
                         entete_snapshot(sorted(ancres), [c for c, _l in liens]))
     print(f"✓ {nom} : {len(lignes)} lignes, {len(lignes[0]) - 1} colonnes")
     return 0
@@ -884,7 +845,7 @@ def ecrire_taux() -> int:
                 specs, {p.chemin: p.serie() for p in parametres}, [EFFET_TAUX], lang=langue,
                 header=MOTS[langue]["services"], date_headers={EFFET_TAUX: MOTS[langue]["taux"]},
                 date_format=formate_date)
-        ecrire_snapshot(SITE / langue / LIVRE / "tables" / "tib_taux_dates_reperes.md", lignes,
+        ecrire_tableau(SITE / langue / LIVRE / "tables" / "tib_taux_dates_reperes.md", lignes,
                         releve.links, langue,
                         entete_snapshot([EFFET_TAUX], [p.chemin for p in parametres], effet=""))
     print(f"✓ tib_taux_dates_reperes.md : {len(parametres)} taux")
@@ -900,12 +861,12 @@ def ecrire_series() -> int:
                  for population, feuille in POPULATIONS_1997]
                 + [parametre_parking_2003(manque, noeud, population, feuille)
                    for manque, noeud in MANQUES for population, feuille in POPULATIONS_2003])
-    return (ecrire_serie_parametres(SERIE_PRIX, prix, CACHE)
-            or ecrire_serie_parametres(SERIE_TARIF, tarif, CACHE)
-            or ecrire_serie_parametres(SERIE_MINIMUM, minimum, CACHE)
-            or ecrire_serie_parametres(SERIE_MAXIMUM, [parametre_maximum()], CACHE)
-            or ecrire_serie_parametres(SERIE_PENALITE, [parametre_penalite_taux()], CACHE)
-            or ecrire_serie_parametres(SERIE_PARKINGS, parkings, CACHE))
+    return (ecrire_serie(SERIE_PRIX, prix)
+            or ecrire_serie(SERIE_TARIF, tarif)
+            or ecrire_serie(SERIE_MINIMUM, minimum)
+            or ecrire_serie(SERIE_MAXIMUM, [parametre_maximum()])
+            or ecrire_serie(SERIE_PENALITE, [parametre_penalite_taux()])
+            or ecrire_serie(SERIE_PARKINGS, parkings))
 
 
 def main() -> int:

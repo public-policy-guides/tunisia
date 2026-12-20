@@ -60,8 +60,8 @@ from socle import format as fmt  # noqa: E402
 from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, MOIS_AR, SITE, ecrire_tableau, formate_date, histoire, modele, modele_utilisable,
-    tableau_evolution_datee, url_parametre,
+    CACHE, LANGUES, MOIS_AR, SITE, compte, ecrire_tableau, formate_date, formate_taux, histoire,
+    modele, modele_utilisable, tableau_evolution_datee, tableau_gabarit, url_parametre,
 )
 
 MT = "parameters/marche_travail"
@@ -297,20 +297,6 @@ def _fr(v: float) -> str:
     return f"{v:g}".replace(".", ",")
 
 
-# Unités comptées du précis -> clés de `socle.format.COUNTED_NOUNS` (mêmes formes).
-_UNITES = {"ans": "years", "mois": "months", "jours": "days", "heures": "hours"}
-
-
-def compte(n: int, unite, langue: str = "fr") -> str:
-    """« 120 mois », « 1 an », « 40 ثلاثية » (parité : `openfisca_tables.compte`)."""
-    return fmt.counted(n, _UNITES.get(unite, unite) if isinstance(unite, str) else unite, langue)
-
-
-def taux(v: float) -> str:
-    """0.15 -> « 15 % » ; 0.005 -> « 0,5 % » (parité : `openfisca_tables.formate_taux`)."""
-    return fmt.rate(v, percent=" %", thousands="")
-
-
 def _nom_compte(sing: str, plur: str, sing_ar: tuple[str, ...], seuil: float = 2):
     """Formateur « nombre + nom » : « 1 jour ouvrable », « 2 jours ouvrables », « 1,5 jour »."""
     def rendre(v, langue):
@@ -339,7 +325,7 @@ F_MOIS_BORNE = lambda v, langue: (  # noqa: E731
     str(int(v)) if langue == "fr"
     else compte(int(v), ("شهر", "شهرين", "أشهر", "شهرا"), "ar"))
 F_DECIMAL = lambda v, langue: _fr(v)  # noqa: E731
-F_TAUX = lambda v, langue: taux(v)  # noqa: E731
+F_TAUX = lambda v, langue: formate_taux(v)  # noqa: E731
 F_ANS_DE_MOIS = lambda v, langue: compte(int(v) // 12, "ans", langue)  # noqa: E731
 # Complément d'un nom : « d'un mois », « de 2 mois » ; en arabe, le nom compté seul.
 F_DE_MOIS = lambda v, langue: (  # noqa: E731
@@ -362,7 +348,7 @@ def _fois(v, langue):
 def _indemnite_ferie(v, langue):
     if v == 1:
         return "égale au salaire" if langue == "fr" else "تساوي الأجر"
-    return taux(v)
+    return formate_taux(v)
 
 
 def _liste_feries(v, langue):
@@ -397,16 +383,6 @@ def histoire_brute(chemin: str) -> list:
 def _histoire_lue(chemin: str) -> list:
     return histoire_brute(chemin) if chemin == f"{LISTE_FERIES}.yaml" else histoire(chemin)
 
-
-def _lectures(case) -> dict:
-    return case.readings if isinstance(case, pt.Template) else {}
-
-
-def tableau_gabarit(entetes: list[str], lignes: list[list], langue: str) -> list[dict]:
-    """`pt.template_table` sur les histoires du modèle de chaque lecture des cases (parité :
-    `openfisca_tables.tableau_gabarit`)."""
-    chemins = {r.path for cases in lignes for c in cases for r in _lectures(c).values()}
-    return pt.template_table(entetes, lignes, {c: _histoire_lue(c) for c in chemins}, lang=langue)
 
 
 # Libellés « Base législative » : un par paramètre lu, dans chaque langue.
@@ -687,7 +663,7 @@ def rc_parametres(langue: str):
     ]
     entetes = [{"fr": "Grandeur", "ar": "المقدار"}[langue]] + [
         entete_date(d, e, langue, a) for d, e, a in RC_COLONNES]
-    return tableau_gabarit(entetes, [[lib[langue]] + cases for lib, cases in lignes], langue)
+    return tableau_gabarit(entetes, [[lib[langue]] + cases for lib, cases in lignes], langue, lire=_histoire_lue)
 
 
 # --- rupture du contrat : ce que doit l'employeur au 1er janvier 2026
@@ -799,7 +775,7 @@ def rc_etat_du_droit(langue: str):
         ("Préavis", "أجل الإعلام"), ("Gratification de fin de service", "مكافأة نهاية الخدمة"),
         ("Dommages-intérêts ou autre somme due", "غرم الضرر أو مبلغ آخر مستحق"),
         ("À la charge de", "على كاهل")]]
-    return tableau_gabarit(entetes, lignes, langue)
+    return tableau_gabarit(entetes, lignes, langue, lire=_histoire_lue)
 
 
 # --- temps de travail : grandeurs aux dates repères
@@ -909,7 +885,7 @@ def tt_parametres(langue: str):
 
     entetes = [{"fr": "Grandeur", "ar": "المقدار"}[langue]] + [
         entete_date(d, e, langue, a) for d, e, a in TT_COLONNES]
-    return tableau_gabarit(entetes, [[lib[langue]] + cases for lib, cases in lignes], langue)
+    return tableau_gabarit(entetes, [[lib[langue]] + cases for lib, cases in lignes], langue, lire=_histoire_lue)
 
 
 # --- temps de travail : règles au 1er janvier 2026
@@ -1021,7 +997,7 @@ def tt_etat_du_droit(langue: str):
         {"fr": "Texte", "ar": "النص"}[langue],
         {"fr": "Population couverte", "ar": "الفئة المشمولة"}[langue],
     ]
-    return tableau_gabarit(entetes, lignes, langue)
+    return tableau_gabarit(entetes, lignes, langue, lire=_histoire_lue)
 
 
 # --- temps de travail : le congé annuel selon l'âge
@@ -1057,7 +1033,7 @@ def tt_conge(langue: str):
         ("Âge", "السن"), ("Jours par mois", "الأيام عن كل شهر"),
         ("Plafond<br>(jours ouvrables)", "السقف<br>(أيام العمل)"),
         ("Plafond<br>(jours)", "السقف<br>(الأيام)"), ("Âge apprécié au", "السن المعتبرة في")]]
-    return tableau_gabarit(entetes, lignes, langue)
+    return tableau_gabarit(entetes, lignes, langue, lire=_histoire_lue)
 
 
 # --- temps de travail : jours fériés payés, une ligne par date d'effet
@@ -1105,7 +1081,7 @@ def tt_feries(langue: str):
     entetes = [{"fr": x, "ar": y}[langue] for x, y in [
         ("Date d'effet", "تاريخ النفاذ"), ("Texte", "النص"), ("Loi", "القانون"),
         ("Convention cadre", "الاتفاقية المشتركة الإطارية")]]
-    return tableau_gabarit(entetes, lignes, langue)
+    return tableau_gabarit(entetes, lignes, langue, lire=_histoire_lue)
 
 
 TABLEAUX_DROIT_TRAVAIL = [
@@ -1116,13 +1092,6 @@ TABLEAUX_DROIT_TRAVAIL = [
     ("mt_tt_conge", tt_conge, f"{CA}/*"),
     ("mt_tt_feries", tt_feries, f"{JF}/*, {CC}/jours_feries"),
 ]
-
-
-def ecrire_tableau_commente(chemin: Path, lignes, liens, langue: str, entete: str) -> None:
-    """`ecrire_tableau` précédé d'un commentaire HTML ; le snapshot finit alors par une ligne vide
-    (parité : `openfisca_tables.ecrire_tableau(..., entete=…)`)."""
-    chemin.write_text(f"{entete}{pt.to_markdown(lignes)}\n", encoding="utf-8")
-    pt.write_links(chemin.with_suffix(".liens.yml"), liens, url_for=url_parametre, lang=langue)
 
 
 def tableaux_droit_travail(langue: str) -> int:
@@ -1136,7 +1105,7 @@ def tableaux_droit_travail(langue: str) -> int:
         if not lignes:
             print(f"✗ {langue}/{nom}.md : paramètre introuvable ou vide.")
             return 1
-        ecrire_tableau_commente(
+        ecrire_tableau(
             dossier_tables(langue) / f"{nom}.md", lignes, releve.links, langue,
             entete="<!-- Généré par scripts/generate_marche_travail_tables.py — ne pas éditer "
                    f"à la main.\n     Paramètres : {lus} -->\n\n")

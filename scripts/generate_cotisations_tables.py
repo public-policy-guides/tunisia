@@ -36,10 +36,8 @@ stabilité de soixante-cinq ans. Le secteur public, lui, est daté et sourcé.
 from __future__ import annotations
 
 import csv
-import json
 import re
 import sys
-from fractions import Fraction
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -48,8 +46,9 @@ from socle import format as fmt  # noqa: E402
 from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, VIDE, ecrire_tableau, formate_date, histoire, lien, modele,
-    modele_utilisable, tableau_evolution_datee, url_parametre,
+    CACHE, LANGUES, Lecture, ecrire_dans_livres, formate_date,
+    formate_taux, lien, modele, modele_utilisable, tableau_evolution_datee,
+    tableau_gabarit, url_parametre,
 )
 
 COT = "parameters/prelevements_sociaux/cotisations_sociales"
@@ -60,9 +59,9 @@ VERSION_MINIMALE = (0, 171)
 
 # ------------------------------------------------ lectures dans le modèle instancié
 #
-# Helpers locaux : ils remplacent `ot.taux_datee`, `ot.arborescence`, `ot.Lecture`/`gabarit`/
-# `tableau_gabarit`, `ot.tableau_taux_datee` et le contrôle des clés de citation
-# (`ot.cles_manquantes`) de la version du précis.
+# Helpers propres au livre : ils remplacent `ot.taux_datee`, `ot.arborescence` et
+# `ot.tableau_taux_datee` de la version du précis (les gabarits, les formateurs et le contrôle
+# des clés de citation sont dans `tables_tn`).
 
 _TAUX: dict[str, list] = {}
 
@@ -87,44 +86,6 @@ def arborescence(noeud: str) -> list:
         return []
 
 
-def formate_taux(v) -> str:
-    """0.15 -> « 15 % » ; 0.005 -> « 0,5 % » (parité : `openfisca_tables.formate_taux`)."""
-    return fmt.rate(v, percent=" %", thousands="")
-
-
-def _coefficient(v) -> str:
-    """Un multiple d'un salaire minimum : « 2/3 », « 1 », « 1,5 », « 18 »
-    (parité : `openfisca_tables.Formateurs.coefficient`)."""
-    if v is None:
-        return VIDE
-    fraction = Fraction(v).limit_denominator(12)
-    if fraction.denominator == 1:
-        return str(fraction.numerator)
-    if fraction.denominator == 3:
-        return f"{fraction.numerator}/3"
-    return f"{v:g}".replace(".", ",")
-
-
-FORMATEURS_LECTURE = {
-    "taux": lambda v, _l: VIDE if v is None else formate_taux(v),
-    "coefficient": lambda v, _l: _coefficient(v),
-    "entier": lambda v, _l: VIDE if v is None else str(int(v)),
-}
-
-
-def Lecture(chemin: str, date: str, formateur, libelle) -> pt.Reading:
-    """Une valeur lue pour une case de gabarit ; `formateur` : nom (« taux », « coefficient »,
-    « entier ») ou fonction `(valeur, langue) -> texte` (parité : `openfisca_tables.Lecture`)."""
-    return pt.Reading(chemin, date, FORMATEURS_LECTURE.get(formateur, formateur), libelle)
-
-
-def tableau_gabarit(entetes, lignes, langue):
-    """`pt.template_table`, histoires lues dans le modèle (scalaire, sinon taux d'une tranche)."""
-    chemins = {r.path for cases in lignes for c in cases if isinstance(c, pt.Template)
-               for r in c.readings.values()}
-    return pt.template_table(entetes, lignes, {c: histoire(c) for c in chemins}, lang=langue)
-
-
 def tableau_taux_datee(specs, cles=None, colonne_periode="Effet", colonne_texte="Texte",
                        langue="fr", colonne_variation=None, sans_maintien=False,
                        colonne_total=None):
@@ -141,20 +102,6 @@ def tableau_taux_datee(specs, cles=None, colonne_periode="Effet", colonne_texte=
         return None
 
 
-_CITATION = re.compile(r"@([\w:.#$%&+?<>~/-]+?)(?=[,;\]\s]|$)")
-
-
-def cles_manquantes(lignes, dossier_livre: Path) -> list[str]:
-    """Clés `[@clé]` du tableau absentes du `references.json` du livre et de celui de sa langue
-    (parité : `openfisca_tables.cles_manquantes`)."""
-    connues: set[str] = set()
-    for fichier in (dossier_livre / "references.json", dossier_livre.parent / "references.json"):
-        if fichier.is_file():
-            donnees = json.loads(fichier.read_text(encoding="utf-8"))
-            entrees = donnees.get("items", []) if isinstance(donnees, dict) else donnees
-            connues |= {e.get("id") for e in entrees}
-    citees = {c for ligne in lignes for v in ligne.values() for c in _CITATION.findall(str(v))}
-    return sorted(citees - connues)
 
 MOTS = {
     "fr": {
@@ -1277,22 +1224,6 @@ def serie_atmp_avec_liens() -> int:
                        [(c, LIBELLES_SERIE_ATMP[langue][cle]) for c, cle in releve.links],
                        url_for=url_parametre, lang=langue)
     return 0
-
-
-def ecrire_dans_livres(langue: str, livres: tuple[str, ...], nom: str, lignes, liens) -> str | None:
-    """Écrit un tableau dans `site/<langue>/<livre>/tables/` pour chaque livre, après avoir
-    contrôlé que ses clés de citation résolvent dans chacun ; rend le message d'erreur, ou
-    None (parité : `openfisca_tables.ecrire_dans_livres`)."""
-    for livre in livres:
-        absentes = cles_manquantes(lignes, SITE / langue / livre)
-        if absentes:
-            return (f"✗ {langue}/{livre}/{nom} : clés absentes de la bibliographie — "
-                    f"{', '.join(absentes)}")
-    for livre in livres:
-        sortie = SITE / langue / livre / "tables"
-        sortie.mkdir(parents=True, exist_ok=True)
-        ecrire_tableau(sortie / nom, lignes, liens, langue)
-    return None
 
 
 def main() -> int:

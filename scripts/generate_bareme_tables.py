@@ -52,19 +52,18 @@ contribution personnelle d'État datent de la 0.71.
 from __future__ import annotations
 
 import csv
-import json
-import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import format as fmt  # noqa: E402
 from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, UNITE_DINAR, VIDE, formate_date, histoire, lien, modele,
-    modele_utilisable, tableau_evolution_datee, url_parametre,
+    CACHE, LANGUES, PIST, SITE, VIDE, Formateurs, Lecture, ParametreDate, bareme_a_la_date,
+    cles_manquantes, ecrire_csv, ecrire_liens_serie, lignes_bareme, ecrire_serie, ecrire_tableau, etat_a_la_date,
+    formate_date, formate_dinars, formate_taux, histoire, lien, modele, modele_utilisable,
+    tableau_evolution_datee, tableau_gabarit,
 )
 
 BAREME = "parameters/impot_revenu/bareme.yaml"
@@ -72,17 +71,7 @@ BAREME_CPE = "parameters/impot_revenu/contribution_personnelle_etat/bareme.yaml"
 VERSION_MINIMALE = (0, 171)
 
 
-# ------------------------------------------------ helpers locaux (faute d'équivalent partagé)
-
-def formate_dinars(montant: float) -> str:
-    """1500.0 -> '1 500' ; 1500.001 -> '1 500,001' (parité : `openfisca_tables.formate_dinars`)."""
-    return fmt.number(montant, decimals=3, trim=True, thousands=" ", decimal=",")
-
-
-def formate_taux(taux: float) -> str:
-    """0.15 -> '15 %' ; 0.005 -> '0,5 %' (parité : `openfisca_tables.formate_taux`)."""
-    return fmt.rate(taux, percent=" %", thousands="", decimal=",")
-
+# ------------------------------------------------ helpers propres au livre
 
 def formate_taux_effectif(taux: float | None) -> str:
     """Deux décimales, **tronquées** et non arrondies, comme au JORT : 20,125 % est imprimé
@@ -93,57 +82,6 @@ def formate_taux_effectif(taux: float | None) -> str:
         return "0 %"
     tronque = int(taux * 100 * 100 + 1e-9) / 100
     return f"{tronque:.2f}".replace(".", ",") + " %"
-
-
-class Formateurs:
-    """Les formateurs `taux` et `dinars` du précis (« — » pour une case sans valeur)."""
-
-    def __init__(self, langue: str):
-        self.unite = UNITE_DINAR[langue]
-
-    def taux(self, v):
-        return VIDE if v is None else formate_taux(v)
-
-    def dinars(self, v):
-        return VIDE if v is None else formate_dinars(v) + self.unite
-
-
-def _formateur_lecture(formateur):
-    """Formateur `(valeur, langue) -> texte` d'une lecture : un nom de `Formateurs`, ou une fonction."""
-    if callable(formateur):
-        return formateur
-    return lambda v, langue: getattr(Formateurs(langue), formateur)(v)
-
-
-def Lecture(chemin: str, date: str, formateur="taux", libelle=None) -> pt.Reading:
-    """Une valeur de paramètre à une date, pour une case de gabarit (parité : `openfisca_tables.Lecture`)."""
-    return pt.Reading(chemin, date, _formateur_lecture(formateur), libelle)
-
-
-def tableau_gabarit(entetes, lignes, langue):
-    """`pt.template_table`, les histoires des lectures lues dans le modèle."""
-    chemins = {r.path for cases in lignes for c in cases if isinstance(c, pt.Template)
-               for r in c.readings.values()}
-    return pt.template_table(entetes, lignes, {c: histoire(c) for c in chemins}, lang=langue)
-
-
-def etat_a_la_date(chemin: str, date: str):
-    """Valeur en vigueur à `date` (None avant la première date ou après une abrogation)."""
-    point = pt.in_force(histoire(chemin), date)
-    return None if point is None else point[1]
-
-
-_LIGNES_BAREME: dict[str, list] = {}
-
-
-def lignes_bareme(chemin: str) -> list:
-    if chemin not in _LIGNES_BAREME:
-        _LIGNES_BAREME[chemin] = ofp.scale_rows(modele(), chemin, "bareme")
-    return _LIGNES_BAREME[chemin]
-
-
-def bareme_a_la_date(chemin: str, date: str) -> list[tuple[float, float]]:
-    return pt.scale_at(lignes_bareme(chemin), date)
 
 
 def tableau_evolution(specs, cles, langue, colonne_periode, colonne_texte):
@@ -164,28 +102,6 @@ def avec_liens(fabrique):
         lignes = fabrique()
     return lignes, releve.links
 
-
-def ecrire_tableau(chemin: Path, lignes, liens, langue: str, entete: str = "",
-                   a_gauche: bool = False) -> None:
-    """Le snapshot (précédé de son commentaire d'en-tête et suivi d'une ligne vide s'il en a
-    un) et ses liens `<nom>.liens.yml` (parité : `openfisca_tables.ecrire_tableau`)."""
-    corps = pt.to_markdown(lignes, align_left=a_gauche)
-    chemin.parent.mkdir(parents=True, exist_ok=True)
-    chemin.write_text(f"{entete}{corps}\n" if entete else corps, encoding="utf-8")
-    pt.write_links(chemin.with_suffix(".liens.yml"), liens, url_for=url_parametre, lang=langue)
-
-
-def cles_manquantes(lignes, dossier_livre: Path) -> list[str]:
-    """Clés `[@clé]` du tableau absentes de la bibliographie du livre et de sa langue."""
-    connues: set[str] = set()
-    for fichier in (dossier_livre / "references.json", dossier_livre.parent / "references.json"):
-        if fichier.is_file():
-            donnees = json.loads(fichier.read_text(encoding="utf-8"))
-            entrees = donnees.get("items", []) if isinstance(donnees, dict) else donnees
-            connues |= {e.get("id") for e in entrees}
-    citees = {c for ligne in lignes for v in ligne.values()
-              for c in re.findall(r"@([\w:.#$%&+?<>~/-]+?)(?=[,;\]\s]|$)", str(v))}
-    return sorted(citees - connues)
 
 # En-têtes de colonnes. Le reste du tableau — montants, taux, bornes de tranches, clés
 # de citation — est identique dans les deux langues : ce sont des données, et les faire
@@ -675,24 +591,10 @@ def tva_taux(langue):
     return df
 
 
-class ParametreDate:
-    """Un paramètre daté de la série longue et du tableau aux dates repères : clé courte,
-    chemin, {langue: libellé de ligne}, formateur (`taux`, `dinars`), {langue: libellé du lien}
-    (parité : `openfisca_tables.ParametreDate` ; `tables_tn.ParametreDate` n'a ni libellé de
-    ligne ni unité)."""
-
-    def __init__(self, cle, chemin, libelle, unite="taux", lien=None):
-        self.cle, self.chemin, self.libelle, self.unite = cle, chemin, libelle, unite
-        self.lien = lien or libelle
-
-    def rendre(self, valeur, langue):
-        return VIDE if valeur is None else getattr(Formateurs(langue), self.unite)(valeur)
-
-
 def parametres_tva() -> list:
     """Les quatre taux, déclarés pour la série longue et le tableau aux dates repères."""
     return [ParametreDate(
-        t, _chemin_tva(t), {l: MOTS[l][f"tva_{t}"] for l in LANGUES}, unite="taux",
+        t, _chemin_tva(t), {l: MOTS[l][f"tva_{t}"] for l in LANGUES}, format="taux",
         lien={l: MOTS[l]["tva_lien"].format(taux=MOTS[l][f"tva_{t}"]) for l in LANGUES})
         for t in TAUX_TVA]
 
@@ -723,7 +625,7 @@ REPERES_FAMILLE = ["1990-01-01", "2005-01-01", "2010-01-01", "2015-01-01", "2020
 def parametres_famille() -> list:
     return [ParametreDate(
         nom, f"parameters/impot_revenu/deductions/famille/{nom}.yaml",
-        {l: MOTS[l][mot] for l in LANGUES}, unite="dinars",
+        {l: MOTS[l][mot] for l in LANGUES}, format="dinars",
         lien={l: MOTS[l]["famille_lien"].format(nom=MOTS[l][mot]) for l in LANGUES})
         for nom, mot in FAMILLE]
 
@@ -781,7 +683,7 @@ _LIEN_CPE = {"fr": "Contribution personnelle d'État — barème",
 
 def parametres_abattements_successions() -> list:
     return [ParametreDate(
-        cle, f"{SUCCESSIONS}/abattement/{cle}.yaml", libelles, unite="dinars",
+        cle, f"{SUCCESSIONS}/abattement/{cle}.yaml", libelles, format="dinars",
         lien={l: _SUCC_PREFIXE[l] + libelles[l] for l in LANGUES})
         for cle, libelles in _SUCC_ABATTEMENTS.items()]
 
@@ -1487,52 +1389,9 @@ TABLEAUX_EPARGNE = [
 
 # ------------------------------------------- séries longues et tableaux aux dates repères
 #
-# Helpers locaux : `tables_tn.ecrire_serie_parametres` n'a ni colonne de clé paramétrable ni
-# série sans textes, et rien de partagé n'écrit une série à tranches ni un tableau aux dates
-# repères (parité : `openfisca_tables.ecrire_serie_parametres`, `ecrire_serie_tranches`,
-# `ecrire_dates_reperes`).
-
-PIST = "https://www.pist.tn/"
-
-
-def _ecrire_csv(fichier: Path, lignes: list[dict]) -> None:
-    with fichier.open("w", encoding="utf-8", newline="") as f:
-        ecrivain = csv.DictWriter(f, fieldnames=list(lignes[0]), lineterminator="\n")
-        ecrivain.writeheader()
-        for ligne in lignes:
-            ecrivain.writerow({c: "" if v is None else v for c, v in ligne.items()})
-
-
-def _ecrire_liens_serie(nom: str, liens: list[tuple[str, str]], langue: str) -> None:
-    pt.write_links(CACHE / f"{nom}.liens.{langue}.yml", liens, url_for=url_parametre, lang=langue)
-
-
-def ecrire_serie(nom: str, parametres: list[ParametreDate], colonne: str = "parametre",
-                 avec_textes: bool = True) -> int:
-    """La série longue `<nom>.csv` (une ligne par paramètre et par date d'effet, avec le texte au
-    Journal officiel si `avec_textes`) et ses liens ; 0, ou 1 en disant pourquoi."""
-    lignes = []
-    for p in parametres:
-        serie = histoire(p.chemin)
-        if not serie:
-            print(f"✗ {nom} : paramètre introuvable ou vide : {p.chemin}")
-            return 1
-        for date, valeur, titre, href in serie:
-            ligne = {colonne: p.cle, "date_effet": date,
-                     "valeur": None if valeur is None else round(valeur, 6)}
-            if avec_textes:
-                if not titre or not href.startswith(PIST):
-                    print(f"✗ {nom} : {p.cle} au {date} sans texte au Journal officiel.")
-                    return 1
-                ligne["texte"], ligne["lien"] = titre, href
-            lignes.append(ligne)
-    CACHE.mkdir(parents=True, exist_ok=True)
-    _ecrire_csv(CACHE / f"{nom}.csv", lignes)
-    for langue in LANGUES:
-        _ecrire_liens_serie(nom, [(p.chemin, p.lien[langue]) for p in parametres], langue)
-    print(f"✓ série {nom} : {len(lignes)} lignes, {len(parametres)} paramètres")
-    return 0
-
+# La série longue d'un paramètre est `tables_tn.ecrire_serie` ; restent ici, propres au livre,
+# la série à tranches et le tableau aux dates repères (parité : `openfisca_tables.
+# ecrire_serie_tranches`, `ecrire_dates_reperes`).
 
 def ecrire_serie_tranches(nom: str, baremes: list[tuple[str, str, dict[str, str]]],
                           colonne: str = "parametre") -> int:
@@ -1550,9 +1409,9 @@ def ecrire_serie_tranches(nom: str, baremes: list[tuple[str, str, dict[str, str]
         print(f"✗ {nom} : barème introuvable ou vide")
         return 1
     CACHE.mkdir(parents=True, exist_ok=True)
-    _ecrire_csv(CACHE / f"{nom}.csv", lignes)
+    ecrire_csv(CACHE / f"{nom}.csv", lignes)
     for langue in LANGUES:
-        _ecrire_liens_serie(nom, [(chemin, lien[langue]) for _c, chemin, lien in baremes], langue)
+        ecrire_liens_serie(nom, [(chemin, lien[langue]) for _c, chemin, lien in baremes], langue)
     print(f"✓ série {nom} : {len(lignes)} lignes, {len(baremes)} barèmes")
     return 0
 

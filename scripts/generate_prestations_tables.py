@@ -16,7 +16,7 @@ liens `read_ledger`/`note`/`write_links`, rendu `to_markdown`), `socle.format` e
 il reproduit les sorties à l'octet. Les histoires sont lues dans le modèle instancié
 (`CountryTaxBenefitSystem`), non plus dans les YAML. Restent ici, faute d'équivalent au socle :
 l'URL de la base législative, la bascule pist.tn français -> arabe, les mois arabes tunisiens,
-les formateurs en dinars et l'écriture de la série longue (`ecrire_serie_parametres`).
+les formateurs en dinars et l'écriture de la série longue (`ecrire_serie`).
 Seul écart voulu avec la version du précis : le libellé arabe `afnc` suit le glossaire du guide
 (« غير القائمة على الاشتراكات », commit 8cc8d327), déjà porté par `amen_vs_afnc` en arabe.
 
@@ -50,7 +50,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from socle import format as fmt  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, VIDE, ParametreDate, ecrire_serie_parametres, ecrire_tableau, formate_date,
+    CACHE, LANGUES, SITE, VIDE, ParametreDate, ecrire_serie, ecrire_tableau, formate_date,
     UNITE_DINAR, histoire, modele_utilisable, tableau_a_la_date, tableau_evolution_datee,
 )
 
@@ -507,7 +507,7 @@ def main() -> int:
         encoding="utf-8",
     )
     print(f"✓ série pnafn-allocation : {len(serie)} paliers")
-    return ecrire_serie_parametres(SERIE_PF, parametres_prestations_familiales(), CACHE)
+    return ecrire_serie(SERIE_PF, parametres_prestations_familiales())
 
 
 if __name__ == "__main__":
