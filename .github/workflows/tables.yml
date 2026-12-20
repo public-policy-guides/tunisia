@@ -1,0 +1,59 @@
+# Généré par `ppg-tables --ecrire-workflow` (socle.tables_modele). Idempotent : relancer pour régénérer.
+# D14, CI option 1 : le rendu n'a pas le modèle ; ce job programmé relance les générateurs de
+# tableaux contre le modèle publié et ouvre (ou complète) un ticket si les sorties dérivent du
+# manifeste tables.lock.yml.
+name: Dérive des tableaux de paramètres
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Clé de lecture du socle (dépôt privé)
+        uses: webfactory/ssh-agent@v0.10.0
+        with:
+          ssh-private-key: ${{ secrets.SOCLE_DEPLOY_KEY }}
+
+      - name: known_hosts GitHub
+        run: ssh-keyscan github.com >> ~/.ssh/known_hosts
+
+      - name: Installer uv
+        uses: astral-sh/setup-uv@v10.4.2
+
+      - name: Synchroniser l'environnement
+        run: uv sync --extra site --extra dev
+
+      - name: ppg-tables --check (openfisca-tunisia)
+        id: check
+        run: |
+          set -o pipefail
+          uv run --with "openfisca-tunisia" ppg-tables --check --sans-depot 2>&1 | tee tables-check.log
+
+      - name: Ouvrir ou compléter le ticket de dérive
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          titre="Dérive des tableaux de paramètres (ppg-tables --check)"
+          {
+            echo "Run : ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo
+            echo "Régénérer en local : \`ppg-tables\` (avec le dépôt du modèle à côté), relire \`git diff\`, committer."
+            echo
+            echo '```'
+            tail -n 80 tables-check.log
+            echo '```'
+          } > corps.md
+          num=$(gh issue list --state open --search "\"$titre\" in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then gh issue comment "$num" --body-file corps.md
+          else gh issue create --title "$titre" --body-file corps.md; fi
