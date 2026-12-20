@@ -199,7 +199,7 @@ def tableau(nom_releve: str, releve: Releve) -> tuple[list[dict], int]:
 
 
 def main() -> int:
-    if not tn.modele_utilisable((0, 156)):
+    if not tn.modele_utilisable(generateur="douane"):
         return 1
     for nom_releve, fichier in TABLEAUX.items():
         releve = Releve()

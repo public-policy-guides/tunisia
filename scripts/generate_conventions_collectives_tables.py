@@ -97,8 +97,6 @@ from tables_tn import (  # noqa: E402
     CACHE, SITE, ParametreDate, ecrire_serie, modele_utilisable, url_parametre,
 )
 
-VERSION_MINIMALE = (0, 171)
-
 NOEUD = "parameters/marche_travail/conventions_collectives"
 LIVRE = "marche_travail"
 LANGUES = ("fr", "ar")
@@ -638,7 +636,7 @@ def parametres_dates(entree: dict, grille: dict) -> list:
 def main() -> int:
     import yaml
 
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="conventions_collectives"):
         return 1
     arbre = charge_arbre(NOEUD)
     branches = enfants(arbre)

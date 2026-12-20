@@ -54,7 +54,6 @@ from tables_tn import (  # noqa: E402
 COT = "parameters/prelevements_sociaux/cotisations_sociales"
 PRIVE = f"{COT}/secteur_prive"
 PUBLIC = f"{COT}/secteur_public"
-VERSION_MINIMALE = (0, 171)
 
 
 # ------------------------------------------------ lectures dans le modèle instancié
@@ -1227,7 +1226,7 @@ def serie_atmp_avec_liens() -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="cotisations"):
         return 1
     for langue in LANGUES:
         for nom, fabrique in TABLEAUX.items():

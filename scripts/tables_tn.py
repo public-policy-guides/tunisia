@@ -48,7 +48,7 @@ _C = CONVENTIONS
 SITE, CACHE, LANGUES = _C.site, _C.cache, _C.languages
 MOIS_AR = _C.format_settings.mois_de("ar")
 UNITE_DINAR = _C.format_settings.monnaie
-PIST = _C.format_settings.textes_officiels
+PIST = _C.tables_settings.textes_officiels
 
 formate_date, lien, url_parametre = _C.format_date, _C.link, _C.parameter_url
 formate_dinars, formate_taux = _C.format_amount, _C.format_rate
@@ -59,8 +59,11 @@ compte, annees, cles_manquantes, ecrire_csv = gen.count, gen.years, gen.missing_
 gabarit = pt.template
 
 
-def modele_utilisable(version_minimale: tuple[int, int] | None = None) -> bool:
-    return _C.model_usable(version_minimale)
+def modele_utilisable(version_minimale: tuple[int, int] | None = None,
+                      generateur: str | None = None) -> bool:
+    """Le modèle est-il assez récent ? Minimum : `version_minimale`, sinon celui du générateur
+    (`[tables] versions_minimales` de `socle.toml`), sinon `[modele] version_minimale`."""
+    return _C.model_usable(version_minimale, generateur)
 
 
 def tableau_evolution_datee(specs, cles=None, langue="fr", colonne_periode="Effet",

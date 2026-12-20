@@ -56,7 +56,6 @@ from tables_tn import (  # noqa: E402
 
 AF = "parameters/prestations/contributives/prestations_familiales"
 NC = "parameters/prestations/non_contributives"
-VERSION_MINIMALE = (0, 171)
 
 # clés de citation — est identique dans les deux langues.
 MOTS = {
@@ -474,7 +473,7 @@ def parametres_prestations_familiales() -> list:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="prestations"):
         return 1
     for langue in LANGUES:
         sortie = SITE / langue / "prestations_sociales" / "tables"

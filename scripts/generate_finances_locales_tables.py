@@ -132,9 +132,6 @@ RIVERAINS = f"{FL}/contribution_riverains"
 LICENCE = f"{FL}/droit_licence"
 PARKINGS = f"{FL}/contribution_parkings"
 LIVRE = "finances_locales"
-# Les taxes sur les immeubles sont versées en 0.125, la taxe sur les établissements en 0.133, la
-# pénalité de retard, les chapitres V à VII et les parkings en 0.134.
-VERSION_MINIMALE = (0, 134)
 SERIE_PRIX = "fl-tib-prix-reference"
 SERIE_TARIF = "fl-tnb-tarif"
 SERIE_MINIMUM = "fl-tcl-minimum"
@@ -870,7 +867,7 @@ def ecrire_series() -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="finances_locales"):
         return 1
     return (ecrire_taux()
             or ecrire_cote_a_cote("tib_prix_reference.md", tableau_prix, ANCRES_PRIX)

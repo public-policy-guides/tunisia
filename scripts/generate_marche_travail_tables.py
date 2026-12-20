@@ -66,7 +66,6 @@ from tables_tn import (  # noqa: E402
 
 MT = "parameters/marche_travail"
 LIVRE = "marche_travail"
-VERSION_MINIMALE = (0, 171)
 
 SMIG = {
     "48h_horaire": f"{MT}/smig_48h_horaire.yaml",
@@ -1109,7 +1108,7 @@ def tableaux_droit_travail(langue: str) -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="marche_travail"):
         return 1
     for langue in LANGUES:
         code = ecrire_decoupe(langue, "smig", lambda: tableau_smig(langue),

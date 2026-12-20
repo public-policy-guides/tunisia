@@ -111,8 +111,6 @@ from tables_tn import (  # noqa: E402
     tableau_gabarit, url_parametre,
 )
 
-VERSION_MINIMALE = (0, 171)
-
 CNRPS = "parameters/retraite/cnrps"
 DEPUTES = ("parameters/prelevements_sociaux/cotisations_sociales/secteur_public/"
            "regimes_speciaux/deputes")
@@ -1532,7 +1530,7 @@ LIVRES = {
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="retraites"):
         return 1
     for langue in LANGUES:
         fabriques = tableaux(langue)

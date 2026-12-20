@@ -50,7 +50,6 @@ sys.path.insert(0, str(Path(__file__).parent))
 
 import tables_tn as tn  # noqa: E402
 
-VERSION_MINIMALE = (0, 157)
 MODULE = "variables/prestations/contributives/indemnites_familiales_secteur_public.py"
 METADONNEES = Path(__file__).parent / "circulaire_42_metadonnees.yml"
 SORTIE = tn.SITE / "fr" / "prestations_sociales" / "tables" / "circulaire_42_annexe_2.md"
@@ -272,7 +271,7 @@ def construire(modele: dict, meta: dict) -> str:
 
 
 def main() -> int:
-    if not tn.modele_utilisable(VERSION_MINIMALE):
+    if not tn.modele_utilisable(generateur="circulaire_42"):
         return 1
     fichier = Path(str(importlib.resources.files("openfisca_tunisia"))) / MODULE
     if not fichier.is_file():

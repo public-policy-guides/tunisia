@@ -91,7 +91,7 @@ assemble_extra = [
 systeme = "openfisca_tunisia:CountryTaxBenefitSystem"
 distribution = "openfisca-tunisia"
 depot = "../../openfisca-tunisia"
-version_minimale = [0, 171]   # défaut ; chaque générateur passe la sienne
+version_minimale = [0, 171]   # défaut ; exceptions : [tables] versions_minimales
 explorateur = "https://parameters.tn.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
 prefixes_langue = { ar = "/ar" }
 
@@ -102,7 +102,16 @@ decimales = 3   # millimes
 mois = { ar = ["جانفي", "فيفري", "مارس", "أفريل", "ماي", "جوان", "جويلية", "أوت", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"] }
 # Édition arabe du JORT sur pist.tn : …/jort/AAAA/AAAANNNF/JoNNN.pdf -> …A/JaNNN.pdf.
 liens = { ar = [{ motif = '(/jort/\d{4}/\d{4})F(/)Jo(\w+\.pdf)$', remplacement = '\1A\2Ja\3' }] }
-textes_officiels = "https://www.pist.tn/"
 
+# `ppg-tables` lance les générateurs (scripts/generate_<nom>_tables.py) dans cet ordre, avec le
+# dépôt [modele] depot, et tient le manifeste tables.lock.yml (contrôle `tables-modele`).
 [tables]
 langues = ["fr", "ar"]
+textes_officiels = "https://www.pist.tn/"
+generateurs = ["prestations", "retraites", "marche_travail", "cotisations", "bareme",
+               "finances_locales", "compensation", "circulaire_42", "douane", "droit_consommation",
+               "conventions_collectives", "sante"]
+# Les taxes sur les immeubles de finances_locales sont versées en 0.125, la taxe sur les
+# établissements en 0.133, la pénalité de retard, les chapitres V à VII et les parkings en 0.134.
+versions_minimales = { circulaire_42 = [0, 157], douane = [0, 156], finances_locales = [0, 134], sante = [0, 147] }
+sorties = ["site", "data/seriescache"]

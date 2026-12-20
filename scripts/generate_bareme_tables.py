@@ -44,8 +44,7 @@ Deux déclarations : les taux de la TVA (`tva-taux`, dont la série porte le tex
 date) et les déductions pour charges de famille de l'impôt sur le revenu
 (`irpp-deductions-famille`).
 
-Exige openfisca-tunisia >= 0.171, minimum commun des générateurs du précis
-(`openfisca_tables.VERSION_MINIMALE`) ; les paramètres d'assiette corrigés et les tarifs de la
+Exige openfisca-tunisia >= 0.171 (`[modele] version_minimale` de `socle.toml`) ; les paramètres d'assiette corrigés et les tarifs de la
 contribution personnelle d'État datent de la 0.71.
 """
 
@@ -68,7 +67,6 @@ from tables_tn import (  # noqa: E402
 
 BAREME = "parameters/impot_revenu/bareme.yaml"
 BAREME_CPE = "parameters/impot_revenu/contribution_personnelle_etat/bareme.yaml"
-VERSION_MINIMALE = (0, 171)
 
 
 # ------------------------------------------------ helpers propres au livre
@@ -1462,7 +1460,7 @@ GENERE = "<!-- Généré par scripts/generate_bareme_tables.py — ne pas édite
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="bareme"):
         return 1
 
     for langue in LANGUES:

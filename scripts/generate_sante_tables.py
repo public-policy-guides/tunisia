@@ -65,8 +65,6 @@ from socle import param_tables as pt
 
 from tables_tn import SITE, ecrire_tableau, formate_taux, histoire, modele_utilisable
 
-VERSION_MINIMALE = (0, 147)
-
 S = "parameters/sante/tarifs_hospitaliers"
 MP = f"{S}/malades_payants"
 CONSULT = f"{MP}/consultation"
@@ -462,7 +460,7 @@ TABLEAUX = {
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="sante"):
         return 1
     for nom, fabrique in TABLEAUX.items():
         try:
