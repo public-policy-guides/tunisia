@@ -4,6 +4,7 @@ modele:
   version: 0.180.0
   commit: d20d9c1be09ec649ee7ce5026b8ec9173b697e09
   modifie: true
+  arbre: c685a252f16a2b2f
 generateurs:
   prestations:
     script: scripts/generate_prestations_tables.py
