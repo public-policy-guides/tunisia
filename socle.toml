@@ -84,3 +84,25 @@ assemble_extra = [
   "mkdir -p _public/qa",
   "cp site/fr/_dev/qa-questions.html _public/qa/index.html",
 ]
+
+# Générateurs de tableaux de paramètres (lu par `socle.generateurs.Conventions.from_config`,
+# via scripts/tables_tn.py). Le modèle, son explorateur et les conventions d'écriture tunisiennes.
+[modele]
+systeme = "openfisca_tunisia:CountryTaxBenefitSystem"
+distribution = "openfisca-tunisia"
+depot = "../../openfisca-tunisia"
+version_minimale = [0, 171]   # défaut ; chaque générateur passe la sienne
+explorateur = "https://parameters.tn.tax-benefit.org{prefixe_langue}/parameters/{chemin}/table/"
+prefixes_langue = { ar = "/ar" }
+
+[format]
+monnaie = { fr = " D", ar = " د" }
+decimales = 3   # millimes
+# Mois arabes en usage en Tunisie (« جانفي », non « يناير »).
+mois = { ar = ["جانفي", "فيفري", "مارس", "أفريل", "ماي", "جوان", "جويلية", "أوت", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"] }
+# Édition arabe du JORT sur pist.tn : …/jort/AAAA/AAAANNNF/JoNNN.pdf -> …A/JaNNN.pdf.
+liens = { ar = [{ motif = '(/jort/\d{4}/\d{4})F(/)Jo(\w+\.pdf)$', remplacement = '\1A\2Ja\3' }] }
+textes_officiels = "https://www.pist.tn/"
+
+[tables]
+langues = ["fr", "ar"]
