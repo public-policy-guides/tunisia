@@ -631,9 +631,13 @@ generateurs:
       empreinte: d0a1b7c38c245588
   circulaire_42:
     script: scripts/generate_circulaire_42_tables.py
-    empreinte_script: b909f902e08903ed
+    empreinte_script: c70dc0774acac45c
     sorties:
       site/fr/prestations_sociales/tables/circulaire_42_annexe_2.md: 630aeb7a08bd3163
+    historiques:
+      source: modele
+      nombre: 1
+      empreinte: a5c8072078b3468c
   douane:
     script: scripts/generate_douane_tables.py
     empreinte_script: 19bd08a43a339440
@@ -668,7 +672,7 @@ generateurs:
       empreinte: c8b6a69f5f9c4a8b
   conventions_collectives:
     script: scripts/generate_conventions_collectives_tables.py
-    empreinte_script: 56e1815d11244aea
+    empreinte_script: fd3d8dfada022285
     sorties:
       data/seriescache/cc-grille-assurances-salaire-base.csv: 258e5acff3bd91cc
       data/seriescache/cc-grille-assurances-salaire-base.liens.ar.yml: 36a5a9b53b890962
@@ -695,8 +699,8 @@ generateurs:
       site/fr/marche_travail/tables/cc_textile_grilles.liens.yml: f65a4793aaaf6adf
     historiques:
       source: modele
-      nombre: 10
-      empreinte: bf8690c658a41a73
+      nombre: 11
+      empreinte: f056a088c0a9fad3
   sante:
     script: scripts/generate_sante_tables.py
     empreinte_script: 3ffe295e47587fb6

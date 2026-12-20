@@ -24,7 +24,8 @@ CE QUI VIENT DU MODÈLE. La table `CAS_ANNEXE_2` du module : pour chaque code de
 lettre du cas, la situation, la position du père, celle de la mère, la filiation de l'enfant ou
 la situation du tuteur, le bénéficiaire et l'organisme payeur de chaque indemnité. Et le libellé
 de chaque valeur, lu dans les `Enum` du même module. Le module est LU comme du texte (`ast`), non
-importé. Seules les constantes littérales sont évaluées ; un module dont la table cesse d'être
+importé ; ce texte vient d'une lecture capturable du fournisseur (`package_text`) : le paquet du
+modèle, ou l'instantané qui la rejoue (T7). Seules les constantes littérales sont évaluées ; un module dont la table cesse d'être
 littérale fait échouer le script au lieu de donner un tableau faux.
 
 CE QUI VIENT DE `scripts/circulaire_42_metadonnees.yml`. Ce que le modèle ne porte pas : les
@@ -40,7 +41,6 @@ une traduction du snapshot français (commit 929b01ad), à reprendre à la main 
 from __future__ import annotations
 
 import ast
-import importlib.resources
 import sys
 from pathlib import Path
 
@@ -273,13 +273,14 @@ def construire(modele: dict, meta: dict) -> str:
 def main() -> int:
     if not tn.modele_utilisable(generateur="circulaire_42"):
         return 1
-    fichier = Path(str(importlib.resources.files("openfisca_tunisia"))) / MODULE
-    if not fichier.is_file():
-        print(f"✗ module du modèle introuvable : {fichier}")
+    try:
+        source = tn.lecture_modele("package_text", MODULE)
+    except KeyError:
+        print(f"✗ module du modèle introuvable : {MODULE}")
         return 1
     meta = yaml.safe_load(METADONNEES.read_text(encoding="utf-8"))
     try:
-        modele = lire_modele(fichier.read_text(encoding="utf-8"))
+        modele = lire_modele(source)
         texte = construire(modele, meta)
     except Ecart as erreur:
         print(f"✗ {erreur}")

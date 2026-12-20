@@ -16,7 +16,7 @@ guide, il se lance seul tant que cet appel n'est pas rebranché.
 Réécrit sur le module commun `tables_tn` (URL de la base législative, `ParametreDate`,
 `ecrire_serie`, contrôle du modèle) : il remplace la version du précis, écrite sur
 `openfisca_tables.py`, dont il reproduit les sorties à l'octet. L'arbre du nœud est lu dans
-les YAML du paquet installé (`charge_arbre`, `charge_yaml`) ; les séries longues, dans le
+les YAML du modèle par une lecture capturable (`charge_arbre` : `yaml_tree`) ; les séries longues, dans le
 modèle instancié (`tables_tn.histoire`).
 
 LE GÉNÉRATEUR NE CONNAÎT AUCUNE BRANCHE. Il parcourt le nœud
@@ -94,7 +94,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from tables_tn import (  # noqa: E402
-    CACHE, SITE, ParametreDate, ecrire_serie, modele_utilisable, url_parametre,
+    CACHE, SITE, ParametreDate, ecrire_serie, lecture_modele, modele_utilisable, url_parametre,
 )
 
 NOEUD = "parameters/marche_travail/conventions_collectives"
@@ -474,43 +474,14 @@ def nom_serie(branche: str, grille: dict) -> str:
 # --------------------------------------------------------------------------- lecture
 
 
-def racine_paquet():
-    """Racine des sources du paquet `openfisca_tunisia` installé (celle de `parameters/`)."""
-    import importlib.resources
-
-    return importlib.resources.files("openfisca_tunisia")
-
-
-def charge_yaml(chemin_relatif: str) -> dict | None:
-    """Un YAML du paquet, chemin relatif à sa racine (`parameters/a/b.yaml`) ; None s'il
-    manque ou ne se lit pas. Comme `openfisca_tables.charge_parametre` du précis, sans la
-    descente dans un fichier de nœud : `charge_arbre` ne lit que des fichiers existants."""
-    import yaml
-
-    ref = racine_paquet()
-    for element in chemin_relatif.split("/"):
-        ref = ref / element
-    try:
-        return yaml.safe_load(ref.read_text(encoding="utf-8"))
-    except (OSError, yaml.YAMLError):
-        return None
-
-
 def charge_arbre(chemin_noeud: str) -> dict:
-    """Le nœud et toute sa descendance, en un dictionnaire : dossiers, fichiers et clés."""
-    ref = racine_paquet()
-    for element in chemin_noeud.split("/"):
-        ref = ref / element
-    if not ref.is_dir():
-        return charge_yaml(f"{chemin_noeud}.yaml") or {}
-    noeud = dict(charge_yaml(f"{chemin_noeud}/index.yaml") or {})
-    for enfant in sorted(ref.iterdir(), key=lambda e: e.name):
-        if enfant.is_dir():
-            noeud[enfant.name] = charge_arbre(f"{chemin_noeud}/{enfant.name}")
-        elif enfant.name.endswith(".yaml") and enfant.name != "index.yaml":
-            nom = enfant.name.removesuffix(".yaml")
-            noeud[nom] = charge_yaml(f"{chemin_noeud}/{enfant.name}") or {}
-    return noeud
+    """Le nœud et toute sa descendance, en un dictionnaire : dossiers, fichiers et clés, tels
+    que les YAML du modèle les écrivent (dates en chaînes). Lecture capturable du fournisseur
+    (`yaml_tree`) : le modèle, ou l'instantané qui la rejoue (T7) ; {} si le nœud manque."""
+    try:
+        return lecture_modele("yaml_tree", chemin_noeud)
+    except (KeyError, AttributeError):
+        return {}
 
 
 # --------------------------------------------------------------------------- écriture
