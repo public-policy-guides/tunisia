@@ -72,3 +72,18 @@ Relecture du 2026-12-04 : `relecture-entreprises-publiques/README.md` (tableau d
 - [ ] Fascicules JORT 1993 n° 28 et n° 86 sans couche texte (garanties).
 - [ ] Figdata non confrontées : ONAS, Ciments de Bizerte, Ciments d'Oum El Kélil, AFI, résultats des
   sociétés cotées.
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 1. « Div unclosed » au rendu FR (socle L. 699 du 20/12) — cible `docs/notes/backlog-entreprises-publiques.md`
+
+
+- [ ] À reverser. **Doublon** : l'entrée existe déjà côté guide (l. 48 : « Avertissements pandoc préexistants
+  « Div unclosed » au rendu de `_garanties.qmd` et (probablement) `_energie.qmd` »). Compléter celle-ci avec la
+  localisation ci-dessous, sans créer d'entrée nouvelle. A4 : « à vérifier » (non tranché faute de rendu ; les
+  journaux du banc `~/projets/public-policy-guides-banc/_logs/baseline` pourront trancher).
+
+Texte complet (socle, inchangé) :
+
+> - [ ] (2026-12-04 soir : localisé dans `/tmp/rendu_ep.log`, volume entreprises_publiques — `_recettes`, `_energie` (et `_garanties` selon son backlog) ; les `:::` des sources sont équilibrés (hors code), la cause est donc dans la sortie engendrée par les chunks ou dans le parsage pandoc → rendu `keep-md` à faire ; suivi dans `reperes-socio-fiscaux-tunisie/docs/notes/backlog-entreprises-publiques.md`, chantier programme-socle) Rendu FR Tunisie : avertissements Quarto « Div unclosed » / « ::: » dans un volume rendu le
+>   2026-12-04 (vers `_cessions.qmd`, entreprises_publiques ?) — antérieur, à localiser.

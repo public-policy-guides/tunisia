@@ -86,3 +86,13 @@ l'i18n manque » est fausse.
   Classe `.figure-schema` ajoutée (non commité, arbre partagé avec la session arabe).
 - [ ] Après la session arabe : tirer origin/main, `uv lock --upgrade-package socle-socio-fiscal` (≥ e908928), rendre le
   volume santé, golden, `ppg-verify-all` (figures_riches : 0), commit puis déploiement sur accord.
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 4. Copies locales d'onglet itables (reste de L. 1307, « Adoptions ») — cible `docs/notes/backlog-figtools-vers-socle.md`
+
+
+- [ ] À reverser : « 3 copies locales d'onglet itables à remplacer par le composant du socle
+  (`figtools_riche.tableau_tabs_md` / `quarto.figure_tabs(None, df)`) :
+  `entreprises_publiques/figures/carte_controle.py`, `education/figures/fig_educ_scolaire.py`,
+  `fig_educ_depense.py` » (relevé du 2026-12-12, non revérifié le 21/12).

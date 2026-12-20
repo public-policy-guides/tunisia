@@ -80,3 +80,20 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
   non commités : ils se mêlent aux modifications en cours d'autres sessions, qui les committeront
   avec leur travail.
 - [ ] Si `glossaire.yml` change encore avant d'être commité, recapturer le golden.
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 2. Divergences des `references.json`, puis `editorial_bloquant` (socle L. 938) — cible `docs/notes/backlog-verifier-tout.md`
+
+
+- [ ] À reverser. Réécriture proposée par A4 : « 12 divergences (8 clés ar, 4 champs fr d'une clé) mesurées
+  le 20/12 par `ppg-check-references --root tunisia` (et non 18), puis `[verifier] editorial_bloquant = true` dans
+  `socle.toml` (absent au 20/12) ». **À rapprocher** de l'entrée cochée du guide (l. 8 : « `references_coherentes` :
+  18 → 0 », par `references_tolerances.yml`) : la commande autonome compte encore 12 divergences ; vérifier si
+  elle lit les tolérances avant de rouvrir.
+
+Texte complet (socle, inchangé) :
+
+> - [ ] **Tunisie** (session Tunisie) : 18 divergences entre `references.json` arabes
+>   (`loi68-8`, `bct-ra-2024`, `lfc-2008`…`lfc-2019`, `loi82-71`, `lf-1978` : title, URL, page…) à
+>   trancher, puis `[verifier] editorial_bloquant = true`. Backlog et jargon : 0 avec le nouveau socle.

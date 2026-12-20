@@ -881,3 +881,23 @@ Git laissé prêt, non committé.
   « قانون الأشجار المثمرة », « الأداء على مزارع الخضر », « الأداء على الحبوب والبقول », « الأداء على الكروم »,
   « الأداء على الحيوان » (loi n° 58-45, JORT arabe 1958 n° 25) ; impôt agricole « الأداء الفلاحي » (loi n° 62-71,
   art. 1, JORT arabe 1962 n° 64). Sans entrée au glossaire (`glossaire.yml`, autre chantier).
+
+## Reversé du backlog du socle (D20, 20/12/2026 ; source : socle-socio-fiscal/docs/notes/a-reverser-aux-guides-2026-12-20.md)
+
+#### 3. Purger les copies périmées d'habillage et de CSL (socle L. 1312 + L. 1324, fusionnées) — cible `docs/notes/backlog-edition-ar.md` (qui cite déjà `legendes.html`) ou un backlog transverse du guide
+
+
+- [ ] À reverser. Mesure A4 (20/12, `git ls-files`) : 36 `legendes.html`, 25 `insecables.lua`, 11 `rtl.scss`,
+  37 `.csl` suivis (sans `disambiguate-add-year-suffix`). Recoupe le lot A1 (`ppg-doctor` : contrôle des copies
+  périmées et `--fix`) et D17 (`rtl.scss` du socle).
+
+Textes complets (socle, inchangés) :
+
+> - [ ] Tunisie : purger les copies périmées (36 `legendes.html`, 25 `insecables.lua`, 11 `rtl.scss`)
+>       — dépend de `structure.py` (autre session en cours) ; déjà à l'audit 2026-12-06 § 2.
+
+> ## Relevé du 2026-12-14 (Jordanie, suffixes d'année CSL)
+>
+> - [ ] Recopier les CSL du socle (`precis.csl`, `precis-en.csl`, `precis-ar.csl`, depuis 9ed099e :
+>       `disambiguate-add-year-suffix="true"`) dans les copies `site/<lang>/<vol>/precis*.csl` des autres
+>       dépôts-pays (Jordanie faite : 086adbb), ou les supprimer si le pays rend via `csl_pour_langue`.
