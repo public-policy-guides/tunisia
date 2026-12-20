@@ -1,0 +1,244 @@
+# Tableaux de paramètres du livre « Prestations sociales » (D14, T5 : spécification déclarative,
+# lue par `socle.tables_specs` ; formats de la doc de ce module). Les chiffres viennent du modèle
+# openfisca-tunisia (`[tables] source`) ; ici seulement les chemins, libellés, citations.
+#
+# Citations : clés de la bibliographie du livre, identiques dans les deux langues ; par date d'effet
+# (tableaux d'évolution) ou par chemin (états à une date). À défaut, la colonne « Texte » reprend le
+# titre porté par le paramètre.
+#
+# Redatations (date du modèle -> date d'effet affichée, tant que le modèle n'est pas redaté) :
+# 2020-05-25 -> 21 mai 2020 : les textes de mai 2020 n'ont pas de clause d'effet ; le décret-loi
+# n° 2020-1 (art. 2) les rend exécutoires le lendemain de leur publication électronique (JORT n° 45
+# du 20 mai 2020 : arrêté du 19 mai 2020 et décret n° 2020-317) ; le modèle garde le 25 mai (loi
+# n° 93-64). 2025-11-09 -> 5 novembre 2025 : arrêté du 3 novembre 2025, JORT n° 132 du 4 novembre.
+#
+# aides_ponctuelles : l'unité (« par enfant scolarisé »…) n'est pas un paramètre daté mais la
+# définition du montant ; date : 14 décembre 2022, jour où l'arrêté du 8 décembre 2022 devient
+# exécutoire. pnafn_allocation : série conservée sans attribuer aux dates une source qui ne les
+# établit pas (colonne du texte vide). amen_plafonds_ressources : plafonds de l'art. 5 du décret
+# gouvernemental n° 2020-317 ; les plafonds majorés pour un membre lourdement handicapé
+# (`eligibilite/handicap_lourd/`) ne sont PAS engendrés (portée à lire par le documentaliste).
+# amen_vs_afnc : l'allocation des moins de six ans naît le 8 avril 2022, celle des 6 à 18 ans reçoit
+# son montant le 5 novembre 2025 (9 novembre dans le modèle) : leurs lignes ont leur propre clé.
+# gluten_montant : lois de finances pour 2025 (art. 26) et 2026 (art. 35, al. 2), dates qu'elles
+# énoncent (art. 84 et 110 : 1er janvier).
+livre: prestations_sociales
+formateurs: generate_prestations_tables:formateurs_par_nom
+redatations: {'2020-05-25': '2020-05-21', '2025-11-09': '2025-11-05'}
+tableaux:
+  af_evolution.md:
+    type: evolution
+    colonne_periode: {fr: Effet, ar: بداية السريان}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    citations: {'1961-04-01': 'loi60-30, art. 52, 61 et 130', '1976-01-01': 'loi75-82, art. 1-2', '1986-05-01': 'loi86-75,
+        art. 1-2', '1989-01-01': 'loi88-38, art. 1 et 5'}
+    parametres:
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/taux/enf1.yaml
+      libelle: {fr: 1^er^, ar: الأوّل}
+      format: taux
+      lien: {fr: Taux pour le 1^er^ enfant, ar: النسبة للطفل الأوّل}
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/taux/enf2.yaml
+      libelle: {fr: 2^e^, ar: الثاني}
+      format: taux
+      lien: {fr: Taux pour le 2^e^ enfant, ar: النسبة للطفل الثاني}
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/taux/enf3.yaml
+      libelle: {fr: 3^e^, ar: الثالث}
+      format: taux
+      lien: {fr: Taux pour le 3^e^ enfant, ar: النسبة للطفل الثالث}
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/taux/enf4.yaml
+      libelle: {fr: 4^e^, ar: الرابع}
+      format: taux
+      lien: {fr: Taux pour le 4^e^ enfant, ar: النسبة للطفل الرابع}
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/plaf_trim.yaml
+      libelle: {fr: 'Assiette trimestrielle, plafond', ar: الوعاء الثلاثي، الحدّ الأقصى}
+      format: montant
+    - chemin: parameters/prestations/contributives/prestations_familiales/af/nb_enfants_max.yaml
+      libelle: {fr: Rangs servis, ar: الترتيبات المصروفة}
+      format: entier
+  aides_ponctuelles.md:
+    type: etat
+    date: '2022-12-14'
+    citations: {parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/ramadan.yaml: 'arrete-2022-12-08-appui-occasionnel,
+        art. 4', parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_fitr.yaml: 'arrete-2022-12-08-appui-occasionnel,
+        art. 4', parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_adha.yaml: 'arrete-2022-12-08-appui-occasionnel,
+        art. 4', parameters/prestations/non_contributives/amen_social/aides_ponctuelles/scolarite/rentree_scolaire.yaml: 'arrete-2022-12-08-appui-occasionnel,
+        art. 4', parameters/prestations/non_contributives/amen_social/aides_ponctuelles/scolarite/rentree_universitaire.yaml: 'arrete-2022-12-08-appui-occasionnel,
+        art. 4'}
+    entetes:
+      fr: [Occasion, Montant, Texte]
+      ar: [المناسبة, المبلغ, النصّ]
+    colonne_unite:
+      position: 2
+      entete: {fr: Unité, ar: الوحدة}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/ramadan.yaml
+      libelle: {fr: Mois de Ramadan, ar: شهر رمضان}
+      format: montant
+      unite: {fr: individu ou famille, ar: عن الفرد أو العائلة}
+    - chemin: parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_fitr.yaml
+      libelle: {fr: Aïd al-Fitr, ar: عيد الفطر}
+      format: montant
+      unite: {fr: individu ou famille, ar: عن الفرد أو العائلة}
+    - chemin: parameters/prestations/non_contributives/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_adha.yaml
+      libelle: {fr: Aïd al-Idha, ar: عيد الأضحى}
+      format: montant
+      unite: {fr: individu ou famille, ar: عن الفرد أو العائلة}
+    - chemin: parameters/prestations/non_contributives/amen_social/aides_ponctuelles/scolarite/rentree_scolaire.yaml
+      libelle: {fr: Rentrée scolaire, ar: العودة المدرسية}
+      format: montant
+      unite: {fr: par enfant scolarisé, ar: عن كلّ طفل متمدرس}
+    - chemin: parameters/prestations/non_contributives/amen_social/aides_ponctuelles/scolarite/rentree_universitaire.yaml
+      libelle: {fr: Rentrée universitaire, ar: العودة الجامعية}
+      format: montant
+      unite: {fr: par enfant dans le supérieur, ar: عن كلّ طفل بالتعليم العالي}
+  salaire_unique.md:
+    type: etat
+    date: '1980-05-01'
+    citations: {parameters/prestations/contributives/prestations_familiales/salaire_unique/enf1.yaml: 'loi80-36,
+        art. 1', parameters/prestations/contributives/prestations_familiales/salaire_unique/enf2.yaml: 'loi80-36,
+        art. 1', parameters/prestations/contributives/prestations_familiales/salaire_unique/enf3.yaml: 'loi80-36,
+        art. 1'}
+    entetes: &id001
+      fr: [Paramètre, Valeur, Texte]
+      ar: [المعيار, القيمة, النصّ]
+    parametres:
+    - chemin: parameters/prestations/contributives/prestations_familiales/salaire_unique/enf1.yaml
+      libelle: {fr: Un enfant à charge, ar: طفل واحد متكفَّل به}
+      format: montant
+    - chemin: parameters/prestations/contributives/prestations_familiales/salaire_unique/enf2.yaml
+      libelle: {fr: Deux enfants à charge, ar: طفلان متكفَّل بهما}
+      format: montant
+    - chemin: parameters/prestations/contributives/prestations_familiales/salaire_unique/enf3.yaml
+      libelle: {fr: Trois enfants à charge ou plus, ar: ثلاثة أطفال متكفَّل بهم أو أكثر}
+      format: montant
+  creche.md:
+    type: etat
+    date: '1994-10-01'
+    citations: {parameters/prestations/contributives/prestations_familiales/creche/montant.yaml: 'decret95-114,
+        art. 1', parameters/prestations/contributives/prestations_familiales/creche/duree.yaml: 'loi94-88, art.
+        4', parameters/prestations/contributives/prestations_familiales/creche/age_min.yaml: 'loi94-88, art. 4',
+      parameters/prestations/contributives/prestations_familiales/creche/age_max.yaml: 'loi94-88, art. 4', parameters/prestations/contributives/prestations_familiales/creche/plaf.yaml: 'decret95-114,
+        art. 1'}
+    entetes: *id001
+    parametres:
+    - chemin: parameters/prestations/contributives/prestations_familiales/creche/montant.yaml
+      libelle: {fr: 'Montant, par enfant et par mois', ar: المبلغ عن كلّ طفل وكلّ شهر}
+      format: montant
+    - chemin: parameters/prestations/contributives/prestations_familiales/creche/duree.yaml
+      libelle: {fr: 'Durée de service, par an', ar: مدّة الصرف في السنة}
+      format: mois
+    - chemin: parameters/prestations/contributives/prestations_familiales/creche/age_min.yaml
+      libelle: {fr: Âge minimal de l'enfant, ar: السنّ الدنيا للطفل}
+      format: mois
+    - chemin: parameters/prestations/contributives/prestations_familiales/creche/age_max.yaml
+      libelle: {fr: Âge maximal de l'enfant, ar: السنّ القصوى للطفل}
+      format: mois
+    - chemin: parameters/prestations/contributives/prestations_familiales/creche/plaf.yaml
+      libelle: {fr: Plafond de revenu de la mère, ar: سقف دخل الأمّ}
+      format: smig
+  pnafn_allocation.md:
+    type: evolution
+    colonne_periode: {fr: Date de l'état, ar: تاريخ الحالة}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    sans_texte: true
+    parametres:
+    - chemin: parameters/prestations/non_contributives/pnafn/allocation.yaml
+      libelle: {fr: Allocation mensuelle, ar: المنحة الشهرية}
+      format: montant
+  amen_plafonds_ressources.md:
+    type: etat
+    date: '2020-05-25'
+    citations: {parameters/prestations/non_contributives/amen_social/eligibilite/un_membre.yaml: 'decret-gouv-2020-317-amen,
+        art. 5', parameters/prestations/non_contributives/amen_social/eligibilite/deux_membres.yaml: 'decret-gouv-2020-317-amen,
+        art. 5', parameters/prestations/non_contributives/amen_social/eligibilite/trois_quatre_membres.yaml: 'decret-gouv-2020-317-amen,
+        art. 5', parameters/prestations/non_contributives/amen_social/eligibilite/plus_de_cinq_membres.yaml: 'decret-gouv-2020-317-amen,
+        art. 5'}
+    entetes:
+      fr: [Composition du ménage, Plafond de revenu mensuel, Texte]
+      ar: [تركيبة الأسرة, سقف الدخل الشهري, النصّ]
+    colonne_effet: {fr: Effet, ar: بداية السريان}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/amen_social/eligibilite/un_membre.yaml
+      libelle: {fr: Individu, ar: فرد}
+      format: part_smig
+      lien: {fr: Plafond de revenu mensuel — Individu, ar: سقف الدخل الشهري — فرد}
+    - chemin: parameters/prestations/non_contributives/amen_social/eligibilite/deux_membres.yaml
+      libelle: {fr: 2 personnes, ar: شخصان}
+      format: part_smig
+      lien: {fr: Plafond de revenu mensuel — 2 personnes, ar: سقف الدخل الشهري — شخصان}
+    - chemin: parameters/prestations/non_contributives/amen_social/eligibilite/trois_quatre_membres.yaml
+      libelle: {fr: 3 ou 4 personnes, ar: 3 أو 4 أشخاص}
+      format: part_smig
+      lien: {fr: Plafond de revenu mensuel — 3 ou 4 personnes, ar: سقف الدخل الشهري — 3 أو 4 أشخاص}
+    - chemin: parameters/prestations/non_contributives/amen_social/eligibilite/plus_de_cinq_membres.yaml
+      libelle: {fr: 5 personnes et plus, ar: 5 أشخاص فأكثر}
+      format: part_smig
+      lien: {fr: Plafond de revenu mensuel — 5 personnes et plus, ar: سقف الدخل الشهري — 5 أشخاص فأكثر}
+  amen_base.md:
+    type: evolution
+    colonne_periode: {fr: Date de l'état, ar: تاريخ الحالة}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    citations: {'2020-05-25': 'arrete-2020-05-19-transferts, art. 2', '2022-01-01': 'arrete-2022-04-01-transferts,
+        art. 1', '2023-01-01': 'arrete-2023-04-03-transferts, art. 1-2', '2024-01-01': 'arrete-2024-02-28-transferts,
+        art. 1-2', '2025-01-01': 'arrete-2025-01-29-transferts, art. 1-2', '2026-01-01': 'arrete-2026-04-21-transferts,
+        art. 1-2'}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/amen_social/allocation_base.yaml
+      libelle: {fr: Allocation de base mensuelle, ar: المنحة القاعدية الشهرية}
+      format: montant
+  amen_supplement_enfant.md:
+    type: evolution
+    colonne_periode: {fr: Date de l'état, ar: تاريخ الحالة}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    citations: {'2020-05-25': 'arrete-2020-05-19-transferts, art. 2', '2022-02-01': 'arrete-2022-04-01-transferts,
+        art. 1'}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/amen_social/supplements/enfant_a_charge.yaml
+      libelle: {fr: Supplément mensuel, ar: الزيادة الشهرية}
+      format: montant
+    - chemin: parameters/prestations/non_contributives/amen_social/supplements/handicap.yaml
+      libelle: {fr: Carte de handicap, ar: بطاقة إعاقة}
+      format: coefficient
+    - chemin: parameters/prestations/non_contributives/amen_social/supplements/age_min_enfant.yaml
+      libelle: {fr: Âge minimal, ar: السنّ الدنيا}
+      format: ans
+    - chemin: parameters/prestations/non_contributives/amen_social/supplements/limite_age_enfant.yaml
+      libelle: {fr: Âge maximal, ar: السنّ القصوى}
+      format: ans
+    - chemin: parameters/prestations/non_contributives/amen_social/supplements/limite_age_etudiant.yaml
+      libelle: {fr: 'Âge maximal en études, apprentissage ou formation', ar: السنّ القصوى في حالة الدراسة أو التمهين
+          أو التكوين}
+      format: ans
+  gluten_montant.md:
+    type: evolution
+    colonne_periode: {fr: Effet, ar: بداية السريان}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    citations: {'2025-01-01': 'lf-2025, art. 26', '2026-01-01': 'lf-2026, art. 35'}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/allergie_gluten.yaml
+      libelle: {fr: Montant par mois et par personne, ar: المبلغ عن كلّ شخص وكلّ شهر}
+      format: montant
+      lien: {fr: 'Allocation pour allergie au gluten, par mois et par personne', ar: منحة حساسية دابوق القمح، عن
+          كلّ شخص وكلّ شهر}
+  amen_vs_afnc.md:
+    type: evolution
+    colonne_periode: {fr: Date de l'état, ar: تاريخ الحالة}
+    colonne_texte: {fr: Texte, ar: النصّ}
+    citations: {'2020-05-25': 'arrete-2020-05-19-transferts, art. 2', '2022-01-01': 'arrete-2022-04-01-transferts,
+        art. 1', '2023-01-01': 'arrete-2023-04-03-transferts, art. 1-2', '2024-01-01': 'arrete-2024-02-28-transferts,
+        art. 1-2', '2025-01-01': 'arrete-2025-01-29-transferts, art. 1-2', '2026-01-01': 'arrete-2026-04-21-transferts,
+        art. 1-2', '2022-04-08': 'arrete-2022-04-01-allocation-familiale, art. 2-3', '2025-11-09': 'arrete-2025-11-03-allocation-familiale-6-18,
+        art. 2'}
+    parametres:
+    - chemin: parameters/prestations/non_contributives/amen_social/allocation_base.yaml
+      libelle: {fr: Base mensuelle du transfert de l'Amen social, ar: القاعدة الشهرية لتحويل الأمان الاجتماعي}
+      format: montant
+    - chemin: parameters/prestations/non_contributives/allocation_familiale.yaml
+      libelle: {fr: 'Allocation familiale non contributive, par enfant de moins de 6 ans', ar: المنحة العائلية غير
+          القائمة على الاشتراكات عن كلّ طفل دون 6 سنوات}
+      format: montant
+    - chemin: parameters/prestations/non_contributives/allocation_familiale_6_18.yaml
+      libelle: {fr: 'Allocation familiale, par enfant de 6 à 18 ans', ar: المنحة العائلية عن كلّ طفل بين 6 سنوات
+          و18 سنة}
+      format: montant
+

@@ -10,6 +10,11 @@ le `.venv` du guide n’ayant ni openfisca ni un socle à jour) :
     uv run --no-project --with-editable ../../socle-socio-fiscal \
         --with-editable ../../openfisca-tunisia python scripts/generate_prestations_tables.py
 
+Les onze tableaux sont DÉCLARÉS dans `tables/prestations.yml` (D14, T5 : chemins, libellés fr/ar,
+citations, redatations) et produits par `socle.tables_specs` ; restent ici les formateurs du livre
+(`formateurs_par_nom`, nommés dans la spécification), la série longue des prestations familiales et
+le CSV de l'allocation PNAFN lu par la figure.
+
 Écrit sur `socle.param_tables` (tableaux datés `history_table`, à la date `state_table`, relevé des
 liens `read_ledger`/`note`/`write_links`, rendu `to_markdown`), `socle.format` et
 `socle.openfisca_params` : il remplace la version du précis, écrite sur `openfisca_tables.py`, dont
@@ -48,91 +53,15 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from socle import format as fmt  # noqa: E402
-from socle import param_tables as pt  # noqa: E402
+from socle import tables_specs  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, SITE, VIDE, ParametreDate, ecrire_serie, ecrire_tableau, formate_date,
-    UNITE_DINAR, histoire, modele_utilisable, tableau_a_la_date, tableau_evolution_datee,
+    CACHE, CONVENTIONS, LANGUES, RACINE, VIDE, ParametreDate, ecrire_serie, UNITE_DINAR, histoire,
+    modele_utilisable,
 )
 
 AF = "parameters/prestations/contributives/prestations_familiales"
 NC = "parameters/prestations/non_contributives"
-
-# clés de citation — est identique dans les deux langues.
-MOTS = {
-    "fr": {
-        "effet": "Effet", "date_etat": "Date de l'état", "texte": "Texte",
-        "parametre": "Paramètre", "valeur": "Valeur",
-        "rang1": "1^er^", "rang2": "2^e^", "rang3": "3^e^", "rang4": "4^e^",
-        "rangs_servis": "Rangs servis",
-        # Libellés des liens vers la base législative, où l'en-tête seul ne dit rien.
-        "taux_rang": "Taux pour le {rang} enfant",
-        "assiette_plafond": "Assiette trimestrielle, plafond",
-        "su1": "Un enfant à charge", "su2": "Deux enfants à charge",
-        "su3": "Trois enfants à charge ou plus",
-        "creche_montant": "Montant, par enfant et par mois",
-        "creche_duree": "Durée de service, par an",
-        "creche_age_min": "Âge minimal de l'enfant",
-        "creche_age_max": "Âge maximal de l'enfant",
-        "creche_plaf": "Plafond de revenu de la mère",
-        "pnafn": "Allocation mensuelle",
-        "amen_base": "Allocation de base mensuelle",
-        "occasion": "Occasion", "montant": "Montant", "unite": "Unité",
-        "ramadan": "Mois de Ramadan", "fitr": "Aïd al-Fitr", "adha": "Aïd al-Idha",
-        "rentree_scolaire": "Rentrée scolaire",
-        "rentree_universitaire": "Rentrée universitaire",
-        "par_famille": "individu ou famille",
-        "par_enfant_scolarise": "par enfant scolarisé",
-        "par_enfant_superieur": "par enfant dans le supérieur",
-        "supp": "Supplément mensuel", "handicap": "Carte de handicap",
-        "age_min": "Âge minimal", "age_max": "Âge maximal",
-        "age_etudiant": "Âge maximal en études, apprentissage ou formation",
-        "amen_transfert": "Base mensuelle du transfert de l'Amen social",
-        "afnc": "Allocation familiale non contributive, par enfant de moins de 6 ans",
-        "afnc_6_18": "Allocation familiale, par enfant de 6 à 18 ans",
-        "gluten": "Montant par mois et par personne",
-        "gluten_lien": "Allocation pour allergie au gluten, par mois et par personne",
-        "menage": "Composition du ménage", "plafond_revenu": "Plafond de revenu mensuel",
-        "menage1": "Individu", "menage2": "2 personnes", "menage34": "3 ou 4 personnes",
-        "menage5": "5 personnes et plus",
-        "plafond_menage": "Plafond de revenu mensuel — {menage}",
-    },
-    "ar": {
-        "effet": "بداية السريان", "date_etat": "تاريخ الحالة", "texte": "النصّ",
-        "parametre": "المعيار", "valeur": "القيمة",
-        "rang1": "الأوّل", "rang2": "الثاني", "rang3": "الثالث", "rang4": "الرابع",
-        "rangs_servis": "الترتيبات المصروفة",
-        "taux_rang": "النسبة للطفل {rang}",
-        "assiette_plafond": "الوعاء الثلاثي، الحدّ الأقصى",
-        "su1": "طفل واحد متكفَّل به", "su2": "طفلان متكفَّل بهما",
-        "su3": "ثلاثة أطفال متكفَّل بهم أو أكثر",
-        "creche_montant": "المبلغ عن كلّ طفل وكلّ شهر",
-        "creche_duree": "مدّة الصرف في السنة",
-        "creche_age_min": "السنّ الدنيا للطفل",
-        "creche_age_max": "السنّ القصوى للطفل",
-        "creche_plaf": "سقف دخل الأمّ",
-        "pnafn": "المنحة الشهرية",
-        "amen_base": "المنحة القاعدية الشهرية",
-        "occasion": "المناسبة", "montant": "المبلغ", "unite": "الوحدة",
-        "ramadan": "شهر رمضان", "fitr": "عيد الفطر", "adha": "عيد الأضحى",
-        "rentree_scolaire": "العودة المدرسية",
-        "rentree_universitaire": "العودة الجامعية",
-        "par_famille": "عن الفرد أو العائلة",
-        "par_enfant_scolarise": "عن كلّ طفل متمدرس",
-        "par_enfant_superieur": "عن كلّ طفل بالتعليم العالي",
-        "supp": "الزيادة الشهرية", "handicap": "بطاقة إعاقة",
-        "age_min": "السنّ الدنيا", "age_max": "السنّ القصوى",
-        "age_etudiant": "السنّ القصوى في حالة الدراسة أو التمهين أو التكوين",
-        "amen_transfert": "القاعدة الشهرية لتحويل الأمان الاجتماعي",
-        "afnc": "المنحة العائلية غير القائمة على الاشتراكات عن كلّ طفل دون 6 سنوات",
-        "afnc_6_18": "المنحة العائلية عن كلّ طفل بين 6 سنوات و18 سنة",
-        "gluten": "المبلغ عن كلّ شخص وكلّ شهر",
-        "gluten_lien": "منحة حساسية دابوق القمح، عن كلّ شخص وكلّ شهر",
-        "menage": "تركيبة الأسرة", "plafond_revenu": "سقف الدخل الشهري",
-        "menage1": "فرد", "menage2": "شخصان", "menage34": "3 أو 4 أشخاص",
-        "menage5": "5 أشخاص فأكثر",
-        "plafond_menage": "سقف الدخل الشهري — {menage}",
-    },
-}
+SPEC = RACINE / "tables" / "prestations.yml"
 
 UNITES = {
     "fr": {"dinar": " D", "aucune": "aucune",
@@ -196,233 +125,10 @@ def formateurs(langue):
     return montant, taux, entier, mois, ans, smig, coefficient, part_smig
 
 
-# Clés de citation du précis, par date d'effet : elles raccrochent chaque rupture à la
-# bibliographie du livre, identique dans les deux langues. À défaut, la colonne « Texte »
-# reprend le titre porté par le paramètre lui-même — en français, faute de mieux.
-CLES_AF = {
-    "1961-04-01": "loi60-30, art. 52, 61 et 130",
-    "1976-01-01": "loi75-82, art. 1-2",
-    "1986-05-01": "loi86-75, art. 1-2",
-    "1989-01-01": "loi88-38, art. 1 et 5",
-}
-CLES_CRECHE = {
-    f"{AF}/creche/montant.yaml": "decret95-114, art. 1",
-    f"{AF}/creche/duree.yaml": "loi94-88, art. 4",
-    f"{AF}/creche/age_min.yaml": "loi94-88, art. 4",
-    f"{AF}/creche/age_max.yaml": "loi94-88, art. 4",
-    f"{AF}/creche/plaf.yaml": "decret95-114, art. 1",
-}
-CLES_SALAIRE_UNIQUE = dict.fromkeys(
-    (f"{AF}/salaire_unique/enf{i}.yaml" for i in (1, 2, 3)), "loi80-36, art. 1"
-)
-# Les textes de mai 2020 n'ont pas de clause d'effet : le décret-loi n° 2020-1 (art. 2) les rend
-# exécutoires le lendemain de leur publication électronique (JORT n° 45 du 20 mai 2020), soit
-# le 21 mai 2020. Le modèle openfisca-tunisia date encore ces paramètres du 25 mai 2020
-# (ancienne règle, loi n° 93-64) : les clés ci-dessous restent celles du modèle, et
-# `REDATATIONS` corrige la date affichée.
-# Date du modèle -> date d'effet du précis, tant que le modèle n'est pas redaté.
-# 2020-05-25 -> 21 mai 2020 : arrêté du 19 mai 2020 et décret n° 2020-317, JORT n° 45 du 20 mai 2020.
-# 2025-11-09 -> 5 novembre 2025 : arrêté du 3 novembre 2025, JORT n° 132 du 4 novembre 2025.
-REDATATIONS = {"2020-05-25": "2020-05-21", "2025-11-09": "2025-11-05"}
-CLES_AMEN = {
-    "2020-05-25": "arrete-2020-05-19-transferts, art. 2",
-    "2022-01-01": "arrete-2022-04-01-transferts, art. 1",
-    "2023-01-01": "arrete-2023-04-03-transferts, art. 1-2",
-    "2024-01-01": "arrete-2024-02-28-transferts, art. 1-2",
-    "2025-01-01": "arrete-2025-01-29-transferts, art. 1-2",
-    "2026-01-01": "arrete-2026-04-21-transferts, art. 1-2",
-}
-CLES_SUPPLEMENT = {
-    "2020-05-25": "arrete-2020-05-19-transferts, art. 2",
-    "2022-02-01": "arrete-2022-04-01-transferts, art. 1",
-}
-CLE_APPUI = "arrete-2022-12-08-appui-occasionnel, art. 4"
-CLES_APPUI = dict.fromkeys(
-    (
-        f"{NC}/amen_social/aides_ponctuelles/fetes_religieuses/ramadan.yaml",
-        f"{NC}/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_fitr.yaml",
-        f"{NC}/amen_social/aides_ponctuelles/fetes_religieuses/aid_al_adha.yaml",
-        f"{NC}/amen_social/aides_ponctuelles/scolarite/rentree_scolaire.yaml",
-        f"{NC}/amen_social/aides_ponctuelles/scolarite/rentree_universitaire.yaml",
-    ),
-    CLE_APPUI,
-)
-# L'allocation familiale des moins de six ans naît le 8 avril 2022 et celle des 6 à 18 ans
-# reçoit son montant le 5 novembre 2025 (9 novembre dans le modèle), l'une et l'autre entre deux revalorisations du
-# transfert : leurs lignes ont leur propre clé.
-CLES_AMEN_ET_AFNC = dict(
-    CLES_AMEN, **{
-        "2022-04-08": "arrete-2022-04-01-allocation-familiale, art. 2-3",
-        "2025-11-09": "arrete-2025-11-03-allocation-familiale-6-18, art. 2",
-    }
-)
-# Allocation pour les patients allergiques au gluten : lois de finances pour 2025 (art. 26) et
-# pour 2026 (art. 35, deuxième alinéa). Les dates sont celles que les lois énoncent (art. 84
-# et 110 : 1er janvier), reprises telles quelles.
-CLES_GLUTEN = {
-    "2025-01-01": "lf-2025, art. 26",
-    "2026-01-01": "lf-2026, art. 35",
-}
-# Plafonds de ressources de l'article 5 du décret gouvernemental n° 2020-317. Les mêmes
-# plafonds majorés pour un membre lourdement handicapé (`eligibilite/handicap_lourd/`) ne
-# sont PAS engendrés : la portée de la majoration attend une lecture du documentaliste.
-ELIGIBILITE = f"{NC}/amen_social/eligibilite"
-CLES_ELIGIBILITE = dict.fromkeys(
-    (f"{ELIGIBILITE}/{nom}.yaml" for nom in
-     ("un_membre", "deux_membres", "trois_quatre_membres", "plus_de_cinq_membres")),
-    "decret-gouv-2020-317-amen, art. 5",
-)
-
-
-def tableaux(langue):
-    m = MOTS[langue]
-    dinars, taux, entier, mois, ans, smig, coefficient, part_smig = formateurs(langue)
-    entetes_verticales = (m["parametre"], m["valeur"], m["texte"])
-
-    def af_evolution():
-        """Taux par rang, plafond de l'assiette trimestrielle et rangs servis, depuis 1961."""
-        df = tableau_evolution_datee(
-            [
-                (f"{AF}/af/taux/enf1.yaml", m["rang1"], taux),
-                (f"{AF}/af/taux/enf2.yaml", m["rang2"], taux),
-                (f"{AF}/af/taux/enf3.yaml", m["rang3"], taux),
-                (f"{AF}/af/taux/enf4.yaml", m["rang4"], taux),
-                (f"{AF}/af/plaf_trim.yaml", m["assiette_plafond"], dinars),
-                (f"{AF}/af/nb_enfants_max.yaml", m["rangs_servis"], entier),
-            ],
-            cles=CLES_AF, langue=langue,
-            colonne_periode=m["effet"], colonne_texte=m["texte"],
-        )
-        # Les en-têtes de rang ne nomment pas seuls la grandeur : le lien vers la base
-        # législative reçoit un libellé explicite.
-        for i in (1, 2, 3, 4):
-            pt.note(f"{AF}/af/taux/enf{i}.yaml",
-                    m["taux_rang"].format(rang=m[f"rang{i}"]))
-        # L'assiette n'a qu'un plafond : la loi n° 60-30 écarte la part des gains qui
-        # dépasse 52 D, 500 par trimestre (art. 61), il n'y a pas de plancher.
-        return df
-
-    def aides_ponctuelles():
-        """Les cinq aides, avec l'unité à laquelle chacune se rapporte.
-
-        L'unité n'est pas dans les paramètres et ne peut pas y être : ce n'est pas une
-        valeur datée mais la définition du montant — 50 dinars « par enfant scolarisé »
-        n'est pas 50 dinars par famille. Elle est donc portée ici, en regard du
-        paramètre dont elle qualifie la valeur.
-        """
-        base = f"{NC}/amen_social/aides_ponctuelles"
-        df = tableau_a_la_date(
-            [
-                (f"{base}/fetes_religieuses/ramadan.yaml", m["ramadan"], dinars),
-                (f"{base}/fetes_religieuses/aid_al_fitr.yaml", m["fitr"], dinars),
-                (f"{base}/fetes_religieuses/aid_al_adha.yaml", m["adha"], dinars),
-                (f"{base}/scolarite/rentree_scolaire.yaml", m["rentree_scolaire"], dinars),
-                (f"{base}/scolarite/rentree_universitaire.yaml",
-                 m["rentree_universitaire"], dinars),
-            ],
-            "2022-12-14",  # jour où l'arrêté du 8 décembre 2022 devient exécutoire
-            cles=CLES_APPUI,
-            entetes=(m["occasion"], m["montant"], m["texte"]),
-        )
-        if df is None:
-            return None
-        unites = [
-            m["par_famille"], m["par_famille"], m["par_famille"],
-            m["par_enfant_scolarise"], m["par_enfant_superieur"],
-        ]
-        # La colonne « Unité » s'insère en troisième position, avant le texte.
-        return [dict([*list(ligne.items())[:2], (m["unite"], unite), *list(ligne.items())[2:]])
-                for ligne, unite in zip(df, unites, strict=True)]
-
-    def pnafn_allocation():
-        """Série importante conservée, sans attribuer aux dates une source qui ne les établit pas."""
-        df = tableau_evolution_datee(
-            [(f"{NC}/pnafn/allocation.yaml", m["pnafn"], dinars)],
-            langue=langue, colonne_periode=m["date_etat"], colonne_texte=m["texte"],
-        )
-        for ligne in df or []:
-            ligne[m["texte"]] = VIDE
-        return df
-
-    def amen_plafonds_ressources():
-        """Plafonds de ressources de l'Amen social selon la taille du ménage (art. 5)."""
-        lignes = [
-            ("un_membre", "menage1"), ("deux_membres", "menage2"),
-            ("trois_quatre_membres", "menage34"), ("plus_de_cinq_membres", "menage5"),
-        ]
-        df = tableau_a_la_date(
-            [(f"{ELIGIBILITE}/{nom}.yaml", m[cle], part_smig) for nom, cle in lignes],
-            "2020-05-25", cles=CLES_ELIGIBILITE, colonne_effet=m["effet"], langue=langue,
-            entetes=(m["menage"], m["plafond_revenu"], m["texte"]),
-        )
-        # « Individu » ne nomme pas seul la grandeur : le lien vers la base législative
-        # reçoit un libellé explicite.
-        for nom, cle in lignes:
-            pt.note(f"{ELIGIBILITE}/{nom}.yaml",
-                    m["plafond_menage"].format(menage=m[cle]))
-        return df
-
-    def gluten_montant():
-        df = tableau_evolution_datee(
-            [(f"{NC}/allergie_gluten.yaml", m["gluten"], dinars)],
-            cles=CLES_GLUTEN, langue=langue,
-            colonne_periode=m["effet"], colonne_texte=m["texte"],
-        )
-        # L'en-tête ne nomme pas seul la prestation : le lien reçoit un libellé explicite.
-        pt.note(f"{NC}/allergie_gluten.yaml", m["gluten_lien"])
-        return df
-
-    return {
-        "af_evolution.md": af_evolution,
-        "aides_ponctuelles.md": aides_ponctuelles,
-        "salaire_unique.md": lambda: tableau_a_la_date(
-            [
-                (f"{AF}/salaire_unique/enf1.yaml", m["su1"], dinars),
-                (f"{AF}/salaire_unique/enf2.yaml", m["su2"], dinars),
-                (f"{AF}/salaire_unique/enf3.yaml", m["su3"], dinars),
-            ],
-            "1980-05-01", cles=CLES_SALAIRE_UNIQUE, entetes=entetes_verticales,
-        ),
-        "creche.md": lambda: tableau_a_la_date(
-            [
-                (f"{AF}/creche/montant.yaml", m["creche_montant"], dinars),
-                (f"{AF}/creche/duree.yaml", m["creche_duree"], mois),
-                (f"{AF}/creche/age_min.yaml", m["creche_age_min"], mois),
-                (f"{AF}/creche/age_max.yaml", m["creche_age_max"], mois),
-                (f"{AF}/creche/plaf.yaml", m["creche_plaf"], smig),
-            ],
-            "1994-10-01", cles=CLES_CRECHE, entetes=entetes_verticales,
-        ),
-        "pnafn_allocation.md": pnafn_allocation,
-        "amen_plafonds_ressources.md": amen_plafonds_ressources,
-        "amen_base.md": lambda: tableau_evolution_datee(
-            [(f"{NC}/amen_social/allocation_base.yaml", m["amen_base"], dinars)],
-            cles=CLES_AMEN, langue=langue,
-            colonne_periode=m["date_etat"], colonne_texte=m["texte"],
-        ),
-        "amen_supplement_enfant.md": lambda: tableau_evolution_datee(
-            [
-                (f"{NC}/amen_social/supplements/enfant_a_charge.yaml", m["supp"], dinars),
-                (f"{NC}/amen_social/supplements/handicap.yaml", m["handicap"], coefficient),
-                (f"{NC}/amen_social/supplements/age_min_enfant.yaml", m["age_min"], ans),
-                (f"{NC}/amen_social/supplements/limite_age_enfant.yaml", m["age_max"], ans),
-                (f"{NC}/amen_social/supplements/limite_age_etudiant.yaml",
-                 m["age_etudiant"], ans),
-            ],
-            cles=CLES_SUPPLEMENT, langue=langue,
-            colonne_periode=m["date_etat"], colonne_texte=m["texte"],
-        ),
-        "gluten_montant.md": gluten_montant,
-        "amen_vs_afnc.md": lambda: tableau_evolution_datee(
-            [
-                (f"{NC}/amen_social/allocation_base.yaml", m["amen_transfert"], dinars),
-                (f"{NC}/allocation_familiale.yaml", m["afnc"], dinars),
-                (f"{NC}/allocation_familiale_6_18.yaml", m["afnc_6_18"], dinars),
-            ],
-            cles=CLES_AMEN_ET_AFNC, langue=langue,
-            colonne_periode=m["date_etat"], colonne_texte=m["texte"],
-        ),
-    }
+def formateurs_par_nom(langue):
+    """Les formateurs du livre sous les noms qu'emploie `tables/prestations.yml`."""
+    noms = ("montant", "taux", "entier", "mois", "ans", "smig", "coefficient", "part_smig")
+    return dict(zip(noms, formateurs(langue), strict=True))
 
 
 # ----------------------------- prestations familiales : la série longue des figures
@@ -475,20 +181,8 @@ def parametres_prestations_familiales() -> list:
 def main() -> int:
     if not modele_utilisable(generateur="prestations"):
         return 1
-    for langue in LANGUES:
-        sortie = SITE / langue / "prestations_sociales" / "tables"
-        sortie.mkdir(parents=True, exist_ok=True)
-        redatations = {formate_date(ancienne, langue): formate_date(nouvelle, langue)
-                       for ancienne, nouvelle in REDATATIONS.items()}
-        for nom, fabrique in tableaux(langue).items():
-            with pt.read_ledger() as releve:
-                lignes = fabrique()
-            if not lignes:
-                print(f"✗ {langue}/{nom} : paramètre introuvable ou vide.")
-                return 1
-            lignes = [{c: redatations.get(v, v) for c, v in ligne.items()} for ligne in lignes]
-            ecrire_tableau(sortie / nom, lignes, releve.links, langue)
-        print(f"✓ {langue} : {len(tableaux(langue))} tableaux")
+    if tables_specs.Producteur(tables_specs.lire(SPEC), CONVENTIONS).ecrire():
+        return 1
 
     # La figure lit un snapshot brut afin que le rendu du site reste autonome.
     serie = [

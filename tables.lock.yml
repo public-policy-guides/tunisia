@@ -8,7 +8,7 @@ modele:
 generateurs:
   prestations:
     script: scripts/generate_prestations_tables.py
-    empreinte_script: 4168c203a683f5ae
+    empreinte_script: 7c7a89c2341679f3
     sorties:
       data/seriescache/pnafn-allocation.csv: 77f7235b8a2dd1f9
       data/seriescache/prestations-familiales-parametres.csv: 14d62cf6513f6fd5
@@ -54,6 +54,7 @@ generateurs:
       site/fr/prestations_sociales/tables/pnafn_allocation.md: 97ef429fcaba8266
       site/fr/prestations_sociales/tables/salaire_unique.liens.yml: 17bf85a73a5fc5c6
       site/fr/prestations_sociales/tables/salaire_unique.md: c87c7b9c0ab08b56
+    empreinte_spec: 258faa09c36e2ed6
     historiques:
       source: modele
       nombre: 37
