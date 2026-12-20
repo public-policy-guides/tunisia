@@ -54,6 +54,10 @@ generateurs:
       site/fr/prestations_sociales/tables/pnafn_allocation.md: 97ef429fcaba8266
       site/fr/prestations_sociales/tables/salaire_unique.liens.yml: 17bf85a73a5fc5c6
       site/fr/prestations_sociales/tables/salaire_unique.md: c87c7b9c0ab08b56
+    historiques:
+      source: modele
+      nombre: 37
+      empreinte: 02765b5857d17bdb
   retraites:
     script: scripts/generate_retraites_tables.py
     empreinte_script: 8d35a09a1d62dba0
@@ -174,6 +178,10 @@ generateurs:
       site/fr/retraites/tables/rtns_vieillesse.md: 2a03c07326b72402
       site/fr/retraites/tables/rtte.liens.yml: 241a6f7e8fb5e3bb
       site/fr/retraites/tables/rtte.md: 0f56ab0c6b63ea68
+    historiques:
+      source: modele
+      nombre: 245
+      empreinte: 7c5a136bf5658a06
   marche_travail:
     script: scripts/generate_marche_travail_tables.py
     empreinte_script: cb23d0832c6380ef
@@ -237,6 +245,10 @@ generateurs:
       site/fr/marche_travail/tables/smig_1981_1999.md: bb9fd00fb3587ddb
       site/fr/marche_travail/tables/smig_2000_2028.liens.yml: c8907df91f38bcd5
       site/fr/marche_travail/tables/smig_2000_2028.md: 9a9ff0b4e6042d22
+    historiques:
+      source: modele
+      nombre: 51
+      empreinte: 4e502958df50a64f
   cotisations:
     script: scripts/generate_cotisations_tables.py
     empreinte_script: 9fbfa2da4f4cc911
@@ -344,6 +356,10 @@ generateurs:
       site/fr/remunerations_publiques/tables/cnrps_retraite.md: 88f5196d3c60b86e
       site/fr/remunerations_publiques/tables/css_salarie.liens.yml: aa804b07429710ca
       site/fr/remunerations_publiques/tables/css_salarie.md: 764a4a67d3c733b9
+    historiques:
+      source: modele
+      nombre: 26
+      empreinte: 9c3db89cd3cf59d3
   bareme:
     script: scripts/generate_bareme_tables.py
     empreinte_script: e547c745df1a13dd
@@ -498,6 +514,10 @@ generateurs:
       site/fr/fiscalite/tables/tva_taux.md: 97a631a5b6ca5fe0
       site/fr/fiscalite/tables/tva_taux_dates_reperes.liens.yml: f08f94339bbca15e
       site/fr/fiscalite/tables/tva_taux_dates_reperes.md: 706ff1e9c168d75c
+    historiques:
+      source: modele
+      nombre: 70
+      empreinte: 4840e4d2523a717e
   finances_locales:
     script: scripts/generate_finances_locales_tables.py
     empreinte_script: 9105e0236211b6d3
@@ -560,6 +580,10 @@ generateurs:
       site/fr/finances_locales/tables/tib_taux_dates_reperes.md: 88488e56667eb52a
       site/fr/finances_locales/tables/tnb_tarif.liens.yml: 168358ea1d18d240
       site/fr/finances_locales/tables/tnb_tarif.md: 6668e9e9483610f3
+    historiques:
+      source: modele
+      nombre: 65
+      empreinte: 15ce96339372f6b5
   compensation:
     script: scripts/generate_compensation_tables.py
     empreinte_script: 775053d07e64fc7e
@@ -600,6 +624,10 @@ generateurs:
       site/fr/compensation/tables/prix_administres_pates_couscous.md: 846333d9bff322ab
       site/fr/compensation/tables/prix_administres_sucre_cafe.liens.yml: 97356cad0535aca4
       site/fr/compensation/tables/prix_administres_sucre_cafe.md: f1a8fc65ff5e05e1
+    historiques:
+      source: modele
+      nombre: 38
+      empreinte: d54197033282787f
   circulaire_42:
     script: scripts/generate_circulaire_42_tables.py
     empreinte_script: b909f902e08903ed
@@ -613,6 +641,10 @@ generateurs:
       site/fr/fiscalite/tables/droits_douane_minimum_perception.md: 43d7fc5b6c1b5788
       site/fr/fiscalite/tables/droits_douane_redevance.liens.yml: f3a4e39336f061e2
       site/fr/fiscalite/tables/droits_douane_redevance.md: 80c6c1364090c5ca
+    historiques:
+      source: modele
+      nombre: 7
+      empreinte: 682a74ccb2d71663
   droit_consommation:
     script: scripts/generate_droit_consommation_tables.py
     empreinte_script: f1e3f12299533dc9
@@ -629,6 +661,10 @@ generateurs:
       site/fr/fiscalite/tables/droit_consommation_petroliers.md: 7c29d3b746ff44c9
       site/fr/fiscalite/tables/droit_consommation_specifiques_1988.liens.yml: 51bc00c7d7e3d655
       site/fr/fiscalite/tables/droit_consommation_specifiques_1988.md: a657dc2f3129bed2
+    historiques:
+      source: modele
+      nombre: 31
+      empreinte: c8b6a69f5f9c4a8b
   conventions_collectives:
     script: scripts/generate_conventions_collectives_tables.py
     empreinte_script: 56e1815d11244aea
@@ -656,6 +692,10 @@ generateurs:
       site/fr/marche_travail/tables/cc_batiment_grilles.liens.yml: 5421331d6cbcd125
       site/fr/marche_travail/tables/cc_index.yml: 1c49efc4b6a72f1a
       site/fr/marche_travail/tables/cc_textile_grilles.liens.yml: f65a4793aaaf6adf
+    historiques:
+      source: modele
+      nombre: 10
+      empreinte: bf8690c658a41a73
   sante:
     script: scripts/generate_sante_tables.py
     empreinte_script: 3ffe295e47587fb6
@@ -668,3 +708,7 @@ generateurs:
       site/fr/sante/tables/hopital_lettres_cles.md: 3948538fe60dcff7
       site/fr/sante/tables/hopital_tarifs_malades_payants.liens.yml: 7e174a67c6476862
       site/fr/sante/tables/hopital_tarifs_malades_payants.md: f80b440311d6652c
+    historiques:
+      source: modele
+      nombre: 71
+      empreinte: ad44bb140ddad010
