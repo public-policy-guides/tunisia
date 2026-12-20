@@ -61,7 +61,7 @@ from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, PIST, SITE, VIDE, Formateurs, Lecture, ParametreDate, bareme_a_la_date,
-    cles_manquantes, ecrire_csv, ecrire_liens_serie, lignes_bareme, ecrire_serie, ecrire_tableau, etat_a_la_date,
+    cles_manquantes, dates_effet, ecrire_csv, ecrire_liens_serie, lignes_bareme, ecrire_serie, ecrire_tableau, etat_a_la_date,
     formate_date, formate_dinars, formate_taux, histoire, lien, modele, modele_utilisable,
     tableau_evolution_datee, tableau_gabarit,
 )
@@ -1000,11 +1000,8 @@ ANCRES_COTEES = {"2004-01-01": "r-epargne-pv-2004", "2011-01-01": "r-epargne-pv-
 
 
 def _dates_series(*chemins: str) -> list[str]:
-    """Union triée des dates d'effet des feuilles."""
-    dates = set()
-    for chemin in chemins:
-        dates.update(date for date, *_ in histoire(f"{chemin}.yaml"))
-    return sorted(dates)
+    """Union triée des dates d'effet des feuilles (chemins sans `.yaml`)."""
+    return dates_effet(*(f"{chemin}.yaml" for chemin in chemins))
 
 
 def _date_effet(d: str, langue: str, deduction: bool = True) -> str:

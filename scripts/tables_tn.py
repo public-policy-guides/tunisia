@@ -86,6 +86,11 @@ def histoire(chemin: str) -> list:
     return _HISTOIRES[chemin]
 
 
+def dates_effet(*chemins: str) -> list[str]:
+    """Union triée des dates d'effet des paramètres : l'ordre des lignes d'un tableau daté."""
+    return sorted({d for c in chemins for d, *_ in histoire(c)})
+
+
 def tableau_evolution_datee(specs, cles=None, langue="fr", colonne_periode="Effet",
                             colonne_texte="Texte"):
     """Une ligne par date d'effet (`pt.history_table`) ; None si un paramètre manque."""

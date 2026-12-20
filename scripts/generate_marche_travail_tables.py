@@ -60,7 +60,7 @@ from socle import format as fmt  # noqa: E402
 from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
-    CACHE, LANGUES, MOIS_AR, SITE, compte, ecrire_tableau, formate_date, formate_taux, histoire,
+    CACHE, LANGUES, MOIS_AR, SITE, compte, dates_effet, ecrire_tableau, formate_date, formate_taux, histoire,
     modele, modele_utilisable, tableau_evolution_datee, tableau_gabarit, url_parametre,
 )
 
@@ -199,11 +199,6 @@ def tableau_indemnites(langue: str):
                                    colonne_periode=m["effet"], colonne_texte=m["texte"])
 
 
-def dates_iso(chemins: list[str]) -> list[str]:
-    """Dates d'effet, triées, de l'union des paramètres : l'ordre des lignes du tableau."""
-    return sorted({d for c in chemins for d, *_ in histoire(c)})
-
-
 def dossier_tables(langue: str) -> Path:
     dossier = SITE / langue / LIVRE / "tables"
     dossier.mkdir(parents=True, exist_ok=True)
@@ -216,7 +211,7 @@ def ecrire_decoupe(langue, nom, fabrique, chemins, periodes) -> int:
     if not lignes:
         print(f"✗ {langue}/{nom} : paramètre introuvable ou vide.")
         return 1
-    dates = dates_iso(chemins)
+    dates = dates_effet(*chemins)
     if len(dates) != len(lignes):
         print(f"✗ {langue}/{nom} : {len(lignes)} lignes pour {len(dates)} dates.")
         return 1
