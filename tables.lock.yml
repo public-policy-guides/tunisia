@@ -61,7 +61,7 @@ generateurs:
       empreinte: 02765b5857d17bdb
   retraites:
     script: scripts/generate_retraites_tables.py
-    empreinte_script: 8d35a09a1d62dba0
+    empreinte_script: da4cb3251e7ab758
     sorties:
       data/seriescache/retraites-deputes-retenue.csv: 91250e1db1282536
       data/seriescache/retraites-deputes-retenue.liens.ar.yml: 7f2cad7535c20714
@@ -181,8 +181,8 @@ generateurs:
       site/fr/retraites/tables/rtte.md: 0f56ab0c6b63ea68
     historiques:
       source: modele
-      nombre: 245
-      empreinte: 7c5a136bf5658a06
+      nombre: 251
+      empreinte: e66a863e3bfe01cd
   marche_travail:
     script: scripts/generate_marche_travail_tables.py
     empreinte_script: 10abdd1a7ba896cd
@@ -252,7 +252,7 @@ generateurs:
       empreinte: 53185fe896007cbf
   cotisations:
     script: scripts/generate_cotisations_tables.py
-    empreinte_script: 9fbfa2da4f4cc911
+    empreinte_script: 654329e249386f6d
     sorties:
       data/seriescache/atmp-echelles-1995-1999.csv: ca0ecd55b7ffd0db
       data/seriescache/atmp-echelles-1995-1999.liens.ar.yml: 5cfca5d65b0b916d
@@ -359,11 +359,11 @@ generateurs:
       site/fr/remunerations_publiques/tables/css_salarie.md: 764a4a67d3c733b9
     historiques:
       source: modele
-      nombre: 26
-      empreinte: 9c3db89cd3cf59d3
+      nombre: 606
+      empreinte: fd31db0aa6e87c62
   bareme:
     script: scripts/generate_bareme_tables.py
-    empreinte_script: e547c745df1a13dd
+    empreinte_script: 74f8908f64d0cfc4
     sorties:
       data/seriescache/cpe-bareme.csv: 2800f333b8437a74
       data/seriescache/cpe-bareme.liens.ar.yml: 72d0e38113f75324
@@ -517,8 +517,8 @@ generateurs:
       site/fr/fiscalite/tables/tva_taux_dates_reperes.md: 706ff1e9c168d75c
     historiques:
       source: modele
-      nombre: 70
-      empreinte: 4840e4d2523a717e
+      nombre: 77
+      empreinte: 84b3e2c0b5e5bd8a
   finances_locales:
     script: scripts/generate_finances_locales_tables.py
     empreinte_script: 9105e0236211b6d3
