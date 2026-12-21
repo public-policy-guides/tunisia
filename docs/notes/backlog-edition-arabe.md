@@ -62,3 +62,27 @@ interne` / `réf. interne` dans `_impot_revenu`, `_secteur_prive`, `_secteur_pub
 7. **Glossaire.** `glossaire.yml` racine : champs `ar` ajoutés aux 90 entrées (insertion textuelle,
    FR préservé verbatim — 663 insertions, 0 suppression), tirés de `precis/glossaire.yml`. Le socle
    régénère `site-ar/_glossaire.qmd` + infobulles en arabe (`--lang ar`), repli FR si `ar` absent.
+
+## Libellés arabes des paramètres (openfisca-tunisia #557) — relecture du 21/12/2026
+
+Relecture de cohérence avec le glossaire, par 9 sous-agents (8 lots de libellés + les unités ; fichiers de travail
+`~/projets/relecture-libelles-ar/lot_*_{corrige.csv,rapport.md}`, hors dépôt). Appliqué dans #557 (42d9877e) :
+2 corrections (« industrie du cuir » صناعة الجلود ; « salaire de référence » RSAA sans المتوسط), 4 libellés validés
+(arabe identique à un terme `valide` du glossaire), unité quintal دينار للقنطار. Règle retenue : un libellé composé
+reste `provisoire` tant qu'il n'est pas attesté en entier ou relu par un arabophone (les promotions « contient un terme
+du glossaire » proposées par 4 lots ont été écartées). Reste 1 378 `provisoire`.
+
+À trancher (glossaire, puis revalidation mécanique des lignes qui citent l'entrée) :
+- Entrées `provisoire` qui bloquent beaucoup de lignes : `maladie-professionnelle` (source proposée : titre de la loi
+  94-28 ; ~140 lignes `prelevements_sociaux.atmp*`), `tva`/`taux-reduit-tva`/`tableau-b-tva`, `plus-value-immobiliere`
+  (incohérence : ligne CSV `valide`, entrée `provisoire`), `frais-professionnels`, `convention-collective-cadre`.
+- Entrées à créer : `cotisation` (الاشتراك), `pension` (جراية), `prelevements-sociaux` (الاقتطاعات الاجتماعية), `ugtt`,
+  `raci` (نظام الضمان الاجتماعي للفنانين والمبدعين والمثقفين), `stage` d'affiliation, `trimestre` (ثلاثي), `qintar`
+  (قنطار), `kilowatt-heure` ; vérifier le doublon `rtfr` / `regime-bas-revenus`.
+- `amg2` : نظام ou بطاقة العلاج بالتعريفة المنخفضة ? `score-eligibilite` : terme pour « décile de score » (عشير التنقيط).
+
+Doutes pour un arabophone : `retraite.differentiel_petites_pensions.seuil` rendu par سقف (plafond) alors que le décret-loi
+2020-30 fixe un seuil-cible ; « concessionnaires automobiles avec chauffeur » (وكلاء بيع السيارات) dans
+`atmp_avant_transfert.location_de_voiture…` ; الأنترنات, الأنيزات, الفرموت ; actes médicaux
+(`sante.tarifs_hospitaliers.malades_payants.forfaits_actes.*`) ; unités عُشير, يوم عطلة (ou عطلة رسمية), الأجر الموافق
+للمؤشر 100, et les unités de base sans citation JORT.
