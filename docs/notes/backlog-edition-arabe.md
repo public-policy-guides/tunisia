@@ -86,3 +86,26 @@ Doutes pour un arabophone : `retraite.differentiel_petites_pensions.seuil` rendu
 `atmp_avant_transfert.location_de_voiture…` ; الأنترنات, الأنيزات, الفرموت ; actes médicaux
 (`sante.tarifs_hospitaliers.malades_payants.forfaits_actes.*`) ; unités عُشير, يوم عطلة (ou عطلة رسمية), الأجر الموافق
 للمؤشر 100, et les unités de base sans citation JORT.
+
+## Libellés arabes des grilles (lot 2, branche locale `labels-ar-grilles`) — 21/12/2026
+
+Branche `labels-ar-grilles` d'openfisca-tunisia (worktree `~/projets/openfisca-tunisia-labels-ar`, commits aa92f659 +
+43c0653e, empilée sur #557, NON poussée) : 32 441 `label_ar` provisoires (fonction publique 30 737, conventions
+collectives 1 704), composés par `scripts/libelles_ar_grilles.py` depuis 744 unités (`scripts/libelles_ar_grilles.csv` :
+629 grades, 115 titres ; colonne `motif` = fautes du français et doutes). Rapports des 4 traducteurs :
+`~/projets/relecture-libelles-ar/lot2/fp_<k>_rapport.md`. Aucune unité `valide` : rien n'est confronté au JORT arabe.
+
+À faire pour passer des unités en `valide` (relever l'édition arabe des statuts particuliers) :
+- Noms de corps : intitulés officiels des décrets (ministères « jeunesse/enfance », « femme, famille, enfance et personnes
+  âgées », corps administratifs de la chambre des députés, des conseils régionaux…).
+- Grades douaniers (adjudant major وكيل أعلى, colonel major عميد, lieutenant major, général ; « échelle » السلم ?).
+- Choix d'harmonisation à confirmer : « major » (grades civils) -> رئيس ; « divisionnaire » -> مقسم (مركزي réservé à
+  « central ») ; « degré / ordre / grade » numéroté d'un grade -> من الصنف (الدرجة réservé à l'échelon) ; urbaniste متعمر
+  (ou مخطط عمراني) ; huissier عدل منفذ (ou حاجب) ; conciliateur مصالح (ou موفّق) ; initiateur مرشد ; maître auxiliaire
+  (معلم مساعد / مدرس مساعد / معلم نائب) ; préposé مأمور ; manager مسير.
+- Conventions collectives (segments, `SEGMENTS`/`EXPRESSIONS` du script) : السلم (échelle), الصنف, الدرجة, التربص, الترسيم
+  (confirmation), الأعوان المأجورون بالشهر/بالساعة, العملة العرضيون, رئيس فريق من المستوى N — à confronter aux arrêtés
+  d'agrément en arabe (assurances, BTP, textile).
+- Libellés français fautifs (générés) à corriger dans le modèle : « du corps des corps … », « en chefs », « emerites »,
+  « santes publiques », « dapplications », « travails », « categories bs », « deuxiemes degres », « huissiers du tribunaux »…
+  (liste complète : colonne `motif`).
