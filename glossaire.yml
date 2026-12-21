@@ -13256,8 +13256,9 @@ entries:
     - المرضى غير المجانيين
 - id: maladie-professionnelle
   acronyme: null
-  statut: provisoire
+  statut: valide
   source_definition: {ref: loi94-28, locator: art. 3}
+  source_traduction: {ref: loi94-28, locator: 'intitulé ; art. 3'}
   references: []
   voir_aussi:
   - accident-du-travail
@@ -19612,9 +19613,12 @@ entries:
     synonymes: []
 - id: tva
   acronyme: TVA
-  statut: provisoire
+  statut: valide
   source_definition:
     ref: loi-88-61-tva
+  source_traduction:
+    ref: loi-88-61-tva
+    locator: intitulé
   references:
   - loi-88-61-tva
   - dgelf-code-tva-2023
@@ -19637,7 +19641,11 @@ entries:
     - TVA
   ar:
     terme: الأداء على القيمة المضافة
-    definition: ''
+    definition: 'أداء غير مباشر عامّ على الإنفاق، أُحدث بالقانون عدد 61 لسنة 1988 المؤرخ في 2 جوان 1988 المتعلق
+      بإصدار مجلة الأداء على القيمة المضافة، ويُطبَّق بداية من غرّة جويلية 1988. يُوظَّف على العمليات لا على
+      الأشخاص، وقد عوّض الأداءات على رقم المعاملات السابقة.
+
+      '
     synonymes: []
 - id: assujetti
   acronyme: null
