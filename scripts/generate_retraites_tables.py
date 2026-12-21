@@ -102,16 +102,13 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, VIDE, Formateurs, Lecture, ParametreDate, annees, bareme_a_la_date,
     compte, ecrire_csv, ecrire_dans_livres, ecrire_serie, formate_date, formate_dinars, formate_taux,
-    gabarit, histoire, modele, modele_utilisable, tableau_a_la_date, tableau_evolution_datee,
+    gabarit, histoire, lecture_modele, modele_utilisable, tableau_a_la_date, tableau_evolution_datee,
     tableau_gabarit, url_parametre,
 )
-
-VERSION_MINIMALE = (0, 171)
 
 CNRPS = "parameters/retraite/cnrps"
 DEPUTES = ("parameters/prelevements_sociaux/cotisations_sociales/secteur_public/"
@@ -1532,7 +1529,7 @@ LIVRES = {
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="retraites"):
         return 1
     for langue in LANGUES:
         fabriques = tableaux(langue)
@@ -1734,14 +1731,13 @@ def serie_taux_liquidation() -> int:
         for chemin, cle in zip((bareme, plafond, minimum, courte), CLES_BAREMES[regime]):
             if chemin:
                 pt.note(chemin, cle)
-        references = ofp.metadonnees(modele(), bareme).get("reference") or {}
+        references = lecture_modele("metadonnees", bareme).get("reference") or {}
         dates = sorted({datetime.date.fromisoformat(cle[:10]) for cle in references})
         for date in dates:
             tranches = bareme_en_vigueur(bareme, date)
             if not tranches:
                 continue
-            titre, lien = ofp.reference_at(ofp.parametre_brut(modele(), bareme),
-                                           date.isoformat())
+            titre, lien = lecture_modele("reference_at", bareme, date.isoformat())
             p = _valeur(plafond, date)
             n0 = _valeur(minimum, date)
             n1 = _valeur(courte, date) if courte else None

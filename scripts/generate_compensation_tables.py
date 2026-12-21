@@ -93,18 +93,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, SITE, cles_manquantes, ecrire_csv, ecrire_liens_serie, ecrire_tableau,
-    formate_date, histoire, lien, modele, modele_utilisable,
+    formate_date, histoire, lien, metadonnees_brutes, modele_utilisable,
 )
 
 PS = "parameters/produits_subventionnes"
 CER = f"{PS}/cereales"
 TAXES = f"{PS}/caisse_generale_compensation/taxes_affectees"
 LIVRE = "compensation"
-VERSION_MINIMALE = (0, 171)
 LANGUE = "fr"  # langue des séries longues et de leurs liens
 SERIE = "compensation-cereales-parametres"
 TIRET = "—"
@@ -273,10 +271,7 @@ PRIX_ADMINISTRES = {
 
 def metadonnees(chemin: str) -> dict:
     """`metadata` brut d'un paramètre du modèle (références, notes, unité) ; {} s'il manque."""
-    try:
-        return getattr(ofp.parametre_brut(modele(), chemin), "metadata", None) or {}
-    except (KeyError, AttributeError):
-        return {}
+    return metadonnees_brutes(chemin)
 
 
 def _du_jour(entrees: dict, date: str) -> list:
@@ -530,7 +525,7 @@ def ecrire_serie() -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="compensation"):
         return 1
     return (ecrire("cereales_prix_production.md", lambda langue: tableau_prix(PRODUCTION, langue))
             or ecrire("cereales_prix_retrocession.md", lambda langue: tableau_prix(RETROCESSION, langue))

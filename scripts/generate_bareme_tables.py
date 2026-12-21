@@ -44,8 +44,7 @@ Deux déclarations : les taux de la TVA (`tva-taux`, dont la série porte le tex
 date) et les déductions pour charges de famille de l'impôt sur le revenu
 (`irpp-deductions-famille`).
 
-Exige openfisca-tunisia >= 0.171, minimum commun des générateurs du précis
-(`openfisca_tables.VERSION_MINIMALE`) ; les paramètres d'assiette corrigés et les tarifs de la
+Exige openfisca-tunisia >= 0.171 (`[modele] version_minimale` de `socle.toml`) ; les paramètres d'assiette corrigés et les tarifs de la
 contribution personnelle d'État datent de la 0.71.
 """
 
@@ -57,18 +56,16 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, PIST, SITE, VIDE, Formateurs, Lecture, ParametreDate, bareme_a_la_date,
     cles_manquantes, dates_effet, ecrire_csv, ecrire_liens_serie, lignes_bareme, ecrire_serie, ecrire_tableau, etat_a_la_date,
-    formate_date, formate_dinars, formate_taux, histoire, lien, modele, modele_utilisable,
+    formate_date, formate_dinars, formate_taux, histoire, lien, lecture_modele, modele_utilisable,
     tableau_evolution_datee, tableau_gabarit,
 )
 
 BAREME = "parameters/impot_revenu/bareme.yaml"
 BAREME_CPE = "parameters/impot_revenu/contribution_personnelle_etat/bareme.yaml"
-VERSION_MINIMALE = (0, 171)
 
 
 # ------------------------------------------------ helpers propres au livre
@@ -382,7 +379,7 @@ LIGNES_JORT = {"fr": ("Texte", "JORT"), "ar": ("النصّ", "الرائد ال�
 def bareme_generations(langue):
     """Synthèse des générations du barème progressif, CPE de 1986 puis IRPP."""
     m, u = MOTS[langue], UNITES[langue]
-    references = ofp.metadonnees(modele(), BAREME).get("reference") or {}
+    references = lecture_modele("metadonnees", BAREME).get("reference") or {}
     annees = sorted(int(str(c)[:4]) for c in references)
     inconnues = [a for a in annees if a not in TEXTES_IRPP]
     if inconnues:
@@ -1397,8 +1394,8 @@ def ecrire_serie_tranches(nom: str, baremes: list[tuple[str, str, dict[str, str]
     lignes = []
     for cle, chemin, _lien in baremes:
         try:
-            lignes += ofp.scale_rows(modele(), chemin, cle, column=colonne, with_references=True,
-                                     href_prefix=PIST)
+            lignes += lecture_modele("scale_rows", chemin, cle, column=colonne, with_references=True,
+                                          href_prefix=PIST)
         except (KeyError, AttributeError, ValueError) as erreur:
             print(f"✗ {nom} : {erreur}")
             return 1
@@ -1462,7 +1459,7 @@ GENERE = "<!-- Généré par scripts/generate_bareme_tables.py — ne pas édite
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="bareme"):
         return 1
 
     for langue in LANGUES:

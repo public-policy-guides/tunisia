@@ -43,18 +43,17 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from socle import format as fmt  # noqa: E402
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
+from socle import openfisca_params as ofp  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, Lecture, ecrire_dans_livres, formate_date,
-    formate_taux, lien, modele, modele_utilisable, tableau_evolution_datee,
+    formate_taux, lien, lecture_modele, modele_utilisable, tableau_evolution_datee,
     tableau_gabarit, url_parametre,
 )
 
 COT = "parameters/prelevements_sociaux/cotisations_sociales"
 PRIVE = f"{COT}/secteur_prive"
 PUBLIC = f"{COT}/secteur_public"
-VERSION_MINIMALE = (0, 171)
 
 
 # ------------------------------------------------ lectures dans le modèle instancié
@@ -71,7 +70,7 @@ def taux_dates(chemin: str) -> list:
     (parité : `openfisca_tables.taux_datee`)."""
     if chemin not in _TAUX:
         try:
-            _TAUX[chemin] = [pt.DatedValue(*x) for x in ofp.single_rate_history(modele(), chemin)]
+            _TAUX[chemin] = [pt.DatedValue(*x) for x in lecture_modele("single_rate_history", chemin)]
         except (KeyError, AttributeError):
             _TAUX[chemin] = []
     return _TAUX[chemin]
@@ -81,7 +80,7 @@ def arborescence(noeud: str) -> list:
     """Parcours d'un nœud du modèle, [(chemin relatif, profondeur, est_un_nœud, short_label)] ;
     [] si le nœud est absent ou est une feuille (parité : `openfisca_tables.arborescence`)."""
     try:
-        return ofp.tree(modele(), noeud, label="short_label")
+        return [ofp.TreeEntry(*e) for e in lecture_modele("tree", noeud, label="short_label")]
     except (KeyError, AttributeError):
         return []
 
@@ -343,7 +342,7 @@ def _points(noeud: str) -> dict[str, str]:
     for relatif, _p, est_noeud, _l in arborescence(noeud):
         if est_noeud:
             continue
-        refs = ofp.metadonnees(modele(), f"{noeud}/{relatif}.yaml").get("reference") or {}
+        refs = lecture_modele("metadonnees", f"{noeud}/{relatif}.yaml").get("reference") or {}
         listes = refs.values() if isinstance(refs, dict) else [refs]
         titres = [r.get("title", "") if isinstance(r, dict) else str(r)
                   for liste in listes for r in (liste or [])]
@@ -563,7 +562,7 @@ MOTS_ATMP = {
 def _valeur_a(chemin: str, date: str) -> float | None:
     """Valeur d'un paramètre scalaire (`values`) en vigueur à `date`, ou None."""
     try:
-        return pt.value_at(pt.model_history(modele(), chemin), date)
+        return pt.value_at([pt.DatedValue(*x) for x in lecture_modele("model_history", chemin)], date)
     except (KeyError, AttributeError, ValueError, TypeError):
         return None
 
@@ -1227,7 +1226,7 @@ def serie_atmp_avec_liens() -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="cotisations"):
         return 1
     for langue in LANGUES:
         for nom, fabrique in TABLEAUX.items():

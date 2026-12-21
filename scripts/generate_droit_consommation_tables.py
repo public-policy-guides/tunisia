@@ -79,7 +79,6 @@ from tables_tn import (  # noqa: E402
     LANGUES, SITE, ecrire_tableau, formate_date, histoire, modele_utilisable,
 )
 
-VERSION_MINIMALE = (0, 171)
 CSV_RELEVE = SITE / "fr/fiscalite/tarifs/tarifs-releves-droits-consommation.csv"
 # Chemin du relevé tel que le nomme l'en-tête des tableaux versionnés (celui du précis).
 RELEVE_EN_TETE = "precis/fr/fiscalite/tarifs/tarifs-releves-droits-consommation.csv"
@@ -316,7 +315,7 @@ ENTETE_ALCOOLS = _entete(f"Cases lues dans {BRANCHE_ALCOOLS} ; le relevé\n"
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="droit_consommation"):
         return 1
     for langue in LANGUES:
         sortie = SITE / langue / "fiscalite" / "tables"

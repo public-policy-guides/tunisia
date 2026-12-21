@@ -57,16 +57,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 from socle import format as fmt  # noqa: E402
-from socle import openfisca_params as ofp  # noqa: E402
 from socle import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, MOIS_AR, SITE, compte, dates_effet, ecrire_tableau, formate_date, formate_taux, histoire,
-    modele, modele_utilisable, tableau_evolution_datee, tableau_gabarit, url_parametre,
+    modele_utilisable, serie_brute, tableau_evolution_datee, tableau_gabarit, url_parametre,
 )
 
 MT = "parameters/marche_travail"
 LIVRE = "marche_travail"
-VERSION_MINIMALE = (0, 171)
 
 SMIG = {
     "48h_horaire": f"{MT}/smig_48h_horaire.yaml",
@@ -370,7 +368,7 @@ def histoire_brute(chemin: str) -> list:
     """Histoire d'un paramètre dont la valeur n'est pas un nombre (la liste des jours fériés) :
     `histoire` ne garde que les nombres, celle-ci garde la valeur telle quelle."""
     if chemin not in _BRUTES:
-        serie = ofp.serie(modele(), chemin)
+        serie = serie_brute(chemin)
         _BRUTES[chemin] = [pt.DatedValue(str(d)[:10], serie[d]) for d in sorted(serie, key=str)]
     return _BRUTES[chemin]
 
@@ -1109,7 +1107,7 @@ def tableaux_droit_travail(langue: str) -> int:
 
 
 def main() -> int:
-    if not modele_utilisable(VERSION_MINIMALE):
+    if not modele_utilisable(generateur="marche_travail"):
         return 1
     for langue in LANGUES:
         code = ecrire_decoupe(langue, "smig", lambda: tableau_smig(langue),
