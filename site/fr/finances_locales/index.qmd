@@ -2,33 +2,25 @@
 
 Ce volume traite des finances des collectivités locales : ce qu'elles dépensent, ce qu'elles lèvent elles-mêmes et ce que l'État leur transfère. Il les prend ensemble, parce que l'un ne se comprend pas sans l'autre. Bernard Dafflon et Guy Gilbert le disent à propos de la Tunisie : on ne peut étudier séparément les transferts de l'État aux collectivités sans penser en même temps à la répartition des compétences, ni la démocratie locale sans le cadre comptable qui rend les décisions des élus lisibles [@dafflon-gilbert-2018, quatrième de couverture].
 
-## Les trois mouvements du volume {#sec-fl-mouvements}
+{{< include _gen/overview-policies.md >}}
 
-Le volume compte neuf chapitres, qui se suivent à plat, sans parties ; après cette présentation, ils se regroupent en trois mouvements.
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
 
-1. **Les notions.** Le chapitre des notions (@sec-fl-notions) définit, avant tout texte tunisien et d'après la doctrine, ce qu'on entend par décentraliser, budget local, ressource propre, impôt, taxe et redevance, transfert, péréquation et autonomie, et comment ces grandeurs se mesurent. Chaque notion y est définie une fois et reçoit son entrée au glossaire ; les chapitres suivants y renvoient.
-2. **Les institutions.** Trois chapitres.
+## Le plan du volume {#sec-finances-locales-plan}
 
-    - **Les collectivités locales, de 1957 à 2026** (@sec-fl-histoire) : les grandes réformes du volume — la mise en place de 1957, les six lois de 1975, le code des collectivités locales de 2018, les conseils dissous et les nouveaux conseils de 2023 à 2025, le décret-loi de 2026 —, avec ce que chaque loi cherche, ce qui change et les étapes de sa mise en œuvre.
-    - **Les compétences : qui fait quoi, qui décide** (@sec-fl-competences) : ce que font les collectivités, qui décide de leur dépense et de leur recette, qui contrôle leurs décisions, en trois états du droit — la loi organique des communes de 1975, le code de 2018, octobre 2026.
-    - **Budgets et comptes** (@sec-fl-budgets-comptes) : les règles du budget — équilibre, emprunt, contrôle, nomenclature —, puis les recettes, les dépenses et l'autonomie financière des communes de 1990 à 2023.
-3. **Les ressources.** Trois chapitres exposent ce que les collectivités lèvent elles-mêmes, un quatrième ce que l'État leur transfère.
+- @sec-fl-notions — Les notions dont le volume se sert — décentraliser, budget local, ressource propre, impôt, taxe et redevance, transfert, péréquation, autonomie — et la façon de les mesurer, définies avant tout texte tunisien d'après Bernard Dafflon et Guy Gilbert. Les chapitres suivants confrontent les termes du droit tunisien à ces notions, qui ne les recouvrent pas toujours.
+- @sec-fl-histoire — Les collectivités locales de 1957 à 2026 : la mise en place de 1957-1963, les six lois de 1975, le code des collectivités locales de 2018, les conseils dissous et les nouveaux conseils de 2023 à 2025, le décret-loi de 2026. Leurs conseils sont tour à tour élus, nommés ou dissous ; le budget communal, arrêté ou approuvé d'avance par l'État de 1957 à 2018, s'exécute sans approbation sous le code de 2018.
+- @sec-fl-competences — Ce que font les collectivités, qui décide de leur dépense et de leur recette et qui contrôle leurs décisions, en trois états du droit : la loi organique des communes de 1975, sans liste de compétences et sous approbation préalable ; le code de 2018 et ses trois catégories de compétences ; le droit en octobre 2026.
+- @sec-fl-budgets-comptes — Les règles du budget local — équilibre, emprunt, contrôle, nomenclature — depuis la loi organique du budget de 1975 : approuvé par l'autorité de tutelle de 1976 à 2018, le budget communal s'exécute depuis 2019 sans approbation, sous le contrôle du juge financier, et l'emprunt n'y finance que l'investissement. Le chapitre donne aussi les recettes, les dépenses et l'autonomie financière des communes de 1990 à 2023, et les sources de ces séries.
+- @sec-fl-immeubles — La taxe sur les immeubles bâtis et la taxe sur les terrains non bâtis, impôts annuels dus par le propriétaire à la collectivité où se trouve le bien : leur assiette et leurs taux, inchangés depuis le code de la fiscalité locale de 1997, les mesures de l'État sur leur perception, et ce qu'elles rapportent aux communes.
+- @sec-fl-activite — La taxe sur les établissements à caractère industriel, commercial ou professionnel, assise sur le chiffre d'affaires et recouvrée par les services de l'État au profit des collectivités, et la taxe hôtelière qui en tient lieu pour les établissements touristiques : institués en 1975 et repris par le code de la fiscalité locale en 1997, leur assiette, leurs taux, le partage de leur produit et leur rendement.
+- @sec-fl-taxes — Les autres prélèvements du code de la fiscalité locale — taxe sur les spectacles, contribution des riverains aux travaux de voirie, droit de licence sur les débits de boissons, une trentaine de taxes et redevances diverses —, un à un, et qui en fixe le tarif : un décret depuis 1997, les conseils élus depuis le code des collectivités locales de 2018.
+- @sec-fl-transferts — Ce que l'État transfère aux collectivités : le fonds commun des collectivités locales, réparti par la loi de 1976 à 2017 selon la population, une part égale, le rendement de l'impôt foncier communal et, depuis 2001, la faiblesse des recettes fiscales ; les subventions annuelles qui lui succèdent depuis le 1^er^ janvier 2018 ; la Caisse des prêts et de soutien des collectivités locales.
 
-    - **Les impôts sur les immeubles** (@sec-fl-immeubles) : la taxe sur les immeubles bâtis et la taxe sur les terrains non bâtis — qui paie, sur quelle assiette, à quel taux et selon quel barème, et ce qu'elles rapportent.
-    - **Les impôts sur l'activité** (@sec-fl-activite) : la taxe sur les établissements à caractère industriel, commercial ou professionnel et la taxe hôtelière — assiette, taux, partage du produit et rendement.
-    - **Taxes, redevances et autonomie fiscale** (@sec-fl-taxes) : les autres prélèvements du code de la fiscalité locale, un à un, et qui fixe chacun — la loi, un décret ou la collectivité.
-    - **Les transferts de l'État** (@sec-fl-transferts) : le fonds commun des collectivités locales, les subventions annuelles du budget de l'État qui lui succèdent, et la caisse des prêts et de soutien des collectivités locales.
+{{< include _gen/overview-families.md >}}
 
-Le glossaire complète le volume en annexe.
+{{< include _gen/overview-adjacent.md >}}
 
 ## Comment lire le volume {#sec-fl-guide-lecture}
 
 Les réformes se lisent au chapitre d'histoire, l'état du droit des institutions au chapitre des compétences ; viennent ensuite les budgets, les impôts, les taxes et les transferts, dont chaque chapitre va d'une vue d'ensemble à la mise en place, aux grandes réformes dans l'ordre des dates, à l'état du droit, puis à la longue période, où il suit ses propres grandeurs. Les sources de ces séries et leurs ruptures sont présentées une fois, au chapitre des budgets (@sec-fl-lp-sources). Dans chaque section, l'essentiel est au premier plan ; les longs tableaux de textes, article par article et date par date, sont dans des blocs repliés dont le titre dit le contenu, et que « Tout déplier » ouvre d'un geste.
-
-## Le champ du volume {#sec-fl-perimetre}
-
-Le volume traite des impôts, des taxes et des redevances dont le produit revient aux collectivités, et des transferts qu'elles reçoivent de l'État. Les impôts d'État sont exposés dans le volume [« La fiscalité »](../fiscalite/index.html), y compris lorsqu'ils frappent la même matière qu'un impôt local.
-
-- L'impôt foncier institué par la loi de finances pour 2014, calculé sur les deux taxes locales sur les immeubles et supprimé la même année, est exposé avec ses textes dans ce volume-là, au chapitre de l'impôt sur la fortune ([« Avant l'impôt sur la fortune »](../fiscalite/_impot_fortune.html#sec-fortune-avant)).
-- Les impôts locaux sur l'activité touchent aux impôts d'État sur le revenu et sur les bénéfices. La taxe sur les établissements à caractère industriel, commercial ou professionnel est ainsi due par les personnes soumises à l'impôt sur le revenu au titre des bénéfices industriels et commerciaux ou des bénéfices non commerciaux et par celles soumises à l'impôt sur les sociétés, et assise sur leur chiffre d'affaires [@loi97-11, art. 35 et 37] ; elle est exposée au chapitre des impôts sur l'activité (@sec-fl-tcl-1997). Pour les notions communes, le volume renvoie aux chapitres de [l'impôt sur le revenu des personnes physiques](../fiscalite/_impot_revenu.html#sec-irpp) et de [l'impôt sur les sociétés](../fiscalite/_impot_societes.html#sec-impot-societes).
-- La rémunération des agents des collectivités relève, s'il y a lieu, du volume [« Les rémunérations dans le secteur public »](../remunerations_publiques/index.html).

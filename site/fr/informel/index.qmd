@@ -4,21 +4,17 @@ Ce livre définit l'**informel** tel que la statistique le saisit et décrit les
 
 <!-- TODO (rédacteur) : première rédaction après la note documentaire `docs/notes/informel-sources-2026-10-28.md` ; l'ébauche ne contient que le plan. -->
 
-## Plan {#sec-inf-plan}
+{{< include _gen/overview-policies.md >}}
 
-1. **Les définitions** ([chapitre suivant](./_definitions.html#sec-inf-definitions)) : le secteur informel (unités de production), l'emploi informel (postes de travail), l'économie informelle ; le tableau qui croise unités et postes ; ce que les textes laissent hors du champ.
-2. **Les mesures** ([chapitre](./_mesures.html#sec-inf-mesures)) : les enquêtes auprès des ménages, les enquêtes auprès des entreprises, les sources administratives, les méthodes indirectes ; pour chacune, ce qu'elle compte.
-3. **Les estimations pour la Tunisie** ([chapitre](./_estimations.html#sec-inf-estimations)) : les séries publiées, chacune avec sa définition, sa source et son année.
-4. **La couverture sociale des informels** ([chapitre](./_couverture.html#sec-inf-couverture)) : les régimes ouverts aux non-salariés, la couverture mesurée par familles, les programmes non contributifs.
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
 
-## Ce que d'autres livres traitent {#sec-inf-voisinage}
+## Le plan du volume {#sec-informel-plan}
 
-L'informel traverse plusieurs livres. Celui-ci donne les notions et les mesures ; les livres voisins en donnent l'effet sur un dispositif.
+- @sec-inf-definitions — Le secteur informel, qui classe des unités de production, l'emploi informel, qui classe des postes de travail, et l'économie informelle, qui réunit les deux, selon les trois textes de la Conférence internationale des statisticiens du travail : la résolution de 1993, les directives de 2003 et la résolution d'octobre 2023, qui se substitue aux deux premiers.
+- @sec-inf-mesures — Les six familles de mesure — enquêtes emploi auprès des ménages, enquêtes auprès des unités, enquêtes mixtes, sources administratives, méthodes macroéconomiques, comptabilité nationale — avec, pour chacune, ce qu'elle compte, la source dont elle sort et le critère qui sépare le formel de l'informel.
+- @sec-inf-estimations — Les estimations publiées pour la Tunisie, par groupe — emploi informel d'après l'enquête emploi ou par la méthode du solde, part de la valeur ajoutée, production non déclarée, chiffres de la Banque mondiale —, qui ne se comparent qu'à l'intérieur d'un groupe. Pour le 2^e^ trimestre 2019, l'INS et l'OIT tirent de la même enquête 44,9 % et 36,9 % d'emploi informel ; la part des femmes dans l'emploi des micro-entreprises passe de 14,6 % en 1997 à 23,5 % en 2016.
+- @sec-inf-couverture — D'après la thèse de Nidhal Ben Cheikh, les régimes de sécurité sociale ouverts à ceux qui ne sont pas salariés déclarés, étendus par régimes successifs des salariés agricoles aux indépendants puis aux petits métiers, la couverture mesurée de trois façons, et la place des informels dans le programme national d'aide aux familles nécessiteuses et l'assistance médicale gratuite.
 
-| Sujet | Domicile |
-|---|---|
-| Salaire minimum et conventions collectives des salariés déclarés | « Le marché du travail », [les notions](../marche_travail/_notions.html#sec-mt-notions) |
-| Couverture sociale des travailleurs non salariés et des salariés non déclarés | « Cotisations sociales » et « Caisses de sécurité sociale » |
-| Aides sous condition de ressources | « Prestations sociales », [les aides non contributives](../prestations_sociales/_non_contributives.html) |
+{{< include _gen/overview-families.md >}}
 
-: Les sujets voisins de l'informel et le livre qui les expose {#tbl-inf-voisinage}
+{{< include _gen/overview-adjacent.md >}}

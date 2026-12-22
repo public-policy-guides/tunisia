@@ -6,15 +6,20 @@ Ce livre referme la série. Il additionne, dans l'ordre de la séquence des comp
 Ce volume est une **ébauche** : sa trame est posée, sa rédaction attend les séries contrôlées des comptes des secteurs, du compte financier et du tableau des ressources et des emplois. Il n'existe pour l'instant qu'en français.
 :::
 
-**Plan.** []{#sec-synthese-plan}
+{{< include _gen/overview-policies.md >}}
 
-1. **Le compte des administrations publiques** ([chapitre](./_apu.html#sec-synthese-apu)).
-2. **Les prélèvements obligatoires** ([chapitre](./_prelevements.html#sec-synthese-prelevements)).
-3. **La dépense publique par fonction** ([chapitre](./_depense_fonction.html#sec-synthese-depense-fonction)).
-4. **La redistribution** ([chapitre](./_redistribution.html#sec-synthese-redistribution)) : ce que mesurent les études d'incidence, chacune avec sa méthode.
-5. **Les soldes et la dette** ([chapitre](./_soldes_dette.html#sec-synthese-soldes)).
-6. **Recoupements et manques** ([chapitre](./_recoupements.html#sec-synthese-recoupements)).
-7. **L'état de l'art, volume par volume** ([chapitre](./_etat_art.html#sec-synthese-etat-art)) : l'index des sections « Ce qu'en dit l'économie ».
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
 
-<!-- Plan validé dans ses deux options le 24/11/2026 : la redistribution dans la synthèse ;
-     l'état de l'art dans chaque volume, la synthèse n'en donnant que l'index. -->
+## Le plan du volume {#sec-synthese-plan}
+
+- @sec-synthese-apu — Les comptes des administrations publiques et de leurs sous-secteurs — administration centrale, collectivités locales, sécurité sociale —, opération par opération, du compte de production au compte financier, chaque ligne renvoyant au volume qui la porte. Le chapitre est en ébauche.
+- @sec-synthese-prelevements — Le niveau et la structure des prélèvements obligatoires — impôts sur les produits, sur le revenu et le patrimoine, cotisations sociales — en part du PIB, base des comptes déclarée, et leur longue période dans le budget de l'État, les familles de chiffres restant séparées. Le chapitre est en ébauche.
+- @sec-synthese-depense-fonction — La dépense publique ventilée par fonction si une ventilation publiée existe, et à défaut par mission du budget, dite comme telle. Le chapitre est en ébauche.
+- @sec-synthese-redistribution — Ce que mesurent les études d'incidence sur la Tunisie — qui paie les prélèvements, qui reçoit les transferts en espèces et en nature, selon le niveau de vie —, chacune avec sa méthode, sans mélange avec les chiffres budgétaires. Le chapitre est en ébauche.
+- @sec-synthese-soldes — Le rapprochement, sans confusion, de la capacité ou du besoin de financement des administrations publiques dans les comptes et du solde budgétaire, avec un renvoi à l'annexe sur la dette publique. Le chapitre est en ébauche.
+- @sec-synthese-recoupements — Les recoupements entre les comptes et les volumes — TVA, droits de douane, subventions, salaires, formation brute de capital fixe — et la carte des opérations que le guide ne couvre pas encore ; les recoupements se lisent pour l'heure dans l'annexe sur les comptes de la nation. Le chapitre est en ébauche.
+- @sec-synthese-etat-art — L'index des sections « Ce qu'en dit l'économie » qui closent les chapitres de dispositif de chaque volume ; l'état des connaissances lui-même est exposé dans le volume de chaque dispositif.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}

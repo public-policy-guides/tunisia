@@ -1,9 +1,9 @@
 # Présentation {#sec-energie-presentation}
 
-Ce livre décrit la branche de l'énergie du point de vue de l'action publique : ce qu'elle produit et ce qu'elle pèse dans la valeur ajoutée, les institutions et les entreprises publiques qui la portent, ce que l'État y dépense et y prélève, et ce qu'en disent les rapports et les études. Les prix administrés de l'électricité, du gaz et des carburants, et leur subvention, sont exposés dans « La compensation » ; ce livre y renvoie.
+Ce livre décrit la branche de l'énergie du point de vue de l'action publique : ce qu'elle produit et ce qu'elle pèse dans la valeur ajoutée, les institutions et les entreprises publiques qui la portent, ce que l'État y dépense et y prélève, et ce qu'en disent les rapports et les études.
 
 ::: {.callout-note}
-Ce volume est une **ébauche** : sa trame et ses premières séries sont établies, sa rédaction reste à faire. Il n'existe pour l'instant qu'en français.
+Ce volume est une **ébauche** : sa trame et ses premières séries sont établies. Il n'existe pour l'instant qu'en français.
 :::
 
 <!-- TODO (rédacteur) : première rédaction. Matière disponible dans l'entrepôt de données :
@@ -11,17 +11,24 @@ Ce volume est une **ébauche** : sa trame et ses premières séries sont établi
      annuels de l'ETAP 2004-2024 (etap-rapports-annuels), valeur ajoutée par branche
      2020-2025 (ins-va-branche-base2015), FBCF par branche 2005-2025 par base (cnat-fbcf). -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-energie-plan}
+
+- @sec-energie-institutions — La tutelle de la branche de l'énergie ; le chapitre, en ébauche, en pose la trame.
+- @sec-ep-energie — Les six entreprises publiques de l'énergie — la STEG, l'ETAP, la STIR, la SNDP, la SOTRAPIL et la Compagnie tunisienne de forage —, chacune avec sa naissance, son statut, ses comptes et ses liens avec le budget : la STEG, créée en 1962, a des capitaux propres négatifs à la fin de chaque exercice depuis 2017, sauf 2021. Le chapitre suit aussi l'ouverture de la production d'électricité renouvelable à d'autres producteurs que la STEG par la loi de 2015, le photovoltaïque en étant le pivot.
+- @sec-energie-depense — Les flux entre le budget de l'État et la branche, à commencer par les transferts à la STIR et à la STEG, qui passent de 1 550,0 millions de dinars en 2017 à 7 628,0 millions en 2022 ; le chapitre est en ébauche.
+- @sec-energie-etudes — Les rapports publics et les études sur la branche, chacun avec sa méthode ; le chapitre, en ébauche, en pose la trame.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Le périmètre {#sec-energie-perimetre}
 
 Le livre suit les trois branches que la nomenclature agrégée des comptes de la nation de l'INS range dans l'énergie : l'extraction du pétrole et du gaz naturel, le raffinage du pétrole, la production et la distribution de l'électricité et du gaz [@ins-cnat-2015]. L'extraction des produits miniers (les phosphates) relève de l'industrie extractive et n'y entre pas.
-
-## Plan {#sec-energie-plan}
-
-1. **La branche en chiffres** ([section](#sec-energie-chiffres)) : valeur ajoutée, investissement, emploi.
-2. **Les institutions** ([chapitre](./_institutions.html#sec-energie-institutions)) : la tutelle de la branche.
-3. **Les entreprises publiques de l'énergie** ([chapitre](./_energie.html#sec-ep-energie)) : la STEG, l'ETAP, la STIR, la SNDP, la SOTRAPIL et la CTF, leurs textes, leurs comptes et leurs liens avec le budget ; les énergies renouvelables et le photovoltaïque.
-4. **La dépense publique** ([chapitre](./_depense.html#sec-energie-depense)) : transferts du budget aux entreprises de la branche, garanties, recettes que l'État en tire.
-5. **Rapports et études** ([chapitre](./_etudes.html#sec-energie-etudes)).
 
 ## La branche en chiffres {#sec-energie-chiffres}
 
@@ -70,16 +77,3 @@ Dans la base 2015, la FBCF annuelle de l'extraction du pétrole et du gaz est co
 
 <!-- TODO (données) : valeur ajoutée par branche en base 1997 ; emploi par branche (source à
      trouver : enquête nationale sur la population et l'emploi de l'INS). -->
-
-## Ce que d'autres livres traitent {#sec-energie-voisinage}
-
-Un dispositif vit dans un seul livre ; celui-ci en reçoit une phrase et un lien.
-
-| Sujet | Domicile | Ce que ce livre en reçoit |
-|---|---|---|
-| Statut des entreprises publiques, transferts, garanties, cessions (ensemble des entreprises) | « Les entreprises publiques » | des liens depuis le chapitre des entreprises de l'énergie |
-| Prix et subvention de l'électricité et du gaz | « La compensation », [chapitre « L'électricité et le gaz »](../compensation/_electricite_gaz.html#sec-compensation-electricite-gaz) | un lien |
-| Prix, subvention et recettes des carburants | « La compensation », [chapitre « Les carburants »](../compensation/_carburants.html#sec-compensation-carburants-chapitre) | un lien |
-| Dépollution industrielle | « L'environnement », [chapitre « La dépollution et les fonds »](../environnement/_depollution.html#sec-env-depollution) | un lien |
-
-: Les sujets voisins et le livre qui les expose {#tbl-energie-voisinage}

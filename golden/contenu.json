@@ -3775,17 +3775,18 @@
    ]
   },
   "fr/agriculture/index.html": {
-   "empreinte": "8af9475f04b19bd4d58ab961900411a3d413695e",
-   "empreinte_cellules": "b6351267fa12f144d5040c8fe204d3b8c4867b69",
-   "empreinte_titres": "b2f0218d9fb040c54fe55ebaa8c88f827b4a2689",
+   "empreinte": "28e14368c8b3d88aa8c5372df3b030b4918ed5a3",
+   "empreinte_cellules": "53162ff756f3df9b86dbf14b3110b54a075268d6",
+   "empreinte_titres": "321f02c3ac2ac463b0f052d4e61e04f7e193cd92",
    "figures": 0,
-   "mots_prose": 110,
-   "n_cellules": 20,
+   "mots_prose": 559,
+   "n_cellules": 14,
    "titres": [
     "Table des matières",
     "L'agriculture",
     "1 Présentation",
-    "2 Ce que ce livre ne traite pas — le voisinage"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/annexe-budget-etat.html": {
@@ -4101,18 +4102,19 @@
    ]
   },
   "fr/cadre/index.html": {
-   "empreinte": "f0191435febe626d485ff8ec883232397cb1d829",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "80a62073b280acff0a9f229a163615a2e103f212",
+   "empreinte": "2cb49bd430977838d24f8a5c9850132411c4a8d9",
+   "empreinte_cellules": "dd2efc4381191fe139de620a336448d4579196b5",
+   "empreinte_titres": "f5cbe77143de64421c522c530248ffbd317df2cc",
    "figures": 0,
-   "mots_prose": 174,
-   "n_cellules": 0,
+   "mots_prose": 418,
+   "n_cellules": 10,
    "titres": [
     "Table des matières",
     "Le cadre",
     "1 Présentation",
-    "1.1 Plan",
-    "1.2 Les annexes communes"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Les annexes communes"
    ]
   },
   "fr/caisses/_chronologie.html": {
@@ -4255,18 +4257,19 @@
    ]
   },
   "fr/caisses/index.html": {
-   "empreinte": "985204adbeedcca139dc0aecb9af2fbc870d9e29",
-   "empreinte_cellules": "1420cad5e8a5b9cf1be65cb3872c73dd5afe4fcb",
-   "empreinte_titres": "b33dd95b1afb6e88e8dd8770d3dd0b075cce62fc",
+   "empreinte": "0b1d8d61ec3e1a9ccd5869525316126a5c777b9b",
+   "empreinte_cellules": "b463a584af6ea54499e0ea62f6323c271f645612",
+   "empreinte_titres": "172cc62696091a8ca8bdbe295506556eb761ce0a",
    "figures": 0,
-   "mots_prose": 432,
-   "n_cellules": 25,
+   "mots_prose": 671,
+   "n_cellules": 39,
    "titres": [
     "Table des matières",
     "Les caisses de sécurité sociale",
     "1 Présentation",
-    "1.1 Ce que ce livre traite et ne traite pas",
-    "1.2 Qui recouvre, qui sert"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Qui recouvre, qui sert"
    ]
   },
   "fr/comment-constitue.html": {
@@ -4609,18 +4612,18 @@
    ]
   },
   "fr/compensation/index.html": {
-   "empreinte": "00a30c14e624b291541b07c13f38b206cd6ad97d",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "77ae18a5b97ec6e60d16f4fa296c9656eda732df",
+   "empreinte": "0feef3aa559ec860e1ab91d5281f4d02c86ac1c4",
+   "empreinte_cellules": "2bc6b652d163d2074ddf864aa8ec9022586b771a",
+   "empreinte_titres": "3b22a84aea4d14ab3871b5fbd8a2e4d3c4954e09",
    "figures": 0,
-   "mots_prose": 1004,
-   "n_cellules": 0,
+   "mots_prose": 1026,
+   "n_cellules": 10,
    "titres": [
     "Table des matières",
     "La compensation",
     "1 Présentation",
     "1.1 Le plan du volume",
-    "1.2 Ce que ce volume traite et ne traite pas"
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/compte-apu.html": {
@@ -4677,20 +4680,21 @@
    ]
   },
   "fr/consommation/index.html": {
-   "empreinte": "75d15e9ac636384c8ea6230b7c7cd7f175c4f087",
-   "empreinte_cellules": "a0b2e4b6388520ac32ff560a7deb0e9dd0eb56c5",
-   "empreinte_titres": "1d625fb16f0f40761e1b70ab736336411cf2e832",
+   "empreinte": "e5d1142fb813c3b8814e6653c2f868dbd1f0c733",
+   "empreinte_cellules": "c36cf1fb7e69fb639b037d570c2bcd0e136a2c85",
+   "empreinte_titres": "6a5254fa26be14df006bab2d27aa18a4e875c445",
    "figures": 0,
-   "mots_prose": 1177,
-   "n_cellules": 225,
+   "mots_prose": 1416,
+   "n_cellules": 226,
    "titres": [
     "Table des matières",
     "La consommation et les niveaux de vie",
     "1 Présentation",
-    "1.1 La consommation des ménages",
-    "1.2 La consommation finale par produit",
-    "1.3 Les transferts sociaux en nature et la consommation effective",
-    "1.4 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 La consommation des ménages",
+    "1.4 La consommation finale par produit",
+    "1.5 Les transferts sociaux en nature et la consommation effective"
    ]
   },
   "fr/correspondance-comptes.html": {
@@ -4987,22 +4991,22 @@
    ]
   },
   "fr/cotisations_sociales/index.html": {
-   "empreinte": "dbde00c1b3a0d3fd0f348a601f4a66f2c7fc0a63",
-   "empreinte_cellules": "3ef26c68776a2dcc478d21fc3ffb211cfb4cdfd3",
-   "empreinte_titres": "2107ee4f9f7f85a058e77d358ae38032cfc686cb",
+   "empreinte": "b8338b5a76df165b0e1d37ec9790962c7db77234",
+   "empreinte_cellules": "470839df7f9bc50876020b326e8a53a2625b33a0",
+   "empreinte_titres": "4e12d62eef37b343d1c4f5e7b1751e7266f0dce1",
    "figures": 0,
-   "mots_prose": 1855,
-   "n_cellules": 48,
+   "mots_prose": 2062,
+   "n_cellules": 62,
    "titres": [
     "Table des matières",
     "Cotisations sociales",
     "1 Présentation",
-    "1.1 Cotisation et impôt",
-    "1.2 La carte des régimes",
-    "1.3 Une architecture en deux étages",
-    "1.4 La datation des taux",
-    "1.5 Le plan du volume",
-    "1.6 Ce que ce livre traite et ne traite pas"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Cotisation et impôt",
+    "1.4 La carte des régimes",
+    "1.5 Une architecture en deux étages",
+    "1.6 La datation des taux"
    ]
   },
   "fr/dev-qa-annees.html": {
@@ -5133,28 +5137,30 @@
    ]
   },
   "fr/echanges/index.html": {
-   "empreinte": "ab5a4ea543d3a5c0369559233bbbcd32994a69b5",
-   "empreinte_cellules": "b132e6c69b5f0ea2e97336eaa5654a8d27175d94",
-   "empreinte_titres": "97cc75bdef8383fb6f7c9ac47d94676624935846",
+   "empreinte": "17a71299747009492f7862a0890b734ddfa94b27",
+   "empreinte_cellules": "4799a9374708088a2974dcedc559e2799e5e7560",
+   "empreinte_titres": "8637e2cf05729e6d8d027002ade001ac5bb224cf",
    "figures": 2,
-   "mots_prose": 2662,
-   "n_cellules": 1344,
+   "mots_prose": 3010,
+   "n_cellules": 1352,
    "titres": [
     "Table des matières",
     "Les échanges extérieurs",
     "1 Présentation",
-    "1.1 Trois familles de chiffres",
-    "1.2 Le travail à façon : de la balance des paiements aux comptes nationaux",
-    "1.3 Transferts courants versés aux non-résidents",
-    "1.4 Transferts personnels reçus des non-résidents",
-    "1.5 Le reste du monde dans les comptes",
-    "1.5.1 Exportations de biens",
-    "1.5.2 Importations de biens",
-    "1.5.3 Exportations de services",
-    "1.5.4 Importations de services",
-    "1.5.5 Rémunération reçue des non-résidents",
-    "1.5.6 Rémunération versée aux non-résidents",
-    "1.5.7 La redevance du gazoduc"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Trois familles de chiffres",
+    "1.4 Le travail à façon : de la balance des paiements aux comptes nationaux",
+    "1.5 Transferts courants versés aux non-résidents",
+    "1.6 Transferts personnels reçus des non-résidents",
+    "1.7 Le reste du monde dans les comptes",
+    "1.7.1 Exportations de biens",
+    "1.7.2 Importations de biens",
+    "1.7.3 Exportations de services",
+    "1.7.4 Importations de services",
+    "1.7.5 Rémunération reçue des non-résidents",
+    "1.7.6 Rémunération versée aux non-résidents",
+    "1.7.7 La redevance du gazoduc"
    ]
   },
   "fr/education/_aides.html": {
@@ -5418,19 +5424,20 @@
    ]
   },
   "fr/education/index.html": {
-   "empreinte": "73458d50f7baa44c2e12b8f40544da869fbfdf2b",
-   "empreinte_cellules": "d65d1e42e43b7e6423f290f89e83b088b79f6a7b",
-   "empreinte_titres": "d81bbca854979d92a5fe904371d3ff3c090efc65",
+   "empreinte": "301bf1401ec27c6dc7ec083561f469bec16807dc",
+   "empreinte_cellules": "57390dc054e67de56e47fa69e25f5a055ddb7592",
+   "empreinte_titres": "0f00265bc3353189c0c2aab0c7e1a0860c7a3566",
    "figures": 0,
-   "mots_prose": 997,
-   "n_cellules": 96,
+   "mots_prose": 1053,
+   "n_cellules": 74,
    "titres": [
     "Table des matières",
     "L'éducation et la formation",
     "1 Présentation",
-    "1.1 Vue d'ensemble",
-    "1.2 Ce que d'autres livres traitent",
-    "1.3 Le plan du livre et les conventions de lecture"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Vue d'ensemble",
+    "1.4 Les conventions de lecture"
    ]
   },
   "fr/energie/_depense.html": {
@@ -5526,20 +5533,20 @@
    ]
   },
   "fr/energie/index.html": {
-   "empreinte": "3dfbc7c61ec784fb45b42cb050cebd4d7371861c",
-   "empreinte_cellules": "30d0546bd09969c9fa4c55afd99abda143185c39",
-   "empreinte_titres": "dc8f425f106dd14d8115ab1403cc9487ec602852",
+   "empreinte": "d9b65459dd43e5c706225680a5e2672ea19b7962",
+   "empreinte_cellules": "6f1ca700a4039cfd7b92ce8a762b34ef7b0e4ab3",
+   "empreinte_titres": "1e0af732aaa4258d086507e2d4fb5f5514440999",
    "figures": 2,
-   "mots_prose": 1290,
-   "n_cellules": 349,
+   "mots_prose": 1412,
+   "n_cellules": 346,
    "titres": [
     "Table des matières",
     "L'énergie",
     "1 Présentation",
-    "1.1 Le périmètre",
-    "1.2 Plan",
-    "1.3 La branche en chiffres",
-    "1.4 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Le périmètre",
+    "1.4 La branche en chiffres"
    ]
   },
   "fr/entreprises_publiques/_annexe_couverture.html": {
@@ -5727,11 +5734,11 @@
    ]
   },
   "fr/entreprises_publiques/_glossaire.html": {
-   "empreinte": "f50048171da5d10b8e99782f5be473e7e50ff666",
+   "empreinte": "b944b1e9fcf68ededc76e7f79fdcee636af19aa9",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "05d5d51a46a017e570cae4ba4adc616f0a627403",
+   "empreinte_titres": "a235689e98d20c10970f8c090ff36d946bf2bb59",
    "figures": 0,
-   "mots_prose": 4900,
+   "mots_prose": 4782,
    "n_cellules": 0,
    "titres": [
     "Table des matières",
@@ -5746,7 +5753,6 @@
     "Caisse nationale de sécurité sociale (CNSS)",
     "Cession des participations publiques",
     "Compagnie tunisienne de navigation (CTN)",
-    "Compensation des prix",
     "Contrat-programme",
     "Entreprise tunisienne d'activités pétrolières (ETAP)",
     "Entreprises publiques",
@@ -6007,19 +6013,19 @@
    "mots_prose": 61454
   },
   "fr/entreprises_publiques/index.html": {
-   "empreinte": "1743543bde65d27df1f3b1809399a466348050e4",
-   "empreinte_cellules": "fe4321d95f8667c81354a9b6f959ca167daae691",
-   "empreinte_titres": "1164c54b73a359b0ea5339b552dc2a29e3acd83c",
+   "empreinte": "b07fe8559376ee6166e34d9930116ac146cdff13",
+   "empreinte_cellules": "2792dfdfbed6a8d62b143bb65d17e2a07d0ad5e0",
+   "empreinte_titres": "6d6225dbecb8479cb6d45aab29fdecc9e0b33672",
    "figures": 3,
-   "mots_prose": 3519,
+   "mots_prose": 4208,
    "n_cellules": 258,
    "titres": [
     "Table des matières",
     "Les entreprises publiques",
     "1 Présentation",
-    "1.1 Vue d'ensemble",
-    "1.2 Le plan du volume",
-    "1.3 Les sujets limitrophes et le volume où ils se lisent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Vue d'ensemble"
    ]
   },
   "fr/environnement/_assainissement.html": {
@@ -6124,19 +6130,18 @@
    ]
   },
   "fr/environnement/index.html": {
-   "empreinte": "a1669d57d0a626fc1d40a54f651aceacbbd51f13",
-   "empreinte_cellules": "73d4259c56843db51b627705b08f956876eb66ed",
-   "empreinte_titres": "88f007395e51d1dd2474f7eceaf1e4bdb9d387b9",
+   "empreinte": "795048846246a52cc4ff68fdfaa24b2c7149ceed",
+   "empreinte_cellules": "ac5cdb90d3520141cd976de118092c80657809a2",
+   "empreinte_titres": "c57bfa595592e84e4efcb2a58838cd3628580a00",
    "figures": 0,
-   "mots_prose": 407,
-   "n_cellules": 24,
+   "mots_prose": 526,
+   "n_cellules": 14,
    "titres": [
     "Table des matières",
     "L'environnement",
     "1 Présentation",
-    "1.1 Le périmètre",
-    "1.2 Plan",
-    "1.3 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/finances_locales/_budgets.html": {
@@ -6475,19 +6480,19 @@
    ]
   },
   "fr/finances_locales/index.html": {
-   "empreinte": "c003b07f3a55302fa7fba78979b0d45934f161ab",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "3b5de3fc3da71e36e0ba20624a118a800be06803",
+   "empreinte": "d60dfb6643516e933bdadc47cb27ac521252aa18",
+   "empreinte_cellules": "da9ba7ffac2d195ebcc9c32e2c0557e95b0003a5",
+   "empreinte_titres": "c77b176ffc28f517bf8ff0c0a62806fcfa1c1e4e",
    "figures": 0,
-   "mots_prose": 873,
-   "n_cellules": 0,
+   "mots_prose": 843,
+   "n_cellules": 12,
    "titres": [
     "Table des matières",
     "Les finances locales",
     "1 Présentation",
-    "1.1 Les trois mouvements du volume",
-    "1.2 Comment lire le volume",
-    "1.3 Le champ du volume"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Comment lire le volume"
    ]
   },
   "fr/fiscalite/_contributions_conjoncturelles.html": {
@@ -7180,19 +7185,21 @@
    ]
   },
   "fr/fiscalite/index.html": {
-   "empreinte": "d62450903880a6a3df125fb9045669227e6e9221",
-   "empreinte_cellules": "9d67607a994f7d90070a70a7eb169a545aff844a",
-   "empreinte_titres": "ee46d606ec39dcdea004ce9d8fea3b82956438c7",
+   "empreinte": "2481db03620040cd2567c799eb9cd87cf49d0b92",
+   "empreinte_cellules": "698e33bc16f57476a3f9a850ddcef2c0e8be0628",
+   "empreinte_titres": "9d82af529b6b05bd3c3137655de18bcf90a83591",
    "figures": 1,
-   "mots_prose": 1838,
-   "n_cellules": 314,
+   "mots_prose": 2113,
+   "n_cellules": 334,
    "titres": [
     "Table des matières",
     "Fiscalité",
     "1 Présentation",
-    "1.1 La carte des impôts",
-    "1.2 Ce que pèse chaque impôt",
-    "1.3 Ce que ce livre ne traite pas : les cotisations sociales"
+    "1.1 Les dispositifs et leurs textes",
+    "1.2 Le plan du volume",
+    "1.3 Les sujets limitrophes",
+    "1.4 La carte des impôts",
+    "1.5 Ce que pèse chaque impôt"
    ]
   },
   "fr/index-institutions.html": {
@@ -7325,20 +7332,20 @@
    ]
   },
   "fr/industrie/index.html": {
-   "empreinte": "9b660647eb2dbd6844b57d49a1046605f7e5b665",
-   "empreinte_cellules": "a491363a7893b550a3463efbd345a03ddc91f1bc",
-   "empreinte_titres": "34c8f88ae44d9717d1c047d8d0e5c6f3fa63308f",
+   "empreinte": "c6008ec0cd434c8ed682c3602f3abf6293a59b8d",
+   "empreinte_cellules": "a8586c032e4b0a7c32b340f9cb9f54af591b8d8b",
+   "empreinte_titres": "359facf509405758d06f11bb7d59aeeb3a3dbaac",
    "figures": 1,
-   "mots_prose": 774,
-   "n_cellules": 85,
+   "mots_prose": 926,
+   "n_cellules": 82,
    "titres": [
     "Table des matières",
     "L'industrie et les mines",
     "1 Présentation",
-    "1.1 Le périmètre",
-    "1.2 Plan",
-    "1.3 La branche en chiffres",
-    "1.4 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Le périmètre",
+    "1.4 La branche en chiffres"
    ]
   },
   "fr/informel/_couverture.html": {
@@ -7432,18 +7439,18 @@
    ]
   },
   "fr/informel/index.html": {
-   "empreinte": "02e122f0149eb6d678a5ff54c6c0a6b2ce4c90c5",
-   "empreinte_cellules": "cd071ffb6958c5a408035f7c94d833a2f954f443",
-   "empreinte_titres": "3773175db05dbf9c6808c2ff44a1acae9c406577",
+   "empreinte": "4f45bcba5b462b3378f3120495f01a202582d137",
+   "empreinte_cellules": "d0e1be2f95a5d9b0503a539dc5ad08df0794112c",
+   "empreinte_titres": "8c513c044940dd00b3e416ad3b1428ff79abd9e0",
    "figures": 0,
-   "mots_prose": 248,
-   "n_cellules": 8,
+   "mots_prose": 447,
+   "n_cellules": 10,
    "titres": [
     "Table des matières",
     "L'informel : définitions et mesures",
     "1 Présentation",
-    "1.1 Plan",
-    "1.2 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/investissement/_glossaire.html": {
@@ -7458,27 +7465,28 @@
    ]
   },
   "fr/investissement/index.html": {
-   "empreinte": "7c3c4e393b0252dacaea60c85cc3da99dc9e8d6a",
-   "empreinte_cellules": "9f25193b0a85020acd88b5da3c54a94abd00e8e7",
-   "empreinte_titres": "099ee3975535fdc462af6458c5a9b8db1b305025",
+   "empreinte": "9ad736db8782e8bcdeec76a860328c58b2475f34",
+   "empreinte_cellules": "90ae1ca86c4660c4d74893629d16ace865568e8e",
+   "empreinte_titres": "831eb9a02a306a7265b4943042077c67dfe02eff",
    "figures": 1,
-   "mots_prose": 1161,
-   "n_cellules": 720,
+   "mots_prose": 1372,
+   "n_cellules": 718,
    "titres": [
     "Table des matières",
     "L'investissement",
     "1 Présentation",
-    "1.1 La FBCF par secteur institutionnel",
-    "1.2 La FBCF des administrations publiques par domaine",
-    "1.3 L'investissement de l'État : du budget d'équipement à la FBCF",
-    "1.3.1 Le cadre budgétaire",
-    "1.3.2 Du budget au montant",
-    "1.3.3 Dans les comptes",
-    "1.3.4 Du budget d'équipement à la FBCF",
-    "1.4 Les transferts en capital de l'État",
-    "1.4.1 Le cadre budgétaire",
-    "1.4.2 Dans les comptes",
-    "1.5 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 La FBCF par secteur institutionnel",
+    "1.4 La FBCF des administrations publiques par domaine",
+    "1.5 L'investissement de l'État : du budget d'équipement à la FBCF",
+    "1.5.1 Le cadre budgétaire",
+    "1.5.2 Du budget au montant",
+    "1.5.3 Dans les comptes",
+    "1.5.4 Du budget d'équipement à la FBCF",
+    "1.6 Les transferts en capital de l'État",
+    "1.6.1 Le cadre budgétaire",
+    "1.6.2 Dans les comptes"
    ]
   },
   "fr/logement/_depense.html": {
@@ -7539,20 +7547,19 @@
    ]
   },
   "fr/logement/index.html": {
-   "empreinte": "2b72ed44d49f725362ee0998d056b7e3471e190b",
-   "empreinte_cellules": "17d383101ad6211ce413c6c49344016043e890c8",
-   "empreinte_titres": "3d218fccaf111109da13f87b0011e5c4916767d7",
+   "empreinte": "3792cbd5d10700535b895b5499f5697162cfef26",
+   "empreinte_cellules": "bc0c178468bfe9d069c6a1c5364fe9c2f7e5733a",
+   "empreinte_titres": "7a9b3d19a538565c9b45de614310718140844da6",
    "figures": 1,
-   "mots_prose": 564,
-   "n_cellules": 40,
+   "mots_prose": 691,
+   "n_cellules": 38,
    "titres": [
     "Table des matières",
     "Le logement et la construction",
     "1 Présentation",
-    "1.1 Le périmètre",
-    "1.2 Plan",
-    "1.3 La branche en chiffres",
-    "1.4 Ce que d'autres livres traitent"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 La branche en chiffres"
    ]
   },
   "fr/marche_travail/_annexe_conventions.html": {
@@ -7937,18 +7944,18 @@
    ]
   },
   "fr/marche_travail/index.html": {
-   "empreinte": "223f9f73930b827d7eb7f37e68da11d12abbbab3",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "c6b206966f798abf95152496145cb64d958dda9a",
+   "empreinte": "43ceddff3ead18dd794c799978d86948e9f6aa76",
+   "empreinte_cellules": "9c293baa5b447cda23d28ace2c9642fe96698a6d",
+   "empreinte_titres": "d1fe48efff92d4b5fb385074055691cc2dcc7051",
    "figures": 0,
-   "mots_prose": 1016,
-   "n_cellules": 0,
+   "mots_prose": 1027,
+   "n_cellules": 12,
    "titres": [
     "Table des matières",
     "Le marché du travail",
     "1 Présentation",
     "1.1 Le plan du volume",
-    "1.2 Ce que ce volume traite et ne traite pas"
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/parcours-atmp.html": {
@@ -8307,20 +8314,21 @@
    ]
   },
   "fr/prestations_sociales/index.html": {
-   "empreinte": "0cc4f2ad3b5447bdf5f9320ed36f967cd4a3fa5c",
-   "empreinte_cellules": "4fabbbe386ed3aef3a75ec55c3181b5a73619c34",
-   "empreinte_titres": "cff377bdcfb0f281f55ec38d179a8c83a921cb2f",
+   "empreinte": "a84f1d77e17cb4b5e13faf4d1fa21547227463e6",
+   "empreinte_cellules": "ba63641566226a0cda2be678df8a6df53570a365",
+   "empreinte_titres": "f6e9041a368934da48a9170ea7b6baa7b5d388a5",
    "figures": 0,
-   "mots_prose": 1615,
-   "n_cellules": 142,
+   "mots_prose": 1773,
+   "n_cellules": 156,
    "titres": [
     "Table des matières",
     "Prestations sociales",
     "1 Présentation",
-    "1.1 Vue d'ensemble",
-    "1.2 Les chapitres du volume",
-    "1.3 Comment lire le volume",
-    "1.4 Les organismes"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Vue d'ensemble",
+    "1.4 Comment lire le volume",
+    "1.5 Les organismes"
    ]
   },
   "fr/principes-structure.html": {
@@ -8587,23 +8595,24 @@
    ]
   },
   "fr/remunerations_publiques/index.html": {
-   "empreinte": "0ffd6888a3ff8c2e27906f5a06cb868e41b2f618",
-   "empreinte_cellules": "e3bf28f38ca7df8303c501a6a9449a191d196498",
-   "empreinte_titres": "af262a9e04c1ee21e546e38fc6a422caaa81b099",
+   "empreinte": "3f55ad215691e223d145ea058735f8175841da26",
+   "empreinte_cellules": "14ff8136d0895fbea75db6fbf5b6944167ff6c2f",
+   "empreinte_titres": "f57ba86b91ae7452afe07298ead6a01bfb91ffda",
    "figures": 1,
-   "mots_prose": 6360,
-   "n_cellules": 688,
+   "mots_prose": 6366,
+   "n_cellules": 702,
    "titres": [
     "Table des matières",
     "Les rémunérations dans le secteur public",
-    "1 Introduction",
-    "1.1 Présentation et grille d'analyse",
-    "1.2 De la rémunération aux droits sociaux",
-    "1.3 Le périmètre du secteur public",
-    "1.3.1 Le périmètre global : deux angles",
-    "1.3.2 Les sous-périmètres et leur placement",
-    "1.3.3 Les effectifs autorisés par mission, 2021-2026",
-    "1.4 Les chapitres par régime de rémunération"
+    "1 Présentation",
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 La grille d'analyse",
+    "1.4 De la rémunération aux droits sociaux",
+    "1.5 Le périmètre du secteur public",
+    "1.5.1 Le périmètre global : deux angles",
+    "1.5.2 Les sous-périmètres et leur placement",
+    "1.5.3 Les effectifs autorisés par mission, 2021-2026"
    ]
   },
   "fr/retraites/_glossaire.html": {
@@ -8815,24 +8824,25 @@
    ]
   },
   "fr/retraites/index.html": {
-   "empreinte": "1ea98b3e04676340bee1f8713001cc4c0eb3c282",
-   "empreinte_cellules": "89a389a9f329f7747df1673539a5ec6621f8064e",
-   "empreinte_titres": "0464120338b10358189a998f45821afdadd5aef2",
+   "empreinte": "0c6924f863e0dae7e0d54d935637c8eb6cbea42f",
+   "empreinte_cellules": "a3276cee2c2900c63ae0c9e42a5edb771226158a",
+   "empreinte_titres": "bb7e8b6ba18ddb4265ab12cd4789c4010f4c83a0",
    "figures": 5,
-   "mots_prose": 5029,
-   "n_cellules": 380,
+   "mots_prose": 4916,
+   "n_cellules": 392,
    "titres": [
     "Table des matières",
     "Retraites",
     "1 Présentation",
-    "1.1 Présentation générale",
-    "1.1.1 La pension, une formule fixée par le texte du régime",
-    "1.1.2 Les caisses",
-    "1.1.3 Ce que pèsent les deux caisses",
-    "1.1.4 La carte des régimes",
-    "1.1.5 La chaîne commune à tous les régimes",
-    "1.1.6 La frontière avec les autres livres",
-    "1.2 Synthèse historique"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 Présentation générale",
+    "1.3.1 La pension, une formule fixée par le texte du régime",
+    "1.3.2 Les caisses",
+    "1.3.3 Ce que pèsent les deux caisses",
+    "1.3.4 La carte des régimes",
+    "1.3.5 La chaîne commune à tous les régimes",
+    "1.4 Synthèse historique"
    ]
   },
   "fr/sante/_couverture.html": {
@@ -8960,16 +8970,18 @@
    ]
   },
   "fr/sante/index.html": {
-   "empreinte": "46ef340c31c57ebe1a64283881d0ad0a0c0409c5",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "66093b465850195a814bc7186cc65523f4a4157b",
+   "empreinte": "c03982644e26f15e0933b8f97fe23b8daebbb76d",
+   "empreinte_cellules": "e93e6ae21422e56f655bf8f2767022864e75bf1d",
+   "empreinte_titres": "d5488bae84c273c2fd9930d537c7cfc5b75055d4",
    "figures": 0,
-   "mots_prose": 385,
-   "n_cellules": 0,
+   "mots_prose": 454,
+   "n_cellules": 10,
    "titres": [
     "Table des matières",
     "La santé",
-    "1 Présentation"
+    "1 Présentation",
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/series-longues.html": {
@@ -9103,16 +9115,18 @@
    ]
   },
   "fr/synthese/index.html": {
-   "empreinte": "7dd2412b716626c96aee71af0afe410fed83c7d6",
-   "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "070ba9b6629499d206b39898a081ba5d440062e3",
+   "empreinte": "f5d39666ef0af035e76a38d3b9680c3f067579b2",
+   "empreinte_cellules": "93b49f3ed8e21dbe6d7dfa93239c72fffaadd5cf",
+   "empreinte_titres": "003b750f978732e3fe06add3e58d637217cc9614",
    "figures": 0,
-   "mots_prose": 186,
-   "n_cellules": 0,
+   "mots_prose": 492,
+   "n_cellules": 12,
    "titres": [
     "Table des matières",
     "La synthèse",
-    "1 Présentation"
+    "1 Présentation",
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes"
    ]
   },
   "fr/transport/_aerien_maritime.html": {
@@ -9264,22 +9278,22 @@
    ]
   },
   "fr/transport/index.html": {
-   "empreinte": "26622f46ad5c33a8d07d01f81f26fb599e0bfd3a",
-   "empreinte_cellules": "ae81db634f9c22988cf63a70d4c4e48cf59f1074",
-   "empreinte_titres": "5de1a408e268de2f05fa8016724df791f6c6f7ca",
+   "empreinte": "98efc39119583f9feb440eaa7fd4410681c38f40",
+   "empreinte_cellules": "d69936a6b4c474da24ceb176be5d213a817873e5",
+   "empreinte_titres": "e0173d84c436c80e5cf95acc516c00deb7cf901e",
    "figures": 0,
-   "mots_prose": 2424,
-   "n_cellules": 534,
+   "mots_prose": 2600,
+   "n_cellules": 532,
    "titres": [
     "Table des matières",
     "Le transport",
     "1 Présentation",
-    "1.1 La carte des dispositifs",
-    "1.2 Les dates clés",
-    "1.3 Ce que pèse l'ensemble",
-    "1.4 Le plan du livre",
-    "1.5 Les conventions de lecture",
-    "1.6 Le voisinage"
+    "1.1 Le plan du volume",
+    "1.2 Les sujets limitrophes",
+    "1.3 La carte des dispositifs",
+    "1.4 Les dates clés",
+    "1.5 Ce que pèse l'ensemble",
+    "1.6 Les conventions de lecture"
    ]
   },
   "fr/vue-comptes.html": {

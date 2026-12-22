@@ -6,6 +6,24 @@ Ce livre décrira les échanges extérieurs : les exportations et les importatio
 Ce volume est une **ébauche** : une première série est versée, la rédaction reste à faire. Il n'existe pour l'instant qu'en français.
 :::
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-echanges-plan}
+
+Le volume tient en cette page, en cinq sections.
+
+- @sec-echanges-familles — Les exportations et les importations selon les comptes nationaux de l'INS, les statistiques douanières et la balance des paiements de la Banque centrale, de 2005 à 2025, chacune avec son périmètre. En 2023, les exportations de biens et services sont de 79 417,9 millions de dinars dans les comptes nationaux et de 61 306,5 dans la balance des paiements.
+- @sec-echanges-facon — Le travail à façon, que la balance des paiements compte en services et les comptes nationaux en biens, en brut : avec les montants de produits transformés que publie la Banque centrale, 35,1 milliards de dinars d'exportations en 2023, le passage de la balance des paiements aux comptes du reste du monde laisse, de 2022 à 2024, des écarts de 0,1 à 1,2 milliard de dinars selon l'année et l'opération, que les sources n'expliquent pas.
+- @sec-echanges-d7-versee — Les transferts courants versés aux non-résidents, de 2019 à 2024, que la balance des paiements range en revenu secondaire et les comptes en autres transferts courants ; les administrations publiques en versent 0,1 million de dinars au plus par an.
+- @sec-echanges-d75-recue — Les transferts personnels reçus des non-résidents, inscrits dans les comptes parmi les transferts courants divers reçus par les ménages.
+- @sec-echanges-comptes — Le passage, opération par opération, de la balance des paiements au compte du reste du monde : biens, services et rémunération des salariés, et la redevance perçue par l'État sur le gaz algérien qui traverse le territoire, que la balance des paiements range en services de transport et l'INS en revenu de la propriété.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Trois familles de chiffres {#sec-echanges-familles}
 
 Les échanges se lisent dans trois familles de chiffres, aux périmètres différents, que la @fig-echanges-familles met côte à côte sans les fondre : les comptes nationaux de l'INS, biens et services ou biens seuls [@ins-cnat-2015] ; les statistiques douanières de l'INS, exportations FOB et importations CAF [@ins-annuaire] ; la balance des paiements de la Banque centrale, selon la sixième édition du manuel du FMI [@bct-ra-2024].

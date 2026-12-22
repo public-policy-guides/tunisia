@@ -6,16 +6,25 @@ Ce livre ouvre la série. Il donne ce que les autres volumes partagent : la popu
 Ce volume est une **ébauche** : le chapitre sur la population donne une première série, les autres chapitres posent leur trame. Il n'existe pour l'instant qu'en français.
 :::
 
-## Plan {#sec-cadre-plan}
+{{< include _gen/overview-policies.md >}}
 
-1. **La population** ([chapitre](./_population.html#sec-cadre-population)) : la population aux recensements depuis 1956.
-2. **La comptabilité nationale** ([chapitre](./_comptabilite_nationale.html#sec-cadre-comptabilite-nationale)) : les bases successives des comptes et ce qu'elles changent aux séries.
-3. **La monnaie et le crédit** ([chapitre](./_monnaie_credit.html#sec-cadre-monnaie-credit)).
-4. **Les régions** ([chapitre](./_regions.html#sec-cadre-regions)).
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-cadre-plan}
+
+- @sec-cadre-population — La population aux huit recensements tenus depuis 1956, d'après le Bilan démographique du recensement de 2024 : 3 783 169 habitants en 1956, 11 972 169 en 2024, avec une croissance annuelle moyenne qui culmine à 2,48 % entre 1975 et 1984 et retombe à 0,87 % entre 2014 et 2024.
+- @sec-cadre-comptabilite-nationale — Les trois bases des comptes nationaux de l'INS (1983, 1997 et 2015), chacune liée à une version du système de comptabilité nationale des Nations unies, et l'écart de niveau du PIB d'une base à l'autre : de 9,3 % à 10,9 % entre les bases 1983 et 1997, de 4,9 % à 6,1 % entre les bases 1997 et 2015.
+- @sec-cadre-lire-comptes — La méthode qui relie les dispositifs des volumes aux opérations des comptes de la nation : le poste, unité de rattachement, l'année de référence 2020, dernière où comptes de l'INS, budget exécuté et comptes des caisses de sécurité sociale sont tous disponibles, et le résidu, publié tel quel.
+- @sec-cadre-monnaie-credit — Les agrégats monétaires et le crédit à l'économie publiés par la Banque centrale de Tunisie ; le chapitre, en ébauche, en pose la trame.
+- @sec-cadre-regions — La population et l'activité par gouvernorat ; le chapitre, en ébauche, en pose la trame.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
 
 ## Les annexes communes {#sec-cadre-annexes}
 
-Quatre annexes du site servent déjà de cadre commun ; ce livre les reprendra :
+Quatre annexes du site servent de cadre commun à ce livre :
 
 - [le PIB et ses changements de base](../annexe-pib.html) ;
 - [les comptes de la nation](../annexe-comptes-nation.html) ;

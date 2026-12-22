@@ -28,7 +28,29 @@ def onglets(panneaux, **options):
         **options))
 ```
 
-Ce livre traite du **prélèvement** qui finance la sécurité sociale : qui cotise, sur quelle assiette, à quel taux, et pour financer quelle branche. Il pose d'abord le cadre commun à tous les régimes — une présentation générale (@sec-cot-presentation), l'assiette (@sec-cot-assiette), le taux global et le coin social (@sec-cot-taux-global), les autres prélèvements sur les salaires (@sec-cot-prelevements-salaires) —, puis le prend branche par branche, des origines à l'état actuel (@sec-cot-pensions à @sec-cot-autres-branches), avant de dire ce qui distingue les régimes (@sec-cot-regimes) ; le recouvrement, le rendement des cotisations et une vue d'ensemble concluent (@sec-cot-bilan).
+Ce livre traite du **prélèvement** qui finance la sécurité sociale : qui cotise, sur quelle assiette, à quel taux, et pour financer quelle branche.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-cotisations-sociales-plan}
+
+- @sec-cot-assiette — Les assiettes des cotisations : au régime général, le salaire réellement perçu, salaire de base et primes, sans plafond, de sorte que le prélèvement y est strictement proportionnel au salaire ; dans les autres régimes, les plafonds, les assiettes forfaitaires et l'assiette des pensionnés, résumés régime par régime.
+- @sec-cot-taux-global — Le taux global unique de la loi n° 60-30, fixé en 1960 à 15 % à la charge de l'employeur et 5 % à la charge du travailleur, puis à 13 % et 5 % par la loi n° 97-4 de 1997 ; sa ventilation entre branches, le coin social de chaque régime et le partage entre part patronale et part salariale.
+- @sec-cot-prelevements-salaires — La taxe de formation professionnelle et la contribution au fonds de promotion du logement pour les salariés (FOPROLOS), à la charge de l'employeur seul et sans droit individuel attaché : 2 % chacune de 1977 à 1988, ensemble 2 points de la masse salariale dans les industries manufacturières et 3 points dans les autres secteurs depuis les salaires de janvier 1989, et leur rendement.
+- @sec-cot-pensions — Les cotisations de la branche des pensions : au secteur privé, celles du régime de la loi n° 60-33 de 1960, dont la cotisation propre et la quote-part du taux global sont fixées par le décret n° 74-499 de 1974 ; au secteur public, la retenue de 7 % sur le traitement de base instituée en 1959 au profit de la Caisse nationale de retraites, à côté d'une contribution de l'État ; et leur longue période.
+- @sec-cot-maladie — L'assurance maladie, financée depuis 1960 à l'intérieur du taux global des « assurances sociales », au secteur privé puis au secteur public, et la réforme de 2004, dont le supplément, appelé par paliers à partir du 1^er^ juillet 2007, porte la cotisation maladie de chaque régime au taux unique de 6,75 %.
+- @sec-cot-at — Le régime de réparation des accidents du travail et des maladies professionnelles de la loi n° 94-28, qui remplace la loi de 1957 au 1^er^ janvier 1995 : sa cotisation, fixée par secteur d'activité par le décret n° 95-538 puis, à compter du 1^er^ avril 1999, par le décret n° 99-1010, son assiette, sa majoration et sa réduction, et les accidents et maladies déclarés de 2012 à 2022.
+- @sec-cot-autres-branches — Les prestations familiales, branche propre au régime général et au régime agricole amélioré, la perte d'emploi, la protection sociale des travailleurs et le fonds spécial de l'État, et la retraite complémentaire facultative.
+- @sec-cot-regimes — Une fiche par régime — ceux du secteur privé, gérés par la CNSS, puis ceux du secteur public, gérés par la CNRPS — avec son texte fondateur, qui paie, ce qui le distingue et le tableau de ses cotisations par branche.
+- @sec-cot-bilan — Le recouvrement — au secteur privé, une déclaration trimestrielle qui précède et justifie le versement ; au secteur public, un précompte mensuel sur le traitement —, ce que la CNSS encaisse de cotisations sur vingt et un ans, et une vue d'ensemble d'un prélèvement proportionnel, sans plafond, qui va de 7,5 % à 26,75 % selon le régime.
+- @sec-cot-notations — Annexe : les notations et les sigles du livre, chacun avec la section où il est défini.
+- @sec-cot-textes — Annexe : branche par branche, les textes qui ont modifié un taux ou une assiette, avec l'article touché et le changement apporté.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
 
 ::: {.callout-note title="Trois conventions de lecture, retenues dans tout ce qui suit"}
 **1. Le partage entre secteur privé et secteur public traverse tout le livre.** Ce n'est pas une commodité : il commande la caisse compétente — la [Caisse nationale de sécurité sociale](#g-cnss) d'un côté, la [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps) de l'autre —, le texte applicable et l'ampleur du prélèvement, qui va du simple au double d'un régime à l'autre. Là où les deux secteurs sont traités ensemble, le secteur privé vient en premier.
@@ -41,8 +63,6 @@ Ce livre traite du **prélèvement** qui finance la sécurité sociale : qui cot
 ## Cotisation et impôt
 
 La [cotisation sociale](#g-cotisations-sociales) se distingue de l'impôt par sa **contrepartie** : elle ouvre des droits à l'[assuré social](#g-assure-social) pour lequel elle est versée, alors que l'impôt alimente le budget de l'État sans contrepartie individualisée. Cette distinction n'est pas absolue en Tunisie — le régime général comporte une cotisation au « fonds spécial de l'État » et une cotisation de « protection sociale des travailleurs » dont la contrepartie individuelle n'est pas évidente, et la contribution sociale de solidarité, assise sur l'assiette de l'impôt sur le revenu, finance les caisses tout en étant liquidée comme un impôt.
-
-Cette dernière est traitée dans le livre « Fiscalité », où son assiette la rattache, et, pour l'histoire de son taux et son affectation aux caisses, dans le livre [« Les caisses de sécurité sociale »](../caisses/_etat_caisses.html#sec-caisses-financeur) ; elle est mentionnée ici parce qu'elle contribue au financement des régimes.
 
 ## La carte des régimes
 
@@ -81,13 +101,3 @@ Les taux du secteur privé ne sont pas tous datables avec la même sûreté. Que
 ::: {.callout-warning title="Ce que les douze « dates d'effet non établies » signifient"}
 Parmi les textes dont ce volume tire des taux, douze s'achèvent sur une simple clause d'exécution, sans article fixant leur entrée en vigueur : la loi n° 60-30, le décret n° 74-499, le décret n° 97-555, le décret n° 95-538, la loi n° 96-101, le décret n° 95-1166, la loi n° 2002-104, la loi n° 2002-32, le décret n° 2002-916, le décret n° 2003-1544, le décret n° 89-107 et le décret n° 92-631. Ce volume ne date donc les taux qu'ils portent que de la publication ou de la signature du texte, en le disant à chaque fois. Les seules dates d'effet énoncées par un article sont mentionnées comme telles dans les sections qui suivent.
 :::
-
-## Le plan du volume {#sec-cot-branches}
-
-Après l'assiette (@sec-cot-assiette) et le taux global (@sec-cot-taux-global), quatre chapitres prennent les branches une à une : les pensions (@sec-cot-pensions), l'assurance maladie (@sec-cot-maladie), les accidents du travail et les maladies professionnelles (@sec-cot-at), puis les autres branches — prestations familiales, emploi et fonds spécial, retraite complémentaire (@sec-cot-autres-branches). Chaque branche est présentée selon le même plan : ses origines, son état initial, ses réformes — au secteur privé puis au secteur public —, et sa longue période. Les taux sont donnés dans les tableaux ; la prose en retrace l'histoire. Viennent ensuite ce qui distingue les régimes (@sec-cot-regimes) et le recouvrement et le rendement des cotisations (@sec-cot-bilan).
-
-## Ce que ce livre traite et ne traite pas {#sec-cot-perimetre}
-
-Le prélèvement est le premier maillon d'une chaîne dont les autres livres du guide prennent la suite. Les mêmes régimes servent ainsi plusieurs livres pour des objets distincts, et celui-ci prend les régimes du côté de ce qu'ils prélèvent.
-
-Le partage suit une règle simple. Ce livre-ci porte ce qui est **prélevé** : le taux et l'assiette de chaque branche, leur histoire, le recouvrement et ce que rapportent les cotisations. Le livre [« Les caisses de sécurité sociale »](../caisses/index.html) porte les **organismes** qui reçoivent ce prélèvement : leur statut, leur tutelle, la séparation de leurs comptes par régime, leur budget, les comptes de leurs régimes dans la durée, et ce que l'État en attend ou y apporte. Les livres « Retraites » et « Prestations sociales » portent ce qui est **servi** — les conditions et le calcul des prestations — et, pour les pensions, l'équilibre propre à chaque régime, qui rapporte les pensions servies aux cotisations encaissées. Le livre « Retraites » ne retrace donc pas l'histoire des taux de cotisation : il renvoie à ce livre-ci.

@@ -9,13 +9,31 @@ jusqu'ici dispersés entre la compensation, les entreprises publiques, les finan
 locales et la fiscalité, et il suit la dépense de transport là où elle se décide et se
 vote, mission budgétaire par mission budgétaire.
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-transport-plan}
+
+- @sec-transport-institution — Les deux ministères du secteur, le ministère du Transport, tutelle des opérateurs terrestres, aériens et maritimes, et le ministère de l'Équipement et de l'Habitat, qui finance la route, avec leur filiation, leurs programmes budgétaires, les agences et offices sous leur tutelle, et qui décide du tarif, de la concession et du contrat-programme.
+- @sec-transport-depense — La dépense de l'État pour le transport, répartie sur la mission Transport, faite presque entièrement de subventions aux opérateurs, et la mission Équipement et Habitat, qui porte l'investissement routier : le payé de la mission Transport passe de 640,0 millions de dinars en 2018 à 935,5 millions en 2023. Le chapitre suit aussi les transferts aux opérateurs, la part de l'investissement et les crédits du ministère de 2011 à 2013, avant le budget par objectifs.
+- @sec-transport-infrastructure — Le domaine public routier et son régime de concession (1986-1987), la construction de l'autoroute sur fonds publics jusqu'à la bascule de 1995 vers la concession à péage, le fonds de développement des autoroutes qui en porte le financement de 1999 à 2018, et la route hors autoroute financée au budget de l'Équipement.
+- @sec-transport-ferroviaire — Ce que l'État confie et paie au chemin de fer : la SNCFT, dont les statuts sont approuvés en décembre 1956, son cahier des charges de service public et son contrat-programme, puis le réseau ferroviaire rapide de Tunis, confié à une société constituée en 2007.
+- @sec-transport-urbain — L'organisation du transport public de personnes, de deux régimes séparés avant 1985 à un régime d'autorisation centralisé au ministre en 1985, décentralisé en 1993 et 1996, puis aux autorités régionales organisatrices de la loi de 2004, ainsi que les contrats-programmes des sociétés et la compétence des collectivités.
+- @sec-transport-aerien-maritime — Ce que l'État confie et paie par contrat dans l'aérien et le maritime, hors les comptes des opérateurs : les subventions aux liaisons de service public (bac de Kerkennah, lignes intérieures de Tunisair Express), les contrats avec les opérateurs et leurs budgets de fonctionnement et d'investissement de 2021 à 2026.
+- @sec-transport-rapports — Les regards extérieurs au budget, chacun avec sa méthode : les contrôles de la Cour des comptes sur le transport terrestre (2008), le ministère du Transport (2016) et la Société nationale de transport interurbain (2017), le Livre blanc de la Banque mondiale (2016) et son diagnostic des infrastructures (2019).
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## La carte des dispositifs {#sec-transport-carte}
 
 Chaque dispositif domicilié dans ce livre naît d'un texte fondateur, s'applique à une
 date, et se lit dans l'un des chapitres. Les opérateurs eux-mêmes — leur statut, leurs
 comptes — relèvent du livre des entreprises publiques ; le tarif du transport public et
-sa compensation, du livre de la compensation (voir le tableau de voisinage,
-@sec-transport-voisinage).
+sa compensation, du livre de la compensation (voir les sujets limitrophes,
+@sec-transport-adjacent).
 
 | Dispositif | Texte fondateur | Date d'application | Où lire |
 |---|---|---|---|
@@ -150,63 +168,20 @@ pd_fig.figure(
 
 <!-- TODO (rédacteur) : prolonger la dépense exécutée des deux missions au-delà de 2023 dès publication des rapports annuels de performance 2024-2026 (série budget-missions-execute). -->
 
-## Le plan du livre {#sec-transport-plan}
-
-Le livre suit une logique d'entonnoir, du général au particulier, puis par mode de
-transport. Neuf chapitres.
-
-La **présentation** — le présent chapitre — donne l'objet, la carte des dispositifs, les
-dates clés, le poids de l'ensemble et le voisinage. **Institution et tutelle** décrit le
-ministère du Transport et le ministère de l'Équipement, leurs programmes budgétaires et
-les agences du secteur, et dit qui décide quoi : le tarif, la concession, le
-contrat-programme. **La dépense publique de transport, longue période** suit les crédits
-des deux missions et les transferts aux opérateurs, et situe le secteur dans le cadre des
-finances publiques.
-
-Viennent ensuite les modes. **Infrastructure routière et autoroutes** traite la route
-financée au budget, le fonds de développement des autoroutes et le programme autoroutier,
-et renvoie au livre des entreprises publiques pour les registres de concessions et de
-péages. **Ferroviaire** porte sur ce que l'État confie et paie aux chemins de fer et au
-réseau ferroviaire rapide : cahier des charges, contrats-programmes, projets.
-**Transport urbain et interurbain** expose l'organisation du transport public de
-personnes, les autorités régionales organisatrices et les contrats-programmes des
-sociétés. **Aérien et maritime** réunit ce que le budget paie hors les comptes des
-opérateurs : subventions à des liaisons, ports et aéroports, contrats de performance.
-
-Les deux derniers chapitres sont transversaux. **Rapports et études** présente, chacun
-avec sa méthode, les travaux de la Cour des comptes et de la Banque mondiale sur le
-secteur. **Glossaire** réunit les notions du transport.
-
 ## Les conventions de lecture {#sec-transport-conventions}
 
 - **L'état du droit se lit à sa date.** Chaque règle est datée ; « en 2004 », « depuis
   2014 » situe le droit au moment considéré, et un texte postérieur peut l'avoir changé.
-- **Trois familles de chiffres, tenues séparées.** Le budgétaire — lois de finances,
-  rapports de performance, transferts aux entreprises — ne se mêle ni aux rapports
-  extérieurs (Cour des comptes, Banque mondiale), présentés comme tels avec leur méthode,
-  ni aux évaluations économiques. Toute appréciation est rattachée à l'acteur qui la
-  porte.
+- **Les familles de chiffres restent séparées** (encadré ci-dessus). Les rapports
+  extérieurs (Cour des comptes, Banque mondiale) sont présentés avec leur méthode ; toute
+  appréciation est rattachée à l'acteur qui la porte.
 - **Les montants se situent dans leur évolution.** Un crédit, un transfert, un
   investissement se lit sur une série datée et, pour le temps long, en part du PIB plutôt
   qu'en dinars courants.
 - **La population couverte accompagne chaque dispositif** lorsque la donnée existe, avec
   sa série.
 - **Le domicile est unique.** Un dispositif vit dans un seul livre ; les autres en
-  reçoivent une phrase et un renvoi. Le tableau de voisinage ci-dessous dit, pour chaque
-  sujet limitrophe, le livre où il se lit.
-
-## Le voisinage {#sec-transport-voisinage}
-
-Plusieurs sujets touchent au transport sans y vivre. Ce tableau remplace toute liste de
-ce que le livre ne traiterait pas : il dit le livre où chaque sujet se lit.
-
-| Sujet limitrophe | Vit dans le livre |
-|---|---|
-| Tarif du transport public, abonnement scolaire et universitaire, gratuités et leur remboursement | Compensation |
-| Statut, comptes, dette et effectifs des opérateurs (transport du Grand Tunis, chemins de fer, compagnie aérienne, offices portuaires et aéroportuaires, agence technique des transports terrestres, société des autoroutes) | Entreprises publiques |
-| Concessions autoroutières, péages, garanties d'emprunt par tronçon | Entreprises publiques (section des autoroutes) |
-| Taxe de circulation, taxes sur les véhicules, taxe par siège des véhicules de transport touristique | Fiscalité |
-| Transport urbain et scolaire comme compétence des communes ; transport non urbain de la région, abrogé en 2025 | Finances locales |
-| Transport des élèves pauvres, abonnement scolaire comme aide à la scolarité | Éducation |
+  reçoivent une phrase et un renvoi. Le tableau des sujets limitrophes (@sec-transport-adjacent)
+  dit, pour chaque sujet, le livre où il se lit.
 
 <!-- TODO (bibliographe) : loi-org2025-4 et decret-1956-12-27-sncft sont versées au livre (20 novembre 2026) ; restent hors bibliographie la société du Grand Tunis (2003) et le réseau ferroviaire rapide (2007), à n'importer que si un chapitre les cite. -->

@@ -1,42 +1,30 @@
 # Présentation {#sec-env-presentation}
 
-Ce livre décrit ce que l'État tunisien dépense, prélève et tarifie pour l'assainissement des eaux usées, la gestion des déchets et la dépollution industrielle : les institutions qui portent ces flux, leur dépense sur la longue période, et ce qu'en disent les rapports et les études. Son épine est budgétaire ; la réglementation sans effet budgétaire — normes de rejet, études d'impact, police de l'environnement — n'y paraît que lorsqu'un texte qui porte un flux la contient.
+Ce livre décrit ce que l'État tunisien dépense, prélève et tarifie pour l'assainissement des eaux usées, la gestion des déchets et la dépollution industrielle : les institutions qui portent ces flux, leur dépense sur la longue période, et ce qu'en disent les rapports et les études. Il suit la tutelle du ministère chargé de l'environnement, qui y range l'aval de l'eau — l'assainissement des eaux usées, confié à l'[Office national de l'assainissement](#g-onas) — et laisse l'eau potable, de tutelle agricole, à un autre volume. Son épine est budgétaire ; la réglementation sans effet budgétaire — normes de rejet, études d'impact, police de l'environnement — n'y paraît que lorsqu'un texte qui porte un flux la contient.
 
 ::: {.callout-note}
-Ce volume est une **ébauche** : sa trame et ses sources sont établies, sa rédaction reste à faire. Il n'existe pour l'instant qu'en français.
+Ce volume est une **ébauche**. Il n'existe pour l'instant qu'en français.
 :::
 
-<!-- TODO (rédacteur) : première rédaction à partir des notes documentaires
+<!-- Notes documentaires du volume :
      `docs/notes/environnement-q1-textes-fondateurs.md` (institutions et textes fondateurs),
      `docs/notes/environnement-q3-budget.md` (budget du ministère, transferts aux établissements),
      `docs/notes/environnement-q4-fonds.md` (FODEP et fonds de l'esthétique). Le plan de livre et
      les arbitrages du propriétaire sont dans `docs/notes/environnement-plan-livre.md`.
-     Cette page ne contient que le plan et le tableau de voisinage. -->
+     Les chapitres sont rédigés en première version ; la présentation suit la règle 34. -->
 
-## Le périmètre {#sec-env-perimetre}
+{{< include _gen/overview-policies.md >}}
 
-Le livre suit la **tutelle du ministère chargé de l'environnement**. Il traite l'**aval de l'eau** — l'assainissement des eaux usées ([Office national de l'assainissement](#g-onas)) ; l'eau potable, qui relève d'une autre tutelle, n'y entre qu'en contexte, le temps de dire que la redevance d'assainissement est assise sur la consommation d'eau. Il traite la **gestion des déchets** et la **dépollution industrielle** et ses fonds. Il ne construit pas de chapitre « climat-énergie » : la transition énergétique et les prix de l'énergie vivent dans d'autres livres, dont celui-ci ne reçoit qu'une phrase et un lien.
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
 
-## Plan {#sec-env-plan}
+## Le plan du volume {#sec-environnement-plan}
 
-1. **Les institutions et la tutelle** ([chapitre](./_institutions.html#sec-env-institutions)) : le ministère chargé de l'environnement et son périmètre mouvant, et les établissements sous sa tutelle — [Agence nationale de protection de l'environnement](#g-anpe-environnement), [Agence nationale de gestion des déchets](#g-anged), Office national de l'assainissement ; pour chacun, naissance, statut, ressources, et ce que le budget lui verse.
-2. **La dépense publique d'environnement sur la longue période** ([chapitre](./_depense.html#sec-env-depense)) : budget du ministère et transferts aux établissements, sur la plus longue série constructible, familles de chiffres séparées et ruptures de périmètre marquées.
-3. **L'assainissement** ([chapitre](./_assainissement.html#sec-env-assainissement)) : le service, qui y a droit et qui paie ; les redevances d'assainissement comme épine ; le financement public.
-4. **Les déchets** ([chapitre](./_dechets.html#sec-env-dechets)) : le partage entre la commune, l'agence des déchets et les systèmes publics ; les flux.
-5. **La dépollution et les fonds** ([chapitre](./_depollution.html#sec-env-depollution)) : le [fonds de dépollution](#g-fonds-de-depollution) et ses emplois, le [fonds de la protection et de l'esthétique de l'environnement](#g-fonds-protection-esthetique-environnement), les avantages à la lutte contre la pollution.
+- @sec-env-institutions — Le ministère chargé de l'environnement, dont le périmètre a varié, et les établissements qui portent l'action publique d'environnement : l'Agence nationale de protection de l'environnement (loi n° 88-91 de 1988), l'Agence nationale de gestion des déchets (2005) et l'Office national de l'assainissement, avec pour chacun sa naissance, son statut, ses missions et ses ressources.
+- @sec-env-depense — Le budget de la mission environnement et les transferts du budget de l'État aux établissements sous tutelle, deux séries qui ne se cumulent pas, lues à travers trois périmètres ministériels successifs : à périmètre constant depuis 2022, la mission passe de 350,9 millions de dinars exécutés en 2022 à 466,0 millions votés en 2025.
+- @sec-env-assainissement — Le service public d'assainissement des eaux usées, confié à l'Office national de l'assainissement créé en 1974 et réorganisé en 1993, et sa redevance, assise sur la consommation d'eau, fixée par arrêté depuis 2001 et par tranches de consommation depuis 2022 ; elle rapporte à l'Office 209,4 millions de dinars en 2020, et le budget de l'État complète ce qu'elle ne couvre pas.
+- @sec-env-dechets — Le partage de la gestion des déchets entre la commune, qui en porte la collecte jusqu'aux décharges contrôlées, et l'Agence nationale de gestion des déchets, qui conduit les programmes nationaux, les systèmes publics de reprise et les déchets dangereux, puis les ressources de l'agence ; la charge financière de l'aval n'est répartie par aucun texte identifié.
+- @sec-env-depollution — L'emploi des fonds de la dépollution : le fonds de dépollution, compte spécial du Trésor ouvert par la loi de finances pour 1993, adossé à un financement de la Banque européenne d'investissement et élargi en 2025 à l'économie verte, bleue et circulaire, le fonds de la protection et de l'esthétique de l'environnement, créé en 2004, et la prévision de leurs dotations dans les lois de finances.
 
-## Ce que d'autres livres traitent {#sec-env-voisinage}
+{{< include _gen/overview-families.md >}}
 
-Un dispositif vit dans un seul livre ; celui-ci en reçoit une phrase et un lien, ou un tableau court tiré des mêmes données.
-
-| Sujet | Domicile | Ce que ce livre en reçoit |
-|---|---|---|
-| [Taxe pour la protection de l'environnement](#g-taxe-protection-environnement), fonds de dépollution, autres taxes affectées | « La fiscalité », chapitre des taxes des fonds spéciaux | une phrase et un lien ; ce livre documente l'**emploi** du fonds, le prélèvement restant à la fiscalité |
-| Avantages « lutte contre la pollution », prime de dépollution | « La fiscalité », chapitre des régimes d'incitation | un tableau court des montants dans « La dépollution et les fonds » |
-| Office national de l'assainissement : statut, comptes, dette, garanties | « Les entreprises publiques », chapitre eau et communications | une figure ou un tableau court dans « L'assainissement » ; la prose n'est pas recopiée |
-| Eau potable (prix de l'eau, Société nationale d'exploitation et de distribution des eaux) | « Les entreprises publiques » (tutelle Agriculture) | une phrase en tête de « L'assainissement » : la redevance est assise sur la consommation d'eau |
-| Propreté communale, déchets ménagers, compétences partagées | « Les finances locales » | une phrase et un lien dans « Les déchets » |
-| Littoral, domaine public maritime, protection du littoral | futur volume « Habitat / logement » (tutelle Équipement/Habitat) | une ligne de mention, sans section propre |
-| Transition énergétique, prix de l'énergie | « La compensation » et « La fiscalité » | une phrase et un lien ; aucun chapitre propre |
-
-: Les sujets voisins et le livre qui les expose {#tbl-env-voisinage}
+{{< include _gen/overview-adjacent.md >}}

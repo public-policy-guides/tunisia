@@ -1,9 +1,9 @@
 # Présentation {#sec-industrie-presentation}
 
-Ce livre décrit l'industrie manufacturière et les mines du point de vue de l'action publique : ce qu'elles produisent et ce qu'elles pèsent dans la valeur ajoutée, les institutions et les entreprises publiques qui y opèrent, ce que l'État y dépense et y prélève, et ce qu'en disent les rapports et les études. Le raffinage du pétrole est exposé dans « L'énergie » ; les régimes d'incitation à l'investissement, dans « La fiscalité ».
+Ce livre décrit l'industrie manufacturière et les mines du point de vue de l'action publique : ce qu'elles produisent et ce qu'elles pèsent dans la valeur ajoutée, les institutions et les entreprises publiques qui y opèrent, ce que l'État y dépense et y prélève, et ce qu'en disent les rapports et les études.
 
 ::: {.callout-note}
-Ce volume est une **ébauche** : sa trame et ses premières séries sont établies, sa rédaction reste à faire. Il n'existe pour l'instant qu'en français.
+Ce volume est une **ébauche** : sa trame et ses premières séries sont établies. Il n'existe pour l'instant qu'en français.
 :::
 
 <!-- TODO (rédacteur) : première rédaction. Matière disponible dans l'entrepôt de données :
@@ -11,17 +11,24 @@ Ce volume est une **ébauche** : sa trame et ses premières séries sont établi
      branche, quinze éditions, bases 1997 et 2015 séparées (cnat-fbcf, en attente de fusion dans
      tunisia-data) ; fiches et états financiers des entreprises publiques du chapitre déplacé. -->
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-industrie-plan}
+
+- @sec-industrie-institutions — La tutelle de l'industrie et des mines et les agences de la branche ; le chapitre, en ébauche, en pose la trame.
+- @sec-ep-industrie — Les sept entreprises publiques de l'industrie et des mines — la Compagnie des phosphates de Gafsa, le Groupe chimique tunisien, El Fouladh, les Ciments de Bizerte, les Ciments d'Oum El Kélil, la SNCPA et l'Agence foncière industrielle —, chacune avec sa naissance, son statut, ses comptes, sa dette et ce que l'État lui verse. De 1959 à 2013, l'État y entre au capital puis convertit en capital ses créances sur elles ; seules El Fouladh et les Ciments de Bizerte publient des comptes contrôlés par des commissaires aux comptes.
+- @sec-industrie-depense — Les flux entre le budget de l'État et la branche : transferts aux entreprises publiques de l'industrie et des mines, garanties accordées à leurs emprunts et dividendes perçus ; le chapitre, en ébauche, en pose la trame.
+- @sec-industrie-etudes — Les rapports publics et les études sur la branche, chacun avec sa méthode ; le chapitre, en ébauche, en pose la trame.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## Le périmètre {#sec-industrie-perimetre}
 
 Le livre suit sept branches de la nomenclature agrégée des comptes de la nation de l'INS : les industries agro-alimentaires ; le textile, l'habillement et le cuir ; les industries chimiques ; les autres produits minéraux non métalliques (matériaux de construction, céramique, verre) ; les industries mécaniques et électriques ; les industries diverses ; l'extraction des produits miniers [@ins-cnat-2015]. Le raffinage du pétrole, l'extraction du pétrole et du gaz, l'électricité et le gaz relèvent de « L'énergie ».
-
-## Plan {#sec-industrie-plan}
-
-1. **La branche en chiffres** ([section](#sec-industrie-chiffres)) : valeur ajoutée, investissement, emploi.
-2. **Les institutions** ([chapitre](./_institutions.html#sec-industrie-institutions)) : la tutelle et les agences de la branche.
-3. **Les entreprises publiques de l'industrie et des mines** ([chapitre](./_industrie.html#sec-ep-industrie)) : la CPG, le Groupe chimique tunisien, El Fouladh, les cimenteries, la SNCPA, l'Agence foncière industrielle.
-4. **La dépense publique** ([chapitre](./_depense.html#sec-industrie-depense)).
-5. **Rapports et études** ([chapitre](./_etudes.html#sec-industrie-etudes)).
 
 ## La branche en chiffres {#sec-industrie-chiffres}
 
@@ -52,16 +59,3 @@ La série ne commence qu'en 2020 parce qu'elle est tirée de la banque de donné
 
 <!-- TODO (données) : valeur ajoutée par branche en base 1997 ; FBCF des entreprises par branche
      (cnat-fbcf, après fusion) ; emploi par branche. -->
-
-## Ce que d'autres livres traitent {#sec-industrie-voisinage}
-
-Un dispositif vit dans un seul livre ; celui-ci en reçoit une phrase et un lien.
-
-| Sujet | Domicile | Ce que ce livre en reçoit |
-|---|---|---|
-| Statut des entreprises publiques, transferts, garanties, cessions (ensemble des entreprises) | « Les entreprises publiques » | des liens depuis le chapitre des entreprises de l'industrie |
-| Régimes d'incitation à l'investissement | « La fiscalité », [chapitre des régimes d'incitation](../fiscalite/_regimes_incitation.html) | un lien |
-| Raffinage du pétrole, énergie | « L'énergie » | un lien |
-| Dépollution industrielle | « L'environnement », [chapitre « La dépollution et les fonds »](../environnement/_depollution.html#sec-env-depollution) | un lien |
-
-: Les sujets voisins et le livre qui les expose {#tbl-industrie-voisinage}
