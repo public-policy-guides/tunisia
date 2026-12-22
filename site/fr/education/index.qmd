@@ -2,7 +2,22 @@
 
 Ce livre suit **l'éducation comme service de l'État** : un enseignement public gratuit, obligatoire pour une tranche d'âge, que l'État complète par des aides réservées aux élèves et aux étudiants. Pour chaque dispositif, il dit qui y a droit, ce qu'il apporte, qui le finance et quel texte le fonde ; il suit ensuite ce que l'État dépense pour l'ensemble.
 
-Plusieurs sujets voisins ont leur place dans d'autres livres. L'[aide de rentrée scolaire et universitaire de l'Amen social](../prestations_sociales/_non_contributives.html#sec-nc-aides) est exposée dans le livre « Prestations sociales », l'[abonnement scolaire et universitaire de transport](../compensation/_transport.html#sec-compensation-transport-scolaire) dans « La compensation », la [taxe de formation professionnelle](../cotisations_sociales/_prelevements_salaires.html#sec-cot-tfp) dans « Cotisations sociales ». Le [tableau de voisinage](#sec-educ-voisinage) donne la liste complète, avec ce que ce livre en dit.
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-education-plan}
+
+- @sec-educ-histoire — Les lois du système éducatif dans l'ordre des dates : l'école ouverte à tous en 1958, l'obligation scolaire de six à seize ans imposée en 1991, la loi d'orientation de 2002 et l'obligation de formation de 2017, puis le Conseil supérieur de l'éducation et de l'enseignement de 2024 et les effectifs d'élèves et d'étudiants de 1995 à 2024. La gratuité est de principe depuis 1958 ; des droits d'inscription existent depuis 1991.
+- @sec-educ-scolaire — L'état du droit scolaire en octobre 2026 — obligation jusqu'à seize ans, gratuité, année préparatoire, cycles, langues, enseignement privé — puis, dans l'ordre du parcours de l'élève, le préscolaire, les examens et l'orientation, les passages et abandons au premier cycle, les cours particuliers et la vie scolaire, avec les textes de 1958 à 2025.
+- @sec-educ-formation-professionnelle — La formation professionnelle initiale refondue par quatre lois du 17 février 1993, organisée en trois cycles avec des passerelles par la loi de 2008, et obligatoire jusqu'à dix-huit ans depuis 2017 pour qui n'est ni scolarisé ni inséré ; la classification nationale des qualifications, les établissements privés et le chèque-formation.
+- @sec-educ-superieur — L'enseignement supérieur, troisième ordre du système éducatif depuis la loi de 1958 : la première loi d'organisation de 1969, les trois cycles de 1976, les universités régionales de 1986, les lois de 1989 et de 2008 et le système licence-mastère-doctorat ; puis l'accès et l'orientation, les établissements, les diplômes et la formation pratique des étudiants.
+- @sec-educ-aides — Les aides aux élèves — bourses scolaires depuis 1966, restauration et foyers — et aux étudiants — bourse nationale depuis 1957, prêt universitaire, restauration et logement —, les frais des familles et leur exonération. La condition de ressources, d'abord chiffrée en dinars, est rattachée au SMIG en 1992 pour l'exonération des droits d'inscription, puis en 2009 pour la bourse nationale.
+- @sec-educ-depense — Ce que l'État dépense pour l'éducation : de 28,8 % de ses dépenses de gestion et de développement hors dette en 2009 à 20,3 % en 2023, et entre 5,6 % et 6,8 % du PIB de 2010 à 2023 ; puis la dépense par ministère, par nature, par programme, les enseignants et la masse salariale, la dépense des communes et celle des ménages. Les rapports de l'UNESCO-UIS et de la Banque mondiale et une étude d'incidence de 2010 suivent, à part.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
 
 ## Vue d'ensemble {#sec-educ-vue-ensemble}
 
@@ -24,44 +39,13 @@ L'État scolarise gratuitement dans l'enseignement public, rend l'enseignement [
 
 : Les dispositifs de l'éducation, leur public, leur financeur et leurs textes fondateurs {#tbl-educ-carte}
 
-L'aide de l'État passe par deux voies. La première est un service en nature : l'enseignement lui-même, le repas de la cantine ou du restaurant universitaire, le lit du foyer ou de la cité. La seconde est un transfert en argent ou en crédit : la bourse, le prêt, l'exonération des droits d'inscription. Une partie des aides versées au titre de la scolarité relève d'instruments généraux — l'aide sociale, le transport, l'impôt sur le revenu — et se trouve dans d'autres livres (@sec-educ-voisinage).
+L'aide de l'État passe par deux voies. La première est un service en nature : l'enseignement lui-même, le repas de la cantine ou du restaurant universitaire, le lit du foyer ou de la cité. La seconde est un transfert en argent ou en crédit : la bourse, le prêt, l'exonération des droits d'inscription. Une partie des aides versées au titre de la scolarité relève d'instruments généraux — l'aide sociale, le transport, l'impôt sur le revenu — et se trouve dans d'autres livres (voir « Les sujets limitrophes », plus haut).
 
 L'Éducation et l'Enseignement supérieur, hors recherche scientifique, représentent 28,8 % des dépenses de gestion et de développement de l'État, hors dette, en 2009, et 20,3 % en 2023 (chiffre provisoire ; depuis 2019, la recherche de gestion, que la source ne sépare plus du supérieur, y est comprise) [@ins-annuaire-statistique]. Rapportée au PIB (base 2015 de l'INS, années 2010 à 2014 rétropolées par l'INS), leur dépense passe de 5,8 % en 2010 à 6,1 % en 2023, chiffre provisoire lui aussi, avec un maximum de 6,8 % en 2020 [@ins-annuaire-statistique; @ins-cnat-2015]. La [dépense d'éducation](./_depense.html#sec-educ-depense-vue) en donne la série complète et son périmètre.
 
-## Ce que d'autres livres traitent {#sec-educ-voisinage}
-
-Un dispositif propre à l'éducation est exposé dans ce livre ; une aide ou un prélèvement qui applique un instrument général à l'éducation l'est dans le livre de cet instrument. Le tableau ci-dessous donne le livre qui expose chaque sujet voisin, et la section de ce livre-ci qui le mentionne.
-
-| Sujet | Domicile | Mention dans ce livre |
-|---|---|---|
-| Aide de rentrée scolaire et universitaire de l'[Amen social](#g-amen-social) | « Prestations sociales », [les aides ponctuelles](../prestations_sociales/_non_contributives.html#sec-nc-aides) ; [montants par enfant](../prestations_sociales/_non_contributives.html#tbl-nc-rentree-scolaire) | [les aides servies par d'autres dispositifs](./_aides.html#sec-educ-aides-ailleurs) |
-| Abonnement scolaire et universitaire de transport | « La compensation », [l'abonnement scolaire et universitaire](../compensation/_transport.html#sec-compensation-transport-scolaire) | [les aides servies par d'autres dispositifs](./_aides.html#sec-educ-aides-ailleurs) |
-| Taxe de formation professionnelle | « Cotisations sociales », [la taxe de formation professionnelle](../cotisations_sociales/_prelevements_salaires.html#sec-cot-tfp) ; « Le marché du travail », [le fonds de la formation](../marche_travail/_politiques_emploi.html#sec-mt-pe-fonds-formation) | [la formation professionnelle initiale](./_formation_professionnelle.html#sec-educ-formation-professionnelle) |
-| Agence de la formation professionnelle (1993) | « Le marché du travail », [la réforme de 1993](../marche_travail/_politiques_emploi.html#sec-mt-pe-reforme-1993) | [la formation professionnelle initiale](./_formation_professionnelle.html#sec-educ-formation-professionnelle) |
-| TVA sur la restauration des étudiants, des élèves et des apprenants | « Fiscalité », [les numéros de l'ancien tableau A](../fiscalite/_tva_tableaux.html#tbl-tva-tableau-a-origine) | [les aides servies par d'autres dispositifs](./_aides.html#sec-educ-aides-ailleurs) |
-| Déduction pour enfant étudiant, à l'impôt sur le revenu | « Fiscalité », [les déductions pour charges de famille](../fiscalite/_impot_revenu.html#sec-irpp-famille) | [les aides servies par d'autres dispositifs](./_aides.html#sec-educ-aides-ailleurs) |
-| Dépenses fiscales | « Fiscalité », [les dépenses fiscales](../fiscalite/_depenses_fiscales.html#sec-depenses-fiscales) | — |
-| Rémunération des agents publics | « Les rémunérations dans le secteur public », [le régime indiciaire](../remunerations_publiques/_regime_indiciaire.html#sec-regime-indiciaire) | — |
-| Entretien des écoles par les communes | « Les finances locales », [les compétences de la commune](../finances_locales/_competences.html#sec-fl-comp-commune) | [le périmètre et le stade des chiffres](./_depense.html#sec-educ-depense-perimetre) |
-| Prêt universitaire des caisses de sécurité sociale | ce livre | [le prêt des caisses](./_aides.html#sec-educ-prets-caisses) |
-| Répartition de la dépense d'éducation entre les ménages, par décile | ce livre | [les rapports extérieurs](./_depense.html#sec-educ-depense-rapports) et [les évaluations](./_depense.html#sec-educ-depense-evaluations), chaque étude avec sa méthode |
-
-: Les sujets voisins de l'éducation et le livre qui les expose {#tbl-educ-voisinage}
-
 <!-- TODO (rédacteur) : lacunes des livres voisins, à leur signaler et non à combler ici (fiche de plan § 1.1) : aucune section de « Rémunérations publiques » ne traite des enseignants (rémunération, indemnité des fournitures scolaires, prime de rentrée universitaire, décret gouv. n° 2018-904) ; le livre « Caisses » ne dit rien du prêt universitaire des caisses ; aucun livre de la redistribution n'existe pour l'incidence par décile ; aucune note ne relève de dépense fiscale propre à l'éducation. -->
 
-## Le plan du livre et les conventions de lecture {#sec-educ-lecture}
-
-Le livre compte six chapitres : les lois du système éducatif, l'enseignement scolaire, la formation professionnelle initiale, l'enseignement supérieur, les aides, la dépense.
-
-- [Le premier chapitre, consacré aux lois du système éducatif](./_histoire.html#sec-educ-histoire), suit, dans l'ordre des dates, l'école ouverte à tous en 1958, l'obligation de 1991, la loi d'orientation de 2002 et l'obligation de formation de 2017, puis le Conseil supérieur et les effectifs d'élèves et d'étudiants. Sa [vue d'ensemble](./_histoire.html#sec-educ-histoire-vue) porte la frise de l'ensemble : enseignement scolaire, obligation, enseignement supérieur, formation professionnelle initiale, Conseil supérieur et fonds, aides aux élèves et aux étudiants.
-- [Le chapitre de l'enseignement scolaire](./_scolaire.html#sec-educ-scolaire) donne l'état du droit en octobre 2026 — obligation, gratuité, année préparatoire, cycles, langues, privé — puis, dans l'ordre du parcours de l'élève, le préscolaire, les cycles et les langues, les examens et l'orientation, les passages et abandons, le privé, les cours particuliers et la vie scolaire, et réunit, date par date, les textes de l'enseignement scolaire.
-- [Le chapitre de la formation professionnelle initiale](./_formation_professionnelle.html#sec-educ-formation-professionnelle) expose ses cycles et ses diplômes depuis la loi de 2008, et l'obligation de se former jusqu'à dix-huit ans depuis 2017.
-- [Le chapitre de l'enseignement supérieur](./_superieur.html#sec-educ-superieur) suit le parcours de l'étudiant : les lois de 1989 et de 2008 et le système licence-mastère-doctorat, l'accès et l'orientation, les établissements, les diplômes et les études, la formation pratique, puis les textes.
-- [Le chapitre des aides aux élèves et aux étudiants](./_aides.html#sec-educ-aides) expose, pour chaque public, les bourses, la restauration, le logement, les prêts, les frais des familles et la contribution des étudiants.
-- [Le chapitre de la dépense d'éducation](./_depense.html#sec-educ-depense) donne ce que l'État dépense, de la part de ses dépenses et du PIB jusqu'aux ministères, à la nature des dépenses et aux personnels, puis la dépense des ménages ; les rapports extérieurs et les évaluations viennent ensuite, à part.
-
-Conventions :
+## Les conventions de lecture {#sec-educ-lecture}
 
 - **Dates.** La date retenue est la date d'effet quand le texte l'énonce, même antérieure à sa signature ; sinon, la date à laquelle il devient exécutoire. Avant 1993, c'est un jour franc après la publication au *Journal officiel*, donné en fourchette quand le fascicule couvre plusieurs jours ; de 1993 au 13 avril 2020, cinq jours après le dépôt du *Journal officiel* au siège du gouvernorat de Tunis, selon la loi n° 93-64 ; depuis le 14 avril 2020, le lendemain de la publication électronique, selon le décret-loi n° 2020-1 (art. 2).
 - **Année scolaire et année budgétaire.** L'année scolaire chevauche deux exercices : l'année 2012-2013 commence sur le budget de 2012 et s'achève sur celui de 2013.

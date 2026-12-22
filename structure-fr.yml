@@ -104,6 +104,11 @@ parties:
     - _regions.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Le milieu communal et la longue période des communes, volume: finances_locales, chapter: _histoire.qmd}
+    - {topic: Le compte reconstruit des administrations publiques, volume: synthese, chapter: _apu.qmd}
+    - {topic: Les banques publiques, volume: entreprises_publiques, chapter: _secteur_financier.qmd}
+    - {topic: Les primes aux zones de développement régional, volume: fiscalite, chapter: _regimes_incitation.qmd}
 - titre: II. Les activités productives
   resume: '*Le compte de production.* La valeur ajoutée des branches d''activité, et ce que l''État y verse,
     y finance ou y tarifie.'
@@ -129,6 +134,13 @@ parties:
     - _etudes.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Les prix administrés des céréales, des huiles, du lait et du sucre', volume: compensation, chapter: _produits_base.qmd}
+    - {topic: 'L''Office des céréales, l''ONH, l''OTD : statut et comptes', volume: entreprises_publiques, chapter: _offices.qmd}
+    - {topic: 'L''IRPP des exploitants agricoles, évaluation forfaitaire et déductions', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: Les cotisations et assiettes des régimes agricoles, volume: cotisations_sociales, chapter: _regimes.qmd}
+    - {topic: Les retraites des régimes agricoles de la CNSS, volume: retraites, chapter: _secteur_prive.qmd}
+    - {topic: Le salaire minimum agricole garanti (SMAG), volume: marche_travail, chapter: _salaire_minimum.qmd}
   # Volumes du précis portés le 2026-12-05 (option 1) : chapitres des entreprises publiques déplacés.
   # Place provisoire ; leur partie définitive suivra le plan A (docs/notes/portage-precis.md).
   - slug: transport
@@ -149,6 +161,12 @@ parties:
     - _rapports.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Le tarif du transport public, les abonnements, les gratuités et leur compensation', volume: compensation, chapter: _transport.qmd}
+    - {topic: 'Statut, comptes et dette des opérateurs ; concessions autoroutières et péages', volume: entreprises_publiques, chapter: _transports.qmd}
+    - {topic: La taxe de circulation et les taxes sur les véhicules, volume: fiscalite}
+    - {topic: 'Le transport urbain et scolaire, compétence des communes', volume: finances_locales, chapter: _competences.qmd}
+    - {topic: Le transport scolaire comme aide à la scolarité, volume: education, chapter: _aides.qmd}
   - slug: environnement
     titre: L'environnement
     resume: 'Ce que l''État dépense, prélève et tarifie pour l''assainissement des eaux usées, la gestion
@@ -164,6 +182,13 @@ parties:
     - _depollution.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: La taxe pour la protection de l'environnement et les taxes affectées, volume: fiscalite, chapter: _taxes_fonds_speciaux.qmd}
+    - {topic: La prime de dépollution du code d'incitation aux investissements, volume: fiscalite, chapter: _regimes_incitation.qmd}
+    - {topic: 'L''ONAS et la SONEDE : statut, comptes, dette ; prix de l''eau potable', volume: entreprises_publiques, chapter: _eau_communications.qmd}
+    - {topic: La propreté communale et la collecte des déchets ménagers, volume: finances_locales, chapter: _competences.qmd}
+    - {topic: La redevance d'enlèvement des déchets non ménagers, volume: finances_locales, chapter: _taxes_redevances.qmd}
+    - {topic: La transition énergétique et le prix de l'énergie, volume: energie}
   - slug: industrie
     titre: L'industrie et les mines
     resume: 'L''industrie manufacturière et les mines vues de l''action publique : leur valeur ajoutée,
@@ -177,6 +202,12 @@ parties:
     - _etudes.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Statut, transferts, garanties et cessions de l''ensemble des entreprises publiques', volume: entreprises_publiques}
+    - {topic: Les régimes d'incitation à l'investissement, volume: fiscalite, chapter: _regimes_incitation.qmd}
+    - {topic: Le raffinage du pétrole et l'extraction d'hydrocarbures, volume: energie, chapter: _energie.qmd}
+    - {topic: La dépollution industrielle et ses fonds, volume: environnement, chapter: _depollution.qmd}
+    - {topic: Le soutien à l'engrais acheté par l'agriculteur, volume: agriculture, chapter: _depense.qmd}
   - slug: energie
     titre: L'énergie
     resume: 'La branche de l''énergie vue de l''action publique : sa valeur ajoutée, les institutions et
@@ -190,6 +221,12 @@ parties:
     - _etudes.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Le prix et la subvention de l'électricité et du gaz, volume: compensation, chapter: _electricite_gaz.qmd}
+    - {topic: 'Le prix, la subvention et les recettes des carburants', volume: compensation, chapter: _carburants.qmd}
+    - {topic: Transferts et résultats des grandes entreprises publiques prises ensemble, volume: entreprises_publiques, chapter: _grandes_entreprises.qmd}
+    - {topic: L'extraction des phosphates, volume: industrie, chapter: _industrie.qmd}
+    - {topic: La dépollution industrielle et ses fonds, volume: environnement, chapter: _depollution.qmd}
   - slug: logement
     titre: Le logement et la construction
     resume: 'La construction vue de l''action publique : sa valeur ajoutée, les entreprises publiques de
@@ -202,6 +239,11 @@ parties:
     - _etudes.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Logement social, fonds de promotion du logement pour les salariés et programmes publics', volume: prestations_sociales, chapter: _logement_social.qmd}
+    - {topic: 'Fiscalité immobilière, donations et successions', volume: fiscalite, chapter: _patrimoine_immobilier.qmd}
+    - {topic: 'Statut, transferts et résultats de l''ensemble des entreprises publiques', volume: entreprises_publiques, chapter: _grandes_entreprises.qmd}
+    - {topic: Agence foncière industrielle, volume: industrie, chapter: _industrie.qmd}
 - titre: III. Les revenus du travail et de l'activité
   resume: '*La formation des revenus : compte d''exploitation, puis revenus de la propriété.* Les salaires
     et les rémunérations publiques, le revenu des entreprises individuelles et de l''informel, et les subventions
@@ -230,6 +272,12 @@ parties:
     - _annexe_conventions.qmd
     - _annexe_repertoire.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Cotisations sociales sur les salaires : assiette et taux', volume: cotisations_sociales, chapter: _assiette.qmd}
+    - {topic: Impôt sur le revenu retenu à la source sur les salaires, volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'Grilles, accords salariaux, durée du travail et jours fériés des agents publics', volume: remunerations_publiques, chapter: _regime_indiciaire.qmd}
+    - {topic: Congés de maternité et de paternité et prise en charge des travailleurs licenciés, volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: Pension minimale et revalorisation des pensions rapportées au salaire minimum, volume: retraites, chapter: _secteur_prive.qmd}
   - slug: remunerations_publiques
     titre: Les rémunérations dans le secteur public
     resume: Le périmètre du secteur public, puis, régime par régime, la construction de la rémunération
@@ -244,6 +292,13 @@ parties:
     annexes:
     - _glossaire.qmd
     - _references.qmd
+    adjacent_topics:
+    - {topic: 'Salaire minimum, conventions collectives et négociations du secteur privé', volume: marche_travail, chapter: _conventions.qmd}
+    - {topic: Assiette et répartition des taux de cotisation selon les régimes, volume: cotisations_sociales, chapter: _assiette.qmd}
+    - {topic: 'Pension des agents publics : rémunération de liquidation, durée de services, taux', volume: retraites, chapter: _secteur_public.qmd}
+    - {topic: Droits et prestations selon le risque et le régime, volume: prestations_sociales, chapter: _matrice.qmd}
+    - {topic: Retenue à la source de l'impôt sur le revenu, volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: Statut et comptes des entreprises publiques, volume: entreprises_publiques, chapter: _statut.qmd}
   - slug: informel
     titre: 'L''informel : définitions et mesures'
     resume: Le secteur informel, l'emploi informel et l'économie informelle selon la statistique internationale,
@@ -257,6 +312,11 @@ parties:
     - _couverture.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Salaire minimum et conventions collectives des salariés déclarés, volume: marche_travail, chapter: _notions.qmd}
+    - {topic: Cotisations des travailleurs non salariés et des salariés non déclarés, volume: cotisations_sociales}
+    - {topic: Régimes de sécurité sociale des non-salariés, volume: caisses}
+    - {topic: Aides sous condition de ressources, volume: prestations_sociales, chapter: _non_contributives.qmd}
   - slug: compensation
     titre: La compensation
     resume: 'La Caisse générale de compensation et les subventions aux prix — produits de base, carburants,
@@ -276,6 +336,11 @@ parties:
     - _incidence.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Prestations de l'assistance sociale sous condition de ressources, volume: prestations_sociales, chapter: _non_contributives.qmd}
+    - {topic: Taxe unique de compensation de transports routiers, volume: fiscalite}
+    - {topic: 'Statut, comptes et dettes de l''Office des céréales, de l''Office national de l''huile et de l''Office du commerce', volume: entreprises_publiques, chapter: _offices.qmd}
+    - {topic: 'Production d''électricité, énergies renouvelables et prix de rachat', volume: energie, chapter: _energie.qmd}
 - titre: IV. Impôts, cotisations et prestations
   resume: '*La distribution secondaire du revenu.* Ce que l''État, les collectivités et les caisses prélèvent
     sur les revenus, et ce qu''ils servent aux ménages en espèces : les impôts sur le revenu et le patrimoine,
@@ -311,6 +376,14 @@ parties:
     annexes:
     - _tva_tableaux.qmd
     - _glossaire.qmd
+    policies: [irpp]
+    founding: {irpp: irpp-1990}
+    adjacent_topics:
+    - {topic: Taux et assiettes des cotisations de sécurité sociale, volume: cotisations_sociales}
+    - {topic: 'Contribution sociale de solidarité : histoire du taux et affectation aux caisses', volume: caisses, chapter: _etat_caisses.qmd}
+    - {topic: Taxes locales sur les immeubles bâtis et les terrains non bâtis, volume: finances_locales, chapter: _impots_immeubles.qmd}
+    - {topic: Taxe sur les établissements (TCL) et taxe hôtelière, volume: finances_locales, chapter: _impots_activite.qmd}
+    - {topic: Contribution de 1989 à la Caisse générale de compensation et redevance de compensation de 2013-2014, volume: compensation, chapter: _reformes.qmd}
   - slug: finances_locales
     titre: Les finances locales
     resume: 'Les collectivités locales et ce qui les finance : les notions d''abord, puis les institutions,
@@ -327,6 +400,12 @@ parties:
     - _transferts.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Impôts d''État, y compris l''impôt foncier de 2014', volume: fiscalite, chapter: _impot_fortune.qmd}
+    - {topic: 'Impôt sur le revenu : notions communes avec la taxe sur les établissements', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'Impôt sur les sociétés : notions communes avec la taxe sur les établissements', volume: fiscalite, chapter: _impot_societes.qmd}
+    - {topic: Droits de mutation et plus-values immobilières, volume: fiscalite, chapter: _patrimoine_immobilier.qmd}
+    - {topic: Rémunération des agents des collectivités, volume: remunerations_publiques}
   - slug: cotisations_sociales
     titre: Cotisations sociales
     resume: 'Qui cotise, sur quelle assiette et à quel taux : le cadre commun, chaque branche des origines
@@ -346,6 +425,13 @@ parties:
     - _notations.qmd
     - _textes_modificatifs.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Caisses : statut, tutelle, comptes par régime, budget', volume: caisses}
+    - {topic: 'Contribution sociale de solidarité : assiette et calcul', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'Contribution sociale de solidarité : taux et affectation aux caisses', volume: caisses, chapter: _etat_caisses.qmd}
+    - {topic: 'Conditions et calcul des pensions, équilibre des régimes', volume: retraites}
+    - {topic: 'Prestations familiales, soins et autres prestations servies', volume: prestations_sociales}
+    - {topic: 'Emploi du FOPROLOS : logement social des salariés', volume: prestations_sociales, chapter: _logement_social.qmd}
   - slug: caisses
     titre: Les caisses de sécurité sociale
     resume: 'La CNSS, la CNRPS et la CNAM : les caisses dont elles procèdent depuis le Protectorat, leur
@@ -360,6 +446,13 @@ parties:
     annexes:
     - _chronologie.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Taux et assiettes des cotisations, branche par branche', volume: cotisations_sociales}
+    - {topic: Pensions servies et équilibre propre à chaque régime, volume: retraites}
+    - {topic: Prestations servies par les caisses, volume: prestations_sociales}
+    - {topic: 'Assistance non contributive (aide aux familles nécessiteuses, Amen social)', volume: prestations_sociales, chapter: _non_contributives.qmd}
+    - {topic: 'Contribution sociale de solidarité : assiette et calcul', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'Assurance maladie : couverture et dépense de soins', volume: sante, chapter: _couverture.qmd}
   - slug: retraites
     titre: Retraites
     resume: 'La pension, dans le secteur public et dans le secteur privé : qui y a droit, comment elle
@@ -371,6 +464,12 @@ parties:
     - _regard_banque_mondiale.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Taux, assiette et partage des cotisations de retraite', volume: cotisations_sociales, chapter: _pensions.qmd}
+    - {topic: 'Capital-décès du secteur public, indemnités familiales des actifs, rente d''accident du travail des agents publics', volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: 'Statut des caisses, séparation de leurs comptes par régime, comptes d''ensemble', volume: caisses}
+    - {topic: 'Rémunération des agents publics, sur laquelle la pension est liquidée puis réajustée', volume: remunerations_publiques, chapter: _regime_indiciaire.qmd}
+    - {topic: Cotisation forfaitaire du régime des étudiants, volume: cotisations_sociales, chapter: _regimes.qmd}
   - slug: prestations_sociales
     titre: Prestations sociales
     resume: 'Les prestations autres que les pensions, en espèces et en nature : celles que servent les
@@ -387,6 +486,13 @@ parties:
     annexes:
     - _annexe_circulaire_42.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Les pensions, régime par régime', volume: retraites}
+    - {topic: 'Les cotisations qui financent les régimes, dont la contribution au fonds de promotion du logement pour les salariés', volume: cotisations_sociales}
+    - {topic: 'Les organismes, leurs comptes et leur budget', volume: caisses}
+    - {topic: 'Les subventions aux prix des produits de base, des carburants et du transport', volume: compensation}
+    - {topic: 'La contribution au Fonds national d''amélioration de l''habitat, adossée à la taxe sur les immeubles bâtis', volume: finances_locales, chapter: _impots_immeubles.qmd}
+    - {topic: 'Statut, capital et comptes des sociétés et agences publiques du logement', volume: logement, chapter: _habitat.qmd}
 - titre: V. Santé et éducation
   resume: '*La redistribution du revenu en nature.* Les transferts sociaux en nature : les soins et l''enseignement
     que l''État fournit ou rembourse.'
@@ -407,6 +513,11 @@ parties:
     - _medecine_ville.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Le droit aux soins : qui est couvert, par quelle voie, à quel prix', volume: prestations_sociales, chapter: _soins.qmd}
+    - {topic: Les indemnités en espèces pendant la maladie et la maternité, volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: Les cotisations d'assurance maladie, volume: cotisations_sociales, chapter: _maladie.qmd}
+    - {topic: Les comptes des caisses de sécurité sociale, volume: caisses, chapter: _comptes_longue_periode.qmd}
   - slug: education
     titre: L'éducation et la formation
     resume: 'L''enseignement public comme dépense de l''État et comme droit : l''histoire des lois du
@@ -423,6 +534,13 @@ parties:
     - _depense.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Aide de rentrée scolaire et universitaire de l'Amen social, volume: prestations_sociales, chapter: _non_contributives.qmd}
+    - {topic: Abonnement scolaire et universitaire de transport, volume: compensation, chapter: _transport.qmd}
+    - {topic: Taxe de formation professionnelle, volume: cotisations_sociales, chapter: _prelevements_salaires.qmd}
+    - {topic: Déduction pour enfant étudiant à l'impôt sur le revenu, volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'Rémunération des agents publics, dont les enseignants', volume: remunerations_publiques, chapter: _regime_indiciaire.qmd}
+    - {topic: Entretien des écoles par les communes, volume: finances_locales, chapter: _competences.qmd}
 - titre: VI. Consommer et épargner
   resume: '*L''utilisation du revenu.* Ce que les ménages consomment et épargnent.'
   volumes:
@@ -434,6 +552,11 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Prix administrés et subventions des produits de base et de l'énergie, volume: compensation}
+    - {topic: Incidence des prélèvements et des transferts selon le niveau de vie, volume: synthese, chapter: _redistribution.qmd}
+    - {topic: 'Soins remboursés et médicaments, prestations sociales en nature', volume: sante}
+    - {topic: 'Enseignement, service individuel non marchand', volume: education}
 - titre: VII. L'investissement et les entreprises publiques
   resume: '*L''accumulation : compte de capital et compte financier.* L''investissement, et les entités
     publiques qui détiennent le capital.'
@@ -488,6 +611,12 @@ parties:
     - _annexe_registre.qmd
     - _annexe_couverture.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'Les comptes de la CNSS, de la CNRPS et de la CNAM, comprises dans les totaux de ce volume', volume: caisses}
+    - {topic: 'La compensation des produits de base, des carburants et de l''électricité versée par des entreprises publiques', volume: compensation}
+    - {topic: La subvention du transport public et les tarifs, volume: compensation, chapter: _transport.qmd}
+    - {topic: 'Statuts, grilles et augmentations des agents des entreprises publiques', volume: remunerations_publiques}
+    - {topic: 'Les impôts et droits de douane versés par les entreprises publiques, impôt par impôt', volume: fiscalite}
 # Partie provisoire (portage du précis, lot C) : volumes du précis que la chaîne des comptes cite.
 # Leur place définitive suivra le plan A (par les comptes) : voir docs/notes/portage-precis.md.
   - slug: investissement
@@ -498,6 +627,11 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Régimes d'incitation à l'investissement, volume: fiscalite, chapter: _regimes_incitation.qmd}
+    - {topic: 'Entreprises publiques, leurs comptes et leur investissement', volume: entreprises_publiques}
+    - {topic: Investissement des ménages dans leur logement et branche de la construction, volume: logement}
+    - {topic: Formation brute de capital fixe des branches de l'énergie, volume: energie}
 - titre: VIII. Les échanges avec l'étranger
   resume: '*Le reste du monde.* Ce que le pays échange avec l''extérieur.'
   volumes:
@@ -509,6 +643,10 @@ parties:
     - index.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Droits de douane, volume: fiscalite, chapter: _droits_douane.qmd}
+    - {topic: Régimes des entreprises totalement exportatrices (offshore), volume: fiscalite, chapter: _regimes_incitation.qmd}
+    - {topic: Gaz algérien du gazoduc et approvisionnement de la STEG, volume: compensation, chapter: _carburants.qmd}
 - titre: IX. La vue d'ensemble
   resume: '*La synthèse.* Où les instruments se rencontrent : la redistribution d''ensemble et l''état de
     l''art.'
@@ -530,6 +668,12 @@ parties:
     - _etat_art.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: Incidence des seules subventions aux prix, volume: compensation, chapter: _incidence.qmd}
+    - {topic: 'Les impôts, un à un', volume: fiscalite}
+    - {topic: Les cotisations sociales, volume: cotisations_sociales}
+    - {topic: Les comptes des caisses de sécurité sociale, volume: caisses, chapter: _comptes_longue_periode.qmd}
+    - {topic: Les finances des collectivités locales, volume: finances_locales}
 # Plans (pages de plan et sélecteur engendrés par ppg-structure). Le plan par les comptes
 # reprend les parties ci-dessus ; le plan thématique range les mêmes volumes autrement.
 plans:

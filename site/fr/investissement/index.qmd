@@ -6,6 +6,23 @@ Ce livre décrira l'investissement : la formation brute de capital fixe par sect
 Ce volume est une **ébauche** : une première série est versée, la rédaction reste à faire. Il n'existe pour l'instant qu'en français.
 :::
 
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-investissement-plan}
+
+Le volume tient en cette page, en quatre sections.
+
+- @sec-invest-secteurs — La formation brute de capital fixe par secteur institutionnel de 2005 à 2025, en deux segments que l'INS ne raccorde pas, base 1997 jusqu'en 2017 et base 2015 depuis 2015. En base 2015, celle des sociétés non financières passe de 8 016,9 millions de dinars en 2015 à 11 338,6 en 2025, celle des administrations publiques de 4 622,0 à 5 769,2.
+- @sec-invest-apu-domaine — La formation brute de capital fixe des administrations publiques par domaine, branches marchandes et équipements collectifs, de 2015 à 2023.
+- @sec-invest-etat — Les dépenses d'équipement de l'État par rubrique, de 4 798,9 millions de dinars en 2015 à 9 147,0 en 2023, en regard de la formation brute de capital fixe et des transferts en capital de l'administration centrale ; la hausse de 2021 tient au financement public et aux investissements sur emprunts extérieurs, quand la formation brute de capital fixe de l'administration centrale baisse.
+- @sec-invest-transferts-capital — Les aides à l'investissement et les autres transferts en capital versés par l'État, dans les comptes de la nation.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
+
 ## La FBCF par secteur institutionnel {#sec-invest-secteurs}
 
 La @fig-invest-secteurs donne la formation brute de capital fixe par secteur institutionnel de 2005 à 2025, en deux segments jamais raccordés : la base 1997 jusqu'en 2017, la base 2015 depuis 2015 [@ins-cnat-2015].
@@ -46,7 +63,7 @@ print("\n: FBCF des administrations publiques par domaine, base 2015, 2015-2023 
 
 ### Le cadre budgétaire {#sec-invest-etat-cadre}
 
-À rédiger : la nature « dépenses de développement » (investissements directs, financement public, prises de participation) dans la nomenclature budgétaire, et les textes qui la fixent.
+<!-- TODO (rédacteur) : rédiger la nature « dépenses de développement » (investissements directs, financement public, prises de participation) dans la nomenclature budgétaire, et les textes qui la fixent. -->
 
 <!-- TODO (rédacteur) : cadre budgétaire des dépenses d'équipement ; sources à verser. Backlog : docs/notes/backlog-precis.md. -->
 
@@ -82,20 +99,10 @@ La hausse de 2021 (+1 472,8 millions de dinars) tient au financement public (+1 
 
 ### Le cadre budgétaire {#sec-invest-transferts-capital-cadre}
 
-À rédiger : les aides à l'investissement (D.92) et les autres transferts en capital (D.99) versés par l'État, et les textes qui les régissent.
+<!-- TODO (rédacteur) : rédiger les aides à l'investissement (D.92) et les autres transferts en capital (D.99) versés par l'État, et les textes qui les régissent. -->
 
 ### Dans les comptes {#sec-invest-transferts-capital-comptes}
 
 {{< include ../encadres-comptes/transferts-capital-etat.md >}}
 
 <!-- TODO (rédacteur) : domicile des aides à l'investissement (régimes d'incitation, fiscalité) et des dotations en capital aux entreprises publiques (volume des entreprises publiques) ; rattachement à D.9 à décider avec le plan par opération. Backlog. -->
-
-## Ce que d'autres livres traitent {#sec-invest-voisinage}
-
-| Sujet | Domicile | Ce que ce livre en reçoit |
-|---|---|---|
-| Régimes d'incitation à l'investissement | « La fiscalité », [chapitre des régimes d'incitation](../fiscalite/_regimes_incitation.html) | un lien |
-| Entreprises publiques, leurs comptes et leur investissement | « Les entreprises publiques » | un lien |
-| FBCF des branches | volumes de branche (« L'énergie »…) | un lien |
-
-: Les sujets voisins et le livre qui les expose {#tbl-invest-voisinage}

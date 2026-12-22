@@ -2,7 +2,38 @@
 
 Une [entreprise publique](#g-entreprises-publiques) est, en droit tunisien, une société dont l'État et les autres personnes publiques détiennent plus de la moitié du capital, ou un établissement public non administratif inscrit sur une liste fixée par décret. Ce volume expose la relation financière entre l'État et ces entreprises : ce que le budget leur verse, ce que l'État garantit de leur dette, ce que l'État et elles se doivent, ce qu'elles lui versent, et ce que l'État a tiré de leur cession.
 
-::: {.callout-note title="Trois familles de chiffres, tenues séparées"}
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-entreprises-publiques-plan}
+
+- @sec-ep-statut — Le périmètre des entreprises publiques, la tutelle et le contrôle que l'État exerce sur elles et l'information qu'il reçoit sur leurs comptes, de la mise en place de 1969-1987 à l'état du droit.
+- @sec-ep-transferts — Ce que le budget de l'État verse à l'ensemble des entreprises publiques et des établissements publics non administratifs : 6,9 milliards de dinars en 2017 et 17,1 milliards en 2023, soit de 25,1 % à 35,2 % de ses dépenses hors service de la dette et de 6,7 % à 11,4 % du PIB. Ce total comprend les caisses de sécurité sociale, la compensation et les établissements d'enseignement et de culture.
+- @sec-ep-garanties-prets — Les garanties de l'État et la dette garantie, prêt par prêt, dont l'encours passe de 11,3 milliards de dinars fin 2016 à 21,4 milliards fin 2023 ; le plafond des garanties et des prêts du Trésor que fixe la loi de finances de 1958 à 2026 ; les dettes et créances croisées que 42 entreprises déclarent fin 2023.
+- @sec-ep-dividendes — La part de l'État dans les bénéfices de ses entreprises, de 98 à 333 millions de dinars par exercice de 2017 à 2022, et l'ensemble de leurs versements au budget, qui sont d'abord des impôts, avec la recette budgétaire des participations de 1983 à 2024.
+- @sec-ep-ceder — Les textes qui autorisent et organisent la cession des participations de l'État depuis 1987, les opérations de cession une à une depuis 1998 et leurs recettes : du 31 décembre 1987 au 31 janvier 2009, l'État privatise ou restructure 217 entreprises, et les cessions lui rapportent 6,0 milliards de dinars courants de 1987 à 2009.
+- @sec-ep-restructuration — Les instruments d'assainissement sans cession : le fonds de restructuration créé en 1986 et ouvert en 1990 aux entreprises à participations publiques, la reprise par l'État des dettes bancaires d'entreprises à liquider ou à privatiser en 1999, la recapitalisation des banques publiques et la reprise de dettes de Tunisair et des sociétés de transport de 2013 à 2019.
+- @sec-ep-cotees — Les actionnaires et le capital des sociétés à participation publique cotées à la Bourse de Tunis : au printemps 2026, l'État détient directement de 32,19 % à 79,81 % du capital de huit d'entre elles ; le capital de la STB, de la BH et de la BNA depuis leur constitution, leurs résultats et leurs filiales.
+- @sec-ep-lp-entreprises — Les transferts du budget et les résultats nets, de 2017 à 2022, d'une douzaine des entreprises publiques qui pèsent le plus dans les comptes de l'État, avec la distinction entre transferts, subvention d'exploitation et dette envers l'État.
+- @sec-ep-energie-renvoi — Les entreprises publiques de l'énergie — STEG, ETAP, STIR, SNDP, SOTRAPIL et CTF — sont exposées dans le livre « L'énergie » ; ce chapitre y renvoie.
+- @sec-ep-transports — Les entreprises publiques de transport une à une — Tunisie Autoroutes, la Transtu, la SNCFT, le réseau ferroviaire rapide de Tunis, le métro léger de Sfax, Tunisair, l'ATTT, l'OACA, l'Office de la marine marchande et des ports, la CTN et les sociétés régionales de transport —, avec leur naissance, leur statut, leurs comptes, leur dette et leur emploi.
+- @sec-ep-offices — Les entreprises publiques qui tiennent un office ou un monopole — Office des céréales, Office national de l'huile, RNTA, Office du commerce, Régie des alcools, Manufacture des tabacs de Kairouan, Office des terres domaniales, Pharmacie centrale et SOTUMAG —, une par une.
+- @sec-ep-eau-communications — La SONEDE, l'ONAS, Tunisie Télécom et La Poste, avec pour chacune sa naissance et son statut, ses comptes, sa dette, sa subvention d'exploitation et son emploi.
+- @sec-ep-secteur-financier — Les entreprises publiques du secteur financier — STB, BH, BNA, BTE, BFPME, BTS, STAR, Caisse des prêts et de soutien des collectivités locales et Tunis Re —, avec leur capital, leurs comptes, leurs ratios prudentiels et leur emploi.
+- @sec-ep-habitat-renvoi — Les entreprises publiques de l'habitat et de l'équipement — AFH, SPROLS, SNIT, ARRU et SOGEMT — sont exposées dans le livre « Le logement et la construction » ; ce chapitre y renvoie.
+- @sec-ep-industrie-renvoi — Les entreprises publiques de l'industrie et des mines — CPG, GCT, El Fouladh, Ciments de Bizerte, Ciments d'Oum El Kélil, SNCPA et Agence foncière industrielle — sont exposées dans le livre « L'industrie et les mines » ; ce chapitre y renvoie.
+- @sec-ep-autres-entreprises — Tunisie Trade Net, seule entreprise publique qui ne relève d'aucun chapitre de secteur : sa naissance et son statut, ses comptes, sa dette, ses rapports annuels et l'opinion de ses commissaires aux comptes.
+- @sec-ep-emploi-comptes — Les effectifs et la masse salariale des entreprises publiques — de 96 000 à 100 000 agents de 2018 à 2022, hors secteur financier et caisses de sécurité sociale, dont les charges de personnel font 3,1 % à 3,4 % du PIB —, puis leurs résultats agrégés par édition du rapport, de 2017 à 2022.
+- @sec-ep-longue-periode — Les flux entre l'État et ses entreprises sur longue période, d'après les relevés de la privatisation (1987-2009), les rapports de la Cour des comptes sur la clôture du budget (2010-2024) et les annexes du ministère des Finances (2016-2024) : de 2010 à 2024, la part de l'État dans les profits de la Banque centrale prend le pas sur les bénéfices des entreprises et la cession de participations disparaît des recettes.
+- @sec-ep-etudes — Cinq documents qui donnent des chiffres d'ensemble, chacun avec sa méthode et sans raccord aux séries budgétaires : le Livre blanc de la Présidence du gouvernement de 2018, deux rapports de la Banque mondiale (2014, 2020), la consultation du FMI de 2021 et une étude de l'Institut tunisien de la compétitivité et des études quantitatives de 2010.
+- @sec-ep-liste — Les entreprises publiques nommées, liste après liste, de 1997 à 2021 : leur nombre passe de 123 en 1998 à 105 en 2002, puis reste entre 104 et 110 jusqu'en 2021 ; les entrées et les sorties, et les établissements publics considérés comme entreprises publiques.
+- @sec-ep-registre — Le Registre national des entreprises, créé par la loi n° 2018-52 du 29 octobre 2018, comme source du volume : ce qu'il est, ce que son portail montre sans compte et ce que le volume en tire.
+- @sec-ep-couverture — Pour chaque entreprise publique du volume, les sources détenues et les exercices couverts, par type d'entreprise et par exercice, dans une matrice engendrée à partir des données sources.
+
+{{< include _gen/overview-families.md >}}
+
+::: {.callout-note title="Les sources de chaque famille de chiffres, et leurs périmètres"}
 - **Les chiffres budgétaires** viennent d'abord : rapports du ministère des Finances annexés aux projets de loi de finances — sur les entreprises publiques, sur les transferts et les garanties, sur la dette publique —, et relevés de la Direction générale de la privatisation.
 - **Un rapport officiel de réforme**, le Livre blanc de la Présidence du gouvernement de mars 2018, donne des ratios dont il n'expose pas le calcul : il a sa section.
 - **Les études extérieures** — Banque mondiale, Fonds monétaire international (FMI), Institut tunisien de la compétitivité et des études quantitatives — ferment le volume, chacune avec sa méthode.
@@ -12,9 +43,7 @@ Aucun tableau ne réunit deux familles.
 **Les périmètres.** Aucune des séries budgétaires ne porte sur le même ensemble d'entreprises. Chaque tableau et chaque figure dit le sien : toutes les entreprises et tous les établissements publics non administratifs, ou un échantillon de 33 à 88 entreprises selon l'édition du rapport.
 :::
 
-::: {.callout-tip title="Vous connaissez ce domaine ? Relisez ce volume"}
-Cadres des entreprises publiques et de l'administration, universitaires, praticiens : votre relecture rend ce volume plus juste. Signaler une erreur — un chiffre, une date, une source, une formulation obscure — prend quelques minutes et n'exige **aucune compétence technique**. Voir [comment réagir et contribuer](../a-propos.html).
-:::
+{{< include _gen/overview-adjacent.md >}}
 
 ## Vue d'ensemble {#sec-ep-vue-ensemble}
 En 2023, le budget de l'État verse 17,1 milliards de dinars à l'ensemble des entreprises et établissements publics non administratifs, et l'État garantit 21,4 milliards de leur dette. À la fin de la même année, 42 entreprises déclarent que l'État leur doit 12,0 milliards et qu'elles lui doivent 11,2 milliards. Au titre de l'exercice 2022, dernier exercice arrêté, l'État reçoit 0,2 milliard de dinars de dividendes (@fig-ep-ensemble).
@@ -46,25 +75,6 @@ Les montants sont en millions de dinars courants (MD) ou en milliards de dinars 
 - **Qui y travaille.** De 96 000 à 100 000 agents de 2018 à 2022, hors secteur financier et hors caisses de sécurité sociale, sur 84 à 88 entreprises selon l'exercice ; leurs charges de personnel font 3,1 % à 3,4 % du PIB (@sec-ep-effectifs).
 - **Ce que l'État reçoit.** Sa part dans les bénéfices va de 98 à 333 millions de dinars par exercice de 2017 à 2022, soit de 0,08 % à 0,29 % du PIB (@sec-ep-dividendes). De 1987 à 2009, les cessions lui ont rapporté 6,0 milliards de dinars courants, dont 3,1 milliards en 2006 (@sec-ep-cessions).
 
-## Le plan du volume {#sec-ep-plan}
-
-Le volume compte dix-huit chapitres, regroupés ici en six parties, et deux annexes :
-
-- **I. Le statut.** Ce qu'est une entreprise publique, et la tutelle de l'État : le périmètre de 1969 à l'état du droit (@sec-ep-statut).
-- **II. L'État et les entreprises.** Les transferts du budget (@sec-ep-transferts) ; les garanties, les prêts et les arriérés, avec le plafond que la loi de finances fixe de 1958 à 2026 (@sec-ep-garanties-prets) ; les dividendes et les versements au budget (@sec-ep-dividendes) ; les cessions de participations (@sec-ep-ceder) ; la restructuration : le fonds de 1986, les dettes reprises et les banques publiques (@sec-ep-restructuration).
-- **III. Les entreprises.** Les transferts du budget et les résultats des entreprises qui pèsent le plus dans les comptes de l'État (@sec-ep-lp-entreprises) ; l'énergie : la STEG, l'ETAP, la STIR, la SNDP, la SOTRAPIL et la CTF ([chapitre « Les entreprises publiques de l'énergie » du livre « L'énergie »](../energie/_energie.html#sec-ep-energie)) ; les transports : Tunisie Autoroutes, la Transtu, la SNCFT, le réseau ferroviaire rapide de Tunis, le métro léger de Sfax, Tunisair, l'ATTT, l'OACA, l'Office de la marine marchande et des ports, la CTN et les sociétés régionales de transport de Sfax et de Bizerte (@sec-ep-transports) ; les offices et les monopoles : l'Office des céréales, l'Office national de l'huile, la RNTA, l'Office du commerce, la Régie des alcools, la Manufacture des tabacs de Kairouan, l'Office des terres domaniales et la Pharmacie centrale et la SOTUMAG (@sec-ep-offices) ; l'eau et les communications : la SONEDE, l'ONAS, Tunisie Télécom et La Poste (@sec-ep-eau-communications) ; le secteur financier : la STB, la BH, la BNA, la BTE, la BFPME, la BTS, la STAR, la CPSCL et Tunis Re (@sec-ep-secteur-financier) ; l'habitat et l'équipement : l'AFH, la SPROLS, la SNIT, l'ARRU et la SOGEMT ([chapitre « Les entreprises publiques de l'habitat et de l'équipement » du livre « Le logement et la construction »](../logement/_habitat.html#sec-ep-habitat)) ; l'industrie : la CPG, le GCT, El Fouladh, les Ciments de Bizerte, les Ciments d'Oum El Kélil, la SNCPA et l'AFI ([chapitre « Les entreprises publiques de l'industrie et des mines » du livre « L'industrie et les mines »](../industrie/_industrie.html#sec-ep-industrie)) ; Tunisie Trade Net (@sec-ep-autres-entreprises).
-- **IV. L'emploi et les comptes.** Les effectifs, la masse salariale et les résultats agrégés (@sec-ep-emploi-comptes).
-- **V. La longue période.** Les flux de clôture du budget de 2010 à 2024 et les années sans série budgétaire (@sec-ep-longue-periode).
-- **VI. Rapports et études.** Le Livre blanc de 2018 et les études extérieures (@sec-ep-etudes).
-
-## Les sujets limitrophes et le volume où ils se lisent {#sec-ep-perimetre}
-
-| Sujet limitrophe | Volume où il vit |
-|---|---|
-| Les comptes de la CNSS, de la CNRPS et de la CNAM, entreprises publiques au sens de la loi et comprises dans les totaux de ce volume | [« Les caisses de sécurité sociale »](../caisses/index.html) |
-| La [compensation](#g-compensation-des-prix) des produits de base, des carburants, de l'électricité et du transport, versée par des entreprises publiques : dépense, réformes, répartition entre les ménages | [« La compensation »](../compensation/index.html) |
-| La subvention du transport public et les tarifs | [« La compensation », chapitre « Le transport public »](../compensation/_transport.html#sec-compensation-transport) |
-| Les statuts, les grilles et les augmentations des agents des entreprises publiques | [« Les rémunérations publiques »](../remunerations_publiques/index.html) |
-| Les impôts et les droits de douane que versent les entreprises publiques, impôt par impôt | [« La fiscalité »](../fiscalite/index.html) |
-
-: Les sujets voisins des entreprises publiques et le volume qui les documente {#tbl-ep-voisinage}
+::: {.callout-tip title="Vous connaissez ce domaine ? Relisez ce volume"}
+Cadres des entreprises publiques et de l'administration, universitaires, praticiens : votre relecture rend ce volume plus juste. Signaler une erreur — un chiffre, une date, une source, une formulation obscure — prend quelques minutes et n'exige **aucune compétence technique**. Voir [comment réagir et contribuer](../a-propos.html).
+:::

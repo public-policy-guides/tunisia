@@ -4,11 +4,22 @@ Ce livre traite des **organismes** qui gèrent la sécurité sociale : les caiss
 
 Trois caisses publiques gèrent aujourd'hui la sécurité sociale : la [Caisse nationale de sécurité sociale](#g-cnss) (CNSS), instituée en 1960 [@loi60-30, art. 4], pour le secteur privé ; la [Caisse nationale de retraite et de prévoyance sociale](#g-cnrps) (CNRPS), formée en 1976 [@loi75-83-lf1976, art. 28], pour le secteur public ; la [Caisse nationale d'assurance maladie](#g-cnam) (CNAM), créée en 2004, pour l'assurance maladie des deux secteurs [@loi2004-71, art. 7].
 
-Le livre suit l'ordre suivant. Le premier chapitre retrace l'histoire de ces caisses, depuis les régimes et les organismes de l'époque du Protectorat jusqu'à la CNAM (@sec-caisses-panorama). Les suivants exposent le statut commun qui les régit et leur contrôle (@sec-caisses-statut), la séparation de leurs comptes par régime et l'équilibrage par la ventilation du taux global (@sec-caisses-regimes), la place de l'État (@sec-caisses-etat), et enfin les comptes qui permettent de les suivre dans la durée, avec ce que les textes laissent sans réponse (@sec-caisses-longue-periode). La chronologie des textes figure en annexe (@sec-caisses-chronologie).
+{{< include _gen/overview-policies.md >}}
 
-## Ce que ce livre traite et ne traite pas {#sec-caisses-perimetre}
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
 
-Le partage entre les livres suit une règle simple. Le livre [« Cotisations sociales »](../cotisations_sociales/index.html#sec-cot-perimetre) porte ce qui est **prélevé** : le taux et l'assiette de chaque branche, et leur histoire. Les livres [« Retraites »](../retraites/index.html) et [« Prestations sociales »](../prestations_sociales/index.html) portent ce qui est **servi**, et, pour les pensions, l'équilibre propre à chaque régime. Ce livre-ci porte les **caisses** : leur histoire, leur statut, leur tutelle, leur budget, la tenue de leurs comptes, la façon dont les textes rétablissent l'équilibre d'un régime, et ce que l'État attend d'elles ou leur apporte.
+## Le plan du volume {#sec-caisses-plan}
+
+- @sec-caisses-panorama — Les organismes d'où procèdent les caisses actuelles : avant 1956, des régimes distincts gérés chacun par son organisme — Société de prévoyance des fonctionnaires, caisses d'allocations familiales — ; de 1956 à 1960, leur regroupement en établissements publics nationaux, jusqu'à la CNSS de 1960 ; puis la lignée qui mène à la CNRPS en 1976, à la Caisse d'assurance vieillesse, invalidité et survivants de 1976 à 1994 et à la CNAM en 2004.
+- @sec-caisses-statut — Le statut commun aux trois caisses : des établissements publics dotés de la personnalité civile et de l'autonomie financière et tenus d'une comptabilité commerciale, forme fixée en 1960 pour la CNSS et reprise en 1975-1976 pour la CNRPS ; leur budget de gestion, leur tutelle et leur contrôle.
+- @sec-caisses-regimes — La règle de 1960 qui impose à une caisse un compte de compensation et un fonds de réserve par régime, son application aux régimes nouveaux, les réorganisations — la CAVIS, le projet de 1986, la CNAM — et l'équilibrage des régimes par la ventilation du taux global : pouvoir de ventiler, dotations initiales, transferts de points.
+- @sec-caisses-etat — Ce qui lie l'État aux caisses : l'emploi de leurs fonds, leurs emprunts et la garantie de l'État ; les concours qu'elles apportent au budget de l'État ; et l'État employeur, qui cotise pour ses agents, et financeur, qui affecte aux caisses depuis 2018 la contribution sociale de solidarité et, depuis le 1^er^ janvier 2026, une part du droit de timbre.
+- @sec-caisses-longue-periode — Les comptes des caisses dans la durée, d'après deux sources : la rétrospective financière de la CNSS, régime par régime, de 1990 à 2004, et les états financiers de la CNRPS de 2015 à 2018 ; puis les comptes d'ensemble de la CNSS de 2005 à 2023, ceux de l'ensemble des organismes de sécurité sociale de 2001 à 2025, les versements des caisses au budget de l'État de 1985 à 2005, et ce que les textes ne disent pas.
+- @sec-caisses-chronologie — Annexe : les textes qui ont créé, transformé ou réorganisé les caisses, du décret du 15 mars 1921 à nos jours, avec l'article et ce qui change.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
 
 ## Qui recouvre, qui sert {#sec-caisses-carte}
 

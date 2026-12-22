@@ -1,8 +1,24 @@
 # Présentation {#sec-prest-presentation}
 
-Les pensions sont l'objet du volume [« Retraites »](../retraites/index.html) ; les cotisations qui financent les régimes, du volume [« Cotisations sociales »](../cotisations_sociales/index.html) ; les organismes, leurs comptes et leur budget, du volume [« Les caisses de sécurité sociale »](../caisses/index.html) ; les subventions aux prix des produits de base, des carburants et du transport, du volume [« La compensation »](../compensation/index.html) ; la contribution au Fonds national d'amélioration de l'habitat, adossée à la taxe sur les immeubles bâtis, du volume [« Les finances locales »](../finances_locales/_impots_immeubles.html#sec-fl-immeubles-fnah).
-
 Ce volume traite des prestations sociales autres que les pensions. Il réunit celles que les caisses de sécurité sociale servent à leurs affiliés en contrepartie de cotisations — [prestations familiales](#g-prestations-familiales), indemnités de maladie et de maternité, soins et assurance maladie, [capital décès](#g-capital-deces), réparation des [accidents du travail](#g-accident-du-travail), protection des travailleurs ayant cessé leur travail pour des raisons économiques — et celles que l'État sert sans cotisation, sous [condition de ressources](#g-condition-de-ressources) : l'assistance sociale, du [programme national d'aide aux familles nécessiteuses](#g-pnafn) à l'[Amen social](#g-amen-social). Il présente aussi les aides au [logement social](#g-logement-social) : les prêts du [fonds de promotion du logement pour les salariés](#g-fonds-foprolos), financés par une contribution sur les salaires, et les programmes de logement financés par le budget de l'État. Il prend les régimes du côté de ce qu'ils servent, et non de ce qu'ils prélèvent.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-prestations-sociales-plan}
+
+- @sec-matrice-regimes — La matrice qui croise chaque population avec les prestations qui lui sont ouvertes, par l'une de deux voies : l'affiliation à un régime de sécurité sociale, contre cotisations, ou le classement d'un ménage parmi les catégories pauvres ou à revenu limité de l'Amen social. Le chapitre trace la frontière entre ces deux voies et dit comment un droit s'ouvre.
+- @sec-prest-familiales — Les allocations familiales des salariés du secteur privé, servies par la CNSS depuis le 1^er^ avril 1961 au taux de 18 %, 16 % et 14 % du salaire trimestriel plafonné selon le rang de l'enfant, jusqu'au troisième ; la majoration pour salaire unique de 1980 et la contribution aux frais de crèche de 1994, restées à leurs montants d'origine ; les indemnités à caractère familial du secteur public. La caisse verse 67,4 millions de dinars courants en 1990 et 70,1 millions en 2004.
+- @sec-prest-autres-risques — Les indemnités de maladie et de maternité, le décès, les accidents du travail et maladies professionnelles et la cessation d'activité pour raisons économiques ou technologiques, de la loi de 1960 aux congés communs de 2024. Le salarié du privé touche une indemnité journalière quand l'agent public garde son traitement ; de 1990 à 2004, les indemnités de maladie du régime des salariés non agricoles passent de 4,1 à 25,7 millions de dinars courants.
+- @sec-prest-soins — La construction du droit aux soins de 1951 à 2004, du régime de prévoyance des agents publics à l'assistance médicale, puis l'assurance maladie de base de la loi de 2004 et ses trois modalités de prise en charge (filière publique, filière privée, remboursement). Le chapitre dit ce qui reste à la charge de l'assuré, ce que l'assistance ouvre et ce qu'ajoutent les couvertures complémentaires.
+- @sec-prest-non-contributives — L'assistance sociale servie par le budget de l'État, du programme national d'aide aux familles nécessiteuses de 1986 à l'Amen social de la loi organique de 2019 : transfert monétaire permanent, aide médicale, allocations pour enfants et aides ponctuelles. Le ministère des Affaires sociales compte 242 833 allocataires du transfert mensuel en décembre 2018 et 337 199 en décembre 2023 ; les estimations des études sont présentées à part.
+- @sec-logement-social — Les prêts du fonds de promotion du logement pour les salariés depuis 1977, financés par une contribution sur les salaires, et les programmes financés par le budget de l'État : résorption des logements rudimentaires, programme spécifique pour le logement social de 2012, premier logement de 2017, opérateurs publics et location-vente. Les publics y sont définis en multiples du SMIG, de moins de 1 à 10 SMIG.
+- @sec-pf-circulaire-42 — Les annexes de la circulaire du Premier ministre n° 42 du 25 octobre 1996 : les quatre-vingt-un cas d'octroi de l'indemnité familiale et de l'indemnité pour salaire unique aux agents publics, rangés en sept situations familiales, et le modèle de déclaration de situation familiale.
+
+{{< include _gen/overview-families.md >}}
+
+{{< include _gen/overview-adjacent.md >}}
 
 ## Vue d'ensemble {#sec-prest-vue-ensemble}
 
@@ -60,19 +76,6 @@ Une [prestation monétaire](#g-prestation-monetaire) sert une somme ; une [prest
 La forme qualifie ce qui est servi au bénéficiaire, non son financement. La contribution aux frais de crèche est versée directement à la crèche pour la prise en charge de l'enfant : elle est ici une prestation non monétaire, même si son montant est fixé en argent [@loi94-88, art. 2-4].
 
 ::::
-
-## Les chapitres du volume {#sec-prest-chapitres}
-
-Le volume compte sept chapitres ; six suivent cette présentation.
-
-- **Qui est couvert : les régimes et les prestations** (@sec-matrice-regimes) : la matrice des régimes de sécurité sociale et de l'assistance sociale — qui reçoit quoi, à quel titre —, la frontière que les textes tracent entre les deux, et la manière dont un droit s'ouvre.
-- **Les prestations familiales** (@sec-prest-familiales) : les allocations familiales du secteur privé depuis 1961, la majoration pour salaire unique, la contribution aux frais de crèche et les indemnités à caractère familial du secteur public.
-- **Maladie, maternité, décès, accidents du travail, cessation d'activité pour raisons économiques** (@sec-prest-autres-risques) : pour chacun de ces risques, qui est couvert, à quelles conditions, pour quel montant et pendant combien de temps .
-- **Le droit aux soins : l'assurance maladie et l'assistance médicale** (@sec-prest-soins) : qui est couvert, par quelle voie (le régime de base de 2004, les soins d'un régime distinct, l'assistance médicale et l'Amen social, les couvertures complémentaires), à quel prix, et les textes article par article.
-- **L'assistance sociale : du programme d'aide aux familles nécessiteuses à l'Amen social** (@sec-prest-non-contributives) : le transfert monétaire mensuel, l'aide médicale, les allocations pour enfants et les aides ponctuelles ; puis ce que l'administration constate — allocataires et crédits — et, à part, ce que les études estiment.
-- **Le logement social : le fonds de promotion du logement pour les salariés et les programmes publics** (@sec-logement-social) : les prêts du fonds aux salariés depuis 1977, la résorption des logements rudimentaires et le Fonds national d'amélioration de l'habitat, le programme spécifique pour le logement social, le premier logement, le financement des opérateurs publics et la location-vente ; puis les prévisions et le suivi des ressources du fonds et, à part, les estimations d'une étude.
-
-Le glossaire complète le volume en annexe.
 
 ## Comment lire le volume {#sec-prest-guide-lecture}
 

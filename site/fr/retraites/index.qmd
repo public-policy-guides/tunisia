@@ -1,6 +1,18 @@
 # Présentation
 
-Ce livre traite de la **pension** : qui y a droit, à quel âge et après quelle durée, comment elle se calcule, quels planchers la protègent, ce qu'elle devient au décès de son titulaire et comment elle évolue une fois liquidée. Il prend les régimes du côté du droit qu'ils ouvrent. Le livre « Cotisations sociales » les prend du côté du prélèvement qui les finance, le livre « Prestations sociales » du côté des autres risques qu'ils couvrent ; les mêmes textes servent ainsi trois livres pour trois objets distincts.
+Ce livre traite de la **pension** : qui y a droit, à quel âge et après quelle durée, comment elle se calcule, quels planchers la protègent, ce qu'elle devient au décès de son titulaire et comment elle évolue une fois liquidée. Il prend les régimes du côté du droit qu'ils ouvrent.
+
+{{< include _gen/overview-policies.md >}}
+
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
+
+## Le plan du volume {#sec-retraites-plan}
+
+- @sec-secteur-public — Le régime des pensions civiles et militaires servi par la CNRPS, de la loi n° 59-18 (droits ouverts à compter du 1^er^ avril 1959) à la loi n° 85-12, en vigueur le 12 septembre 1985, et à ses réformes de 1988 à 2023, dont l'âge légal porté de 60 à 62 ans par la loi n° 2019-37. Le chapitre expose aussi les trois régimes spéciaux (membres du gouvernement, députés, gouverneurs), les magistrats, les militaires et l'équilibre du régime, mesuré par son taux de cotisation d'équilibre.
+- @sec-secteur-prive — Les régimes de pension de la CNSS : celui des salariés non agricoles, fondé sur le décret n° 74-499 en vigueur au 1^er^ janvier 1974, puis les salariés agricoles (loi n° 81-6), le régime complémentaire, les non-salariés et les régimes particuliers, jusqu'aux travailleuses agricoles en 2024. La pension y repose sur un salaire moyen de référence borné par une limite de calcul et revalorisé par référence au salaire minimum ; une vue d'ensemble compare les deux secteurs maillon par maillon.
+- @sec-banque-mondiale — Le constat que porte la Banque mondiale dans une note de décembre 2015 : des pensions représentant 5,1 % du PIB en 2011 pour des cotisations inférieures à 4 %, des régimes que la note juge financièrement non soutenables, et ses recommandations, présentées comme celles de la Banque.
+
+{{< include _gen/overview-families.md >}}
 
 ::: {.callout-note title="Trois conventions de lecture, retenues dans tout ce qui suit"}
 **1. L'ossature est le partage entre secteur public et secteur privé.** Il commande la caisse compétente, le texte applicable et la logique même de la pension : liquidée sur la dernière rémunération et réajustée sur la rémunération des actifs dans le secteur public (@sec-secteur-public), calculée sur un salaire de référence et revalorisée par référence au salaire minimum dans le secteur privé (@sec-secteur-prive). Les deux chapitres parcourent la même chaîne de maillons, exposée plus bas (@sec-chaine-commune) ; celui du secteur public la fait précéder de l'histoire du régime et de ses réformes.
@@ -9,6 +21,8 @@ Ce livre traite de la **pension** : qui y a droit, à quel âge et après quelle
 
 **3. La loi et la pratique de la caisse sont distinguées.** La Caisse nationale de retraite et de prévoyance sociale a établi un *Manuel de liquidation des pensions et accessoires*, document administratif interne daté du 19 décembre 2013, antérieur à la loi n° 2019-37 [@cnrps-manuel-liquidation-2013]. Ce document n'est pas une norme : ce qui en est tiré est présenté comme la pratique de la caisse à cette date, jamais comme la règle légale, et lorsque la loi et le manuel divergent, les deux versions sont exposées en regard.
 :::
+
+{{< include _gen/overview-adjacent.md >}}
 
 ## Présentation générale {#sec-presentation-generale}
 
@@ -231,16 +245,6 @@ Deux mécanismes relient enfin les régimes entre eux. La [validation des servic
 contenu (totalisation, proratisation, variantes de liquidation, abrogation de la loi de 1988)
 n'est aujourd'hui décrit que par le manuel de la CNRPS, pp. 78-82. TODO (rédacteur) : une fois
 ces textes lus, rédiger une section sur la coordination. -->
-
-### La frontière avec les autres livres
-
-Le [livre « Cotisations sociales »](../cotisations_sociales/_pensions.html#sec-cot-pensions) traite le financement des régimes : les taux de cotisation retraite, leur partage entre employeur et salarié, leur assiette et leur histoire. Ce livre-ci n'en reprend aucun taux. Il ne touche au prélèvement que là où celui-ci commande le droit à pension : l'assiette du régime complémentaire, définie comme la fraction du salaire qui excède la limite de calcul des prestations du régime légal ; les contributions afférentes à la péréquation, que la loi de finances pour 2002 met à la charge du retraité, l'employeur ne cotisant que pendant 36 mois ; ou encore la cotisation qui frappe la majoration de revalorisation dans le régime non agricole.
-
-Le livre « Prestations sociales » traite les autres risques couverts par les mêmes caisses. La frontière passe à l'intérieur de plusieurs dispositifs voisins de la pension. Le capital-décès du secteur public, versé au décès d'un agent ou d'un retraité, est une prestation distincte de la pension de réversion : ce livre-ci le signale, « Prestations sociales » l'expose. Les indemnités à caractère familial s'ajoutent à la pension de l'agent chargé de famille, dans les mêmes conditions que pour les agents en activité : ce livre-ci en donne les taux au titre des accessoires de la pension, « Prestations sociales » les décrit pour les actifs. La réparation des accidents du travail des agents publics, enfin, donne lieu à une rente compensatrice servie par la caisse, dont ce livre-ci ne dit que ce que la caisse en écrit et dont « Prestations sociales » expose le régime. Les primes complémentaires aux faibles pensions, que « Prestations sociales » mentionne parmi les dispositifs adjacents à l'assistance, ne sont pas traitées ici.
-
-Le livre [« Les caisses de sécurité sociale »](../caisses/index.html) traite les caisses elles-mêmes : leur statut, la séparation de leurs comptes par régime, la ventilation du taux global entre les branches et les comptes d'ensemble de chaque caisse. Ce livre-ci ne garde, pour les pensions, que l'équilibre propre à chaque régime.
-
-Le livre « Les rémunérations dans le secteur public » décrit enfin la rémunération dont procède la pension des agents publics : c'est sur les éléments permanents de cette rémunération que la pension est liquidée, puis réajustée par la péréquation.
 
 ## Synthèse historique {#sec-synthese-historique}
 
