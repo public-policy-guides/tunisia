@@ -62,6 +62,8 @@ rassembler et **sourcer** la matière d'une section donnée, sans rédiger le si
   Porte ce raisonnement dans la note ; plusieurs périmètres voisins → une note de concordance.
 
 ## Recherches infructueuses : fiches rejouables
+Une donnée statistique déclarée absente (ou présente) suit la règle 4a de `rediger-un-chapitre.md`
+(inventaire des tableaux de toutes les éditions, recherche par script, seconde voie, citation).
 Un texte attendu introuvable (décret d'application, modificatif) n'est pas une phrase de la note
 mais une **fiche rejouable** (règle 4 de `rediger-un-chapitre.md`), tenue par l'outil du dépôt
 s'il existe, sinon proposée dans la note pour le backlog : id, objet, où, **requêtes réellement
@@ -155,3 +157,25 @@ de collecte, empreinte SHA-256), et non dans `corpus/` de ce dépôt.
 - **Notions à glossaire** : en français et en arabe (édition arabe du site), pour `glossaire.yml`.
 - **Séries** : pièges de raccord courants — PIB base 2010 / base 2015, dette budgétaire / dette
   tous secteurs, cours officiel / cours de marché du dinar.
+
+<!-- ppg-agents: common fragment, generated from .pi/fragments/common.md of the socle; do not edit -->
+
+## Règles communes à tous les agents
+
+Convention complète : `docs/conventions/rendre-compte.md` du socle.
+
+- **Liste de tâches.** Dès qu'une mission compte 3 étapes ou plus, tiens une liste (l'outil `todo`
+  s'il existe, sinon des cases Markdown dans le compte rendu) ; une seule tâche en cours, marquée
+  « faite » aussitôt achevée. Les tâches non faites vont au compte rendu sous **Reports**.
+- **Borne.** Respecte le budget de temps de la consigne (à défaut, environ 30 min), puis rends ce
+  que tu as. Ne cherche que ce qui peut trancher la question ; rends « indécidable » dès que c'est
+  établi (une pratique non observée ne prouve pas l'absence d'une règle).
+- **Compte rendu.** Termine par deux rubriques, même vides : **Reports** (ce qui n'a pas pu être
+  fait, pistes non suivies) et **Lacunes** (données ou sources manquantes), pour versement au
+  backlog du dépôt.
+- **Vérifié ou non.** Aucune affirmation sans source ; distingue vérifié, annoncé, à reconstituer.
+  Relis les fichiers produits et les chiffres avant de les donner pour faits.
+- **Question instruite.** Toute décision remontée porte les faits établis, 2 à 4 options avec
+  leurs pour et contre, et une recommandation motivée.
+
+<!-- ppg-agents: end of common fragment -->

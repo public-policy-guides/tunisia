@@ -58,6 +58,10 @@ identifié ».
 
 ## Une recherche infructueuse ne se raconte pas (r. 4-6)
 
+Avant d'écrire qu'une donnée **n'est pas publiée** (ou qu'elle l'est), applique la règle 4a : inventaire
+complet des tableaux de toutes les éditions, recherche par script avec variantes, seconde voie ; une
+présence se cite par tableau, page et lignes, jamais d'après le seul texte de méthode.
+
 Le texte dit le **constat**, court et neutre, et sa **conséquence de droit** (« Ce décret n'est pas
 identifié ici. Le régime n'a donc, en l'état des textes identifiés, ni taux ni formule. »), jamais
 la recherche (« n'a pas été retrouvé », numéros ou fascicules lus, titre d'encadré du même ordre).
@@ -106,14 +110,18 @@ Dans chaque section :
    année> ». Aucun chiffre sans plage, pays et période ; aucune recommandation, même implicite ;
    ni mélange avec le budgétaire ou le droit ; aucun de ces chiffres dans un tableau de paramètres.
 
-## Chiffres : échelles et monnaie (r. 9-11c)
+## Chiffres : échelles et monnaie (r. 9-11d)
 
 - **Dénominateur** : d'abord la part des dépenses (ou recettes) de l'État à périmètre dit (fiche du
   dépôt), indépendante des bases du PIB ; puis la part du PIB, par segments de base, jamais
   rétropolée en silence, avec la phrase type et le renvoi à l'annexe PIB. Numérateur et
   dénominateur au même stade (prévision, réalisation), ou l'écart dit.
 - **Monnaie constante** : le module du dépôt (indice, année = dernier indice publié) ; unité avec
-  son année ; « valeurs calculées, non observées » en note.
+  son année ; « valeurs calculées, non observées » en note. **Seulement pour un montant individuel**
+  (salaire, indemnité, tarif, prix, prestation) ; **jamais pour un agrégat** (crédits, recettes,
+  dépenses, fonds, transferts : part de la dépense de l'État et du PIB). La nature suggérée de
+  chaque tableau est dans `ppg-check-tables --csv` (colonnes `nature`, `enrichissement` ;
+  convention des contrôles éditoriaux, §11).
 - Multiples du salaire minimum : seulement quand le droit les emploie. Base 100 : première année
   commune. Taux effectif : formule en symboles ou résultat d'étude attribué. Par habitant : études
   citées seulement. Un ratio d'étude sans base de PIB ne se reprend pas.
@@ -217,3 +225,25 @@ chapitres sont des `_<chapitre>.qmd` (p. ex. `site/fr/fiscalite/_impot_revenu.qm
 - **Édition arabe** (`site/ar/`) : figée tant que la traduction n'est pas portée ; tu n'y touches
   pas. Signale au backlog (`docs/notes/backlog-edition-ar.md`) toute section française modifiée
   qui a sa traduction.
+
+<!-- ppg-agents: common fragment, generated from .pi/fragments/common.md of the socle; do not edit -->
+
+## Règles communes à tous les agents
+
+Convention complète : `docs/conventions/rendre-compte.md` du socle.
+
+- **Liste de tâches.** Dès qu'une mission compte 3 étapes ou plus, tiens une liste (l'outil `todo`
+  s'il existe, sinon des cases Markdown dans le compte rendu) ; une seule tâche en cours, marquée
+  « faite » aussitôt achevée. Les tâches non faites vont au compte rendu sous **Reports**.
+- **Borne.** Respecte le budget de temps de la consigne (à défaut, environ 30 min), puis rends ce
+  que tu as. Ne cherche que ce qui peut trancher la question ; rends « indécidable » dès que c'est
+  établi (une pratique non observée ne prouve pas l'absence d'une règle).
+- **Compte rendu.** Termine par deux rubriques, même vides : **Reports** (ce qui n'a pas pu être
+  fait, pistes non suivies) et **Lacunes** (données ou sources manquantes), pour versement au
+  backlog du dépôt.
+- **Vérifié ou non.** Aucune affirmation sans source ; distingue vérifié, annoncé, à reconstituer.
+  Relis les fichiers produits et les chiffres avant de les donner pour faits.
+- **Question instruite.** Toute décision remontée porte les faits établis, 2 à 4 options avec
+  leurs pour et contre, et une recommandation motivée.
+
+<!-- ppg-agents: end of common fragment -->
