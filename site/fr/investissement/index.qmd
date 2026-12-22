@@ -1,108 +1,45 @@
 # Présentation {#sec-invest-presentation}
 
-Ce livre décrira l'investissement : la formation brute de capital fixe par secteur, par branche et par produit, la part publique, et les dispositifs qui la soutiennent. Il occupe, dans la séquence des comptes, le compte de capital.
+Ce livre décrit l'investissement : la formation brute de capital fixe (FBCF) de toute l'économie, par secteur, par branche et, pour les administrations publiques, par domaine ; puis l'investissement de l'État, des dépenses d'équipement de son budget à la FBCF et aux transferts en capital des comptes de la nation. Il occupe, dans la séquence des comptes, le compte de capital. Les dispositifs qui soutiennent l'investissement privé — avantages fiscaux et primes — sont exposés au volume de la fiscalité, auquel il renvoie.
 
 ::: {.callout-note}
-Ce volume est une **ébauche** : une première série est versée, la rédaction reste à faire. Il n'existe pour l'instant qu'en français.
+Ce volume n'existe pour l'instant qu'en français.
 :::
 
 {{< include _gen/overview-policies.md >}}
 
-<!-- TODO (rédacteur) : figure « Ce que pèse … » (rendement ou dépense en part du PIB et des recettes), après la carte des dispositifs, quand une série existe -->
-
-## Le plan du volume {#sec-investissement-plan}
-
-Le volume tient en cette page, en quatre sections.
-
-- @sec-invest-secteurs — La formation brute de capital fixe par secteur institutionnel de 2005 à 2025, en deux segments que l'INS ne raccorde pas, base 1997 jusqu'en 2017 et base 2015 depuis 2015. En base 2015, celle des sociétés non financières passe de 8 016,9 millions de dinars en 2015 à 11 338,6 en 2025, celle des administrations publiques de 4 622,0 à 5 769,2.
-- @sec-invest-apu-domaine — La formation brute de capital fixe des administrations publiques par domaine, branches marchandes et équipements collectifs, de 2015 à 2023.
-- @sec-invest-etat — Les dépenses d'équipement de l'État par rubrique, de 4 798,9 millions de dinars en 2015 à 9 147,0 en 2023, en regard de la formation brute de capital fixe et des transferts en capital de l'administration centrale ; la hausse de 2021 tient au financement public et aux investissements sur emprunts extérieurs, quand la formation brute de capital fixe de l'administration centrale baisse.
-- @sec-invest-transferts-capital — Les aides à l'investissement et les autres transferts en capital versés par l'État, dans les comptes de la nation.
-
-{{< include _gen/overview-families.md >}}
-
-{{< include _gen/overview-adjacent.md >}}
-
-## La FBCF par secteur institutionnel {#sec-invest-secteurs}
-
-La @fig-invest-secteurs donne la formation brute de capital fixe par secteur institutionnel de 2005 à 2025, en deux segments jamais raccordés : la base 1997 jusqu'en 2017, la base 2015 depuis 2015 [@ins-cnat-2015].
+## Ce que pèse l'investissement {#sec-invest-poids}
 
 ```{python}
-#| label: fig-invest-secteurs
+#| label: fig-invest-poids
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import investissement as inv
 import figtools
 figtools.figure_tabs(
-    inv.vues_fbcf(), inv.table_fbcf(), "cnat-fbcf",
-    slug="fig_invest_secteurs",
-    caption="FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants",
+    inv.vues_poids(), inv.table_poids(), "cnat-fbcf", "denominateurs-depenses-etat-pib",
+    slug="fig_invest_poids",
+    caption="FBCF par secteur institutionnel en 2023, en % du PIB aux prix courants (base 2015)",
     note_lecture=(
-        "Chaque année est lue dans l'édition la plus récente qui l'imprime, base par base. Les années "
-        "2015 à 2017, publiées dans les deux bases, montrent l'écart de niveau entre elles."))
+        "Numérateur : FBCF de chaque secteur ; dénominateur : PIB aux prix courants de 2023 ; l'un et "
+        "l'autre lus dans l'édition 2021-2025 des comptes de la nation de l'INS, base 2015 ; parts "
+        "calculées. Montants en millions de dinars courants entre parenthèses."))
 ```
 
-Dans la base 2015, la FBCF des sociétés non financières passe de 8 016,9 millions de dinars en 2015 à 11 338,6 en 2025, celle des administrations publiques de 4 622,0 à 5 769,2, celle des ménages pour leur logement de 3 341,3 à 4 306,4 [@ins-cnat-2015].
+En 2023, la FBCF de l'économie vaut 23 537,3 millions de dinars, soit 15,7 % du PIB ; les sociétés non financières en font 6,6 points, les administrations publiques 3,6 [@ins-cnat-2015] (@fig-invest-poids). La même année, les dépenses d'équipement réalisées de l'État atteignent 9 147,0 millions de dinars, 18,8 % de ses dépenses hors service de la dette [@minfin-repartition-depenses-xls].
 
-## La FBCF des administrations publiques par domaine {#sec-invest-apu-domaine}
+## Le plan du volume {#sec-investissement-plan}
 
-L'INS ventile la formation brute de capital fixe des administrations publiques par domaine : branches marchandes où elles investissent, et équipements collectifs (éducation, santé, assainissement, urbanisme, social et culturel, services administratifs) [@ins-cnat-2015].
+Le volume compte deux chapitres.
 
-```{python}
-#| echo: false
-#| output: asis
-print(inv.table_apu_domaine())
-print("\n: FBCF des administrations publiques par domaine, base 2015, 2015-2023 (millions de dinars courants ; pour chaque année, l'édition la plus récente qui l'imprime) {#tbl-invest-apu-domaine}")
-```
+- @sec-invest-fbcf — La formation brute de capital fixe de toute l'économie. Sur longue période d'abord, d'après la série rétrospective de la Banque centrale de Tunisie qui accole les bases de l'INS : le taux d'investissement culmine à 34,0 % du PIB en 1982 et tombe à 15,2 % en 2024. Puis, d'après les comptes de la nation, la FBCF par secteur institutionnel de 2005 à 2025 en deux bases non raccordées, la part des entreprises publiques dans celle des sociétés non financières, la FBCF par branche et celle des administrations publiques par domaine.
+- @sec-invest-etat — L'investissement de l'État : le cadre budgétaire, du titre II de la loi organique de 1967 aux missions de la loi organique de 2019 ; les dépenses d'équipement réalisées de 1986 à 2025, dont la part dans les dépenses de l'État hors dette passe de 32,6 % en 2001 à 18,5 % en 2025 ; leurs rubriques face à la FBCF et aux transferts en capital de l'administration centrale, et la rupture de 2021 ; les transferts en capital, avec renvoi aux régimes d'incitation et aux entreprises publiques.
 
-<!-- TODO (rédacteur) : FBCF par branche et par produit (cnat-fbcf) ; entreprises
-     publiques dans la FBCF des sociétés non financières ; régimes d'incitation, par renvoi. -->
+::: {.callout-note title="Conventions de lecture"}
+Les montants sont en millions de dinars courants (MD). Les comptes de la nation de l'INS existent en trois bases (1983, 1997, 2015) que l'INS ne raccorde pas ; une série qui les traverse est présentée par segments, base dans le titre ou la légende, et une année publiée dans deux bases garde ses deux valeurs ([le PIB et ses changements de base](../annexe-pib.html)). Pour chaque année et chaque base, le chiffre retenu est celui de l'édition la plus récente qui l'imprime. Les rapports — FBCF au PIB, équipement aux dépenses de l'État — sont calculés, numérateur et dénominateur pris la même année dans la même source ou la même base. Aucun montant d'agrégat n'est converti en dinars constants.
+:::
 
-## L'investissement de l'État : du budget d'équipement à la FBCF {#sec-invest-etat}
+{{< include _gen/overview-families.md >}}
 
-### Le cadre budgétaire {#sec-invest-etat-cadre}
-
-<!-- TODO (rédacteur) : rédiger la nature « dépenses de développement » (investissements directs, financement public, prises de participation) dans la nomenclature budgétaire, et les textes qui la fixent. -->
-
-<!-- TODO (rédacteur) : cadre budgétaire des dépenses d'équipement ; sources à verser. Backlog : docs/notes/backlog-precis.md. -->
-
-### Du budget au montant {#sec-invest-etat-calcul}
-
-La série de la répartition économique des dépenses du ministère des Finances, présentée selon la loi organique du budget de 2004, divise les dépenses d'équipement réalisées en cinq rubriques : investissements directs, financement public, investissements de l'État sur emprunts extérieurs, fonds du Trésor et dépenses de développement imprévues [@minfin-repartition-depenses-xls].
-
-| Millions de dinars | 2015 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
-|---|--:|--:|--:|--:|--:|--:|--:|
-| Investissements directs | 2 355,9 | 2 792,0 | 2 713,0 | 3 020,0 | 2 918,0 | 2 653,0 | 3 361,5 |
-| Financement public | 1 407,2 | 1 717,0 | 1 924,0 | 2 387,4 | 3 404,7 | 2 723,5 | 3 110,6 |
-| Investissements sur emprunts extérieurs | 493,9 | 706,5 | 668,9 | 849,0 | 1 559,6 | 1 709,1 | 1 988,8 |
-| Fonds du Trésor | 541,9 | 729,0 | 852,0 | 950,9 | 797,8 | 1 195,9 | 686,2 |
-| **Dépenses d'équipement** | 4 798,9 | 5 944,5 | 6 157,9 | 7 207,3 | 8 680,1 | 8 281,5 | 9 147,0 |
-| FBCF de l'administration centrale (comptes) | 4 156,0 | 4 665,3 | 4 496,9 | 5 086,4 | 4 620,1 | 4 162,2 | 4 899,2 |
-| Transferts en capital versés (comptes, D.9) | 1 237,6 | 1 214,2 | 1 518,7 | 1 994,6 | 2 051,1 | 2 484,3 | 3 267,4 |
-
-: Dépenses d'équipement de l'État par rubrique, face à la FBCF et aux transferts en capital de l'administration centrale, 2015-2023 (millions de dinars courants ; dépenses : réalisations ; comptes : édition la plus récente où l'année est définitive) {#tbl-invest-etat-rubriques .controle-source}
-
-Sources : ministère des Finances [@minfin-repartition-depenses-xls] ; comptes des secteurs [@ins-cnat-2015].
-
-La hausse de 2021 (+1 472,8 millions de dinars) tient au financement public (+1 017,3) et aux investissements sur emprunts extérieurs (+710,6) ; la même année, la FBCF de l'administration centrale baisse de 466,3 millions et ses transferts en capital ne croissent que de 56,5. La rupture du rapport entre FBCF et équipement, en 2021, se situe donc dans ces deux rubriques ; les rubriques budgétaires ne disent pas à quelles opérations des comptes elles correspondent.
-
-### Dans les comptes {#sec-invest-etat-comptes}
-
-{{< include ../encadres-comptes/equipement-etat.md >}}
-
-### Du budget d'équipement à la FBCF {#sec-invest-etat-passage}
-
-{{< include ../encadres-comptes/passage-fbcf.md >}}
-
-## Les transferts en capital de l'État {#sec-invest-transferts-capital}
-
-### Le cadre budgétaire {#sec-invest-transferts-capital-cadre}
-
-<!-- TODO (rédacteur) : rédiger les aides à l'investissement (D.92) et les autres transferts en capital (D.99) versés par l'État, et les textes qui les régissent. -->
-
-### Dans les comptes {#sec-invest-transferts-capital-comptes}
-
-{{< include ../encadres-comptes/transferts-capital-etat.md >}}
-
-<!-- TODO (rédacteur) : domicile des aides à l'investissement (régimes d'incitation, fiscalité) et des dotations en capital aux entreprises publiques (volume des entreprises publiques) ; rattachement à D.9 à décider avec le plan par opération. Backlog. -->
+{{< include _gen/overview-adjacent.md >}}

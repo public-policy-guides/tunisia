@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-05
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
 # séries (tunisia_data) : cnat-fbcf
 # sources (citation) : @ins-cnat-2015
 # fiches : sources/ins-comptes-nationaux-publications.md
 # méthode/hypothèses : DEUX BASES, JAMAIS CHAÎNÉES : filtrer `base`. Une même année publiée par plusieurs éditions garde toutes ses lectures (révisions) : choisir une édition par point. Les nomenclatures diffèrent (codes B11, G40… en base 1997 ; libellés en base 2015) : aucune table de passage n'est fournie. 1 491 contrôles sur 1 500 passent ; les 9 autres sont des écarts de 0,2 à 0,4 MD entre deux tableaux d'une même édition (total par secteur contre total par branche, entreprises contre tableau des entreprises), signalés et non corrigés. Les tableaux par édition relevés plus tôt sous cnat*-tables/ ont perdu les lignes à libellé sur deux lignes (électricité et gaz, eau, textile, matériaux) : sur les 2 463 valeurs communes, ils sont identiques à cette lecture, qui y ajoute les lignes perdues.
-# note : FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants
+# note : FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants, et part de chaque secteur en base 2015
 Base,Secteur,Année,FBCF (MD courants)
 base 1997,Sociétés non financières,2005,4566.2
 base 1997,Sociétés non financières,2006,5374.5

@@ -1,0 +1,5 @@
+series: [bct-pib-emplois-long]
+sources: [bct-stat-comptes-nation]
+fiches: [sources/bct-archives.md]
+caveats: ["RELAIS DE L'INS : la BCT accole les bases de l'INS sans rétropoler (base 1983 reproduite pour 1992-1996, base 1997 pour 1997-2009, base 2015 pour 2010-2022, établi par comparaison à 0,5 MD près avec les PIB de l'INS par base) ; avant 1992 et après 2022, base non établie. Là où l'INS publie, son chiffre prime. Une case affichée 0,0 est tenue pour non publiée. Identité des emplois vérifiée à l'arrondi pour 48 années sur 51 ; écarts listés (1994, 2010, 2013)."]
+generated: 2026-12-22
