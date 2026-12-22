@@ -10104,3 +10104,75 @@
     (إعادة تصنيف محتملة). إنجاز 2025 يساوي تقدير قانون المالية 2025: قيمة مؤقتة أو
     منقولة. سنة بعض أعمدة التقديرات مستنتجة من موضعها.'
   fiche: sources/minfin-fonds-speciaux-tresor.md
+- id: tn.ins_s13_editions
+  titre: "Comptes non financiers des administrations publiques et de leurs sous-secteurs (centrale, locale, sécurité sociale), par édition de l'INS"
+  unite: millions de dinars courants
+  perimetre: "Tunisie, administrations publiques (S.13, S.1311, S.1313, S.1314) ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  frequence: A
+  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  sources:
+    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
+      url: https://www.ins.tn/publication
+      consulte_le: 2026-12-22
+    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+      consulte_le: 2026-12-22
+  caveats:
+    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
+    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
+    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
+    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+- id: tn.ins_s14_editions
+  titre: "Comptes non financiers des ménages et des entreprises individuelles, par édition de l'INS"
+  unite: millions de dinars courants
+  perimetre: "Tunisie, ménages (S.14) dont entreprises individuelles ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  frequence: A
+  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  sources:
+    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
+      url: https://www.ins.tn/publication
+      consulte_le: 2026-12-22
+    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+      consulte_le: 2026-12-22
+  caveats:
+    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
+    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
+    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
+    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+- id: tn.ins_s2_editions
+  titre: "Comptes du reste du monde, par édition de l'INS"
+  unite: millions de dinars courants
+  perimetre: "Tunisie, reste du monde (S.2) ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  frequence: A
+  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  sources:
+    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
+      url: https://www.ins.tn/publication
+      consulte_le: 2026-12-22
+    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+      consulte_le: 2026-12-22
+  caveats:
+    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
+    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
+    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
+    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+- id: tn.ins_s11_s12_editions
+  titre: "Comptes non financiers des sociétés non financières et des sociétés financières (et sous-secteurs), par édition de l'INS"
+  unite: millions de dinars courants
+  perimetre: "Tunisie, sociétés non financières (S.11), sociétés financières (S.12) et crédit, assurances, auxiliaires ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  frequence: A
+  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  sources:
+    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
+      url: https://www.ins.tn/publication
+      consulte_le: 2026-12-22
+    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+      consulte_le: 2026-12-22
+  caveats:
+    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
+    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
+    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
+    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
