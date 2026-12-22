@@ -376,7 +376,8 @@ parties:
     annexes:
     - _tva_tableaux.qmd
     - _glossaire.qmd
-    policies: [irpp]
+    policies:
+    - {id: irpp, chapter: _impot_revenu.qmd}
     founding: {irpp: irpp-1990}
     adjacent_topics:
     - {topic: Taux et assiettes des cotisations de sécurité sociale, volume: cotisations_sociales}
