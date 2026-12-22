@@ -1,4 +1,4 @@
-# Généré par socle-structurer (socle.structure) — ne pas éditer à la main.
+# Généré par ppg-structure (socle.structure) — ne pas éditer à la main.
 project:
   type: book
   output-dir: _site
@@ -10,7 +10,7 @@ book:
   author: Mahdi Ben Jelloul
   page-footer:
     center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)
-      · [كل البلدان](https://public-policy-guides.github.io/)'
+      · [كل البلدان](https://tax-benefit.org/)'
   chapters:
   - index.qmd
   - _assiette.qmd
