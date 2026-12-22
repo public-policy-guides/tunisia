@@ -199,6 +199,10 @@ parties:
     - index.qmd
     - _institutions.qmd
     - _industrie.qmd
+    - _phosphates.qmd
+    - _siderurgie_ciment.qmd
+    - _cellulose.qmd
+    - _foncier_industriel.qmd
     - _depense.qmd
     - _etudes.qmd
     annexes:
@@ -206,7 +210,8 @@ parties:
     adjacent_topics:
     - {topic: 'Statut, transferts, garanties et cessions de l''ensemble des entreprises publiques', volume: entreprises_publiques}
     - {topic: Les régimes d'incitation à l'investissement, volume: fiscalite, chapter: _regimes_incitation.qmd}
-    - {topic: Le raffinage du pétrole et l'extraction d'hydrocarbures, volume: energie, chapter: _energie.qmd}
+    - {topic: Le raffinage et le transport des produits pétroliers, volume: energie, chapter: _produits_petroliers.qmd}
+    - {topic: L'exploration et la production d'hydrocarbures, volume: energie, chapter: _hydrocarbures.qmd}
     - {topic: La dépollution industrielle et ses fonds, volume: environnement, chapter: _depollution.qmd}
     - {topic: Le soutien à l'engrais acheté par l'agriculteur, volume: agriculture, chapter: _depense.qmd}
   - slug: energie
@@ -218,6 +223,10 @@ parties:
     - index.qmd
     - _institutions.qmd
     - _energie.qmd
+    - _electricite.qmd
+    - _renouvelables.qmd
+    - _hydrocarbures.qmd
+    - _produits_petroliers.qmd
     - _depense.qmd
     - _etudes.qmd
     annexes:
@@ -226,7 +235,7 @@ parties:
     - {topic: Le prix et la subvention de l'électricité et du gaz, volume: compensation, chapter: _electricite_gaz.qmd}
     - {topic: 'Le prix, la subvention et les recettes des carburants', volume: compensation, chapter: _carburants.qmd}
     - {topic: Transferts et résultats des grandes entreprises publiques prises ensemble, volume: entreprises_publiques, chapter: _grandes_entreprises.qmd}
-    - {topic: L'extraction des phosphates, volume: industrie, chapter: _industrie.qmd}
+    - {topic: L'extraction des phosphates, volume: industrie, chapter: _phosphates.qmd}
     - {topic: La dépollution industrielle et ses fonds, volume: environnement, chapter: _depollution.qmd}
   - slug: logement
     titre: Le logement et la construction
@@ -235,7 +244,10 @@ parties:
       sociales. Ce volume, une ébauche, n''existe pour l''instant qu''en français.'
     chapitres:
     - index.qmd
+    - _institutions.qmd
     - _habitat.qmd
+    - _promotion_immobiliere.qmd
+    - _renovation_travaux.qmd
     - _depense.qmd
     - _etudes.qmd
     annexes:
@@ -244,7 +256,7 @@ parties:
     - {topic: 'Logement social, fonds de promotion du logement pour les salariés et programmes publics', volume: prestations_sociales, chapter: _logement_social.qmd}
     - {topic: 'Fiscalité immobilière, donations et successions', volume: fiscalite, chapter: _patrimoine_immobilier.qmd}
     - {topic: 'Statut, transferts et résultats de l''ensemble des entreprises publiques', volume: entreprises_publiques, chapter: _grandes_entreprises.qmd}
-    - {topic: Agence foncière industrielle, volume: industrie, chapter: _industrie.qmd}
+    - {topic: Agence foncière industrielle, volume: industrie, chapter: _foncier_industriel.qmd}
 - titre: III. Les revenus du travail et de l'activité
   resume: '*La formation des revenus : compte d''exploitation, puis revenus de la propriété.* Les salaires
     et les rémunérations publiques, le revenu des entreprises individuelles et de l''informel, et les subventions
@@ -341,7 +353,7 @@ parties:
     - {topic: Prestations de l'assistance sociale sous condition de ressources, volume: prestations_sociales, chapter: _non_contributives.qmd}
     - {topic: Taxe unique de compensation de transports routiers, volume: fiscalite}
     - {topic: 'Statut, comptes et dettes de l''Office des céréales, de l''Office national de l''huile et de l''Office du commerce', volume: entreprises_publiques, chapter: _offices.qmd}
-    - {topic: 'Production d''électricité, énergies renouvelables et prix de rachat', volume: energie, chapter: _energie.qmd}
+    - {topic: 'Production d''électricité, énergies renouvelables et prix de rachat', volume: energie, chapter: _renouvelables.qmd}
 - titre: IV. Impôts, cotisations et prestations
   resume: '*La distribution secondaire du revenu.* Ce que l''État, les collectivités et les caisses prélèvent
     sur les revenus, et ce qu''ils servent aux ménages en espèces : les impôts sur le revenu et le patrimoine,
@@ -494,7 +506,7 @@ parties:
     - {topic: 'Les organismes, leurs comptes et leur budget', volume: caisses}
     - {topic: 'Les subventions aux prix des produits de base, des carburants et du transport', volume: compensation}
     - {topic: 'La contribution au Fonds national d''amélioration de l''habitat, adossée à la taxe sur les immeubles bâtis', volume: finances_locales, chapter: _impots_immeubles.qmd}
-    - {topic: 'Statut, capital et comptes des sociétés et agences publiques du logement', volume: logement, chapter: _habitat.qmd}
+    - {topic: 'Statut, capital et comptes des sociétés et agences publiques du logement', volume: logement, chapter: _promotion_immobiliere.qmd}
 - titre: V. Santé et éducation
   resume: '*La redistribution du revenu en nature.* Les transferts sociaux en nature : les soins et l''enseignement
     que l''État fournit ou rembourse.'

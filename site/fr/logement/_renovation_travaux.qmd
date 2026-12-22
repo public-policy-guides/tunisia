@@ -1,0 +1,173 @@
+# La rénovation urbaine et les travaux publics {#sec-logement-renovation-travaux .domicile-unique}
+
+Ce chapitre présente deux entreprises publiques de l'habitat et de l'équipement : l'Agence de réhabilitation et de rénovation urbaine (ARRU) et la Société générale d'entreprises de matériel et de travaux (SOGEMT) ; la source de leurs chiffres est décrite au @sec-ep-habitat.
+
+## L'Agence de réhabilitation et de rénovation urbaine {#sec-ep-ge-arru}
+
+Les dettes et les créances croisées de l'ensemble des entreprises avec l'État sont exposées à la [section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees) ; le résultat net des entreprises qui figurent parmi les dix premiers résultats, au chapitre « Les grandes entreprises » ([chapitre « Les grandes entreprises » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-lp-entreprises)).
+
+**L'[Agence de réhabilitation et de rénovation urbaine](#g-arru) (ARRU), établissement public à caractère industriel et commercial créé en 1981, aménage et équipe des quartiers urbains, y restaure ou y reconstruit des immeubles et réalise des projets qui lui sont délégués ; elle n'a pas de subvention d'exploitation ; dans la dernière édition du rapport du ministère des Finances qui donne chaque exercice, son résultat d'exploitation est négatif de 2019 à 2023 et son résultat net positif chaque année, de 3,7 à 10,7 MD de 2018 à 2023, porté par les produits de ses placements.**
+
+```{python}
+#| label: fig-ep-arru-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "arru_fiches",
+    caption=("Agence de réhabilitation et de rénovation urbaine d'après le rapport sur les "
+             "entreprises publiques, exercices 2018-2023, en millions de dinars courants et en "
+             "agents : chaque exercice dans la dernière édition qui le donne ; dette par "
+             "créancier de l'édition LF 2022. Source : ministère des Finances "
+             "[@minfin-ep-2022, p. 80 ; @minfin-ep-2024, p. 121 ; @minfin-ep-2025, p. 96]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; l'édition "
+        "LF 2025 dit l'exercice 2023 réalisé. La subvention d'exploitation est nulle dans les "
+        "trois éditions. La dette totale de l'édition LF 2022 (1,0 à 1,4 MD) et le total des "
+        "passifs des éditions LF 2024 et LF 2025 (1 630 à 1 776 MD) ne mesurent pas la même "
+        "grandeur : à l'échelle des passifs, la dette et les fonds propres (26,7 à 58,4 MD) "
+        "se lisent mal, et leurs valeurs sont dans les tableaux repliés. Le résultat net est "
+        "celui d'avant modifications comptables, égal à celui d'après."),
+)
+```
+
+- **Une agence pour les quartiers à réhabiliter.** [La loi de 1981](#r-ep-arru-1981) crée l'agence, établissement public à caractère industriel et commercial, pour procéder aux opérations de réhabilitation et de rénovation urbaine : elle exécute des travaux qui améliorent les conditions d'habitabilité de certains quartiers et réalise, selon un plan d'aménagement de détail approuvé, un programme d'équipements de base et collectifs, un programme de restauration ou de rénovation d'immeubles et de mise en état du sol, et un programme de constructions qu'elle réalise elle-même ou fait réaliser par des promoteurs publics ou privés. Ses périmètres d'intervention sont fixés par décret ; elle y acquiert les terrains à l'amiable, par un droit de préemption de quatre ans prorogeable de deux ans, ou par expropriation, et cède les terrains aménagés aux promoteurs selon un cahier des charges ; les propriétaires expropriés ont un droit de priorité pour acquérir un logement neuf dans la zone. Dans sa rédaction de 1981, la loi l'exonère des droits de mutation sur ses acquisitions et de la taxe sur les prestations de services, et enregistre ses actes au droit fixe. [Le décret d'organisation de 1982](#r-ep-arru-1982) lui accorde une dotation initiale de l'État sur le budget général ; ses ressources comprennent les subventions ou dotations de l'État, le produit des emprunts, autorisés par arrêté conjoint des ministres du Plan et des Finances et de l'Habitat, le produit des ventes et des biens qu'elle détient, les dons et legs ; en cas de dissolution, son patrimoine revient à l'État.
+- **Ce que l'État lui confie et lui cède.** [Depuis 2012](#r-ep-arru-2012), l'agence est l'un des organismes qui peuvent réaliser le programme spécifique pour le logement social, que l'État conduit au profit des catégories sociales à faible revenu pour remplacer les logements rudimentaires, par convention avec le ministère chargé de l'habitat ; les terres domaniales nécessaires sont cédées au dinar symbolique par décret à l'organisme chargé de la réalisation. [En 2019](#r-ep-arru-2019), l'État lui cède ainsi au dinar symbolique une parcelle de 44 623 m² à Sidi Bouzid pour un projet de logements de ce programme. La fiche de l'agence mesure son activité en projets : réalisation des projets de 227,6 MD en 2018, 118,5 MD en 2019 et 52,4 MD en 2020 dans l'édition LF 2022 ; projets délégués à l'agence de 52,5 MD en 2020, 46,9 MD en 2021 et 39,6 MD en 2022 dans l'édition LF 2024 [@minfin-ep-2022, p. 80 ; @minfin-ep-2024, p. 121]. La fiche n'inscrit aucune subvention d'exploitation de 2018 à 2023 (@fig-ep-arru-fiches).
+- **Des comptes portés par les placements.** Les produits d'exploitation sont de 18,6 MD en 2018, puis de 10,8 MD en 2019, 12,2 MD en 2020, 9,3 MD en 2021, 10,1 MD en 2022 et 6,0 MD en 2023, faits des seules recettes de 2020 à 2023 ; les charges d'exploitation passent de 16,2 MD à 12,1 MD. Le résultat d'exploitation est de 2,4 MD en 2018, puis de −1,7 ; −3,4 ; −4,5 ; −4,3 et −6,1 MD de 2019 à 2023. Les produits des placements sont de 7,5 MD en 2020, 9,4 MD en 2021, 17,3 MD en 2022 et 15,9 MD en 2023, et le résultat net de 8,1 MD en 2018, 7,2 MD en 2019, 3,7 MD en 2020, 5,2 MD en 2021, 10,7 MD en 2022 et 8,2 MD en 2023 (@fig-ep-arru-fiches). Dans les classements des dix premiers résultats positifs du même rapport, l'agence a le huitième en 2018 (8,14 MD) et le dixième en 2020 (3,7 MD) [@minfin-ep-2022, p. 18 ; @minfin-ep-2024, p. 29].
+- **Un bilan fait de passifs que la fiche ne détaille pas.** Le total des passifs, hors fonds propres, passe de 1 630,2 MD fin 2020 à 1 775,8 MD fin 2023 ; les autres passifs courants (172,3 puis 311,7 MD) et les fournisseurs (26,8 puis 32,5 MD) en font une petite part, et les concours bancaires et les emprunts à plus d'un an sont nuls. Les fonds propres passent de 37,4 à 58,4 MD, le total des actifs de 1 667,6 à 1 834,2 MD, dont 187,3 MD de liquidités fin 2020 et 241,3 MD fin 2023. L'édition LF 2022 donne une dette de 1,4 MD fin 2018, 1,0 MD fin 2019 et 1,1 MD fin 2020, dont 0,8, 0,7 et 0,745 MD envers l'État et le reste envers les caisses sociales. De 2010 à 2024, aucune ligne de l'agence n'apparaît parmi les paiements de dette garantie que la Cour des comptes relève dans ses rapports sur la clôture du budget ([tableau du chapitre « Les garanties, les prêts et les arriérés » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#tbl-ep-cdc-garantie)).
+- **Un emploi stable.** L'effectif est de 207 agents en 2018 et baisse chaque année jusqu'à 180 en 2023 ; les charges de personnel passent de 6,8 MD à 7,5 MD ([tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Des éditions qui concordent.** Les éditions LF 2024 et LF 2025 disent réalisés les exercices 2021 et 2022, et ne diffèrent que d'un ou deux dixièmes : autres passifs courants de 2021 (217,0 et 217,1 MD), créances clients de 2022 (0,9 et 1,1 MD), total des actifs de 2022 (1 762,2 et 1 762,3 MD). Pour 2020, l'édition LF 2022 et l'édition LF 2024 donnent les mêmes fonds propres (37,4 MD), le même résultat net (3,7 MD) et le même effectif (197 agents).
+
+:::: {.chronologie-repliable titre="Agence de réhabilitation et de rénovation urbaine : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de création, d'organisation, de logement social et de cession de terrains, 1981-2019"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("arru", ("LF2022",),
+    caption=("Agence de réhabilitation et de rénovation urbaine, édition LF 2022 : dette par "
+             "créancier, fonds propres, investissements, résultat et emploi, exercices "
+             "2018-2020. Source : ministère des Finances [@minfin-ep-2022, p. 80]"),
+    tbl_id="tbl-ep-arru-fiche-a")
+ge.tableau_fiche_detail("arru", ("LF2024", "LF2025"),
+    caption=("Agence de réhabilitation et de rénovation urbaine, éditions LF 2024 et LF 2025 : "
+             "bilan et résultat, exercices 2020-2023, tous dits réalisés. Source : ministère "
+             "des Finances [@minfin-ep-2024, p. 121 ; @minfin-ep-2025, p. 96]"),
+    tbl_id="tbl-ep-arru-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-arru-1981}[9 août 1981]{.insecable} : *Journal officiel* du 7 août 1981, exécutoire un jour franc après sa parution | loi n° 81-69 du 1^er^ août 1981 [@loi81-69-arru, art. 1^er^ à 12, p. 1788] | création, pour procéder aux opérations de réhabilitation et de rénovation urbaine, d'un établissement public à caractère industriel et commercial dénommé « Agence de Réhabilitation et de Rénovation Urbaine » (A.R.R.U.) : travaux pour améliorer les conditions d'habitabilité de certains quartiers et permettre une meilleure utilisation de certains lots urbains ; réalisation, selon un plan d'aménagement de détail approuvé, d'un programme d'équipements de base et collectifs, d'un programme de restauration ou de rénovation d'immeubles et de mise en état du sol, et d'un programme de constructions réalisé par l'agence ou par des promoteurs publics ou privés (art. 1^er^) ; périmètres d'intervention définis par décret (art. 2) ; acquisition à l'amiable, par préemption ou par expropriation, échange (art. 3) ; droit de préemption de quatre ans, prorogeable de deux ans, dans les conditions de la loi n° 73-21 (art. 4) ; logements de relogement (art. 5) ; expropriation par l'État au profit de l'agence (art. 6) ; réalisation des constructions ou cession des terrains aménagés aux promoteurs selon un cahier des charges (art. 7 à 9) ; droit de priorité des propriétaires, commerçants, artisans et industriels expropriés (art. 10) ; exonération des droits de mutation, enregistrement au droit fixe, exonération de la taxe sur les prestations de services (art. 11) ; organisation fixée par décret (art. 12) | mise en place |
+| []{#r-ep-arru-1982}entre le [3]{.insecable} et le [7 janvier 1982]{.insecable} : *Journal officiel* des 1^er^-5 janvier 1982, exécutoire un jour franc après sa parution | décret n° 81-1876 du 30 décembre 1981 [@decret81-1876-arru, art. 1^er^ à 24, p. 6-9] | établissement public à caractère industriel et commercial doté de la personnalité civile et de l'autonomie financière, siège à Tunis (art. 1^er^) ; études d'urbanisme, programme général de réhabilitation et de rénovation, restauration des secteurs sauvegardés, opérations immobilières (art. 2) ; transferts et cessions de biens du domaine de l'État et des collectivités (art. 3 et 4) ; cahier des charges des promoteurs et déchéance (art. 5 à 8) ; conseil d'administration et président-directeur général (art. 9 à 13) ; dotation initiale de l'État sur le budget général (art. 14) ; ressources : subventions ou dotations de l'État, emprunts auprès des établissements de crédit, produit des ventes, revenus des biens, dons et legs (art. 15) ; comptabilité commerciale, exercice civil, comptes approuvés par les ministres du Plan et des Finances et de l'Habitat (art. 16 et 17) ; emprunts autorisés par arrêté conjoint de ces ministres (art. 18) ; tutelle, contrôleur financier et contrôleur technique (art. 19 à 21) ; retour du patrimoine à l'État en cas de dissolution (art. 23) | mise en place |
+| []{#r-ep-arru-2012}[23 mai 2012]{.insecable} au plus tôt : *Journal officiel* du 18 mai 2012, plus cinq jours après son dépôt au gouvernorat de Tunis | loi n° 2012-1 du 16 mai 2012, loi de finances complémentaire pour 2012 [@lfc-2012, art. 27 à 31, p. 926-927] | « Création d'un programme spécifique pour le logement social » : programme de l'État au profit des catégories sociales à faible revenu, pour remplacer les logements rudimentaires (art. 27) ; financement par le budget de l'État, le recouvrement des prêts et les dons (art. 28) ; réalisation par les conseils régionaux, les sociétés nationales immobilières, la Société de promotion des logements sociaux, l'Agence de réhabilitation et de rénovation urbaine, l'Agence foncière d'habitation et les promoteurs immobiliers privés, par convention avec le ministère chargé de l'habitat (art. 29) ; terres domaniales cédées au dinar symbolique, par décret, à l'organisme chargé de la réalisation (art. 30) ; appui financier, cession ou location des logements aux bénéficiaires (art. 31) | étape |
+| []{#r-ep-arru-2019}[12 juin 2019]{.insecable} au plus tôt : *Journal officiel* des 4 et 7 juin 2019, plus cinq jours après son dépôt au gouvernorat de Tunis | décret gouvernemental n° 2019-487 du 28 mai 2019 [@decret2019-487-arru, art. 1^er^, p. 1635-1636] | en application du dernier paragraphe de l'article 30 de la loi de finances complémentaire pour 2012, cession au dinar symbolique à l'agence d'une parcelle de terre domaniale de 44 623 m² (titre foncier 10662 Sidi Bouzid), pour un projet de logements au profit des catégories sociales à faible revenu du programme spécifique du logement social | ajustement |
+
+: Les textes de l'Agence de réhabilitation et de rénovation urbaine : création, organisation, logement social et cession de terrains {#tbl-ep-registre-arru}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de l'ARRU des éditions LF 2022 (p. 80), LF 2024 (p. 121) et LF 2025 (p. 96) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-arru, code arru). Grandeurs d'activité citées sur les pages, non versées dans une série : réalisation des projets (LF 2022), projets délégués et projets de l'agence en MD (LF 2024 : 2,9 ; 0,4 ; 0,2 pour ces derniers), nombre de projets délégués et de projets de prospection foncière (LF 2025 : 169, 96, 123 ; 5, 1, 2). Composition du total des passifs des éditions LF 2024 et LF 2025 (1 630 à 1 776 MD, dont moins de 350 MD détaillés) : fonds des projets réalisés pour le compte de l'État ou des collectivités ? à établir dans les comptes de l'agence, sans quoi le texte n'en dit pas l'objet. Transferts du budget : l'agence ne figure pas dans la série entreprises-publiques-transferts-par-entreprise ; chercher sa ligne dans les tableaux des transferts par entreprise (LF 2022 p. 105-106, LF 2023 p. 200-201, LF 2024 p. 154-155) et dans l'annexe 8 (crédits d'investissement du ministère de l'Équipement : LF 2013, 22 000 D pour le plan directeur informatique de l'agence). Dettes et créances croisées avec l'État (éditions LF 2024 et LF 2025) : l'agence n'est pas dans la série de tunisia-data ; vérifier sur les pages. Éditions françaises LF 2020 et LF 2021 et édition LF 2023 : comptes dans la prose, non versés. Article 11 de la loi n° 81-69 (avantages fiscaux) : modifié par la loi n° 93-53 du 17 mai 1993 portant promulgation du code des droits d'enregistrement et de timbre (visas du décret n° 2014-317) ; régime en vigueur à lire avant tout usage dans le texte. Date de dépôt au gouvernorat de Tunis des JORT n° 39 de 2012 et n° 45-46 de 2019 : à lire sur l'édition arabe. Textes non lus : décret n° 2002-536 du 5 mars 2002 (JORT n° 20 de 2002, p. 583-584, fascicule sans couche texte ; composition du conseil d'administration) et décret n° 2014-317 du 16 janvier 2014 (p. 269-270, même objet, lu en partie) ; décret n° 84-645 (affiliation du personnel à la CNRPS) et arrêté du 20 avril 1985 (émoluments soumis à retenue pour pension) ; décret n° 99-188 du 11 janvier 1999 (cahier des charges du partenariat avec les propriétaires dans les périmètres d'intervention) ; décret n° 2000-1231 (statut particulier du personnel), décrets n° 2001-1401 et 2015-538 (organigramme), décret n° 2001-1402 (emplois fonctionnels) ; décrets de création des périmètres d'intervention foncière (1982 et suivants) et d'expropriation au profit de l'agence ; arrêtés de 2010 et de 2026 (délais de conservation des documents). Conventions de prêt de l'Agence française de développement et de l'Union européenne pour les programmes nationaux de réhabilitation des quartiers populaires (lois n° 98-84, 99-33, 2000-76, 2001-9, 2004-11, 2004-68, 2009-73, 2025-2 ; décret n° 2013-1461) : prêts à l'État, dont l'agence est peut-être l'organisme d'exécution ; à lire avant tout rattachement. Comptes publiés et rapports annuels de l'agence : à obtenir. -->
+
+<!-- TODO (documentaliste) : ARRU : aucun rapport annuel, état financier ni rapport des commissaires aux comptes en ligne (site www.arru.nat.tn : appels d'offres, actualités, textes ; Internet Archive : dix PDF sans rapport) ; lacune consignée dans listes/inventaire-rapports-habitat.csv (4 novembre 2026). -->
+
+## La Société générale d'entreprises de matériel et de travaux {#sec-ep-ge-sogemt}
+
+Ce que le budget verse à l'ensemble des entreprises est exposé au chapitre « Les transferts du budget » ([chapitre « Les transferts du budget » du livre « Les entreprises publiques »](../entreprises_publiques/_transferts.html#sec-ep-transferts)) ; les dettes et les créances croisées de l'ensemble des entreprises avec l'État, à la [section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees).
+
+**La [Société générale d'entreprises de matériel et de travaux](#g-sogemt) (SOGEMT), entreprise publique de travaux que le rapport range parmi les entreprises sous la tutelle du ministère de l'Équipement [@minfin-ep-2024, p. 118], reçoit du budget 5,0 MD en 2022, chiffre provisoire, et rien en 2020 et 2021 ; dans la dernière édition du rapport du ministère des Finances qui donne chaque exercice, son résultat net est négatif chaque année de 2019 à 2023, de −9,0 à −23,9 MD, et ses fonds propres passent de −67,3 MD fin 2018 à −146,1 MD fin 2023 ; la loi de finances pour 2024 convertit en participation de l'État à son capital le principal de ses dettes fiscales, 73,7 MD.**
+
+```{python}
+#| label: fig-ep-sogemt-budget
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "sogemt_budget",
+    caption=("SOGEMT : transferts du budget, résultat net des classements, effectif et charges "
+             "de personnel, exercices 2016-2023, d'après le rapport sur les entreprises "
+             "publiques. Source : ministère des Finances [@minfin-ep, p. 28 ; "
+             "@minfin-ep-2022, p. 79 ; @minfin-ep-2024, p. 118 et 154-155 ; "
+             "@minfin-ep-2025, p. 94]"),
+    note_lecture=(
+        "Transferts, effectif et charges de personnel : pour chaque exercice, la dernière "
+        "édition qui le donne ; hachures : chiffre provisoire. Les transferts ne sont donnés "
+        "que par l'édition LF 2024, pour 2020 à 2022. Effectif : les éditions ne concordent "
+        "pas. L'édition LF 2022 imprime 232, 222 et 212 agents pour 2018 à 2020 ; l'édition "
+        "LF 2024, 1 194 agents pour 2020, avec les mêmes charges de personnel (19,7 MD), et "
+        "1 062 pour 2021 ; l'édition LF 2025, 1 194 pour 2021. Les barres de 2018-2019 et de "
+        "2020-2021 ne mesurent donc pas une hausse de l'effectif. « n. c. » : hors des "
+        "classements des dix premiers résultats ; « n. d. » : le rapport ne donne pas la "
+        "grandeur. Ni l'un ni l'autre n'est un zéro."),
+)
+```
+
+- **Ce que l'État convertit en capital.** [La loi de finances pour 2024](#r-ep-sogemt-2024), sous la rubrique « Assainissement de la situation financière de la société générale d'entreprise de matériel et de travaux », autorise le ministre des Finances à convertir en participation de l'État à son capital le principal des créances fiscales sur la société, dans la limite de 73 741 096,709 dinars arrêtés au 31 octobre 2023, avec l'abandon des pénalités de contrôle, des pénalités de retard et des frais de poursuite, et à convertir en participation à son capital la créance de la société envers le fonds de restructuration des entreprises à participations publiques, de 1 087 200 dinars ; l'opération est sans incidence sur l'impôt sur les sociétés. Les fonds propres de fin 2023, de −146,1 MD dans l'édition LF 2025, chiffre provisoire, précèdent cette conversion.
+- **Ce que le budget verse.** Le tableau des transferts de l'État par entreprise de l'édition LF 2024 donne 0 pour 2020 et 2021, et 5,0 MD pour 2022, chiffre provisoire [@minfin-ep-2024, p. 154-155]. Dans la fiche de la société, la subvention d'exploitation est de 0,1 MD en 2018, nulle en 2019 et de 2,3 MD en 2020 dans l'édition LF 2022 ; l'édition LF 2024 range ces 2,3 MD de 2020 parmi les autres produits et inscrit une subvention nulle, comme l'édition LF 2025 jusqu'en 2023 (@fig-ep-sogemt-fiches).
+- **Des achats hors des marchés publics.** [Depuis 2007](#r-ep-sogemt-2007), les commandes de fournitures de biens et de services de la société, comme celles de dix autres entreprises publiques, ne sont pas soumises à la réglementation des marchés publics, sauf aux chapitres 2 à 4 de son titre 8.
+- **Une activité qui se contracte.** Les produits d'exploitation sont de 95,0 MD en 2018 et de 93,6 MD en 2019, puis baissent à 55,9 MD en 2020, 50,3 MD en 2021, 31,6 MD en 2022 et 30,6 MD en 2023, chiffre provisoire ; les recettes en font presque tout. Le résultat d'exploitation est de 0,9 MD en 2018, puis de −5,1 ; −10,3 ; −14,2 ; −19,7 et −9,3 MD de 2019 à 2023. Le résultat net est de 0,3 MD en 2018, −9,0 MD en 2019, −14,0 MD en 2020, −17,7 MD en 2021, −23,9 MD en 2022 et −14,2 MD en 2023, chiffre provisoire (@fig-ep-sogemt-fiches). Pour 2017, la société a le quatrième résultat positif du classement des dix premiers, 23,2 MD [@minfin-ep, p. 28].
+- **Une dette envers l'État, des fonds propres négatifs.** Dans l'édition LF 2022, la dette de la société est de 191,2 MD fin 2018, 211,5 MD fin 2019 et 201,2 MD fin 2020, chiffre provisoire ; l'État en est le premier créancier (71,0 ; 75,0 ; 80,4 MD), devant les autres créanciers (37,0 ; 40,1 ; 35,9 MD) et les banques (30,5 ; 35,3 ; 28,5 MD). Le total des passifs, hors fonds propres, passe de 201,2 MD fin 2020 à 244,8 MD fin 2023, dont 20,2 puis 28,4 MD de concours bancaires et 21,9 puis 34,8 MD d'emprunts à plus d'un an ; les résultats reportés, de −121,4 MD fin 2018 à −185,7 MD fin 2023 ; le total des actifs, de 110,9 MD fin 2020 à 98,7 MD fin 2023. De 2010 à 2024, aucune ligne de la société n'apparaît parmi les paiements de dette garantie que la Cour des comptes relève dans ses rapports sur la clôture du budget ([tableau du chapitre « Les garanties, les prêts et les arriérés » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#tbl-ep-cdc-garantie)).
+- **Des éditions qui ne concordent pas.** L'effectif est de 232 agents en 2018, 222 en 2019 et 212 en 2020 dans l'édition LF 2022 ; de 1 194 en 2020, 1 062 en 2021 et 703 en 2022 dans l'édition LF 2024 ; de 1 194 en 2021, 704 en 2022 et 614 en 2023 dans l'édition LF 2025. Les charges de personnel de 2020 sont les mêmes dans les éditions LF 2022 et LF 2024 (19,7 MD), et l'effectif de 2021 de l'édition LF 2025 égale celui de 2020 de l'édition LF 2024. Les charges de personnel baissent de 22,8 MD en 2019 à 12,4 MD en 2023 (@fig-ep-sogemt-budget). Pour 2022, provisoire dans l'édition LF 2024 puis réalisé dans l'édition LF 2025, le résultat net passe de −18,0 à −23,9 MD, les charges d'exploitation de 46,3 à 51,3 MD et les fonds propres de −126,0 à −131,9 MD. Dans l'édition LF 2022, la dette totale dépasse la somme des cinq créanciers de 44,4 MD fin 2018, 53,8 MD fin 2019 et 48,1 MD fin 2020 ; celle de fin 2020 égale le total des passifs que l'édition LF 2024 donne pour la même date.
+
+:::: {.chronologie-repliable titre="SOGEMT : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de marchés et de capital, 2007-2024"}
+
+```{python}
+#| label: fig-ep-sogemt-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "sogemt_fiches",
+    caption=("SOGEMT d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 79 ; @minfin-ep-2024, p. 118 ; "
+             "@minfin-ep-2025, p. 94]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "provisoire (hachures). La dette totale n'est imprimée que par l'édition LF 2022, et "
+        "elle dépasse la somme des créanciers ; le total des passifs, que par les éditions "
+        "LF 2024 et LF 2025. Effectif : 212 agents en 2020 dans l'édition LF 2022, 1 194 dans "
+        "l'édition LF 2024 ; les éditions ne concordent pas. Le résultat net est celui d'avant "
+        "modifications comptables, égal à celui d'après. Toutes les valeurs imprimées, édition "
+        "par édition, sont dans les tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("sogemt", ("LF2022",),
+    caption=("SOGEMT, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020 ; 2020 provisoire. La dette totale "
+             "dépasse la somme des cinq créanciers de 44,4, 53,8 et 48,1 MD. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 79]"),
+    tbl_id="tbl-ep-sogemt-fiche-a")
+ge.tableau_fiche_detail("sogemt", ("LF2024", "LF2025"),
+    caption=("SOGEMT, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023 ; "
+             "2022 provisoire dans l'édition LF 2024, 2023 provisoire dans l'édition LF 2025. "
+             "Source : ministère des Finances [@minfin-ep-2024, p. 118 ; @minfin-ep-2025, "
+             "p. 94]"),
+    tbl_id="tbl-ep-sogemt-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-sogemt-2007}[13 juin 2007]{.insecable} au plus tôt : *Journal officiel* du 8 juin 2007, plus cinq jours après son dépôt au gouvernorat de Tunis | décret n° 2007-1330 du 4 juin 2007 [@decret2007-1330-sogemt, art. 1^er^ et 2, p. 1917] | ne sont pas soumises au décret n° 2002-3158 du 17 décembre 2002 portant réglementation des marchés publics, excepté les chapitres 2, 3 et 4 de son titre 8, les commandes de fournitures de biens et de services de onze entreprises publiques, dont la « Société générale d'entreprise, de matériel et des travaux » (art. 1^er^) ; abrogation du décret n° 89-876 du 5 juillet 1989, qui fixait la liste précédente (art. 2) | étape |
+| []{#r-ep-sogemt-2024}[1^er^ janvier 2024]{.insecable}, date dite par la loi (art. 70) | loi n° 2023-13 du 11 décembre 2023, loi de finances pour 2024 [@lf-2024, art. 43, p. 3478] | « Assainissement de la situation financière de la société générale d'entreprise de matériel et de travaux » : le ministre chargé des finances, pour le compte de l'État, est autorisé à convertir le principal des créances fiscales de la société en participation de l'État à son capital, dans la limite de 73 741 096,709 dinars arrêtés au 31 octobre 2023, avec l'abandon des pénalités de contrôle, des pénalités de retard de recouvrement et des frais de poursuite (§ 1), et à convertir la créance de la société envers le fonds de restructuration des entreprises à participations publiques, de 1 087 200 dinars, en participation à son capital (§ 2) ; aucune incidence au titre de l'impôt sur les sociétés | rupture |
+
+: Les textes de la SOGEMT : marchés et capital {#tbl-ep-registre-sogemt}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de la SOGEMT des éditions LF 2022 (p. 79), LF 2024 (p. 118) et LF 2025 (p. 94) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-arru, code sogemt). Effectif : 232, 222 et 212 agents (LF 2022) pour 1 194 en 2020 (LF 2024) à charges de personnel égales (19,7 MD, soit 93 000 D par agent pour 212 agents, 16 500 D pour 1 194) ; 2021 : 1 062 (LF 2024), 1 194 (LF 2025) ; quelle édition dit juste ? à établir dans les comptes ou le rapport annuel de la société, ou par les éditions françaises LF 2020 et LF 2021 (comptes dans la prose, non versés). Grandeur d'activité non versée : chiffre d'affaires en MD (LF 2022 : 94,9 ; 93,6 ; 53,5 ; LF 2024 : 53,6 ; 47,5 ; 30,6). Dette totale de l'édition LF 2022 supérieure à la somme des créanciers (44,4 ; 53,8 ; 48,1 MD) : aucune ligne de la page ne porte la différence. Résultat net de 2017 (23,2 MD, LF 2021) face à 0,3 MD en 2018 : objet à établir. Dettes et créances croisées avec l'État (LF 2024, tableaux 38 et 39 ; LF 2025) : la société n'est pas dans la série de tunisia-data ; vérifier sur les pages. Créances fiscales converties en 2024 : effet sur les fonds propres de 2024, à lire dans l'édition LF 2026 du rapport. Texte de création, forme juridique, capital et part de l'État : non identifiés dans jort_cache.db (intitulés français et arabes « الشركة العامة للمقاولات والمعدات والأشغال ») ; la loi n° 70-29 du 3 juillet 1970 (souscription de l'État de 100 000 D au capital de la Société « Générale d'Entreprises et de Travaux » (G.E.T.), JORT n° 33 de 1970, p. 866, lue) et la loi n° 71-2 du 14 janvier 1971 (souscription au capital de la « Société de matériel et de travaux publics », JORT n° 3 de 1971, p. 38, non lue) ne nomment pas la SOGEMT : continuité à établir (fusion des deux sociétés ?). Décret n° 89-876 du 5 juillet 1989 et décrets n° 92-713 et 98-28 (listes antérieures des entreprises dont les commandes échappent aux marchés publics) : présence de la société à vérifier. Décrets n° 2010-90 et 2010-3170 (autorité de tutelle, qui citent la société sous le ministère de l'Équipement) : non lus. Date de dépôt au gouvernorat de Tunis du JORT n° 46 de 2007 : à lire sur l'édition arabe. Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+<!-- TODO (documentaliste) : SOGEMT (nom commercial SOMATRA-GET dans la presse) : site de la société en ligne (www.somatra-get.com.tn : présentation, références, actualités, accès à l'information), sans rapport annuel, état financier ni rapport des commissaires aux comptes ; lacune consignée dans listes/inventaire-rapports-habitat.csv (4 novembre 2026). -->
+
+<!-- TODO (documentaliste) : fiches par entreprise des éditions LF 2022, LF 2024 et LF 2025 versées pour l'AFH, la SPROLS, la SNIT, l'ARRU et la SOGEMT (série entreprises-publiques-fiches-entreprises). Restent à verser : les éditions françaises LF 2020 et LF 2021 et l'édition LF 2023 donnent les comptes dans la prose, pas en tableau ; classements par charges de personnel et par produits d'exploitation : non versés. -->

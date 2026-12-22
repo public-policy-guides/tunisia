@@ -1,0 +1,114 @@
+# La SNCPA {#sec-ep-ge-sncpa .domicile-unique}
+
+**La [Société nationale de cellulose et de papier alfa](#g-sncpa) (SNCPA), entreprise publique qui produit de la pâte d'alfa et du papier, reçoit du budget de 7,7 à 35,0 MD par an de 2017 à 2022 ; dans le rapport du ministère des Finances, ses produits d'exploitation tombent de 21,6 MD en 2018 à 0,4 MD en 2022, chiffre probable, elle est en perte à chacun des exercices 2018 à 2022 et ses fonds propres sont négatifs.**
+
+```{python}
+#| label: fig-ep-sncpa-budget
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "sncpa_budget",
+    caption=("SNCPA : transferts du budget, résultat net, effectif et charges de personnel, "
+             "exercices 2016-2023, d'après le rapport sur les entreprises publiques. Source : "
+             "ministère des Finances [@minfin-ep-2020, p. 100 ; @minfin-ep, p. 99 et 149-150 ; "
+             "@minfin-ep-2022, p. 19, 63 et 105-106 ; @minfin-ep-2023, p. 27 et 200-201 ; "
+             "@minfin-ep-2024, p. 29, 93 et 154-155 ; @minfin-ep-2025, p. 21 et 73]"),
+    note_lecture=(
+        "Transferts, effectif et charges de personnel : pour chaque exercice, la dernière "
+        "édition qui le donne, nommée au pied de la barre des transferts ; hachures : chiffre "
+        "provisoire ou probable. Le résultat net est celui des classements des dix premiers "
+        "résultats positifs et négatifs de chaque édition, qui ne disent pas le statut du "
+        "chiffre ; pour 2019, l'édition LF 2022 classe la société à −55,1 MD, quand sa fiche "
+        "de la même édition donne −51,9 MD. Effectif de 2023 : l'édition LF 2025 l'imprime "
+        "(866 agents, chiffre probable) sans les charges de personnel. « n. c. » : la société "
+        "n'est dans aucun classement de l'exercice ; « n. d. » : le rapport ne donne pas la "
+        "grandeur. Ni l'un ni l'autre n'est un zéro."),
+)
+```
+
+Les chiffres qui suivent viennent tous des fiches du rapport du ministère des Finances sur les entreprises publiques, d'une édition à l'autre (@sec-ep-ind-source). Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Une activité presque arrêtée.** Les produits d'exploitation sont de 21,6 MD en 2018 et de 8,9 MD en 2019, puis de 1,0 MD en 2020, 1,6 MD en 2021 et 0,4 MD en 2022, chiffre probable ; les charges d'exploitation baissent moins vite, de 71,4 MD à 31,5 MD. Le résultat d'exploitation passe de −49,7 MD en 2018 à −31,1 MD en 2022, et le résultat net de −58,4 MD à −37,1 MD. L'effectif est de 915 agents en 2016 et de 786 en 2022, chiffre probable ; les charges de personnel restent entre 23,1 et 25,3 MD de 2018 à 2022, quinze fois les produits d'exploitation de 2021 (@fig-ep-sncpa-budget, [tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Des fonds propres négatifs et une dette envers l'État.** Dans l'édition LF 2022, les fonds propres sont de −336,5 MD fin 2018, −389,5 MD fin 2019 et −435,3 MD fin 2020, et la dette de 390,9, 440,8 puis 463,2 MD, dont 217,9, 250,2 puis 259,7 MD envers l'État, premier créancier. Dans les éditions suivantes, les fonds propres sont de −441,9 MD fin 2020 et −481,3 MD fin 2021, et le total des passifs, hors fonds propres, de 494,3 puis 531,6 MD, pour 52,4 puis 50,4 MD d'actifs. Fin 2023, la société déclare 320,0 MD de dettes envers l'État, septième montant du classement des entreprises [@minfin-ep-2025, p. 118-119].
+- **Ce que l'État verse.** Les transferts du budget à la société sont de 30,3 MD en 2017, 31,0 MD en 2018 et 35,0 MD en 2019, puis de 9,3 MD en 2020, 24,0 MD en 2021 et 7,7 MD en 2022, chiffre provisoire [@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105-106 ; @minfin-ep-2023, p. 200-201 ; @minfin-ep-2024, p. 154-155]. Dans la fiche de la même source, la subvention d'exploitation est de 0,34 MD en 2018, 0,02 MD en 2019 et 0,25 MD en 2020 (édition LF 2022), puis nulle ou de 0,04 MD au plus de 2020 à 2022 (éditions LF 2024 et LF 2025) (@fig-ep-sncpa-fiches). [Depuis 2026](#r-ep-sncpa-2026), sous une rubrique qui nomme la société, les achats et importations nécessaires à la production de papier sont faits en suspension de TVA, et le papier destiné à la fabrication des livres et des cahiers scolaires est exonéré de TVA.
+- **Ce que l'État apporte au capital.** Les textes nomment d'abord la Société nationale tunisienne de cellulose. [En 1957](#r-ep-sncpa-1957), le ministre des Finances est autorisé à souscrire à son capital à concurrence de 500 millions de francs ; [en 1959](#r-ep-sncpa-1959), l'État approuve l'émission d'obligations convertibles en actions que la société décide en exécution de son contrat avec le Development Loan Fund ; [en 1960](#r-ep-sncpa-1960), la participation de l'État est portée de 500 000 à 600 000 dinars. [En 1980](#r-ep-sncpa-1980), les personnels statutaires de cette société et de la Société tunisienne de papier alfa sont affiliés à la Caisse nationale de retraites et de prévoyance sociale, avec effet au 21 janvier 1975. À partir de 1984, les textes nomment la Société nationale de cellulose et de papier alfa : l'État souscrit en numéraire à l'augmentation de son capital pour 960 000 dinars [en 1984](#r-ep-sncpa-1984) et 470 000 dinars [en 1985](#r-ep-sncpa-1985). [En 1988](#r-ep-sncpa-1988), une loi d'assainissement fait souscrire l'État à une augmentation de capital de 4 950 000 dinars, par conversion de 3 500 000 dinars de créances fiscales et de 1 450 000 dinars de prêts de l'État, et réduit sa participation de 2 648 920 dinars.
+- **Ce que l'État garantit et ce qu'il paie.** [La loi de 1995](#r-ep-sncpa-1995) approuve la garantie de l'État à deux crédits du Crédit lyonnais Espana pour la réalisation d'une unité de production : un crédit financier de 3 468 400 deutsche marks et un crédit acheteur de 9 909 392 dollars. L'État paie à la place de la société le principal d'une dette qu'il garantit : 1,27 MD en 2012, 12,54 MD en 2014, 3,49 MD en 2015, 2,42 MD en 2016 et 0,71 MD en 2017 ; pour 2018, le tableau du rapport de la Cour des comptes imprime 0, et son texte 709 962 dinars [@cdc-cloture-2012, p. 103 ; @cdc-cloture-2014, p. 99 ; @cdc-cloture-2015, p. 91 ; @cdc-cloture-2016, p. 100 ; @cdc-cloture-2018, p. 107-108] ; aucune ligne de la société n'apparaît ensuite jusqu'en 2024 ([tableau du chapitre « Les garanties, les prêts et les arriérés » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#tbl-ep-cdc-garantie)).
+
+:::: {.chronologie-repliable titre="SNCPA : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de capital, d'assainissement, de garantie et de fiscalité, 1957-2026"}
+
+- **Des éditions qui ne concordent pas.** Pour 2020, l'édition LF 2022 donne 3,1 MD de produits d'exploitation, 5,7 MD de charges financières nettes et un résultat net de −43,6 MD ; l'édition LF 2024, qui dit l'exercice réalisé, donne 1,0 MD, 11,0 MD et −50,4 MD. Pour 2019, le résultat net de la fiche de l'édition LF 2022 (−51,9 MD) n'est pas celui du classement de la même édition (−55,1 MD), et le résultat d'exploitation imprimé (−45,8 MD) ne vaut pas la différence des produits et des charges (−46,8 MD). Pour 2022, l'effectif est de 796 agents dans l'édition LF 2024 et de 786 dans l'édition LF 2025. L'édition LF 2025 ne donne pas le bilan de 2022 et de 2023, ni le résultat de 2023, qu'elle dit non disponibles à la date d'établissement du rapport.
+
+```{python}
+#| label: fig-ep-sncpa-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "sncpa_fiches",
+    caption=("SNCPA d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 93 ; "
+             "@minfin-ep-2025, p. 73]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2022 et 2023 "
+        "sont probables (hachures). L'édition LF 2025 remplace le bilan de 2022 et de 2023 "
+        "par une note : les fonds propres et le total des passifs de 2022 ne sont pas tracés, "
+        "alors que l'édition LF 2024 les imprime, à titre provisoire (−519,9 MD et 578,3 MD). "
+        "Pour 2023, l'édition LF 2025 n'imprime que l'effectif. La dette totale n'est imprimée "
+        "que par l'édition LF 2022, le total des passifs que par les éditions LF 2024 et "
+        "LF 2025. Le résultat net tracé est celui d'avant modifications comptables (2021 : "
+        "−39,9 MD, −39,5 MD après). Toutes les valeurs imprimées, édition par édition, sont "
+        "dans les tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("sncpa", ("LF2022",),
+    caption=("SNCPA, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020. Le résultat d'exploitation de 2019 est "
+             "imprimé −45,8 MD, pour des produits de 8,9 MD et des charges de 55,7 MD. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-sncpa-fiche-a")
+ge.tableau_fiche_detail("sncpa", ("LF2024", "LF2025"),
+    caption=("SNCPA, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023 ; "
+             "2021 et 2022 provisoires dans l'édition LF 2024, 2022 et 2023 probables dans "
+             "l'édition LF 2025, qui ne donne ni le bilan de 2022 et de 2023 ni le résultat de "
+             "2023. Source : ministère des Finances [@minfin-ep-2024, p. 93 ; @minfin-ep-2025, "
+             "p. 73]"),
+    tbl_id="tbl-ep-sncpa-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-sncpa-1957}[10 janvier 1957]{.insecable} : *Journal officiel* du 8 janvier 1957, exécutoire un jour franc après sa parution | décret du 8 janvier 1957 [@decret1957-01-08-sncpa, art. 1^er^, p. 20] | le ministre des Finances, agissant pour le compte de l'État tunisien, est autorisé à souscrire, à concurrence de cinq cents millions de francs, au capital de la Société nationale tunisienne de cellulose (art. 1^er^) ; l'intitulé du décret parle d'une augmentation de capital | étape |
+| []{#r-ep-sncpa-1959}entre le [30 juillet]{.insecable} et le [2 août 1959]{.insecable} : *Journal officiel* des 28-31 juillet 1959, exécutoire un jour franc après sa parution | arrêté des secrétaires d'État aux Finances et au Commerce et à l'Industrie et aux Transports du 29 juillet 1959 [@arrete1959-07-29-sncpa, article unique, p. 808-809] | approbation de la résolution de l'assemblée générale extraordinaire de la Société nationale tunisienne de cellulose décidant l'émission d'obligations convertibles en actions, conformément au contrat conclu entre la société et le Development Loan Fund ; l'arrêté vise la loi n° 59-54 du 29 mai 1959 relative à l'émission d'obligations convertibles en actions au gré des porteurs | étape |
+| []{#r-ep-sncpa-1960}entre le [21]{.insecable} et le [24 avril 1960]{.insecable} : *Journal officiel* des 19-22 avril 1960, exécutoire un jour franc après sa parution | loi n° 60-3 du 18 avril 1960 [@loi60-3-sncpa, art. 1^er^ et 2, p. 512] | participation de l'État tunisien au capital de la Société nationale tunisienne de cellulose portée de 500 000 à 600 000 dinars (art. 1^er^) ; le secrétaire d'État aux Finances et au Commerce est autorisé à souscrire une nouvelle tranche de 100 000 dinars (art. 2) | étape |
+| []{#r-ep-sncpa-1980}[21 janvier 1975]{.insecable}, date dite par le décret (art. 4), antérieure à sa publication au *Journal officiel* du 24 juin 1980 | décret n° 80-780 du 18 juin 1980 [@decret80-780-sncpa, art. 1^er^ à 4, p. 1706-1707] | affiliation à la Caisse nationale de retraites et de prévoyance sociale des personnels statutaires, employés et ouvriers, titulaires et temporaires, occupant des emplois permanents de la loi des cadres de la Société nationale tunisienne de cellulose et de la Société tunisienne de papier alfa (art. 1^er^) ; application du régime des pensions civiles de la loi n° 59-18 du 5 février 1959 et des textes qui l'étendent ; services antérieurs pris en compte contre transfert des retenues et de la contribution patronale versées à un autre organisme de retraite, ou versement des retenues rétroactives (art. 2) ; émoluments soumis à retenue fixés par un tableau de concordance arrêté par les ministres du Plan et des Finances et de l'Économie nationale (art. 3) | étape |
+| []{#r-ep-sncpa-1984}[13 mai 1984]{.insecable} : *Journal officiel* du 11 mai 1984, exécutoire un jour franc après sa parution | loi n° 84-19 du 9 mai 1984 [@loi84-19-sncpa, article unique, p. 1107] | le ministre du Plan, agissant pour le compte de l'État, est autorisé à souscrire en numéraire à l'augmentation du capital de la Société nationale de cellulose et de papier alfa à concurrence de 960 000 dinars | étape |
+| []{#r-ep-sncpa-1985}[31 mars 1985]{.insecable} : *Journal officiel* du 29 mars 1985, exécutoire un jour franc après sa parution | loi n° 85-30 du 27 mars 1985 [@loi85-30-sncpa, article unique, p. 464] | le ministre du Plan est autorisé à souscrire en numéraire à l'augmentation du capital de la société à concurrence de 470 000 dinars | étape |
+| []{#r-ep-sncpa-1988}entre le [21]{.insecable} et le [24 juillet 1988]{.insecable} : *Journal officiel* des 19-22 juillet 1988, exécutoire un jour franc après sa parution | loi n° 88-86 du 16 juillet 1988 [@loi88-86-sncpa, art. 1^er^ et 2, p. 1055-1056] | loi « relative à l'assainissement » de la société : le ministre délégué auprès du Premier ministre, chargé du Plan, est autorisé à souscrire à l'augmentation du capital à concurrence de 4 950 000 dinars, par conversion de créances fiscales (3 500 000 dinars en chiffres, « trois millions cinq mille dinars » en lettres) et de prêts de l'État (1 450 000 dinars) (art. 1^er^, 1) ; réduction de la participation de l'État au capital à concurrence de 2 648 920 dinars (art. 1^er^, 2) ; actes d'augmentation et de réduction du capital enregistrés au droit fixe (art. 2) | rupture |
+| []{#r-ep-sncpa-1995}[13 novembre 1995]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 8 novembre 1995, plus cinq jours, jour du dépôt non compté | loi n° 95-86 du 30 octobre 1995 [@loi95-86-sncpa, article unique, p. 2079-2080] | approbation des documents du 4 septembre 1995 portant octroi de la garantie de l'État au crédit financier de 3 468 400 deutsche marks et au crédit acheteur de 9 909 392 dollars accordés à la société par les conventions conclues le 11 août 1995 avec le Crédit lyonnais Espana, pour la réalisation d'une unité de production | étape |
+| []{#r-ep-sncpa-2026}[1^er^ janvier 2026]{.insecable}, date dite par la loi (art. 110) | loi n° 2025-17 du 12 décembre 2025, loi de finances pour 2026 [@lf-2026, art. 64, p. 4247 de l'édition arabe] | rubrique « تخفيف جباية المدخلات الضرورية للشركة الوطنية لعجين الحلفاء وإعفاء الورق المدعم » (allègement de la fiscalité des intrants nécessaires à la Société nationale de pâte d'alfa et exonération du papier subventionné) : suspension de la TVA sur les importations et les achats locaux d'équipements, de matériel, de pièces de rechange, de matières, de pâtes et de services nécessaires à la production de papier, sur attestation des services fiscaux pour les achats locaux (§ 1) ; numéro 46 ter ajouté au paragraphe I du tableau A annexé au code de la TVA : le papier destiné à la fabrication du livre et du cahier scolaires (§ 2) | ajustement |
+
+: Les textes de la SNCPA : capital, personnel, assainissement, garantie et fiscalité {#tbl-ep-registre-sncpa}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de la SNCPA des éditions LF 2022 (p. 63), LF 2024 (p. 93) et LF 2025 (p. 73) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-sncpa, code sncpa). Grandeurs d'activité non relevées : production et ventes, en tonnes (LF 2022 : production 12 624, 5 858 et 10 473, ventes 10 358,3, 4 123,8 et 540,31 ; LF 2024 et LF 2025 : production de papier 946, 0 et 1 545 pour 2020-2022, puis 1 546,7 et 4 337,7 pour 2022 et 2023, chiffres probables). Transferts par établissement de l'annexe 8 (bloc du ministère du Commerce) : 2,703 MD en 2018, 3,555 MD en 2019, 0,061 MD en 2020, 0,142 MD en 2021, « - » en 2022 et 2023 ; ils ne concordent pas avec les transferts de l'annexe 9 (31,0 ; 35,0 ; 9,3 ; 24,0 MD) : objet des transferts de l'annexe 9 à établir. Cour des comptes, gestion 2018 : 0 imprimé au tableau, 709 962 dinars dans le texte (p. 108) : à trancher. Éditions françaises LF 2020 (p. 100) et LF 2021 (p. 99) : comptes dans la prose, non versés. Décret n° 80-780 : jour de la prise d'effet lu sur l'édition arabe (21 janvier 1975), flou sur le scan français (21 ou 31). Arrêté du 29 juillet 1959 : date de la résolution de l'assemblée générale extraordinaire illisible sur le scan (avril 1959). Textes non identifiés dans jort_cache.db par les intitulés français et arabes : création de la Société nationale tunisienne de cellulose et de la Société tunisienne de papier alfa, et réunion des deux en Société nationale de cellulose et de papier alfa (entre 1980 et 1984) ; forme juridique actuelle, capital et part de l'État : non lus. Textes non lus : arrêté du 31 janvier 1981 (rémunération soumise à retenue pour pension des personnels statutaires, JORT n° 8 de 1981, p. 240-245) ; décret n° 88-283 du 13 février 1988 (commission d'achat, JORT n° 18 de 1988, p. 383-384) ; décret n° 2000-2366 du 17 octobre 2000 (statut particulier du personnel, JORT n° 86 de 2000, p. 2606). Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+::::: {.chronologie-repliable titre="La SNCPA : source"}
+
+L'édition LF 2025 ne donne ni le bilan de 2022 et de 2023 ni le résultat de 2023. Le même rapport donne aussi, édition après édition, les transferts du budget à l'entreprise, son résultat net quand il figure parmi les dix premiers résultats, positifs ou négatifs, et ses dettes envers l'État de fin 2023 (édition LF 2025). Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+<!-- TODO (documentaliste) : SNCPA, rapports annuels et opinion des commissaires aux comptes : aucun document en ligne, donc aucune sous-section. Le site de la société (sncpa.com.tn) ne répondait pas le 4 novembre 2026 ; les captures de l'Internet Archive montrent des appels d'offres, des textes et les résultats de l'appel d'offres pour la nomination des commissaires aux comptes (exercices 2021 à 2024), sans rapport annuel ni état financier ; le Conseil du marché financier ne porte que le fonds d'essaimage de la société (autre entité). Le Registre national des entreprises indique deux états financiers déposés, pour 2023 et 2024 : contenu payant, non acheté, donc non lu. Lacune consignée dans listes/inventaire-rapports-industrie.csv (nature = aucun). -->

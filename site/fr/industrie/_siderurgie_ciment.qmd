@@ -1,0 +1,447 @@
+# La sidérurgie et le ciment {#sec-industrie-siderurgie-ciment .domicile-unique}
+
+Ce chapitre présente trois entreprises publiques de l'industrie : la Société tunisienne de sidérurgie El Fouladh, les Ciments de Bizerte et les Ciments d'Oum El Kélil ; la vue d'ensemble du secteur et la source de ses chiffres sont au @sec-ep-industrie.
+
+## El Fouladh {#sec-ep-ge-fouladh}
+
+**La [Société tunisienne de sidérurgie El Fouladh](#g-el-fouladh), au capital de laquelle l'État souscrit depuis 1962 et qui produit du fer laminé, des fils tréfilés et des structures métalliques, n'a pas de subvention d'exploitation ; le budget lui verse 10,0 MD en 2019 et rien les autres années de 2017 à 2021. Dans la dernière édition du rapport du ministère des Finances qui donne chaque exercice, elle est en perte chaque année de 2018 à 2023, et ses fonds propres, négatifs, passent de −235,2 MD fin 2018 à −395,8 MD fin 2023, chiffre probable.**
+
+```{python}
+#| label: fig-ep-fouladh-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "fouladh_va",
+    caption=("Valeur ajoutée brute d'El Fouladh et valeur ajoutée par agent, exercices 2012-2024."),
+    note_lecture=("VA calculée et corroborée par l'identité indépendante résultat plus personnel plus dotations (niveau B) ; l'exercice 2012 porte en outre une subvention d'équilibre d'environ 60 MD, hors valeur ajoutée aux prix de base."),
+)
+```
+
+```{python}
+#| label: fig-ep-fouladh-budget
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "fouladh_budget",
+    caption=("El Fouladh : transferts du budget, effectif et charges de personnel, exercices "
+             "2016-2023, d'après le rapport sur les entreprises publiques. Source : ministère "
+             "des Finances [@minfin-ep-2020, p. 97 ; @minfin-ep, p. 96 et 150 ; "
+             "@minfin-ep-2022, p. 63 et 105 ; @minfin-ep-2023, p. 201 ; @minfin-ep-2024, "
+             "p. 92 ; @minfin-ep-2025, p. 71]"),
+    note_lecture=(
+        "Transferts, effectif et charges de personnel : pour chaque exercice, la dernière "
+        "édition qui le donne, nommée au pied de la barre des transferts ; hachures : chiffre "
+        "provisoire ou probable. Pour 2020, l'édition LF 2021 donnait 150 MD de transferts, "
+        "chiffre provisoire ; les éditions LF 2022 et LF 2023 donnent 0. La société n'est dans "
+        "aucun classement des dix premiers résultats positifs ou négatifs de 2017 à 2022 "
+        "(« n. c. ») ; son résultat net est dans la figure des fiches, plus bas. Effectif de "
+        "2018 : 1 087 agents dans l'édition LF 2021, 1 046 dans les éditions LF 2020 et "
+        "LF 2022. « n. d. » : le rapport ne donne pas la grandeur ; ce n'est pas un zéro."),
+)
+```
+
+Deux familles de chiffres se suivent ici et ne se mélangent pas : les fiches du rapport du ministère des Finances sur les entreprises publiques (@sec-ep-ind-source), puis les états financiers de la société, publiés par le Conseil du marché financier avec le rapport de ses commissaires aux comptes (@sec-ep-ge-fouladh-cac). Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Des pertes chaque année.** Les produits d'exploitation sont de 147,6 MD en 2018, 209,8 MD en 2019, 165,4 MD en 2020, 167,2 MD en 2021, 175,9 MD en 2022 et 153,0 MD en 2023, chiffre probable ; les recettes en font presque tout. Le résultat d'exploitation, négatif de 2018 à 2020 (−3,2 ; −1,7 ; −9,2 MD), est positif de 2021 à 2023 (14,4 ; 31,1 ; 21,2 MD). Le résultat net est de −32,5 MD en 2018, −27,1 MD en 2019, −44,8 MD en 2020, −25,9 MD en 2021, −4,8 MD en 2022 et −64,5 MD en 2023, chiffre probable (@fig-ep-fouladh-fiches).
+- **Fonds propres, dette et emploi.** Dans l'édition LF 2022, la dette passe de 477,3 MD fin 2018 à 524,0 MD fin 2020, dont 171,3 à 194,4 MD envers les banques, 101,7 à 123,4 MD envers d'autres entreprises publiques, 63,0 à 86,5 MD envers les caisses sociales et 65,0 à 72,3 MD envers l'État. Le total des passifs, hors fonds propres, passe de 520,1 MD fin 2020 à 621,6 MD fin 2023, chiffre probable, dont 246,5 puis 290,0 MD de concours bancaires. Fin 2023, la société déclare 67,9 MD de dettes envers l'État, vingt-cinquième montant du classement des entreprises, et 9,0 MD de créances sur lui, trentième montant [@minfin-ep-2025, p. 118-119 et 122-123]. L'effectif passe de 1 090 agents en 2016 à 866 en 2023, chiffre probable ; les charges de personnel, de 36,8 MD en 2018 à 42 MD en 2023 (@fig-ep-fouladh-budget, [tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Ce que le budget verse.** Le rapport porte un transfert du budget de 10,0 MD pour 2019 et aucun pour 2017, 2018, 2020 et 2021 ; pour 2020, l'édition LF 2021 donnait 150 MD, chiffre provisoire, que les éditions suivantes ramènent à 0 (@fig-ep-fouladh-budget). Dans la fiche de la même source, la subvention d'exploitation est nulle de 2018 à 2023.
+- **Des exonérations liées à la ferraille.** [Pour 2020 et 2021](#r-ep-fouladh-2020), la société est exonérée de la taxe due à l'exportation des déchets et débris de fer, dans la limite de 100 000 tonnes. [Depuis 2025](#r-ep-fouladh-2025-lf), le matériel usé qui a bénéficié d'un avantage fiscal à l'importation ou d'un acquit à caution est exonéré des droits et taxes quand il est détruit et que le déchet ferreux est cédé gratuitement à la société. [Depuis 2025](#r-ep-fouladh-2025) aussi, les ministères, les collectivités locales, les établissements et les entreprises publics lui cèdent gratuitement leurs biens mobiliers réformés contenant du fer ; la société en assure le démontage et la découpe.
+- **Ce que l'État apporte au capital.** [En 1962](#r-ep-fouladh-1962), l'État est autorisé à souscrire au capital de la société dans la limite de 1,7 MD. [En 1965](#r-ep-fouladh-1965), il souscrit à une augmentation de son capital de 0,9 MD, imputée sur le budget d'équipement du plan quadriennal 1965-1968. [En 1972](#r-ep-fouladh-1972), la loi régularise sa souscription de 2,8 MD à l'augmentation de capital décidée en 1968, l'autorise à réduire sa participation de 3,6 MD, « en vue de la contraction totale du capital », et à souscrire à une nouvelle augmentation de 2,4 MD. [En 1983](#r-ep-fouladh-1983), il souscrit 4,18 MD, dont 2,98 MD par conversion des crédits qu'il avait avancés en 1981 et 1982 et 1,2 MD en numéraire.
+- **Des dettes que l'État paie.** [En 2013](#r-ep-fouladh-2013), l'État prend en charge les dettes bancaires de la société nées des pertes de son activité commerciale d'importation de ronds à béton, dans la limite de 47,645 MD de principal et de 12,644 MD d'intérêts, envers la Banque nationale agricole, la Banque de l'habitat et la Société tunisienne de banque. Dans ses rapports sur la clôture du budget, la Cour des comptes relève un principal de dette garantie payé par l'État au titre de la société de 47,0 MD pour la gestion 2013, que son rapport de 2013 rattache à la Société tunisienne de banque, puis de 23,8 MD pour la gestion 2014 et de 23,8 MD pour la gestion 2015 [@cdc-cloture-2014, p. 99 ; @cdc-cloture-2015, p. 91 ; @cdc-cloture-2016, p. 100]. [En 2015](#r-ep-fouladh-2015), la loi approuve la garantie de l'État à une convention de « Mourabaha » de 20 millions de dollars au plus, conclue avec la Société internationale islamique de financement du commerce pour financer ses importations de matières premières.
+
+:::: {.chronologie-repliable titre="El Fouladh : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de capital, de reprise de dettes, de garantie et de régime douanier, 1962-2025"}
+
+- **Des éditions qui ne concordent pas.** Pour 2022, prévu dans l'édition LF 2024 puis réalisé dans l'édition LF 2025, le résultat d'exploitation passe de 39 à 31,1 MD, le résultat net avant modifications comptables de 1,8 à −4,8 MD, et l'effectif de 984 à 953 agents. Pour 2020, l'effectif est de 951 agents dans l'édition LF 2022 et de 942 dans l'édition LF 2024. Dans l'édition LF 2024, les produits d'exploitation de 2021 et de 2022 diffèrent de 0,2 MD de la somme des recettes et des autres produits ; l'édition LF 2025 corrige les recettes de 2021 et boucle.
+
+```{python}
+#| label: fig-ep-fouladh-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "fouladh_fiches",
+    caption=("El Fouladh d'après le rapport sur les entreprises publiques, exercices "
+             "2018-2023, en millions de dinars courants et en agents : chaque exercice dans la "
+             "dernière édition qui le donne ; dette par créancier de l'édition LF 2022. "
+             "Source : ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 92 ; "
+             "@minfin-ep-2025, p. 71]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "probable (hachures). La subvention d'exploitation est nulle dans les trois éditions. "
+        "La dette totale n'est imprimée que par l'édition LF 2022, le total des passifs que "
+        "par les éditions LF 2024 et LF 2025. Le résultat net tracé est celui d'avant "
+        "modifications comptables ; pour 2022, celui d'après est de −6,6 MD. Toutes les "
+        "valeurs imprimées, édition par édition, sont dans les tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("el_fouladh", ("LF2022",),
+    caption=("El Fouladh, édition LF 2022 : dette par créancier, fonds propres, "
+             "investissements, résultat et emploi, exercices 2018-2020. Source : ministère des "
+             "Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-fouladh-fiche-a")
+ge.tableau_fiche_detail("el_fouladh", ("LF2024", "LF2025"),
+    caption=("El Fouladh, éditions LF 2024 et LF 2025 : bilan et résultat, exercices "
+             "2020-2023 ; 2022 prévu dans l'édition LF 2024, 2023 probable dans l'édition "
+             "LF 2025. Dans l'édition LF 2024, les produits d'exploitation de 2021 (167,2 MD) "
+             "et de 2022 (175,8 MD) diffèrent de 0,2 MD de la somme des recettes et des autres "
+             "produits. Source : ministère des Finances [@minfin-ep-2024, p. 92 ; "
+             "@minfin-ep-2025, p. 71]"),
+    tbl_id="tbl-ep-fouladh-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-fouladh-1962}[2 septembre 1962]{.insecable} au plus tôt : *Journal officiel* du 31 août-4 septembre 1962, exécutoire un jour franc après sa parution | décret-loi n° 62-22 du 30 août 1962 [@decret-loi62-22-fouladh, art. 1^er^ et 2, p. 1072-1073], ratifié par la loi n° 62-59 du 27 novembre 1962 [@loi62-59-fouladh, article unique, p. 1438] | le secrétaire d'État au Plan et aux Finances, agissant pour le compte de l'État, est autorisé à souscrire au capital de la Société tunisienne de sidérurgie « El Fouladh » à concurrence de 1 700 000 dinars (art. 1^er^) | mise en place |
+| []{#r-ep-fouladh-1965}[23 décembre 1965]{.insecable} au plus tôt : *Journal officiel* du 17-21 décembre 1965, loi signée le 21 décembre, exécutoire un jour franc après sa parution | loi n° 65-42 du 21 décembre 1965 [@loi65-42-fouladh, art. 1^er^ et 2, p. 1665] | souscription à l'augmentation du capital à concurrence de 900 000 dinars (art. 1^er^), imputée sur le crédit inscrit au budget d'équipement (titre II) au plan quadriennal 1965-1968 (art. 2) | étape |
+| []{#r-ep-fouladh-1972}[16 novembre 1972]{.insecable} : *Journal officiel* du 14 novembre 1972, exécutoire un jour franc après sa parution | loi n° 72-75 du 11 novembre 1972 [@loi72-75-fouladh, art. 1^er^ et 2, p. 1585] | souscription, à titre de régularisation, à l'augmentation du capital décidée par l'assemblée générale extraordinaire du 13 avril 1968, à concurrence de 2 800 000 dinars (art. 1^er^) ; réduction de la participation de l'État de 3 600 000 dinars, « en vue de la contraction totale du capital », et souscription à l'augmentation du capital à concurrence de 2 400 000 dinars (art. 2) | rupture |
+| []{#r-ep-fouladh-1983}[28 juillet 1983]{.insecable} au plus tôt : *Journal officiel* du 26-29 juillet 1983, exécutoire un jour franc après sa parution | loi n° 83-77 du 21 juillet 1983 [@loi83-77-fouladh, article unique, p. 2024] | souscription à l'augmentation du capital à concurrence de 4 180 000 dinars : conversion en capital des crédits avancés en 1981-1982, 2 980 000 dinars ; souscription en numéraire, 1 200 000 dinars | étape |
+| []{#r-ep-fouladh-2013}[1^er^ janvier 2013]{.insecable}, date dite par la loi (art. 79) | loi n° 2012-27 du 29 décembre 2012, loi de finances pour 2013 [@lf-2013, art. 16, p. 6] | rubrique « Prise en charge par l'État des dettes bancaires de la Société tunisienne de sidérurgie "Elfouledh" engendrées par son activité commerciale » : l'État prend en charge ses dettes bancaires au titre des pertes de son activité commerciale d'importation de ronds à béton, dans la limite de 47,645 MD de principal et de 12,644 MD d'intérêts au plus — Banque nationale agricole, 9,988 et 2,651 MD ; Banque de l'habitat, 19,238 et 5,105 MD ; Société tunisienne de banque, 18,419 et 4,888 MD ; règlement et montant définitif des intérêts fixés par conventions entre le ministère des Finances, les banques et la société | rupture |
+| []{#r-ep-fouladh-2015}[30 mars 2015]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 25 mars 2015, plus cinq jours, jour du dépôt non compté | loi n° 2015-5 du 16 mars 2015 [@loi2015-5-fouladh, article unique, p. 563] | approbation de la convention de garantie conclue à Djeddah le 26 juin 2014 avec la Société internationale islamique de financement du commerce, relative à la convention de Mourabaha conclue le même jour entre la société et cette institution, de 20 000 000 de dollars au plus, pour le financement des importations de matières premières | étape |
+| []{#r-ep-fouladh-2020}[1^er^ janvier 2020]{.insecable}, date dite par la loi (art. 58) | loi n° 2019-78 du 23 décembre 2019, loi de finances pour 2020 [@lf-2020, art. 50, p. 4438] | exonération de la société de la taxe due à l'exportation des déchets et débris de fer du numéro 72.04 du tarif des droits de douane, hors déchets et débris d'aciers alliés inoxydables (positions 72042110008 et 72042190000), dans la limite de 100 000 tonnes au titre des années 2020 et 2021 | ajustement |
+| []{#r-ep-fouladh-2025-lf}[1^er^ janvier 2025]{.insecable}, date dite par la loi (art. 84) | loi n° 2024-48 du 9 décembre 2024, loi de finances pour 2025 [@lf-2025, art. 61, p. 3449 de l'édition française] | les équipements et le matériel usés et obsolètes qui ont bénéficié d'un avantage fiscal à l'importation ou d'un acquit à caution sont exonérés des droits et taxes dus en cas de destruction, avec cession gratuite du déchet ferreux à la société, sur autorisation des services des douanes | ajustement |
+| []{#r-ep-fouladh-2025}[26 septembre 2025]{.insecable} : publié au *Journal officiel* n° 118 du 25 septembre 2025, exécutoire le lendemain de sa publication électronique | décret n° 2025-423 du 24 septembre 2025 [@decret2025-423-fouladh, art. 1^er^ à 3, p. 2430] | les ministères, les collectivités locales, les établissements publics et les entreprises publiques (« structures publiques ») cèdent à titre gratuit à la société leurs biens mobiliers réformés contenant du fer ; la société se charge du démontage et de la découpe (art. 1^er^ et 2) ; inventaire exhaustif de ces biens en présence d'un représentant du ministère chargé des domaines de l'État, rapport transmis à ce ministère dans la semaine (art. 3) | ajustement |
+
+: Les textes d'El Fouladh : capital, reprise de dettes, garantie et régime douanier {#tbl-ep-registre-fouladh}
+
+::::
+
+<!-- TODO (documentaliste) : fiche d'El Fouladh des éditions LF 2022 (p. 63), LF 2024 (p. 92, tableau 31) et LF 2025 (p. 71) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-elfouladh). Grandeurs d'activité non versées : production et ventes de fer laminé, de fils tréfilés et de structures métalliques, en tonnes (LF 2025 : production 83 825 t en 2021 ; LF 2024 : 168 907 t pour la même année, sous un autre libellé — à éclaircir avant tout usage). Transferts du budget de l'édition LF 2024 (p. 155, tableau 45) : la ligne de la société (0,0) n'est pas dans la série entreprises-publiques-transferts-par-entreprise. Éditions françaises LF 2020 (p. 97) et LF 2021 (p. 96) : comptes dans la prose, non versés ; l'édition LF 2021 y rapporte une autorisation d'exporter de la ferraille en 2019-2021 avec une taxe de 270 D la tonne et 97 000 tonnes exportées (26 MD au Trésor) : à rapprocher de l'article 50 de la loi de finances pour 2020 après lecture du texte qui institue cette taxe. Textes non lus : statuts et acte de constitution de la société (1962), forme juridique, montant actuel du capital et part de l'État ; décret n° 88-1988 (commission d'achat), décret n° 2002-2862 (statut particulier du personnel), décret n° 2013-1289 (organigramme), décret n° 2015-1127 (emplois fonctionnels) ; décret présidentiel de ratification n° 2015-64 ; décret n° 2003-188 (expropriation pour la voie ferrée de l'usine de Menzel Bourguiba). Programme d'assainissement social financé par des prêts du Trésor (départs volontaires de 110 agents approuvés le 6 mars 2013, d'après l'édition LF 2021, p. 96) : texte à identifier. Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+::::: {.chronologie-repliable titre="El Fouladh : source"}
+
+La même source donne aussi les transferts du budget, des éditions LF 2021 à LF 2023, et les dettes et créances de la société envers l'État de fin 2023, de l'édition LF 2025 ; l'édition LF 2024 dit l'exercice 2022 « prévu ». Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+### Les rapports annuels en ligne {#sec-ep-ge-fouladh-rapports}
+
+**Le Conseil du marché financier met en ligne les états financiers d'El Fouladh de 2013 à 2018 et de 2020 à 2024, avec le rapport général des commissaires aux comptes, et six rapports annuels ; le Registre national des entreprises n'en porte aucun état financier ([chapitre « Le Registre national des entreprises, source du volume » du livre « Les entreprises publiques »](../entreprises_publiques/_annexe_registre.html#sec-ep-registre)).** La société a plus de cent actionnaires et, à ce titre, fait appel public à l'épargne ; les commissaires lui rappellent en 2013 et en 2014 les obligations d'information qui en découlent [@es-fouladh-2013, p. 25 ; @es-fouladh-2014, p. 29].
+
+:::: {.chronologie-repliable titre="El Fouladh : ce que le Conseil du marché financier met en ligne, états financiers et rapports annuels, 2013-2024"}
+
+- **États financiers avec le rapport des commissaires aux comptes, en arabe : 2013 à 2018 et 2020 à 2024**, sur le site du Conseil du marché financier ; la page de la société à la Bourse de Tunis (« hors cote ») en porte une partie, 2017, 2018 et 2020 à 2023 [@es-fouladh-2013 ; @es-fouladh-2014 ; @es-fouladh-2015 ; @es-fouladh-2016 ; @es-fouladh-2017 ; @es-fouladh-2018 ; @es-fouladh-2020 ; @es-fouladh-2021 ; @es-fouladh-2022 ; @es-fouladh-2023 ; @es-fouladh-2024]. Aucun état financier de 2019, ni d'avant 2013, n'est en ligne.
+- **Rapports annuels, c'est-à-dire le rapport du conseil d'administration : 2016, 2017, 2018, 2021, 2022 et 2024**, sur le même site [@ra-fouladh-2016 ; @ra-fouladh-2017 ; @ra-fouladh-2018 ; @ra-fouladh-2021 ; @ra-fouladh-2022 ; @ra-fouladh-2024]. Il n'y en a pas pour 2013 à 2015, 2019, 2020 ni 2023, et aucun ne contient le rapport des commissaires aux comptes.
+- **Les rapports des commissaires paraissent tard** : le rapport général de l'exercice 2013 est daté du 30 août 2014, celui de 2014 du 24 juillet 2015, celui de 2015 du 10 novembre 2016, celui de 2018 du 29 juin 2020 et celui de 2024 du 10 mars 2026 [@es-fouladh-2013, p. 25 ; @es-fouladh-2014, p. 29 ; @es-fouladh-2015, p. 29 ; @es-fouladh-2018, p. 25 ; @es-fouladh-2024, p. 31].
+
+::::
+
+### L'opinion des commissaires aux comptes {#sec-ep-ge-fouladh-cac}
+
+**Les commissaires aux comptes d'El Fouladh émettent une opinion avec réserves sur dix des onze exercices lus, de 2013 à 2018 et de 2020 à 2023, avec de six à neuf réserves par exercice ; seul l'exercice 2024 est sans réserve.** Les réserves sont presque toujours les mêmes d'un exercice à l'autre : la continuité d'exploitation, des soldes de clients, de fournisseurs, de personnel et de banques que la société ne justifie pas, et, sauf en 2021 et en 2022, l'absence de rapprochement entre l'inventaire physique et la comptabilité des immobilisations [@es-fouladh-2013, p. 24-25 ; @es-fouladh-2014, p. 27-29 ; @es-fouladh-2015, p. 27-28 ; @es-fouladh-2016, p. 27-28 ; @es-fouladh-2017, p. 28-31 ; @es-fouladh-2018, p. 26-30 ; @es-fouladh-2020, p. 25-27 ; @es-fouladh-2021, p. 24-25 ; @es-fouladh-2022, p. 29-32 ; @es-fouladh-2023, p. 28-31 ; @es-fouladh-2024, p. 28].
+
+```{python}
+#| label: fig-ep-fouladh-cac
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.figure_cac(
+    "FOULADH", "el-fouladh",
+    caption=("Les réserves des commissaires aux comptes sur les comptes d'El Fouladh, par thème et par exercice, et leur "
+             "nombre, d'après les états financiers publiés par le Conseil du marché financier, 2013 à 2024. Source : "
+             "[@es-fouladh-2013 ; @es-fouladh-2014 ; @es-fouladh-2015 ; @es-fouladh-2016 ; @es-fouladh-2017 ; "
+             "@es-fouladh-2018 ; @es-fouladh-2020 ; @es-fouladh-2021 ; @es-fouladh-2022 ; @es-fouladh-2023 ; "
+             "@es-fouladh-2024]"),
+    note_lecture=(
+        "En haut, une case par thème de réserve et par exercice ; gris : exercice sans rapport lu (2012, avant le premier "
+        "état en ligne, et 2019). En bas, le nombre de motifs de réserve ; 2024 n'en a aucun. Il n'y a pas de courbe des "
+        "délais de publication : la société n'a pas de page d'états financiers datée à la Bourse de Tunis. Les paragraphes "
+        "d'observation ne sont pas des réserves : ils ne sont pas comptés ici. Les thèmes sans case sont ceux des autres "
+        "groupes."))
+```
+
+::: {.chronologie-repliable titre="L'opinion des commissaires aux comptes sur les comptes d'El Fouladh, exercice par exercice, 2013-2024"}
+
+- **2013 à 2016 : sept réserves chaque année, huit en 2016.** Les commissaires mettent en doute la continuité d'exploitation : la perte est de 12,6 MD en 2013, de 23,68 MD en 2014, de 31,54 MD en 2015 et de 31,100 MD en 2016 ; les fonds propres sont négatifs de 88,5 MD en 2013, de 143,67 MD en 2015 et de 174,775 MD en 2016 ; les arriérés envers la CNSS sont de 17,6 MD en 2013, de 26,2 MD en 2014 (plus 5 MD de pénalités), de 26,8 MD en 2015 (plus 8,4 MD) et de 33 MD en 2016 (plus 12,8 MD) [@es-fouladh-2013, p. 24 ; @es-fouladh-2014, p. 27-28 ; @es-fouladh-2015, p. 27 ; @es-fouladh-2016, p. 27]. Les immobilisations corporelles ne sont pas validées par un inventaire physique : 32,9 MD nets en 2013, 29,4 MD en 2014, 27,96 MD en 2015 et 24,207 MD en 2016 [@es-fouladh-2013, p. 24 ; @es-fouladh-2014, p. 28 ; @es-fouladh-2015, p. 27 ; @es-fouladh-2016, p. 27]. Quatre autres réserves portent chaque année sur les stocks hors inventaire (de 1,13 à 5,3 MD bruts), les prêts et avances au personnel, les comptes débiteurs des fournisseurs et les rapprochements bancaires, et une dernière sur des passifs courants non justifiés (de 0,5 à 0,6 MD) ; en 2016 s'ajoute une réserve sur le compte clients, de 50,236 MD bruts dont 16,153 MD de provision [@es-fouladh-2013, p. 24-25 ; @es-fouladh-2014, p. 28-29 ; @es-fouladh-2015, p. 27-28 ; @es-fouladh-2016, p. 27-28].
+- **2017 et 2018 : six puis sept réserves.** La perte est de 28,218 MD en 2017 et de 33,071 MD en 2018, et les fonds propres de −202,713 MD puis de −235,211 MD ; en 2017, les dettes financières et les concours bancaires sont de 195 MD, les arriérés envers la CNSS de 40 MD (plus 16,9 MD de pénalités) et la dette envers la STEG de 62 MD ; en 2018 l'endettement est de 477 MD [@es-fouladh-2017, p. 28 ; @es-fouladh-2018, p. 26]. En 2017 la société n'a toujours pas d'inventaire physique de ses immobilisations (21,054 MD nets) ; en 2018, les travaux d'un cabinet spécialisé en sont à la deuxième phase, l'inventaire, et le rapprochement avec la comptabilité n'est pas rendu (17,438 MD nets) [@es-fouladh-2017, p. 29 ; @es-fouladh-2018, p. 26]. Le compte clients (50,913 MD bruts en 2017, 69,248 MD en 2018) s'écarte de l'application commerciale, de 11,29 MD nets en 2018 [@es-fouladh-2017, p. 29-30 ; @es-fouladh-2018, p. 27]. Le rapport de 2018, daté du 29 juin 2020, relève que les ventes de mars et d'avril 2020 baissent de 49,2 % et de 65,7 % sur un an, ce qu'il attribue à la pandémie [@es-fouladh-2018, p. 25-26].
+- **2019 : pas de rapport.** Ni le Conseil du marché financier ni la Bourse de Tunis ne portent l'exercice 2019.
+- **2020 à 2023 : huit, sept, sept puis neuf réserves.** La perte est de 44,804 MD en 2020, de 25,889 MD en 2021, de 6,609 MD en 2022 après ajustements comptables et de 42,824 MD en 2023 ; les fonds propres sont de −307,130 MD, −333,019 MD, −339,628 MD puis −382,5 MD ; les arriérés envers la CNSS sont de 51,2 MD en 2020 (plus 35,3 MD de pénalités), de 51,6 MD en 2021 (plus 55,2 MD) et de 53 MD en 2022 (plus 65 MD), et la dette envers la STEG de 98,3 MD, de 121 MD puis de 125 MD [@es-fouladh-2020, p. 25 ; @es-fouladh-2021, p. 23-24 ; @es-fouladh-2022, p. 29-30 ; @es-fouladh-2023, p. 3 et 28]. En 2023, les pertes cumulées de 448,312 MD dépassent huit fois le capital de 53,340 MD, et les commissaires écrivent que les états financiers pourraient être entièrement différents si la continuité d'exploitation n'était pas retenue [@es-fouladh-2023, p. 28]. La réserve sur les immobilisations (15,350 MD nets en 2020) disparaît en 2021 et en 2022, où l'inventaire est achevé jusqu'à fin 2014, avec un effet de 0,093 MD sur les fonds propres en 2021 et de 0,930 MD en 2022 ; elle revient en 2023 : le rapport final du rapprochement avec la comptabilité au 31 décembre 2023 n'est pas remis et le conseil n'a pas approuvé la note d'ajustements [@es-fouladh-2020, p. 25-26 ; @es-fouladh-2021, p. 26 ; @es-fouladh-2022, p. 32 ; @es-fouladh-2023, p. 28]. Chaque année, le compte clients s'écarte de l'application commerciale (2,059 MD en 2020, 2,227 MD en 2021, 1,235 MD en 2022), sans grand livre auxiliaire ni balance âgée, et de 2021 à 2023 le solde de la STEG n'est pas confirmé ; les comptes fournisseurs atteignent 150,754 MD en 2020, 172,445 MD en 2021, 167,365 MD en 2022 et 183,118 MD en 2023 [@es-fouladh-2020, p. 26-27 ; @es-fouladh-2021, p. 24-25 ; @es-fouladh-2022, p. 30-32 ; @es-fouladh-2023, p. 31]. En 2023, deux réserves s'ajoutent : les procédures d'inventaire des stocks ne garantissent ni l'exhaustivité ni l'exactitude des quantités, et la société n'inscrit en 2023 aucune dotation pour les indemnités de départ à la retraite ni aucune provision pour le démantèlement du haut fourneau [@es-fouladh-2023, p. 28-29 et 31]. Les observations signalent aussi un détournement de 80 873 DT d'encaissements en espèces entre le 1^er^ janvier 2019 et le 27 avril 2022, objet d'une plainte, et, dans le rapport de 2022, 962 kg de cuivre manquants dans le stock de la coulée continue (environ 25 000 DT) et un vol de câbles électriques en 2024 [@es-fouladh-2021, p. 26 ; @es-fouladh-2022, p. 33].
+- **2024 : sans réserve.** Les états financiers font ressortir une perte de 69,215 MD après ajustements comptables, un total de bilan de 240,737 MD et une trésorerie nette négative de 21,498 MD. Le rapport est signé le 10 mars 2026 ; une observation après l'opinion note que le cabinet externe chargé d'apurer les anciens comptes a terminé sa mission : 0,27 MD de soldes de rapprochement bancaire passent en compte d'attente, 7,3 MD de soldes de fournisseurs et de débiteurs divers en attente de régularisation sont provisionnés à hauteur de 6,6 MD, et 1,4 MD de comptes clients créditeurs anciens ne sont pas apurés. L'assemblée générale extraordinaire du 30 juin 2025 a décidé de poursuivre l'activité malgré les pertes, au vu du programme de restructuration présenté à la présidence du gouvernement [@es-fouladh-2024, p. 28-29 et 31].
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.tableau_opinions(
+    "FOULADH",
+    caption=("L'opinion des commissaires aux comptes sur les comptes d'El Fouladh, d'après le rapport général joint aux "
+             "états financiers du Conseil du marché financier (2013 à 2018 et 2020 à 2024). Chaque motif résume le "
+             "rapport, avec la page "),
+    tbl_id="tbl-ep-fouladh-cac")
+```
+
+:::
+
+<!-- TODO (documentaliste) : El Fouladh, opinion des commissaires aux comptes : (a) rapports généraux en arabe ; pages citées = pages du PDF, non les pages imprimées (décalage de un en 2022) ; 2013, 2014, 2020, 2022, 2023 et 2024 lus sur la couche texte et sur l'image ; 2015, 2016, 2017, 2018 et 2021 (numérisations ou polices non décodables) lus sur l'image, chaque nombre relu une seconde fois sur un rendu agrandi ; une reconnaissance optique (tesseract, sans arabe) a retrouvé une partie des nombres, sans valeur de preuve. (b) Écart noté après fouille : le rapport de 2014 imprime « 13,112 » MD pour les fonds propres négatifs ; c'est 112,13 MD (143,67 MD de 2015 moins la perte de 31,54 MD) : le chiffre n'est pas cité. (c) Fonds propres fin 2023 : −382,5 MD aux états financiers (total avant affectation −382 451 909 DT) contre −395,8 MD, chiffre probable, dans l'édition LF 2025 du rapport du ministère des Finances citée plus haut ; les autres exercices concordent (2018 : −235,2 ; 2020 : −307,1 ; 2021 : −333,0 ; 2022 : −339,6) ; l'écart de 13,3 MD de 2023 reste inexpliqué. Endettement fin 2020 : 520,142 MD dans le rapport des commissaires contre 524 MD dans l'édition LF 2022 : définition à vérifier. (d) Perte de 2022 : 4,83 MD avant et 6,61 MD après ajustements comptables (1,78 MD d'effet) [@es-fouladh-2023, p. 4], le rapport de 2022 cite le second chiffre. (e) 2021 : le rapport écrit que les soldes débiteurs de fournisseurs (11,988 MD) sont ceux du « 31 décembre 2020 » : probable coquille, non reprise dans le texte. (f) Les motifs ne comptent que les réserves du paragraphe « Fondement de l'opinion avec réserves » ; les observations après l'opinion (stocks hors inventaire de 2017 à 2022, indemnités de départ à la retraite, détournements) sont dans le texte. (g) Exercices sans rapport : 2019 (ni le CMF ni la Bourse), avant 2013 ; le Registre national des entreprises (contenu payant, non consulté) ne porte aucun état financier de la société. (h) Les commissaires ne sont pas nommés (deux cabinets, changement de collège avant 2024). -->
+
+
+## Les Ciments de Bizerte {#sec-ep-ge-cimbiz}
+
+**Les [Ciments de Bizerte](#g-ciments-bizerte), société au capital de laquelle la loi autorise l'État à souscrire en 1975, produisent du clinker et du ciment ; le budget leur verse au plus 0,1 MD par an de 2018 à 2020, et 0,0 MD imprimé pour 2021 et 2022. Dans la dernière édition du rapport du ministère des Finances qui donne chaque exercice, leur résultat net est négatif chaque année de 2018 à 2023, de −0,4 MD en 2020 à −34,4 MD en 2023, et leur effectif baisse de 499 à 364 agents.**
+
+Au 24 juin 2025, l'État détient 79,81 % du capital des Ciments de Bizerte, de 44,0 MD ([section « Qui détient quoi » du livre « Les entreprises publiques »](../entreprises_publiques/_cotees.html#sec-ep-cotees-detention)) [@bvmt-ciments-de-bizerte].
+
+```{python}
+#| label: fig-ep-ciments-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "ciments_va",
+    caption=("Valeur ajoutée brute des Ciments de Bizerte et valeur ajoutée par agent, exercices 2009-2024."),
+    note_lecture=("VA lue au schéma des soldes intermédiaires de gestion (niveau A) ; le recul de 2022 à 2024 suit la contraction de la demande de ciment."),
+)
+```
+
+```{python}
+#| label: fig-ep-cimbiz-budget
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "cimbiz_budget",
+    caption=("Ciments de Bizerte : transferts du budget, effectif et charges de personnel, "
+             "exercices 2018-2023, d'après le rapport sur les entreprises publiques. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63 et 105 ; @minfin-ep-2023, p. 200 ; "
+             "@minfin-ep-2024, p. 93 et 155 ; @minfin-ep-2025, p. 69]"),
+    note_lecture=(
+        "Transferts, effectif et charges de personnel : pour chaque exercice, la dernière "
+        "édition qui le donne, nommée au pied de la barre des transferts ; les transferts de "
+        "2022 sont provisoires, les autres valeurs réalisées ou sans statut imprimé. Les "
+        "transferts sont imprimés au millième de million dans l'édition LF 2022 (0,068 MD en "
+        "2018, 0,073 MD en 2019 et 2020), au dixième dans les éditions LF 2023 et LF 2024 "
+        "(0,1 MD en 2019 et 2020). La société n'est dans aucun des classements des dix "
+        "premiers résultats (« n. c. ») ; « n. d. » : le rapport ne donne pas la grandeur. Ni "
+        "l'un ni l'autre n'est un zéro."),
+)
+```
+
+Deux familles de chiffres se suivent ici et ne se mélangent pas : les fiches du rapport du ministère des Finances sur les entreprises publiques (@sec-ep-ind-source), puis les comptes individuels de la société, publiés par la Bourse de Tunis avec le rapport de ses commissaires aux comptes (@sec-ep-ge-cimbiz-cac). Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Des produits qui montent jusqu'en 2021, puis baissent.** Les produits d'exploitation passent de 89,2 MD en 2018 à 134,3 MD en 2021, puis à 128,6 MD en 2022 et à 97,2 MD en 2023 ; les recettes, de 111,1 MD en 2020 à 125,2 MD en 2021 et à 91,3 MD en 2023. Le résultat d'exploitation est de −15,8 MD en 2018, positif en 2020 (13,6 MD) et en 2021 (2,1 MD), puis de −17,2 MD en 2022 et de −29,5 MD en 2023. Le résultat net est de −32,9 MD en 2018, −9,4 MD en 2019, −0,4 MD en 2020, −6,8 MD en 2021, −29,0 MD en 2022 et −34,4 MD en 2023 (@fig-ep-cimbiz-fiches).
+- **Fonds propres et dette, surtout bancaire.** Dans l'édition LF 2022, la dette passe de 244,1 MD fin 2018 à 210,5 MD fin 2020, dont 197,3 puis 152,6 MD envers les banques ; la case de la dette envers l'État est laissée vide les trois années. Dans les éditions LF 2024 et LF 2025, le total des passifs, hors fonds propres, est de 214,8 MD fin 2020, 201,7 MD fin 2021, 225,8 MD fin 2022 et 219,9 MD fin 2023 ; les emprunts à plus d'un an passent de 101,0 MD fin 2020 à 57,7 MD fin 2022, puis à 72,2 MD fin 2023. Les fonds propres sont de 40,8 MD fin 2018 et de 30,6 MD fin 2020, de 85,9 MD fin 2021, puis de 56,8 MD fin 2022 et de 21,7 MD fin 2023 ; les résultats reportés, de −73,2 MD fin 2018 à −151,1 MD fin 2023.
+- **Un effectif qui baisse chaque année.** L'effectif passe de 499 agents en 2018 à 431 en 2020 et à 364 en 2023 ; les charges de personnel restent entre 15,3 et 16,2 MD (@fig-ep-cimbiz-budget, [tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Ce que le budget verse.** Le tableau des transferts de l'État aux entreprises publiques porte, dans l'édition LF 2022, 0,068 MD en 2018, 0,073 MD en 2019 et 0,073 MD en 2020, chiffre provisoire ; 0,1 MD en 2019 et en 2020 dans les éditions LF 2023 et LF 2024 ; 0,0 MD imprimé, au dixième, en 2021 et en 2022, ce dernier chiffre provisoire [@minfin-ep-2022, p. 105 ; @minfin-ep-2023, p. 200 ; @minfin-ep-2024, p. 155]. La fiche de la même source porte une subvention d'exploitation de 0,1 MD de 2018 à 2020 dans l'édition LF 2022, et de 0,0 de 2020 à 2023 dans les éditions LF 2024 et LF 2025 (@fig-ep-cimbiz-fiches).
+- **Ce que l'État a repris, puis acheté.** [En 1959](#r-ep-cimbiz-1959), l'État reprend à titre provisoire la gestion de l'exploitation de la cimenterie de Bizerte, dont la Société des Ciments Portland de Bizerte n'est plus en mesure de remplir les engagements qu'elle a contractés ; il la confie au comité de gestion de la Caisse professionnelle de compensation des ciments. Cette gestion prend fin le 1^er^ juillet 1974 ([arrêté de 1974](#r-ep-cimbiz-1974)). [En 1975](#r-ep-cimbiz-1975), la loi autorise l'État à souscrire au capital de la Société des Ciments Portland de Bizerte au moyen du rachat de 126 844 actions détenues par le groupement des actionnaires français, pour 162 286,104 dinars. La loi l'autorise ensuite à souscrire à deux augmentations du capital de la société des Ciments de Bizerte : 14,2 MD [en 1976](#r-ep-cimbiz-1976), dont 11,0 MD en numéraire et 3,2 MD par conversion de créances de l'État ; 20,6 MD [en 2002](#r-ep-cimbiz-2002), par conversion des créances de l'État sur la société au titre des crédits publics étrangers qu'il lui avait rétrocédés, arrêtées au 31 mai 2002.
+
+:::: {.chronologie-repliable titre="Ciments de Bizerte : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de gestion par l'État et de capital, 1959-2002"}
+
+- **Des éditions qui concordent, à des signes près.** Pour 2021 et 2022, les éditions LF 2024 et LF 2025 impriment les mêmes comptes, sauf les produits des placements (0,7 puis 0,6 MD en 2021 ; 0,2 puis 0,1 MD en 2022). L'édition LF 2024 imprime les charges d'exploitation avec le signe « − » (−106,4 MD en 2020, −132,2 MD en 2021, −145,9 MD en 2022), que l'édition LF 2025 ne porte pas ; sans ce signe, les produits moins les charges redonnent le résultat d'exploitation imprimé. Pour 2020, l'édition LF 2022 donne des charges financières nettes de 14,6 MD et l'édition LF 2024 de 14,1 MD, pour le même résultat net (−0,4 MD).
+
+```{python}
+#| label: fig-ep-cimbiz-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "cimbiz_fiches",
+    caption=("Ciments de Bizerte d'après le rapport sur les entreprises publiques, exercices "
+             "2018-2023, en millions de dinars courants et en agents : chaque exercice dans la "
+             "dernière édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 93 ; "
+             "@minfin-ep-2025, p. 69]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année ; les exercices 2020 à 2023 sont dits "
+        "réalisés, 2018 et 2019 sans statut imprimé. La subvention d'exploitation, de 0,1 MD "
+        "en 2018 et 2019 dans l'édition LF 2022, est de 0,0 ensuite. La dette totale n'est "
+        "imprimée que par l'édition LF 2022, le total des passifs que par les éditions LF 2024 "
+        "et LF 2025. Le résultat net tracé est celui d'avant modifications comptables (−6,8 MD "
+        "en 2021, −6,2 MD après). Toutes les valeurs imprimées, édition par édition, sont dans "
+        "les tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("ciments_bizerte", ("LF2022",),
+    caption=("Ciments de Bizerte, édition LF 2022 : dette par créancier, fonds propres, "
+             "investissements, résultat et emploi, exercices 2018-2020 ; dette envers l'État "
+             "en case vide. Source : ministère des Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-cimbiz-fiche-a")
+ge.tableau_fiche_detail("ciments_bizerte", ("LF2024", "LF2025"),
+    caption=("Ciments de Bizerte, éditions LF 2024 et LF 2025 : bilan et résultat, exercices "
+             "2020-2023. L'édition LF 2024 imprime les charges d'exploitation avec le signe "
+             "« − » ; l'édition LF 2025 imprime le signe des résultats de 2023 après le nombre "
+             "(« 34,4- »). Source : ministère des Finances [@minfin-ep-2024, p. 93 ; "
+             "@minfin-ep-2025, p. 69]"),
+    tbl_id="tbl-ep-cimbiz-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-cimbiz-1959}[15 octobre 1959]{.insecable} : prise d'effet fixée par l'article 3 | arrêté des secrétaires d'État aux Finances et au Commerce et à l'Industrie et aux Transports du 10 octobre 1959 [@arrete1959-10-10-cimbiz, art. 1^er^ à 3, p. 1119] | vu la convention du 20 mars 1950 approuvée par le décret du 23 mars 1950 et le cahier des charges du 30 novembre 1950 relatif à la cession et à l'installation en baie de Sebra de matériel de cimenterie, et attendu que la Société des Ciments Portland de Bizerte n'est plus en mesure de remplir les engagements qu'elle a contractés : reprise par l'État, à titre provisoire, de la gestion de l'exploitation de la cimenterie de Bizerte (art. 1^er^) ; exploitation confiée au comité de gestion créé par la loi n° 59-132 du 10 octobre 1959 (Caisse professionnelle de compensation des ciments) (art. 2) | rupture |
+| []{#r-ep-cimbiz-1974}[1^er^ juillet 1974]{.insecable} : prise d'effet fixée par l'article 2 | arrêté des ministres des Finances et de l'Économie nationale du 22 août 1974 [@arrete1974-08-22-cimbiz, art. 1^er^ et 2, p. 1885] | abrogation de l'arrêté du 10 octobre 1959 : fin de la gestion, par l'État, de l'exploitation de la cimenterie de Bizerte (art. 1^er^) | rupture |
+| []{#r-ep-cimbiz-1975}[1^er^ mai 1975]{.insecable} : *Journal officiel* du 29 avril 1975, exécutoire un jour franc après sa parution | loi n° 75-30 du 28 avril 1975 [@loi75-30-cimbiz, article unique, p. 844] | le ministre délégué auprès du Premier ministre, chargé du Plan, agissant pour le compte de l'État, est autorisé à souscrire au capital de la Société des Ciments Portland de Bizerte au moyen du rachat de 126 844 actions détenues par le groupement des actionnaires français, pour 162 286,104 dinars | rupture |
+| []{#r-ep-cimbiz-1976}entre le [11]{.insecable} et le [15 avril 1976]{.insecable} : *Journal officiel* daté des 9-13 avril 1976, et la loi est exécutoire un jour franc après sa parution | loi n° 76-40 du 8 avril 1976 [@loi76-40-cimbiz, article unique, p. 861] | souscription de l'État à l'augmentation du capital de la Société des Ciments de Bizerte à concurrence de 14 198 283 dinars, dont 11 000 000 dinars en numéraire et 3 198 283 dinars par conversion de créances étatiques | étape |
+| []{#r-ep-cimbiz-2002}[7 novembre 2002]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 2 novembre 2002, plus cinq jours, jour du dépôt non compté | loi n° 2002-91 du 29 octobre 2002 [@loi2002-91-cimbiz, article unique, p. 2536] | le ministre des Finances, agissant pour le compte de l'État, est autorisé à souscrire à l'augmentation du capital de la société « Les Ciments de Bizerte » à concurrence de 20 639 550,324 dinars, par conversion des créances de l'État envers la société au titre des crédits publics étrangers rétrocédés, arrêtées au 31 mai 2002 | étape |
+
+: Les textes des Ciments de Bizerte : gestion par l'État et capital {#tbl-ep-registre-cimbiz}
+
+::::
+
+<!-- TODO (documentaliste) : fiche des Ciments de Bizerte des éditions LF 2022 (p. 63), LF 2024 (p. 93) et LF 2025 (p. 69) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-cimbiz). Grandeurs d'activité non relevées : revenus en MD de la colonne d'activité de l'édition LF 2022 (83,3 ; 103,5 ; 111,1), clinker produit en tonnes (LF 2024 : 663 491 ; 710 398 ; 539 675), ciment produit et vendu en tonnes (LF 2025, 2021-2023 : 671 666, 559 390, 394 103 produites ; 843 813, 658 370, 409 819 vendues). Continuité entre la Société des Ciments Portland de Bizerte (loi n° 75-30) et la société des Ciments de Bizerte (loi n° 76-40, 1976) : aucun texte lu ne l'établit (changement de dénomination, fusion ?) ; texte à identifier. Part de l'État après le rachat de 1975 (les 126 844 actions sont-elles toutes celles du groupement français, et l'État détenait-il déjà des actions ?) : non établie. Transferts du budget de 2021 et 2022 imprimés 0,0 au dixième : montant exact non établi. Hausse des fonds propres de 30,6 à 85,9 MD de fin 2020 à fin 2021, résultats reportés inchangés : objet (augmentation de capital, subvention, réévaluation ?) à chercher dans les comptes de la société. Part de l'État dans le capital, forme juridique et cotation éventuelle : non lues. Éditions françaises LF 2020 et LF 2021 : comptes dans la prose, non versés. Texte de création de la Société des Ciments Portland de Bizerte, convention du 20 mars 1950 et décret du 23 mars 1950 qui l'approuve, cahier des charges du 30 novembre 1950 : antérieurs au corpus local, qui commence en 1956. Textes non lus : loi n° 59-132 du 10 octobre 1959 (comité de gestion de la Caisse professionnelle de compensation des ciments) ; décret-loi du 17 octobre 1973 instituant une taxe compensatrice sur le ciment (visé par l'arrêté de 1974, numéro à relire à l'image) ; décrets d'expropriation au profit de la société ou de sa carrière (n° 79-310, 88-1756, 2006-1548) ; statut particulier du personnel (décret n° 99-1944, JORT n° 74 de 1999, p. 1680), organigramme (décret n° 2005-1611, JORT n° 43 de 2005, p. 1243), emplois fonctionnels (décret n° 2006-396, JORT n° 12 de 2006, p. 350-352) ; décret gouvernemental de 2015 (JORT n° 50 de 2015) et texte de 2023 (JORT n° 146 de 2023) qui citent la dépollution industrielle de la société parmi les composantes d'un programme de dépollution du lac de Bizerte ; arrêté du 18 août 2022 (JORT n° 99 de 2022, p. 2586), qui range la société parmi les entreprises dont le conseil d'administration est recomposé par concours en 2023 (année à vérifier à l'image) ; nominations d'administrateurs et de mandataires de l'État (2009-2026). Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+::::: {.chronologie-repliable titre="Les Ciments de Bizerte : source"}
+
+La source donne aussi le tableau des transferts de l'État par entreprise des éditions LF 2022, LF 2023 et LF 2024. Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+### L'opinion des commissaires aux comptes {#sec-ep-ge-cimbiz-cac}
+
+**Les commissaires aux comptes des Ciments de Bizerte émettent une opinion sans réserve sur les comptes individuels dans quinze des seize exercices lus, de 2009 à 2024 ; la seule réserve est celle de 2023, sur l'inventaire physique des immobilisations.** Les paragraphes d'observation reviennent presque chaque année, et l'incertitude sur la continuité de l'exploitation s'y ajoute de 2021 à 2024 [@bvmt-ef-cimbiz-2009-individuel, p. 5 ; @bvmt-ef-cimbiz-2010-individuel, p. 3 ; @bvmt-ef-cimbiz-2011-individuel, p. 5 ; @bvmt-ef-cimbiz-2012-individuel, p. 4 ; @bvmt-ef-cimbiz-2013-individuel, p. 2 ; @bvmt-ef-cimbiz-2014-individuel, p. 3 ; @bvmt-ef-cimbiz-2015-individuel, p. 3 ; @bvmt-ef-cimbiz-2016-individuel, p. 52 ; @bvmt-ef-cimbiz-2017-individuel, p. 53 ; @bvmt-ef-cimbiz-2018-individuel, p. 53 ; @bvmt-ef-cimbiz-2019-individuel, p. 55 ; @bvmt-ef-cimbiz-2020-individuel, p. 53 ; @bvmt-ef-cimbiz-2021-individuel, p. 53 ; @bvmt-ef-cimbiz-2022-individuel, p. 55 ; @bvmt-ef-cimbiz-2023-individuel, p. 55 ; @bvmt-ef-cimbiz-2024-individuel, p. 56].
+
+```{python}
+#| label: fig-ep-cimbiz-cac
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.figure_cac(
+    "CIMBIZ", "ciments-de-bizerte",
+    caption=("Les réserves des commissaires aux comptes sur les comptes individuels des Ciments de Bizerte, par thème et par "
+             "exercice, leur nombre, et le délai de publication des états financiers annuels, d'après les états "
+             "financiers et les publications de la Bourse de Tunis, 2009 à 2024. Source : [@bvmt-ef-cimbiz-2009-individuel ; @bvmt-ef-cimbiz-2010-individuel ; @bvmt-ef-cimbiz-2011-individuel ; @bvmt-ef-cimbiz-2012-individuel ; @bvmt-ef-cimbiz-2013-individuel ; @bvmt-ef-cimbiz-2014-individuel ; @bvmt-ef-cimbiz-2015-individuel ; @bvmt-ef-cimbiz-2016-individuel ; @bvmt-ef-cimbiz-2017-individuel ; @bvmt-ef-cimbiz-2018-individuel ; @bvmt-ef-cimbiz-2019-individuel ; @bvmt-ef-cimbiz-2020-individuel ; @bvmt-ef-cimbiz-2021-individuel ; @bvmt-ef-cimbiz-2022-individuel ; @bvmt-ef-cimbiz-2023-individuel ; @bvmt-ef-cimbiz-2024-individuel]"),
+    note_lecture=(
+        "En haut, une case par thème de réserve et par exercice ; seule l'année 2023 en porte une (inventaire des "
+        "immobilisations). Au milieu, le nombre de motifs de réserve. En bas, le nombre de jours entre le 31 décembre de "
+        "l'exercice et la date que la Bourse porte à la publication des états individuels. Les paragraphes d'observation "
+        "et l'incertitude sur la continuité de l'exploitation ne sont pas des réserves : ils ne sont pas comptés ici et "
+        "figurent dans le tableau qui suit. Les thèmes sans case sont ceux des banques."))
+```
+
+::: {.chronologie-repliable titre="L'opinion des commissaires aux comptes sur les comptes des Ciments de Bizerte, exercice par exercice, 2009-2024"}
+
+- **2009 à 2013 : sans réserve, avec quelques points signalés.** En 2009, les commissaires relèvent un écart de 0,1 MD en valeur nette entre la comptabilité et l'inventaire physique des immobilisations au 31 décembre 2008, et attirent l'attention sur le projet d'extension de la capacité, non entamé, qui risque d'affecter le plan d'affaires de l'introduction en Bourse ; en 2010, sur l'inventaire des immobilisations non achevé et sur le retard des projets d'extension et de substitution du fuel par le coke de pétrole ; en 2011, sur 77 765 DT de primes et de dons imputés sur le compte « Réserves pour fonds social ». Les rapports de 2012 et de 2013 n'ont pas de paragraphe d'observation [@bvmt-ef-cimbiz-2009-individuel, p. 4-5 ; @bvmt-ef-cimbiz-2010-individuel, p. 3-4 ; @bvmt-ef-cimbiz-2011-individuel, p. 5 ; @bvmt-ef-cimbiz-2012-individuel, p. 4 ; @bvmt-ef-cimbiz-2013-individuel, p. 2].
+- **2014 et 2015 : deux paragraphes d'observation.** Les immobilisations ne sont pas confirmées par un rapprochement avec l'existant physique, contrairement à l'article 17 de la loi n° 96-112 ; la société ne constate pas de provision pour les indemnités de départ à la retraite et les comptabilise au départ effectif [@bvmt-ef-cimbiz-2014-individuel, p. 3 ; @bvmt-ef-cimbiz-2015-individuel, p. 3].
+- **2016 à 2020 : l'inventaire des immobilisations, la capacité normale, les avocats.** L'inventaire physique, confié à un cabinet externe en décembre 2016, n'est pas rapproché de la comptabilité : 375,0 MD de soldes bruts fin 2016, les commissaires déclarant ne pas pouvoir se prononcer sur la concordance ; 381,7 MD fin 2017 ; 353 MD fin 2018 et fin 2019, 354 MD fin 2020. L'inventaire de 2016 est pris en compte en 2018 : 13,8 MD bruts décomptabilisés au forfait pour le projet F.L.S. (ancienne usine), 2,9 MD d'immobilisations inexistantes, cinq terrains inscrits au dinar symbolique. En 2020, l'inventaire relève 21,9 MD bruts d'immobilisations temporairement inutilisées (0,2 MD nets). Les charges fixes sont imputées au coût des stocks sur une capacité normale réestimée à 815 000 tonnes par an en 2016, puis à 900 000 tonnes de 2017 à 2022 ; un écart de coke de pétrole à l'inventaire des stocks est signalé en 2016 (5 132 tonnes, 1,0 MD) et en 2017 (1 868,45 tonnes, 0,7 MD, provisionné). Les avocats ne répondent pas aux demandes d'informations de 2018 à 2022 (cinq avocats en 2018), et la pandémie de COVID-19 est signalée en 2019 comme événement postérieur à la clôture [@bvmt-ef-cimbiz-2016-individuel, p. 52 ; @bvmt-ef-cimbiz-2017-individuel, p. 54-55 ; @bvmt-ef-cimbiz-2018-individuel, p. 54-55 ; @bvmt-ef-cimbiz-2019-individuel, p. 57 ; @bvmt-ef-cimbiz-2020-individuel, p. 55].
+- **2021 et 2022 : une incertitude sur la continuité de l'exploitation.** Deux parcelles du domaine privé de l'État, au centre de la carrière, sont exploitées par un particulier depuis 1989 et le décret d'expropriation de 2006 ne les inclut pas ; le problème foncier n'est pas résolu, et les commissaires signalent une incertitude significative sur la capacité de la cimenterie à poursuivre son exploitation, sans modifier leur opinion. Les observations portent sur l'inventaire (462 MD bruts fin 2021, 463 MD fin 2022), sur le report à 2022 de la nouvelle norme sur les immobilisations corporelles, sur une réserve de réévaluation de 61,7 MD en 2021, sur la capacité normale et sur les avocats [@bvmt-ef-cimbiz-2021-individuel, p. 14, 53 et 55 ; @bvmt-ef-cimbiz-2022-individuel, p. 56-57].
+- **2023 : une réserve.** La société a fait l'inventaire physique de ses immobilisations (482,3 MD bruts, 196,0 MD nets) et le rapprochement avec la comptabilité est en cours à la date du rapport ; les commissaires y voient une limitation de leurs travaux et ne peuvent pas dire si des ajustements sont nécessaires. Les états financiers font ressortir une perte de 34,4 MD et des capitaux propres positifs de 21,7 MD. L'incertitude sur la continuité de l'exploitation est maintenue : la production s'est arrêtée 248 jours en 2023, dont 199 faute de coke de pétrole. Les observations portent sur le changement de présentation des grosses réparations, sur l'amnistie fiscale (2,9 MD de pénalités non constatées, profit de 0,4 MD) et sur la prescription de la TVA non déclarée (profit de 8,0 MD, provision de 4,1 MD pour le risque résiduel) [@bvmt-ef-cimbiz-2023-individuel, p. 14, 55-57].
+- **2024 : sans réserve, avec l'incertitude.** Les états financiers font ressortir une perte de 44,8 MD et des capitaux propres positifs de 143,3 MD, dont une réserve spéciale de réévaluation de 166,5 MD. La société est en arrêt de production depuis le 15 octobre 2023, faute de coke de pétrole et de brique réfractaire ; elle a acheté 114 128 tonnes de clinker en 2024, quantité insuffisante, et a confié fin 2024 un plan de restructuration à un cabinet externe. Les observations portent sur l'amnistie fiscale (4,9 MD de pénalités non constatées, 3,8 MD de provisions reprises), sur la réévaluation des immeubles et sur la sous-activité [@bvmt-ef-cimbiz-2024-individuel, p. 15, 56-57].
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.tableau_opinions(
+    "CIMBIZ",
+    caption=("L'opinion des commissaires aux comptes sur les comptes individuels des Ciments de Bizerte, d'après le "
+             "rapport général joint aux états financiers de la Bourse de Tunis (2009 à 2024). Un exercice sans réserve "
+             "porte le résumé des paragraphes d'observation. Chaque motif résume l'intitulé du rapport, avec la page "),
+    tbl_id="tbl-ep-cimbiz-cac")
+```
+
+:::
+
+<!-- TODO (documentaliste) : Ciments de Bizerte, opinion des commissaires aux comptes : (a) PDF entièrement numérisés (sans couche texte) pour 2012 et 2013, rapport de 2022 numérisé à partir de la page 55 : lus à l'image, nombres relus une seconde fois ; pour 2022, le rapport général (pages 55 à 59) est lu en entier à l'image ; les pages 60 à 63 sont le rapport spécial, non lu. (b) Rapport de 2009 signé par deux co-commissaires (A. Jemli et SFC), rapports de 2010 à 2013 par un seul cabinet puis deux (2014 et suivants) : changement de collège non daté. (c) 2016 : le paragraphe d'observation dit que les commissaires « ne sont pas en mesure de se prononcer sur la concordance » des immobilisations, alors que le rapport parle de « notre opinion sans réserves » : classé sans réserve selon l'intitulé du rapport. (d) Le relevé compte une réserve, celle de 2023 ; les paragraphes d'observation et l'incertitude de continuité d'exploitation (2021 à 2024) sont résumés dans le motif des lignes sans réserve, sans thème, donc absents de la carte des thèmes ; décider s'il faut des thèmes d'observation. (e) Les thèmes des banques s'affichent en lignes vides dans la figure (THEMES_CAC non filtré par groupe). (f) Rapports de gestion : seul celui de 2021 est dans bvmt-rapports/ciments-de-bizerte ; pas de notice, non cité. (g) Écart de 28,7 MD entre les soldes bruts d'immobilisations de fin 2017 (381,7 MD) et de fin 2018 (353 MD) : expliqué par le tableau des immobilisations de 2018 (note 1, p. 14 du PDF), acquisitions de 35,2 MD moins sorties et régularisations de 64,0 MD, dont 25,2 MD d'immobilisations en cours virées et 16,7 MD de décomptabilisations de l'inventaire de 2016 (13,8 + 2,9) ; rien d'inexpliqué. -->
+
+### Des comptes individuels seulement {#sec-ep-ge-cimbiz-perimetre}
+
+**La page de la Bourse de Tunis ne porte, pour les Ciments de Bizerte, que des états financiers individuels : seize publications annuelles, de l'exercice 2009 à l'exercice 2024, et aucun état consolidé** [@bvmt-ef-cimbiz-2009-individuel ; @bvmt-ef-cimbiz-2024-individuel]. Il n'y a donc pas de tableau du périmètre de consolidation à relever. Les notes aux états individuels donnent la liste des participations : 17 titres de participation et une participation dans Essaimage FCPR-CB fin 2024, soit 1,2 MD en valeur brute et 0,5 MD en valeur nette des provisions ; le total brut est le même fin 2022 [@bvmt-ef-cimbiz-2024-individuel, p. 22 ; @bvmt-ef-cimbiz-2022-individuel, p. 20].
+
+<!-- TODO (documentaliste) : Ciments de Bizerte, périmètre : (a) l'absence d'états consolidés est établie par le contenu de la page de la Bourse (seize publications, toutes individuelles) et par la liste des participations (pas de filiale dans les notes) ; le rapport de gestion de 2021 (bvmt-rapports/ciments-de-bizerte, non cité) ne mentionne ni filiale ni comptes consolidés ; à confirmer par une source de la société ou du registre, sans demander de document. (b) pourcentages de détention de chaque participation absents de la note 2.1 : ne pas parler de participations minoritaires. -->
+
+La vente, de 1998 à 2000, de quatre cimenteries publiques (Jebel Ouest, Enfidha, Gabès, Ciments artificiels tunisiens) est exposée au chapitre « Céder » ([section « Les opérations de 1998 à 2008 » du livre « Les entreprises publiques »](../entreprises_publiques/_cessions.html#sec-ep-cessions-operations)) ; l'exception aux règles de marchés de la loi de 1989 appliquée à la société depuis 2021, au chapitre sur le statut ([section « 2006 : la tutelle allégée pour les entreprises en concurrence » du livre « Les entreprises publiques »](../entreprises_publiques/_statut.html#sec-ep-2006)).
+
+## Les Ciments d'Oum El Kélil {#sec-ep-ge-cimoek}
+
+**Les [Ciments d'Oum El Kélil](#g-cimoek), qui produisent du ciment et de la chaux artificielle, ne reçoivent rien du budget de 2018 à 2022 et n'ont pas de subvention d'exploitation ; dans la dernière édition qui donne chaque exercice, leur résultat net est négatif chaque année de 2018 à 2023, de −11,7 MD à −46,1 MD, et leurs fonds propres sont négatifs depuis fin 2020.**
+
+```{python}
+#| label: fig-ep-cimoek-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "cimoek_fiches",
+    caption=("Les Ciments d'Oum El Kélil d'après le rapport sur les entreprises publiques, "
+             "exercices 2018-2023, en millions de dinars courants et en agents : chaque exercice "
+             "dans la dernière édition qui le donne ; dette par créancier de l'édition LF 2022. "
+             "Source : ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 94 ; "
+             "@minfin-ep-2025, p. 74]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2022 et 2023 "
+        "sont probables (hachures). La subvention d'exploitation est laissée vide (« – ») dans "
+        "l'édition LF 2022 et nulle ensuite. La dette totale n'est imprimée que par l'édition "
+        "LF 2022, qui laisse vides la dette de fin 2020 et ses cinq créanciers ; elle dépasse la "
+        "somme des créanciers de 22,1 MD fin 2018 et de 17,7 MD fin 2019. Le total des passifs "
+        "n'est imprimé que par les éditions LF 2024 et LF 2025, et l'édition LF 2025 le laisse "
+        "vide pour 2022 et 2023. Le résultat net tracé est celui d'avant modifications "
+        "comptables. Toutes les valeurs imprimées, édition par édition, sont dans les tableaux "
+        "repliés."),
+)
+```
+
+Les chiffres qui suivent viennent tous des fiches du rapport du ministère des Finances sur les entreprises publiques, d'une édition à l'autre (@sec-ep-ind-source). La contribution aux ressources propres de l'État vient du même rapport, mais d'un autre tableau. Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Des pertes qui se creusent.** Les produits d'exploitation sont de 96,8 MD en 2018 et de 51,9 MD en 2020, puis de 80,4 MD en 2022 et de 70,4 MD en 2023, chiffres probables ; les charges d'exploitation les dépassent chaque année, de 104,2 MD en 2018 à 115,4 MD en 2023. Le résultat d'exploitation passe de −7,5 MD en 2018 à −26,0 MD en 2020 et à −45,0 MD en 2023 ; le résultat net, de −11,7 MD en 2018 à −24,9 MD en 2020 (−34,1 MD après modifications comptables), −25,8 MD en 2021, −36,8 MD en 2022 et −46,1 MD en 2023 (@fig-ep-cimoek-fiches). Pour 2020 à 2022, le rapport invoque la baisse de la production et des ventes, la concurrence dans le secteur, le recul de la demande intérieure, les arrêts de production dus à des équipements anciens et le manque de liquidités pour l'entretien et les pièces de rechange ; l'électricité, le gaz et le charbon font 66 % du chiffre d'affaires en 2020 et 71 % en 2021 [@minfin-ep-2024, p. 101-102]. Pour 2021 à 2023, il ajoute le passage au gaz naturel pour produire le clinker, qui renchérit la tonne, et la perte de parts de marché qui en résulte [@minfin-ep-2025, p. 87].
+- **Fonds propres, dette et emploi.** Les fonds propres sont de 25,6 MD fin 2018 et de 9,6 MD fin 2019 ; ils sont de −24,9 MD fin 2020, −51,2 MD fin 2021, −88,3 MD fin 2022 et −134,9 MD fin 2023, chiffres probables pour les deux dernières années, et les résultats reportés passent de −72,9 MD à −193,6 MD. Dans l'édition LF 2022, la dette est de 127,8 MD fin 2018 et de 126,5 MD fin 2019, dont 66,4 puis 75,3 MD envers d'autres entreprises publiques et 27,1 puis 20,5 MD envers les banques. Le total des passifs, hors fonds propres, passe de 138,5 MD fin 2020 à 148,5 MD fin 2021 ; les fournisseurs en font la plus grande part, 96,5 MD fin 2020 et 206,6 MD fin 2023, chiffre probable. L'effectif baisse chaque année, de 464 agents en 2018 à 353 en 2023, chiffre probable ; les charges de personnel restent entre 13,4 et 14,6 MD ([tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Ce que le budget verse et ce qu'il reçoit.** Le tableau des transferts de l'État aux entreprises publiques donne 0 pour la société de 2018 à 2020 dans l'édition LF 2022, et de 2020 à 2022 dans l'édition LF 2024 [@minfin-ep-2022, p. 106 ; @minfin-ep-2024, p. 155]. Sa contribution aux ressources propres de l'État, telle que le rapport la classe, est de 5,7 MD en 2018, 5,6 MD en 2019 et 5,2 MD en 2020, chiffre provisoire, dans l'édition LF 2022 [@minfin-ep-2022, p. 103], puis de 5,3 MD en 2020, 3,5 MD en 2021 et 5,7 MD en 2022, chiffre provisoire, dans l'édition LF 2024 [@minfin-ep-2024, p. 152]. Dans l'édition LF 2022, sa dette envers l'État est de 3,5 MD fin 2018 et fin 2019 ; fin 2022, ses dettes envers l'État et ses créances sur lui sont toutes deux nulles dans l'édition LF 2024 [@minfin-ep-2024, p. 142 et 146].
+- **Ce que l'État a repris de ses dettes.** [En 2000](#r-ep-cimoek-2000), l'État souscrit à une augmentation du capital de la société de 33,97 MD, par conversion de ses créances : 26,45 MD de [crédits rétrocédés](#g-prets-retrocedes) et 7,52 MD de dettes fiscales. Il abandonne le reste des dettes fiscales, 19,07 MD, ainsi que les pénalités, les intérêts et les frais de poursuite. Les bénéfices nés de cet assainissement sont exonérés de l'impôt sur les sociétés. La même loi convertit aussi en capital 12,99 MD de créances de l'État sur la Société des ciments artificiels tunisiens.
+- **Une cimenterie au Kef.** L'usine est à Tajérouine, au gouvernorat du Kef ; [en 1978](#r-ep-cimoek-1978), un arrêté autorise la construction de la ligne de 90 kV qui l'alimente. Le rapport sur les entreprises publiques range la société parmi les entreprises sous tutelle du ministère de l'Industrie, des Mines et de l'Énergie [@minfin-ep-2024, p. 183].
+
+:::: {.chronologie-repliable titre="Les Ciments d'Oum El Kélil : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de 1978 et de 2000"}
+
+- **Des éditions qui ne concordent pas.** Pour 2020, l'édition LF 2022, provisoire, donne des fonds propres de −15,2 MD et un résultat net de −24,5 MD ; l'édition LF 2024, qui dit l'exercice réalisé, donne −24,9 MD et −24,9 MD avant modifications comptables, −34,1 MD après. Pour 2022, l'édition LF 2024 prévoit un résultat net de −22,0 MD, des charges d'exploitation de 103,5 MD et des fonds propres de −72,1 MD ; l'édition LF 2025, probable, donne −36,8 MD, 116,5 MD et −88,3 MD. Dans l'édition LF 2022 enfin, la dette totale dépasse la somme des cinq créanciers de 22,1 MD fin 2018 et de 17,7 MD fin 2019, sans ligne qui porte la différence.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("ciments_oum_el_kelil", ("LF2022",),
+    caption=("Les Ciments d'Oum El Kélil, édition LF 2022 : dette par créancier, fonds propres, "
+             "investissements, résultat et emploi, exercices 2018-2020 ; 2020 provisoire, dette "
+             "laissée vide. Source : ministère des Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-cimoek-fiche-a")
+ge.tableau_fiche_detail("ciments_oum_el_kelil", ("LF2024", "LF2025"),
+    caption=("Les Ciments d'Oum El Kélil, éditions LF 2024 et LF 2025 : bilan et résultat, "
+             "exercices 2020-2023 ; 2022 prévu dans l'édition LF 2024, 2022 et 2023 probables "
+             "dans l'édition LF 2025, qui laisse vide le total des passifs de ces deux années. "
+             "Source : ministère des Finances [@minfin-ep-2024, p. 94 ; @minfin-ep-2025, p. 74]"),
+    tbl_id="tbl-ep-cimoek-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-cimoek-1978}[21 septembre 1978]{.insecable} : *Journal officiel* du 19 septembre 1978, exécutoire un jour franc après sa parution | arrêté du Premier ministre du 12 septembre 1978 [@arrete1978-ligne-cimoek, art. 1^er^ et 2, p. 2559] | pour la construction de la ligne de 90 kV alimentant la cimenterie d'Oum Khélil à Tajérouine, les agents du ministère de l'Industrie, des Mines et de l'Énergie, ceux de la STEG et ceux de l'entreprise chargée des travaux sont autorisés à pénétrer dans les propriétés non bâties, non fermées de murs, désignées sur les relevés déposés le 24 janvier 1978 au siège de la délégation de Tajérouine (art. 1^er^) ; affichage au siège du gouvernorat du Kef (art. 2) | étape |
+| []{#r-ep-cimoek-2000}[29 mars 2000]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 24 mars 2000, plus cinq jours, jour du dépôt non compté | loi n° 2000-36 du 21 mars 2000 [@loi2000-36-cimoek, art. 1^er^ à 3, p. 680] | souscription de l'État à l'augmentation du capital de la Société des ciments artificiels tunisiens par conversion de ses créances, 12 988 140 dinars (dettes fiscales, 12 488 765 D ; crédit du fonds de restructuration du capital des entreprises publiques, 499 375 D), et abandon des pénalités, intérêts et frais de poursuite (art. 1^er^) ; souscription à l'augmentation du capital de la société des ciments d'Oum El Kélil par conversion de ses créances, 33 972 000 dinars (crédits rétrocédés, 26 454 468,994 D ; dettes fiscales, 7 517 531,006 D), abandon du reliquat des dettes fiscales, 19 065 980,073 D, et des pénalités, intérêts et frais de poursuite (art. 2) ; exonération de l'impôt sur les sociétés des bénéfices nés de l'assainissement financier des deux sociétés (art. 3) | rupture |
+
+: Les textes des Ciments d'Oum El Kélil : alimentation électrique et assainissement financier {#tbl-ep-registre-cimoek}
+
+::::
+
+<!-- TODO (documentaliste) : fiche des Ciments d'Oum El Kélil des éditions LF 2022 (p. 63), LF 2024 (p. 94) et LF 2025 (p. 74) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-cimoek). Grandeurs d'activité non relevées : colonne d'activité de l'édition LF 2022 (96,3 ; 85,7 ; 60, sous l'en-tête des recettes en MD imprimé au-dessus des Ciments de Bizerte), production de ciment et de chaux artificielle (LF 2024 en millions de tonnes, LF 2025 en tonnes). Contribution aux ressources propres de l'État (LF 2022 p. 103 ; LF 2024 p. 152, tableau 42) et dettes et créances croisées de fin 2022 (LF 2024, tableaux 38 et 39, p. 142 et 146) : lues sur les pages, non versées dans une série ; la société ne figure pas aux tableaux des dettes et créances croisées de l'édition LF 2025. Classement des résultats d'exploitation négatifs de l'édition LF 2025 (p. 20, tableau 6) : non repris. Éditions françaises LF 2020 et LF 2021 et édition LF 2023 : comptes dans la prose, non versés. Texte de constitution de la société, forme juridique, capital et part de l'État : non identifiés dans jort_cache.db (intitulés français et arabes, plein texte du miroir iort) ; la loi n° 79-24 du 7 mai 1979 (souscription de l'État à l'augmentation du capital de la « Société des Ciments Tunisiens », 500 000 D, JORT n° 31, p. 1300) ne nomme pas la cimenterie d'Oum El Kélil : rattachement à établir. Textes non lus : statut particulier du personnel (décret n° 99-1739), organigramme (décret n° 2009-3047), emplois fonctionnels (décret n° 2010-2066), durées de conservation des documents (arrêté du 17 juin 2015). Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+::::: {.chronologie-repliable titre="Les Ciments d'Oum El Kélil : source"}
+
+La source donne aussi la contribution de la société aux ressources propres de l'État des éditions LF 2022 et LF 2024, ses dettes et créances croisées avec l'État de l'édition LF 2024, et le commentaire que le rapport consacre à la société dans les éditions LF 2024 et LF 2025. Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+<!-- TODO (documentaliste) : Ciments d'Oum El Kélil, rapports annuels et opinion des commissaires aux comptes : aucun document en ligne, donc aucune sous-section. Le site de la société (ciok.com.tn) ne répondait pas le 4 novembre 2026 ; les captures de l'Internet Archive montrent des appels d'offres, des formulaires et la rubrique d'accès à l'information, sans rapport annuel ni état financier ; le Conseil du marché financier ne porte que le fonds d'essaimage « Les Ciments d'Oum El Kélil » (autre entité) ; la Bourse de Tunis n'a pas de page de la société ; le Registre n'a pas retrouvé la société sous son nom. Lacune consignée dans listes/inventaire-rapports-industrie.csv (nature = aucun). -->
+
+Le régime des marchés propre à la société depuis 2021 est exposé au chapitre « Ce qu'est une entreprise publique, et la tutelle de l'État » ([tableau du chapitre « Ce qu'est une entreprise publique, et la tutelle de l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_statut.html#tbl-ep-22ter)) ; sa place dans les listes des entreprises publiques, à l'annexe ([chapitre « La liste des entreprises publiques, 1997-2021 » du livre « Les entreprises publiques »](../entreprises_publiques/_annexe_liste.html#sec-ep-liste)).

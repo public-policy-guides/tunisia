@@ -1,0 +1,267 @@
+# L'exploration et la production d'hydrocarbures {#sec-energie-hydrocarbures .domicile-unique}
+
+Ce chapitre présente deux entreprises publiques de l'énergie : l'Entreprise tunisienne d'activités pétrolières (ETAP) et la Compagnie tunisienne de forage (CTF) ; la vue d'ensemble du secteur et la source de ses chiffres sont au @sec-ep-energie.
+
+## L'Entreprise tunisienne d'activités pétrolières (ETAP) {#sec-ep-etap}
+
+**L'ETAP, établissement public créé en 1972 pour les activités pétrolières, a un résultat net positif à chaque exercice que donnent ses rapports annuels de 2004 à 2024, sauf 2020 et 2021, et des produits d'exploitation qui passent de 372,6 MD en 2004 à 3 151,2 MD en 2022.**
+
+```{python}
+#| label: fig-ep-etap-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "etap_va",
+    caption=("Valeur ajoutée brute de l'ETAP et valeur ajoutée par agent, exercices 2004-2024."),
+    note_lecture=("VA calculée (production moins consommations intermédiaires) et corroborée par l'identité indépendante résultat d'exploitation plus charges de personnel plus dotations (niveau B) ; le résidu tient à la variation du stock de pétrole brut, exclue. Les revenus comprennent pour une large part la commercialisation de la part de l'État dans les hydrocarbures : la valeur ajoutée par agent, très élevée, ne se compare pas à une entreprise industrielle."),
+)
+```
+
+```{python}
+#| label: fig-ep-etap-rapports
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "etap_rapports",
+    caption=("Comptes de l'ETAP d'après ses rapports annuels, exercices 2004-2024, en millions "
+             "de dinars courants et en agents. Source : ETAP, rapports annuels [@etap-ra-2005, "
+             "p. 7 et 55 ; @etap-ra-2006, p. 55 et 66 ; @etap-ra-2007, p. 4 et 51 ; "
+             "@etap-ra-2008, p. 43 et 51 ; @etap-ra-2009, p. 4 et 61 ; @etap-ra-2010, p. 4 et "
+             "70 ; @etap-ra-2011, p. 4 et 63 ; @etap-ra-2012, p. 2 et 78 ; @etap-ra-2013, p. 4 "
+             "et 79 ; @etap-ra-2014, p. 2 et 96 ; @etap-ra-2015, p. 83 et 96 ; @etap-ra-2016, "
+             "p. 102, 112, 113 et 127 ; @etap-ra-2017, p. 90 et 106 ; @etap-ra-2018, p. 112 et "
+             "128 ; @etap-ra-2019, p. 109 ; @etap-ra-2021, p. 94 et 116 ; @etap-ra-2022, p. 96 "
+             "et 121 ; @etap-ra-2023, p. 87 et 115 ; @etap-ra-2024, p. 81 et 94]"),
+    note_lecture=(
+        "Chaque exercice est lu dans le rapport de l'exercice ; 2004 est lu dans le rapport "
+        "de 2005 et 2020 dans celui de 2021 (« RA » : rapport annuel). Les revenus sont une "
+        "ligne de l'état de résultat, les produits d'exploitation leur total. « n. d. » : le "
+        "rapport de 2019 ne contient pas d'états financiers."),
+)
+```
+
+- **Ce que la loi lui confie.** [La loi de 1972](#r-ep-etap-1972) crée l'Entreprise tunisienne d'activités pétrolières, établissement public à caractère industriel et commercial « réputée commerçante » dans ses relations avec les tiers, placée sous la tutelle du ministère de l'Économie nationale. Son objet est la conduite des études pétrolières, la formation de cadres tunisiens et l'intervention dans les opérations qui se rattachent aux hydrocarbures. L'État la dote de 100 000 dinars, prélevés sur son budget de capital. Sa fiche au rapport du ministère des Finances ne porte aucune subvention d'exploitation de 2018 à 2023 ; son rôle dans le circuit de la compensation des carburants est exposé dans le volume [« La compensation »](../compensation/_carburants.html#sec-compensation-circuit).
+- **Des résultats qui suivent les produits.** Le résultat net culmine à 542,4 MD en 2012 ; il tombe à 19,4 MD en 2016, puis à −407,1 MD en 2020 et −139,0 MD en 2021, avant de revenir à 352,2 MD en 2022 et 340,3 MD en 2024. Le rapport de 2016 impute sur le résultat de l'exercice une « contribution conjoncturelle au profit du budget de l'État » de 20,6 MD [@etap-ra-2016, p. 113].
+- **Une dette envers l'État.** D'après la fiche du ministère des Finances, la dette de l'ETAP est de 1 592,6 MD fin 2018, dont 854 MD envers les banques et 517,1 MD envers l'État, et de 1 094,3 MD fin 2020, dont 471,4 MD envers l'État (@fig-ep-etap-fiches).
+- **L'emploi.** L'effectif passe de 588 agents fin 2004 à 833 fin 2022 et 759 fin 2024.
+
+:::: {.chronologie-repliable titre="ETAP : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et loi de 1972"}
+
+```{python}
+#| label: fig-ep-etap-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "etap_fiches",
+    caption=("ETAP d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 62 ; @minfin-ep-2024, p. 96 ; "
+             "@minfin-ep-2025, p. 73]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "provisoire (hachures). Dans les éditions retenues, la subvention d'exploitation est "
+        "imprimée nulle, sauf pour 2020, case laissée vide par l'édition LF 2024 (« – »). Le résultat net de 2020 vaut "
+        "−119,2 MD dans l'édition LF 2022. La dette totale n'est "
+        "imprimée que par l'édition LF 2022, le total des passifs que par les éditions LF 2024 "
+        "et LF 2025. Toutes les valeurs imprimées, édition par édition, sont dans les "
+        "tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("etap", ("LF2022",),
+    caption=("ETAP, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020. La somme des créanciers de 2020 est "
+             "inférieure de 0,6 MD au total imprimé. Source : ministère des Finances "
+             "[@minfin-ep-2022, p. 62]"),
+    tbl_id="tbl-ep-etap-fiche-a")
+ge.tableau_fiche_detail("etap", ("LF2024", "LF2025"),
+    caption=("ETAP, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023. "
+             "Source : ministère des Finances [@minfin-ep-2024, p. 96 ; @minfin-ep-2025, p. 73]"),
+    tbl_id="tbl-ep-etap-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-etap-1972}entre le [12]{.insecable} et le [16 mars 1972]{.insecable} | loi n° 72-22 du 10 mars 1972 [@loi72-22-etap, art. 1^er^ à 4, p. 314] | création de l'« Entreprise tunisienne d'activités pétrolières », établissement public à caractère industriel et commercial doté de la personnalité civile et de l'autonomie financière, « réputée commerçante dans ses relations avec les tiers », sous la tutelle du ministère de l'Économie nationale (art. 1^er^) ; objet : conduite de toute étude à caractère pétrolier, formation de cadres tunisiens, intervention éventuelle dans les opérations industrielles, commerciales, financières, mobilières ou immobilières se rattachant aux hydrocarbures (art. 2) ; organisation fixée par décret (art. 3) ; dotation de 100 000 dinars prélevée sur le budget de capital de l'État (art. 4). Aucune clause d'effet : le *Journal officiel* est daté des 10-14 mars 1972, et la loi est exécutoire un jour franc après sa parution | mise en place |
+
+: La loi créant l'ETAP {#tbl-ep-registre-etap}
+
+::::
+
+::::: {.chronologie-repliable titre="L'ETAP : source"}
+
+La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : la fiche de l'entreprise, exercices 2018 à 2023, en trois éditions. Le dernier exercice de chaque édition y est provisoire, estimé ou probable, et l'édition suivante le révise souvent. Les comptes que l'entreprise publie elle-même, ses rapports annuels, forment une seconde source, lue sans être raccordée à la première.
+
+:::::
+
+### Les rapports annuels en ligne {#sec-ep-etap-rapports}
+
+- **Des rapports annuels de 2005 à 2024, sauf 2020.** Dix-neuf rapports sont en ligne [@etap-ra-2005 ; @etap-ra-2006 ; @etap-ra-2007 ; @etap-ra-2008 ; @etap-ra-2009 ; @etap-ra-2010 ; @etap-ra-2011 ; @etap-ra-2012 ; @etap-ra-2013 ; @etap-ra-2014 ; @etap-ra-2015 ; @etap-ra-2016 ; @etap-ra-2017 ; @etap-ra-2018 ; @etap-ra-2019 ; @etap-ra-2021 ; @etap-ra-2022 ; @etap-ra-2023 ; @etap-ra-2024].
+- **Des rapports financiers de 2003 à 2024, sauf 2004 et 2006.** Ce sont des extraits de deux à dix pages : bilan, état de résultat, flux de trésorerie et, selon l'année, le rapport du réviseur légal [@es-etap-2003 ; @es-etap-2005 ; @es-etap-2007 ; @es-etap-2008 ; @es-etap-2009 ; @es-etap-2010 ; @es-etap-2011 ; @es-etap-2012 ; @es-etap-2013 ; @es-etap-2014 ; @es-etap-2015 ; @es-etap-2016 ; @es-etap-2017 ; @es-etap-2018 ; @es-etap-2019 ; @es-etap-2020 ; @es-etap-2021 ; @es-etap-2022 ; @es-etap-2023 ; @es-etap-2024].
+- **Le rapport du réviseur légal dans quatorze exercices.** Les extraits de 2003, de 2005, de 2007 à 2015, de 2017 et de 2018 le contiennent [@es-etap-2003, p. 8 ; @es-etap-2005, p. 8 ; @es-etap-2007, p. 7-8 ; @es-etap-2008, p. 7-8 ; @es-etap-2009, p. 4 ; @es-etap-2010, p. 7-8 ; @es-etap-2011, p. 6-7 ; @es-etap-2012, p. 8-9 ; @es-etap-2013, p. 5 ; @es-etap-2014, p. 7-8 ; @es-etap-2015, p. 8-10 ; @es-etap-2017, p. 7-8 ; @es-etap-2018, p. 7-8]. L'extrait de 2016 ne le contient pas, mais le rapport annuel de 2016 le porte [@etap-ra-2016, p. 118-119]. Les extraits de 2019 à 2024 n'ont que les états [@es-etap-2019 ; @es-etap-2020 ; @es-etap-2021 ; @es-etap-2022 ; @es-etap-2023 ; @es-etap-2024].
+- **Ce qui manque.** Aucun rapport financier de 2004 ni de 2006 n'est en ligne ; le rapport annuel de 2006 se termine sur les états, sans rapport du réviseur légal [@etap-ra-2006, p. 64-66]. Aucun rapport du réviseur légal n'est en ligne pour 2019 à 2024.
+
+### L'opinion des commissaires aux comptes {#sec-ep-etap-cac}
+
+**Le réviseur légal de l'ETAP émet une opinion sans réserve sur les états financiers de 2003, de 2005 et de 2007 à 2012, puis une opinion avec réserves chaque année de 2013 à 2018 ; les rapports de 2004, de 2006 et de 2019 à 2024 ne sont pas en ligne.** [@es-etap-2003, p. 8 ; @es-etap-2005, p. 8 ; @es-etap-2007, p. 8 ; @es-etap-2008, p. 8 ; @es-etap-2009, p. 4 ; @es-etap-2010, p. 8 ; @es-etap-2011, p. 7 ; @es-etap-2012, p. 9 ; @es-etap-2013, p. 5 ; @es-etap-2014, p. 8 ; @es-etap-2015, p. 9 ; @etap-ra-2016, p. 118-119 ; @es-etap-2017, p. 7 ; @es-etap-2018, p. 7]
+
+- **2003 à 2012 : aucune réserve.** Aucun rapport de ces huit exercices n'a de paragraphe d'observation. Les rapports de 2007 à 2012 notent aussi qu'aucune insuffisance majeure du contrôle interne n'a été relevée. Le rapport de 2005 donne un total du bilan de 1 429 570 513 DT et un bénéfice de 162 061 139 DT ; celui de 2012, un bénéfice de 542 375 607 DT [@es-etap-2005, p. 8 ; @es-etap-2012, p. 8]. Les rapports sont signés par le cabinet Partners Audit et Conseil en 2005 et par le cabinet AMTA de 2007 à 2012 ; ils sont datés du 15 juin 2004 (exercice 2003) au 25 juin 2013 (exercice 2012) [@es-etap-2003, p. 8 ; @es-etap-2005, p. 8 ; @es-etap-2007, p. 7 ; @es-etap-2012, p. 9].
+- **2013 à 2015 : le Cost Oil de la concession Bir Ben Tartar.** L'ETAP, titulaire du permis de recherche et de la concession, constate en produits d'exploitation la valeur des quantités d'hydrocarbures livrées à l'entrepreneur en remboursement de ses coûts (le Cost Oil) et inscrit à l'actif des immobilisations amortissables. Elle s'appuie sur une lettre de la Direction générale des études et de la législation fiscale du 30 octobre 2014. Le réviseur juge cette pratique contraire à la primauté du fond sur la forme du cadre conceptuel : les capitaux propres sont surévalués de 42 432 530 DT fin 2013, de 47 767 182 DT fin 2014 et de 47 686 639 DT fin 2015, nets d'un impôt de 50 % [@es-etap-2013, p. 5 ; @es-etap-2014, p. 8 ; @es-etap-2015, p. 9]. Le rapport de 2015 ajoute deux réserves : les provisions pour obligations de restitution des sites reposent sur d'anciennes estimations de démantèlement, car l'ETAP ne retient pas les nouvelles, ce qui surévalue le résultat net d'environ 129 166 379 DT ; les coûts de traitement, de transport et de stockage du GPL Hasdrubal de 2014 et de 2015, facturés par BGTL pour 61 938 032 USD (125 864 275 DT), ne sont pas portés en charges, ce qui surévalue les capitaux propres de 62 932 138 DT [@es-etap-2015, p. 9]. Les rapports de 2013 à 2015 sont du cabinet GEM, datés du 22 décembre 2014, du 5 octobre 2015 et du 7 septembre 2016 [@es-etap-2013, p. 5 ; @es-etap-2014, p. 8 ; @es-etap-2015, p. 10].
+- **2016 à 2018 : la restitution des sites et le GPL Hasdrubal.** La réserve sur les provisions de restitution des sites revient chaque année : le résultat est surévalué d'environ 120 777 743 dinars en 2016, de 206 343 133 dinars en 2017 et de 257 110 992 dinars en 2018, soit, par calcul, 86 % du bénéfice de 297 544 235 dinars de 2018 [@etap-ra-2016, p. 119 ; @es-etap-2017, p. 7 ; @es-etap-2018, p. 7]. Les factures du GPL Hasdrubal font la seconde réserve de 2016 et de 2017 : en 2016, celles de 2015 (51 635 339 dinars) sont portées en charges et celles de 2014 (93 231 524 dinars) en engagements hors bilan ; en 2017, celles de 2014 (97 526 448 dinars) sont portées en charges d'exploitation [@etap-ra-2016, p. 119 ; @es-etap-2017, p. 7]. Les rapports de 2016 à 2018 sont d'un groupement de cabinets d'experts-comptables ; ceux de 2017 et de 2018 sont datés du 9 juillet 2018 et du 11 juillet 2019, celui de 2016 du 14 juillet 2017 [@es-etap-2017, p. 8 ; @es-etap-2018, p. 8 ; @etap-ra-2016, p. 119].
+
+```{python}
+#| label: fig-ep-etap-cac
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.figure_cac(
+    "ETAP", "etap",
+    caption=("Les réserves du réviseur légal sur les états financiers de l'ETAP, par thème et par exercice, et "
+        "leur nombre, d'après les rapports financiers de l'ETAP et le rapport annuel de 2016, exercices "
+        "2003 à 2018. Source : [@es-etap-2003, p. 8 ; @es-etap-2005, p. 8 ; @es-etap-2007, p. 8 ; "
+        "@es-etap-2008, p. 8 ; @es-etap-2009, p. 4 ; @es-etap-2010, p. 8 ; @es-etap-2011, p. 7 ; "
+        "@es-etap-2012, p. 9 ; @es-etap-2013, p. 5 ; @es-etap-2014, p. 8 ; @es-etap-2015, p. 9 ; "
+        "@etap-ra-2016, p. 118-119 ; @es-etap-2017, p. 7 ; @es-etap-2018, p. 7]"),
+    note_lecture=("En haut, une case par thème de réserve et par exercice ; en gris, un exercice dont le rapport "
+        "n'est pas lu : 2002, avant le premier rapport lu, puis 2004 et 2006 (aucun rapport financier en "
+        "ligne). La série s'arrête en 2018 : les rapports financiers de 2019 à 2024 n'ont pas de rapport "
+        "du réviseur légal. En bas, le nombre de motifs de réserve de chaque exercice. Le thème d'un "
+        "motif est un classement fixé dans le relevé (onglet des données), non un jugement du rapport ; "
+        "les paragraphes d'observation ne sont pas comptés."))
+```
+
+::: {.chronologie-repliable titre="L'opinion du réviseur légal sur les états financiers de l'ETAP et les motifs de réserve, exercice par exercice, 2003-2018"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.tableau_opinions(
+    "ETAP",
+    caption=("L'opinion du réviseur légal sur les états financiers de l'ETAP et les motifs de réserve, d'après "
+        "les rapports financiers et le rapport annuel de 2016 (2003, 2005, 2007 à 2018). Chaque motif "
+        "résume l'intitulé du rapport, avec la page "),
+    tbl_id="tbl-ep-etap-cac")
+```
+
+:::
+
+<!-- TODO (documentaliste) : ETAP : (a) le rapport de 2011 (p. 6 de l'extrait) date le bilan « au 31 décembre 2012 », erreur de plume : le total du bilan (4 382 256 181 DT), le bénéfice (377 956 933 DT) et le paragraphe d'opinion (p. 7) sont ceux de 2011, le bénéfice recoupé avec le rapport annuel de 2011 ; (b) pas de rapport financier en ligne pour 2004 ni pour 2006 (page « Rapports financiers » du site, 4 novembre 2026) ni de rapport annuel de 2020 ; le rapport annuel de 2005 n'a pas été lu pour un rapport de 2004 ; (c) les extraits de 2019 à 2024 n'ont que le bilan et l'état de résultat ; les rapports annuels de 2019 à 2024 sont parcourus pour un rapport du réviseur légal (page des états et suivantes), sans en trouver ; les rapports annuels de 2007 à 2018 reprennent sans doute les mêmes pages que les extraits : non vérifié page à page ; (d) rapports de 2007 et de 2008 lus par reconnaissance optique seulement (pages sans couche texte) ; le bénéfice de chaque rapport est recoupé avec le rapport annuel (relevé etap-rapports-annuels) : 2005, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2017 et 2018 concordent ; (e) le rapport de 2012 est cosigné par un « administrateur provisoire » (p. 9), non expliqué ; (f) le relevé ne reprend pas les paragraphes de présentation ni le rapport spécial sur les conventions. -->
+
+### Les participations {#sec-ep-etap-participations}
+
+**L'ETAP ne publie pas de comptes consolidés, mais ses rapports annuels donnent en annexe son « portefeuille participations » : 39 lignes en 2022 et en 2023, avec le taux de détention et un montant en dinars, réparties entre les participations propres de l'entreprise et des « titres détenus pour le compte de l'État ».** [@etap-ra-2022, p. 126-127 ; @etap-ra-2023, p. 120-121]
+
+- **L'exploration et la production, par moitié.** L'ETAP détient 50 % de neuf sociétés d'exploration-production : Joint Oil, NUMHYD, SEREPT, CTKCP, MARETAP, SODEPS, TPS, APO et SEREE [@etap-ra-2023, p. 120].
+- **Les services pétroliers.** Elle détient 90 % de la Compagnie tunisienne de forage (@sec-ep-ge-ctf), 99,8 % de SOTUGAT, 40 % de TANKMED, 33,23 % de SERGAZ et 18,28 % de la SOTRAPIL (@sec-ep-ge-sotrapil) [@etap-ra-2023, p. 120].
+- **Le développement et des participations diverses.** Elle détient 59,98 % de SODIK-SICAR et 48 % de SODIT-SICAR, 71,43 % du fonds commun de placement FCPR TAAHIL INVEST (souscrit par l'ETAP et la STB), 50 % de la SCITT, 40 % de la SSC, 27,09 % de SOTULUB, 12,4 % de PAEZ et 8 % de BITUMED, outre une part symbolique de la SNDP (50 dinars, @sec-ep-ge-sndp) et de petites participations (BTS, STUSID Bank, TECI, SNIPE, ITF, S.A.G.E.S) [@etap-ra-2023, p. 120].
+- **Des titres détenus pour le compte de l'État.** Neuf lignes sont rangées à part : la BH (16,57 %), la STAR (19,02 %), Tunis Re (3,79 %), la BNA (2,27 %), la STB (2,22 %), TRAPSA (35 %), la SGTBC (2,43 %), la SCITT (12,50 %) et la BTL. La part de 16,57 % de la BH et celle de 19,02 % de la STAR recoupent celles que donnent la section du secteur financier et la Bourse de Tunis ([chapitre « Le secteur financier public » du livre « Les entreprises publiques »](../entreprises_publiques/_secteur_financier.html#sec-ep-secteur-financier), [section « La Société tunisienne d'assurances et de réassurances (STAR) » du livre « Les entreprises publiques »](../entreprises_publiques/_secteur_financier.html#sec-ep-ge-star)) [@etap-ra-2022, p. 127 ; @etap-ra-2023, p. 121].
+
+<!-- TODO (documentaliste) : ETAP, participations. (a) Source : annexe 3 « Portefeuille participations de l'ETAP » des rapports annuels (2022, p. 126-127 ; 2023, p. 120-121), colonnes société, taux (%) et montant en DT ; l'annexe du rapport de 2021 (p. 120-121) donne des taux légèrement différents (SODIT-SICAR 40 %, SCITT 25 % en titres pour compte de l'État, FCPR 71,42 %), non repris ici ; le rapport de 2024 ne porte pas cette annexe sous la même forme (à vérifier). (b) La nature du montant en DT (valeur comptable de la participation ou capital souscrit libéré) n'est pas précisée par l'annexe ; seuls les taux sont repris dans le texte, avec les montants en MD là où ils éclairent. (c) Sens des sigles (JOINT OIL, NUMHYD, SEREPT, CTKCP, MARETAP, SODEPS, TPS, APO, SEREE, SOTUGAT, TANKMED, SERGAZ, SODIK/SODIT-SICAR, SSC, SCITT, PAEZ, BITUMED, SGTBC, TRAPSA, BTL, T.A, TECI, SNIPE, ITF, S.A.G.E.S) : à établir une par une ; la plupart sont des sociétés mixtes d'exploration-production (50 %) ou des participations minées. (d) La répartition par secteur varie de présentation d'un rapport à l'autre (2021 : Forage/Transport/Stockage/Banques ; 2022-2023 : Services/Développement/Divers) : seuls les grands ensembles sont repris. (e) états financiers propres des filiales et des sociétés mixtes, parts d'intérêt consolidées : non lus (l'ETAP ne consolide pas). -->
+
+
+## La Compagnie tunisienne de forage (CTF) {#sec-ep-ge-ctf}
+
+L'exception aux règles des marchés et du recrutement que la loi de 1989 permet d'accorder à certaines entreprises publiques, et les dix autres entreprises qui en bénéficient avec la CTF, sont exposées au chapitre « Ce qu'est une entreprise publique, et la tutelle de l'État » ([tableau du chapitre « Ce qu'est une entreprise publique, et la tutelle de l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_statut.html#tbl-ep-22ter)) ; le choix des administrateurs par concours, au même chapitre ([tableau du chapitre « Ce qu'est une entreprise publique, et la tutelle de l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_statut.html#tbl-ep-administrateurs)).
+
+**La [Compagnie tunisienne de forage](#g-ctf) (CTF), société anonyme du secteur de l'énergie qui fore et entretient des puits, et dont l'État ne détient directement aucune part du capital, n'a pas de subvention d'exploitation ; ses produits d'exploitation tombent de 57,8 MD en 2019 à 25,9 MD en 2021, puis remontent à 56,2 MD en 2022, et elle est en perte chaque année de 2020 à 2023, dans la dernière édition du rapport du ministère des Finances qui donne chaque exercice.**
+
+```{python}
+#| label: fig-ep-ctf-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "ctf_fiches",
+    caption=("CTF d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 62 ; @minfin-ep-2024, p. 94 ; "
+             "@minfin-ep-2025, p. 68]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "provisoire (hachures). L'édition LF 2022 ne dit pas le statut de ses trois exercices. "
+        "La subvention d'exploitation est nulle (« 0 » imprimé) dans les trois éditions. La "
+        "dette totale n'est imprimée que par l'édition LF 2022, le total des passifs que par "
+        "les éditions LF 2024 et LF 2025 : les deux grandeurs n'ont pas le même périmètre. Le "
+        "résultat net tracé est celui d'avant modifications comptables, égal à celui d'après "
+        "chaque année. Toutes les valeurs imprimées, édition par édition, sont dans les "
+        "tableaux repliés."),
+)
+```
+
+- **Une société sans part directe de l'État.** Dans l'édition LF 2021 du rapport, le capital de la CTF, de 10,5 MD, est détenu pour 98,0 % par des actionnaires publics autres que l'État et pour 2,0 % par d'autres actionnaires ; l'État n'en détient directement aucune part [@minfin-ep, p. 15]. La même édition du rapport la range dans le secteur de l'énergie, sous la tutelle du ministère de l'Industrie, de l'Énergie et des Mines [@minfin-ep, p. 10]. [En 1998](#r-ep-ctf-1998), le décret qui désigne l'autorité de tutelle de chaque entreprise publique la place sous celle du ministère de l'Industrie ; [en 2020](#r-ep-ctf-2020-tutelle), sous celle du ministère de l'Énergie, des Mines et de la Transition énergétique, alors créé ; [l'arrêté de 2022](#r-ep-ctf-2022) sur les conseils d'administration la range sous le ministère de l'Industrie, des Mines et de l'Énergie.
+- **Une organisation fixée par décret.** [En 2005](#r-ep-ctf-2005), puis [en 2017](#r-ep-ctf-2017), un décret fixe l'organigramme de la société et lui demande un manuel de procédures. Les emplois fonctionnels, de chef de service à directeur, puis [depuis 2018](#r-ep-ctf-2018) à directeur central, sont attribués et retirés par décision du président-directeur général, à des conditions de diplôme et d'ancienneté dans la société que fixe le décret ([2006](#r-ep-ctf-2006), [2009](#r-ep-ctf-2009)).
+- **Hors des règles des marchés publics et du recrutement commun.** Les commandes de biens et de services de la CTF échappent à la réglementation des marchés publics : elle figure dans la liste des entreprises ainsi exemptées [dès 1989](#r-ep-ctf-1989), dans la liste de vingt-quatre entreprises que [fixe un décret de 1992](#r-ep-ctf-1992) (complétée [en 1998](#r-ep-ctf-1998-liste) par une entreprise pharmaceutique), et dans celle qui la remplace [en 2007](#r-ep-ctf-2007), qui ne laisse s'appliquer que trois chapitres du titre 8 de la réglementation ; les deux listes comprennent aussi la SNDP, la CPG, Tunisair et l'ETAP, pour ses seules commandes liées à l'activité de concession. [En 2020](#r-ep-ctf-2020), l'exception de l'article 22 ter de la loi de 1989 lui est appliquée pour les articles 18 à 22 (marchés) et, seule des onze entreprises de la liste, pour l'article 11 bis (recrutement) : le contrôleur d'État assiste aux commissions des marchés et des recrutements, et la société recrute selon un manuel de procédures qui consacre « les principes de compétence, de mérite et de transparence ». [Le statut particulier de son personnel](#r-ep-ctf-1999-statut) est approuvé en 1999 ; l'édition française du *Journal officiel* n'en donne que l'intitulé. [L'arrêté de 2022](#r-ep-ctf-2022) qui fixe le calendrier des concours d'administrateurs inscrit la CTF parmi les entreprises dont le conseil d'administration est recomposé en 2023.
+- **Une activité qui chute en 2020 et 2021, puis se redresse.** Les produits d'exploitation sont de 57,6 MD en 2018 et 57,8 MD en 2019, tombent à 31,8 MD en 2020 et 25,9 MD en 2021, remontent à 56,2 MD en 2022 et sont de 48,9 MD en 2023, chiffre provisoire ; les recettes en font l'essentiel (31,4 MD en 2020, 53,5 MD en 2022). Le résultat d'exploitation passe de 14,1 MD en 2018 à −19,6 MD en 2021, puis à −7,7 MD en 2023 ; le résultat net, de 8,4 MD en 2018 et 2,1 MD en 2019, à −10,1 MD en 2020, −19,8 MD en 2021, −3,9 MD en 2022 et −8,1 MD en 2023 (@fig-ep-ctf-fiches). Le bénéfice de 2018 est le huitième des résultats positifs des entreprises publiques dans l'édition LF 2021, le sixième dans l'édition LF 2022 [@minfin-ep, p. 28 ; @minfin-ep-2022, p. 18].
+- **Des fonds propres qui fondent, des passifs qui montent.** Les fonds propres passent de 49,7 MD fin 2018 à 37,8 MD fin 2020, 16,7 MD fin 2021 et 3,8 MD fin 2023, chiffre provisoire ; les résultats reportés, de 28,4 MD fin 2018 à −0,1 MD fin 2023. Fin 2018, ils couvrent le capital, et le rapport n'inscrit pour la CTF aucun besoin de fonds propres au titre du code des sociétés commerciales [@minfin-ep, p. 153]. Le total des passifs, hors fonds propres, passe de 31,3 MD fin 2020 à 72,9 MD fin 2023 ; les fournisseurs, de 10,7 à 23,2 MD, les concours bancaires, de 1,9 à 11,1 MD, et les emprunts à plus d'un an, nuls fin 2020, sont de 12,7 MD fin 2023. Dans l'édition LF 2022, la dette, de 6,8 MD fin 2018 et 5,0 MD fin 2020, est due à l'État, aux autres entreprises publiques et aux caisses sociales, sans dette bancaire ; les investissements sont de 2,4 MD en 2018, 9,9 MD en 2019 et 7,5 MD en 2020.
+- **L'emploi.** L'effectif est de 460 agents en 2018 et 411 en 2020, puis de 488 en 2022 et 447 en 2023, chiffre provisoire ; les charges de personnel passent de 19,1 MD en 2018 à 27,3 MD en 2023. En 2021, elles sont de 24,0 MD pour 25,9 MD de produits d'exploitation ([tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Des éditions qui concordent, sauf sur un signe.** Les exercices que deux éditions donnent toutes deux sont imprimés à l'identique, 2022 compris, provisoire dans l'édition LF 2024 et réalisé dans l'édition LF 2025, à une exception près : les charges financières nettes sont négatives dans l'édition LF 2024 (−1,1 MD pour 2020, −0,1 MD pour 2021, −0,9 MD pour 2022) et positives dans l'édition LF 2022 pour 2020 (1,1 MD) et dans l'édition LF 2025 pour 2021 et 2022 (0,1 et 0,9 MD) ; le résultat net est le même d'une édition à l'autre.
+
+:::: {.chronologie-repliable titre="CTF : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de tutelle, d'organisation, de marchés, de recrutement et de gouvernance, 1998-2022"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("ctf", ("LF2022",),
+    caption=("CTF, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020, sans statut imprimé. Source : ministère "
+             "des Finances [@minfin-ep-2022, p. 62]"),
+    tbl_id="tbl-ep-ctf-fiche-a")
+ge.tableau_fiche_detail("ctf", ("LF2024", "LF2025"),
+    caption=("CTF, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023. Les "
+             "charges financières nettes de 2021 et 2022 sont imprimées avec des signes opposés "
+             "dans les deux éditions. Source : ministère des Finances [@minfin-ep-2024, p. 94 ; "
+             "@minfin-ep-2025, p. 68]"),
+    tbl_id="tbl-ep-ctf-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-ctf-1989}[27 juillet 1989]{.insecable} : *Journal officiel* du 25 juillet 1989, exécutoire un jour franc après sa parution | décret n° 89-876 du 5 juillet 1989 [@decret89-876, art. 1^er^ à 4, p. 1109] | commandes de fourniture de biens et de services de vingt-neuf entreprises publiques, dont la Compagnie tunisienne de forage, exclues du champ du décret n° 89-442 portant réglementation des marchés publics ; pour l'ETAP, les seules commandes liées à l'activité de concession (art. 1^er^) ; commandes liées à un projet industriel inscrit au budget d'investissement non couvertes (art. 2) ; achats de toute entreprise publique destinés à être vendus en l'état ou conditionnés au titre d'une activité de négoce soustraits à la réglementation des marchés publics (art. 3) ; achats de produits à prix fluctuants, régis par les articles 117 à 124 du décret n° 89-442, hors du champ du décret (art. 4) | mise en place |
+| []{#r-ep-ctf-1992}entre le [30 avril]{.insecable} et le [3 mai 1992]{.insecable} : *Journal officiel* des 28 avril-1^er^ mai 1992, exécutoire un jour franc après sa parution | décret n° 92-713 du 20 avril 1992 [@decret92-713-ctf, art. 1^er^ et 2, p. 491-492] | art. 1^er^ nouveau du décret n° 89-876 : liste de vingt-quatre entreprises publiques, dont la Compagnie tunisienne de forage, dont les commandes de biens et de services sont exclues du champ du décret n° 89-442 sur les marchés publics ; pour l'ETAP, les seules commandes liées à l'activité de concession | ajustement |
+| []{#r-ep-ctf-1998-liste}[29 janvier 1998]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 24 janvier 1998, plus cinq jours, jour du dépôt non compté | décret n° 98-28 du 12 janvier 1998 [@decret98-28-ctf, art. 1^er^ et 2, p. 173] | la liste de l'article 1^er^ du décret n° 89-876 est complétée par la Société des industries pharmaceutiques de Tunisie, pour l'acquisition de matières premières des produits pharmaceutiques à usage humain ; la Compagnie tunisienne de forage n'est pas touchée | ajustement |
+| []{#r-ep-ctf-1998}[10 juin 1998]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 5 juin 1998, plus cinq jours, jour du dépôt non compté | décret n° 98-1172 du 25 mai 1998 [@decret98-1172, art. 1^er^, p. 1218-1219] | autorité de tutelle de chaque entreprise publique désignée en application de l'article 22 bis de la loi n° 89-9 : la Compagnie tunisienne de forage est placée sous celle du ministère de l'Industrie, avec la STEG, l'ETAP, la STIR, la Société nationale de distribution de pétrole et les sociétés de transport des hydrocarbures par pipe-line | étape |
+| []{#r-ep-ctf-1999-statut}[5 décembre 1999]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 30 novembre 1999, plus cinq jours, jour du dépôt non compté | décret n° 99-2643 du 22 novembre 1999 [@decret99-2643-ctf, p. 2533] | approbation du statut particulier du personnel de la Compagnie ; l'édition française du *Journal officiel* ne donne que l'intitulé et indique que le texte d'approbation du statut est publié uniquement en arabe | étape |
+| []{#r-ep-ctf-2005}[9 janvier 2006]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 4 janvier 2006, plus cinq jours, jour du dépôt non compté | décret n° 2005-3396 du 26 décembre 2005 [@decret2005-3396-ctf, art. 1^er^ à 3, p. 45-46] | organigramme fixé par le schéma et l'annexe joints au décret (art. 1^er^) ; mise en application sur la base de fiches de fonctions, nomination aux emplois fonctionnels selon le décret qui en fixe les conditions (art. 2) ; manuel de procédures pour chaque tâche et les relations entre structures (art. 3) | mise en place |
+| []{#r-ep-ctf-2006}[17 avril 2006]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 12 avril 2006, plus cinq jours, jour du dépôt non compté | décret n° 2006-1002 du 3 avril 2006 [@decret2006-1002-ctf, art. 1^er^ à 6, p. 824-826] | emplois fonctionnels de directeur, de sous-directeur et de chef de service, et leur intérim, attribués et retirés par décision du président-directeur général (art. 1^er^) ; conditions minimales de diplôme et d'ancienneté à la compagnie : chef de service, deux ans avec un diplôme d'ingénieur ou un mastère, cinq ans avec une maîtrise ; directeur, quatre ans avec un doctorat, ou quatre ans comme sous-directeur avec un diplôme d'ingénieur ou un mastère (art. 2) ; retrait sur rapport motivé du chef hiérarchique, indemnités conservées un an sous conditions (art. 4) ; intérim d'un an renouvelable une fois (art. 5) | mise en place |
+| []{#r-ep-ctf-2007}[14 juin 2007]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 9 juin 2007, plus cinq jours, jour du dépôt non compté | décret n° 2007-1330 du 4 juin 2007 [@decret2007-1330, art. 1^er^ et 2, p. 1917] | commandes de fournitures de biens et de services de onze entreprises publiques, dont la Compagnie tunisienne de forage, soustraites au décret n° 2002-3158 portant réglementation des marchés publics, à l'exception des chapitres 2, 3 et 4 de son titre 8 ; pour l'ETAP, les seules commandes liées à l'activité de concession (art. 1^er^) ; abrogation du décret n° 89-876 du 5 juillet 1989, qui fixait la liste précédente (art. 2) | étape |
+| []{#r-ep-ctf-2009}[26 octobre 2009]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 21 octobre 2009, plus cinq jours, jour du dépôt non compté | décret n° 2009-3048 du 12 octobre 2009 [@decret2009-3048-ctf, art. 1^er^, p. 3156-3157] | conditions d'accès à l'emploi de directeur remplacées : doctorat et quatre ans d'ancienneté ; mastère ou diplôme d'ingénieur et quatre ans comme sous-directeur ou neuf ans comme chef de service ; maîtrise et cinq ans comme sous-directeur ou douze ans comme chef de service | ajustement |
+| []{#r-ep-ctf-2017}[10 juin 2017]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 5 juin 2017, plus cinq jours, jour du dépôt non compté | décret gouvernemental n° 2017-653 du 29 mai 2017 [@decret2017-653-ctf, art. 1^er^ à 4, p. 2002-2003] | nouvel organigramme, fixé par le schéma et l'annexe joints (art. 1^er^) ; fiches de fonctions et manuel de procédures (art. 2 et 3) ; abrogation du décret n° 2005-3396 (art. 4) | ajustement |
+| []{#r-ep-ctf-2018}[6 octobre 2018]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 1^er^ octobre 2018, plus cinq jours, jour du dépôt non compté | décret gouvernemental n° 2018-790 du 29 août 2018 [@decret2018-790-ctf, art. 1^er^ à 9, p. 3236-3239] | emplois fonctionnels : chef de service, sous-directeur, directeur et directeur central (art. 1^er^), attribués et retirés par décision du président-directeur général (art. 2), à des conditions de diplôme, d'ancienneté et de spécialité adaptée au poste (art. 3) ; indemnités et avantages accordés par décision du président-directeur général (art. 4) ; abrogation du décret n° 2006-1002 (art. 9) | ajustement |
+| []{#r-ep-ctf-2020-tutelle}[30 avril 2020]{.insecable} : publié au *Journal officiel* n° 36 du 29 avril 2020, exécutoire le lendemain de sa publication électronique | décret gouvernemental n° 2020-183 du 28 avril 2020 [@decret2020-183, art. 9 et 10, p. 882-883] | tutelle du ministère de l'Énergie, des Mines et de la Transition énergétique sur onze entreprises publiques, dont la Compagnie tunisienne de forage, la STEG, l'ETAP, la STIR, la Société nationale de distribution du pétrole, la CPG et le GCT, et sur deux établissements publics à caractère non administratif (art. 9) ; abrogation des dispositions contraires (art. 10) | étape |
+| []{#r-ep-ctf-2020}[1^er^ janvier 2021]{.insecable} : publié au *Journal officiel* n° 130 du 31 décembre 2020, exécutoire le lendemain de sa publication électronique | décret gouvernemental n° 2020-1061 du 30 décembre 2020 [@decret2020-1061, art. 1^er^ à 6, p. 3351-3352] | exception de l'article 22 ter de la loi n° 89-9 appliquée à onze entreprises publiques pour les articles 18 à 22, et à la Compagnie tunisienne de forage seule, en outre, pour l'article 11 bis (art. 1^er^ et 2) ; contrôleur d'État chargé de vérifier le respect des procédures de marchés et de recrutement, présent aux commissions qui en sont chargées (art. 3) ; recrutement selon « les principes de compétence, de mérite et de transparence » et un manuel de procédures interne (art. 5) ; règles antérieures maintenues jusqu'à l'approbation des manuels par le conseil d'administration (art. 6) | étape |
+| []{#r-ep-ctf-2022}[7 septembre 2022]{.insecable} : publié au *Journal officiel* n° 99 du 6 septembre 2022, exécutoire le lendemain de sa publication électronique | arrêté de la Cheffe du Gouvernement du 18 août 2022 [@arrete2022-calendrier-conseils-ep, art. 1^er^, p. 2586-2587] | calendrier de recomposition des conseils d'administration et de surveillance des entreprises publiques par concours : la Compagnie tunisienne de forage figure, sous la tutelle du ministère de l'Industrie, des Mines et de l'Énergie, parmi les entreprises de 2023 | ajustement |
+
+: Les textes de la CTF : tutelle, organigramme, emplois fonctionnels, marchés, recrutement et conseil d'administration {#tbl-ep-registre-ctf}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de la CTF des éditions LF 2022 (p. 62, tableau 26), LF 2024 (p. 94) et LF 2025 (p. 68) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (29 octobre 2026, branche donnees/fiche-ctf). Grandeurs d'activité non relevées : jours de forage et d'entretien de puits (LF 2022), jours de forage facturés (LF 2024, LF 2025). Transferts du budget : la CTF n'est pas dans la série des transferts par entreprise ; montant à vérifier dans les tableaux par établissement de l'annexe 8 et dans les tableaux de transferts du rapport. Structure du capital (LF 2021, p. 15) et besoins de fonds propres (LF 2021, p. 152-153, tableau 32) lus sur les pages, non versés dans une série ; actionnaires publics de la CTF non nommés par le rapport (ETAP ?) : à établir. Les décrets de 2005, 2006 et 2017 visent la loi n° 85-78 (sociétés dont le capital appartient directement et entièrement à l'État ou aux collectivités publiques locales), alors que le rapport LF 2021 donne 2,0 % du capital à des actionnaires non publics : à éclaircir. Texte de création de la société (société anonyme, date de constitution) et éventuelles garanties de l'État : non identifiés dans jort_cache.db ; le plein texte du corpus local, éditions française et arabe (1994-2026), ne nomme la société que dans les textes du registre et dans des listes générales (décret gouvernemental n° 2019-38, réquisition ; nominations) ; les fascicules d'avant 1994 n'ont pas de couche texte. Textes non lus : statut particulier du personnel (décret n° 99-2643 du 22 novembre 1999, JORT n° 96 de 1999, p. 2533, publié en arabe seulement : édition arabe non lue) ; organigrammes (annexes des décrets n° 2005-3396 et 2017-653, schémas) ; calendriers de conservation des documents (arrêtés du 22 mai 2018 et du 17 novembre 2021) ; décret n° 2005-910 (tutelle). Éditions françaises LF 2020 et LF 2021 : comptes dans la prose, non versés. Comptes publiés et rapports annuels de la société : à obtenir. -->
+
+<!-- TODO (documentaliste) : STEG : rapports annuels 2006-2016 (subvention d'exploitation déjà versée dans la série steg-subvention-exploitation) à lire pour le bilan avant 2013. -->
+
+::::: {.chronologie-repliable titre="La CTF : source"}
+
+La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : la fiche de l'entreprise des trois éditions et, dans l'édition LF 2021, la structure de son capital, ses fonds propres de 2018 et son rang parmi les résultats positifs. Le dernier exercice de chaque édition y est provisoire, estimé ou probable, et l'édition suivante le révise souvent.
+
+:::::
+
+<!-- TODO (documentaliste) : CTF : aucun rapport annuel ni état financier en ligne et gratuit (4 novembre 2026), donc aucune sous-section. Adresses essayées : ctf.com.tn (une page de recrutement et un formulaire de contact, sans rapport) ; page des états financiers des sociétés faisant appel public à l'épargne du CMF (la CTF n'y figure pas) ; recherche dans le Journal officiel ; Internet Archive (ctf.com.tn/* : sept captures, aucun PDF). Lacune consignée dans listes/inventaire-rapports-energie.csv (ligne « aucun »). Le Registre national des entreprises, payant, n'a pas été consulté. -->
