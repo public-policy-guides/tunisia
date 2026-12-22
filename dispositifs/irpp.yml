@@ -5,6 +5,8 @@
 
 id: irpp
 titre: Impôt sur le revenu des personnes physiques
+traductions:
+  ar: {titre: الضريبة على دخل الأشخاص الطبيعيين}
 etapes:
   - periode: avant 1956 (Régence, protectorat)
     nature: >
@@ -49,6 +51,11 @@ etapes:
         article: art. 44 § I
         jo: JORT n° 1 des 2-5 janvier 1990, p. 3-21 (art. 44 p. 9)
         url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        traductions:
+          ar:
+            titre: القانون عدد 89-114 المؤرخ في 30 ديسمبر 1989 المتعلق بإصدار مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات
+            article: الفقرة الأولى من الفصل 44
+            jo: الرائد الرسمي عدد 1 بتاريخ 2-5 جانفي 1990، ص. 3-21 (الفصل 44 ص. 9)
 
   - periode: revenus 2017
     nature: >
