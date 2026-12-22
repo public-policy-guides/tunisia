@@ -1,0 +1,71 @@
+# Les prix à la consommation {#sec-conso-prix}
+
+L'indice des prix à la consommation mesure la variation, d'une période à l'autre, du prix d'un panier fixe de biens et de services achetés par les ménages. En Tunisie, l'INS l'établit sous le nom d'indice des prix à la consommation familiale ; la Banque centrale de Tunisie (BCT) le relaie dans ses rapports annuels et ses bulletins, qui publiaient jusqu'en 1975 un indice du coût de la vie [@ins-annuaire-statistique; @bct-ra]. L'indice sert à mesurer l'inflation et à convertir en dinars constants les montants individuels des volumes de ce guide — salaires, prestations, seuils de pauvreté (@sec-conso-pauvrete).
+
+Ce chapitre retrace l'indice sur six décennies, de 1962 à 2025, puis sa décomposition par poste depuis 2021, et dit d'où viennent ses pondérations. Les prix que l'État fixe ou subventionne — pain, semoule, huile, sucre, carburants, électricité, transport — relèvent du volume sur la compensation : [les produits de base](../compensation/_produits_base.html), [les carburants](../compensation/_carburants.html), [l'électricité et le gaz](../compensation/_electricite_gaz.html).
+
+## Vue d'ensemble {#sec-conso-prix-vue}
+
+- **De 1962 à 2025, le niveau des prix à la consommation est multiplié par 27,5**, soit une hausse moyenne de 5,4 % par an (calcul sur l'indice raccordé, @fig-conso-ipc).
+- **La hausse la plus forte de la période est celle de 1982, 14,1 %** ; de 1979 à 1991, elle dépasse 6 % chaque année [@ins-annuaire-statistique].
+- **De 1996 à 2011, elle reste sous 5 % chaque année**, puis remonte : 7,5 % en 2018, 9,3 % en 2023, 5,4 % en 2025 (calcul sur l'indice ; la BCT imprime 5,3 % pour 2025) [@bct-ra].
+- **De 2021 à 2025, l'alimentation (+47,7 %) et les restaurants et hôtels (+44,6 %) montent plus que l'indice général (+33,5 %)**, le logement, l'eau et l'énergie (+20,8 %) et les communications (+7,6 %) beaucoup moins (@tbl-conso-ipc-postes).
+
+## L'indice sur longue période, 1962-2025 {#sec-conso-ipc-longue}
+
+Aucune publication ne donne une série unique de l'indice depuis 1962. La série de la @fig-conso-ipc raccorde trois indices. De 1962 à 1975, c'est l'indice du coût de la vie que publient les rapports annuels de la BCT, en base 100 en 1962, ramené à la base 1970 par sa valeur de 1970 (131,6) ; ses valeurs sont relues dans les rapports de 1963 à 1975 et recoupées par les variations que ces rapports énoncent [@bct-ra-1963; @bct-ra-1970; @bct-ra-1975]. De 1976 à 2023, c'est l'indice des prix à la consommation familiale de l'INS en base 100 en 1970, que l'Annuaire statistique continue de publier ; en cas de divergence entre éditions, la plus récente fait foi [@ins-annuaire-statistique]. En 2024 et en 2025, l'indice est prolongé par la variation de l'indice en base 100 en 2015 que relaie la BCT, de 165,2 en 2023 à 176,8 en 2024 et 186,3 en 2025 [@bct-ra-2024; @bct-ra].
+
+```{python}
+#| label: fig-conso-ipc
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import consommation as co
+import figtools
+figtools.figure_tabs(
+    co.vues_ipc(), co.table_ipc(), "ipc-longue-periode", "bct-ipc-base2015",
+    slug="fig_conso_ipc",
+    caption="Hausse annuelle des prix à la consommation, 1963-2025, et indice, 1962-2025 (% par an ; indice base 100 en 1970)",
+    note_lecture=(
+        "Hausse annuelle : variation de l'indice annuel moyen d'une année sur l'autre, calculée. "
+        "Traits verticaux pointillés : raccords entre indices — coût de la vie de la BCT en base 1962 "
+        "jusqu'en 1969, puis en base 1970 jusqu'en 1975 ; prix à la consommation familiale de l'INS, "
+        "base 1970, de 1976 à 2023 ; à partir de 2024, variation de l'indice en base 2015 relayé par "
+        "la BCT. Second onglet en échelle logarithmique : une pente constante y est une hausse "
+        "constante en pourcentage."))
+```
+
+**La hausse annuelle moyenne des prix est de 3,5 % de 1962 à 1970, de 6,1 % de 1970 à 1980 et de 8,5 % de 1980 à 1990** (@fig-conso-ipc). Elle culmine à 14,1 % en 1982 [@ins-annuaire-statistique]. Elle ralentit ensuite : 4,4 % par an de 1990 à 2000, 3,4 % de 2000 à 2010, avec un point bas de 1,9 % en 2001. Elle remonte dans la décennie suivante, à 5,4 % par an de 2010 à 2020, avec 7,5 % en 2018 et 6,8 % en 2019, puis à 7,1 % par an de 2020 à 2025, avec 8,3 % en 2022 et 9,3 % en 2023 [@ins-annuaire-statistique; @bct-ra].
+
+Deux indices de l'INS coexistent sur 2015-2023, en base 1970 et en base 2015 ; leurs variations sont proches sans être identiques (8,3 % et 8,2 % en 2022, 9,3 % pour les deux en 2023, calcul sur les deux séries). Pour 2025, la variation de l'indice relayé par la BCT, 186,3 contre 176,8, donne 5,4 % ; le même rapport annuel imprime une inflation moyenne de 5,3 %, sans dire comment il la calcule [@bct-ra].
+
+<!-- TODO (données) : indice avant 1962 (Protectorat et premières années de l'indépendance : indices du
+     coût de la vie de Tunis, si l'Annuaire statistique de la Tunisie ou le Bulletin de la BCT les
+     publient) ; date et contenu des changements de base de l'INS (1983, 1990, 2000, 2005, 2010, 2015 ?)
+     et des paniers successifs : aucune publication méthodologique de l'INS n'est versée dans tunisia-data. -->
+
+## Les prix par poste, 2021-2025 {#sec-conso-ipc-postes}
+
+Le Bulletin des statistiques financières de la BCT décompose l'indice en base 100 en 2015 en douze postes, ceux de la classification internationale des fonctions de consommation (COICOP) [@bct-bsf]. Son tableau porte l'intitulé « base 100 = 2010 », que contredisent ses valeurs : l'indice général qu'il donne pour 2021 à 2025 est celui, en base 2015, des rapports annuels de la Banque (139,6 en 2021, 186,3 en 2025). Le @tbl-conso-ipc-postes reprend ces indices annuels.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import consommation as co
+print(co.table_ipc_postes_md())
+print("\n: Indice des prix à la consommation par poste, 2021-2025 (indice annuel moyen, base 100 en 2015 ; hausse 2021-2025 en %) {#tbl-conso-ipc-postes}")
+```
+
+Note : douze postes de la COICOP, intitulés du bulletin. Hausse 2021-2025 : calculée sur les indices. Source : BCT, Bulletin des statistiques financières, tableau des prix à la consommation [@bct-bsf] ; numéro du bulletin à vérifier.
+
+**De 2021 à 2025, l'indice général monte de 33,5 %** (@tbl-conso-ipc-postes). Les produits alimentaires et les boissons non alcoolisées montent de 47,7 %, l'habillement de 44,0 %, les restaurants et hôtels de 44,6 %. Le logement, l'eau, le gaz et l'électricité montent de 20,8 %, la santé de 22,3 %, les transports de 24,9 % et les communications de 7,6 %. Le tableau ne distingue pas les prix que l'administration fixe ou subventionne des prix libres ; le régime des premiers est décrit dans le volume sur la compensation.
+
+<!-- TODO (données) : indices par poste avant 2021 (base 2010 du BSF pour 2010-2014, déjà extraits mais
+     dans un fichier qui mêle deux bases ; base 2015 pour 2015-2020) ; indice des prix des produits
+     encadrés et des produits libres, si l'INS le publie. -->
+
+## Les pondérations de l'indice {#sec-conso-ipc-ponderations}
+
+Le panier de l'indice est pondéré par la structure de la dépense des ménages que mesure l'enquête nationale sur le budget, la consommation et le niveau de vie (@sec-conso-enquete). L'INS décrit les coefficients budgétaires de l'enquête comme « indispensables pour le calcul de l'indice du prix à la consommation familiale » et utiles à la révision de ses pondérations [@ins-ebcnv-2021-note-synthese, pp. 4 et 8]. Les coefficients de 2021 font exception : marqués par la crise sanitaire, ils ne peuvent pas, selon l'INS, servir à mettre à jour le panier, et une enquête complémentaire est programmée en 2023 à cette fin [@ins-ebcnv-2021-note-synthese, p. 9].
+<!-- RECHERCHE r-conso-ipc-ponderations : pondérations de l'indice des prix en base 2015 et paniers antérieurs (voir docs/recherches.yml) -->

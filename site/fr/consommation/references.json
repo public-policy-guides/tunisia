@@ -1,3 +1,71 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "ins-ebcnv-2021-communique",
+      "type": "report",
+      "title": "Enquête nationale sur le budget, la consommation et le niveau de vie des ménages 2021 : communiqué de presse",
+      "title-short": "INS, EBCNV 2021, communiqué",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            10
+          ]
+        ]
+      },
+      "URL": "https://ins.tn/sites/default/files-ftp3/files/publication/pdf/EBCNV2021_Communiqu%C3%A9_Fr.pdf",
+      "note": "citation-key: ins-ebcnv-2021-communique\nCommuniqué de presse de l'INS daté de Tunis, 10 février 2023 (PDF de 328 109 octets, ouvert le 17 octobre 2026, HTTP 200). Communiqué seulement : le volume détaillé des dépenses par poste et par décile n'est pas dans ce document. Note documentaire : docs/notes/education-depense-2026-10-17.md, § 7."
+    },
+    {
+      "id": "ins-ebcnv-2021-note-synthese",
+      "type": "report",
+      "title": "Enquête nationale sur le budget, la consommation et le niveau de vie des ménages de 2021 : principaux résultats",
+      "title-short": "INS, EBCNV 2021, principaux résultats",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            2
+          ]
+        ]
+      },
+      "note": "citation-key: ins-ebcnv-2021-note-synthese\nNote de synthèse de 15 pages (14 numérotées ; les pages citées sont les numéros imprimés, égaux au numéro de page du PDF moins un), datée « Février 2023 » sur la couverture. Fichier EBCNV2021_Note_synthese.pdf de l'entrepôt tunisia-data (data/raw/ins-publications/ebncv-2021/, 467 219 octets, SHA-256 176d467c…), déposé le 25 novembre 2026, adresse de téléchargement non relevée (à vérifier sur ins.tn). Tableaux 1 à 10 : dépense par personne 2010-2021, seuils et taux de pauvreté 2005-2021, Gini 2015-2021."
+    },
+    {
+      "id": "ins-ebcnv-2021-annexe3",
+      "type": "dataset",
+      "title": "Enquête nationale sur le budget, la consommation et le niveau de vie des ménages 2021 : annexe 3, dépense annuelle moyenne par personne selon le produit",
+      "title-short": "INS, EBCNV 2021, annexe 3",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2023,
+            5
+          ]
+        ]
+      },
+      "URL": "https://www.ins.tn/sites/default/files-ftp3/files/2023-05/Annexe3_2021_D%C3%A9pense%20annuelle%20moyenne%20par%20personne%20selon%20le%20produit.xlsx",
+      "note": "citation-key: ins-ebcnv-2021-annexe3\nClasseur xlsx de sept feuilles (964 748 octets, SHA-256 cdd279c7…), déposé le 25 novembre 2026 dans tunisia-data (série ins-enbcnv-2021-depense-produit). Valeurs en millimes par personne et par an, unité non écrite dans le classeur et déduite du total national (5 468 349,59 millimes = 5 468 dinars du communiqué). Date d'émission déduite du répertoire de l'adresse (2023-05)."
+    }
+  ]
 }
