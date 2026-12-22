@@ -89,6 +89,8 @@ assemble_extra = [
 # via scripts/tables_tn.py). Le modèle, son explorateur et les conventions d'écriture tunisiennes.
 [modele]
 systeme = "openfisca_tunisia:CountryTaxBenefitSystem"
+# Fabrique de foyer du serveur MCP du socle (`ppg-mcp`) : deux déclarants, enfants à charge, ménage.
+situation = "scripts.mcp_situation:foyer"
 distribution = "openfisca-tunisia"
 depot = "../../openfisca-tunisia"
 version_minimale = [0, 171]   # défaut ; exceptions : [tables] versions_minimales
