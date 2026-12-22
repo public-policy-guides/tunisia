@@ -24,7 +24,7 @@ site:
   include_after_body:
   - _glossaire.infobulles.html
   - legendes.html
-  pied_de_page: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Le PIB](../annexe-pib.html)
+  pied_de_page: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Contribuer](../contribute.html) · [Le PIB](../annexe-pib.html)
     · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)'
   bibliography:
   - references.json
@@ -47,6 +47,7 @@ site:
   pages_generales:
   - index
   - {id: a-propos, groupe: Lire le guide}
+  - {id: contribute, groupe: Lire le guide}
   - {id: comment-lire, groupe: Lire le guide}
   - {id: principes-structure, groupe: Lire le guide}
   - {id: annexe-pib, groupe: Annexes}
