@@ -142,6 +142,13 @@ parties:
     - _etudes.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'الأسعار المحدّدة إداريًّا للحبوب والزيوت والحليب والسكّر', volume: compensation, chapter: _produits_base.qmd}
+    - {topic: 'ديوان الحبوب والديوان الوطني للزيت وديوان الأراضي الدولية: النظام الأساسي والحسابات', volume: entreprises_publiques, chapter: _offices.qmd}
+    - {topic: 'الضريبة على دخل الأشخاص الطبيعيين للمستغلّين الفلاحيين: الدخل التقديري والطروحات', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'الاشتراكات وقاعدة الاشتراك في الأنظمة الفلاحية', volume: cotisations_sociales, chapter: _regimes.qmd}
+    - {topic: 'جرايات الأنظمة الفلاحية بالصندوق الوطني للضمان الاجتماعي', volume: retraites, chapter: _secteur_prive.qmd}
+    - {topic: 'الأجر الأدنى الفلاحي المضمون', volume: marche_travail, chapter: _salaire_minimum.qmd}
   - slug: transport
     titre: النقل
     edition: fr
@@ -183,6 +190,12 @@ parties:
     - _annexe_conventions.qmd
     - _annexe_repertoire.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'الاشتراكات الاجتماعية على الأجور: قاعدة الاشتراك والنسب', volume: cotisations_sociales, chapter: _assiette.qmd}
+    - {topic: 'الخصم من المورد بعنوان الضريبة على الدخل على الأجور', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'شبكات الأجور واتفاقات الزيادة في الأجور ومدّة العمل وأيام الأعياد لأعوان القطاع العمومي', volume: remunerations_publiques, chapter: _regime_indiciaire.qmd}
+    - {topic: 'عطلة الأمومة وعطلة الأبوة والتكفّل بالعمّال المطرودين', volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: 'الجراية الدنيا المضمونة وتعديل الجرايات قياسًا بالأجر الأدنى', volume: retraites, chapter: _secteur_prive.qmd}
   - slug: remunerations_publiques
     titre: الأجور في القطاع العام
     resume: نطاق القطاع العام، ثم، نظامًا بنظام، بناء أجور الأعوان والاقتطاعات التي تطالها.
@@ -196,6 +209,13 @@ parties:
     annexes:
     - _glossaire.qmd
     - _references.qmd
+    adjacent_topics:
+    - {topic: 'الأجر الأدنى والاتفاقيات المشتركة والمفاوضات في القطاع الخاص', volume: marche_travail, chapter: _conventions.qmd}
+    - {topic: 'قاعدة الاشتراك وتوزيع نسب الاشتراك حسب الأنظمة', volume: cotisations_sociales, chapter: _assiette.qmd}
+    - {topic: 'جراية الأعوان العموميين: الأجر المعتمد في التصفية ومدّة الخدمات ونسبة تصفية الجراية', volume: retraites, chapter: _secteur_public.qmd}
+    - {topic: 'الحقوق والمنافع حسب الخطر والنظام', volume: prestations_sociales, chapter: _matrice.qmd}
+    - {topic: 'الخصم من المورد بعنوان الضريبة على الدخل', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'النظام الأساسي للمنشآت العمومية وحساباتها', volume: entreprises_publiques, chapter: _statut.qmd}
   - slug: informel
     titre: 'الاقتصاد غير المنظّم: التعريفات والقياسات'
     edition: fr
@@ -215,6 +235,11 @@ parties:
     - _incidence.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'منافع المساعدة الاجتماعية الخاضعة لشرط الموارد', volume: prestations_sociales, chapter: _non_contributives.qmd}
+    - {topic: 'المعلوم الوحيد التعويضي على النقل بالطرقات', volume: fiscalite}
+    - {topic: 'النظام الأساسي لديوان الحبوب والديوان الوطني للزيت والديوان التونسي للتجارة وحساباتها وديونها', volume: entreprises_publiques, chapter: _offices.qmd}
+    - {topic: 'إنتاج الكهرباء والطاقات المتجدّدة وأسعار شراء الكهرباء المنتَجة', volume: energie, chapter: _energie.qmd}
 - titre: IV. الأداءات والاشتراكات والمنافع
   resume: '*التوزيع الثانوي للدخل.* ما تقتطعه الدولة والجماعات المحلية والصناديق من المداخيل، وما تسديه
     للأسر نقدًا: الأداءات على الدخل وعلى الممتلكات، والجباية المحلية والميزانيات المحلية، والاشتراكات وصناديق
@@ -222,6 +247,9 @@ parties:
   volumes:
   - slug: fiscalite
     titre: الجباية
+    policies:
+    - {id: irpp, chapter: _impot_revenu.qmd}
+    founding: {irpp: irpp-1990}
     resume: 'الضريبة على دخل الأشخاص الطبيعيين، الضريبة على الشركات، الأداء على القيمة المضافة ومعاليم
       الاستهلاك: ما سبقها، إرساؤها وإصلاحاتها.'
     chapitres:
@@ -247,6 +275,12 @@ parties:
     annexes:
     - _tva_tableaux.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'نسب اشتراكات الضمان الاجتماعي وقاعدة الاشتراك', volume: cotisations_sociales}
+    - {topic: 'المساهمة الاجتماعية التضامنية: تاريخ النسبة وتخصيصها للصناديق', volume: caisses, chapter: _etat_caisses.qmd}
+    - {topic: 'المعلوم على العقارات المبنية والمعلوم على الأراضي غير المبنية', volume: finances_locales, chapter: _impots_immeubles.qmd}
+    - {topic: 'المعلوم على المؤسسات ذات الصبغة الصناعية أو التجارية أو المهنية والمعلوم على النزل', volume: finances_locales, chapter: _impots_activite.qmd}
+    - {topic: 'مساهمة 1989 لفائدة الصندوق العام للتعويض وأتاوة الدعم لسنتي 2013 و2014', volume: compensation, chapter: _reformes.qmd}
   - slug: finances_locales
     titre: المالية المحلية
     resume: 'الجماعات المحلية وما يموّلها: المفاهيم أوّلًا، ثم المؤسسات، والجباية المحلية وتحويلات الدولة، وتطوّرها على المدى الطويل.'
@@ -262,6 +296,12 @@ parties:
     - _transferts.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'ضرائب الدولة، ومنها الضريبة العقارية لسنة 2014', volume: fiscalite, chapter: _impot_fortune.qmd}
+    - {topic: 'الضريبة على الدخل: المفاهيم المشتركة مع المعلوم على المؤسسات', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'الضريبة على الشركات: المفاهيم المشتركة مع المعلوم على المؤسسات', volume: fiscalite, chapter: _impot_societes.qmd}
+    - {topic: 'معاليم نقل الملكية والقيمة الزائدة العقارية', volume: fiscalite, chapter: _patrimoine_immobilier.qmd}
+    - {topic: 'تأجير أعوان الجماعات المحلية', volume: remunerations_publiques}
   - slug: cotisations_sociales
     titre: الاشتراكات الاجتماعية
     resume: 'من يساهم، على أي أساس وبأي نسبة: الإطار المشترك، كل فرع من الأصول إلى الوضع الحالي، وما يميز
@@ -281,6 +321,13 @@ parties:
     - _notations.qmd
     - _textes_modificatifs.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'الصناديق: النظام الأساسي وسلطة الإشراف والحسابات حسب النظام والميزانية', volume: caisses}
+    - {topic: 'المساهمة الاجتماعية التضامنية: الوعاء والاحتساب', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'المساهمة الاجتماعية التضامنية: النسبة وتخصيصها للصناديق', volume: caisses, chapter: _etat_caisses.qmd}
+    - {topic: 'شروط الجرايات واحتسابها، وتوازن الأنظمة', volume: retraites}
+    - {topic: 'المنح العائلية والعلاج والمنافع الأخرى المسداة', volume: prestations_sociales}
+    - {topic: 'استعمال موارد صندوق النهوض بالمسكن لفائدة الأجراء: السكن الاجتماعي للأجراء', volume: prestations_sociales, chapter: _logement_social.qmd}
   - slug: caisses
     titre: صناديق الضمان الاجتماعي
     resume: 'الصندوق الوطني للضمان الاجتماعي، الصندوق الوطني للتقاعد والحيطة الاجتماعية والصندوق الوطني
@@ -296,6 +343,13 @@ parties:
     annexes:
     - _chronologie.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'نسب الاشتراكات وقاعدة الاشتراك، فرعًا فرعًا', volume: cotisations_sociales}
+    - {topic: 'الجرايات المسداة والتوازن الخاص بكل نظام', volume: retraites}
+    - {topic: 'المنافع التي تسديها الصناديق', volume: prestations_sociales}
+    - {topic: 'المساعدة غير القائمة على الاشتراك (البرنامج الوطني لمساعدة العائلات المعوزة، برنامج الأمان الاجتماعي)', volume: prestations_sociales, chapter: _non_contributives.qmd}
+    - {topic: 'المساهمة الاجتماعية التضامنية: الوعاء والاحتساب', volume: fiscalite, chapter: _impot_revenu.qmd}
+    - {topic: 'التأمين على المرض: التغطية والإنفاق على العلاج', volume: sante, chapter: _couverture.qmd}
   - slug: retraites
     titre: التقاعد
     resume: 'الجراية، في القطاع العام والقطاع الخاص: من له الحق فيها، كيف تُحسب، ماذا يؤول إليها عند وفاة
@@ -307,6 +361,12 @@ parties:
     - _regard_banque_mondiale.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'نسب اشتراكات التقاعد وقاعدة الاشتراك وتقاسمها', volume: cotisations_sociales, chapter: _pensions.qmd}
+    - {topic: 'رأس مال الوفاة في القطاع العمومي، والمنح العائلية للناشطين، وإيراد حادث الشغل للأعوان العموميين', volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: 'النظام الأساسي للصناديق، وفصل حساباتها حسب النظام، والحسابات الجملية', volume: caisses}
+    - {topic: 'تأجير الأعوان العموميين الذي تُصفّى على أساسه الجراية ثم تُعدَّل', volume: remunerations_publiques, chapter: _regime_indiciaire.qmd}
+    - {topic: 'الاشتراك الجزافي لنظام الطلبة', volume: cotisations_sociales, chapter: _regimes.qmd}
   - slug: prestations_sociales
     titre: المنافع الاجتماعية
     resume: 'المنافع غير الجرايات: تلك التي تقدمها صناديق الضمان الاجتماعي، وتلك المتعلقة بالمساعدة الاجتماعية،
@@ -322,6 +382,13 @@ parties:
     annexes:
     - _annexe_circulaire_42.qmd
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'الجرايات، نظامًا نظامًا', volume: retraites}
+    - {topic: 'الاشتراكات التي تموّل الأنظمة، ومنها المساهمة الراجعة لصندوق النهوض بالمسكن لفائدة الأجراء', volume: cotisations_sociales}
+    - {topic: 'الهياكل وحساباتها وميزانيتها', volume: caisses}
+    - {topic: 'دعم أسعار المواد الأساسية والمحروقات والنقل', volume: compensation}
+    - {topic: 'المساهمة لفائدة الصندوق الوطني لتحسين السكن، المرتبطة بالمعلوم على العقارات المبنية', volume: finances_locales, chapter: _impots_immeubles.qmd}
+    - {topic: 'النظام الأساسي لشركات السكن ووكالاته العمومية ورأس مالها وحساباتها', volume: logement, chapter: _habitat.qmd}
 - titre: V. الصحة والتربية
   resume: '*إعادة توزيع الدخل عينيًا.* التحويلات الاجتماعية العينية: العلاج والتعليم اللذان توفّرهما الدولة
     أو تتكفّل بمصاريفهما.'
@@ -338,6 +405,11 @@ parties:
     - _medecine_ville.qmd
     annexes:
     - _glossaire.qmd
+    adjacent_topics:
+    - {topic: 'حق العلاج: من المشمول بالتغطية، وبأيّ طريق، وبأيّ ثمن', volume: prestations_sociales, chapter: _soins.qmd}
+    - {topic: 'التعويضات اليومية أثناء المرض والأمومة', volume: prestations_sociales, chapter: _autres_risques.qmd}
+    - {topic: 'اشتراكات التأمين على المرض', volume: cotisations_sociales, chapter: _maladie.qmd}
+    - {topic: 'حسابات صناديق الضمان الاجتماعي', volume: caisses, chapter: _comptes_longue_periode.qmd}
   - slug: education
     titre: التربية والتكوين
     edition: fr

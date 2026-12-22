@@ -6,9 +6,20 @@ dispositif `irpp` porte l'étape `irpp-1990` comme texte fondateur (`founding` d
 
 ## Reports
 
-- [ ] **Édition arabe** : 11 `index.qmd` de `site/ar` non repris (ordre r. 34, plan, limitrophes) ; ils
-      gardent les anciennes sections. `docs/notes/etat-traduction-ar.csv` cite encore des ancres retirées en
-      fr (`sec-fl-mouvements`, `sec-mt-plan`, `sec-mt-perimetre`, `sec-compensation-perimetre`).
+- [x] **Édition arabe** (23/12, branche `presentation-volumes-r34-ar`) : 11 `index.qmd` de `site/ar` repris
+      (`ppg-translate chapter --from-previous`, relecture terminologique), `adjacent_topics` traduits dans
+      `structure-ar.yml` (58 sujets, termes du glossaire et titres des chapitres ar), carte IRPP en arabe
+      (`traductions.ar` de `dispositifs/irpp.yml`, mois tunisiens et JORT arabe : socle 178c682).
+- [ ] **Reliquats ar** : `docs/notes/etat-traduction-ar.csv` cite encore des ancres retirées en fr
+      (`sec-fl-mouvements`, `sec-mt-plan`, `sec-mt-perimetre`, `sec-compensation-perimetre`) ; aucune n'est
+      plus employée dans `site/ar`. Termes non sourcés laissés par le relecteur : péréquation « التعديل
+      (التسوية المالية) » (finances locales ; glossaire : « التعديل المالي », provisoire), « السجل المالي »
+      (caisses, rétrospective financière), « عديمي العمل » (marché du travail), « العبء الاجتماعي » (coin
+      social, cotisations) ; « impôt, taxe et redevance » rendu sans la redevance (finances locales). Les
+      liens limitrophes vers un volume resté en fr (`edition: fr`) affichent le titre du chapitre fr sans
+      mention « (النسخة الفرنسية) ». La pagination du JORT citée dans la carte (`jo` traduit) est celle de
+      l'édition française, alors que le lien pointe vers l'édition arabe (pratique déjà en usage dans les
+      chapitres ar).
 - [ ] **Carte des dispositifs vide** dans 23 volumes : un seul dispositif (`dispositifs/irpp.yml`). Les cartes
       écrites à la main restent en section de fond : fiscalité (« La carte des impôts », 7 impôts),
       transport (« La carte des dispositifs »), cotisations sociales et retraites (« La carte des régimes »).
