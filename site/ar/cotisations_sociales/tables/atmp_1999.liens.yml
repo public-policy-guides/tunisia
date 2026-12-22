@@ -337,13 +337,11 @@
   parametre: parameters/prelevements_sociaux/atmp/batiment_et_travaux_publics.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.batiment_et_travaux_publics/table/
 - libelle: أشغال تركيب المصنوعات الخشبيّة والمعدنيّة والأقفال — قبل تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/activites_annexes_du_btp/installation_de
-    menuiserie_bois_métallique_et_serrurerie.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.activites_annexes_du_btp.installation_de%20menuiserie_bois_m%C3%A9tallique_et_serrurerie/table/
+  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/activites_annexes_du_btp/installation_de_menuiserie_bois_metallique_et_serrurerie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.activites_annexes_du_btp.installation_de_menuiserie_bois_metallique_et_serrurerie/table/
 - libelle: أشغال تركيب المصنوعات الخشبيّة والمعدنيّة والأقفال — بعد تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp/activites_annexes_du_btp/installation_de
-    menuiserie_bois_métallique_et_serrurerie.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.activites_annexes_du_btp.installation_de%20menuiserie_bois_m%C3%A9tallique_et_serrurerie/table/
+  parametre: parameters/prelevements_sociaux/atmp/activites_annexes_du_btp/installation_de_menuiserie_bois_metallique_et_serrurerie.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.activites_annexes_du_btp.installation_de_menuiserie_bois_metallique_et_serrurerie/table/
 - libelle: أعمال السباكة وتركيب أجهزة التدفئة والتبريد — قبل تحويل النقطة
   parametre: parameters/prelevements_sociaux/atmp_avant_transfert/activites_annexes_du_btp/plomberie_et_installation_equipements_thermiques_et_climatisation.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.activites_annexes_du_btp.plomberie_et_installation_equipements_thermiques_et_climatisation/table/
@@ -375,12 +373,11 @@
   parametre: parameters/prelevements_sociaux/atmp/activites_annexes_du_btp/autres_travaux_installation_et_finition.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.activites_annexes_du_btp.autres_travaux_installation_et_finition/table/
 - libelle: البناءات البحريّة — قبل تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/construction_et_reparation
-    navale.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.construction_et_reparation%20navale/table/
+  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/construction_et_reparation_navale.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.construction_et_reparation_navale/table/
 - libelle: البناءات البحريّة — بعد تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp/construction_et_reparation navale.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.construction_et_reparation%20navale/table/
+  parametre: parameters/prelevements_sociaux/atmp/construction_et_reparation_navale.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.construction_et_reparation_navale/table/
 - libelle: نشاطات مرتبطة بالبناءات البحريّة — قبل تحويل النقطة
   parametre: parameters/prelevements_sociaux/atmp_avant_transfert/activites_liees_aux_constructions_et_reparations_navales.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.activites_liees_aux_constructions_et_reparations_navales/table/
@@ -424,11 +421,11 @@
   parametre: parameters/prelevements_sociaux/atmp/industries_extractives.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.industries_extractives/table/
 - libelle: كراء اليد العاملة للمصالح الإدارية — قبل تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/location_de_la main_d_oeuvre_pour_les_services_administratifs.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.location_de_la%20main_d_oeuvre_pour_les_services_administratifs/table/
+  parametre: parameters/prelevements_sociaux/atmp_avant_transfert/location_de_la_main_d_oeuvre_pour_les_services_administratifs.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.location_de_la_main_d_oeuvre_pour_les_services_administratifs/table/
 - libelle: كراء اليد العاملة للمصالح الإدارية — بعد تحويل النقطة
-  parametre: parameters/prelevements_sociaux/atmp/location_de_la main_d_oeuvre_pour_les_services_administratifs.yaml
-  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.location_de_la%20main_d_oeuvre_pour_les_services_administratifs/table/
+  parametre: parameters/prelevements_sociaux/atmp/location_de_la_main_d_oeuvre_pour_les_services_administratifs.yaml
+  url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp.location_de_la_main_d_oeuvre_pour_les_services_administratifs/table/
 - libelle: الحراسة — قبل تحويل النقطة
   parametre: parameters/prelevements_sociaux/atmp_avant_transfert/gardiennage.yaml
   url: https://parameters.tn.tax-benefit.org/ar/parameters/prelevements_sociaux.atmp_avant_transfert.gardiennage/table/

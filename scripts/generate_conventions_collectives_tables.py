@@ -483,9 +483,11 @@ def nom_serie(branche: str, grille: dict) -> str:
 def charge_arbre(chemin_noeud: str) -> dict:
     """Le nœud et toute sa descendance, en un dictionnaire : dossiers, fichiers et clés, tels
     que les YAML du modèle les écrivent (dates en chaînes). Lecture capturable du fournisseur
-    (`yaml_tree`) : le modèle, ou l'instantané qui la rejoue (T7) ; {} si le nœud manque."""
+    (`yaml_tree`) : le modèle, ou l'instantané qui la rejoue (T7) ; {} si le nœud manque.
+    Sans `documentation`, que le générateur ne lit pas : l'instantané n'en garde que ce qui sert
+    (2,5 Mo de moins)."""
     try:
-        return lecture_modele("yaml_tree", chemin_noeud)
+        return lecture_modele("yaml_tree", chemin_noeud, drop_keys=["documentation"])
     except (KeyError, AttributeError):
         return {}
 
