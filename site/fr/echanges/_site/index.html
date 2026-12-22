@@ -21,26 +21,7 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-/* CSS for citations */
-div.csl-bib-body { }
-div.csl-entry {
-  clear: both;
-}
-.hanging-indent div.csl-entry {
-  margin-left:2em;
-  text-indent:-2em;
-}
-div.csl-left-margin {
-  min-width:2em;
-  float:left;
-}
-div.csl-right-inline {
-  margin-left:2em;
-  padding-left:1em;
-}
-div.csl-indent {
-  margin-left: 2em;
-}</style>
+</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -50,7 +31,7 @@ div.csl-indent {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<link href="./_glossaire.html" rel="next">
+<link href="./_commerce.html" rel="next">
 <script src="site_libs/quarto-html/quarto.js"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -131,6 +112,24 @@ div.csl-indent {
  <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Présentation</span></span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_commerce.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Le commerce de marchandises</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_balance_paiements.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">La balance des paiements</span></span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./_reste_du_monde.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">4</span>&nbsp; <span class="chapter-title">Le reste du monde dans les comptes</span></span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
@@ -160,27 +159,15 @@ div.csl-indent {
   <ul>
   <li><a href="#sec-echanges-presentation" id="toc-sec-echanges-presentation" class="nav-link active" data-scroll-target="#sec-echanges-presentation"><span class="header-section-number">1</span> Présentation</a>
   <ul>
-  <li><a href="#sec-echanges-familles" id="toc-sec-echanges-familles" class="nav-link" data-scroll-target="#sec-echanges-familles"><span class="header-section-number">1.1</span> Trois familles de chiffres</a></li>
-  <li><a href="#sec-echanges-facon" id="toc-sec-echanges-facon" class="nav-link" data-scroll-target="#sec-echanges-facon"><span class="header-section-number">1.2</span> Le travail à façon&nbsp;: de la balance des paiements aux comptes nationaux</a></li>
-  <li><a href="#sec-echanges-d7-versee" id="toc-sec-echanges-d7-versee" class="nav-link" data-scroll-target="#sec-echanges-d7-versee"><span class="header-section-number">1.3</span> Transferts courants versés aux non-résidents</a></li>
-  <li><a href="#sec-echanges-d75-recue" id="toc-sec-echanges-d75-recue" class="nav-link" data-scroll-target="#sec-echanges-d75-recue"><span class="header-section-number">1.4</span> Transferts personnels reçus des non-résidents</a></li>
-  <li><a href="#sec-echanges-comptes" id="toc-sec-echanges-comptes" class="nav-link" data-scroll-target="#sec-echanges-comptes"><span class="header-section-number">1.5</span> Le reste du monde dans les comptes</a>
-  <ul class="collapse">
-  <li><a href="#sec-echanges-p61" id="toc-sec-echanges-p61" class="nav-link" data-scroll-target="#sec-echanges-p61"><span class="header-section-number">1.5.1</span> Exportations de biens</a></li>
-  <li><a href="#sec-echanges-p71" id="toc-sec-echanges-p71" class="nav-link" data-scroll-target="#sec-echanges-p71"><span class="header-section-number">1.5.2</span> Importations de biens</a></li>
-  <li><a href="#sec-echanges-p62" id="toc-sec-echanges-p62" class="nav-link" data-scroll-target="#sec-echanges-p62"><span class="header-section-number">1.5.3</span> Exportations de services</a></li>
-  <li><a href="#sec-echanges-p72" id="toc-sec-echanges-p72" class="nav-link" data-scroll-target="#sec-echanges-p72"><span class="header-section-number">1.5.4</span> Importations de services</a></li>
-  <li><a href="#sec-echanges-d1-recue" id="toc-sec-echanges-d1-recue" class="nav-link" data-scroll-target="#sec-echanges-d1-recue"><span class="header-section-number">1.5.5</span> Rémunération reçue des non-résidents</a></li>
-  <li><a href="#sec-echanges-d1-versee" id="toc-sec-echanges-d1-versee" class="nav-link" data-scroll-target="#sec-echanges-d1-versee"><span class="header-section-number">1.5.6</span> Rémunération versée aux non-résidents</a></li>
-  <li><a href="#sec-echanges-redevance-gaz" id="toc-sec-echanges-redevance-gaz" class="nav-link" data-scroll-target="#sec-echanges-redevance-gaz"><span class="header-section-number">1.5.7</span> La redevance du gazoduc</a></li>
-  </ul></li>
+  <li><a href="#sec-echanges-plan" id="toc-sec-echanges-plan" class="nav-link" data-scroll-target="#sec-echanges-plan"><span class="header-section-number">1.1</span> Le plan du volume</a></li>
+  <li><a href="#sec-echanges-adjacent" id="toc-sec-echanges-adjacent" class="nav-link" data-scroll-target="#sec-echanges-adjacent"><span class="header-section-number">1.2</span> Les sujets limitrophes</a></li>
   </ul></li>
   </ul>
 </nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
-<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
 <style>
 /* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
    et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
@@ -268,1066 +255,88 @@ div.csl-indent {
 
 <section id="sec-echanges-presentation" class="level1" data-number="1">
 <h1 data-number="1"><span class="header-section-number">1</span> Présentation</h1>
-<p>Ce livre décrira les échanges extérieurs&nbsp;: les exportations et les importations par produit, la balance des paiements, et les régimes qui encadrent le commerce. Il occupe, dans la séquence des comptes, le compte du reste du monde.</p>
-<div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Note
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce volume est une <strong>ébauche</strong>&nbsp;: une première série est versée, la rédaction reste à faire. Il n’existe pour l’instant qu’en français.</p>
-</div>
-</div>
-<section id="sec-echanges-familles" class="level2" data-number="1.1">
-<h2 data-number="1.1" class="anchored" data-anchor-id="sec-echanges-familles"><span class="header-section-number">1.1</span> Trois familles de chiffres</h2>
-<p>Les échanges se lisent dans trois familles de chiffres, aux périmètres différents, que la <a href="#fig-echanges-familles" class="quarto-xref">figure&nbsp;<span>1.1</span></a> met côte à côte sans les fondre&nbsp;: les comptes nationaux de l’INS, biens et services ou biens seuls <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>&nbsp;; les statistiques douanières de l’INS, exportations FOB et importations CAF <span class="citation" data-cites="ins-annuaire">(<a href="#ref-ins-annuaire" role="doc-biblioref">INS, Annuaire statistique de la Tunisie</a>)</span>&nbsp;; la balance des paiements de la Banque centrale, selon la sixième édition du manuel du FMI <span class="citation" data-cites="bct-ra-2024">(<a href="#ref-bct-ra-2024" role="doc-biblioref">BCT, Rapport annuel 2024</a>)</span>.</p>
-<div id="fig-echanges-familles" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="1">
-<figure class="quarto-float quarto-float-fig figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-echanges-familles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1.1&nbsp;— Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, 2005-2025 (millions de dinars courants)
-</figcaption>
-<div aria-describedby="fig-echanges-familles-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" aria-current="page">📈 Graphique</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false">📊 Données</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false">🔗 Sources</a></li></ul>
-<div class="tab-content">
-<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
-<div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Exportations</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Importations</a></li></ul>
-<div class="tab-content">
-<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
-<p><img src="_fig/fig_echanges_familles.png" class="img-fluid figure-img" alt="Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, 2005-2025 (millions de dinars courants) — Exportations"></p>
-</div>
-<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
-<p><img src="_fig/fig_echanges_familles-2.png" class="img-fluid figure-img" alt="Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, 2005-2025 (millions de dinars courants) — Importations"></p>
-</div>
-</div>
-</div>
-<div class="figure-source">
-<p>Source&nbsp;: <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>, <span class="citation" data-cites="ins-annuaire">(<a href="#ref-ins-annuaire" role="doc-biblioref">INS, Annuaire statistique de la Tunisie</a>)</span>, <span class="citation" data-cites="bct-ra-2024">(<a href="#ref-bct-ra-2024" role="doc-biblioref">BCT, Rapport annuel 2024</a>)</span> — valeurs courantes (nominal)</p>
-</div>
-<div class="callout callout-style-simple callout-note callout-titled" title="Comment lire cette figure">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Comment lire cette figure
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Chaque courbe est une famille de chiffres, avec son périmètre. La balance des paiements compte le travail à façon net, en service&nbsp;; la douane et les comptes nationaux l’enregistrent en brut. L’onglet «&nbsp;Données&nbsp;» donne l’écart de chaque chiffre aux comptes nationaux de même périmètre.</p>
-</div>
-</div>
-</div>
-<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
-<p><a href="figdata/fig_echanges_familles.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
-<!--| quarto-html-table-processing: none -->
-<table id="itables_cfe4ea4d_52c6_47f0_a34f_b20bcae0f3dd" hidden="hidden">
-  <tbody>
-    <tr>
-      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
-    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
-        <path d="M100,400H500V357H100Z"></path>
-        <path d="M100,300H400V257H100Z"></path>
-        <path d="M0,200H400V157H0Z"></path>
-        <path d="M100,100H500V57H100Z"></path>
-        <path d="M100,350H500V307H100Z"></path>
-        <path d="M100,250H400V207H100Z"></path>
-        <path d="M0,150H400V107H0Z"></path>
-        <path d="M100,50H500V7H100Z"></path>
-    </g>
-    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
-   <rect x="100" y="7" width="400" height="43">
-    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
-      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
-  </rect>
-        <rect x="0" y="107" width="400" height="43">
-    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
-    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
-  </rect>
-        <rect x="100" y="207" width="300" height="43">
-    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
-    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
-  </rect>
-        <rect x="100" y="307" width="400" height="43">
-    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
-      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
-  </rect>
-        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
-            <g transform="translate(45 50) rotate(-45)">
-                <circle r="33" cx="0" cy="0"></circle>
-                <rect x="-8" y="32" width="16" height="30"></rect>
-            </g>
-
-            <g transform="translate(450 152)">
-                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
-                <rect x="-15" y="-40" width="60" height="60"></rect>
-            </g>
-
-            <g transform="translate(50 352)">
-                <polygon points="-35,-5 0,-40 35,-5"></polygon>
-                <polygon points="-35,10 0,45 35,10"></polygon>
-            </g>
-
-            <g transform="translate(75 250)">
-                <polyline points="-30,30 -60,0 -30,-30"></polyline>
-                <polyline points="0,30 -30,0 0,-30"></polyline>
-            </g>
-
-            <g transform="translate(425 250) rotate(180)">
-                <polyline points="-30,30 -60,0 -30,-30"></polyline>
-                <polyline points="0,30 -30,0 0,-30"></polyline>
-            </g>
-        </g>
-    </g>
-</svg>
-</a>
-        Loading ITables v2.9.2 from the internet...
-        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
-      </td>
-    </tr>
-  </tbody>
-</table>
-<div id="itables_cfe4ea4d_52c6_47f0_a34f_b20bcae0f3dd_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
-      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup></th>
-      <th style="border:1px solid #ddd;padding:8px">Année</th>
-      <th style="border:1px solid #ddd;padding:8px">Flux</th>
-      <th style="border:1px solid #ddd;padding:8px">Source</th>
-      <th style="border:1px solid #ddd;padding:8px">Périmètre</th>
-      <th style="border:1px solid #ddd;padding:8px">Valeur (MD)</th>
-      <th style="border:1px solid #ddd;padding:8px">Écart aux comptes nationaux (%)</th>
-      <th style="border:1px solid #ddd;padding:8px">Note</th>
-    </tr></thead><tbody>
-<tr><td style="border:1px solid #ddd;padding:8px">0</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2005-2009 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">17122.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">1</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2005-2009 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">12426.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">2</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2003-2007, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">13793.6</td><td style="border:1px solid #ddd;padding:8px">11.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">3</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2005-2009 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">17363.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">4</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2005-2009 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">16185.5</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1035.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">5</td><td style="border:1px solid #ddd;padding:8px">2005</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2003-2007, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">17291.5</td><td style="border:1px solid #ddd;padding:8px">6.8</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">6</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2006-2010 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">21060.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">7</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2006-2010 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">15577.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">8</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2004-2008, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">15558.0</td><td style="border:1px solid #ddd;padding:8px">-0.1</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">9</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2006-2010 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">21922.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">10</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2006-2010 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">20242.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1187.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">11</td><td style="border:1px solid #ddd;padding:8px">2006</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2004-2008, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">20003.5</td><td style="border:1px solid #ddd;padding:8px">-1.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">12</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2007-2011 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">25469.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">13</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2007-2011 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">19442.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">14</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2005-2009, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">19409.6</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">15</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2007-2011 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">26418.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">16</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2007-2011 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">24435.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1246.8</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">17</td><td style="border:1px solid #ddd;padding:8px">2007</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2005-2009, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">24437.3</td><td style="border:1px solid #ddd;padding:8px">0.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">18</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2008-2012 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">30761.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">19</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2008-2012 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">23675.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">20</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2006-2010, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">23637.0</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">21</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2008-2012 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">32440.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">22</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2008-2012 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">30241.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1574.8</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">23</td><td style="border:1px solid #ddd;padding:8px">2008</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2006-2010, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">30241.2</td><td style="border:1px solid #ddd;padding:8px">-0.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">24</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2009-2013 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">26428.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">25</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2009-2013 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">19528.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">26</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2007-2011, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">19469.2</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">27</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2009-2013 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">28151.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">28</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2009-2013 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">25877.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1287.3</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">29</td><td style="border:1px solid #ddd;padding:8px">2009</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2007-2011, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">25877.6</td><td style="border:1px solid #ddd;padding:8px">-0.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">30</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2010-2014 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">31210.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">31</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2010-2014 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">23586.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">32</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2008-2012, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">23519.0</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">33</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2010-2014 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">34460.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">34</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2010-2014 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">31816.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1598.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">35</td><td style="border:1px solid #ddd;padding:8px">2010</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2008-2012, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">31816.7</td><td style="border:1px solid #ddd;padding:8px">0.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">36</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2011-2015 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">31299.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">37</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2011-2015 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">25171.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">38</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2008-2012, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">25091.9</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">39</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2011-2015 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">36113.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">40</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2011-2015 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">33652.5</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1672.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">41</td><td style="border:1px solid #ddd;padding:8px">2011</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2008-2012, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">33695.4</td><td style="border:1px solid #ddd;padding:8px">0.1</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">42</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2012-2016 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">34154.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">43</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2012-2016 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">26633.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">44</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2010-2014, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">26547.7</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">45</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2012-2016 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">40794.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">46</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2012-2016 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">38178.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1930.9</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">47</td><td style="border:1px solid #ddd;padding:8px">2012</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2010-2014, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">38178.0</td><td style="border:1px solid #ddd;padding:8px">0.0</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">48</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">35292.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">49</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">27771.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">50</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2011-2015, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">27701.2</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">51</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">42443.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">52</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">39449.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1955.7</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">53</td><td style="border:1px solid #ddd;padding:8px">2013</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2011-2015, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">39505.5</td><td style="border:1px solid #ddd;padding:8px">0.1</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">54</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">36328.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">55</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">28458.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">56</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2012-2016, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">28406.7</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">57</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">45205.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">58</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2013-2017 (base 1997)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">41986.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -1904.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">59</td><td style="border:1px solid #ddd;padding:8px">2014</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2012-2016, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">42012.8</td><td style="border:1px solid #ddd;padding:8px">0.1</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">60</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">34483.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">61</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">27674.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">62</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2013-2017, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">27607.2</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">63</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">43867.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">64</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">40807.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -2184.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">65</td><td style="border:1px solid #ddd;padding:8px">2015</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2013-2017, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">39609.7</td><td style="border:1px solid #ddd;padding:8px">-2.9</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">66</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">36490.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">67</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">29339.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">68</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2014-2018, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">29145.6</td><td style="border:1px solid #ddd;padding:8px">-0.7</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">69</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">46497.5</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">70</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2015-2020 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">43259.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -2352.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">71</td><td style="border:1px solid #ddd;padding:8px">2016</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2014-2018, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">41746.8</td><td style="border:1px solid #ddd;padding:8px">-3.5</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">72</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2017-2021 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">42560.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">73</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2017-2021 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">34493.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">74</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2015-2019, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">34426.6</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">75</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2017-2021 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">55176.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">76</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2017-2021 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">51416.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -2666.6</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">77</td><td style="border:1px solid #ddd;padding:8px">2017</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2015-2019, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">50021.6</td><td style="border:1px solid #ddd;padding:8px">-2.7</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">78</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2018-2022 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">51392.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">79</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2018-2022 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">41070.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">80</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2016-2020, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">40987.4</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">81</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2018-2022 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">65967.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">82</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2018-2022 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">61457.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -3078.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">83</td><td style="border:1px solid #ddd;padding:8px">2018</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2016-2020, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">60010.3</td><td style="border:1px solid #ddd;padding:8px">-2.4</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">84</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2019-2023 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">56504.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">85</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2019-2023 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">43931.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">86</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2017-2021, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">43855.4</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">87</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2019-2023 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">69332.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">88</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2019-2023 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">64433.5</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -3163.4</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">89</td><td style="border:1px solid #ddd;padding:8px">2019</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2017-2021, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">63291.6</td><td style="border:1px solid #ddd;padding:8px">-1.8</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">90</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2020-2024 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">45401.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">91</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2020-2024 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">38802.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">92</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2018-2022, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">38705.9</td><td style="border:1px solid #ddd;padding:8px">-0.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">94</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2020-2024 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">55379.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">95</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2020-2024 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">52857.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -2877.8</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">96</td><td style="border:1px solid #ddd;padding:8px">2020</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2018-2022, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">51536.2</td><td style="border:1px solid #ddd;padding:8px">-2.5</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">98</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">54959.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">99</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">46773.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">100</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">46654.2</td><td style="border:1px solid #ddd;padding:8px">-0.3</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">102</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">68210.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">103</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">64657.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -3260.0</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">104</td><td style="border:1px solid #ddd;padding:8px">2021</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">62864.9</td><td style="border:1px solid #ddd;padding:8px">-2.8</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">106</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">71571.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">107</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">58599.2</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">108</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">57557.5</td><td style="border:1px solid #ddd;padding:8px">-1.8</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">110</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">90318.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">111</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">85695.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -4553.1</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">112</td><td style="border:1px solid #ddd;padding:8px">2022</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">82788.9</td><td style="border:1px solid #ddd;padding:8px">-3.4</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">114</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">79417.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">115</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">62793.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">116</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">62077.3</td><td style="border:1px solid #ddd;padding:8px">-1.1</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">118</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens et services, balance des paiements (MBP6)</td><td style="border:1px solid #ddd;padding:8px">61306.5</td><td style="border:1px solid #ddd;padding:8px">-22.8</td><td style="border:1px solid #ddd;padding:8px">référence : ensemble des comptes nationaux (biens et services, corrections comprises)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">119</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens, balance des paiements (MBP6, FOB-FOB)</td><td style="border:1px solid #ddd;padding:8px">28081.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">le travail à façon y est un service</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">120</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">88476.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">121</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">81752.7</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -4385.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">122</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, Annuaire statistique, éd. 2019-2023, tableau 14.2</td><td style="border:1px solid #ddd;padding:8px">biens, douane (FOB / CAF)</td><td style="border:1px solid #ddd;padding:8px">79146.3</td><td style="border:1px solid #ddd;padding:8px">-3.2</td><td style="border:1px solid #ddd;padding:8px">référence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, portée en une ligne globale)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">124</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens et services, balance des paiements (MBP6)</td><td style="border:1px solid #ddd;padding:8px">68186.3</td><td style="border:1px solid #ddd;padding:8px">-22.9</td><td style="border:1px solid #ddd;padding:8px">référence : ensemble des comptes nationaux (biens et services, corrections comprises)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">125</td><td style="border:1px solid #ddd;padding:8px">2023</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens, balance des paiements (MBP6, FOB-FOB)</td><td style="border:1px solid #ddd;padding:8px">56181.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">le travail à façon y est un service</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">126</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">79874.4</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">127</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">62354.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">129</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens et services, balance des paiements (MBP6)</td><td style="border:1px solid #ddd;padding:8px">62702.2</td><td style="border:1px solid #ddd;padding:8px">-21.5</td><td style="border:1px solid #ddd;padding:8px">référence : ensemble des comptes nationaux (biens et services, corrections comprises)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">130</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens, balance des paiements (MBP6, FOB-FOB)</td><td style="border:1px solid #ddd;padding:8px">27804.1</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">le travail à façon y est un service</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">131</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">90060.5</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">132</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">83893.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -4647.5</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">134</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens et services, balance des paiements (MBP6)</td><td style="border:1px solid #ddd;padding:8px">70402.9</td><td style="border:1px solid #ddd;padding:8px">-21.8</td><td style="border:1px solid #ddd;padding:8px">référence : ensemble des comptes nationaux (biens et services, corrections comprises)</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">135</td><td style="border:1px solid #ddd;padding:8px">2024</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">BCT, Rapport annuel 2024, tableau 3-11</td><td style="border:1px solid #ddd;padding:8px">biens, balance des paiements (MBP6, FOB-FOB)</td><td style="border:1px solid #ddd;padding:8px">58225.0</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">le travail à façon y est un service</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">136</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">81520.6</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">137</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">exportations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">63867.3</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">138</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens et services</td><td style="border:1px solid #ddd;padding:8px">94610.9</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">NaN</td></tr>
-<tr><td style="border:1px solid #ddd;padding:8px">139</td><td style="border:1px solid #ddd;padding:8px">2025</td><td style="border:1px solid #ddd;padding:8px">importations</td><td style="border:1px solid #ddd;padding:8px">INS, comptes nationaux, éd. 2021-2025 (base 2015)</td><td style="border:1px solid #ddd;padding:8px">biens</td><td style="border:1px solid #ddd;padding:8px">88006.8</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">somme des lignes de biens, hors corrections ; importations après correction CAF/FAB de -4823.7</td></tr>
-</tbody></table></div><script>document.getElementById("itables_cfe4ea4d_52c6_47f0_a34f_b20bcae0f3dd")?.removeAttribute("hidden");document.getElementById("itables_cfe4ea4d_52c6_47f0_a34f_b20bcae0f3dd_fallback")?.setAttribute("hidden", "hidden");</script>
-<link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
-<script type="module">
-    import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
-
-    document.querySelectorAll("#itables_cfe4ea4d_52c6_47f0_a34f_b20bcae0f3dd:not(.dataTable)").forEach(table => {
-        if (!(table instanceof HTMLTableElement))
-            return;
-
-        let dt_args = {
-          "buttons": ["csvHtml5", "excelHtml5"],
-          "classes": ["display", "compact", "nowrap"],
-          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [5, 6]}],
-          "data_json": "[[0, 2005, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2005-2009 (base 1997)\", \"biens et services\", [\"17122.4\", 17122.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [1, 2005, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2005-2009 (base 1997)\", \"biens\", [\"12426.2\", 12426.2], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [2, 2005, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2003-2007, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"13793.6\", 13793.6], [\"11.0\", 11.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [3, 2005, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2005-2009 (base 1997)\", \"biens et services\", [\"17363.8\", 17363.8], [\"NaN\", \"___NaN___\"], \"NaN\"], [4, 2005, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2005-2009 (base 1997)\", \"biens\", [\"16185.5\", 16185.5], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1035.1\"], [5, 2005, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2003-2007, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"17291.5\", 17291.5], [\"6.8\", 6.8], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [6, 2006, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2006-2010 (base 1997)\", \"biens et services\", [\"21060.9\", 21060.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [7, 2006, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2006-2010 (base 1997)\", \"biens\", [\"15577.3\", 15577.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [8, 2006, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2004-2008, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"15558.0\", 15558.0], [\"-0.1\", -0.1], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [9, 2006, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2006-2010 (base 1997)\", \"biens et services\", [\"21922.9\", 21922.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [10, 2006, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2006-2010 (base 1997)\", \"biens\", [\"20242.9\", 20242.9], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1187.0\"], [11, 2006, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2004-2008, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"20003.5\", 20003.5], [\"-1.2\", -1.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [12, 2007, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2007-2011 (base 1997)\", \"biens et services\", [\"25469.9\", 25469.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [13, 2007, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2007-2011 (base 1997)\", \"biens\", [\"19442.7\", 19442.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [14, 2007, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2005-2009, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"19409.6\", 19409.6], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [15, 2007, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2007-2011 (base 1997)\", \"biens et services\", [\"26418.8\", 26418.8], [\"NaN\", \"___NaN___\"], \"NaN\"], [16, 2007, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2007-2011 (base 1997)\", \"biens\", [\"24435.4\", 24435.4], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1246.8\"], [17, 2007, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2005-2009, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"24437.3\", 24437.3], [\"0.0\", 0.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [18, 2008, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2008-2012 (base 1997)\", \"biens et services\", [\"30761.1\", 30761.1], [\"NaN\", \"___NaN___\"], \"NaN\"], [19, 2008, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2008-2012 (base 1997)\", \"biens\", [\"23675.3\", 23675.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [20, 2008, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2006-2010, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"23637.0\", 23637.0], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [21, 2008, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2008-2012 (base 1997)\", \"biens et services\", [\"32440.3\", 32440.3], [\"NaN\", \"___NaN___\"], \"NaN\"], [22, 2008, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2008-2012 (base 1997)\", \"biens\", [\"30241.3\", 30241.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1574.8\"], [23, 2008, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2006-2010, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"30241.2\", 30241.2], [\"-0.0\", -0.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [24, 2009, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2009-2013 (base 1997)\", \"biens et services\", [\"26428.1\", 26428.1], [\"NaN\", \"___NaN___\"], \"NaN\"], [25, 2009, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2009-2013 (base 1997)\", \"biens\", [\"19528.6\", 19528.6], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [26, 2009, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2007-2011, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"19469.2\", 19469.2], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [27, 2009, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2009-2013 (base 1997)\", \"biens et services\", [\"28151.6\", 28151.6], [\"NaN\", \"___NaN___\"], \"NaN\"], [28, 2009, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2009-2013 (base 1997)\", \"biens\", [\"25877.7\", 25877.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1287.3\"], [29, 2009, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2007-2011, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"25877.6\", 25877.6], [\"-0.0\", -0.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [30, 2010, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2010-2014 (base 1997)\", \"biens et services\", [\"31210.3\", 31210.3], [\"NaN\", \"___NaN___\"], \"NaN\"], [31, 2010, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2010-2014 (base 1997)\", \"biens\", [\"23586.0\", 23586.0], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [32, 2010, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2008-2012, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"23519.0\", 23519.0], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [33, 2010, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2010-2014 (base 1997)\", \"biens et services\", [\"34460.4\", 34460.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [34, 2010, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2010-2014 (base 1997)\", \"biens\", [\"31816.7\", 31816.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1598.7\"], [35, 2010, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2008-2012, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"31816.7\", 31816.7], [\"0.0\", 0.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [36, 2011, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2011-2015 (base 1997)\", \"biens et services\", [\"31299.2\", 31299.2], [\"NaN\", \"___NaN___\"], \"NaN\"], [37, 2011, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2011-2015 (base 1997)\", \"biens\", [\"25171.3\", 25171.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [38, 2011, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2008-2012, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"25091.9\", 25091.9], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [39, 2011, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2011-2015 (base 1997)\", \"biens et services\", [\"36113.9\", 36113.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [40, 2011, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2011-2015 (base 1997)\", \"biens\", [\"33652.5\", 33652.5], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1672.7\"], [41, 2011, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2008-2012, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"33695.4\", 33695.4], [\"0.1\", 0.1], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [42, 2012, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2012-2016 (base 1997)\", \"biens et services\", [\"34154.4\", 34154.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [43, 2012, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2012-2016 (base 1997)\", \"biens\", [\"26633.3\", 26633.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [44, 2012, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2010-2014, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"26547.7\", 26547.7], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [45, 2012, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2012-2016 (base 1997)\", \"biens et services\", [\"40794.9\", 40794.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [46, 2012, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2012-2016 (base 1997)\", \"biens\", [\"38178.0\", 38178.0], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1930.9\"], [47, 2012, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2010-2014, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"38178.0\", 38178.0], [\"0.0\", 0.0], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [48, 2013, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens et services\", [\"35292.6\", 35292.6], [\"NaN\", \"___NaN___\"], \"NaN\"], [49, 2013, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens\", [\"27771.3\", 27771.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [50, 2013, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2011-2015, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"27701.2\", 27701.2], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [51, 2013, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens et services\", [\"42443.9\", 42443.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [52, 2013, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens\", [\"39449.7\", 39449.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1955.7\"], [53, 2013, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2011-2015, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"39505.5\", 39505.5], [\"0.1\", 0.1], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [54, 2014, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens et services\", [\"36328.2\", 36328.2], [\"NaN\", \"___NaN___\"], \"NaN\"], [55, 2014, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens\", [\"28458.2\", 28458.2], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [56, 2014, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2012-2016, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"28406.7\", 28406.7], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [57, 2014, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens et services\", [\"45205.3\", 45205.3], [\"NaN\", \"___NaN___\"], \"NaN\"], [58, 2014, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2013-2017 (base 1997)\", \"biens\", [\"41986.1\", 41986.1], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -1904.4\"], [59, 2014, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2012-2016, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"42012.8\", 42012.8], [\"0.1\", 0.1], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [60, 2015, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens et services\", [\"34483.9\", 34483.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [61, 2015, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens\", [\"27674.4\", 27674.4], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [62, 2015, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2013-2017, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"27607.2\", 27607.2], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [63, 2015, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens et services\", [\"43867.2\", 43867.2], [\"NaN\", \"___NaN___\"], \"NaN\"], [64, 2015, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens\", [\"40807.8\", 40807.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -2184.1\"], [65, 2015, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2013-2017, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"39609.7\", 39609.7], [\"-2.9\", -2.9], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [66, 2016, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens et services\", [\"36490.4\", 36490.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [67, 2016, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens\", [\"29339.1\", 29339.1], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [68, 2016, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2014-2018, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"29145.6\", 29145.6], [\"-0.7\", -0.7], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [69, 2016, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens et services\", [\"46497.5\", 46497.5], [\"NaN\", \"___NaN___\"], \"NaN\"], [70, 2016, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2015-2020 (base 2015)\", \"biens\", [\"43259.7\", 43259.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -2352.5\"], [71, 2016, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2014-2018, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"41746.8\", 41746.8], [\"-3.5\", -3.5], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [72, 2017, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2017-2021 (base 2015)\", \"biens et services\", [\"42560.0\", 42560.0], [\"NaN\", \"___NaN___\"], \"NaN\"], [73, 2017, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2017-2021 (base 2015)\", \"biens\", [\"34493.6\", 34493.6], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [74, 2017, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2015-2019, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"34426.6\", 34426.6], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [75, 2017, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2017-2021 (base 2015)\", \"biens et services\", [\"55176.4\", 55176.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [76, 2017, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2017-2021 (base 2015)\", \"biens\", [\"51416.7\", 51416.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -2666.6\"], [77, 2017, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2015-2019, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"50021.6\", 50021.6], [\"-2.7\", -2.7], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [78, 2018, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2018-2022 (base 2015)\", \"biens et services\", [\"51392.3\", 51392.3], [\"NaN\", \"___NaN___\"], \"NaN\"], [79, 2018, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2018-2022 (base 2015)\", \"biens\", [\"41070.8\", 41070.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [80, 2018, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2016-2020, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"40987.4\", 40987.4], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [81, 2018, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2018-2022 (base 2015)\", \"biens et services\", [\"65967.8\", 65967.8], [\"NaN\", \"___NaN___\"], \"NaN\"], [82, 2018, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2018-2022 (base 2015)\", \"biens\", [\"61457.8\", 61457.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -3078.4\"], [83, 2018, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2016-2020, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"60010.3\", 60010.3], [\"-2.4\", -2.4], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [84, 2019, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2019-2023 (base 2015)\", \"biens et services\", [\"56504.8\", 56504.8], [\"NaN\", \"___NaN___\"], \"NaN\"], [85, 2019, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2019-2023 (base 2015)\", \"biens\", [\"43931.1\", 43931.1], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [86, 2019, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2017-2021, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"43855.4\", 43855.4], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [87, 2019, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2019-2023 (base 2015)\", \"biens et services\", [\"69332.9\", 69332.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [88, 2019, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2019-2023 (base 2015)\", \"biens\", [\"64433.5\", 64433.5], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -3163.4\"], [89, 2019, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2017-2021, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"63291.6\", 63291.6], [\"-1.8\", -1.8], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [90, 2020, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2020-2024 (base 2015)\", \"biens et services\", [\"45401.0\", 45401.0], [\"NaN\", \"___NaN___\"], \"NaN\"], [91, 2020, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2020-2024 (base 2015)\", \"biens\", [\"38802.9\", 38802.9], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [92, 2020, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2018-2022, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"38705.9\", 38705.9], [\"-0.2\", -0.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [94, 2020, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2020-2024 (base 2015)\", \"biens et services\", [\"55379.1\", 55379.1], [\"NaN\", \"___NaN___\"], \"NaN\"], [95, 2020, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2020-2024 (base 2015)\", \"biens\", [\"52857.0\", 52857.0], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -2877.8\"], [96, 2020, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2018-2022, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"51536.2\", 51536.2], [\"-2.5\", -2.5], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [98, 2021, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"54959.6\", 54959.6], [\"NaN\", \"___NaN___\"], \"NaN\"], [99, 2021, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"46773.7\", 46773.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [100, 2021, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"46654.2\", 46654.2], [\"-0.3\", -0.3], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [102, 2021, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"68210.1\", 68210.1], [\"NaN\", \"___NaN___\"], \"NaN\"], [103, 2021, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"64657.8\", 64657.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -3260.0\"], [104, 2021, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"62864.9\", 62864.9], [\"-2.8\", -2.8], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [106, 2022, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"71571.2\", 71571.2], [\"NaN\", \"___NaN___\"], \"NaN\"], [107, 2022, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"58599.2\", 58599.2], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [108, 2022, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"57557.5\", 57557.5], [\"-1.8\", -1.8], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [110, 2022, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"90318.0\", 90318.0], [\"NaN\", \"___NaN___\"], \"NaN\"], [111, 2022, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"85695.7\", 85695.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -4553.1\"], [112, 2022, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"82788.9\", 82788.9], [\"-3.4\", -3.4], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [114, 2023, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"79417.9\", 79417.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [115, 2023, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"62793.6\", 62793.6], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [116, 2023, \"exportations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"62077.3\", 62077.3], [\"-1.1\", -1.1], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits\"], [118, 2023, \"exportations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens et services, balance des paiements (MBP6)\", [\"61306.5\", 61306.5], [\"-22.8\", -22.8], \"r\\u00e9f\\u00e9rence : ensemble des comptes nationaux (biens et services, corrections comprises)\"], [119, 2023, \"exportations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens, balance des paiements (MBP6, FOB-FOB)\", [\"28081.6\", 28081.6], [\"NaN\", \"___NaN___\"], \"le travail \\u00e0 fa\\u00e7on y est un service\"], [120, 2023, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"88476.9\", 88476.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [121, 2023, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"81752.7\", 81752.7], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -4385.5\"], [122, 2023, \"importations\", \"INS, Annuaire statistique, \\u00e9d. 2019-2023, tableau 14.2\", \"biens, douane (FOB / CAF)\", [\"79146.3\", 79146.3], [\"-3.2\", -3.2], \"r\\u00e9f\\u00e9rence : biens des comptes nationaux, lignes de produits (avant la correction CAF/FAB, port\\u00e9e en une ligne globale)\"], [124, 2023, \"importations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens et services, balance des paiements (MBP6)\", [\"68186.3\", 68186.3], [\"-22.9\", -22.9], \"r\\u00e9f\\u00e9rence : ensemble des comptes nationaux (biens et services, corrections comprises)\"], [125, 2023, \"importations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens, balance des paiements (MBP6, FOB-FOB)\", [\"56181.8\", 56181.8], [\"NaN\", \"___NaN___\"], \"le travail \\u00e0 fa\\u00e7on y est un service\"], [126, 2024, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"79874.4\", 79874.4], [\"NaN\", \"___NaN___\"], \"NaN\"], [127, 2024, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"62354.1\", 62354.1], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [129, 2024, \"exportations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens et services, balance des paiements (MBP6)\", [\"62702.2\", 62702.2], [\"-21.5\", -21.5], \"r\\u00e9f\\u00e9rence : ensemble des comptes nationaux (biens et services, corrections comprises)\"], [130, 2024, \"exportations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens, balance des paiements (MBP6, FOB-FOB)\", [\"27804.1\", 27804.1], [\"NaN\", \"___NaN___\"], \"le travail \\u00e0 fa\\u00e7on y est un service\"], [131, 2024, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"90060.5\", 90060.5], [\"NaN\", \"___NaN___\"], \"NaN\"], [132, 2024, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"83893.8\", 83893.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -4647.5\"], [134, 2024, \"importations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens et services, balance des paiements (MBP6)\", [\"70402.9\", 70402.9], [\"-21.8\", -21.8], \"r\\u00e9f\\u00e9rence : ensemble des comptes nationaux (biens et services, corrections comprises)\"], [135, 2024, \"importations\", \"BCT, Rapport annuel 2024, tableau 3-11\", \"biens, balance des paiements (MBP6, FOB-FOB)\", [\"58225.0\", 58225.0], [\"NaN\", \"___NaN___\"], \"le travail \\u00e0 fa\\u00e7on y est un service\"], [136, 2025, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"81520.6\", 81520.6], [\"NaN\", \"___NaN___\"], \"NaN\"], [137, 2025, \"exportations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"63867.3\", 63867.3], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections\"], [138, 2025, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens et services\", [\"94610.9\", 94610.9], [\"NaN\", \"___NaN___\"], \"NaN\"], [139, 2025, \"importations\", \"INS, comptes nationaux, \\u00e9d. 2021-2025 (base 2015)\", \"biens\", [\"88006.8\", 88006.8], [\"NaN\", \"___NaN___\"], \"somme des lignes de biens, hors corrections ; importations apr\\u00e8s correction CAF/FAB de -4823.7\"]]",
-          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
-          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
-          "order": [],
-          "paging": false,
-          "scrollCollapse": true,
-          "scrollX": true,
-          "scrollY": "420px",
-          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
-          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      <th></th>\n      <th>Ann\u00e9e</th>\n      <th>Flux</th>\n      <th>Source</th>\n      <th>P\u00e9rim\u00e8tre</th>\n      <th>Valeur (MD)</th>\n      <th>\u00c9cart aux comptes nationaux (%)</th>\n      <th>Note</th>\n    </tr>\n  </thead></table>",
-          "text_in_header_can_be_selected": true
-        };
-        new ITable(table, dt_args);
-    });
-</script>
-
-</div>
-<div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
-<div class="figure-sources-detail">
-<p><strong>Échanges extérieurs&nbsp;: comptes nationaux de l’INS, statistiques douanières (INS, BCT) et balance des paiements de la BCT, rapprochés, 2005-2025</strong></p>
+<p>Ce volume décrit les échanges extérieurs de la Tunisie&nbsp;: les exportations et les importations de biens et de services, les revenus et les transferts échangés avec les non-résidents, et la manière dont la balance des paiements de la Banque centrale et les comptes nationaux de l’INS les enregistrent. Il occupe, dans la séquence des comptes, le compte du reste du monde. Il n’existe pour l’instant qu’en français.</p>
+<!-- TODO (rédacteur) : figure « Ce que pèse … » (exportations, importations et solde courant en part
+     du PIB, par segments de base), après la carte des dispositifs ; les séries sont dans
+     figures/echanges.py (solde_courant, commerce_regime). -->
+<section id="sec-echanges-plan" class="level2" data-number="1.1">
+<h2 data-number="1.1" class="anchored" data-anchor-id="sec-echanges-plan"><span class="header-section-number">1.1</span> Le plan du volume</h2>
+<p>Le volume compte trois chapitres.</p>
 <ul>
-<li><span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span> — Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) · <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">consulter la série en ligne ↗</a></li>
-<li><span class="citation" data-cites="ins-annuaire">(<a href="#ref-ins-annuaire" role="doc-biblioref">INS, Annuaire statistique de la Tunisie</a>)</span> — Annuaire statistique de la Tunisie (éditions 1995-2001, 1998-2002, 1999-2003 et 2019-2023) · <a href="https://www.ins.tn/publication/annuaire-statistique-de-la-tunisie-2019-2023">consulter la série en ligne ↗</a></li>
-<li><span class="citation" data-cites="bct-ra-2024">(<a href="#ref-bct-ra-2024" role="doc-biblioref">BCT, Rapport annuel 2024</a>)</span> — Rapport annuel 2024 · <a href="https://www.bct.gov.tn/bct/siteprod/documents/RA_2024_fr.pdf">consulter la série en ligne ↗</a></li>
-<li><em>périmètre</em>&nbsp;: Une ligne par (année, flux, source, périmètre), trois familles jamais fondues&nbsp;: (1) comptes nationaux (cnat-produits, édition la plus récente qui imprime l’année)&nbsp;: biens et services, et biens seuls (lignes de produits agricoles, miniers, industriels, d’électricité et d’eau, hors corrections)&nbsp;; (2) douane, exportations FOB et importations CAF&nbsp;: INS, Annuaire, tableau 14.2 (ins-commerce-exterieur-par-regime), et BCT, Rapport annuel 2024, tableau 3-2 (2020-2024)&nbsp;; (3) balance des paiements MBP6&nbsp;: BCT, Rapport annuel 2024, tableau 3-11 (2023-2024), biens, services, total. Écart à la référence comptes nationaux de même périmètre&nbsp;; contrôles dans echanges_rapprochement_controles.csv (douane BCT = douane INS, 8 sur 8&nbsp;; biens + services = total de la balance des paiements, 4 sur 4). · <em>unité</em>&nbsp;: millions de dinars courants</li>
-<li>⚠️ <em>Réserves</em>&nbsp;: ÉCARTS DE PÉRIMÈTRE DÉCLARÉS, NON CORRIGÉS. (a) Douane et biens des comptes nationaux&nbsp;: à ±0,3&nbsp;% en base 1997 (2006-2014)&nbsp;; en base 2015, importations des comptes 1,8 à 3,5&nbsp;% au-dessus de la douane (lignes de produits avant la correction CAF/FAB, portée en une ligne globale), exportations 0,2 à 1,8&nbsp;% au-dessus&nbsp;; 2005 (édition 2005-2009)&nbsp;: +11&nbsp;% et +7&nbsp;%, à expliquer. (b) Balance des paiements et comptes nationaux&nbsp;: environ −22&nbsp;% en 2023-2024 sur biens et services&nbsp;; le MBP6 compte le travail à façon NET, en service (« services de fabrication… », 14&nbsp;428 MD de crédits en 2023), là où la douane et les comptes nationaux enregistrent les biens transformés en brut&nbsp;; les biens de la balance des paiements (28 082 MD d’exportations en 2023) ne se comparent donc pas aux exportations douanières (62 077 MD). Un seul rapport annuel de la BCT est lu&nbsp;: 2020-2024 pour la douane, 2023-2024 pour la balance des paiements. Une autre extraction de la balance commerciale, sans documentation et aux lignes mensuelles décalées, n’est pas utilisée.</li>
+<li><strong>Le commerce de marchandises</strong> (<a href="_commerce.html" class="quarto-xref"><span>Chapitre 2</span></a>) — Les exportations et les importations selon les trois familles de chiffres, comptes nationaux, douane et balance des paiements, de 2005 à 2025 (<a href="_commerce.html#sec-echanges-familles" class="quarto-xref"><span>Section 2.1</span></a>)&nbsp;; la ventilation douanière entre régime général et régime off shore de 1998 à 2023, où le premier est déficitaire et le second excédentaire (<a href="_commerce.html#sec-echanges-regimes" class="quarto-xref"><span>Section 2.2</span></a>)&nbsp;; le travail à façon, que la balance des paiements compte en services et les comptes nationaux en biens, en brut (<a href="_commerce.html#sec-echanges-facon" class="quarto-xref"><span>Section 2.3</span></a>). En 2023, les exportations de biens et services sont de 79 417,9 millions de dinars dans les comptes nationaux et de 61 306,5 dans la balance des paiements.</li>
+<li><strong>La balance des paiements</strong> (<a href="_balance_paiements.html" class="quarto-xref"><span>Chapitre 3</span></a>) — Les quatre présentations successives de la balance depuis 1965 et le passage de la cinquième à la sixième édition du manuel du FMI en 2019 (<a href="_balance_paiements.html#sec-echanges-mbp5-mbp6" class="quarto-xref"><span>Section 3.2</span></a>)&nbsp;; le solde des transactions courantes de 1978 à 2024, déficitaire toutes les années sauf 1988 (<a href="_balance_paiements.html#sec-echanges-solde-courant" class="quarto-xref"><span>Section 3.3</span></a>)&nbsp;; les envois de fonds des Tunisiens travaillant à l’étranger, autour de 4&nbsp;% du PIB de 1994 à 2018, plus de 5&nbsp;% depuis 2021 (<a href="_balance_paiements.html#sec-echanges-envois" class="quarto-xref"><span>Section 3.4</span></a>)&nbsp;; le cours du dinar contre le dollar depuis 1960 (<a href="_balance_paiements.html#sec-echanges-change" class="quarto-xref"><span>Section 3.5</span></a>).</li>
+<li><strong>Le reste du monde dans les comptes</strong> (<a href="_reste_du_monde.html" class="quarto-xref"><span>Chapitre 4</span></a>) — Le passage, opération par opération, de la balance des paiements au compte du reste du monde de l’INS&nbsp;: biens, services et rémunération des salariés (<a href="_reste_du_monde.html#sec-echanges-passage" class="quarto-xref"><span>Section 4.1</span></a>)&nbsp;; la redevance perçue par l’État sur le gaz algérien qui traverse le territoire, que la balance des paiements range en services de transport et l’INS en revenu de la propriété (<a href="_reste_du_monde.html#sec-echanges-redevance-gaz" class="quarto-xref"><span>Section 4.2</span></a>)&nbsp;; les transferts courants versés aux non-résidents (<a href="_reste_du_monde.html#sec-echanges-d7-versee" class="quarto-xref"><span>Section 4.3</span></a>) et les transferts personnels reçus (<a href="_reste_du_monde.html#sec-echanges-d75-recue" class="quarto-xref"><span>Section 4.4</span></a>).</li>
 </ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Conventions de lecture du volume">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Conventions de lecture du volume
 </div>
 </div>
+<div class="callout-body-container callout-body">
+<p><strong>Trois familles de chiffres, jamais fondues.</strong> Les comptes nationaux de l’INS, les statistiques douanières de l’INS et la balance des paiements de la BCT ont chacun leur périmètre&nbsp;; ils sont présentés côte à côte, leurs écarts dits, jamais corrigés.</p>
+<p><strong>Des agrégats en dinars courants.</strong> Les montants sont des agrégats en millions de dinars courants, non convertis en dinars constants. Rapportés au PIB, ils le sont par segments de base des comptes nationaux, sans rétropolation (voir l’<a href="../annexe-pib.html#sec-pib-bases">annexe sur le PIB</a>).</p>
+<p><strong>L’édition la plus récente.</strong> Quand une même année figure dans plusieurs éditions d’une publication, la valeur retenue est celle de l’édition la plus récente&nbsp;; les révisions sont signalées.</p>
 </div>
 </div>
+<div class="callout callout-style-default callout-note callout-titled" title="Quatre familles de chiffres, tenues séparées">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
 </div>
-</figure>
+<div class="callout-title-container flex-fill">
+Quatre familles de chiffres, tenues séparées
 </div>
-<p>En 2023, les exportations de biens sont de 62 077,3 millions de dinars selon la douane et de 62 793,6 selon les comptes nationaux&nbsp;; les exportations de biens et services, de 79 417,9 dans les comptes nationaux et de 61 306,5 dans la balance des paiements, qui ne compte en biens que 28 081,6 <span class="citation" data-cites="ins-cnat-2015 ins-annuaire bct-ra-2024">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>&nbsp;; <a href="#ref-ins-annuaire" role="doc-biblioref">INS, Annuaire statistique de la Tunisie</a>&nbsp;; <a href="#ref-bct-ra-2024" role="doc-biblioref">BCT, Rapport annuel 2024</a>)</span>.</p>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><strong>Les chiffres budgétaires</strong> viennent d’abord&nbsp;: lois de finances, lois de règlement, exécution et tableau des opérations financières de l’État (TOFE), sur le périmètre de l’État.</li>
+<li><strong>La comptabilité nationale</strong>&nbsp;: comptes des administrations publiques et produit intérieur brut, en droits constatés. Pour une même recette, ses chiffres diffèrent du budgétaire.</li>
+<li><strong>Les rapports extérieurs</strong>&nbsp;: Fonds monétaire international, Banque mondiale, OCDE, organisations régionales.</li>
+<li><strong>Les études économiques</strong>, chacune précédée de sa méthode.</li>
+</ul>
+<p>Aucun tableau ne réunit deux familles.</p>
+</div>
+</div>
 </section>
-<section id="sec-echanges-facon" class="level2" data-number="1.2">
-<h2 data-number="1.2" class="anchored" data-anchor-id="sec-echanges-facon"><span class="header-section-number">1.2</span> Le travail à façon&nbsp;: de la balance des paiements aux comptes nationaux</h2>
-<p>Une large part des exportations tunisiennes vient d’entreprises qui transforment des intrants appartenant à des donneurs d’ordre étrangers. La balance des paiements, suivant la sixième édition du manuel du FMI, n’en retient que la rémunération, comptée en services (« services de fabrication fournis sur des intrants physiques détenus par des tiers »)&nbsp;; les comptes nationaux de l’INS, comme la douane, enregistrent les biens transformés en brut. La Banque centrale publie, dans le texte de son rapport, le montant des exportations de produits ayant subi une transformation et celui des importations expédiées pour motif de fabrication&nbsp;: 35,1 et 20,7 milliards de dinars en 2023 <span class="citation" data-cites="bct-bdp-2023">(<a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023, p. 31</a>)</span>, 34,7 et 19,9 milliards en 2024 <span class="citation" data-cites="bct-bdp-2024">(<a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024, p. 30</a>)</span>, 31,5 milliards d’exportations en 2022, les importations n’y étant données que comme dépassant 20 milliards <span class="citation" data-cites="bct-bdp-2022">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022, p. 31</a>)</span>.</p>
-<p>Avec ces montants, le passage de la balance des paiements aux comptes du reste du monde se fait à quelques centaines de millions de dinars près&nbsp;:</p>
-<div id="tbl-echanges-facon" class="quarto-float quarto-figure quarto-figure-center anchored">
+<section id="sec-echanges-adjacent" class="level2" data-number="1.2">
+<h2 data-number="1.2" class="anchored" data-anchor-id="sec-echanges-adjacent"><span class="header-section-number">1.2</span> Les sujets limitrophes</h2>
+<div id="tbl-echanges-adjacent" class="tableau-prose quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-echanges-facon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tableau&nbsp;1.1&nbsp;— Passage de la balance des paiements aux exportations et importations du compte du reste du monde, 2022-2024 (millions de dinars courants&nbsp;; balance des paiements&nbsp;: édition la plus récente qui publie l’année&nbsp;; comptes nationaux&nbsp;: édition 2021-2025, 2024 semi-définitif)
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-echanges-adjacent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;1.1&nbsp;— Les sujets voisins et le volume qui les documente
 </figcaption>
-<div aria-describedby="tbl-echanges-facon-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
+<div aria-describedby="tbl-echanges-adjacent-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="tableau-prose caption-top table">
 <thead>
 <tr class="header">
-<th>Millions de dinars</th>
-<th style="text-align: right;">2022</th>
-<th style="text-align: right;">2023</th>
-<th style="text-align: right;">2024</th>
+<th>Sujet limitrophe</th>
+<th>Volume où il se lit</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>Exportations de biens (P.61)</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
+<td>Droits de douane</td>
+<td><a href="../fiscalite/_droits_douane.html#sec-dd">«&nbsp;Fiscalité », chapitre «&nbsp;Les droits de douane&nbsp;»</a></td>
 </tr>
 <tr class="even">
-<td>Biens, balance des paiements</td>
-<td style="text-align: right;">26 814,8</td>
-<td style="text-align: right;">28 081,6</td>
-<td style="text-align: right;">27 804,1</td>
+<td>Régimes des entreprises totalement exportatrices (offshore)</td>
+<td><a href="../fiscalite/_regimes_incitation.html#sec-regimes-incitation">«&nbsp;Fiscalité », chapitre «&nbsp;Les régimes d’incitation à l’investissement&nbsp;»</a></td>
 </tr>
 <tr class="odd">
-<td>+ produits ayant subi une transformation</td>
-<td style="text-align: right;">31&nbsp;500</td>
-<td style="text-align: right;">35&nbsp;100</td>
-<td style="text-align: right;">34&nbsp;700</td>
-</tr>
-<tr class="even">
-<td>= passage</td>
-<td style="text-align: right;">58 314,8</td>
-<td style="text-align: right;">63 181,6</td>
-<td style="text-align: right;">62 504,1</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">58 630,4</td>
-<td style="text-align: right;">62 824,1</td>
-<td style="text-align: right;">62 382,2</td>
-</tr>
-<tr class="even">
-<td>Écart (comptes − passage)</td>
-<td style="text-align: right;">315,6</td>
-<td style="text-align: right;">−357,5</td>
-<td style="text-align: right;">−121,9</td>
-</tr>
-<tr class="odd">
-<td><strong>Importations de biens (P.71)</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Biens, balance des paiements</td>
-<td style="text-align: right;">59 803,8</td>
-<td style="text-align: right;">56 181,8</td>
-<td style="text-align: right;">58 225,0</td>
-</tr>
-<tr class="odd">
-<td>+ importations pour motif de fabrication</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">20&nbsp;700</td>
-<td style="text-align: right;">19&nbsp;900</td>
-</tr>
-<tr class="even">
-<td>= passage</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">76 881,8</td>
-<td style="text-align: right;">78 125,0</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">81 258,9</td>
-<td style="text-align: right;">77 435,9</td>
-<td style="text-align: right;">79 306,4</td>
-</tr>
-<tr class="even">
-<td>Écart (comptes − passage)</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">554,1</td>
-<td style="text-align: right;">1 181,4</td>
-</tr>
-<tr class="odd">
-<td><strong>Exportations de services (P.62)</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Services, balance des paiements</td>
-<td style="text-align: right;">26 826,6</td>
-<td style="text-align: right;">33 224,9</td>
-<td style="text-align: right;">34 898,1</td>
-</tr>
-<tr class="odd">
-<td>− services de fabrication</td>
-<td style="text-align: right;">11 456,5</td>
-<td style="text-align: right;">14 427,8</td>
-<td style="text-align: right;">14 783,6</td>
-</tr>
-<tr class="even">
-<td>− redevance gaz</td>
-<td style="text-align: right;">1 807,4</td>
-<td style="text-align: right;">2 093,7</td>
-<td style="text-align: right;">1 688,4</td>
-</tr>
-<tr class="odd">
-<td>= passage</td>
-<td style="text-align: right;">13 562,7</td>
-<td style="text-align: right;">16 703,4</td>
-<td style="text-align: right;">18 426,1</td>
-</tr>
-<tr class="even">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">12 940,9</td>
-<td style="text-align: right;">16 593,8</td>
-<td style="text-align: right;">17 492,2</td>
-</tr>
-<tr class="odd">
-<td>Écart (comptes − passage)</td>
-<td style="text-align: right;">−621,8</td>
-<td style="text-align: right;">−109,6</td>
-<td style="text-align: right;">−933,9</td>
+<td>Gaz algérien du gazoduc et approvisionnement de la STEG</td>
+<td><a href="../compensation/_carburants.html#sec-compensation-carburants-chapitre">«&nbsp;La compensation », chapitre «&nbsp;Les carburants&nbsp;»</a></td>
 </tr>
 </tbody>
 </table>
 </div>
 </figure>
 </div>
-<p>Sources&nbsp;: balance des paiements, tableaux de la balance et texte du rapport <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024</a>)</span>&nbsp;; comptes du reste du monde <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>.</p>
-<p>Les montants des produits transformés ne sont publiés qu’au dixième de milliard&nbsp;: un écart de quelques dizaines de millions est dans l’arrondi. Les écarts restants, de 0,1 à 1,2 milliard de dinars selon l’année et l’opération, ne sont pas expliqués. La redevance perçue sur le passage du gaz algérien est rangée par la balance des paiements en services de transport&nbsp;; l’INS la reclasse «&nbsp;comme un revenu de propriété », en loyers (D.45), et cite ce reclassement parmi les causes d’écart entre ses comptes du reste du monde et la balance des paiements, avec le traitement de la sous-traitance internationale, le commerce extérieur informel, la révision du taux CAF/FAB et les exportations de services informatiques <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>, éd. 2015-2020, vol.&nbsp;A, p.&nbsp;17)</span>. Le D.45 versé par le reste du monde vaut 2 097,7 millions de dinars en 2023, pour une redevance de 2 093,7.</p>
-</section>
-<section id="sec-echanges-d7-versee" class="level2" data-number="1.3">
-<h2 data-number="1.3" class="anchored" data-anchor-id="sec-echanges-d7-versee"><span class="header-section-number">1.3</span> Transferts courants versés aux non-résidents</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>D.7 «&nbsp;Autres transferts courants&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, versent&nbsp;: sociétés non financières 1 243,0&nbsp;; sociétés financières 1 189,9&nbsp;; administrations publiques 4 439,2&nbsp;; ménages 451,6&nbsp;; reste du monde 7 090,9&nbsp;; reçoivent&nbsp;: sociétés non financières 433,7&nbsp;; sociétés financières 923,1&nbsp;; administrations publiques 4 041,0&nbsp;; ménages 8 460,4&nbsp;; reste du monde 556,3. Le reste du monde y inscrit 556,3 millions de dinars (ressources)&nbsp;; le guide en chiffre 489,3 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>La balance des paiements range les transferts courants versés aux non-résidents en revenu secondaire, au débit. Elle les ventile par secteur résident&nbsp;: les administrations publiques n’y versent rien (0,0 ou 0,1 million de dinars selon l’année, de 2019 à 2024)&nbsp;; le montant vient des sociétés financières et non financières, des ménages et des institutions sans but lucratif <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024</a>)</span>. Dans le compte du reste du monde, ces transferts sont les autres transferts courants (D.7) inscrits en ressources <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>.</p>
-<div id="tbl-echanges-d7" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-echanges-d7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tableau&nbsp;1.2&nbsp;— Transferts courants versés aux non-résidents, 2019-2024 (millions de dinars courants&nbsp;; balance des paiements&nbsp;: édition la plus récente qui publie l’année&nbsp;; comptes nationaux&nbsp;: édition la plus récente où l’année figure, 2024 semi-définitif)
-</figcaption>
-<div aria-describedby="tbl-echanges-d7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Millions de dinars</th>
-<th style="text-align: right;">2019</th>
-<th style="text-align: right;">2020</th>
-<th style="text-align: right;">2021</th>
-<th style="text-align: right;">2022</th>
-<th style="text-align: right;">2023</th>
-<th style="text-align: right;">2024</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Revenu secondaire, débits (balance des paiements)</td>
-<td style="text-align: right;">573,4</td>
-<td style="text-align: right;">489,3</td>
-<td style="text-align: right;">783,2</td>
-<td style="text-align: right;">924,2</td>
-<td style="text-align: right;">944,6</td>
-<td style="text-align: right;">966,5</td>
-</tr>
-<tr class="even">
-<td>D.7 en ressources du reste du monde (comptes nationaux)</td>
-<td style="text-align: right;">625,0</td>
-<td style="text-align: right;">556,3</td>
-<td style="text-align: right;">644,2</td>
-<td style="text-align: right;">891,5</td>
-<td style="text-align: right;">1 058,8</td>
-<td style="text-align: right;">1 706,6</td>
-</tr>
-<tr class="odd">
-<td>Rapport (balance des paiements ÷ comptes)</td>
-<td style="text-align: right;">0,92</td>
-<td style="text-align: right;">0,88</td>
-<td style="text-align: right;">1,22</td>
-<td style="text-align: right;">1,04</td>
-<td style="text-align: right;">0,89</td>
-<td style="text-align: right;">0,57</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>Sources&nbsp;: balance des paiements <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022, p. 45</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023, p. 45</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024, p. 43</a> et 45)</span>&nbsp;; comptes du reste du monde <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>.</p>
-</section>
-<section id="sec-echanges-d75-recue" class="level2" data-number="1.4">
-<h2 data-number="1.4" class="anchored" data-anchor-id="sec-echanges-d75-recue"><span class="header-section-number">1.4</span> Transferts personnels reçus des non-résidents</h2>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>D.75 «&nbsp;Autres transferts courants divers&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, versent&nbsp;: sociétés non financières 758,0&nbsp;; sociétés financières 187,5&nbsp;; administrations publiques 2 123,4&nbsp;; ménages 229,3&nbsp;; reste du monde 6 526,8&nbsp;; reçoivent&nbsp;: sociétés financières 1,0&nbsp;; administrations publiques 1 273,2&nbsp;; ménages 8 102,1&nbsp;; reste du monde 448,7. Le reste du monde y inscrit 6 526,8 millions de dinars (emplois)&nbsp;; le guide en chiffre 5 105,1 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>La balance des paiements range les transferts personnels reçus des non-résidents en revenu secondaire, au crédit <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024</a>)</span>. Le SCN 2008 définit les transferts courants entre ménages, résidents ou non résidents, et précise que, dans le contexte des transferts de fonds, ils sont «&nbsp;souvent appelés “transferts personnels”&nbsp;» <span class="citation" data-cites="sna2008">(<a href="#ref-sna2008" role="doc-biblioref">System of National Accounts 2008</a>, éd. française, § 8.133, p.&nbsp;181)</span>&nbsp;; ils font partie des transferts courants divers (D.75) <span class="citation" data-cites="sna2008">(<a href="#ref-sna2008" role="doc-biblioref">System of National Accounts 2008</a>, éd. française, § 8.129, p.&nbsp;180)</span>. Le poste est donc inscrit en D.75, versé par le reste du monde et reçu par les ménages. De 2019 à 2024, il représente de 67,9&nbsp;% (2019) à 88,9&nbsp;% (2024, année semi-définitive) des transferts courants divers versés par le reste du monde dans les comptes <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>. Ce D.75 comprend d’autres transferts que les transferts personnels&nbsp;; la balance des paiements ne permet pas d’identifier cette autre partie.</p>
-</section>
-<section id="sec-echanges-comptes" class="level2" data-number="1.5">
-<h2 data-number="1.5" class="anchored" data-anchor-id="sec-echanges-comptes"><span class="header-section-number">1.5</span> Le reste du monde dans les comptes</h2>
-<p>Les postes ci-dessous rattachent la balance des paiements de la Banque centrale <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024</a>)</span> aux opérations du compte du reste du monde <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>, avec le passage du travail à façon établi plus haut pour les biens et les services.</p>
-<div id="tbl-echanges-passage" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-echanges-passage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tableau&nbsp;1.3&nbsp;— Passage de la balance des paiements aux opérations du compte du reste du monde (S2), en millions de dinars courants&nbsp;; balance des paiements&nbsp;: édition retenue pour chaque année&nbsp;; comptes nationaux&nbsp;: dernière édition où l’année est définitive, sinon la dernière qui la publie
-</figcaption>
-<div aria-describedby="tbl-echanges-passage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
-<colgroup>
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-<col style="width: 9%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Millions de dinars</th>
-<th style="text-align: right;">2015</th>
-<th style="text-align: right;">2016</th>
-<th style="text-align: right;">2017</th>
-<th style="text-align: right;">2018</th>
-<th style="text-align: right;">2019</th>
-<th style="text-align: right;">2020</th>
-<th style="text-align: right;">2021</th>
-<th style="text-align: right;">2022</th>
-<th style="text-align: right;">2023</th>
-<th style="text-align: right;">2024</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><strong>Exportation de biens (P.61), produits transformés compris</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;">27 607,2</td>
-<td style="text-align: right;">29 145,6</td>
-<td style="text-align: right;">34 426,6</td>
-<td style="text-align: right;">40 987,4</td>
-<td style="text-align: right;">43 855,4</td>
-<td style="text-align: right;">38 705,9</td>
-<td style="text-align: right;">46 654,2</td>
-<td style="text-align: right;">58 314,8</td>
-<td style="text-align: right;">63 181,6</td>
-<td style="text-align: right;">62 504,1</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">27 663,9</td>
-<td style="text-align: right;">29 211,6</td>
-<td style="text-align: right;">34 490,1</td>
-<td style="text-align: right;">41 091,1</td>
-<td style="text-align: right;">43 952,6</td>
-<td style="text-align: right;">38 830,9</td>
-<td style="text-align: right;">46 805,8</td>
-<td style="text-align: right;">58 630,4</td>
-<td style="text-align: right;">62 824,1</td>
-<td style="text-align: right;">62 382,2</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;">99,8&nbsp;%</td>
-<td style="text-align: right;">99,8&nbsp;%</td>
-<td style="text-align: right;">99,8&nbsp;%</td>
-<td style="text-align: right;">99,7&nbsp;%</td>
-<td style="text-align: right;">99,8&nbsp;%</td>
-<td style="text-align: right;">99,7&nbsp;%</td>
-<td style="text-align: right;">99,7&nbsp;%</td>
-<td style="text-align: right;">99,5&nbsp;%</td>
-<td style="text-align: right;">100,6&nbsp;%</td>
-<td style="text-align: right;">100,2&nbsp;%</td>
-</tr>
-<tr class="odd">
-<td><strong>Importation de biens (P.71), importations pour fabrication comprises</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;">37 473,8</td>
-<td style="text-align: right;">39 469,0</td>
-<td style="text-align: right;">47 267,7</td>
-<td style="text-align: right;">57 193,8</td>
-<td style="text-align: right;">60 153,5</td>
-<td style="text-align: right;">48 849,8</td>
-<td style="text-align: right;">60 012,8</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">76 881,8</td>
-<td style="text-align: right;">78 125,0</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">38 668,0</td>
-<td style="text-align: right;">40 958,8</td>
-<td style="text-align: right;">48 808,2</td>
-<td style="text-align: right;">58 440,3</td>
-<td style="text-align: right;">61 333,2</td>
-<td style="text-align: right;">50 031,1</td>
-<td style="text-align: right;">61 451,0</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">77 435,9</td>
-<td style="text-align: right;">79 306,4</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;">96,9&nbsp;%</td>
-<td style="text-align: right;">96,4&nbsp;%</td>
-<td style="text-align: right;">96,8&nbsp;%</td>
-<td style="text-align: right;">97,9&nbsp;%</td>
-<td style="text-align: right;">98,1&nbsp;%</td>
-<td style="text-align: right;">97,6&nbsp;%</td>
-<td style="text-align: right;">97,7&nbsp;%</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">99,3&nbsp;%</td>
-<td style="text-align: right;">98,5&nbsp;%</td>
-</tr>
-<tr class="odd">
-<td><strong>Exportation de services (P.62), hors fabrication et redevance gaz</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;">6 631,8</td>
-<td style="text-align: right;">7 004,1</td>
-<td style="text-align: right;">7 883,2</td>
-<td style="text-align: right;">10 103,0</td>
-<td style="text-align: right;">13 007,3</td>
-<td style="text-align: right;">6 270,8</td>
-<td style="text-align: right;">8 211,0</td>
-<td style="text-align: right;">13 562,7</td>
-<td style="text-align: right;">16 703,4</td>
-<td style="text-align: right;">18 426,1</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">6 820,0</td>
-<td style="text-align: right;">7 278,8</td>
-<td style="text-align: right;">8 069,9</td>
-<td style="text-align: right;">10 301,2</td>
-<td style="text-align: right;">12 552,2</td>
-<td style="text-align: right;">6 570,2</td>
-<td style="text-align: right;">8 153,9</td>
-<td style="text-align: right;">12 940,9</td>
-<td style="text-align: right;">16 593,8</td>
-<td style="text-align: right;">17 492,2</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;">97,2&nbsp;%</td>
-<td style="text-align: right;">96,2&nbsp;%</td>
-<td style="text-align: right;">97,7&nbsp;%</td>
-<td style="text-align: right;">98,1&nbsp;%</td>
-<td style="text-align: right;">103,6&nbsp;%</td>
-<td style="text-align: right;">95,4&nbsp;%</td>
-<td style="text-align: right;">100,7&nbsp;%</td>
-<td style="text-align: right;">104,8&nbsp;%</td>
-<td style="text-align: right;">100,7&nbsp;%</td>
-<td style="text-align: right;">105,3&nbsp;%</td>
-</tr>
-<tr class="odd">
-<td><strong>Importation de services (P.72)</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;">6 218,0</td>
-<td style="text-align: right;">6 658,3</td>
-<td style="text-align: right;">7 581,9</td>
-<td style="text-align: right;">8 740,6</td>
-<td style="text-align: right;">8 651,7</td>
-<td style="text-align: right;">5 949,3</td>
-<td style="text-align: right;">7 255,5</td>
-<td style="text-align: right;">9 987,7</td>
-<td style="text-align: right;">12 004,5</td>
-<td style="text-align: right;">12 177,9</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">5 199,1</td>
-<td style="text-align: right;">5 538,7</td>
-<td style="text-align: right;">6 368,2</td>
-<td style="text-align: right;">7 527,6</td>
-<td style="text-align: right;">7 999,7</td>
-<td style="text-align: right;">5 348,0</td>
-<td style="text-align: right;">6 759,1</td>
-<td style="text-align: right;">9 059,1</td>
-<td style="text-align: right;">11 041,1</td>
-<td style="text-align: right;">10 754,1</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;">119,6&nbsp;%</td>
-<td style="text-align: right;">120,2&nbsp;%</td>
-<td style="text-align: right;">119,1&nbsp;%</td>
-<td style="text-align: right;">116,1&nbsp;%</td>
-<td style="text-align: right;">108,2&nbsp;%</td>
-<td style="text-align: right;">111,2&nbsp;%</td>
-<td style="text-align: right;">107,3&nbsp;%</td>
-<td style="text-align: right;">110,3&nbsp;%</td>
-<td style="text-align: right;">108,7&nbsp;%</td>
-<td style="text-align: right;">113,2&nbsp;%</td>
-</tr>
-<tr class="odd">
-<td><strong>Rémunération des salariés (D.1) reçue des non-résidents</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">1 228,4</td>
-<td style="text-align: right;">1 279,8</td>
-<td style="text-align: right;">902,9</td>
-<td style="text-align: right;">1 087,7</td>
-<td style="text-align: right;">1 265,6</td>
-<td style="text-align: right;">1 464,3</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">224,4</td>
-<td style="text-align: right;">206,2</td>
-<td style="text-align: right;">207,7</td>
-<td style="text-align: right;">221,7</td>
-<td style="text-align: right;">230,9</td>
-<td style="text-align: right;">240,7</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;">547,4&nbsp;%</td>
-<td style="text-align: right;">620,7&nbsp;%</td>
-<td style="text-align: right;">434,7&nbsp;%</td>
-<td style="text-align: right;">490,6&nbsp;%</td>
-<td style="text-align: right;">548,1&nbsp;%</td>
-<td style="text-align: right;">608,4&nbsp;%</td>
-</tr>
-<tr class="odd">
-<td><strong>Rémunération des salariés (D.1) versée aux non-résidents</strong></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-<td style="text-align: right;"></td>
-</tr>
-<tr class="even">
-<td>Balance des paiements</td>
-<td style="text-align: right;">23,6</td>
-<td style="text-align: right;">26,9</td>
-<td style="text-align: right;">28,1</td>
-<td style="text-align: right;">23,3</td>
-<td style="text-align: right;">25,2</td>
-<td style="text-align: right;">21,4</td>
-<td style="text-align: right;">26,8</td>
-<td style="text-align: right;">33,4</td>
-<td style="text-align: right;">53,8</td>
-<td style="text-align: right;">64,8</td>
-</tr>
-<tr class="odd">
-<td>Comptes nationaux</td>
-<td style="text-align: right;">27,5</td>
-<td style="text-align: right;">28,9</td>
-<td style="text-align: right;">30,4</td>
-<td style="text-align: right;">31,9</td>
-<td style="text-align: right;">33,5</td>
-<td style="text-align: right;">35,2</td>
-<td style="text-align: right;">36,9</td>
-<td style="text-align: right;">42,7</td>
-<td style="text-align: right;">44,9</td>
-<td style="text-align: right;">49,7</td>
-</tr>
-<tr class="even">
-<td>Balance / comptes</td>
-<td style="text-align: right;">85,8&nbsp;%</td>
-<td style="text-align: right;">93,1&nbsp;%</td>
-<td style="text-align: right;">92,4&nbsp;%</td>
-<td style="text-align: right;">73,0&nbsp;%</td>
-<td style="text-align: right;">75,2&nbsp;%</td>
-<td style="text-align: right;">60,8&nbsp;%</td>
-<td style="text-align: right;">72,6&nbsp;%</td>
-<td style="text-align: right;">78,2&nbsp;%</td>
-<td style="text-align: right;">119,8&nbsp;%</td>
-<td style="text-align: right;">130,4&nbsp;%</td>
-</tr>
-</tbody>
-</table>
-</div>
-</figure>
-</div>
-<p>Sources&nbsp;: balance des paiements, tableaux de la balance et texte du rapport <span class="citation" data-cites="bct-bdp-2022 bct-bdp-2023 bct-bdp-2024">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022</a>&nbsp;; <a href="#ref-bct-bdp-2023" role="doc-biblioref">BCT, Balance des paiements 2023</a>&nbsp;; <a href="#ref-bct-bdp-2024" role="doc-biblioref">BCT, Balance des paiements 2024</a>)</span>&nbsp;; comptes du reste du monde <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>.</p>
-<!-- TODO (documentaliste) : expliquer l'écart de la rémunération des salariés (D.1) reçue des
-     non-résidents entre la balance des paiements (crédits) et le compte du reste du monde, et l'écart
-     de 7 à 13 % des importations de services (P.72) ; chercher la note méthodologique de l'INS sur le
-     compte du reste du monde au-delà de la liste du vol. A, p. 17, de l'édition 2015-2020. -->
-<section id="sec-echanges-p61" class="level3" data-number="1.5.1">
-<h3 data-number="1.5.1" class="anchored" data-anchor-id="sec-echanges-p61"><span class="header-section-number">1.5.1</span> Exportations de biens</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>P.61 «&nbsp;Exportation de biens&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, emplois des secteurs&nbsp;: reste du monde 38 830,9. Le reste du monde y inscrit 38 830,9 millions de dinars (emplois)&nbsp;; le guide en chiffre 38 705,9 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>Le passage ajoute aux biens de la balance des paiements les exportations de produits ayant subi une transformation, dont la balance ne retient que la rémunération, en services de fabrication, et que les comptes nationaux enregistrent en brut, en biens (<a href="#sec-echanges-facon" class="quarto-xref"><span>Section 1.2</span></a>). Les montants de ces produits ne sont publiés qu’au dixième de milliard de dinars&nbsp;; l’écart restant aux comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-p71" class="level3" data-number="1.5.2">
-<h3 data-number="1.5.2" class="anchored" data-anchor-id="sec-echanges-p71"><span class="header-section-number">1.5.2</span> Importations de biens</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>P.71 «&nbsp;Importation de biens&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, emplois des secteurs&nbsp;: reste du monde 50 031,1. Le reste du monde y inscrit 50 031,1 millions de dinars (ressources)&nbsp;; le guide en chiffre 48 849,8 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>Le passage ajoute aux biens de la balance des paiements les importations pour motif de fabrication (<a href="#sec-echanges-facon" class="quarto-xref"><span>Section 1.2</span></a>). Pour 2022, le rapport de la Banque centrale les donne seulement comme supérieures à 20 milliards de dinars <span class="citation" data-cites="bct-bdp-2022">(<a href="#ref-bct-bdp-2022" role="doc-biblioref">BCT, Balance des paiements 2022, p. 31</a>)</span>&nbsp;: le passage commence en 2023. L’écart restant aux comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-p62" class="level3" data-number="1.5.3">
-<h3 data-number="1.5.3" class="anchored" data-anchor-id="sec-echanges-p62"><span class="header-section-number">1.5.3</span> Exportations de services</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>P.62 «&nbsp;Exportation de services&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, emplois des secteurs&nbsp;: reste du monde 6 570,2. Le reste du monde y inscrit 6 570,2 millions de dinars (emplois)&nbsp;; le guide en chiffre 6 270,8 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>Le passage retire des services de la balance des paiements deux montants que les comptes nationaux rangent ailleurs&nbsp;: les services de fabrication, comptés en biens (<a href="#sec-echanges-facon" class="quarto-xref"><span>Section 1.2</span></a>), et la redevance gaz, que l’INS reclasse comme revenu de la propriété, en loyers (D.45) <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>, éd. 2015-2020, vol.&nbsp;A, p.&nbsp;17)</span>. L’écart restant aux comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-p72" class="level3" data-number="1.5.4">
-<h3 data-number="1.5.4" class="anchored" data-anchor-id="sec-echanges-p72"><span class="header-section-number">1.5.4</span> Importations de services</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>P.72 «&nbsp;Importation de services&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, emplois des secteurs&nbsp;: reste du monde 5 348,0. Le reste du monde y inscrit 5 348,0 millions de dinars (ressources)&nbsp;; le guide en chiffre 5 949,3 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>Les importations de services sont les services de la balance des paiements, au débit, sans passage. L’écart aux comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-d1-recue" class="level3" data-number="1.5.5">
-<h3 data-number="1.5.5" class="anchored" data-anchor-id="sec-echanges-d1-recue"><span class="header-section-number">1.5.5</span> Rémunération reçue des non-résidents</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>D.1 «&nbsp;Rémunération des salariés&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, versent&nbsp;: sociétés non financières 21 593,9&nbsp;; sociétés financières 2 623,9&nbsp;; administrations publiques 20 508,6&nbsp;; ménages 6 832,2&nbsp;; reste du monde 206,2&nbsp;; reçoivent&nbsp;: ménages 51 729,6&nbsp;; reste du monde 35,2. Le reste du monde y inscrit 206,2 millions de dinars (emplois)&nbsp;; le guide en chiffre 1 279,8 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>La rémunération reçue est celle de la balance des paiements, au crédit, sans passage. Elle est plusieurs fois supérieure à celle des comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>)&nbsp;; l’écart n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-d1-versee" class="level3" data-number="1.5.6">
-<h3 data-number="1.5.6" class="anchored" data-anchor-id="sec-echanges-d1-versee"><span class="header-section-number">1.5.6</span> Rémunération versée aux non-résidents</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>D.1 «&nbsp;Rémunération des salariés&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, versent&nbsp;: sociétés non financières 21 593,9&nbsp;; sociétés financières 2 623,9&nbsp;; administrations publiques 20 508,6&nbsp;; ménages 6 832,2&nbsp;; reste du monde 206,2&nbsp;; reçoivent&nbsp;: ménages 51 729,6&nbsp;; reste du monde 35,2. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>La rémunération versée est celle de la balance des paiements, au débit, sans passage. L’écart aux comptes (<a href="#tbl-echanges-passage" class="quarto-xref">tableau&nbsp;<span>1.3</span></a>) n’est pas expliqué.</p>
-</section>
-<section id="sec-echanges-redevance-gaz" class="level3" data-number="1.5.7">
-<h3 data-number="1.5.7" class="anchored" data-anchor-id="sec-echanges-redevance-gaz"><span class="header-section-number">1.5.7</span> La redevance du gazoduc</h3>
-<div class="callout callout-style-default callout-tip callout-titled" title="Dans les comptes">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Dans les comptes
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>Ce dispositif relève de l’opération <strong>D.45 «&nbsp;Loyers nets des terres et redevances&nbsp;»</strong> des comptes de la nation. En 2020 (édition 2020-2024), en millions de dinars, versent&nbsp;: sociétés non financières 279,4&nbsp;; ménages 238,2&nbsp;; reste du monde 436,7&nbsp;; reçoivent&nbsp;: sociétés non financières 5,7&nbsp;; administrations publiques 429,0&nbsp;; ménages 453,0&nbsp;; reste du monde 66,5. Les administrations publiques y inscrivent 429,0 millions de dinars (ressources)&nbsp;; le guide en chiffre 332,2 pour ce dispositif. Voir <a href="../compte-apu.html#sec-capu-flux">le compte reconstruit</a>.</p>
-</div>
-</div>
-<p>La redevance perçue par l’État sur le gaz algérien qui traverse le territoire figure dans les recettes non fiscales du ministère des Finances, rubrique «&nbsp;Redevance Gazoduc&nbsp;» <span class="citation" data-cites="minfin-recettes-non-fiscales-xls">(<a href="#ref-minfin-recettes-non-fiscales-xls" role="doc-biblioref">Ministère des Finances 2025</a>)</span>. Dans les comptes de la nation, elle est égale aux loyers (D.45) reçus par l’administration centrale sept années sur neuf de 2015 à 2023&nbsp;; les écarts sont de 19,3 millions de dinars en 2018 et de −256,7 millions en 2022 <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>. La balance des paiements la range en services de transport&nbsp;; l’INS la reclasse en revenu de la propriété <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>, éd. 2015-2020, vol.&nbsp;A, p.&nbsp;17)</span>.</p>
-<!-- TODO (rédacteur) : échanges par produit (cnat-produits) ; écart de 2005 entre la douane et
-     les biens des comptes nationaux, à expliquer ; régimes (offshore), par renvoi à la fiscalité. -->
 
 
-<div id="refs" class="references csl-bib-body" role="list">
-<div id="ref-bct-bdp-2022" class="csl-entry" role="listitem">
-Banque centrale de Tunisie (2023), Balance des paiements et position extérieure globale de la Tunisie 2022 <a href="https://www.bct.gov.tn/bct/siteprod/documents/balance2022.pdf">https://www.bct.gov.tn/bct/siteprod/documents/balance2022.pdf</a>.
-</div>
-<div id="ref-bct-bdp-2023" class="csl-entry" role="listitem">
-Banque centrale de Tunisie (2024), Balance des paiements et position extérieure globale de la Tunisie 2023 <a href="https://www.bct.gov.tn/bct/siteprod/documents/balance2023.pdf">https://www.bct.gov.tn/bct/siteprod/documents/balance2023.pdf</a>.
-</div>
-<div id="ref-bct-bdp-2024" class="csl-entry" role="listitem">
-Banque centrale de Tunisie (2025), Balance des paiements et position extérieure globale de la Tunisie 2024 <a href="https://www.bct.gov.tn/bct/siteprod/documents/balance2024.pdf">https://www.bct.gov.tn/bct/siteprod/documents/balance2024.pdf</a>.
-</div>
-<div id="ref-bct-ra-2024" class="csl-entry" role="listitem">
-Banque centrale de Tunisie (2025), Rapport annuel 2024 <a href="https://www.bct.gov.tn/bct/siteprod/documents/RA_2024_fr.pdf">https://www.bct.gov.tn/bct/siteprod/documents/RA_2024_fr.pdf</a>.
-</div>
-<div id="ref-ins-annuaire" class="csl-entry" role="listitem">
-Institut national de la statistique, Annuaire statistique de la Tunisie (éditions 1995-2001, 1998-2002, 1999-2003 et 2019-2023) <a href="https://www.ins.tn/publication/annuaire-statistique-de-la-tunisie-2019-2023">https://www.ins.tn/publication/annuaire-statistique-de-la-tunisie-2019-2023</a>.
-</div>
-<div id="ref-ins-cnat-2015" class="csl-entry" role="listitem">
-Institut national de la statistique, Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025</a>.
-</div>
-<div id="ref-minfin-recettes-non-fiscales-xls" class="csl-entry" role="listitem">
-Ministère des Finances (2025), Série des recettes non fiscales de l’État <a href="https://www.finances.gov.tn/sites/default/files/users/user93/S%C3%A9rie%20Recettes_non_fiscales.xls">https://www.finances.gov.tn/sites/default/files/users/user93/S%C3%A9rie%20Recettes_non_fiscales.xls</a>.
-</div>
-<div id="ref-sna2008" class="csl-entry" role="listitem">
-System of National Accounts 2008 <a href="https://unstats.un.org/unsd/nationalaccount/sna2008.asp">https://unstats.un.org/unsd/nationalaccount/sna2008.asp</a>.
-</div>
-</div>
-</section>
 </section>
 </section>
 
@@ -2279,8 +1288,8 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./_glossaire.html" class="pagination-link" aria-label="Glossaire">
-        <span class="nav-page-text">Glossaire</span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./_commerce.html" class="pagination-link" aria-label="Le commerce de marchandises">
+        <span class="nav-page-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Le commerce de marchandises</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -2291,7 +1300,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p><a href="../index.html">Accueil</a> · <a href="../a-propos.html">À propos</a> · <a href="../annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://public-policy-guides.github.io/">Tous les pays</a></p>
+<p><a href="../index.html">Accueil</a> · <a href="../a-propos.html">À propos</a> · <a href="../contribute.html">Contribuer</a> · <a href="../annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">Tous les pays</a></p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

@@ -1,0 +1,125 @@
+# Le reste du monde dans les comptes {#sec-echanges-comptes}
+
+Dans les comptes nationaux de l'INS, le reste du monde est un secteur (S2) : son compte enregistre, du point de vue des non-résidents, les exportations et les importations de biens et de services, les revenus du travail et de la propriété, et les transferts courants échangés avec l'économie tunisienne [@ins-cnat-2015]. L'INS l'établit à partir de la balance des paiements de la Banque centrale, mais selon les règles du système de comptabilité nationale, qui ne rangent pas toujours une opération sous le même poste que le manuel de la balance des paiements [@sna2008]. Ce chapitre fait le passage, opération par opération, de l'une aux autres : biens, services et rémunération des salariés (@sec-echanges-passage), la redevance perçue sur le gaz algérien (@sec-echanges-redevance-gaz), puis les transferts courants versés aux non-résidents (@sec-echanges-d7-versee) et les transferts personnels qu'ils envoient (@sec-echanges-d75-recue).
+
+Les présentations de la balance des paiements et le passage du MBP5 au MBP6 sont au chapitre précédent (@sec-echanges-bdp) ; le travail à façon, qui commande le passage des biens, est expliqué au chapitre sur le commerce (@sec-echanges-facon).
+
+::: {.callout-note title="Comment les montants sont lus dans ce chapitre"}
+Montants en **millions de dinars courants**, non déflatés (ce sont des agrégats). Pour la balance des paiements, l'édition retenue pour chaque année est la plus récente qui la publie ; pour les comptes nationaux, la dernière édition où l'année est définitive, sinon la dernière qui la publie (2024 est semi-définitive). Les codes d'opération (P.61, D.1, D.45…) sont ceux du SCN 2008.
+:::
+
+## Le passage, opération par opération {#sec-echanges-passage}
+
+
+Les postes ci-dessous rattachent la balance des paiements de la Banque centrale [@bct-bdp-2022 ; @bct-bdp-2023 ; @bct-bdp-2024] aux opérations du compte du reste du monde [@ins-cnat-2015], avec le passage du travail à façon établi au chapitre sur le commerce (@sec-echanges-facon) pour les biens et les services.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import passage_comptes as pc
+_P = [("exportations-biens", "Exportation de biens (P.61), produits transformés compris"),
+      ("importations-biens", "Importation de biens (P.71), importations pour fabrication comprises"),
+      ("exportations-services", "Exportation de services (P.62), hors fabrication et redevance gaz"),
+      ("importations-services", "Importation de services (P.72)"),
+      ("remunerations-recues-du-rdm", "Rémunération des salariés (D.1) reçue des non-résidents"),
+      ("remunerations-versees-au-rdm", "Rémunération des salariés (D.1) versée aux non-résidents")]
+_L = {p: {l["annee"]: l for l in pc.lignes(p)} for p, _ in _P}
+_ans = sorted(set().union(*_L.values()))
+_F = (("Balance des paiements", lambda l: pc.fr(l["montant"])), ("Comptes nationaux", lambda l: pc.fr(l["ins"])),
+      ("Balance / comptes", lambda l: pc.pct(l["part"])))
+_lignes = []
+for p, nom in _P:
+    _lignes.append(["**" + nom + "**"] + [""] * len(_ans))
+    for lib, f in _F:
+        _lignes.append([lib] + [f(_L[p][a]) if a in _L[p] else "" for a in _ans])
+print(pc.table(["Millions de dinars"] + [str(a) for a in _ans], _lignes))
+print("\n: Passage de la balance des paiements aux opérations du compte du reste du monde (S2), en millions de "
+      "dinars courants ; balance des paiements : édition retenue pour chaque année ; comptes nationaux : dernière "
+      "édition où l'année est définitive, sinon la dernière qui la publie {#tbl-echanges-passage}\n")
+```
+
+Sources : balance des paiements, tableaux de la balance et texte du rapport [@bct-bdp-2022 ; @bct-bdp-2023 ; @bct-bdp-2024] ; comptes du reste du monde [@ins-cnat-2015].
+
+<!-- TODO (documentaliste) : expliquer l'écart de la rémunération des salariés (D.1) reçue des
+     non-résidents entre la balance des paiements (crédits) et le compte du reste du monde, et l'écart
+     de 7 à 13 % des importations de services (P.72) ; chercher la note méthodologique de l'INS sur le
+     compte du reste du monde au-delà de la liste du vol. A, p. 17, de l'édition 2015-2020. -->
+
+### Exportations de biens {#sec-echanges-p61}
+
+{{< include ../encadres-comptes/exportations-biens.md >}}
+
+Le passage ajoute aux biens de la balance des paiements les exportations de produits ayant subi une transformation, dont la balance ne retient que la rémunération, en services de fabrication, et que les comptes nationaux enregistrent en brut, en biens (@sec-echanges-facon). Les montants de ces produits ne sont publiés qu'au dixième de milliard de dinars ; l'écart restant aux comptes (@tbl-echanges-passage) n'est pas expliqué.
+
+### Importations de biens {#sec-echanges-p71}
+
+{{< include ../encadres-comptes/importations-biens.md >}}
+
+Le passage ajoute aux biens de la balance des paiements les importations pour motif de fabrication (@sec-echanges-facon). Pour 2022, le rapport de la Banque centrale les donne seulement comme supérieures à 20 milliards de dinars [@bct-bdp-2022, p. 31] : le passage commence en 2023. L'écart restant aux comptes (@tbl-echanges-passage) n'est pas expliqué.
+
+### Exportations de services {#sec-echanges-p62}
+
+{{< include ../encadres-comptes/exportations-services.md >}}
+
+Le passage retire des services de la balance des paiements deux montants que les comptes nationaux rangent ailleurs : les services de fabrication, comptés en biens (@sec-echanges-facon), et la redevance gaz, que l'INS reclasse comme revenu de la propriété, en loyers (D.45) [@ins-cnat-2015, éd. 2015-2020, vol. A, p. 17]. L'écart restant aux comptes (@tbl-echanges-passage) n'est pas expliqué.
+
+### Importations de services {#sec-echanges-p72}
+
+{{< include ../encadres-comptes/importations-services.md >}}
+
+Les importations de services sont les services de la balance des paiements, au débit, sans passage. L'écart aux comptes (@tbl-echanges-passage) n'est pas expliqué.
+
+### Rémunération reçue des non-résidents {#sec-echanges-d1-recue}
+
+{{< include ../encadres-comptes/remunerations-recues-du-rdm.md >}}
+
+La rémunération reçue est celle de la balance des paiements, au crédit, sans passage. Elle est plusieurs fois supérieure à celle des comptes (@tbl-echanges-passage) ; l'écart n'est pas expliqué.
+
+### Rémunération versée aux non-résidents {#sec-echanges-d1-versee}
+
+{{< include ../encadres-comptes/remunerations-versees-au-rdm.md >}}
+
+La rémunération versée est celle de la balance des paiements, au débit, sans passage. L'écart aux comptes (@tbl-echanges-passage) n'est pas expliqué.
+
+## La redevance du gazoduc {#sec-echanges-redevance-gaz}
+
+{{< include ../encadres-comptes/redevance-gazoduc.md >}}
+
+La redevance perçue par l'État sur le gaz algérien qui traverse le territoire figure dans les recettes non fiscales du ministère des Finances, rubrique « Redevance Gazoduc » [@minfin-recettes-non-fiscales-xls]. Dans les comptes de la nation, elle est égale aux loyers (D.45) reçus par l'administration centrale sept années sur neuf de 2015 à 2023 ; les écarts sont de 19,3 millions de dinars en 2018 et de −256,7 millions en 2022 [@ins-cnat-2015]. La balance des paiements la range en services de transport ; l'INS la reclasse en revenu de la propriété [@ins-cnat-2015, éd. 2015-2020, vol. A, p. 17].
+
+La redevance relève aussi de l'approvisionnement en gaz de la STEG, présenté avec les carburants ([Gaz algérien du gazoduc et approvisionnement de la STEG](../compensation/_carburants.html)).
+
+## Transferts courants versés aux non-résidents {#sec-echanges-d7-versee}
+
+{{< include ../encadres-comptes/transferts-courants-verses-au-rdm.md >}}
+
+La balance des paiements range les transferts courants versés aux non-résidents en revenu secondaire, au débit. Elle les ventile par secteur résident : les administrations publiques n'y versent rien (0,0 ou 0,1 million de dinars selon l'année, de 2019 à 2024) ; le montant vient des sociétés financières et non financières, des ménages et des institutions sans but lucratif [@bct-bdp-2022 ; @bct-bdp-2023 ; @bct-bdp-2024]. Dans le compte du reste du monde, ces transferts sont les autres transferts courants (D.7) inscrits en ressources [@ins-cnat-2015].
+
+| Millions de dinars | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+|---|--:|--:|--:|--:|--:|--:|
+| Revenu secondaire, débits (balance des paiements) | 573,4 | 489,3 | 783,2 | 924,2 | 944,6 | 966,5 |
+| D.7 en ressources du reste du monde (comptes nationaux) | 625,0 | 556,3 | 644,2 | 891,5 | 1 058,8 | 1 706,6 |
+| Rapport (balance des paiements ÷ comptes) | 0,92 | 0,88 | 1,22 | 1,04 | 0,89 | 0,57 |
+
+: Transferts courants versés aux non-résidents, 2019-2024 (millions de dinars courants ; balance des paiements : édition la plus récente qui publie l'année ; comptes nationaux : édition la plus récente où l'année figure, 2024 semi-définitif) {#tbl-echanges-d7 .controle-source}
+
+Sources : balance des paiements [@bct-bdp-2022, p. 45 ; @bct-bdp-2023, p. 45 ; @bct-bdp-2024, p. 43 et 45] ; comptes du reste du monde [@ins-cnat-2015].
+
+## Transferts personnels reçus des non-résidents {#sec-echanges-d75-recue}
+
+{{< include ../encadres-comptes/transferts-personnels-recus-du-rdm.md >}}
+
+```{python}
+#| echo: false
+import sys; sys.path.insert(0, "../../../scripts")
+import passage_comptes as pc
+_tp = {l["annee"]: l for l in pc.lignes("transferts-personnels-recus-du-rdm")}
+_tpx = pc.extremes(_tp)
+_tpa = {k: _tpx[k] + ("" if _tp[int(_tpx[k])]["statut"] == "definitif" else ", année semi-définitive")
+        for k in ("an_min", "an_max")}
+```
+
+La balance des paiements range les transferts personnels reçus des non-résidents en revenu secondaire, au crédit [@bct-bdp-2022 ; @bct-bdp-2023 ; @bct-bdp-2024]. Le SCN 2008 définit les transferts courants entre ménages, résidents ou non résidents, et précise que, dans le contexte des transferts de fonds, ils sont « souvent appelés “transferts personnels” » [@sna2008, éd. française, § 8.133, p. 181] ; ils font partie des transferts courants divers (D.75) [@sna2008, éd. française, § 8.129, p. 180]. Le poste est donc inscrit en D.75, versé par le reste du monde et reçu par les ménages. De `{python} _tpx["premier"]` à `{python} _tpx["dernier"]`, il représente de `{python} _tpx["min"]` (`{python} _tpa["an_min"]`) à `{python} _tpx["max"]` (`{python} _tpa["an_max"]`) des transferts courants divers versés par le reste du monde dans les comptes [@ins-cnat-2015]. Ce D.75 comprend d'autres transferts que les transferts personnels ; la balance des paiements ne permet pas d'identifier cette autre partie.
+
+Les montants des transferts personnels et des envois de fonds des travailleurs, et leur évolution depuis 1978 dans les présentations successives de la balance des paiements, sont au chapitre précédent (@sec-echanges-envois).

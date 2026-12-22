@@ -31,6 +31,46 @@
       },
       "title-short": "BCT, Rapport annuel 2024",
       "note": "citation-key: bct-ra-2024\nTitre (« Rapport Annuel 2024 ») et date (« Juin 2025 ») lus sur la couverture, couche texte de la page 1 du PDF. Le PDF de bct.gov.tn (HTTP 200 le 6 octobre 2026, 6 410 934 octets, 246 pages) est identique en taille à la copie locale de tunisia-data. Lu à l'image le 6 octobre 2026 : Tableau 2-11 « Dépenses hors service de la dette », p. 65 imprimée (75e page du PDF), colonnes 2023, 2024, 2025* (« * Provisoires (LF 2025) ») : « Dont : Compensation » 11 479,5 ; 11 347,5 ; 11 593,0 (produits de base 3 809,5 ; 3 601,5 ; 3 801,0 — carburants 7 030,0 ; 7 086,0 ; 7 112,0 — transport 640,0 ; 660,0 ; 680,0). Utilisé pour la série 2012-2025 de la compensation (docs/notes/compensation.md, § 10). Distincte de bct-ra (jeu de données générique « Rapport Annuel 2024 ») et de bct-ra-1984. Consulté le 6 octobre 2026."
+    },
+    {
+      "id": "loi-93-120-code-incitations",
+      "type": "legislation",
+      "title": "Loi n° 93-120 du 27 décembre 1993, portant promulgation du code d'incitations aux investissements",
+      "title-short": "Loi n° 93-120 du 27 décembre 1993",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "99",
+      "issued": {
+        "date-parts": [
+          [
+            1993,
+            12,
+            27
+          ]
+        ]
+      },
+      "note": "citation-key: loi-93-120-code-incitations\nJORT n° 99 du 28 décembre 1993, édition française (notice : tome 136, non lu sur pièce) ; la loi de promulgation et le code commencent p. 2174. IMAGE LUE (scan sans couche texte) le 5 octobre 2026 : p. 2175 à 2178 — art. 7 § 1 (réinvestissement, 35 %), art. 9, art. 10, 12 § 6-7 et 16 (entreprises totalement exportatrices : déduction totale dix ans puis 50 %), art. 14, art. 22 § 2-3 (exportateurs partiels), art. 23 § 2 et 25 (développement régional), art. 30 § 3 (agriculture). Titres VII à X (art. 39 à 53, p. 2179-2181) lus à l'image le 2 novembre 2026 ; le code compte 67 articles. Fascicule déposé au siège du gouvernorat de Tunis le 30 décembre 1993 (mention de la dernière page, lue à l'image) ; la loi, sans clause générale d'entrée en vigueur, est exécutoire le 4 janvier 1994 (loi n° 93-64, art. 2) ; son article 2 fixe au 1er janvier 1994 l'application de certaines déductions aux exportateurs créés avant le code (lu à l'image, p. 2174). Rectificatif : JORT n° 11 du 8 février 1994, p. 232-240 (notice). Abrogée par l'art. 27 de la loi n° 2016-71, sauf ses art. 14 et 36. Page 2174 = début de la loi, non l'étendue.",
+      "page": "2174",
+      "URL": "https://www.pist.tn/jort/1993/1993F/Jo09993.pdf"
+    },
+    {
+      "id": "loi-72-38-regime-exportation",
+      "type": "legislation",
+      "title": "Loi n° 72-38 du 27 avril 1972, portant création d'un régime particulier pour les industries produisant pour l'exportation",
+      "title-short": "Loi n° 72-38 du 27 avril 1972",
+      "container-title": "Journal officiel de la République tunisienne",
+      "issue": "17",
+      "issued": {
+        "date-parts": [
+          [
+            1972,
+            4,
+            27
+          ]
+        ]
+      },
+      "note": "citation-key: loi-72-38-regime-exportation\nJORT n° 17 de 1972 (notice : tome 115 ; date de publication de la notice, 21 avril, antérieure à la signature : la date du fascicule ne fait pas foi). Pagination de notice. Fascicule sans couche texte (scan). Naissance du partage entre production pour l'exportation et marché local (note documentaire § 1.1).\nDÉPENSES FISCALES, mise à jour du 6 octobre 2026 : texte désormais LU À L'IMAGE EN ENTIER (JORT n° 17 des 21-25-28 avril 1972, p. 530-532, 15 articles ; fascicule français du corpus local, scan). Articles utiles : 1er (objet, champ, entreprises nouvelles), 2 (production exclusivement pour l'exportation, agrément), 3 (exonération dix ans puis taux réduit de 10 % dix ans), 4 (autres impôts vingt ans), 5 à 8 (non-résidence : 66 % du capital en devises), 9 à 11 (régime commercial), 12 et 13 (contrôle douanier permanent, sanctions), 14 (personnel étranger), 15 (exportateurs partiels, au moins 20 % de la production). Aucune clause d'effet ; date d'effet non établie.",
+      "page": "530-532",
+      "URL": "https://www.pist.tn/jort/1972/1972F/Jo01772.pdf"
     }
   ]
 }
