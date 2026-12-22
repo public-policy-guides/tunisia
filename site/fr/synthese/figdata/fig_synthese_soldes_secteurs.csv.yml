@@ -1,0 +1,5 @@
+series: [cnat-secteurs, cnat-pib-nominal, budget-solde-dette]
+sources: [ins-cnat-2015, minfin-indicateurs-fp-xls]
+fiches: [docs/croissances-revenus-prix.md]
+caveats: ["LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes."]
+generated: 2026-12-22

@@ -3,7 +3,7 @@
 Ce livre referme la série. Il additionne, dans l'ordre de la séquence des comptes, ce que les volumes exposent un à un : ce que les administrations publiques prélèvent, versent et dépensent, et ce que cela fait aux revenus des ménages. Il ne décrit aucun dispositif : il en reçoit les montants et renvoie au volume où chaque dispositif a son domicile.
 
 ::: {.callout-note}
-Ce volume est une **ébauche** : sa trame est posée, sa rédaction attend les séries contrôlées des comptes des secteurs, du compte financier et du tableau des ressources et des emplois. Il n'existe pour l'instant qu'en français.
+Ce volume est en partie une **ébauche** : le compte des administrations, les prélèvements, les soldes et les recoupements sont rédigés sur les comptes des secteurs en base 2015 ; la dépense par fonction et la redistribution attendent leurs sources, et le compte financier la série contrôlée du tableau des opérations financières. Il n'existe pour l'instant qu'en français.
 :::
 
 {{< include _gen/overview-policies.md >}}
@@ -12,12 +12,12 @@ Ce volume est une **ébauche** : sa trame est posée, sa rédaction attend les s
 
 ## Le plan du volume {#sec-synthese-plan}
 
-- @sec-synthese-apu — Les comptes des administrations publiques et de leurs sous-secteurs — administration centrale, collectivités locales, sécurité sociale —, opération par opération, du compte de production au compte financier, chaque ligne renvoyant au volume qui la porte. Le chapitre est en ébauche.
-- @sec-synthese-prelevements — Le niveau et la structure des prélèvements obligatoires — impôts sur les produits, sur le revenu et le patrimoine, cotisations sociales — en part du PIB, base des comptes déclarée, et leur longue période dans le budget de l'État, les familles de chiffres restant séparées. Le chapitre est en ébauche.
+- @sec-synthese-apu — Les comptes des administrations publiques et de leurs sous-secteurs — administration centrale, collectivités locales, sécurité sociale —, opération par opération, du compte de production au compte financier, chaque ligne renvoyant au volume qui la porte, pour 2023, puis l'évolution de cinq grandes dépenses depuis 2015 ; base 2015.
+- @sec-synthese-prelevements — Le niveau et la structure des prélèvements obligatoires — impôts sur les produits, sur le revenu et le patrimoine, cotisations sociales — en part du PIB, base des comptes déclarée, et leur longue période dans le budget de l'État, les familles de chiffres restant séparées.
 - @sec-synthese-depense-fonction — La dépense publique ventilée par fonction si une ventilation publiée existe, et à défaut par mission du budget, dite comme telle. Le chapitre est en ébauche.
 - @sec-synthese-redistribution — Ce que mesurent les études d'incidence sur la Tunisie — qui paie les prélèvements, qui reçoit les transferts en espèces et en nature, selon le niveau de vie —, chacune avec sa méthode, sans mélange avec les chiffres budgétaires. Le chapitre est en ébauche.
-- @sec-synthese-soldes — Le rapprochement, sans confusion, de la capacité ou du besoin de financement des administrations publiques dans les comptes et du solde budgétaire, avec un renvoi à l'annexe sur la dette publique. Le chapitre est en ébauche.
-- @sec-synthese-recoupements — Les recoupements entre les comptes et les volumes — TVA, droits de douane, subventions, salaires, formation brute de capital fixe — et la carte des opérations que le guide ne couvre pas encore ; les recoupements se lisent pour l'heure dans l'annexe sur les comptes de la nation. Le chapitre est en ébauche.
+- @sec-synthese-soldes — Le rapprochement, sans confusion, de la capacité ou du besoin de financement des administrations publiques dans les comptes et du solde budgétaire, sous-secteur par sous-secteur, avec un renvoi à l'annexe sur la dette publique.
+- @sec-synthese-recoupements — Les recoupements entre les comptes et les volumes — TVA, droits de douane, subventions, salaires, formation brute de capital fixe — et la carte des opérations du compte des administrations que le guide ne couvre pas encore.
 - @sec-synthese-etat-art — L'index des sections « Ce qu'en dit l'économie » qui closent les chapitres de dispositif de chaque volume ; l'état des connaissances lui-même est exposé dans le volume de chaque dispositif.
 
 {{< include _gen/overview-families.md >}}

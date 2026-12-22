@@ -1,9 +1,93 @@
 # Les soldes et la dette {#sec-synthese-soldes}
 
-::: {.callout-note}
-Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
+Deux soldes disent chaque année ce qui manque aux administrations publiques pour couvrir leurs dépenses : la [capacité ou le besoin de financement](#g-capacite-besoin-financement) (B.9) des comptes de la nation, que l'INS calcule pour chaque sous-secteur [@ins-cnat-2015], et le déficit du budget de l'État, que publie le ministère des Finances [@minfin-indicateurs-fp-xls]. Ils ne portent ni sur le même périmètre ni sur les mêmes opérations : ce chapitre les rapproche sans les confondre, puis renvoie à [l'annexe sur la dette publique](../annexe-dette-publique.html) pour l'encours que ces besoins accumulent.
+
+::: {.callout-note title="Comment les chiffres sont lus dans ce chapitre"}
+Le B.9 est lu dans les comptes des secteurs de l'INS en base 2015, chaque année dans la dernière édition qui la publie, et rapporté au PIB de la même édition ; 2024 est semi-définitive [@ins-cnat-2015]. Le déficit budgétaire est celui du classeur des indicateurs des finances publiques du ministère des Finances, calculé « hors privatisation, dons extérieurs et revenus confisqués » [@minfin-indicateurs-fp-xls] ; son rapport au PIB est celui que publie le ministère. Les deux soldes sont comparés en millions de dinars courants, jamais à travers deux PIB différents.
 :::
 
-Ce chapitre rapprochera, sans les confondre, la capacité ou le besoin de financement des administrations publiques dans les comptes et le solde budgétaire, puis renverra à [l'annexe sur la dette publique](../annexe-dette-publique.html).
+## Vue d'ensemble {#sec-synthese-soldes-ensemble}
 
-<!-- TODO (données : B.9 des administrations (cnat-secteurs) ; soldes de la loi de règlement) -->
+**Le besoin de financement des administrations publiques double en part du PIB.** Il vaut 2,8 % du PIB en 2015, 6,8 % en 2020 et culmine à 7,7 % en 2022 ; il est de 5,9 % en 2023 et de 5,3 % en 2024, année semi-définitive (@fig-synthese-soldes-secteurs) [@ins-cnat-2015].
+
+**L'administration centrale fait seule le besoin.** Les collectivités locales dégagent une capacité de financement chaque année sauf 2017, au plus 0,3 % du PIB ; la sécurité sociale oscille entre un besoin de 0,4 % du PIB en 2018 et une capacité de 0,3 % en 2017 [@ins-cnat-2015].
+
+**Le déficit budgétaire dépasse presque chaque année le besoin de l'administration centrale.** De 2015 à 2024, le déficit publié par le ministère des Finances excède le besoin de financement de l'administration centrale des comptes de 90,0 millions de dinars en 2022 à 3 174,6 millions en 2020 ; il ne lui est inférieur qu'en 2019, de 487,8 millions (@fig-synthese-soldes-budget) [@ins-cnat-2015; @minfin-indicateurs-fp-xls].
+
+La première section suit le B.9 par sous-secteur (@sec-synthese-soldes-comptes), la deuxième le rapproche du déficit budgétaire (@sec-synthese-soldes-budget), la troisième renvoie à la dette (@sec-synthese-soldes-dette).
+
+## Le besoin de financement dans les comptes, par sous-secteur, 2015-2024 {#sec-synthese-soldes-comptes}
+
+Le B.9 est le solde du compte de capital : l'épargne brute et les transferts en capital reçus, moins la formation brute de capital, les acquisitions nettes d'actifs non produits et les transferts en capital versés. En 2023, −1 489,7 millions de dinars d'épargne brute, plus 1 283,5 millions de transferts en capital reçus, moins 3 302,7 millions de transferts versés, 20,0 millions d'actifs non produits et 5 346,0 millions de formation brute de capital fixe, donnent le besoin de 8 874,9 millions des administrations publiques [@ins-cnat-2015]. Le même montant se retrouve comme solde du compte financier (B.9f), ce que le secteur emprunte, net, au reste de l'économie (voir [la séquence des comptes](../annexe-comptes-nation.html#sec-cn-sequence)).
+
+```{python}
+#| label: fig-synthese-soldes-secteurs
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+import figtools
+figtools.figure_tabs(
+    sy.fig_soldes_secteurs(), sy.table_soldes(),
+    "cnat-secteurs", "cnat-pib-nominal", "budget-solde-dette",
+    slug="fig_synthese_soldes_secteurs",
+    caption="Capacité (+) ou besoin (−) de financement des administrations publiques et de leurs sous-secteurs, 2015-2024 (% du PIB, base 2015)",
+    note_lecture=(
+        "Numérateur : solde B.9 du compte de capital de chaque sous-secteur et de l'ensemble des "
+        "administrations publiques (somme des trois sous-secteurs) ; dénominateur : PIB aux prix "
+        "courants de la même édition des comptes de la nation. Le trait pointillé marque 2020, "
+        "année de la pandémie de COVID-19. 2024 est semi-définitive."))
+```
+
+Le besoin des administrations publiques se creuse en deux temps : de 2,8 % du PIB en 2015 à 4,6 % en 2016 et 2017, puis, après un retour à 2,9 % en 2018 et 3,6 % en 2019, à 6,8 % en 2020, 5,3 % en 2021 et 7,7 % en 2022 (@fig-synthese-soldes-secteurs) [@ins-cnat-2015]. En 2022, le besoin de l'administration centrale atteint 10 971,8 millions de dinars, 7,9 % du PIB ; cette année est aussi celle où les subventions des administrations sont au plus haut, 11,0 % du PIB (@sec-synthese-apu-depenses).
+
+## Le besoin de financement et le déficit budgétaire {#sec-synthese-soldes-budget}
+
+Le déficit budgétaire et le B.9 de l'administration centrale ne se construisent pas de la même façon. Le déficit du ministère est calculé sur les réalisations du budget de l'État, hors privatisation, dons extérieurs et revenus confisqués [@minfin-indicateurs-fp-xls] ; il retranche les intérêts de la dette mais non le principal remboursé ([le déficit publié se reconstruit](../annexe-budget-etat.html#sec-bud-bouclage)). Le B.9 des comptes est enregistré en droits constatés ([les comptes face au budget](../annexe-comptes-nation.html#sec-cn-recoupements)) et porte sur le sous-secteur de l'administration centrale.
+
+```{python}
+#| label: fig-synthese-soldes-budget
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+import figtools
+figtools.figure_tabs(
+    sy.fig_soldes_budget(), sy.table_soldes(),
+    "cnat-secteurs", "budget-solde-dette",
+    slug="fig_synthese_soldes_budget",
+    caption="Besoin de financement de l'administration centrale (comptes) et déficit du budget de l'État, 2015-2024 (milliards de dinars courants)",
+    note_lecture=(
+        "Trait plein : solde B.9 de l'administration centrale, comptes des secteurs de l'INS en "
+        "base 2015, chaque année dans la dernière édition qui la publie. Trait tireté : déficit "
+        "budgétaire publié par le ministère des Finances, hors privatisation, dons extérieurs et "
+        "revenus confisqués. Les deux grandeurs sont en dinars courants : aucune n'est rapportée "
+        "au PIB. 2024 est semi-définitive dans les comptes."))
+```
+
+**Les deux soldes ne se suivent pas d'une année à l'autre.** Le déficit budgétaire excède le besoin de l'administration centrale de 1 579,4 millions de dinars en 2015, de 2 127,7 millions en 2018, de 3 174,6 millions en 2020 et de 2 386,6 millions en 2023 ; l'écart tombe à 90,0 millions en 2022 et change de signe en 2019 (@fig-synthese-soldes-budget) [@ins-cnat-2015; @minfin-indicateurs-fp-xls]. Dans les tests du [compte reconstruit des administrations publiques](../compte-apu.html#sec-capu-residus), un écart dont l'ampleur et le signe changent d'une année à l'autre évoque un décalage d'enregistrement plutôt qu'une différence de périmètre, qui serait stable ; les séries réunies ici ne mesurent ni l'un ni l'autre.
+
+Rapporté au PIB, le déficit publié vaut 9,7 % en 2020 et 7,8 % en 2023 [@minfin-indicateurs-fp-xls], quand le besoin de l'ensemble des administrations publiques vaut 6,8 et 5,9 % du PIB ces années-là [@ins-cnat-2015].
+
+<!-- TODO (comptable-national) : tableau de passage du déficit budgétaire au B.9 de l'administration centrale (périmètre de S1311 au-delà du budget de l'État : établissements publics administratifs, fonds spéciaux, comptes spéciaux du Trésor ; prêts et avances nets ; dons ; décalages entre caisse et droits constatés), à établir sur une source de l'INS ou du ministère des Finances. Sans lui, aucune explication de l'écart n'est donnée pour établie. -->
+
+## La dette publique {#sec-synthese-soldes-dette}
+
+Les besoins de financement s'accumulent en dette. Le ministère des Finances publie l'encours de la dette publique en fin d'année et son rapport au PIB : 51,3 % en 2015, 77,9 % en 2020, 84,6 % en 2023 et 84,9 % en 2024 [@minfin-indicateurs-fp-xls]. Le périmètre de cette dette, sa composition par créancier et par devise, son service et la décomposition de sa variation en part du PIB sont exposés dans [l'annexe sur la dette publique](../annexe-dette-publique.html), en particulier [la dette rapportée au PIB, et ce qui la fait bouger](../annexe-dette-publique.html#sec-dette-dynamique) ; la série depuis 1986, avec le déficit, est dans [l'annexe sur le budget de l'État](../annexe-budget-etat.html#sec-bud-solde).
+
+::: {.callout-note collapse="true" title="Les soldes en millions de dinars, 2015-2024"}
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+t = sy.table_soldes()
+print("| Année | Édition | B.9 adm. centrale<br>(MD) | B.9 coll. locales<br>(MD) | B.9 séc. sociale<br>(MD) | B.9 APU<br>(MD) | B.9 APU<br>(% du PIB) | Déficit budgétaire<br>(MD) | Déficit budgétaire<br>(% du PIB, publié) | Écart B.9 adm. centrale − déficit<br>(MD) |")
+print("|---|---|--:|--:|--:|--:|--:|--:|--:|--:|")
+for _, r in t.iterrows():
+    print(f"| {int(r['annee'])} | {r['edition']} | {sy.nb(r['b9_apu_centrale_md'])} | {sy.nb(r['b9_apu_locale_md'])} | "
+          f"{sy.nb(r['b9_apu_secu_md'])} | {sy.nb(r['b9_apu_md'])} | {sy.nb(r['b9_apu_pct_pib'])} | "
+          f"{sy.nb(r['deficit_budget_md'])} | {sy.nb(r['deficit_budget_pct_pib_publie'])} | {sy.nb(r['ecart_b9_etat_moins_budget_md'])} |")
+print("\n: Capacité ou besoin de financement des administrations publiques (comptes, base 2015) et déficit du budget de l'État (ministère des Finances), 2015-2024 (millions de dinars courants) {#tbl-synthese-soldes}\n")
+```
+:::
