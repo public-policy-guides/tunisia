@@ -20,7 +20,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -164,12 +183,21 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table des matières</h2>
+   
+  <ul>
+  <li><a href="#sec-cadre-regions-decoupages" id="toc-sec-cadre-regions-decoupages" class="nav-link active" data-scroll-target="#sec-cadre-regions-decoupages"><span class="header-section-number">6.1</span> Gouvernorats et grandes régions</a></li>
+  <li><a href="#sec-cadre-regions-population" id="toc-sec-cadre-regions-population" class="nav-link" data-scroll-target="#sec-cadre-regions-population"><span class="header-section-number">6.2</span> Où vivent les Tunisiens&nbsp;: la population par gouvernorat en 2024</a></li>
+  <li><a href="#sec-cadre-regions-pib" id="toc-sec-cadre-regions-pib" class="nav-link" data-scroll-target="#sec-cadre-regions-pib"><span class="header-section-number">6.3</span> Où se crée la richesse&nbsp;: le PIB des grandes régions, 2013 et 2016</a></li>
+  <li><a href="#sec-cadre-regions-methode" id="toc-sec-cadre-regions-methode" class="nav-link" data-scroll-target="#sec-cadre-regions-methode"><span class="header-section-number">6.4</span> Comment le PIB régional est mesuré</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
-<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
 <style>
 /* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
    et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
@@ -249,24 +277,464 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-note callout-titled">
+<p>Les volumes du guide décrivent des dispositifs nationaux&nbsp;; beaucoup d’entre eux ont pourtant une géographie, parce que la population, l’activité et la pauvreté ne se répartissent pas également sur le territoire. Ce chapitre donne les deux mesures régionales que publie l’Institut national de la statistique (INS)&nbsp;: la population de chaque gouvernorat au recensement de 2024, et le produit intérieur brut des sept «&nbsp;grandes régions », estimé pour 2013 et 2016. Il présente d’abord les découpages (<a href="#sec-cadre-regions-decoupages" class="quarto-xref"><span>Section 6.1</span></a>), puis la population (<a href="#sec-cadre-regions-population" class="quarto-xref"><span>Section 6.2</span></a>), le PIB régional (<a href="#sec-cadre-regions-pib" class="quarto-xref"><span>Section 6.3</span></a>) et la méthode qui le produit, avec ses limites (<a href="#sec-cadre-regions-methode" class="quarto-xref"><span>Section 6.4</span></a>).</p>
+<p>Les dispositifs restent dans leurs volumes&nbsp;: la collectivité locale dans «&nbsp;Les finances locales », les primes aux zones de développement régional dans «&nbsp;La fiscalité », les offices régionaux dans le volume de leur branche.</p>
+<section id="sec-cadre-regions-decoupages" class="level2" data-number="6.1">
+<h2 data-number="6.1" class="anchored" data-anchor-id="sec-cadre-regions-decoupages"><span class="header-section-number">6.1</span> Gouvernorats et grandes régions</h2>
+<p>Le <strong>gouvernorat</strong> est la circonscription administrative de premier rang&nbsp;; le recensement de 2024 en compte vingt-quatre <span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span>. Le chapitre s’en tient à ce recensement&nbsp;: la comparaison d’un gouvernorat avec les recensements antérieurs exige un territoire constant, qui n’est pas établi ici.</p>
+<p>Pour ses comptes régionaux, l’INS regroupe ces gouvernorats en sept <strong>grandes régions</strong>, qu’il appelle aussi «&nbsp;territoires économiques régionaux&nbsp;» <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 3</a>)</span>&nbsp;:</p>
+<div id="tbl-cadre-regions-decoupage" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cadre-regions-decoupage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tableau&nbsp;6.1&nbsp;— Les sept grandes régions des comptes régionaux de l’INS et leurs gouvernorats
+</figcaption>
+<div aria-describedby="tbl-cadre-regions-decoupage-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Grande région</th>
+<th>Gouvernorats</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Grand Tunis</td>
+<td>Tunis, Ariana, Ben Arous, Manouba</td>
+</tr>
+<tr class="even">
+<td>Nord-Est</td>
+<td>Nabeul, Bizerte, Zaghouan</td>
+</tr>
+<tr class="odd">
+<td>Nord-Ouest</td>
+<td>Béja, Jendouba, Le Kef, Siliana</td>
+</tr>
+<tr class="even">
+<td>Centre-Est</td>
+<td>Sousse, Monastir, Mahdia, Sfax</td>
+</tr>
+<tr class="odd">
+<td>Centre-Ouest</td>
+<td>Kairouan, Kasserine, Sidi Bouzid</td>
+</tr>
+<tr class="even">
+<td>Sud-Est</td>
+<td>Gabès, Médenine, Tataouine</td>
+</tr>
+<tr class="odd">
+<td>Sud-Ouest</td>
+<td>Gafsa, Tozeur, Kébili</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Source&nbsp;: <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 3</a>)</span>.</p>
+<p>Ce regroupement est propre aux comptes régionaux. Le classeur du recensement de 2024 range aussi les gouvernorats dans cinq «&nbsp;districts&nbsp;» <span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span>&nbsp;: c’est un autre découpage, que le guide n’emploie pas ici.</p>
+</section>
+<section id="sec-cadre-regions-population" class="level2" data-number="6.2">
+<h2 data-number="6.2" class="anchored" data-anchor-id="sec-cadre-regions-population"><span class="header-section-number">6.2</span> Où vivent les Tunisiens&nbsp;: la population par gouvernorat en 2024</h2>
+<p>Le recensement général de la population et de l’habitat de 2024 dénombre 11&nbsp;972&nbsp;169 habitants <span class="citation" data-cites="ins-rgph-2024-bilan-demographique">(<a href="#ref-ins-rgph-2024-bilan-demographique" role="doc-biblioref">INS, Recensement de 2024, Bilan démographique, p. 7</a>)</span>&nbsp;; le classeur de l’INS qui ventile la population par secteur, âge et sexe redonne ce total quand on en additionne les lignes par gouvernorat <span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span>. La <a href="#fig-cadre-population-gouvernorats" class="quarto-xref">figure&nbsp;<span>6.1</span></a> en donne la répartition, puis le regroupement en grandes régions.</p>
+<div id="fig-cadre-population-gouvernorats" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="1">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-cadre-population-gouvernorats-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.1&nbsp;— Population par gouvernorat et par grande région au recensement de 2024 (milliers d’habitants&nbsp;;&nbsp;% de la population recensée)
+</figcaption>
+<div aria-describedby="fig-cadre-population-gouvernorats-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" aria-current="page">📈 Graphique</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false">📊 Données</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true">Par gouvernorat</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false">Par grande région</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<p><img src="_fig/fig_cadre_population_gouvernorats.png" class="img-fluid figure-img" alt="Population par gouvernorat et par grande région au recensement de 2024 (milliers d'habitants ; % de la population recensée) — Par gouvernorat"></p>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<p><img src="_fig/fig_cadre_population_gouvernorats-2.png" class="img-fluid figure-img" alt="Population par gouvernorat et par grande région au recensement de 2024 (milliers d'habitants ; % de la population recensée) — Par grande région"></p>
+</div>
+</div>
+</div>
+<div class="figure-source">
+<p>Source&nbsp;: <span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span></p>
+</div>
+<div class="callout callout-style-simple callout-note callout-titled" title="Comment lire cette figure">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Note
+Comment lire cette figure
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Chapitre en <strong>ébauche</strong>&nbsp;: sa trame est posée, sa rédaction reste à faire.</p>
+<p>Somme, par gouvernorat, des lignes du classeur «&nbsp;Population par secteur, âge et sexe&nbsp;» du recensement de 2024&nbsp;; le total, 11&nbsp;972&nbsp;169 habitants, est celui du Bilan démographique. La couleur indique la grande région des comptes régionaux de l’INS&nbsp;; les parts du second onglet sont calculées ici.</p>
 </div>
 </div>
-<p>Ce chapitre donnera l’agrégat régional&nbsp;: population et activité par gouvernorat. Les dispositifs restent dans leurs volumes&nbsp;: la collectivité dans «&nbsp;Les finances locales », les primes aux zones de développement régional dans «&nbsp;La fiscalité », les offices dans le volume de leur branche.</p>
-<!-- TODO (documentaliste) : note méthodologique des comptes régionaux de l'INS, à rapatrier ;
-     population par gouvernorat aux recensements. -->
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<p><a href="figdata/fig_cadre_population_gouvernorats.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_9a6558e5_245e_4603_aabd_263e4fb3ad6c" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
+
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
+
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
+
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_9a6558e5_245e_4603_aabd_263e4fb3ad6c_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Code</th>
+      <th style="border:1px solid #ddd;padding:8px">Gouvernorat</th>
+      <th style="border:1px solid #ddd;padding:8px">Grande région (INS, 2021)</th>
+      <th style="border:1px solid #ddd;padding:8px">Population au recensement de 2024 (habitants)</th>
+      <th style="border:1px solid #ddd;padding:8px">Part de la population (%, calculée)</th>
+      <th style="border:1px solid #ddd;padding:8px">source</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">11</td><td style="border:1px solid #ddd;padding:8px">Tunis</td><td style="border:1px solid #ddd;padding:8px">Grand Tunis</td><td style="border:1px solid #ddd;padding:8px">1075306</td><td style="border:1px solid #ddd;padding:8px">8.98</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">12</td><td style="border:1px solid #ddd;padding:8px">Ariana</td><td style="border:1px solid #ddd;padding:8px">Grand Tunis</td><td style="border:1px solid #ddd;padding:8px">668552</td><td style="border:1px solid #ddd;padding:8px">5.58</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">13</td><td style="border:1px solid #ddd;padding:8px">Ben Arous</td><td style="border:1px solid #ddd;padding:8px">Grand Tunis</td><td style="border:1px solid #ddd;padding:8px">722828</td><td style="border:1px solid #ddd;padding:8px">6.04</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">14</td><td style="border:1px solid #ddd;padding:8px">Manouba</td><td style="border:1px solid #ddd;padding:8px">Grand Tunis</td><td style="border:1px solid #ddd;padding:8px">418354</td><td style="border:1px solid #ddd;padding:8px">3.49</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">15</td><td style="border:1px solid #ddd;padding:8px">Nabeul</td><td style="border:1px solid #ddd;padding:8px">Nord-Est</td><td style="border:1px solid #ddd;padding:8px">863172</td><td style="border:1px solid #ddd;padding:8px">7.21</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">16</td><td style="border:1px solid #ddd;padding:8px">Zaghouan</td><td style="border:1px solid #ddd;padding:8px">Nord-Est</td><td style="border:1px solid #ddd;padding:8px">201065</td><td style="border:1px solid #ddd;padding:8px">1.68</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">17</td><td style="border:1px solid #ddd;padding:8px">Bizerte</td><td style="border:1px solid #ddd;padding:8px">Nord-Est</td><td style="border:1px solid #ddd;padding:8px">607388</td><td style="border:1px solid #ddd;padding:8px">5.07</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">21</td><td style="border:1px solid #ddd;padding:8px">Béja</td><td style="border:1px solid #ddd;padding:8px">Nord-Ouest</td><td style="border:1px solid #ddd;padding:8px">311417</td><td style="border:1px solid #ddd;padding:8px">2.60</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">22</td><td style="border:1px solid #ddd;padding:8px">Jendouba</td><td style="border:1px solid #ddd;padding:8px">Nord-Ouest</td><td style="border:1px solid #ddd;padding:8px">404352</td><td style="border:1px solid #ddd;padding:8px">3.38</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">23</td><td style="border:1px solid #ddd;padding:8px">Le Kef</td><td style="border:1px solid #ddd;padding:8px">Nord-Ouest</td><td style="border:1px solid #ddd;padding:8px">237686</td><td style="border:1px solid #ddd;padding:8px">1.99</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">24</td><td style="border:1px solid #ddd;padding:8px">Siliana</td><td style="border:1px solid #ddd;padding:8px">Nord-Ouest</td><td style="border:1px solid #ddd;padding:8px">216242</td><td style="border:1px solid #ddd;padding:8px">1.81</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">31</td><td style="border:1px solid #ddd;padding:8px">Sousse</td><td style="border:1px solid #ddd;padding:8px">Centre-Est</td><td style="border:1px solid #ddd;padding:8px">762281</td><td style="border:1px solid #ddd;padding:8px">6.37</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">32</td><td style="border:1px solid #ddd;padding:8px">Monastir</td><td style="border:1px solid #ddd;padding:8px">Centre-Est</td><td style="border:1px solid #ddd;padding:8px">599769</td><td style="border:1px solid #ddd;padding:8px">5.01</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">33</td><td style="border:1px solid #ddd;padding:8px">Mahdia</td><td style="border:1px solid #ddd;padding:8px">Centre-Est</td><td style="border:1px solid #ddd;padding:8px">449985</td><td style="border:1px solid #ddd;padding:8px">3.76</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">34</td><td style="border:1px solid #ddd;padding:8px">Sfax</td><td style="border:1px solid #ddd;padding:8px">Centre-Est</td><td style="border:1px solid #ddd;padding:8px">1047468</td><td style="border:1px solid #ddd;padding:8px">8.75</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">41</td><td style="border:1px solid #ddd;padding:8px">Kairouan</td><td style="border:1px solid #ddd;padding:8px">Centre-Ouest</td><td style="border:1px solid #ddd;padding:8px">600803</td><td style="border:1px solid #ddd;padding:8px">5.02</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">42</td><td style="border:1px solid #ddd;padding:8px">Kasserine</td><td style="border:1px solid #ddd;padding:8px">Centre-Ouest</td><td style="border:1px solid #ddd;padding:8px">492741</td><td style="border:1px solid #ddd;padding:8px">4.12</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">43</td><td style="border:1px solid #ddd;padding:8px">Sidi Bouzid</td><td style="border:1px solid #ddd;padding:8px">Centre-Ouest</td><td style="border:1px solid #ddd;padding:8px">489991</td><td style="border:1px solid #ddd;padding:8px">4.09</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">51</td><td style="border:1px solid #ddd;padding:8px">Gabès</td><td style="border:1px solid #ddd;padding:8px">Sud-Est</td><td style="border:1px solid #ddd;padding:8px">410847</td><td style="border:1px solid #ddd;padding:8px">3.43</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">52</td><td style="border:1px solid #ddd;padding:8px">Médenine</td><td style="border:1px solid #ddd;padding:8px">Sud-Est</td><td style="border:1px solid #ddd;padding:8px">537255</td><td style="border:1px solid #ddd;padding:8px">4.49</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">53</td><td style="border:1px solid #ddd;padding:8px">Tataouine</td><td style="border:1px solid #ddd;padding:8px">Sud-Est</td><td style="border:1px solid #ddd;padding:8px">162654</td><td style="border:1px solid #ddd;padding:8px">1.36</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">61</td><td style="border:1px solid #ddd;padding:8px">Gafsa</td><td style="border:1px solid #ddd;padding:8px">Sud-Ouest</td><td style="border:1px solid #ddd;padding:8px">388776</td><td style="border:1px solid #ddd;padding:8px">3.25</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">62</td><td style="border:1px solid #ddd;padding:8px">Tozeur</td><td style="border:1px solid #ddd;padding:8px">Sud-Ouest</td><td style="border:1px solid #ddd;padding:8px">120036</td><td style="border:1px solid #ddd;padding:8px">1.00</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">63</td><td style="border:1px solid #ddd;padding:8px">Kébili</td><td style="border:1px solid #ddd;padding:8px">Sud-Ouest</td><td style="border:1px solid #ddd;padding:8px">183201</td><td style="border:1px solid #ddd;padding:8px">1.53</td><td style="border:1px solid #ddd;padding:8px">ins-rgph-2024-population-secteur</td></tr>
+</tbody></table></div><script>document.getElementById("itables_9a6558e5_245e_4603_aabd_263e4fb3ad6c")?.removeAttribute("hidden");document.getElementById("itables_9a6558e5_245e_4603_aabd_263e4fb3ad6c_fallback")?.setAttribute("hidden", "hidden");</script>
+<link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
+<script type="module">
+    import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
+
+    document.querySelectorAll("#itables_9a6558e5_245e_4603_aabd_263e4fb3ad6c:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [4]}],
+          "data_json": "[[11, \"Tunis\", \"Grand Tunis\", 1075306, [\"8.98\", 8.98], \"ins-rgph-2024-population-secteur\"], [12, \"Ariana\", \"Grand Tunis\", 668552, [\"5.58\", 5.58], \"ins-rgph-2024-population-secteur\"], [13, \"Ben Arous\", \"Grand Tunis\", 722828, [\"6.04\", 6.04], \"ins-rgph-2024-population-secteur\"], [14, \"Manouba\", \"Grand Tunis\", 418354, [\"3.49\", 3.49], \"ins-rgph-2024-population-secteur\"], [15, \"Nabeul\", \"Nord-Est\", 863172, [\"7.21\", 7.21], \"ins-rgph-2024-population-secteur\"], [16, \"Zaghouan\", \"Nord-Est\", 201065, [\"1.68\", 1.68], \"ins-rgph-2024-population-secteur\"], [17, \"Bizerte\", \"Nord-Est\", 607388, [\"5.07\", 5.07], \"ins-rgph-2024-population-secteur\"], [21, \"B\\u00e9ja\", \"Nord-Ouest\", 311417, [\"2.60\", 2.6], \"ins-rgph-2024-population-secteur\"], [22, \"Jendouba\", \"Nord-Ouest\", 404352, [\"3.38\", 3.38], \"ins-rgph-2024-population-secteur\"], [23, \"Le Kef\", \"Nord-Ouest\", 237686, [\"1.99\", 1.99], \"ins-rgph-2024-population-secteur\"], [24, \"Siliana\", \"Nord-Ouest\", 216242, [\"1.81\", 1.81], \"ins-rgph-2024-population-secteur\"], [31, \"Sousse\", \"Centre-Est\", 762281, [\"6.37\", 6.37], \"ins-rgph-2024-population-secteur\"], [32, \"Monastir\", \"Centre-Est\", 599769, [\"5.01\", 5.01], \"ins-rgph-2024-population-secteur\"], [33, \"Mahdia\", \"Centre-Est\", 449985, [\"3.76\", 3.76], \"ins-rgph-2024-population-secteur\"], [34, \"Sfax\", \"Centre-Est\", 1047468, [\"8.75\", 8.75], \"ins-rgph-2024-population-secteur\"], [41, \"Kairouan\", \"Centre-Ouest\", 600803, [\"5.02\", 5.02], \"ins-rgph-2024-population-secteur\"], [42, \"Kasserine\", \"Centre-Ouest\", 492741, [\"4.12\", 4.12], \"ins-rgph-2024-population-secteur\"], [43, \"Sidi Bouzid\", \"Centre-Ouest\", 489991, [\"4.09\", 4.09], \"ins-rgph-2024-population-secteur\"], [51, \"Gab\\u00e8s\", \"Sud-Est\", 410847, [\"3.43\", 3.43], \"ins-rgph-2024-population-secteur\"], [52, \"M\\u00e9denine\", \"Sud-Est\", 537255, [\"4.49\", 4.49], \"ins-rgph-2024-population-secteur\"], [53, \"Tataouine\", \"Sud-Est\", 162654, [\"1.36\", 1.36], \"ins-rgph-2024-population-secteur\"], [61, \"Gafsa\", \"Sud-Ouest\", 388776, [\"3.25\", 3.25], \"ins-rgph-2024-population-secteur\"], [62, \"Tozeur\", \"Sud-Ouest\", 120036, [\"1.00\", 1.0], \"ins-rgph-2024-population-secteur\"], [63, \"K\\u00e9bili\", \"Sud-Ouest\", 183201, [\"1.53\", 1.53], \"ins-rgph-2024-population-secteur\"]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": "paging", "bottomStart": "info", "topEnd": "search", "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Code</th>\n      <th>Gouvernorat</th>\n      <th>Grande r\u00e9gion (INS, 2021)</th>\n      <th>Population au recensement de 2024 (habitants)</th>\n      <th>Part de la population (%, calcul\u00e9e)</th>\n      <th>source</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+</div>
+<div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
+<div class="figure-sources-detail">
+<p><strong>Population par gouvernorat au recensement de 2024</strong></p>
+<ul>
+<li><span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span> — Recensement général de la population et de l’habitat 2024&nbsp;: population par secteur, âge et sexe · <a href="https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Population_Secteur_Age_Sexe_Dynamique.xlsx">consulter la série en ligne ↗</a></li>
+<li><em>périmètre</em>&nbsp;: somme des lignes du classeur par gouvernorat&nbsp;; regroupement en grandes régions selon la note méthodologique des comptes régionaux de l’INS (2021), p.&nbsp;3 · <em>unité</em>&nbsp;: habitants</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<p><strong>Près de la moitié de la population vit dans le Grand Tunis et le Centre-Est.</strong> Les quatre gouvernorats du Grand Tunis comptent 2&nbsp;885&nbsp;040 habitants, soit 24,1&nbsp;% de la population, et les quatre du Centre-Est 2&nbsp;859&nbsp;503, soit 23,9&nbsp;%&nbsp;; le Nord-Est en réunit 14,0&nbsp;%, le Centre-Ouest 13,2&nbsp;%, le Nord-Ouest 9,8&nbsp;%, le Sud-Est 9,3&nbsp;% et le Sud-Ouest 5,8&nbsp;% (<a href="#fig-cadre-population-gouvernorats" class="quarto-xref">figure&nbsp;<span>6.1</span></a>&nbsp;; calcul du guide sur <span class="citation" data-cites="ins-rgph-2024-population-secteur">(<a href="#ref-ins-rgph-2024-population-secteur" role="doc-biblioref">INS, RGPH 2024, population par secteur, âge et sexe</a>)</span>). Les gouvernorats les plus peuplés sont Tunis (1 075&nbsp;306 habitants) et Sfax (1 047&nbsp;468), suivis de Nabeul (863 172) et de Sousse (762 281)&nbsp;; les moins peuplés, Kébili (183 201), Tataouine (162 654) et Tozeur (120 036).</p>
+<!-- TODO (données) : population par gouvernorat aux recensements de 2014 et de 2004
+     (volumes locaux de tunisia-data, à extraire) et antérieurs, à territoire constant ;
+     estimations annuelles de l'INS par gouvernorat. -->
+</section>
+<section id="sec-cadre-regions-pib" class="level2" data-number="6.3">
+<h2 data-number="6.3" class="anchored" data-anchor-id="sec-cadre-regions-pib"><span class="header-section-number">6.3</span> Où se crée la richesse&nbsp;: le PIB des grandes régions, 2013 et 2016</h2>
+<p>En juin 2021, l’INS publie une estimation du PIB de chaque grande région, pour deux années, 2013 et 2016. Il la présente comme une réponse à la décentralisation&nbsp;: la Constitution de 2014 prévoit «&nbsp;un rééquilibrage des pouvoirs au bénéfice des collectivités locales », d’où «&nbsp;une demande accrue pour une information statistique plus riche sur les régions&nbsp;» <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 2</a>)</span>. Le <strong>PIB régional</strong> y est défini comme la valeur des biens et services, marchands et non marchands, produits dans une région au cours d’une année, la somme des PIB régionaux étant égale au PIB national <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 2</a>)</span>.</p>
+<div id="fig-cadre-pib-regions" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-execution_count="2">
+<figure class="quarto-float quarto-float-fig figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-fig" id="fig-cadre-pib-regions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6.2&nbsp;— PIB des sept grandes régions, 2013 et 2016 (% du PIB national), PIB par habitant en 2016 (dinars) et taux de pauvreté en 2015 (%)
+</figcaption>
+<div aria-describedby="fig-cadre-pib-regions-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true">📈 Graphique</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false">📊 Données</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false">🔗 Sources</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true">Part du PIB national</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false">PIB par habitant et pauvreté</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<p><img src="_fig/fig_cadre_pib_regions.png" class="img-fluid figure-img" alt="PIB des sept grandes régions, 2013 et 2016 (% du PIB national), PIB par habitant en 2016 (dinars) et taux de pauvreté en 2015 (%) — Part du PIB national"></p>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<p><img src="_fig/fig_cadre_pib_regions-2.png" class="img-fluid figure-img" alt="PIB des sept grandes régions, 2013 et 2016 (% du PIB national), PIB par habitant en 2016 (dinars) et taux de pauvreté en 2015 (%) — PIB par habitant et pauvreté"></p>
+</div>
+</div>
+</div>
+<div class="figure-source">
+<p>Source&nbsp;: <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats</a>)</span> — valeurs courantes (nominal)</p>
+</div>
+<div class="callout callout-style-simple callout-note callout-titled" title="Comment lire cette figure">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Comment lire cette figure
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>PIB nominal de chaque région rapporté au PIB national, tel que l’INS l’imprime&nbsp;; les comptes nationaux sous-jacents sont ceux de la base 1997, et les parts ne se rapportent pas au PIB en base 2015. Le trait vertical du second onglet marque la moyenne nationale, 7&nbsp;943 dinars par habitant en 2016. Les taux de pauvreté sont ceux de 2015, imprimés par l’INS dans la même publication.</p>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<p><a href="figdata/fig_cadre_pib_regions.csv" download="">⬇️ Télécharger les données (sourcées)</a></p>
+<!--| quarto-html-table-processing: none -->
+<table id="itables_2dcb06b7_d921_49eb_a736_eaf98551c321" hidden="hidden">
+  <tbody>
+    <tr>
+      <td style="vertical-align:middle; text-align:left"><a href="https://itables.org/"><svg class="main-svg" xmlns="http://www.w3.org/2000/svg" xlink="http://www.w3.org/1999/xlink" width="64" viewbox="0 0 500 400" style="font-family: 'Droid Sans', sans-serif;">
+    <g style="fill:var(--itables-logo-paper,#d9d7fc)">
+        <path d="M100,400H500V357H100Z"></path>
+        <path d="M100,300H400V257H100Z"></path>
+        <path d="M0,200H400V157H0Z"></path>
+        <path d="M100,100H500V57H100Z"></path>
+        <path d="M100,350H500V307H100Z"></path>
+        <path d="M100,250H400V207H100Z"></path>
+        <path d="M0,150H400V107H0Z"></path>
+        <path d="M100,50H500V7H100Z"></path>
+    </g>
+    <g style="fill:var(--itables-logo-ink,#1a1366);stroke:var(--itables-logo-ink,#1a1366);">
+   <rect x="100" y="7" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="5s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="0" y="107" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="3.5s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="0;0;400" dur="3.5s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="207" width="300" height="43">
+    <animate attributename="width" values="0;300;0" dur="3s" repeatcount="indefinite"></animate>
+    <animate attributename="x" values="100;100;400" dur="3s" repeatcount="indefinite"></animate>
+  </rect>
+        <rect x="100" y="307" width="400" height="43">
+    <animate attributename="width" values="0;400;0" dur="4s" repeatcount="indefinite"></animate>
+      <animate attributename="x" values="100;100;500" dur="4s" repeatcount="indefinite"></animate>
+  </rect>
+        <g style="fill:transparent;stroke-width:8; stroke-linejoin:round" rx="5">
+            <g transform="translate(45 50) rotate(-45)">
+                <circle r="33" cx="0" cy="0"></circle>
+                <rect x="-8" y="32" width="16" height="30"></rect>
+            </g>
+
+            <g transform="translate(450 152)">
+                <polyline points="-15,-20 -35,-20 -35,40 25,40 25,20"></polyline>
+                <rect x="-15" y="-40" width="60" height="60"></rect>
+            </g>
+
+            <g transform="translate(50 352)">
+                <polygon points="-35,-5 0,-40 35,-5"></polygon>
+                <polygon points="-35,10 0,45 35,10"></polygon>
+            </g>
+
+            <g transform="translate(75 250)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+
+            <g transform="translate(425 250) rotate(180)">
+                <polyline points="-30,30 -60,0 -30,-30"></polyline>
+                <polyline points="0,30 -30,0 0,-30"></polyline>
+            </g>
+        </g>
+    </g>
+</svg>
+</a>
+        Loading ITables v2.9.2 from the internet...
+        (need <a href="https://itables.org/troubleshooting.html">help</a>?)
+      </td>
+    </tr>
+  </tbody>
+</table>
+<div id="itables_2dcb06b7_d921_49eb_a736_eaf98551c321_fallback"><table style="border-collapse:collapse"><thead>    <tr style="text-align: right;">
+      <th style="border:1px solid #ddd;padding:8px"><sup><noscript><span title="JavaScript not allowed. Please trust this notebook to get interactive tables.">🔒</span></noscript><a href="https://itables.org/fallbacks/static_preview.html" title="ITables v2.9.2 static preview">ⓘ</a></sup>Grande région</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB 2013 (millions de dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">Part 2013 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB 2016 (millions de dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">Part 2016 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB par habitant 2013 (dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">PIB par habitant 2016 (dinars)</th>
+      <th style="border:1px solid #ddd;padding:8px">Taux de pauvreté 2015 (%)</th>
+      <th style="border:1px solid #ddd;padding:8px">source</th>
+    </tr></thead><tbody>
+<tr><td style="border:1px solid #ddd;padding:8px">Grand Tunis</td><td style="border:1px solid #ddd;padding:8px">25778.8</td><td style="border:1px solid #ddd;padding:8px">34.3</td><td style="border:1px solid #ddd;padding:8px">32261.9</td><td style="border:1px solid #ddd;padding:8px">35.9</td><td style="border:1px solid #ddd;padding:8px">9887</td><td style="border:1px solid #ddd;padding:8px">11780</td><td style="border:1px solid #ddd;padding:8px">5.3</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Centre-Est</td><td style="border:1px solid #ddd;padding:8px">19618.5</td><td style="border:1px solid #ddd;padding:8px">26.1</td><td style="border:1px solid #ddd;padding:8px">21334.4</td><td style="border:1px solid #ddd;padding:8px">23.8</td><td style="border:1px solid #ddd;padding:8px">7670</td><td style="border:1px solid #ddd;padding:8px">7952</td><td style="border:1px solid #ddd;padding:8px">11.5</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Nord-Est</td><td style="border:1px solid #ddd;padding:8px">9815.8</td><td style="border:1px solid #ddd;padding:8px">13.1</td><td style="border:1px solid #ddd;padding:8px">12082.3</td><td style="border:1px solid #ddd;padding:8px">13.5</td><td style="border:1px solid #ddd;padding:8px">6456</td><td style="border:1px solid #ddd;padding:8px">7641</td><td style="border:1px solid #ddd;padding:8px">11.6</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Sud-Est</td><td style="border:1px solid #ddd;padding:8px">7125.3</td><td style="border:1px solid #ddd;padding:8px">9.5</td><td style="border:1px solid #ddd;padding:8px">7011.7</td><td style="border:1px solid #ddd;padding:8px">7.8</td><td style="border:1px solid #ddd;padding:8px">7149</td><td style="border:1px solid #ddd;padding:8px">6797</td><td style="border:1px solid #ddd;padding:8px">18.6</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Centre-Ouest</td><td style="border:1px solid #ddd;padding:8px">4680.0</td><td style="border:1px solid #ddd;padding:8px">6.2</td><td style="border:1px solid #ddd;padding:8px">6577.7</td><td style="border:1px solid #ddd;padding:8px">7.3</td><td style="border:1px solid #ddd;padding:8px">3263</td><td style="border:1px solid #ddd;padding:8px">4472</td><td style="border:1px solid #ddd;padding:8px">30.8</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Nord-Ouest</td><td style="border:1px solid #ddd;padding:8px">5141.3</td><td style="border:1px solid #ddd;padding:8px">6.8</td><td style="border:1px solid #ddd;padding:8px">6503.3</td><td style="border:1px solid #ddd;padding:8px">7.2</td><td style="border:1px solid #ddd;padding:8px">4362</td><td style="border:1px solid #ddd;padding:8px">5503</td><td style="border:1px solid #ddd;padding:8px">28.4</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">Sud-Ouest</td><td style="border:1px solid #ddd;padding:8px">2984.3</td><td style="border:1px solid #ddd;padding:8px">4.0</td><td style="border:1px solid #ddd;padding:8px">4017.9</td><td style="border:1px solid #ddd;padding:8px">4.5</td><td style="border:1px solid #ddd;padding:8px">4976</td><td style="border:1px solid #ddd;padding:8px">6507</td><td style="border:1px solid #ddd;padding:8px">17.6</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+<tr><td style="border:1px solid #ddd;padding:8px">National</td><td style="border:1px solid #ddd;padding:8px">75144.1</td><td style="border:1px solid #ddd;padding:8px">100.0</td><td style="border:1px solid #ddd;padding:8px">89789.2</td><td style="border:1px solid #ddd;padding:8px">100.0</td><td style="border:1px solid #ddd;padding:8px"><na></na></td><td style="border:1px solid #ddd;padding:8px">7943</td><td style="border:1px solid #ddd;padding:8px">NaN</td><td style="border:1px solid #ddd;padding:8px">ins-pib-grandes-regions-2021</td></tr>
+</tbody></table></div><script>document.getElementById("itables_2dcb06b7_d921_49eb_a736_eaf98551c321")?.removeAttribute("hidden");document.getElementById("itables_2dcb06b7_d921_49eb_a736_eaf98551c321_fallback")?.setAttribute("hidden", "hidden");</script>
+<link href="https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.css" rel="stylesheet">
+<script type="module">
+    import { ITable, jQuery as $ } from 'https://www.unpkg.com/dt_for_itables@2.5.8/dt_bundle.js';
+
+    document.querySelectorAll("#itables_2dcb06b7_d921_49eb_a736_eaf98551c321:not(.dataTable)").forEach(table => {
+        if (!(table instanceof HTMLTableElement))
+            return;
+
+        let dt_args = {
+          "buttons": ["csvHtml5", "excelHtml5"],
+          "classes": ["display", "compact", "nowrap"],
+          "columnDefs": [{"render": "function (data, type, row, meta) { return type === 'sort' || type === 'type' ? data[1] : data[0]; }", "targets": [1, 2, 3, 4, 7]}],
+          "data_json": "[[\"Grand Tunis\", [\"25778.8\", 25778.8], [\"34.3\", 34.3], [\"32261.9\", 32261.9], [\"35.9\", 35.9], 9887, 11780, [\"5.3\", 5.3], \"ins-pib-grandes-regions-2021\"], [\"Centre-Est\", [\"19618.5\", 19618.5], [\"26.1\", 26.1], [\"21334.4\", 21334.4], [\"23.8\", 23.8], 7670, 7952, [\"11.5\", 11.5], \"ins-pib-grandes-regions-2021\"], [\"Nord-Est\", [\"9815.8\", 9815.8], [\"13.1\", 13.1], [\"12082.3\", 12082.3], [\"13.5\", 13.5], 6456, 7641, [\"11.6\", 11.6], \"ins-pib-grandes-regions-2021\"], [\"Sud-Est\", [\"7125.3\", 7125.3], [\"9.5\", 9.5], [\"7011.7\", 7011.7], [\"7.8\", 7.8], 7149, 6797, [\"18.6\", 18.6], \"ins-pib-grandes-regions-2021\"], [\"Centre-Ouest\", [\"4680.0\", 4680.0], [\"6.2\", 6.2], [\"6577.7\", 6577.7], [\"7.3\", 7.3], 3263, 4472, [\"30.8\", 30.8], \"ins-pib-grandes-regions-2021\"], [\"Nord-Ouest\", [\"5141.3\", 5141.3], [\"6.8\", 6.8], [\"6503.3\", 6503.3], [\"7.2\", 7.2], 4362, 5503, [\"28.4\", 28.4], \"ins-pib-grandes-regions-2021\"], [\"Sud-Ouest\", [\"2984.3\", 2984.3], [\"4.0\", 4.0], [\"4017.9\", 4017.9], [\"4.5\", 4.5], 4976, 6507, [\"17.6\", 17.6], \"ins-pib-grandes-regions-2021\"], [\"National\", [\"75144.1\", 75144.1], [\"100.0\", 100.0], [\"89789.2\", 89789.2], [\"100.0\", 100.0], \"<NA>\", 7943, [\"NaN\", \"___NaN___\"], \"ins-pib-grandes-regions-2021\"]]",
+          "keys_to_be_evaluated": [["columnDefs", 0, "render"]],
+          "layout": {"bottomEnd": null, "bottomStart": null, "topEnd": null, "topStart": "buttons"},
+          "order": [],
+          "paging": false,
+          "scrollCollapse": true,
+          "scrollX": true,
+          "scrollY": "420px",
+          "style": {"caption-side": "bottom", "margin": "0", "table-layout": "auto", "width": "auto"},
+          "table_html": "<table><thead>\n    <tr style=\"text-align: right;\">\n      \n      <th>Grande r\u00e9gion</th>\n      <th>PIB 2013 (millions de dinars)</th>\n      <th>Part 2013 (%)</th>\n      <th>PIB 2016 (millions de dinars)</th>\n      <th>Part 2016 (%)</th>\n      <th>PIB par habitant 2013 (dinars)</th>\n      <th>PIB par habitant 2016 (dinars)</th>\n      <th>Taux de pauvret\u00e9 2015 (%)</th>\n      <th>source</th>\n    </tr>\n  </thead></table>",
+          "text_in_header_can_be_selected": true
+        };
+        new ITable(table, dt_args);
+    });
+</script>
+
+</div>
+<div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
+<div class="figure-sources-detail">
+<p><strong>PIB des sept grandes régions, 2013 et 2016 (base 1997)</strong></p>
+<ul>
+<li><span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats</a>)</span> — Estimation du produit intérieur brut au niveau des grandes régions&nbsp;: principaux résultats · <a href="https://ins.tn/sites/default/files/publication/pdf/PIB-REGIONS-INS.pdf">consulter la série en ligne ↗</a></li>
+<li><em>périmètre</em>&nbsp;: tableau 1, p.&nbsp;3&nbsp;; tableau 8, p.&nbsp;9 · <em>unité</em>&nbsp;: millions de dinars courants&nbsp;;&nbsp;%&nbsp;; dinars</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</div>
+</figure>
+</div>
+<p><strong>Trois régions du littoral produisent près des trois quarts du PIB.</strong> En 2016, le Grand Tunis en produit 35,9&nbsp;%, le Centre-Est 23,8&nbsp;% et le Nord-Est 13,5&nbsp;%&nbsp;; les deux régions de l’Ouest, Centre-Ouest et Nord-Ouest, 7,3&nbsp;% et 7,2&nbsp;%&nbsp;; le Sud-Est 7,8&nbsp;% et le Sud-Ouest 4,5&nbsp;% <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats</a>, tableau 1, p.&nbsp;3)</span>. Entre 2013 et 2016, la part du Grand Tunis augmente de 1,6 point et celle du Centre-Est recule de 2,3 points&nbsp;; celle du Sud-Est recule de 1,7 point, son PIB nominal passant de 7 125,3 à 7 011,7 millions de dinars (<a href="#fig-cadre-pib-regions" class="quarto-xref">figure&nbsp;<span>6.2</span></a>). L’INS rattache ce recul à l’extraction d’hydrocarbures, «&nbsp;en dégradation continue depuis 2011, ce qui explique que la contribution de la région Sud-Est dans la valeur ajoutée des industries non manufacturières a baissé en 2016 par rapport à 2013&nbsp;»&nbsp;: de 24,3&nbsp;% à 16,0&nbsp;% <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 5‑6</a>)</span>.</p>
+<p><strong>Le PIB par habitant va du simple à près du triple.</strong> En 2016, il atteint 11&nbsp;780 dinars dans le Grand Tunis et 7&nbsp;952 dans le Centre-Est, pour une moyenne nationale de 7&nbsp;943 dinars&nbsp;; il descend à 5&nbsp;503 dinars dans le Nord-Ouest et à 4&nbsp;472 dans le Centre-Ouest <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats</a>, tableau 8, p.&nbsp;9)</span>. L’INS mesure le rapport entre les deux régions extrêmes à 3 en 2013 et à 2,6 en 2016, ce qu’il lit comme «&nbsp;une légère réduction des inégalités durant les trois années séparant les deux exercices&nbsp;» <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 8</a>)</span>. Le même tableau place en regard le taux de pauvreté de 2015&nbsp;: 5,3&nbsp;% dans le Grand Tunis, 28,4&nbsp;% dans le Nord-Ouest, 30,8&nbsp;% dans le Centre-Ouest&nbsp;; l’INS note que les régions au PIB par habitant le plus élevé sont aussi celles où la pauvreté est la plus faible, «&nbsp;même si cette relation n’est pas totalement linéaire&nbsp;»&nbsp;: le Sud-Est, au PIB par habitant un peu supérieur à celui du Sud-Ouest, a un taux de pauvreté un peu plus élevé, ce que l’INS juge «&nbsp;probablement dû au fait que l’extraction d’hydrocarbures génère relativement peu d’emplois et de revenus distribués localement&nbsp;» <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 8‑9</a>)</span>.</p>
+<p>Ces chiffres n’ont que deux années et sont calculés dans la base 1997 des comptes nationaux&nbsp;: le total national de 2013, 75 144,1 millions de dinars, est le PIB de cette base&nbsp;; celui de 2016, 89 789,2 millions, s’en écarte de 3,0 millions <span class="citation" data-cites="ins-pib-grandes-regions-2021 ins-cnat-2015">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats</a>, tableau 1, p.&nbsp;3&nbsp;; <a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>, éd. 2013-2017)</span>. Aucun PIB régional n’est publié en base 2015, où le PIB national de 2016 vaut 95 286,9 millions de dinars <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>, éd. 2015-2020)</span>&nbsp;: les parts régionales ne se rapportent donc pas aux PIB nationaux en base 2015 utilisés ailleurs dans le guide. Aucune estimation n’existe non plus par gouvernorat. <!-- RECHERCHE rech-cadre-pib-regional-recent : PIB régional publié après 2016 (voir docs/notes/sources-volume-cadre.md ; fiche à créer dans docs/recherches.yml) --></p>
+<!-- TODO (documentaliste) : expliquer l'écart de 3,0 millions de dinars entre le PIB national
+     de 2016 de la publication régionale (89 789,2) et l'édition 2013-2017 en base 1997
+     (89 792,2) ; nom et date de l'enquête dont viennent les taux de pauvreté de 2015. -->
+</section>
+<section id="sec-cadre-regions-methode" class="level2" data-number="6.4">
+<h2 data-number="6.4" class="anchored" data-anchor-id="sec-cadre-regions-methode"><span class="header-section-number">6.4</span> Comment le PIB régional est mesuré</h2>
+<p>Les comptes régionaux sont, selon l’INS, «&nbsp;une adaptation régionale des comptes nationaux&nbsp;»&nbsp;: mêmes concepts, mêmes principes, pour que la somme des régions refasse le pays <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 3</a>)</span>. Mais le dispositif de calcul diffère. L’INS écarte l’approche par la demande, que «&nbsp;le caractère ouvert des économies régionales rend inabordable », faute de pouvoir mesurer les biens et services qui entrent dans une région et en sortent <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 2</a>)</span>. Il calcule donc la valeur ajoutée de 107 secteurs d’activité, région par région, puis en déduit le PIB <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 5</a>)</span>.</p>
+<p>Trois méthodes coexistent, selon l’information disponible dans chaque secteur <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 5</a>)</span>&nbsp;:</p>
+<ul>
+<li>la méthode <strong>ascendante</strong>, qui part des données collectées au niveau local et les agrège&nbsp;: l’agriculture, répartie produit par produit à partir des statistiques du ministère de l’Agriculture, en est l’exemple <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 10</a>)</span>&nbsp;;</li>
+<li>la méthode <strong>descendante</strong>, qui répartit un total national entre les régions à l’aide d’un indicateur, la masse salariale ou la population par exemple <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 12</a> et 16)</span>&nbsp;;</li>
+<li>la méthode <strong>mixte</strong>, qui combine les deux et que l’INS décrit comme «&nbsp;la norme ».</li>
+</ul>
+<p>Le rattachement d’une activité à une région obéit au <strong>principe de résidence</strong>&nbsp;: la valeur ajoutée est attribuée à la région où l’établissement est situé, c’est-à-dire où l’activité est exercée depuis au moins six mois <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 4</a>)</span>. Les impôts nets des subventions, ajoutés aux valeurs ajoutées pour obtenir le PIB, sont répartis au prorata de la valeur ajoutée de chaque région, faute de données régionales <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 6</a>)</span>. Les sources mobilisées sont nombreuses&nbsp;: le répertoire national des entreprises, qui rapproche les fichiers de la direction générale des Impôts et de la Caisse nationale de sécurité sociale, les enquêtes de l’INS et les rapports statistiques de différents organismes <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 7‑8</a>)</span>.</p>
+<p>Deux limites en découlent pour le lecteur. Pour les banques, l’excédent brut d’exploitation et les autres impôts sur la production sont attribués à la capitale, «&nbsp;puisque les sièges sociaux de ces institutions sont tous situés à Tunis », seuls les salaires étant répartis selon les agences ou la masse salariale&nbsp;; l’activité d’assurance est, de même, rattachée aux institutions mères, localisées dans la capitale <span class="citation" data-cites="ins-comptes-regionaux-note-methodologique-2021">(<a href="#ref-ins-comptes-regionaux-note-methodologique-2021" role="doc-biblioref">INS, Les comptes régionaux, note méthodologique, p. 14</a>)</span>. Toute la valeur ajoutée de ces institutions autre que les salaires est ainsi comptée dans le Grand Tunis. Et l’exercice ne peut, selon l’INS, être mené que «&nbsp;tous les trois à cinq ans », compte tenu des données qu’il exige <span class="citation" data-cites="ins-pib-grandes-regions-2021">(<a href="#ref-ins-pib-grandes-regions-2021" role="doc-biblioref">INS, PIB des grandes régions, principaux résultats, p. 3</a>)</span>.</p>
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-ins-pib-grandes-regions-2021" class="csl-entry" role="listitem">
+Institut national de la statistique (2021), Estimation du produit intérieur brut au niveau des grandes régions : principaux résultats <a href="https://ins.tn/sites/default/files/publication/pdf/PIB-REGIONS-INS.pdf">https://ins.tn/sites/default/files/publication/pdf/PIB-REGIONS-INS.pdf</a>.
+</div>
+<div id="ref-ins-cnat-2015" class="csl-entry" role="listitem">
+Institut national de la statistique, Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025</a>.
+</div>
+<div id="ref-ins-comptes-regionaux-note-methodologique-2021" class="csl-entry" role="listitem">
+Institut national de la statistique (2021), Les comptes régionaux. Valeurs ajoutées et PIB par région : concepts, méthodes et sources de données <a href="https://www.ins.tn/sites/default/files-ftp3/files/2021-06/Les%20comptes%20r%C3%A9gionaux%20Tunisiens%20(note%20methodologique).pdf">https://www.ins.tn/sites/default/files-ftp3/files/2021-06/Les%20comptes%20r%C3%A9gionaux%20Tunisiens%20(note%20methodologique).pdf</a>.
+</div>
+<div id="ref-ins-rgph-2024-bilan-demographique" class="csl-entry" role="listitem">
+Institut national de la statistique (2025), Recensement général de la population et de l’habitat 2024 : Bilan démographique <a href="https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Bilan_D%C3%A9mographique.pdf">https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Bilan_D%C3%A9mographique.pdf</a>.
+</div>
+<div id="ref-ins-rgph-2024-population-secteur" class="csl-entry" role="listitem">
+Institut national de la statistique (2025), Recensement général de la population et de l’habitat 2024 : population par secteur, âge et sexe <a href="https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Population_Secteur_Age_Sexe_Dynamique.xlsx">https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Population_Secteur_Age_Sexe_Dynamique.xlsx</a>.
+</div>
+</div>
+</section>
 
 </main> <!-- /main -->
 <!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->

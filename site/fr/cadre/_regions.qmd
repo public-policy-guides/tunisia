@@ -1,10 +1,102 @@
 # Les régions {#sec-cadre-regions}
 
-::: {.callout-note}
-Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
-:::
+Les volumes du guide décrivent des dispositifs nationaux ; beaucoup d'entre eux ont pourtant une géographie, parce que la population, l'activité et la pauvreté ne se répartissent pas également sur le territoire. Ce chapitre donne les deux mesures régionales que publie l'Institut national de la statistique (INS) : la population de chaque gouvernorat au recensement de 2024, et le produit intérieur brut des sept « grandes régions », estimé pour 2013 et 2016. Il présente d'abord les découpages (@sec-cadre-regions-decoupages), puis la population (@sec-cadre-regions-population), le PIB régional (@sec-cadre-regions-pib) et la méthode qui le produit, avec ses limites (@sec-cadre-regions-methode).
 
-Ce chapitre donnera l'agrégat régional : population et activité par gouvernorat. Les dispositifs restent dans leurs volumes : la collectivité dans « Les finances locales », les primes aux zones de développement régional dans « La fiscalité », les offices dans le volume de leur branche.
+Les dispositifs restent dans leurs volumes : la collectivité locale dans « Les finances locales », les primes aux zones de développement régional dans « La fiscalité », les offices régionaux dans le volume de leur branche.
 
-<!-- TODO (documentaliste) : note méthodologique des comptes régionaux de l'INS, à rapatrier ;
-     population par gouvernorat aux recensements. -->
+## Gouvernorats et grandes régions {#sec-cadre-regions-decoupages}
+
+Le **gouvernorat** est la circonscription administrative de premier rang ; le recensement de 2024 en compte vingt-quatre [@ins-rgph-2024-population-secteur]. Le chapitre s'en tient à ce recensement : la comparaison d'un gouvernorat avec les recensements antérieurs exige un territoire constant, qui n'est pas établi ici.
+
+Pour ses comptes régionaux, l'INS regroupe ces gouvernorats en sept **grandes régions**, qu'il appelle aussi « territoires économiques régionaux » [@ins-comptes-regionaux-note-methodologique-2021, p. 3] :
+
+| Grande région | Gouvernorats |
+|---|---|
+| Grand Tunis | Tunis, Ariana, Ben Arous, Manouba |
+| Nord-Est | Nabeul, Bizerte, Zaghouan |
+| Nord-Ouest | Béja, Jendouba, Le Kef, Siliana |
+| Centre-Est | Sousse, Monastir, Mahdia, Sfax |
+| Centre-Ouest | Kairouan, Kasserine, Sidi Bouzid |
+| Sud-Est | Gabès, Médenine, Tataouine |
+| Sud-Ouest | Gafsa, Tozeur, Kébili |
+
+: Les sept grandes régions des comptes régionaux de l'INS et leurs gouvernorats {#tbl-cadre-regions-decoupage}
+
+Source : [@ins-comptes-regionaux-note-methodologique-2021, p. 3].
+
+Ce regroupement est propre aux comptes régionaux. Le classeur du recensement de 2024 range aussi les gouvernorats dans cinq « districts » [@ins-rgph-2024-population-secteur] : c'est un autre découpage, que le guide n'emploie pas ici.
+
+## Où vivent les Tunisiens : la population par gouvernorat en 2024 {#sec-cadre-regions-population}
+
+Le recensement général de la population et de l'habitat de 2024 dénombre 11 972 169 habitants [@ins-rgph-2024-bilan-demographique, p. 7] ; le classeur de l'INS qui ventile la population par secteur, âge et sexe redonne ce total quand on en additionne les lignes par gouvernorat [@ins-rgph-2024-population-secteur]. La @fig-cadre-population-gouvernorats en donne la répartition, puis le regroupement en grandes régions.
+
+```{python}
+#| label: fig-cadre-population-gouvernorats
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import cadre
+import figtools
+figtools.figure_tabs(
+    cadre.vues_population_gouvernorats(), cadre.table_population_gouvernorats(),
+    "cadre-population-gouvernorats",
+    slug="fig_cadre_population_gouvernorats",
+    caption="Population par gouvernorat et par grande région au recensement de 2024 (milliers d'habitants ; % de la population recensée)",
+    note_lecture=(
+        "Somme, par gouvernorat, des lignes du classeur « Population par secteur, âge et sexe » "
+        "du recensement de 2024 ; le total, 11 972 169 habitants, est celui du Bilan "
+        "démographique. La couleur indique la grande région des comptes régionaux de l'INS ; "
+        "les parts du second onglet sont calculées ici."))
+```
+
+**Près de la moitié de la population vit dans le Grand Tunis et le Centre-Est.** Les quatre gouvernorats du Grand Tunis comptent 2 885 040 habitants, soit 24,1 % de la population, et les quatre du Centre-Est 2 859 503, soit 23,9 % ; le Nord-Est en réunit 14,0 %, le Centre-Ouest 13,2 %, le Nord-Ouest 9,8 %, le Sud-Est 9,3 % et le Sud-Ouest 5,8 % (@fig-cadre-population-gouvernorats ; calcul du guide sur [@ins-rgph-2024-population-secteur]). Les gouvernorats les plus peuplés sont Tunis (1 075 306 habitants) et Sfax (1 047 468), suivis de Nabeul (863 172) et de Sousse (762 281) ; les moins peuplés, Kébili (183 201), Tataouine (162 654) et Tozeur (120 036).
+
+<!-- TODO (données) : population par gouvernorat aux recensements de 2014 et de 2004
+     (volumes locaux de tunisia-data, à extraire) et antérieurs, à territoire constant ;
+     estimations annuelles de l'INS par gouvernorat. -->
+
+## Où se crée la richesse : le PIB des grandes régions, 2013 et 2016 {#sec-cadre-regions-pib}
+
+En juin 2021, l'INS publie une estimation du PIB de chaque grande région, pour deux années, 2013 et 2016. Il la présente comme une réponse à la décentralisation : la Constitution de 2014 prévoit « un rééquilibrage des pouvoirs au bénéfice des collectivités locales », d'où « une demande accrue pour une information statistique plus riche sur les régions » [@ins-pib-grandes-regions-2021, p. 2]. Le **PIB régional** y est défini comme la valeur des biens et services, marchands et non marchands, produits dans une région au cours d'une année, la somme des PIB régionaux étant égale au PIB national [@ins-pib-grandes-regions-2021, p. 2].
+
+```{python}
+#| label: fig-cadre-pib-regions
+#| echo: false
+#| output: asis
+figtools.figure_tabs(
+    cadre.vues_pib_regions(), cadre.table_pib_regions(),
+    "cadre-pib-regions",
+    slug="fig_cadre_pib_regions",
+    caption="PIB des sept grandes régions, 2013 et 2016 (% du PIB national), PIB par habitant en 2016 (dinars) et taux de pauvreté en 2015 (%)",
+    note_lecture=(
+        "PIB nominal de chaque région rapporté au PIB national, tel que l'INS l'imprime ; les "
+        "comptes nationaux sous-jacents sont ceux de la base 1997, et les parts ne se rapportent "
+        "pas au PIB en base 2015. Le trait vertical du second onglet marque la moyenne "
+        "nationale, 7 943 dinars par habitant en 2016. Les taux de pauvreté sont ceux de 2015, "
+        "imprimés par l'INS dans la même publication."))
+```
+
+**Trois régions du littoral produisent près des trois quarts du PIB.** En 2016, le Grand Tunis en produit 35,9 %, le Centre-Est 23,8 % et le Nord-Est 13,5 % ; les deux régions de l'Ouest, Centre-Ouest et Nord-Ouest, 7,3 % et 7,2 % ; le Sud-Est 7,8 % et le Sud-Ouest 4,5 % [@ins-pib-grandes-regions-2021, tableau 1, p. 3]. Entre 2013 et 2016, la part du Grand Tunis augmente de 1,6 point et celle du Centre-Est recule de 2,3 points ; celle du Sud-Est recule de 1,7 point, son PIB nominal passant de 7 125,3 à 7 011,7 millions de dinars (@fig-cadre-pib-regions). L'INS rattache ce recul à l'extraction d'hydrocarbures, « en dégradation continue depuis 2011, ce qui explique que la contribution de la région Sud-Est dans la valeur ajoutée des industries non manufacturières a baissé en 2016 par rapport à 2013 » : de 24,3 % à 16,0 % [@ins-pib-grandes-regions-2021, p. 5-6].
+
+**Le PIB par habitant va du simple à près du triple.** En 2016, il atteint 11 780 dinars dans le Grand Tunis et 7 952 dans le Centre-Est, pour une moyenne nationale de 7 943 dinars ; il descend à 5 503 dinars dans le Nord-Ouest et à 4 472 dans le Centre-Ouest [@ins-pib-grandes-regions-2021, tableau 8, p. 9]. L'INS mesure le rapport entre les deux régions extrêmes à 3 en 2013 et à 2,6 en 2016, ce qu'il lit comme « une légère réduction des inégalités durant les trois années séparant les deux exercices » [@ins-pib-grandes-regions-2021, p. 8]. Le même tableau place en regard le taux de pauvreté de 2015 : 5,3 % dans le Grand Tunis, 28,4 % dans le Nord-Ouest, 30,8 % dans le Centre-Ouest ; l'INS note que les régions au PIB par habitant le plus élevé sont aussi celles où la pauvreté est la plus faible, « même si cette relation n'est pas totalement linéaire » : le Sud-Est, au PIB par habitant un peu supérieur à celui du Sud-Ouest, a un taux de pauvreté un peu plus élevé, ce que l'INS juge « probablement dû au fait que l'extraction d'hydrocarbures génère relativement peu d'emplois et de revenus distribués localement » [@ins-pib-grandes-regions-2021, p. 8-9].
+
+Ces chiffres n'ont que deux années et sont calculés dans la base 1997 des comptes nationaux : le total national de 2013, 75 144,1 millions de dinars, est le PIB de cette base ; celui de 2016, 89 789,2 millions, s'en écarte de 3,0 millions [@ins-pib-grandes-regions-2021, tableau 1, p. 3 ; @ins-cnat-2015, éd. 2013-2017]. Aucun PIB régional n'est publié en base 2015, où le PIB national de 2016 vaut 95 286,9 millions de dinars [@ins-cnat-2015, éd. 2015-2020] : les parts régionales ne se rapportent donc pas aux PIB nationaux en base 2015 utilisés ailleurs dans le guide. Aucune estimation n'existe non plus par gouvernorat.
+<!-- RECHERCHE rech-cadre-pib-regional-recent : PIB régional publié après 2016 (voir docs/notes/sources-volume-cadre.md ; fiche à créer dans docs/recherches.yml) -->
+
+<!-- TODO (documentaliste) : expliquer l'écart de 3,0 millions de dinars entre le PIB national
+     de 2016 de la publication régionale (89 789,2) et l'édition 2013-2017 en base 1997
+     (89 792,2) ; nom et date de l'enquête dont viennent les taux de pauvreté de 2015. -->
+
+## Comment le PIB régional est mesuré {#sec-cadre-regions-methode}
+
+Les comptes régionaux sont, selon l'INS, « une adaptation régionale des comptes nationaux » : mêmes concepts, mêmes principes, pour que la somme des régions refasse le pays [@ins-comptes-regionaux-note-methodologique-2021, p. 3]. Mais le dispositif de calcul diffère. L'INS écarte l'approche par la demande, que « le caractère ouvert des économies régionales rend inabordable », faute de pouvoir mesurer les biens et services qui entrent dans une région et en sortent [@ins-pib-grandes-regions-2021, p. 2]. Il calcule donc la valeur ajoutée de 107 secteurs d'activité, région par région, puis en déduit le PIB [@ins-comptes-regionaux-note-methodologique-2021, p. 5].
+
+Trois méthodes coexistent, selon l'information disponible dans chaque secteur [@ins-comptes-regionaux-note-methodologique-2021, p. 5] :
+
+- la méthode **ascendante**, qui part des données collectées au niveau local et les agrège : l'agriculture, répartie produit par produit à partir des statistiques du ministère de l'Agriculture, en est l'exemple [@ins-comptes-regionaux-note-methodologique-2021, p. 10] ;
+- la méthode **descendante**, qui répartit un total national entre les régions à l'aide d'un indicateur, la masse salariale ou la population par exemple [@ins-comptes-regionaux-note-methodologique-2021, p. 12 et 16] ;
+- la méthode **mixte**, qui combine les deux et que l'INS décrit comme « la norme ».
+
+Le rattachement d'une activité à une région obéit au **principe de résidence** : la valeur ajoutée est attribuée à la région où l'établissement est situé, c'est-à-dire où l'activité est exercée depuis au moins six mois [@ins-comptes-regionaux-note-methodologique-2021, p. 4]. Les impôts nets des subventions, ajoutés aux valeurs ajoutées pour obtenir le PIB, sont répartis au prorata de la valeur ajoutée de chaque région, faute de données régionales [@ins-comptes-regionaux-note-methodologique-2021, p. 6]. Les sources mobilisées sont nombreuses : le répertoire national des entreprises, qui rapproche les fichiers de la direction générale des Impôts et de la Caisse nationale de sécurité sociale, les enquêtes de l'INS et les rapports statistiques de différents organismes [@ins-comptes-regionaux-note-methodologique-2021, p. 7-8].
+
+Deux limites en découlent pour le lecteur. Pour les banques, l'excédent brut d'exploitation et les autres impôts sur la production sont attribués à la capitale, « puisque les sièges sociaux de ces institutions sont tous situés à Tunis », seuls les salaires étant répartis selon les agences ou la masse salariale ; l'activité d'assurance est, de même, rattachée aux institutions mères, localisées dans la capitale [@ins-comptes-regionaux-note-methodologique-2021, p. 14]. Toute la valeur ajoutée de ces institutions autre que les salaires est ainsi comptée dans le Grand Tunis. Et l'exercice ne peut, selon l'INS, être mené que « tous les trois à cinq ans », compte tenu des données qu'il exige [@ins-pib-grandes-regions-2021, p. 3].
