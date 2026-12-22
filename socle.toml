@@ -117,3 +117,7 @@ generateurs = ["prestations", "retraites", "marche_travail", "cotisations", "bar
 # établissements en 0.133, la pénalité de retard, les chapitres V à VII et les parkings en 0.134.
 versions_minimales = { circulaire_42 = [0, 157], douane = [0, 156], finances_locales = [0, 134], sante = [0, 147] }
 sorties = ["site", "data/seriescache"]
+
+[verifier]
+# Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
+working_notes_blocking = true
