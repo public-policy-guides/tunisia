@@ -25,11 +25,15 @@ import figtools
 figtools.figure_tabs(
     ech.vues_echanges(), ech.table_echanges(), "echanges-rapprochement",
     slug="fig_echanges_familles",
-    caption="Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, 2005-2025 (millions de dinars courants)",
+    caption="Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, 2005-2025 (millions de dinars courants et % du PIB)",
     note_lecture=(
         "Chaque courbe est une famille de chiffres, avec son périmètre. La balance des paiements compte "
         "le travail à façon net, en service ; la douane et les comptes nationaux l'enregistrent en brut. "
-        "L'onglet « Données » donne l'écart de chaque chiffre aux comptes nationaux de même périmètre."))
+        "L'onglet « Données » donne l'écart de chaque chiffre aux comptes nationaux de même périmètre. "
+        "Les onglets « % du PIB » rapportent chaque montant au PIB aux prix courants de la base des "
+        "comptes nationaux de la même année : base 1997 de 2005 à 2014, base 2015 de 2015 à 2025 ; "
+        "la douane et la balance des paiements, qui n'ont pas de base, prennent le même dénominateur. "
+        "Les courbes sont coupées au changement de base (trait vertical), sans raccord."))
 ```
 
 **La douane et les biens des comptes nationaux se suivent de près.** En 2023, les exportations de biens sont de 62 077,3 millions de dinars selon la douane et de 62 793,6 selon les comptes nationaux [@ins-cnat-2015 ; @ins-annuaire]. Sur la base 1997 des comptes, de 2006 à 2014, l'écart entre les deux familles reste dans 0,3 % ; en base 2015, les importations des comptes dépassent la douane de 1,8 % à 3,5 % selon l'année, les exportations de 0,2 % à 1,8 % (@fig-echanges-familles, onglet « Données »). L'année 2005, tirée de l'édition 2005-2009 des comptes, fait exception : les comptes y dépassent la douane de 11 % à l'importation et de 7 % à l'exportation, sans explication dans les sources lues.
@@ -47,14 +51,17 @@ L'*Annuaire statistique* de l'INS ventile chaque année, dans son tableau « Év
 figtools.figure_tabs(
     ech.vues_commerce_regime(), ech.table_commerce_regime(), "echanges-commerce-regime",
     slug="fig_echanges_regimes",
-    caption="Exportations, importations et solde des échanges de biens, par régime, 1998-2023 (milliards de dinars courants)",
+    caption="Exportations, importations et solde des échanges de biens, par régime, 1998-2023 (milliards de dinars courants et % du PIB)",
     note_lecture=(
         "Statistiques douanières de l'INS, Annuaire statistique, tableau 14.2 ; pour chaque année, la "
         "dernière édition qui l'imprime. Chaque courbe est tracée en deux segments : les années 2004 et "
         "2005 ont été révisées par les éditions suivantes sur le seul régime off shore (+2 à +4 %), et "
         "les années 1998 à 2003 ne figurent dans aucune édition postérieure à cette révision ; le trait "
         "vertical marque la coupure. Le solde (exportations − importations) est calculé ici. L'onglet "
-        "« Données » donne aussi la part du régime off shore, calculée ici."))
+        "« Données » donne aussi la part du régime off shore, calculée ici. L'onglet « Part du PIB » "
+        "rapporte chaque flux au PIB aux prix courants de l'INS, base 1997 de 1998 à 2009 et base 2015 "
+        "de 2010 à 2023, convention de segment du volume ; les courbes y sont aussi coupées en 2010, "
+        "sans raccord."))
 ```
 
 **Le régime off shore exporte plus qu'il n'importe ; le régime général importe plus qu'il n'exporte.** En 1998, le régime off shore exporte 4 402,4 millions de dinars et importe 3 224,3 ; le régime général exporte 2 115,9 millions et importe 6 265,2 [@ins-annuaire]. En 2023, le premier exporte 43 705,7 millions et importe 25 739,0 ; le second exporte 18 371,6 millions et importe 53 407,3 [@ins-annuaire]. Le solde des échanges de biens, déficitaire de 17 069,0 millions de dinars en 2023, résulte donc d'un excédent de 17 966,7 millions du régime off shore et d'un déficit de 35 035,7 millions du régime général (calculs du guide, @fig-echanges-regimes, troisième onglet).

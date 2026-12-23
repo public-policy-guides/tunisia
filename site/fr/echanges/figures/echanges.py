@@ -50,15 +50,70 @@ def _vue(flux: str) -> plt.Figure:
     return fig
 
 
+def donnees_pib():
+    """`donnees()` avec le PIB courant de la même base que le chiffre : les comptes nationaux
+    au PIB de la base qu'imprime leur édition (base 1997 jusqu'en 2014, base 2015 ensuite) ; la
+    douane et la balance des paiements, qui n'ont pas de base, au PIB de la base des comptes
+    nationaux de la même année, pour que les trois familles d'une année partagent un dénominateur."""
+    import re
+    d = donnees().copy()
+    cache = pd.read_csv(PIB_CACHE)
+    par_base = {(b, int(a)): float(v) for b, a, v in zip(cache["base"], cache["annee"], cache["pib_MD"])}
+    base_cn = {}
+    for a, src in zip(d["annee"], d["source"]):
+        m = re.search(r"\((base \d{4})\)", src)
+        if m:
+            base_cn[int(a)] = m.group(1)
+    bases, pibs = [], []
+    for a in d["annee"]:
+        b = base_cn.get(int(a))
+        v = par_base.get((b, int(a)))
+        bases.append(b if v is not None else None)
+        pibs.append(v)
+    d["base_pib"], d["pib_md"] = bases, pibs
+    d["pct_pib"] = [round(100 * x / p, 1) if p else None for x, p in zip(d["valeur_md"], d["pib_md"])]
+    return d
+
+
+def _vue_pib(flux: str) -> plt.Figure:
+    """Part du PIB, un segment par base du PIB : aucun trait ne relie deux bases."""
+    figtools.apply_lang_font()
+    d = donnees_pib().dropna(subset=["pct_pib"])
+    fig, ax = plt.subplots(figsize=(8.8, 4.6))
+    for per, lib, couleur, style in PERIMETRES:
+        s = d[(d["flux"] == flux) & (d["perimetre"] == per)].sort_values("annee")
+        premier = True
+        for _b, g in s.groupby("base_pib", sort=False):
+            g = g.sort_values("annee")
+            ax.plot(g["annee"], g["pct_pib"], style, marker="o", ms=3, color=couleur,
+                    label=figtools.fig_text(lib) if premier else None)
+            premier = False
+    ax.axvline(2014.5, color=GRIS, ls=":", lw=0.9)
+    ax.annotate(figtools.fig_text("PIB base 1997 | base 2015"), xy=(2014.5, ax.get_ylim()[1]), xytext=(4, -10),
+                textcoords="offset points", fontsize=7.5, color=GRIS)
+    ax.set_title(figtools.fig_text(f"{flux.capitalize()} selon trois familles de chiffres, en part du PIB"), fontsize=10.5)
+    ax.set_ylabel(figtools.fig_text("% du PIB courant de la même base"), fontsize=9)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.tick_params(labelsize=8)
+    ax.xaxis.get_major_locator().set_params(integer=True)
+    ax.legend(fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=2, frameon=False)
+    fig.tight_layout()
+    return fig
+
+
 def vues_echanges():
-    return [("Exportations", _vue("exportations")), ("Importations", _vue("importations"))]
+    return [("Exportations", _vue("exportations")), ("Importations", _vue("importations")),
+            ("Exportations, % du PIB", _vue_pib("exportations")), ("Importations, % du PIB", _vue_pib("importations"))]
 
 
 def table_echanges():
-    d = donnees()
-    return d[["annee", "flux", "source", "perimetre", "valeur_md", "ecart_pct", "note"]].rename(
+    d = donnees_pib()
+    return d[["annee", "flux", "source", "perimetre", "valeur_md", "ecart_pct", "base_pib", "pib_md", "pct_pib",
+              "note"]].rename(
         columns={"annee": "Année", "flux": "Flux", "source": "Source", "perimetre": "Périmètre",
-                 "valeur_md": "Valeur (MD)", "ecart_pct": "Écart aux comptes nationaux (%)", "note": "Note"})
+                 "valeur_md": "Valeur (MD)", "ecart_pct": "Écart aux comptes nationaux (%)",
+                 "base_pib": "Base du PIB", "pib_md": "PIB courant (MD)", "pct_pib": "% du PIB (calculé)",
+                 "note": "Note"})
 
 
 # =====================================================================================
@@ -195,18 +250,63 @@ def _regime_soldes() -> plt.Figure:
     return fig
 
 
+def commerce_regime_pib() -> pd.DataFrame:
+    """`commerce_regime()` avec le PIB du segment de base (`pib_par_base`) et les parts du PIB."""
+    c = commerce_regime().copy()
+    pib = pib_par_base()
+    c["base_pib"] = [pib.get(int(a), (None, None))[0] for a in c["annee"]]
+    c["pib_md"] = [pib.get(int(a), (None, None))[1] for a in c["annee"]]
+    for col in ("ensemble", "regime_general", "regime_off_shore"):
+        c[f"{col}_pct"] = [round(100 * v / p, 1) if p else None for v, p in zip(c[f"{col}_md"], c["pib_md"])]
+    return c
+
+
+def _regime_pib() -> plt.Figure:
+    figtools.apply_lang_font()
+    c = commerce_regime_pib().dropna(subset=["pib_md"]).sort_values("annee")
+    a = sorted(c["annee"].astype(int).unique())
+    coupures = [(1998, 2003), (2004, 2009), (2010, 2023)]  # révision de 2004 ; base du PIB en 2010
+    courbes, couleurs, styles = {}, [], []
+    for flux, ls in (("exportations", "-"), ("importations", "--")):
+        for reg, col, coul in (("régime général", "regime_general_pct", C_GEN),
+                               ("régime off shore", "regime_off_shore_pct", C_OFF)):
+            s = c[c["flux"] == flux].set_index("annee")[col]
+            v = [s.get(x) for x in a]
+            for i, (d0, d1) in enumerate(coupures):
+                courbes[f"{flux}, {reg}" if i == 0 else f"_{flux}{reg}{i}"] = _seg(a, v, d0, d1)
+                couleurs.append(coul)
+                styles.append(ls)
+    fig = figure_series(a, courbes, xlabel="", ylabel=figtools.fig_text("% du PIB courant"))
+    ax = fig.axes[0]
+    for ligne, coul, ls in zip(ax.lines, couleurs, styles):
+        ligne.set_color(coul)
+        ligne.set_linestyle(ls)
+    vis = [l for l in ax.lines if not l.get_label().startswith("_")]
+    ax.legend(vis, [l.get_label() for l in vis], frameon=False, fontsize="small",
+              loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=2)
+    ax.spines[["top", "right"]].set_visible(False)
+    _vline(ax, 2003.5, "révision de 2004")
+    _vline(ax, 2009.5, "PIB base 2015")
+    fig.tight_layout()
+    return fig
+
+
 def vues_commerce_regime():
     return [("Exportations", _regime_flux("exportations")), ("Importations", _regime_flux("importations")),
-            ("Solde (exportations − importations)", _regime_soldes())]
+            ("Solde (exportations − importations)", _regime_soldes()), ("Part du PIB", _regime_pib())]
 
 
 def table_commerce_regime() -> pd.DataFrame:
-    c = commerce_regime()
+    c = commerce_regime_pib()
     return c[["annee", "flux", "ensemble_md", "regime_general_md", "regime_off_shore_md",
-              "part_off_shore_pct", "edition"]].rename(columns={
+              "part_off_shore_pct", "base_pib", "pib_md", "ensemble_pct", "regime_general_pct",
+              "regime_off_shore_pct", "edition"]].rename(columns={
         "annee": "Année", "flux": "Flux", "ensemble_md": "Ensemble (MD)",
         "regime_general_md": "Régime général (MD)", "regime_off_shore_md": "Régime off shore (MD)",
-        "part_off_shore_pct": "Part off shore (%, calculée)", "edition": "Édition de l'annuaire"})
+        "part_off_shore_pct": "Part off shore (%, calculée)", "base_pib": "Base du PIB",
+        "pib_md": "PIB courant (MD)", "ensemble_pct": "Ensemble (% du PIB, calculé)",
+        "regime_general_pct": "Régime général (% du PIB, calculé)",
+        "regime_off_shore_pct": "Régime off shore (% du PIB, calculé)", "edition": "Édition de l'annuaire"})
 
 
 # --- Solde courant ----------------------------------------------------------------------
