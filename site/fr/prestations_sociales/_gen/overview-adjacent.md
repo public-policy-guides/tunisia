@@ -7,6 +7,6 @@
 | Les organismes, leurs comptes et leur budget | [« Les caisses de sécurité sociale »](../caisses/index.html) |
 | Les subventions aux prix des produits de base, des carburants et du transport | [« La compensation »](../compensation/index.html) |
 | La contribution au Fonds national d'amélioration de l'habitat, adossée à la taxe sur les immeubles bâtis | [« Les finances locales », chapitre « Les impôts sur les immeubles »](../finances_locales/_impots_immeubles.html#sec-fl-immeubles) |
-| Statut, capital et comptes des sociétés et agences publiques du logement | [« Le logement et la construction », chapitre « Les entreprises publiques de l'habitat et de l'équipement »](../logement/_habitat.html#sec-ep-habitat) |
+| Statut, capital et comptes des sociétés et agences publiques du logement | [« Le logement et la construction », chapitre « Le foncier et la promotion immobilière »](../logement/_promotion_immobiliere.html#sec-logement-promotion) |
 
 : Les sujets voisins et le volume qui les documente {#tbl-prestations-sociales-adjacent .tableau-prose}

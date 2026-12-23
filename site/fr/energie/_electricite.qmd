@@ -1,0 +1,187 @@
+# La Société tunisienne de l'électricité et du gaz (STEG) {#sec-ep-steg .domicile-unique}
+
+**La STEG, établissement public créé en 1962 pour gérer l'électricité et le gaz nationalisés, a des capitaux propres négatifs à la fin de chaque exercice depuis 2017, sauf 2021, et ses passifs passent de 6 624,0 MD fin 2013 à 17 994,5 MD fin 2023.**
+
+```{python}
+#| label: fig-ep-steg-comptes
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "steg_comptes",
+    caption=("Comptes publiés de la STEG, exercices 2013-2023, en millions de dinars courants. "
+             "Source : STEG, états financiers [@steg-ef-2014, p. 11 et 13 ; @steg-ef-2015, "
+             "p. 13 et 15 ; @steg-ef-2016, p. 11 et 13 ; @steg-ef-2017, p. 13 et 15 ; "
+             "@steg-ef-2018, p. 13 et 16 ; @steg-ef-2019, p. 9 et 11 ; @steg-ef-2020, p. 19 et "
+             "21 ; @steg-ef-2021, p. 11 et 13 ; @steg-ef-2022, p. 7 et 9 ; @steg-ef-2023, p. 7 "
+             "et 9]"),
+    note_lecture=(
+        "Chaque exercice est lu dans les états financiers de l'exercice, 2013 dans la colonne "
+        "de comparaison de ceux de 2014. Jusqu'en 2014, la subvention d'exploitation comprend "
+        "la subvention indirecte sur le gaz (trait pointillé) ; elle est nulle en 2016. Le "
+        "résultat après modifications comptables (losange) n'est imprimé que pour 2015, 2017 "
+        "et 2021 à 2023. Les passifs sont hors capitaux propres ; leurs deux composantes "
+        "tracées sont les emprunts non courants et les concours bancaires, le reste de la "
+        "barre étant les autres passifs."),
+)
+```
+
+```{python}
+#| label: fig-ep-steg-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "steg_va",
+    caption=("Valeur ajoutée brute de la STEG et valeur ajoutée par agent, exercices 2014-2023. "
+             "La valeur ajoutée est lue à la ligne « Valeur ajoutée brute » du schéma des soldes "
+             "intermédiaires de gestion des états financiers, en millions de dinars courants ; la "
+             "valeur ajoutée par agent la rapporte à l'effectif de fin d'exercice."),
+    note_lecture=(
+        "La valeur ajoutée est lue directement au schéma des soldes intermédiaires de gestion "
+        "(niveau de preuve A) ; elle comprend la subvention d'exploitation, portée en production "
+        "au sens de ce schéma, d'où la forte hausse à partir de 2021 (voir la subvention portée à "
+        "ses comptes, @fig-ep-steg-comptes). La valeur ajoutée par agent n'est tracée que pour les "
+        "exercices où l'effectif de fin d'année est publié par le ministère des Finances "
+        "(2017-2023)."),
+)
+```
+
+- **Ce que la loi lui confie.** [Le décret-loi de 1962](#r-ep-steg-1962) nationalise la production, le transport, la distribution, l'importation et l'exportation de l'électricité et du gaz combustible ; la production, le transport, l'importation et l'exportation du gaz naturel et le gaz liquéfié en sont exclus. Il en confie la gestion à la STEG, établissement public à caractère industriel et commercial. Ses tarifs sont établis pour lui permettre « de faire face à toutes ses charges d'exploitation » et de contribuer aux dépenses d'extension du réseau.
+- **Une subvention d'exploitation inscrite à ses comptes.** L'état de résultat de la STEG porte une subvention d'exploitation : 2 323,1 MD en 2014, aucune en 2016, 1 200,0 MD en 2018, 4 707,4 MD en 2022 et 4 030,1 MD en 2023. Les montants d'avant 2015 ne se comparent pas aux suivants : jusqu'en 2014, la ligne comprend la subvention indirecte, le gaz que la STEG reçoit à un prix de cession administré étant porté en produit ; à partir de 2015, elle achète son gaz au prix mondial ([« La compensation », 2015](../compensation/_electricite_gaz.html#sec-compensation-eg-2015)). Ce que cette subvention compense, et sa répartition entre les consommateurs, sont exposés dans le volume [« La compensation »](../compensation/_electricite_gaz.html#sec-compensation-eg-lien).
+- **Les modifications comptables de 2021 et de 2022.** Le résultat net de 2021 est de −42,7 MD ; après les « effets des modifications comptables », il est de +3 469,6 MD, et les capitaux propres redeviennent positifs, à 1 201,9 MD. En 2022, le résultat après modifications est de −2 716,1 MD, pour un résultat net de −381,2 MD.
+- **Une dette surtout bancaire.** D'après la fiche du ministère des Finances, la dette de la STEG est de 12 900,1 MD fin 2020, dont 8 701,8 MD envers les banques, 955,2 MD envers d'autres entreprises publiques et 145,5 MD envers l'État. L'effectif passe de 12 031 agents en 2018 à 13 979 en 2023, chiffre provisoire (@fig-ep-steg-fiches).
+
+:::: {.chronologie-repliable titre="STEG : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, subvention d'exploitation, effectif), et texte fondateur de 1962"}
+
+```{python}
+#| label: fig-ep-steg-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "steg_fiches",
+    caption=("STEG d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 64 ; @minfin-ep-2024, p. 92 ; "
+             "@minfin-ep-2025, p. 70]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "provisoire (hachures). La dette totale n'est imprimée que par l'édition LF 2022, le "
+        "total des passifs que par les éditions LF 2024 et LF 2025 : ce sont deux grandeurs "
+        "différentes. Le résultat net est celui d'avant modifications comptables. L'édition "
+        "LF 2024 imprime ses montants en millions de dinars entiers. Toutes les valeurs "
+        "imprimées, édition par édition, sont dans les tableaux qui suivent."),
+)
+```
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("steg", ("LF2022",),
+    caption=("STEG, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020. Source : ministère des Finances "
+             "[@minfin-ep-2022, p. 64]"),
+    tbl_id="tbl-ep-steg-fiche-a")
+ge.tableau_fiche_detail("steg", ("LF2024", "LF2025"),
+    caption=("STEG, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023. "
+             "L'édition LF 2024 imprime ses montants en millions de dinars entiers ; elle donne "
+             "pour 2022, chiffre provisoire, le même total de 15 753 MD au passif et à l'actif, "
+             "pour 37 MD de fonds propres. Source : ministère des Finances [@minfin-ep-2024, "
+             "p. 92 ; @minfin-ep-2025, p. 70]"),
+    tbl_id="tbl-ep-steg-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-steg-1962}[3 avril 1962]{.insecable} pour la nationalisation, « à dater de la promulgation » (art. 1^er^) ; [5 avril 1962]{.insecable} pour le reste : *Journal officiel* du 3 avril 1962, exécutoire un jour franc après sa parution | décret-loi n° 62-8 du 3 avril 1962 [@dl62-8-steg, art. 1^er^ à 4 et 6, p. 363-364] | production, transport, distribution, importation et exportation de l'électricité et du gaz combustible nationalisés (art. 1^er^), sauf la production, le transport, l'importation et l'exportation du gaz naturel, le gaz liquéfié et les installations des entreprises dont ce n'est pas l'activité principale (art. 2) ; gestion confiée à la « Société tunisienne de l'électricité et du gaz », établissement public à caractère industriel et commercial, soumise au droit commun en matière fiscale ; gestion conduite « de façon à lui permettre d'une part de faire face à toutes ses charges d'exploitation et d'autre part de contribuer dans une mesure raisonnable aux dépenses nécessitées par l'extension du réseau », tarifs établis en conséquence ; recours au crédit pour ses besoins courants (art. 3) ; objet : production, transport, distribution, importation et exportation de l'électricité et du gaz combustible, pour en assurer « à titre exclusif le développement dans l'intérêt National » (art. 4) ; apport par l'État des biens des entreprises nationalisées (art. 6) | mise en place |
+
+: Le texte fondateur de la STEG {#tbl-ep-registre-steg}
+
+::::
+
+::::: {.chronologie-repliable titre="La STEG : source"}
+
+La source est le rapport sur les entreprises publiques que le ministère des Finances joint au projet de loi de finances : la fiche de l'entreprise, exercices 2018 à 2023, en trois éditions. Le dernier exercice de chaque édition y est provisoire, estimé ou probable, et l'édition suivante le révise souvent. Les comptes que l'entreprise publie elle-même, ses états financiers, forment une seconde source, lue sans être raccordée à la première.
+
+:::::
+
+## Les rapports annuels en ligne {#sec-ep-steg-rapports}
+
+- **Un rapport annuel ou d'activité pour chaque exercice de 2005 à 2025.** Le site de la STEG les porte tous [@steg-ra-2005 ; @steg-ra-2006 ; @steg-ra-2007 ; @steg-ra-2008 ; @steg-ra-2009 ; @steg-ra-2010 ; @steg-ra-2011 ; @steg-ra-2012 ; @steg-ra-2013 ; @steg-ra-2014 ; @steg-ra-2015 ; @steg-ra-2016 ; @steg-ra-2017 ; @steg-ra-2018 ; @steg-ra-2019 ; @steg-ra-2020 ; @steg-ra-2021 ; @steg-ra-2022 ; @steg-ra-2023 ; @steg-ra-2024 ; @steg-ra-2025]. Les rapports de 2005 à 2012 portent le rapport général de l'auditeur externe [@steg-ra-2005, p. 62 ; @steg-ra-2006, p. 59 ; @steg-ra-2007, p. 58 ; @steg-ra-2008, p. 62 ; @steg-ra-2009, p. 61-62 ; @steg-ra-2010, p. 63-64 ; @steg-ra-2011, p. 64-66 ; @steg-ra-2012, p. 74-76] ; ceux de 2013 à 2025 se terminent sur les états financiers, sans rapport.
+- **Des états financiers de 2014 à 2023 seulement.** Dix exercices sont en ligne [@steg-ef-2014 ; @steg-ef-2015 ; @steg-ef-2016 ; @steg-ef-2017 ; @steg-ef-2018 ; @steg-ef-2019 ; @steg-ef-2020 ; @steg-ef-2021 ; @steg-ef-2022 ; @steg-ef-2023]. Aucun fichier d'états financiers complet, avec notes, n'est en ligne pour 2005 à 2013 (les rapports annuels de ces années portent seulement le bilan, l'état de résultat et l'état des flux) ; le rapport de l'auditeur externe de 2013 manque.
+- **Le rapport de l'auditeur externe dans huit de ces dix fichiers.** Il suit les états de 2014 à 2021 [@steg-ef-2014, p. 48-50 ; @steg-ef-2015, p. 52-55 ; @steg-ef-2016, p. 48-51 ; @steg-ef-2017, p. 50-54 ; @steg-ef-2018, p. 56-61 ; @steg-ef-2019, p. 46-51 ; @steg-ef-2020, p. 3-8 ; @steg-ef-2021, p. 51-57]. Les fichiers de 2022 et de 2023 se terminent sur l'annexe fiscale, sans rapport [@steg-ef-2022, p. 48 ; @steg-ef-2023, p. 47].
+
+## L'opinion des commissaires aux comptes {#sec-ep-steg-cac}
+
+**Le réviseur légal de la STEG, que le sommaire des états financiers appelle « auditeur externe », émet une opinion sans réserve sur les états financiers de 2005 à 2011, une opinion « à l'exception de ce qui a été cité précédemment » en 2012, puis une opinion avec réserves chaque année de 2014 à 2021 ; le rapport de 2013 n'est pas en ligne. L'inventaire physique des immobilisations et l'évaluation du patrimoine transféré en 1962 font l'objet d'une réserve dans les huit rapports de 2014 à 2021.** [@steg-ra-2005, p. 62 ; @steg-ra-2006, p. 59 ; @steg-ra-2007, p. 58 ; @steg-ra-2008, p. 62 ; @steg-ra-2009, p. 62 ; @steg-ra-2010, p. 63-64 ; @steg-ra-2011, p. 64-66 ; @steg-ra-2012, p. 74-76 ; @steg-ef-2014, p. 48-50 ; @steg-ef-2015, p. 52-55 ; @steg-ef-2016, p. 48-51 ; @steg-ef-2017, p. 50-54 ; @steg-ef-2018, p. 56-61 ; @steg-ef-2019, p. 46-51 ; @steg-ef-2020, p. 3-8 ; @steg-ef-2021, p. 51-57]
+
+- **2005 à 2011 : aucune réserve.** Les rapports de 2005 à 2009 n'ont pas de paragraphe d'observation ; ils sont du cabinet GEM, datés du 16 mai 2006 au 10 mai 2010 [@steg-ra-2005, p. 62 ; @steg-ra-2006, p. 59 ; @steg-ra-2007, p. 58 ; @steg-ra-2008, p. 62 ; @steg-ra-2009, p. 62]. Le cabinet CMC signe ceux de 2010 à 2012. En 2010, l'observation porte sur 28 309 milliers de dinars de corrections d'erreurs portées au débit des résultats reportés : 27 482 milliers de dinars de provision pour indemnités de départ à la retraite, comptabilisée pour la première fois selon les normes internationales, et 827 milliers de dinars d'amortissements des coûts de démantèlement, les états de 2009 n'étant pas retraités [@steg-ra-2010, p. 64]. En 2011, elle porte sur 62 millions de dinars de déficits vendeurs de gaz déduits des coûts d'achats, que la STEG, l'ETAP et BGT n'ont pas encore réglés [@steg-ra-2011, p. 65].
+- **2012 : une opinion avec exception.** Le rapport du 4 juillet 2013 suit un premier rapport sur des états arrêtés de nouveau le 23 mai 2013 : les capitaux propres d'ouverture sont ajustés à la baisse de 67 millions de dinars (changement de méthode pour les coûts d'exploitation des compteurs, disjoncteurs et transformateurs), et la justification de comptes de liquidités, de fournisseurs et de tiers est finalisée. L'opinion est exprimée « à l'exception de ce qui a été cité précédemment ». Les observations portent sur les déficits vendeurs de gaz, l'inventaire physique des immobilisations non réalisé et le rapprochement des soldes clients [@steg-ra-2012, p. 74-76].
+- **2013 : aucun rapport en ligne.** Le rapport annuel de 2013 se termine sur les états financiers, sans rapport de l'auditeur externe [@steg-ra-2013].
+- **2014 et 2015 : deux réserves.** La première porte sur les immobilisations corporelles. La structure interne chargée de l'inventaire physique, créée le 1^er^ août 2014, n'a pas encore commencé ses travaux dans le rapport de 2014 ; dans celui de 2015, elle les a entamés sur un planning de cinq ans, sans rapport qui rapproche leurs résultats de la comptabilité. La commission d'apurement n'a pas évalué le patrimoine immobilier transféré à la STEG en 1962, et la société n'a pas les titres de propriété de 33 % des lots ; en 2015, ces terrains sont inscrits à l'actif pour 28 172 KDT. Le coût de démantèlement est amorti sur une durée supérieure à celle des immobilisations [@steg-ef-2014, p. 49 ; @steg-ef-2015, p. 53]. La seconde porte sur la rubrique « Clients, avances reçues » : 168 737 KDT fin 2014 et 174 783 KDT fin 2015 de sommes en instance d'affectation, contributions de clients non imputées aux capitaux propres et travaux non facturés [@steg-ef-2014, p. 49 ; @steg-ef-2015, p. 53]. Les observations portent sur la consolidation des déficits vendeurs du gaz de Miskar et d'Hasdrubal, que la STEG couvre par une provision de 46 000 KDT, et sur l'emploi de deux normes internationales (IAS 16 et IAS 21) sans l'autorisation du ministère des Finances [@steg-ef-2014, p. 50 ; @steg-ef-2015, p. 54-55].
+- **2016 à 2018 : une réserve, les immobilisations corporelles.** L'inventaire physique est prévu jusqu'à fin 2018, et le réviseur ne peut chiffrer les écarts qu'il fera apparaître. Des terrains n'ont pas de titre de propriété : 9 673 KDT en 2016, 3 517 318 DT en 2017, 8 243 529 DT en 2018. Le patrimoine transféré en 1962 n'est toujours pas évalué : la commission n'a remis aucun rapport [@steg-ef-2016, p. 49 ; @steg-ef-2017, p. 51 ; @steg-ef-2018, p. 58]. En 2018, 42 063 142 DT d'immobilisations entièrement amorties sont retirées de l'actif sans que l'inventaire les ait attestées [@steg-ef-2018, p. 57]. Parmi les observations : les projets confiés au fournisseur DEWCO, déclaré en liquidation judiciaire à Pontoise (cessation de paiement au 1^er^ mars 2016), soit les stations de compression d'Aïn Turkia et de Zriba et la modification de celle de M'Saken, pèsent 43 032 KDT à l'actif fin 2016 et 47 760 635 DT fin 2018 [@steg-ef-2016, p. 50 ; @steg-ef-2018, p. 59] ; la dette en devises de 4 944 165 KDT fin 2016 augmente de 522 265 KDT avec la dépréciation du dinar qui suit la clôture [@steg-ef-2016, p. 51] ; en 2018, le ministère des Finances, par un courrier du 18 janvier 2018, n'autorise pas la STEG à appliquer les normes internationales d'information financière [@steg-ef-2018, p. 58].
+- **2019 : deux réserves.** Les déficiences du système d'information limitent les travaux d'audit. L'inventaire physique des immobilisations est avancé à 31,34 % en nombre et 57,45 % en valeur ; des terrains inscrits pour environ 7 980 KDT n'ont pas de titre foncier ; le patrimoine transféré n'est pas évalué par la commission désignée le 10 mai 2016 [@steg-ef-2019, p. 47]. Les observations signalent une consommation illégale d'électricité dont le revenu non facturé n'est pas estimé, des taxes du Fonds de la transition énergétique non déclarées sur les produits consommés en interne et l'épidémie de Covid-19 [@steg-ef-2019, p. 48-49].
+- **2020 : une réserve, au troisième audit.** Le rapport du 18 août 2021 est le troisième : un premier rapport date du 9 juin 2021 ; le conseil d'administration sursoit alors à l'arrêté des comptes et ordonne de constater les pénalités de retard réclamées par la Sonatrach et l'ETAP ; un deuxième rapport date du 1^er^ juillet 2021, et le conseil retient une provision de 20 000 KDT pour les pénalités que l'ETAP réclame, soit 64 666 KDT [@steg-ef-2020, p. 3-5 et 8]. La réserve porte sur l'inventaire physique, avancé à 50 % en nombre et 89 % en valeur, sur environ 7 980 KDT de terrains sans titre foncier et sur le patrimoine transféré non évalué [@steg-ef-2020, p. 4-5]. Parmi les observations, la STEG perd 18,23 % de son énergie, soit 3 595 GWh, sans pouvoir déterminer la part de la consommation illégale [@steg-ef-2020, p. 5].
+- **2021 : deux réserves.** L'inventaire physique est avancé à 60 % en nombre et 96 % en valeur ; les terrains sans titre foncier sont toujours d'environ 7 980 KDT. Par la lettre du ministère des Finances du 27 juillet 2022, la STEG comptabilise 3 595 369 KDT de subventions à recevoir pour 2016-2020 en modifications comptables des résultats reportés et 334 777 KDT pour 2021 ; le système comptable veut qu'elles soient des produits de l'exercice, ce qui ferait un résultat bénéficiaire de 3 552 707 KDT au lieu d'un déficit de 42 663 KDT, et les montants restent ajustables après discussion avec le ministère [@steg-ef-2021, p. 51-53]. Les observations portent sur la perte globale d'énergie (21,14 %, soit 4 462 GWh), les pénalités de l'ETAP, la fin de la concession de Carthage Power Company le 13 mai 2022 et les stations de Zriba et d'Aïn Turkia [@steg-ef-2021, p. 53-55].
+- **Les rapports.** Ils sont signés par le cabinet IMAC en 2014 et 2015, par CEGAUDIT en 2017 et 2018 et par le groupement CNW/CNH en 2020 et 2021 [@steg-ef-2014, p. 50 ; @steg-ef-2015, p. 55 ; @steg-ef-2017, p. 50 ; @steg-ef-2018, p. 56 ; @steg-ef-2020, p. 8 ; @steg-ef-2021, p. 57]. Ils sont datés du 7 mai au 21 juin de l'année suivante, sauf ceux de 2020 (18 août 2021) et de 2021 (14 septembre 2022) [@steg-ef-2014, p. 50 ; @steg-ef-2015, p. 55 ; @steg-ef-2016, p. 48 ; @steg-ef-2017, p. 50 ; @steg-ef-2018, p. 56 ; @steg-ef-2019, p. 51 ; @steg-ef-2020, p. 8 ; @steg-ef-2021, p. 57].
+
+```{python}
+#| label: fig-ep-steg-cac
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.figure_cac(
+    "STEG", "steg",
+    caption=("Les réserves de l'auditeur externe sur les états financiers de la STEG, par thème et par "
+        "exercice, et leur nombre, d'après les rapports annuels (2005 à 2012) et les états financiers "
+        "(2014 à 2021) de la STEG. Source : [@steg-ra-2005, p. 62 ; @steg-ra-2006, p. 59 ; @steg-ra-2007, "
+        "p. 58 ; @steg-ra-2008, p. 62 ; @steg-ra-2009, p. 62 ; @steg-ra-2010, p. 63-64 ; @steg-ra-2011, "
+        "p. 64-66 ; @steg-ra-2012, p. 74-76 ; @steg-ef-2014, p. 48-50 ; @steg-ef-2015, p. 52-55 ; "
+        "@steg-ef-2016, p. 48-51 ; @steg-ef-2017, p. 50-54 ; @steg-ef-2018, p. 56-61 ; @steg-ef-2019, p. "
+        "46-51 ; @steg-ef-2020, p. 3-8 ; @steg-ef-2021, p. 51-57]"),
+    note_lecture=("En haut, une case par thème de réserve et par exercice ; en gris, un exercice dont le rapport "
+        "n'est pas lu : 2004, avant le premier rapport lu, et 2013, dont le rapport n'est pas en ligne. "
+        "Le seul motif de 2012, une opinion « à l'exception de ce qui a été cité précédemment », est "
+        "rangé sous le thème de la modification comptable. En bas, le nombre de motifs de réserve de "
+        "chaque exercice ; il est nul de 2005 à 2011. Le thème d'un motif est un classement fixé dans le "
+        "relevé (onglet des données), non un jugement du rapport ; les paragraphes d'observation ne sont "
+        "pas comptés."))
+```
+
+::: {.chronologie-repliable titre="L'opinion de l'auditeur externe sur les états financiers de la STEG et les motifs de réserve, exercice par exercice, 2005-2021"}
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import cotees as ct
+ct.tableau_opinions(
+    "STEG",
+    caption=("L'opinion de l'auditeur externe sur les états financiers de la STEG et les motifs de réserve, "
+        "d'après le rapport général de l'auditeur externe (2005 à 2012, rapports annuels ; 2014 à 2021, états financiers). Chaque motif résume "
+        "l'intitulé du rapport, avec la page "),
+    tbl_id="tbl-ep-steg-cac")
+```
+
+:::
+
+<!-- TODO (documentaliste) : STEG : (a) copie des états financiers de 2017 : une page du rapport manque (la page 51 se termine sur l'intitulé « Paragraphes d'observations », la page 52 commence au milieu du paragraphe sur DEWCO) : les observations 3.1 à 3.3 de 2017 ne sont pas lues ; (b) états financiers complets de 2005 à 2013 : absents du site et de l'Internet Archive (captures de steg.com.tn/system/files/pdf/etat_financier* : 2014 à 2023 seulement, interrogées le 4 novembre 2026) ; rapport de l'auditeur externe de 2013 introuvable ; opinion de 2012 « à l'exception de ce qui a été cité précédemment » rangée en « avec réserves » faute d'un intitulé de réserve plus précis ; états financiers de 2005 à 2013 (bilan, résultat, flux) à lire dans les rapports annuels (voir aussi le TODO de la CTF ci-dessous) ; (c) rapports annuels de 2013 à 2025 parcourus en vignettes sur les pages de fin, sans rapport de l'auditeur ; ceux de 2005 à 2012 portent le rapport (pages lues à l'écran) ; les copies de 2018, 2020, 2021 et 2023 de tunisia-data diffèrent des versions que le site porte le 4 novembre 2026 (catalogue : lignes « rapport_annuel_site_2026 ») ; (d) les rapports spéciaux sur les conventions (p. 51 de 2014, p. 58 de 2021) et les rapports sur le contrôle interne ne sont pas lus ; (e) écarts expliqués : la « perte nette » de 1 169 846 961 DT du rapport de 2017 est le résultat après modifications comptables (le résultat net du bilan est de −1 193 680 714 DT) ; le total du bilan de 2018 est de 9 563 753 285 DT dans le rapport et de 9 563 753 284 DT au bilan (arrondi, 1 DT) ; (f) le rapport de 2020 date du 18 août 2021, après deux rapports antérieurs du 9 juin et du 1er juillet 2021 qui ne sont pas en ligne ; (g) le relevé ne reprend pas les paragraphes d'observation. -->
+
+## Les participations {#sec-ep-steg-participations}
+
+**La STEG ne publie pas de comptes consolidés ; ses états financiers individuels portent une note « titres de participation » qui agrège un portefeuille de 32 à 35 entreprises, de 12,8 MD fin 2014 à 21,2 MD fin 2023, sans en donner la liste : la note ne nomme que les quatre à cinq principales lignes.** [@steg-ef-2014, p. 25 ; @steg-ef-2016, p. 23 ; @steg-ef-2018, p. 26 ; @steg-ef-2022, p. 22 ; @steg-ef-2023, p. 22]
+
+- **Un portefeuille agrégé.** Fin 2023, le portefeuille s'élève à 21,2 MD et concerne 34 entreprises, dont 2 « en veilleuse » et 6 en liquidation ; la provision pour dépréciation, 7,4 MD, porte sur 17 entreprises, dont 11 entièrement provisionnées. Les comptes antérieurs donnent 32 entreprises pour 12,8 MD fin 2014 (dont 2 en veilleuse et 7 en liquidation), 35 pour 21,5 MD fin 2016 et 34 pour 21,4 MD fin 2018 [@steg-ef-2014, p. 25 ; @steg-ef-2016, p. 23 ; @steg-ef-2018, p. 26 ; @steg-ef-2023, p. 22].
+- **Quatre à cinq lignes nommées.** La note ne détaille que les principales : fin 2023, la STB (10,13 MD), le Technopole de Borj Cedria (3,85 MD), Joint-Gaz (2,56 MD) et Elmed Études (1 008 DT) ; les comptes de 2016 et de 2018 nomment en plus SODIT SICAR (0,8 MD), et celui de 2014 STEG Énergies renouvelables (1,75 MD). La liste complète des participations n'est pas publiée [@steg-ef-2014, p. 25 ; @steg-ef-2016, p. 23 ; @steg-ef-2018, p. 26 ; @steg-ef-2023, p. 22].
+
+<!-- TODO (documentaliste) : STEG, participations. (a) La note « titres de participation » (États financiers individuels, poste des autres actifs non courants) n'agrège le portefeuille qu'en nombre d'entreprises, montant total et provision, et ne nomme que les lignes principales (variables d'un exercice à l'autre) : liste complète des 34 participations et taux de détention non publiés par la STEG ; pistes : rapport du ministère des Finances, Registre national des entreprises (payant). (b) La note « Créances sur sociétés filiales » (1,275 MD fin 2022 et 2023, entièrement provisionnée) ne nomme pas les filiales débitrices. (c) STEG Énergies renouvelables et STEG International Services, filiales connues de la STEG, ne sont nommées dans la note que par intermittence (STEG Énergies renouvelables en 2014) : leurs états financiers propres, non lus. (d) montants fin 2023 lus dans la note, le total du portefeuille (21,15 MD) et celui des autres exercices arrondis au dixième de MD. -->
+
+

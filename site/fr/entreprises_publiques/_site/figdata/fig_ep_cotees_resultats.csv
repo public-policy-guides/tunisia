@@ -1,6 +1,6 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-03
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
 # séries (tunisia_data) : societes-cotees-resultats
-# sources (citation) : @bvmt-bh-bank, @bvmt-bna, @bvmt-ciments-de-bizerte, @bvmt-sotumag, @bvmt-star, @bvmt-stb, @bvmt-tunisair
+# sources (citation) : @bvmt-bh-bank; @bvmt-bna; @bvmt-ciments-de-bizerte; @bvmt-sotumag; @bvmt-star; @bvmt-stb; @bvmt-tunisair
 # fiches : 
 # méthode/hypothèses : Le dividende revenant à l'État est CALCULÉ : dividende par action de l'exercice N, multiplié par les actions de l'État à l'assemblée de l'année N+1 ; il n'est calculé que dans ce cas et n'est pas une recette du budget. Une case vide est une valeur que la page n'imprime pas, non un zéro.
 # note : Le résultat net des sociétés cotées où l'État est actionnaire, par exercice, et le dividende qui revient à l'État, calculé, en millions de dinars courants, d'après la page de chaque société à la Bourse de Tunis. Source : Bourse de Tunis [@bvmt-bna ; @bvmt-stb ; @bvmt-bh-bank ; @bvmt-star ; @bvmt-sotumag ; @bvmt-ciments-de-bizerte ; @bvmt-tunisair]

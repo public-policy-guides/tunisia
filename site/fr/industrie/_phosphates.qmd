@@ -1,0 +1,205 @@
+# Les phosphates et les engrais {#sec-industrie-phosphates .domicile-unique}
+
+Ce chapitre présente deux entreprises publiques de l'industrie et des mines : la Compagnie des phosphates de Gafsa (CPG) et le Groupe chimique tunisien (GCT) ; la vue d'ensemble du secteur et la source de ses chiffres sont au @sec-ep-industrie.
+
+## La CPG {#sec-ep-ge-cpg}
+
+**La [Compagnie des phosphates de Gafsa](#g-cpg) (CPG), qui extrait le phosphate, ne reçoit rien du budget de 2018 à 2020 et n'a pas de subvention d'exploitation ; dans la dernière édition qui donne chaque exercice, son résultat net va d'une perte de 293,2 MD en 2020 à un bénéfice de 639,4 MD en 2019, et elle verse à l'État 50 MD au titre de sa part dans les bénéfices des exercices 2021 à 2023.**
+
+```{python}
+#| label: fig-ep-cpg-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "cpg_va",
+    caption=("Valeur ajoutée de la CPG et valeur ajoutée par agent, exercices 2004-2015."),
+    note_lecture=("VA telle que la compagnie la pose dans sa synthèse annuelle (niveau A), non recalculée depuis un état de résultat détaillé ; le pic de 2008 est celui de la flambée des cours du phosphate."),
+)
+```
+
+```{python}
+#| label: fig-ep-cpg-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "cpg_fiches",
+    caption=("CPG d'après le rapport sur les entreprises publiques, exercices 2018-2023, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 97 ; "
+             "@minfin-ep-2025, p. 71]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2023 est "
+        "estimé (hachures). La subvention d'exploitation est nulle dans l'édition LF 2022 et "
+        "laissée vide (« – ») dans les éditions LF 2024 et LF 2025. La dette totale n'est "
+        "imprimée que par l'édition LF 2022, le total des passifs que par les éditions LF 2024 "
+        "et LF 2025. Le résultat net tracé est celui d'avant modifications comptables, égal à "
+        "celui d'après dans la dernière édition de chaque année. Toutes les valeurs "
+        "imprimées, édition par édition, sont dans les tableaux repliés."),
+)
+```
+
+Les chiffres qui suivent viennent tous des fiches du rapport du ministère des Finances sur les entreprises publiques, d'une édition à l'autre (@sec-ep-ind-source). La contribution aux ressources propres de l'État vient du même rapport, mais d'un autre tableau. Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Des résultats qui suivent les ventes.** Les produits d'exploitation sont de 515,5 MD en 2018 et de 418,1 MD en 2020, puis de 1 388,6 MD en 2022 et de 880,8 MD en 2023, chiffre estimé ; les recettes en font presque tout (1 378,0 MD en 2022). Le résultat d'exploitation passe de −169,1 MD en 2020 à 691,1 MD en 2022. Le résultat net est de −131,9 MD en 2018, 639,4 MD en 2019, −293,2 MD en 2020, 47,0 MD en 2021, 445,0 MD en 2022 et 78,7 MD en 2023, chiffre estimé (@fig-ep-cpg-fiches).
+- **Fonds propres, dette et emploi.** Les fonds propres passent de 578,5 MD fin 2018 à 1 418,5 MD fin 2022. Dans l'édition LF 2022, la dette est de 172,0 MD fin 2018 et de 378,4 MD fin 2020, chiffre provisoire, dont 87,1 puis 158,5 MD envers les banques ; le total des passifs, hors fonds propres, passe de 883,4 MD fin 2020 à 1 012,0 MD fin 2022 dans les éditions suivantes. L'effectif est de 6 098 agents en 2018 et de 7 421 en 2019, puis baisse chaque année jusqu'à 6 677 en 2023, chiffre estimé ; les charges de personnel passent de 240,5 MD à 342,0 MD ([tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Ce que le budget verse et ce qu'il reçoit.** Le tableau des transferts de l'État aux entreprises publiques de l'édition LF 2022 donne 0 pour la CPG en 2018, 2019 et 2020 [@minfin-ep-2022, p. 105-106]. Sa contribution aux ressources propres de l'État, telle que le rapport la classe, est de 37,1 MD en 2018, 43,8 MD en 2019 et 20,5 MD en 2020, chiffre provisoire, dans l'édition LF 2022 [@minfin-ep-2022, p. 103], puis de 44,1 MD en 2020, 67,0 MD en 2021 et 135,5 MD en 2022, chiffre provisoire, dans l'édition LF 2024 [@minfin-ep-2024, p. 151]. Au titre des exercices 2021 à 2023, la part de l'État dans ses bénéfices est de 50 MD, 9,2 % des 545,6 MD que l'État reçoit de l'ensemble des entreprises sur ces trois exercices [@minfin-ep-2025, p. 126].
+- **Une dette envers l'État.** Fin 2023, la CPG déclare 290,0 MD de dettes envers l'État, huitième montant du classement des entreprises, et 129,0 MD de créances sur lui, quinzième montant [@minfin-ep-2025, p. 118-119 et 122-123]. Dans l'édition LF 2022, sa dette envers l'État est de 14,6 MD fin 2018, 52,7 MD fin 2019 et 81,3 MD fin 2020, chiffre provisoire. Les dettes et créances croisées de l'ensemble des entreprises sont exposées à la [section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees).
+- **Ce que l'État apporte au capital.** [En 1960](#r-ep-cpg-1960), le secrétaire d'État aux Finances est autorisé à souscrire en espèces au capital de la Compagnie des phosphates et du chemin de fer de Gafsa, dans la limite de 2 552 127 dinars. [En 1996](#r-ep-cpg-1996), l'État souscrit à une augmentation du capital de la compagnie de 153,6 MD. Il convertit en capital des dettes de la compagnie arrêtées au 31 décembre 1994 : crédits publics étrangers (34,4 MD), crédit de la Banque africaine de développement (49,2 MD), crédit du titre II du budget (6,1 MD) et crédit du fonds de restructuration du capital des entreprises publiques (6,0 MD). Il prend aussi en charge, pour les convertir, son découvert à la Société tunisienne de banque (11,5 MD), un crédit de l'Union tunisienne de banques (14,6 MD), ses dettes envers la STEG et la SNDP (27,0 MD) et les échéances de 1994 d'un crédit de la CNSS (4,8 MD). Les intérêts de ces crédits et les pertes de change sont à la charge de l'État et convertis en capital à leur échéance.
+- **Deux allègements fiscaux.** [Depuis 2021](#r-ep-cpg-2021), les permis et concessions de mines du cinquième groupe paient la redevance de l'article 87 du décret beylical du 1^er^ janvier 1953 sur les mines au taux de 1 % du bénéfice d'exploitation soumis à l'impôt sur les sociétés, et la CPG est exonérée de cette redevance pour les années antérieures à 2021, litiges en cours compris. [Depuis 2026](#r-ep-cpg-2026-lf), elle importe en exonération des droits de douane et de la TVA les équipements, les matériaux et les véhicules de service nécessaires à leur transport, et achète en suspension de TVA sur le marché local ce qui est nécessaire à son activité.
+- **Ce que l'État garantit.** De 2010 à 2024, aucune ligne de la CPG n'apparaît parmi les paiements de dette garantie que la Cour des comptes relève dans ses rapports sur la clôture du budget ([tableau du chapitre « Les garanties, les prêts et les arriérés » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#tbl-ep-cdc-garantie)). Depuis 1993, la loi approuve quatre garanties de l'État à des prêts accordés à la compagnie : un crédit bancaire de 10,9 millions de francs français pour l'achat de deux pelles hydrauliques ([loi de 1993](#r-ep-cpg-1993)) ; 34,7 millions de dollars de la Banque africaine de développement pour un projet de consolidation de la compagnie ([loi de 2000](#r-ep-cpg-2000)) ; 50,1 millions de dollars de la même banque pour la protection de l'environnement et l'extraction minière ([loi de 2005](#r-ep-cpg-2005)) ; 110 millions d'euros de la Banque européenne pour la reconstruction et le développement pour de nouveaux équipements miniers et le recyclage de l'eau ([loi de 2026](#r-ep-cpg-2026)).
+
+:::: {.chronologie-repliable titre="CPG : fiches du ministère des Finances, exercices 2018-2023 (dette par créancier, bilan, résultat, effectif), et textes de capital, de fiscalité et de garantie, 1960-2026"}
+
+- **Des éditions qui ne concordent pas.** Pour 2020, l'édition LF 2022, provisoire, donne un résultat net de −242,2 MD et des fonds propres de 977,2 MD ; l'édition LF 2024, qui dit l'exercice réalisé, donne −293,2 MD et 926,2 MD, soit 51 MD de perte en plus. La contribution de 2020 aux ressources propres de l'État fait plus que doubler d'une édition à l'autre, de 20,5 à 44,1 MD. Les produits des placements de 2021 sont de 27,1 MD dans l'édition LF 2024 et de 7,9 MD dans l'édition LF 2025. Dans l'édition LF 2025, les fonds propres estimés de fin 2023 (1 297,2 MD) sont inférieurs à ceux de fin 2022 (1 418,5 MD) malgré un bénéfice de 78,7 MD, et les résultats reportés passent de −43,8 à 1,1 MD après un bénéfice de 445,0 MD en 2022 ; la page n'en donne pas la raison. Dans l'édition LF 2022 enfin, la dette totale de fin 2019 (288,95 MD) dépasse de 0,32 MD la somme des cinq créanciers.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("cpg", ("LF2022",),
+    caption=("CPG, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020 ; 2020 provisoire. Source : ministère "
+             "des Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-cpg-fiche-a")
+ge.tableau_fiche_detail("cpg", ("LF2024", "LF2025"),
+    caption=("CPG, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2023 ; "
+             "2022 provisoire dans l'édition LF 2024, 2023 estimé dans l'édition LF 2025. "
+             "Source : ministère des Finances [@minfin-ep-2024, p. 97 ; @minfin-ep-2025, "
+             "p. 71]"),
+    tbl_id="tbl-ep-cpg-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-cpg-1960}[2 octobre 1960]{.insecable} : *Journal officiel* du 30 septembre 1960, exécutoire un jour franc après sa parution | décret-loi n° 60-25 du 22 septembre 1960 [@decret-loi60-25-cpg, art. 1^er^ et 2, p. 1276] | le secrétaire d'État aux Finances et au Commerce, agissant pour le compte de l'État, est autorisé à participer au capital de la Compagnie des phosphates et du chemin de fer de Gafsa, dans la limite de 2 552 127 dinars, sous forme de souscription en espèces (art. 1^er^) | mise en place |
+| []{#r-ep-cpg-1993}[14 juillet 1993]{.insecable} au plus tôt : *Journal officiel* du 9 juillet 1993, plus cinq jours, la date de dépôt au gouvernorat n'étant pas imprimée | loi n° 93-68 du 5 juillet 1993 [@loi93-68-cpg, article unique, p. 955] | approbation de l'octroi de la garantie de l'État au prêt objet de la convention d'ouverture de crédit conclue à Tunis le 27 octobre 1992 entre la compagnie et l'Union tunisienne de banques (l'intitulé de la loi nomme aussi le Crédit industriel et commercial), de 10 894 994,57 francs français, pour l'acquisition de deux pelles hydrauliques | étape |
+| []{#r-ep-cpg-1996}[2 mai 1996]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 27 avril 1996, plus cinq jours, jour du dépôt non compté | loi n° 96-31 du 22 avril 1996 [@loi96-31-cpg, art. 1^er^ à 4, p. 796] | souscription de l'État à l'augmentation du capital de la compagnie pour 153 637 230 dinars : A, conversion de dettes arrêtées au 31 décembre 1994 — crédits publics étrangers échus (14 193 041,658 D) et à échoir (20 220 084,146 D), crédit de la Banque africaine de développement (49 179 686,850 D), crédit du titre II du budget (6 143 000 D), crédit du fonds de restructuration du capital des entreprises publiques (6 000 000 D) ; B, prise en charge et conversion du découvert auprès de la Société tunisienne de banque (11 500 000 D), des échéances non échues d'un crédit de l'Union tunisienne de banques (14 598 130,158 D), des dettes envers la STEG (9 897 000 D) et la SNDP (17 103 000 D), des échéances de 1994 d'un crédit de la CNSS (4 803 286,188 D) (art. 1^er^) ; intérêts et pertes de change à la charge de l'État, convertis en capital à leur échéance (art. 2) ; modalités de remboursement des crédits du B fixées par conventions entre l'État, la compagnie et les créanciers (art. 3) ; conversion anticipée en capital du reliquat de 13 050 000 D du crédit de la CNSS, pris en charge par l'État selon le décret-loi n° 87-11 (art. 4) | rupture |
+| []{#r-ep-cpg-2000}[14 février 2000]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 9 février 2000, plus cinq jours, jour du dépôt non compté | loi n° 2000-13 du 7 février 2000 [@loi2000-13-cpg, article unique, p. 368] | approbation de l'accord de garantie conclu à Abidjan le 15 décembre 1999 avec la Banque africaine de développement, relatif au prêt de 34 739 900 dollars accordé à la compagnie pour le financement du projet de consolidation de la compagnie | étape |
+| []{#r-ep-cpg-2005}[5 janvier 2006]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 31 décembre 2005, plus cinq jours, jour du dépôt non compté | loi n° 2005-109 du 26 décembre 2005 [@loi2005-109-cpg, article unique, p. 3867] | approbation de l'accord de garantie conclu à Tunis le 27 septembre 2005 avec la Banque africaine de développement, relatif au prêt de 50 092 000 dollars accordé à la compagnie pour le renforcement de ses capacités en matière de protection de l'environnement et d'extraction minière de phosphate | étape |
+| []{#r-ep-cpg-2021}[1^er^ janvier 2021]{.insecable}, date dite par la loi (art. 42) | loi n° 2020-46 du 23 décembre 2020, loi de finances pour 2021 [@lf-2021, art. 40, p. 3137] | rubrique « Allègement de la pression fiscale sur la Compagnie des Phosphates de Gafsa » : deux paragraphes ajoutés à l'article 87 du décret beylical du 1^er^ janvier 1953 sur les mines — les permis et concessions du cinquième groupe sont soumis à la redevance de cet article au taux de 1 % du bénéfice provenant de l'exploitation soumis à l'impôt sur les sociétés, recouvrée et contrôlée selon le code des droits et procédures fiscaux (§ 1) ; exonération de la compagnie de cette redevance exigible au titre des années antérieures au 1^er^ janvier 2021, y compris la redevance en litige devant les juridictions (§ 2) | ajustement |
+| []{#r-ep-cpg-2026-lf}[1^er^ janvier 2026]{.insecable}, date dite par la loi (art. 110) | loi n° 2025-17 du 12 décembre 2025, loi de finances pour 2026 [@lf-2026, art. 40, p. 4239 de l'édition arabe] | rubrique « دعم شركة فسفاط قفصة » (soutien à la Compagnie des phosphates de Gafsa) : exonération des droits de douane et de la TVA à l'importation des équipements, matériels, matériaux et véhicules de service nécessaires à leur transport (§ 1) ; suspension de la TVA sur les achats locaux nécessaires à l'activité, sur attestation des services fiscaux délivrée au vu de la facture visée par le ministère de tutelle (§ 2) | ajustement |
+| []{#r-ep-cpg-2026}[1^er^ août 2026]{.insecable} : publié au *Journal officiel* n° 78 du 31 juillet 2026, exécutoire le lendemain de sa publication électronique | loi n° 2026-17 du 30 juillet 2026 [@loi2026-17-cpg, article unique, p. 1524] | approbation de la convention de garantie conclue à Tunis le 3 novembre 2025 avec la Banque européenne pour la reconstruction et le développement, relative au prêt de 110 000 000 euros accordé à la compagnie pour l'acquisition de nouveaux équipements miniers et l'installation de filtres-presses pour le recyclage de l'eau (projet « CAPSA ») | étape |
+
+: Les textes de la CPG : capital, fiscalité et garanties {#tbl-ep-registre-cpg}
+
+::::
+
+<!-- TODO (documentaliste) : fiche de la CPG des éditions LF 2022 (p. 63), LF 2024 (p. 97) et LF 2025 (p. 71) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (28 octobre 2026, branche donnees/fiches-cpg-gct). Grandeurs d'activité non relevées : production et ventes de phosphate en millions de tonnes. Contribution aux ressources propres de l'État (LF 2022 p. 102-103, tableau 35 ; LF 2024 p. 150-151, tableau 42) et dettes et créances croisées de fin 2022 (LF 2024, tableaux 38 et 39) : lues sur les pages, non versées dans une série. Éditions françaises LF 2020 (p. 78) et LF 2021 (p. 89) : comptes dans la prose, non versés. Textes non lus : convention de concession de 1897 et textes antérieurs à 1956 (hors du corpus local, qui commence en 1956) ; décret beylical du 1er janvier 1953 sur les mines (article 87, redevance) ; forme juridique actuelle de la compagnie, montant de son capital et part de l'État ; augmentations de capital, lois n° 70-35, 70-65, 73-35, 74-66, 79-61, 83-78, 90-26, 92-95, décrets-lois n° 85-16 (loi n° 85-97) et 87-11 (loi n° 87-68) ; garanties, lois n° 75-4 (BIRD, 1974), 81-10, 87-19 (Caterpillar), 90-2 (BAD, 1989) ; décrets de ratification n° 2006-97 et 2026-193 ; statut particulier du personnel (décret n° 99-2644), organigramme (décret n° 2000-2855), emplois fonctionnels (décret n° 2001-1532). Les prêts pour le renouvellement des lignes ferroviaires du phosphate (lois n° 2024-31, 2025-12 et 2026-7, décrets n° 2024-402, 2025-361 et 2026-55) sont des prêts à l'État : lus le 31 octobre 2026 et portés à la section de la SNCFT ([section « La Société nationale des chemins de fer tunisiens (SNCFT) » du livre « Les entreprises publiques »](../entreprises_publiques/_transports.html#sec-ep-sncft)) ; les conventions annexées, le maître d'ouvrage du projet et la part de la CPG ne sont pas lus. Comptes publiés et rapports annuels de la compagnie : à obtenir. -->
+
+::::: {.chronologie-repliable titre="La CPG : source"}
+
+La source donne aussi la contribution de l'entreprise aux ressources propres de l'État, des éditions LF 2022 et LF 2024, et les dettes et créances croisées avec l'État de l'édition LF 2025. Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+<!-- TODO (documentaliste) : CPG, rapports annuels et opinion des commissaires aux comptes : aucune sous-section, faute de rapport des commissaires. La compagnie met en ligne sur son site huit rapports annuels en anglais, de 2008 à 2015 (notices ra-cpg-2008 à ra-cpg-2015 ; le rapport de 2011 est une version arabe et anglaise), sans états financiers ni rapport des commissaires aux comptes : la page du conseil d'administration nomme les commissaires, rien d'autre. Rien de 2016 à 2025. Le Registre national des entreprises ne porte aucun état financier de la CPG, et ni le Conseil du marché financier ni la Bourse de Tunis n'ont de page de la compagnie. Lacune consignée dans listes/inventaire-rapports-industrie.csv (rapport_cac = non). -->
+
+## Le Groupe chimique tunisien {#sec-ep-ge-gct}
+
+**Le [Groupe chimique tunisien](#g-gct) (GCT), qui produit des engrais phosphatés, ne reçoit rien du budget de 2018 à 2020 et n'a pas de subvention d'exploitation ; dans la dernière édition qui donne chaque exercice, ses fonds propres sont négatifs de fin 2020 à fin 2022, et son résultat net passe d'une perte de 593,3 MD en 2020 à un bénéfice de 148,9 MD en 2021.**
+
+```{python}
+#| label: fig-ep-gct-va
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "gct_va",
+    caption=("Valeur ajoutée du Groupe chimique tunisien et valeur ajoutée par agent, exercices 2010-2014."),
+    note_lecture=("VA telle que le groupe la pose dans sa synthèse annuelle (niveau A)."),
+)
+```
+
+```{python}
+#| label: fig-ep-gct-fiches
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.figure(
+    "gct_fiches",
+    caption=("GCT d'après le rapport sur les entreprises publiques, exercices 2018-2022, en "
+             "millions de dinars courants et en agents : chaque exercice dans la dernière "
+             "édition qui le donne ; dette par créancier de l'édition LF 2022. Source : "
+             "ministère des Finances [@minfin-ep-2022, p. 63 ; @minfin-ep-2024, p. 97 ; "
+             "@minfin-ep-2025, p. 72]"),
+    note_lecture=(
+        "L'édition retenue est nommée sous l'année, avec le statut du chiffre ; 2022 est "
+        "provisoire (hachures). L'édition LF 2025 remplace l'exercice 2023 par une note : "
+        "les comptes de 2022 sont en cours de clôture. La subvention d'exploitation est nulle "
+        "dans l'édition LF 2022 et laissée vide (« – ») ensuite. La dette totale n'est imprimée "
+        "que par l'édition LF 2022, en millions entiers, le total des passifs que par les "
+        "éditions LF 2024 et LF 2025. Le résultat net tracé est celui d'avant modifications "
+        "comptables. Toutes les valeurs imprimées, édition par édition, sont dans les "
+        "tableaux repliés."),
+)
+```
+
+Les chiffres qui suivent viennent tous des fiches du rapport du ministère des Finances sur les entreprises publiques, d'une édition à l'autre (@sec-ep-ind-source). La contribution aux ressources propres de l'État vient du même rapport, mais d'un autre tableau. Les transferts du budget, la subvention d'exploitation et la dette envers l'État sont trois grandeurs distinctes ([section « Trois grandeurs à ne pas confondre : transferts, subvention d'exploitation, dette envers l'État » du livre « Les entreprises publiques »](../entreprises_publiques/_grandes_entreprises.html#sec-ep-ge-rapprochement)).
+
+- **Des pertes, puis deux bénéfices.** Les produits d'exploitation sont de 1 203,2 MD en 2018 et de 976,2 MD en 2020, puis de 1 978,6 MD en 2021 et de 3 179,3 MD en 2022, chiffre provisoire. Le résultat d'exploitation passe de 9,3 MD en 2018 à −391,3 MD en 2020, puis à 304,4 MD en 2021. Le résultat net est de −108,9 MD en 2018, −204,7 MD en 2019, −593,3 MD en 2020, 148,9 MD en 2021 et 63,1 MD en 2022, chiffre provisoire (@fig-ep-gct-fiches).
+- **Fonds propres, dette et emploi.** Les fonds propres sont de 388,2 MD fin 2018 et de 184,1 MD fin 2019 ; ils sont de −423,3 MD fin 2020, de −262,8 MD fin 2021 et de −198,7 MD fin 2022, chiffre provisoire. Dans l'édition LF 2022, la dette passe de 1 496 MD fin 2018 à 1 723 MD fin 2020, dont 527 à 568 MD envers d'autres entreprises publiques et 435 à 499 MD envers les banques. Le total des passifs, hors fonds propres, passe de 2 141,8 MD fin 2020 à 3 198,1 MD fin 2022, chiffre provisoire, dont 672,6 puis 1 391,4 MD de fournisseurs. L'effectif baisse chaque année, de 5 852 agents en 2018 à 4 726 en 2022, chiffre provisoire ; les charges de personnel passent de 269 MD à 337,0 MD ([tableau du chapitre « L'emploi, la masse salariale et les résultats » du livre « Les entreprises publiques »](../entreprises_publiques/_emploi_comptes.html#tbl-ep-effectifs-entreprises)).
+- **Ce que le budget verse et ce qu'il reçoit.** Le tableau des transferts de l'État aux entreprises publiques de l'édition LF 2022 donne 0 pour le Groupe en 2018, 2019 et 2020 [@minfin-ep-2022, p. 105-106]. Sa contribution aux ressources propres de l'État, telle que le rapport la classe, est de 41,3 MD en 2018, 53,5 MD en 2019 et 43,8 MD en 2020, chiffre provisoire [@minfin-ep-2022, p. 103].
+- **Des dettes et des créances envers l'État.** Fin 2023, le Groupe déclare 181,3 MD de dettes envers l'État, quatorzième montant du classement des entreprises, et 204,6 MD de créances sur lui, treizième montant [@minfin-ep-2025, p. 118-119 et 122-123]. Dans l'édition LF 2022, sa dette envers l'État est de 172 MD fin 2018 et de 173 MD fin 2019 et fin 2020 ([section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees)).
+- **Ce que l'État a repris de ses dettes.** [En 1993](#r-ep-gct-1993), l'État souscrit à l'augmentation du capital de la Société industrielle d'acide phosphorique et d'engrais (SIAPE), pour 451,5 MD, et à celle de la Société arabe des engrais phosphatés et azotés (SAEPA), pour 227,7 MD. Il convertit en capital les crédits qu'il leur avait accordés, et il prend en charge, pour les convertir à leur tour, des dettes de ces sociétés arrêtées au 31 décembre 1992 envers le Trésor, la CNSS, des banques, des fonds arabes et d'autres entreprises ; les intérêts sont à sa charge jusqu'à la conversion, et les différences de change sont converties en capital. [En 2001](#r-ep-gct-2001), l'État compense, dans la limite de 290,1 MD, les dettes et les créances du Groupe chimique : il supporte, pour 234,9 MD, le remboursement d'un crédit de la Banque africaine de développement rétrocédé au Groupe en 1994, en contrepartie des remboursements que le Groupe a faits sur les crédits que l'État avait pris en charge et convertis en capital en 1993 ; il renonce, pour 55,1 MD, à souscrire à l'augmentation de capital, et le Groupe continue de rembourser le reste des crédits non échus. Une première compensation, [en 1997](#r-ep-gct-1997), porte sur 14,7 MD de droits et taxes : 10,2 MD fiscaux et 4,5 MD douaniers.
+- **Ce que l'État garantit.** De 2010 à 2024, aucune ligne du Groupe n'apparaît parmi les paiements de dette garantie que la Cour des comptes relève dans ses rapports sur la clôture du budget ([tableau du chapitre « Les garanties, les prêts et les arriérés » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#tbl-ep-cdc-garantie)). Depuis 1999, la loi, et en 2023 un décret-loi, approuvent dix garanties de l'État à des financements accordés au Groupe. Six portent sur des prêts d'investissement : 45 millions d'euros de la Banque européenne d'investissement pour la dépollution du golfe de Gabès ([loi de 1999](#r-ep-gct-1999)) ; 55 millions d'euros de la même banque pour la mise à niveau environnementale du Groupe ([loi de 2009](#r-ep-gct-2009)) ; 140 millions d'euros de la même banque pour une unité de production de triple superphosphate à M'Dhilla ([loi de 2012](#r-ep-gct-2012)) ; 22 millions de dinars koweïtiens du Fonds arabe pour le développement économique et social pour le même projet ([loi de 2014](#r-ep-gct-2014)) ; 19 millions d'euros de crédit complémentaire de la Banque européenne d'investissement et 45 millions d'euros de l'Agence française de développement pour la mise à niveau environnementale ([lois de 2017](#r-ep-gct-2017)). Quatre portent sur des achats financés par la Société internationale islamique de financement du commerce, par des conventions de « Mourabaha » : 50 millions de dollars au plus pour importer de l'ammoniac et du soufre ([loi de 2021](#r-ep-gct-2021)) ; 50 millions de dollars au plus pour importer du soufre, de l'ammoniac et d'autres produits chimiques ([décret-loi de 2023](#r-ep-gct-2023)) ; 70 et 50 millions de dollars au plus pour importer des engrais ([lois de 2026](#r-ep-gct-2026)).
+
+:::: {.chronologie-repliable titre="GCT : fiches du ministère des Finances, exercices 2018-2022 (dette par créancier, bilan, résultat, effectif), et textes de reprise de dettes, de compensation et de garantie, 1993-2026"}
+
+- **Des éditions qui ne concordent pas.** Pour 2020, l'édition LF 2022 donne des fonds propres de 184,7 MD et un résultat net de −421 MD ; l'édition LF 2024 donne −423,3 MD et −593,3 MD avant modifications comptables (−608,0 MD après) : les fonds propres changent de signe, avec 608,0 MD d'écart, et le classement des résultats de l'édition LF 2023 donnait −205,0 MD. Pour 2021, provisoire puis réalisé, le résultat net passe de 133,0 à 148,9 MD et les fonds propres de −334,6 à −262,8 MD. Pour 2022, estimé dans l'édition LF 2024 puis provisoire dans l'édition LF 2025, le résultat net passe de 296,0 à 63,1 MD, les recettes de 3 411,5 à 3 078,3 MD et les fonds propres de 61,2 à −198,7 MD. Dans l'édition LF 2022, imprimée en millions entiers, la somme des créanciers est inférieure d'une unité à la dette totale de fin 2018 et de fin 2019.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures.ep import grandes_entreprises as ge
+ge.tableau_fiche_detail("gct", ("LF2022",),
+    caption=("GCT, édition LF 2022 : dette par créancier, fonds propres, investissements, "
+             "résultat et emploi, exercices 2018-2020, en millions entiers pour la dette. "
+             "Source : ministère des Finances [@minfin-ep-2022, p. 63]"),
+    tbl_id="tbl-ep-gct-fiche-a")
+ge.tableau_fiche_detail("gct", ("LF2024", "LF2025"),
+    caption=("GCT, éditions LF 2024 et LF 2025 : bilan et résultat, exercices 2020-2022 ; "
+             "2022 estimé dans l'édition LF 2024, sans effectif ni charges de personnel, et "
+             "provisoire dans l'édition LF 2025, qui remplace l'exercice 2023 par une note "
+             "(comptes de 2022 en cours de clôture). Source : ministère des Finances "
+             "[@minfin-ep-2024, p. 97 ; @minfin-ep-2025, p. 72]"),
+    tbl_id="tbl-ep-gct-fiche-b")
+```
+
+| Date d'effet | Texte, article et page | Ce que le texte change | Portée |
+|---|---|---|---|
+| []{#r-ep-gct-1993}[28 juillet 1993]{.insecable} au plus tôt : *Journal officiel* du 23 juillet 1993, plus cinq jours, la date de dépôt au gouvernorat n'étant pas imprimée | loi n° 93-79 du 19 juillet 1993 [@loi93-79-gct, art. 1^er^ à 4, p. 1028] | souscription de l'État à l'augmentation du capital de la Société industrielle d'acide phosphorique et d'engrais pour 451 538 075,101 dinars, par conversion des crédits de l'État (crédits publics étrangers rétrocédés, crédits de la BIRD), prise en charge et conversion de dettes arrêtées au 31 décembre 1992 (Trésor, CNSS, consolidation de facilités bancaires, crédits inter-entreprises, FADES, fonds koweïtien, Tunis Air) et de crédits de l'Union tunisienne de banques, de crédits bancaires et d'un emprunt à mobiliser en 1993 (art. 1^er^) ; souscription à l'augmentation du capital de la Société arabe des engrais phosphatés et azotés pour 227 713 687,956 dinars, selon les mêmes modalités (crédits publics étrangers, BIRD, titre II, FOPRODEX ; Trésor, CNSS, fonds d'Abu Dhabi, crédits inter-entreprises ; Union tunisienne de banques, emprunt à mobiliser) (art. 2) ; intérêts à la charge de l'État jusqu'à la conversion ; conversion en capital des différences de change (art. 3) ; modalités de remboursement fixées par conventions entre l'État, les deux sociétés et les créanciers (art. 4) | rupture |
+| []{#r-ep-gct-1997}[2 octobre 1997]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 27 septembre 1997, plus cinq jours, jour du dépôt non compté | décret n° 97-1840 du 15 septembre 1997 [@decret97-1840-gct, art. 1^er^ et 2, p. 1813] | compensation entre les dettes et les créances du Groupe chimique tunisien envers l'État au titre des droits et taxes, à concurrence de 14,7 MD : 10,2 MD entre dettes et créances fiscales, 4,5 MD entre dettes et créances douanières (art. 1^er^) | ajustement |
+| []{#r-ep-gct-1999}[12 août 1999]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 7 août 1999, plus cinq jours, jour du dépôt non compté | loi n° 99-84 du 2 août 1999 [@loi99-84-gct, article unique, p. 1281] | approbation du contrat de cautionnement conclu à Tunis le 28 juin 1999 avec la Banque européenne d'investissement, relatif au prêt de 45 000 000 euros accordé au Groupe pour le projet « Groupe chimique : dépollution du golfe de Gabès » | étape |
+| []{#r-ep-gct-2001}[11 janvier 2001]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 6 janvier 2001, plus cinq jours, jour du dépôt non compté | décret n° 2000-2947 du 25 décembre 2000 [@decret2000-2947-gct, art. 1^er^ et 2, p. 20-21] | compensation entre les dettes et les créances du Groupe envers l'État, dans la limite de 290 058 489,410 dinars : l'État supporte le remboursement du crédit de la Banque africaine de développement rétrocédé au Groupe par la convention du 28 décembre 1994, en contrepartie des remboursements faits par le Groupe au titre des crédits pris en charge par l'État et convertis en capital par la loi n° 93-79, dans la limite de 234 909 467,922 dinars ; l'État renonce à la souscription à l'augmentation du capital, et le Groupe continue à rembourser le reliquat des crédits non échus à la charge de l'État au titre de la même loi, dans la limite de 55 149 021,488 dinars (art. 1^er^) | rupture |
+| []{#r-ep-gct-2009}[16 juillet 2009]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 11 juillet 2009, plus cinq jours, jour du dépôt non compté | loi n° 2009-45 du 8 juillet 2009 [@loi2009-45-gct, article unique, p. 1845] | approbation du contrat de cautionnement conclu à Tunis le 19 décembre 2008 avec la Banque européenne d'investissement, relatif au prêt de 55 000 000 euros accordé au Groupe pour son programme de mise à niveau environnementale | étape |
+| []{#r-ep-gct-2012}[22 août 2012]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 17 août 2012, plus cinq jours, jour du dépôt non compté | loi n° 2012-15 du 15 août 2012 [@loi2012-15-gct, article unique, p. 1915] | ratification du contrat de cautionnement conclu le 13 février 2012 avec la Banque européenne d'investissement, relatif au prêt de 140 000 000 euros accordé au Groupe pour la construction d'une unité de production de triple superphosphate à M'Dhilla | étape |
+| []{#r-ep-gct-2014}[20 janvier 2014]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 15 janvier 2014, plus cinq jours, jour du dépôt non compté | loi n° 2014-2 du 9 janvier 2014 [@loi2014-2-gct, article unique, p. 99] | ratification de la convention de garantie conclue à Tunis le 19 juin 2013 avec le Fonds arabe pour le développement économique et social, relative au prêt de 22 000 000 dinars koweïtiens accordé au Groupe pour le projet M'Dhilla 2 de production d'engrais triple superphosphate | étape |
+| []{#r-ep-gct-2017}[10 avril 2017]{.insecable} : dépôt du *Journal officiel* au gouvernorat de Tunis le 5 avril 2017, plus cinq jours, jour du dépôt non compté | loi n° 2017-17 du 28 mars 2017 [@loi2017-17-gct, article unique, p. 1213] et loi organique n° 2017-18 du 28 mars 2017 [@loi2017-18-gct, article unique, p. 1213] | approbation du contrat de garantie à première demande conclu à Tunis le 26 mai 2016 avec la Banque européenne d'investissement, relatif au crédit complémentaire de 19 000 000 euros au profit du Groupe dans le cadre du programme de mise à niveau environnementale ; approbation du contrat de garantie à première demande conclu à Tunis le 28 novembre 2016 avec l'Agence française de développement, relatif au crédit de 45 000 000 euros au profit du Groupe pour le même programme | étape |
+| []{#r-ep-gct-2021}[26 juin 2021]{.insecable} : publié au *Journal officiel* n° 54 du 25 juin 2021, exécutoire le lendemain de sa publication électronique | loi n° 2021-30 du 22 juin 2021 [@loi2021-30-gct, article unique, p. 1624] | approbation de la convention de garantie conclue à Tunis le 12 février 2021 avec la Société internationale islamique de financement du commerce, relative à la convention de Mourabaha conclue le même jour entre le Groupe et cette société, de 50 000 000 dollars au plus, pour le financement des importations d'ammoniac et de soufre uniquement | étape |
+| []{#r-ep-gct-2023}[12 mars 2023]{.insecable} : publié au *Journal officiel* n° 26 du 11 mars 2023, exécutoire le lendemain de sa publication électronique | décret-loi n° 2023-20 du 11 mars 2023 [@decret-loi2023-20-gct, art. 1^er^ et 2, p. 765 de l'édition arabe] | approbation de la convention de garantie conclue à Tunis le 3 mars 2023 avec la Société internationale islamique de financement du commerce, relative à la convention de Mourabaha conclue le même jour entre le Groupe et cette société, de 50 000 000 dollars au plus, pour le financement des importations de soufre, d'ammoniac et d'autres produits chimiques (art. 1^er^) | étape |
+| []{#r-ep-gct-2026}[1^er^ août 2026]{.insecable} : publié au *Journal officiel* n° 78 du 31 juillet 2026, exécutoire le lendemain de sa publication électronique | lois n° 2026-18 et 2026-19 du 30 juillet 2026 [@loi2026-18-gct, article unique, p. 1524 ; @loi2026-19-gct, article unique, p. 1525] | approbation de la convention de garantie conclue à Tunis le 1^er^ décembre 2025 avec la Société internationale islamique de financement du commerce, relative à la convention de Mourabaha conclue le même jour avec le Groupe, de 70 000 000 dollars au plus, pour le financement des importations d'engrais ; approbation de la convention de garantie conclue le 2 décembre 2025 avec la même société, relative à une convention de Mourabaha de 50 000 000 dollars au plus, pour le même objet | étape |
+
+: Les textes du GCT : reprise de dettes, compensations et garanties {#tbl-ep-registre-gct}
+
+::::
+
+<!-- TODO (documentaliste) : fiche du GCT des éditions LF 2022 (p. 63), LF 2024 (p. 97) et LF 2025 (p. 72) versée dans la série entreprises-publiques-fiches-entreprises de tunisia-data (28 octobre 2026, branche donnees/fiches-cpg-gct) ; exercice 2023 remplacé par une note dans l'édition LF 2025. Grandeur d'activité non relevée : ventes en millions de tonnes (LF 2022). Contribution aux ressources propres de l'État (LF 2022 p. 103) et dettes et créances croisées de fin 2022 (LF 2024, tableaux 38 et 39) : lues sur les pages, non versées dans une série ; le Groupe ne figure pas au tableau 42 de l'édition LF 2024 (p. 150-151). Éditions françaises LF 2020 (p. 80) et LF 2021 (p. 92) : comptes dans la prose, non versés. Texte de constitution du Groupe chimique tunisien (regroupement de sociétés, dont la SIAPE et la SAEPA, que le décret n° 2000-2947 rattache au Groupe) : non identifié dans jort_cache.db par les intitulés français et arabes ; forme juridique, capital et part de l'État : non lus. Textes non lus : augmentations de capital et participations de l'État dans la SIAPE, les Industries chimiques maghrébines, la SEPA/SAEPA, les Industries chimiques de Gafsa et la Société des industries chimiques du fluor (lois n° 72-60, 73-67 et décret-loi n° 73-12, 74-55, 75-22, 75-23, 76-101, 76-103, 78-48 et décret-loi n° 78-4, 79-34, 79-36, 80-7, 80-40, 80-47, 81-83 et décret-loi n° 81-4, 83-7, 84-43, 85-112, 86-99 et décret-loi n° 86-3, 88-65, 90-8) ; statut particulier du personnel (décrets n° 99-2646 et 2001-2620), organigramme (décret n° 2000-2909), emplois fonctionnels (décrets n° 2001-887 et 2016-585) ; concessions portuaires de Gabès et de Sfax (décrets n° 2007-367 et 2007-2345) ; décrets de ratification n° 2009-2506, 2017-50, 2017-51, 2021-54 (indexé 2021-53 dans jort_cache.db), 2023-236, 2026-194 et 2026-195. Comptes publiés et rapports annuels du Groupe : à obtenir. -->
+
+::::: {.chronologie-repliable titre="Le Groupe chimique tunisien : source"}
+
+La source donne aussi la contribution du groupe aux ressources propres de l'État, des éditions LF 2022 et LF 2024, et les dettes et créances croisées avec l'État de l'édition LF 2025. L'édition LF 2025 n'imprime pas l'exercice 2023. Ce qui vaut pour les sept entreprises du chapitre est exposé à la @sec-ep-ind-source.
+
+:::::
+
+
+<!-- TODO (documentaliste) : GCT, rapports annuels et opinion des commissaires aux comptes : aucune sous-section, faute de rapport des commissaires. Le groupe met en ligne sur son site trois rapports annuels en anglais, 2012, 2013 et 2014, en deux ou trois fichiers chacun (notices ra-gct-2012-1 à ra-gct-2014-2), sans états financiers ni rapport des commissaires aux comptes : ils disent seulement que les chiffres viennent d'états financiers certifiés et que deux commissaires contrôlent la société. Rien de 2015 à 2025 ; le Registre n'indique aucun état financier déposé ; le Conseil du marché financier ne porte que les états des fonds d'essaimage du groupe (autres entités). Lacune consignée dans listes/inventaire-rapports-industrie.csv (rapport_cac = non). -->

@@ -6,6 +6,28 @@ Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
 
 Ce chapitre rassemblera les flux entre le budget de l'État et la branche : transferts aux entreprises publiques de l'habitat et de l'équipement, garanties, dépense d'équipement. Le soutien au logement social est exposé dans « Les prestations sociales ».
 
-<!-- TODO (rédacteur) : transferts du budget par établissement 2017-2024 et garanties de l'État
-     (entrepôt, entreprises-publiques/) : lignes de la branche ; missions « Équipement » et
-     « Habitat » du budget. -->
+## Les transferts du budget aux entreprises de la branche, 2018-2022 {#sec-logement-depense-transferts}
+
+Le budget de l'État ne verse presque rien aux entreprises publiques de l'habitat et de l'équipement sur les exercices 2018 à 2022 que couvrent les tableaux des transferts de l'État par entreprise du rapport sur les entreprises publiques, éditions LF 2022 à LF 2024 (@tbl-logement-transferts). L'Agence foncière d'habitation, la Société de promotion des logements sociaux et la SNIT y figurent pour 0 chaque année (@sec-logement-promotion) ; la SOGEMT y figure pour 0 en 2020 et 2021 et pour 5,0 millions de dinars en 2022, chiffre provisoire (@sec-logement-renovation-travaux). Les séries s'arrêtent à l'exercice 2022, dernier que donne l'édition LF 2024.
+
+| Entreprise | Exercices | Transferts du budget<br>(millions de dinars courants) | Source |
+|---|---|---|---|
+| Agence foncière d'habitation (AFH) | 2018-2022 | 0 chaque année | [@minfin-ep-2022, p. 106 ; @minfin-ep-2023, p. 201 ; @minfin-ep-2024, p. 155] |
+| Société de promotion des logements sociaux (SPROLS) | 2018-2022 | 0 chaque année | [@minfin-ep-2022, p. 106 ; @minfin-ep-2023, p. 201 ; @minfin-ep-2024, p. 155] |
+| Société nationale immobilière de Tunisie (SNIT) | 2018-2022 | 0 chaque année | [@minfin-ep-2022, p. 106 ; @minfin-ep-2023, p. 201 ; @minfin-ep-2024, p. 155] |
+| Société générale d'entreprises de matériel et de travaux (SOGEMT) | 2020-2022 | 0 ; 0 ; 5,0 (2022 : provisoire) | [@minfin-ep-2024, p. 154-155] |
+
+: Transferts du budget de l'État aux entreprises publiques de l'habitat et de l'équipement, 2018-2022 (millions de dinars courants) {#tbl-logement-transferts}
+
+Note : pour chaque exercice, la dernière édition du rapport qui l'imprime ; le dernier exercice d'une édition y est provisoire. L'Agence de réhabilitation et de rénovation urbaine n'a pas de subvention d'exploitation (@sec-ep-ge-arru) ; ses transferts du budget ne sont pas portés dans ce tableau.
+
+<!-- TODO (documentaliste) : ARRU : lire sa ligne dans les tableaux des transferts de l'État par
+     entreprise (LF 2022 tableau 38, LF 2023 tableau 40, LF 2024 tableau 45). AFH, SPROLS, SNIT :
+     lignes lues sur les pages, absentes de la série entreprises-publiques-transferts-par-entreprise
+     de tunisia-data (qui ne porte que la SOGEMT pour la branche) : à verser. -->
+
+<!-- TODO (rédacteur) : garanties de l'État aux emprunts de la branche : la série garanties-etat
+     (2016-2024) ne donne que des agrégats, sans ligne par entreprise ; missions « Équipement » et
+     « Habitat » du budget : aucune série ventilée par ministère dans l'entrepôt. Dividendes et
+     dettes et créances croisées : aucune entreprise de la branche dans les séries ; dette envers
+     l'État : fiches des entreprises (dette_etat), déjà dans chaque section. -->

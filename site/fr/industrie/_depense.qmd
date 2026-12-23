@@ -6,5 +6,41 @@ Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
 
 Ce chapitre rassemblera les flux entre le budget de l'État et la branche : transferts aux entreprises publiques de l'industrie et des mines, garanties accordées à leurs emprunts, dividendes perçus. Les avantages fiscaux à l'investissement sont exposés dans « La fiscalité ».
 
-<!-- TODO (rédacteur) : transferts du budget par établissement 2017-2024, garanties de l'État
-     2016-2024, dividendes 2017-2023 (entrepôt, entreprises-publiques/) : lignes de la branche. -->
+<!-- TODO (rédacteur) : garanties de l'État 2016-2024 : la série garanties-etat ne donne que des
+     agrégats (plafond, garanties accordées, encours), sans ligne par entreprise ni par branche.
+     Transferts par établissement 2017-2024 : le bloc « industrie » du tableau porte la ligne du
+     ministère de l'Industrie et de l'Énergie, la STIR et la STEG (énergie) ; la ligne du ministère
+     dépasse chaque année STIR + STEG (1 588,2 contre 1 550,0 MD en 2017) et semble les comprendre :
+     ne pas l'additionner à elles ; emboîtement à vérifier (fiche minfin-transferts-par-etablissement
+     de tunisia-data). Dividendes 2017-2023 : seul le cumul 2021-2023 de la CPG est nommé. -->
+
+## Ce que le secteur coûte et rapporte {#sec-ep-ind-cout-rapport}
+
+<!-- TODO (rédacteur) : section déplacée du chapitre des entreprises : sa première phrase (« Ce chapitre dit, entreprise par entreprise… ») décrit encore l'ancien chapitre unique ; à ajuster. -->
+
+Ce chapitre dit, entreprise par entreprise, ce que le budget verse et ce que l'État reçoit ; il ne donne, pour le secteur pris ensemble, ni total des transferts ni total des dettes. La SNCPA (@sec-ep-ge-sncpa) et l'Agence foncière industrielle (@sec-ep-ge-afi) sont les seules à recevoir du budget chaque année. El Fouladh reçoit 10,0 MD pour le seul exercice 2019 (@sec-ep-ge-fouladh) et les Ciments de Bizerte au plus 0,1 MD par an (@sec-ep-ge-cimbiz) ; la CPG, le Groupe chimique tunisien et les Ciments d'Oum El Kélil ne reçoivent rien sur les exercices donnés (@sec-ep-ge-cpg, @sec-ep-ge-gct, @sec-ep-ge-cimoek). En sens inverse, la CPG verse 50 MD au titre des exercices 2021 à 2023, soit 9,2 % des 545,6 MD que l'État reçoit de l'ensemble des entreprises sur ces trois exercices [@minfin-ep-2025, p. 126].
+
+La part de l'État dans les bénéfices des entreprises publiques et leurs versements au budget sont exposés au chapitre « Les dividendes et les versements au budget » ([section « La part de l'État dans les bénéfices » du livre « Les entreprises publiques »](../entreprises_publiques/_recettes.html#sec-ep-dividendes-part), [section « Les versements au budget depuis 2003 » du livre « Les entreprises publiques »](../entreprises_publiques/_recettes.html#sec-ep-versements)), avec les bénéfices de 2008 de la CPG et du Groupe chimique tunisien que le Trésor garde en 2009 hors du budget.
+
+Les paiements de l'État au titre de la dette garantie des entreprises publiques sont exposés à la [section « La dette garantie remboursée, les prêts remboursés et l'encours, gestions 2010 à 2024 » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-garanties-cloture) ; les dettes et créances croisées de l'ensemble des entreprises, à la [section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees).
+
+Ce que le budget verse à l'ensemble des entreprises est exposé au chapitre « Les transferts du budget » ([chapitre « Les transferts du budget » du livre « Les entreprises publiques »](../entreprises_publiques/_transferts.html#sec-ep-transferts)) ; les dettes et les créances croisées de l'ensemble des entreprises avec l'État, à la [section « Les dettes et créances croisées » du livre « Les entreprises publiques »](../entreprises_publiques/_garanties.html#sec-ep-croisees).
+
+## Les transferts du budget par entreprise, 2017-2022 {#sec-industrie-depense-transferts}
+
+Les tableaux des transferts de l'État par entreprise du rapport sur les entreprises publiques, éditions LF 2021 à LF 2024, donnent quatre des sept entreprises du secteur (@tbl-industrie-transferts). La SNCPA reçoit chaque année de 7,7 à 35,0 millions de dinars et l'Agence foncière industrielle de 3,4 à 6,0 ; El Fouladh ne reçoit que 10,0 millions de dinars en 2019 et les Ciments de Bizerte au plus 0,1 par an. La série s'arrête à l'exercice 2022, provisoire, et ne comprend ni la CPG, ni le Groupe chimique tunisien, ni les Ciments d'Oum El Kélil, dont les sections disent ce que le budget leur verse (@sec-ep-ge-cpg, @sec-ep-ge-gct, @sec-ep-ge-cimoek).
+
+| Entreprise | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
+|---|--:|--:|--:|--:|--:|--:|
+| SNCPA | 30,3 | 31,0 | 35,0 | 9,3 | 24,0 | 7,7 (p) |
+| Agence foncière industrielle | — | 3,4 | 4,0 | 5,0 | 6,0 | 5,0 (p) |
+| El Fouladh | 0 | 0 | 10,0 | 0 | 0 (p) | — |
+| Ciments de Bizerte | — | 0,068 | 0,1 | 0,1 | 0 | 0 (p) |
+
+: Transferts du budget de l'État à quatre entreprises publiques de l'industrie, 2017-2022 (millions de dinars courants) {#tbl-industrie-transferts}
+
+Note : pour chaque exercice, la dernière édition du rapport qui l'imprime (LF 2021, tableau 31 ; LF 2022, tableau 38 ; LF 2023, tableau 40 ; LF 2024, tableau 45) ; (p) : exercice provisoire ; « — » : exercice non couvert par la série. Source : [@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105-106 ; @minfin-ep-2023, p. 200-201 ; @minfin-ep-2024, p. 154-155].
+
+<!-- TODO (rédacteur) : figure de la série entreprises-publiques-transferts-par-entreprise (module
+     figures/industrie.py), et part de la dépense de l'État ; dettes et créances croisées de la CPG
+     et de la SNCPA (2021-2023) : déjà dans leurs sections, à rassembler ici. -->
