@@ -10237,3 +10237,69 @@
     (quelques années).'
   - 'Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants
     (0,5 MD, voir cnat-secteurs).'
+- id: ins-population-estimations
+  titre: 'INS : population estimée au 1er janvier (2015-2024, estimations d''avant
+    le recensement de 2024), population des Comptes de la nation (2001-2025, par édition)
+    et population au 1er juillet de l''Annuaire statistique (1995-2001)'
+  sources:
+  - ins-estimation-population-2022
+  - ins-estimation-population-2023
+  - ins-estimation-population-2024
+  - ins-cnat-2015
+  - ins-annuaire
+  build: uv run python scripts/build_ins_population_estimations.py
+  raw:
+  - data/raw/ins-publications/estimations-population
+  - data/raw/ins-publications/comptes-de-la-nation
+  - data/raw/ins-publications/annuaire-statistique/1995-2001.pdf
+  output: data/processed/ins-publications/population_estimations_ins.csv
+  unite: 'selon la famille (colonne `unite`) : habitants (`estimation_1er_janvier`)
+    ou milliers d''habitants (`comptes_de_la_nation`, `annuaire_1er_juillet`)'
+  perimetre: 'Tunisie entière ; trois familles, une ligne par (famille, édition, année)
+    : `estimation_1er_janvier` — total du pays des rapports « Estimation de la population
+    au 1er janvier » de l''INS, éditions 2022 (série 2015-2022), 2023 et 2024 ; `comptes_de_la_nation`
+    — ligne « POPULATION ( en milliers ) » du tableau « Taux et ratios par habitant
+    » des Comptes de la nation, éditions 2001-2005 à 2013-2017 (toutes), 2015-2020
+    « base 2015 » et 2017-2021 à 2021-2025 ; `annuaire_1er_juillet` — ligne « Population
+    au 1er juillet » du tableau 2.1 de l''Annuaire statistique de la Tunisie 1995-2001
+    ; colonne `retenu` = oui pour l''édition la plus récente lue de chaque année'
+  caveats: 'FAMILLES JAMAIS CHAÎNÉES : filtrer `famille` et `retenu`. LES ESTIMATIONS
+    AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169
+    habitants) et n''ont pas été révisées ici : aucune estimation au 1er janvier 2025
+    ou révisée n''a été lue. DATE DE RÉFÉRENCE : 1er janvier pour la première famille
+    ; non imprimée pour la seconde — pour 2021, 2022 et 2023 la valeur des Comptes
+    de la nation (éditions jusqu''à 2020-2024) égale, à 0,05 millier près, la moyenne
+    des deux 1er janvier qui encadrent l''année (contrôle du script), ce qui la situe
+    au milieu de l''année ; c''est un constat arithmétique, pas une définition donnée
+    par l''INS. RÉVISIONS : 2024 vaut 11 972,2 dans l''édition 2020-2024 et 11 958,9
+    dans l''édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent
+    entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de
+    10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3,
+    2008 de 10 326,6 à 10 328,9 ; l''édition 2015-2020 « base 2015 » porte 2019 à
+    11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions
+    2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou
+    non lues). AVANT 2001 : la seule source lue est l''Annuaire statistique 1995-2001
+    (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation
+    2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation
+    au milieu de l''année ; famille distincte, à ne pas chaîner sans le dire. Les
+    séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l''ONU sont d''autres
+    estimations, plus hautes d''environ 280 000 personnes. Le découpage par gouvernorat
+    et par délégation des rapports n''est pas versé. Voir sources/ins-population-estimations.md.'
+  titre_ar: 'المعهد الوطني للإحصاء: تقديرات عدد السكان في غرة جانفي (2015-2024) وعدد
+    السكان حسب الحسابات القومية (2001-2025، حسب النشرية) وفي غرة جويلية حسب النشرية
+    الإحصائية السنوية (1995-2001)'
+  unite_ar: بالنسمة (تقديرات غرة جانفي) أو بالألف نسمة (الحسابات القومية)
+  perimetre_ar: 'كامل البلاد التونسية؛ ثلاث عائلات لا تُربط: مجموع تقديرات عدد السكان
+    في غرة جانفي (نشريات 2022 و2023 و2024)، وسطر السكان بجدول النسب والمعدلات حسب
+    الفرد في الحسابات القومية حسب النشرية (2001-2025)، وعدد السكان في غرة جويلية من
+    النشرية الإحصائية السنوية 1995-2001'
+  caveats_ar: 'العائلتان لا تُربطان. تقديرات غرة جانفي سابقة للتعداد العام للسكان
+    والسكنى لسنة 2024 ولم تُراجَع هنا. قيمة الحسابات القومية للسنوات 2021-2023 تساوي
+    معدّل تقديرَي غرة جانفي المحيطَين بالسنة. توجد مراجعات بين النشريات (2024: 11
+    972,2 ثم 11 958,9 ألف).'
+  fiche: sources/ins-population-estimations.md
+  licences:
+  - 'INS (sources ins-*) : conditions d''utilisation de l''INS, https://ins.tn/en/conditions-utilisation
+    (consultées le 2026-10-27) : réutilisation commerciale et non commerciale, redistribution
+    et transformation autorisées ; citer le producteur et la date de mise à jour,
+    ne pas suggérer une caution officielle ni tromper sur le contenu ; droit tunisien'

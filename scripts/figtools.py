@@ -59,6 +59,8 @@ set_denominateurs({
     # PIB courant publié sur longue période (1961-), valeurs accolées base par base sans
     # rétropolation (`pib-courant-enchaine`, variante « accolee ») : pour les séries antérieures
     # à 1986, que le PIB en base 2015 ne couvre pas. Les changements de base y restent des ruptures.
+    # Population au milieu de l'année, en habitants (INS) : `population_habitants` ci-dessous.
+    "population": lambda: population_habitants(),
     "pib_long": lambda: {
         int(a): float(v) for a, v, var in series("pib-courant-enchaine")[
             ["annee", "pib_MD", "variante"]].dropna(subset=["pib_MD"]).itertuples(index=False)
@@ -68,8 +70,40 @@ set_denominateurs({
     # (« dépenses de l'État », « indice des prix ») ne dit rien de la nature de la figure.
     # Pas `budget-vote-realise` : c'est aussi la donnée des figures du budget.
     "pib-courant-par-base", "pib-courant-enchaine", "echanges-pib-par-base",
-    "ipc-longue-periode", "bct-ipc-base2015",
+    "ipc-longue-periode", "bct-ipc-base2015", "ins-population-estimations",
 ))
+
+SERIE_POPULATION = "ins-population-estimations"
+
+
+def population_habitants() -> dict[int, float]:
+    """{année: habitants} — population au milieu de l'année selon l'INS, 1995-2025.
+
+    Comptes de la nation (ligne « POPULATION » du tableau « Taux et ratios par habitant »,
+    édition la plus récente de chaque année, 2001-2025) ; avant 2001, population au 1er juillet
+    de l'Annuaire statistique 1995-2001 (même date de référence : les deux s'accordent à
+    0,4 millier en 2001). Pas les estimations au 1er janvier, autre date de référence."""
+    s = series(SERIE_POPULATION)
+    out = {int(r.annee): float(r.valeur) * 1000 for r in s.itertuples()
+           if r.famille == "annuaire_1er_juillet"}
+    out.update({int(r.annee): float(r.valeur) * 1000 for r in s.itertuples()
+                if r.famille == "comptes_de_la_nation" and r.retenu == "oui"})
+    return out
+
+
+def part_population(annees, effectifs, echelle: float = 100.0) -> list:
+    """Effectifs (en personnes) rapportés à la population de l'année × `echelle` (100 : en % ;
+    100 000 : pour 100 000 habitants). Année sans population ou effectif manquant : None."""
+    den = denominateur("population")
+    out = []
+    for a, v in zip(annees, effectifs):
+        p = den.get(int(a)) if a is not None else None
+        out.append(None if p is None or v is None or v != v else float(v) / p * echelle)
+    return out
+
+
+LIB_POPULATION = {"fr": "En % de la population", "ar": "% من السكان"}
+LIB_POUR_100K = {"fr": "Pour 100 000 habitants", "ar": "لكل 100 ألف ساكن"}
 set_entete_figdata("Figure-data du précis socio-fiscal tunisien — généré le {stamp}",
                    "séries (tunisia_data)")
 set_ui(

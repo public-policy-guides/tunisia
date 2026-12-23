@@ -59,7 +59,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_caisses as ec
 import figtools
 figtools.figure_tabs(
-    ec.fig_cnss(), ec.cnss_table(), "cnss-effectifs",
+    ec.vues_cnss(), ec.cnss_table(), "cnss-effectifs", "ins-population-estimations",
     slug="fig_effectifs_cnss",
     caption="CNSS : assurés sociaux actifs et titulaires de pensions, 2000-2020",
     note_lecture=(
@@ -92,7 +92,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_caisses as ec
 import figtools
 figtools.figure_tabs(
-    ec.fig_cnrps(), ec.cnrps_table(), "caisses-effectifs-minfin",
+    ec.vues_cnrps(), ec.cnrps_table(), "caisses-effectifs-minfin", "ins-population-estimations",
     slug="fig_effectifs_cnrps",
     caption="CNRPS : affiliés et titulaires de pensions, 2016-2021",
     note_lecture=(
