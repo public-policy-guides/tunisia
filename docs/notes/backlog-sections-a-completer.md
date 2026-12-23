@@ -87,6 +87,9 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   (exemptées pour la part de l'État : recettes et paiements de l'État eux-mêmes), balance des paiements en % PIB et
   non budgétaire, Protectorat exempté (pas de PIB en francs). a_juger : frises exemptées ; cours de change `taux` ;
   diplômés, licenciements, médecins conventionnés `effectif` ; parkings `montant_individuel`.
+  (D4, décision) édition ar : resynchroniser les modules ar depuis fr (copie + reprise des traductions arabes
+  propres à ar) ou porter figure par figure les seules vues rapportées. Reco : copie des modules fr (ils portent
+  déjà leurs libellés ar) puis diff des qmd ar ; changerait si des modules ar ont des corrections absentes de fr.
   Reste fr après ce lot : part_etat des figures de dette et de soldes (TOF, dette ×4, inflation_canaux, cadre
   endettement, synthèse soldes) = **D2** ; part_population (lacune série). ar : chantier à part (backlog-edition-ar).
 - **23/12 soir** : lot des 6 volumes rendu et commité (f11ded4b1, PR #64) ; S1314 : légendes en clés brutes
