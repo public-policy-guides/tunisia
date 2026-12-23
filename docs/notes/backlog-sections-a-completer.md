@@ -212,3 +212,14 @@ D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalit�
 
 - Reste : sources de `_timbre_enregistrement` (18), `_droits_douane` (22), `_patrimoine_immobilier` (21), autres chapitres.
 
+
+## 24/12 — lien de langue, sommaire-comptes, Pages rétablie
+
+- FAIT : `sommaire-comptes.csv` régénéré (10 lignes) ; socle 2b30144, lien vers l'autre édition au pied des volumes
+  fr+ar, rendu complet recommité (#67) ; golden : 28 pages recapturées (dérive antérieure, contenu seulement accru,
+  Pages rouge depuis #64) ; jargon de la recette sur `fr/series-longues.html` levé par `data/reserves-lecteur.yml`
+  (entrée `pib-courant-enchaine`, #68). Pages VERTE (run 51431400120).
+- REPORT (tunisia-data, sa session) : les `caveats`/`perimetre` de `pib-courant-enchaine` dans `catalog.yml` gardent
+  identifiants et chemins ; la réécriture lecteur vit ici, à reprendre si le texte amont change
+  (`scripts/reserves_lecteur.py` échoue alors).
+- REPORT : avertissement non bloquant de la recette, 19 liens .html morts sur 14 pages (ar → pages fr absentes).
