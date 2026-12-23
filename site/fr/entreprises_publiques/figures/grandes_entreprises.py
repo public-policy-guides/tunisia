@@ -1818,9 +1818,19 @@ FIGURES = {
 }
 
 
+EXEMPTS_ENTITE = ("_fiches", "_budget", "_va")
+
+
 def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
     """Trace la figure `nom` en onglets (chunk `output: asis`, étiqueté `fig-…`)."""
     trace, table, series, slug = FIGURES[nom]
-    figtools.figure_tabs(trace(), table(), *series, slug=slug, caption=caption,
+    fig = trace()
+    # Fiches, budgets et valeur ajoutée d'UNE entreprise : comptes d'entité, ni % du PIB ni part
+    # de l'État (décision du 23/12). Les figures de transferts du budget restent soumises.
+    if slug.endswith(EXEMPTS_ENTITE):
+        for f in (fig if isinstance(fig, list) else [fig]):
+            f = f[1] if isinstance(f, tuple) else f
+            f.denominateur_exempt = "comptes d'entité"
+    figtools.figure_tabs(fig, table(), *series, slug=slug, caption=caption,
                          note_lecture=note_lecture)
     plt.close("all")

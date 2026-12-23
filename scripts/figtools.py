@@ -22,6 +22,7 @@ from socle.figtools_riche import (  # noms « privés » utilisés par les chapi
     _image_vue,  # noqa: F401 — rendu d'une vue en image (volumes éducation, etc.)
     _ref_index,  # noqa: F401
     set_cache_dir,
+    set_denominateurs,
     set_entete_figdata,
     set_font_ar,
     set_ipc_escalier,
@@ -45,6 +46,18 @@ set_lang_resolver(_lang)
 set_cache_dir(_RACINE / "data" / "seriescache")
 set_font_ar(Path(__file__).resolve().parent / "fonts" / "NotoNaskhArabic-Regular.ttf")
 set_ipc_escalier(("ipc-longue-periode", "annee", "indice_base1970"))
+# Dénominateurs des vues rapportées (`figtools.vues_rapportees`) : PIB (base 2015, raccords
+# documentés dans la série) et dépenses de l'État hors service de la dette (réalisations).
+set_denominateurs({
+    "pib": ("denominateurs-depenses-etat-pib", "annee", "pib_MDT"),
+    "depenses_etat": ("denominateurs-depenses-etat-pib", "annee", "depenses_etat_hors_dette_MDT"),
+}, autres_series=(
+    # Séries qui ne servent que de dénominateur ou de déflateur dans les figures : leur titre
+    # (« dépenses de l'État », « indice des prix ») ne dit rien de la nature de la figure.
+    # Pas `budget-vote-realise` : c'est aussi la donnée des figures du budget.
+    "pib-courant-par-base", "pib-courant-enchaine", "echanges-pib-par-base",
+    "ipc-longue-periode", "bct-ipc-base2015",
+))
 set_entete_figdata("Figure-data du précis socio-fiscal tunisien — généré le {stamp}",
                    "séries (tunisia_data)")
 set_ui(

@@ -1,11 +1,11 @@
 {
  "#resultats": {
-  "_cellulose.qmd": "91821c6be8710d5404b004287c4b2d8a561a66aa",
-  "_depense.qmd": "bfc94676510df78323bcfc49c37949c3173ddd8f",
-  "_foncier_industriel.qmd": "11298d14bc9a9ca2af6b965cc98067170f03402c",
-  "_phosphates.qmd": "b93e19b563afa6ca05c5dfd56d0f1dc2fa181701",
-  "_siderurgie_ciment.qmd": "7de38de96b93bfa896646db7c495ebef8c2537c4",
-  "index.qmd": "fb17bdb62b40bd45d3e5ef05c30e7f55ac9525be"
+  "_cellulose.qmd": "00dcb625999ef08bdbf4428e6abf7b8732dea2c0",
+  "_depense.qmd": "b7db3650c25a7b8a90202404146c499f74bd0efb",
+  "_foncier_industriel.qmd": "28787b13af1896a8d66a5295ce9c81df48df086c",
+  "_phosphates.qmd": "605a1e79836ada92d2d6a496518ba14ef3cc7f09",
+  "_siderurgie_ciment.qmd": "9d3b801b3acce463ad72b518a036f0a6cdc2fd90",
+  "index.qmd": "18aa9842c800977baab6459e948bb0ea1216a2a6"
  },
  "_cellulose.qmd": {
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
@@ -204,7 +204,7 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
   "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "46c5327be3175022c16de50a5550968a2f387e02",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
@@ -459,7 +459,7 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
   "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "46c5327be3175022c16de50a5550968a2f387e02",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
@@ -705,7 +705,7 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
   "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "46c5327be3175022c16de50a5550968a2f387e02",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
@@ -951,7 +951,7 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
   "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "46c5327be3175022c16de50a5550968a2f387e02",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
