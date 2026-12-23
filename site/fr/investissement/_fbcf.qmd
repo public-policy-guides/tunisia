@@ -64,12 +64,13 @@ Les comptes de la nation ventilent la FBCF par secteur institutionnel : les soci
 figtools.figure_tabs(
     inv.vues_fbcf(), inv.table_fbcf(), "cnat-fbcf",
     slug="fig_invest_secteurs",
-    caption="FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants, et part de chaque secteur en base 2015",
+    caption="FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants, part de chaque secteur en base 2015 et part du PIB",
     note_lecture=(
         "Chaque année est lue dans l'édition la plus récente qui l'imprime, base par base. Les années "
         "2015 à 2017, publiées dans les deux bases, montrent l'écart de niveau entre elles. Second onglet : "
-        "part de chaque secteur dans la FBCF totale de la base 2015, calculée. 2024 est semi-définitif, "
-        "2025 provisoire."))
+        "part de chaque secteur dans la FBCF totale de la base 2015, calculée. Troisième onglet : FBCF de "
+        "chaque secteur rapportée au PIB aux prix courants de la même base (INS), base 1997 de 2005 à "
+        "2017, base 2015 de 2015 à 2025, calculée. 2024 est semi-définitif, 2025 provisoire."))
 ```
 
 **Deux bases, deux niveaux.** Pour 2015, la base 1997 compte 16 808,8 MD de FBCF, la base 2015 en compte 18 841,8, soit 12,1 % de plus ; l'écart vient surtout des entreprises (9 839,0 contre 10 878,4 MD) et des administrations publiques (3 981,5 contre 4 622,0 MD) [@ins-cnat-2015]. Les deux segments de la @fig-invest-secteurs ne se mettent donc pas bout à bout.

@@ -188,14 +188,55 @@ def _parts_2015() -> plt.Figure:
     return fig
 
 
+PIB_CACHE = Path(__file__).resolve().parents[4] / "data" / "seriescache" / "pib-courant-par-base.csv"
+
+
+def pib_par_base() -> dict[tuple[str, int], float]:
+    """{(base, année): PIB aux prix courants (MD)} de l'INS, bases 1997 (1997-2017) et 2015 (2010-2025),
+    jamais chaînées : chaque FBCF se rapporte au PIB de sa propre base."""
+    import pandas as pd
+    d = pd.read_csv(PIB_CACHE)
+    d = d[d["base"].isin(["base 1997", "base 2015"])]
+    return {(b, int(a)): float(v) for b, a, v in zip(d["base"], d["annee"], d["pib_MD"])}
+
+
+def _lignes_pib() -> plt.Figure:
+    """FBCF par secteur en % du PIB courant de la même base ; années sans PIB de la base : non tracées."""
+    figtools.apply_lang_font()
+    f = fbcf()
+    pib = pib_par_base()
+    fig, ax = plt.subplots(figsize=(8.8, 4.8))
+    for base, style in (("base 1997", "--"), ("base 2015", "-")):
+        for cle, lib, couleur in SECTEURS:
+            pts = {a: 100 * v / pib[(base, a)] for a, v in f.get(base, {}).get(lib, {}).items() if (base, a) in pib}
+            if pts:
+                ans = sorted(pts)
+                ax.plot(ans, [pts[a] for a in ans], style, marker="o", ms=2.5, color=couleur,
+                        label=figtools.fig_text(lib) if base == "base 2015" else None)
+    ax.set_title(figtools.fig_text("FBCF par secteur institutionnel en part du PIB, base 1997 (tirets) et base 2015"),
+                 fontsize=10.5)
+    ax.set_ylabel(figtools.fig_text("% du PIB courant de la même base"), fontsize=9)
+    ax.set_ylim(0, None)
+    ax.xaxis.set_major_locator(matplotlib.ticker.MultipleLocator(2))
+    ax.xaxis.set_major_formatter(matplotlib.ticker.FormatStrFormatter("%d"))
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.tick_params(labelsize=8)
+    ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=3, frameon=False, fontsize=8)
+    fig.tight_layout()
+    return fig
+
+
 def vues_fbcf():
-    return [("Par secteur", _lignes()), ("Parts, base 2015", _parts_2015())]
+    return [("Par secteur", _lignes()), ("Parts, base 2015", _parts_2015()), ("En % du PIB", _lignes_pib())]
 
 
 def table_fbcf():
     import pandas as pd
     f = fbcf()
-    return pd.DataFrame([{"Base": b, "Secteur": lib, "Année": a, "FBCF (MD courants)": v}
+    pib = pib_par_base()
+    return pd.DataFrame([{"Base": b, "Secteur": lib, "Année": a, "FBCF (MD courants)": v,
+                          "PIB courant de la même base (MD)": pib.get((b, a)),
+                          "Part du PIB (%, calculée)": round(100 * v / pib[(b, a)], 2) if (b, a) in pib else None}
                          for b, secteurs in f.items() for lib, pts in secteurs.items() for a, v in sorted(pts.items())])
 
 
