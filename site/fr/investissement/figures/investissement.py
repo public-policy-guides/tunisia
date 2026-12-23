@@ -173,7 +173,8 @@ def _parts_2015() -> plt.Figure:
     figtools.apply_lang_font()
     d = _fbcf_ins()
     d = d[d["base"] == "base 2015"]
-    tot = d[d["cle"] == "total general"].set_index("annee")["valeur_md"]
+    # tri par année : `_fbcf_ins` rend les lignes dans l'ordre des éditions (sinon zigzag)
+    tot = d[d["cle"] == "total general"].set_index("annee")["valeur_md"].sort_index()
     series = {}
     for cle, lib, _ in SECTEURS:
         s = d[d["cle"] == cle].set_index("annee")["valeur_md"]
@@ -181,7 +182,8 @@ def _parts_2015() -> plt.Figure:
     fig = figure_series([int(a) for a in tot.index], series, xlabel="",
                         ylabel=figtools.fig_text("% de la FBCF totale"),
                         titre=figtools.fig_text("Part de chaque secteur dans la FBCF, base 2015"))
-    fig.set_size_inches(8.8, 4.6)
+    fig.axes[0].legend(loc="upper center", bbox_to_anchor=(0.5, -0.08), ncol=3, frameon=False, fontsize=8)
+    fig.set_size_inches(8.8, 4.9)
     fig.tight_layout()
     return fig
 
