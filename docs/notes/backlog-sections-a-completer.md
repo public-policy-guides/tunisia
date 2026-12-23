@@ -34,11 +34,21 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   → consommation, loi-avantages-fiscaux-2017 → echanges, loi75-35 → synthese) ; images périmées fig_cnss_* de ar/cotisations_sociales.
 - Report socle : les glossaires de volume (ppg-structure) reprennent des termes qui citent des références absentes du volume ;
   ppg-structure devrait copier la référence ou le signaler.
-- **Décisions de règle attendues** (avant de corriger les « manquant ») :
+- **Décisions de règle (utilisateur, 23/12 : « je suis tes recos »)** :
   (a) fiches d'entreprises publiques (89 figures fig_ep_*_fiches/_budget/_va) : exiger % du PIB (+ part de l'État) pour les
   comptes d'une seule entreprise, ou les exempter (raison : comptes d'entité) sauf les transferts du budget (part de l'État) ?
   (b) « % du total des charges / payé / des ressources de la CNSS » : dénominateur de structure accepté à la place de part_etat ?
   (≤ 3 figures concernées).
+  → TRANCHÉ : (a) exempter les fiches d'entreprise (`fig.denominateur_exempt = "comptes d'entité"`), SAUF les figures de
+  transferts du budget, qui gardent la part de l'État ; (b) accepter « % du total des charges / payé / des ressources » comme
+  dénominateur de structure (changement du classeur dans le socle) ; (c) supprimer `_demo_figure_onglets.qmd`.
+- Inventaire après socle #8 (5026aad, rendu complet fr+ar, gels purgés) : manquant 333 (fr 237, ar 96), ok 150, sans_objet 161,
+  a_juger 20 ; ppg-verify-all OK ; golden inchangé. ar : 42 `manquant:constant` contre 21 en fr → vérifier si une tournure
+  arabe de la monnaie constante échappe encore au classeur (socle).
+- Images orphelines retirées (31 fichiers, antérieures au rendu du 23/12, slug non cité ou déplacé par le découpage).
+  Restent `non_inventoriee` : images fig_ep_* écrites par entreprises_publiques mais affichées en énergie/industrie
+  (module partagé grandes_entreprises.py), fig_ep_carte_graphe (image statique) et `_demo_figure_onglets.qmd` (fr et ar, hors
+  manifeste) → SUPPRIMÉ le 23/12 (décision c).
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 
