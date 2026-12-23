@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "66a365b8612dae2cd2d849b7f288be8584de83b7",
+  "_accidents_travail.qmd": "1fde1cf391fad8aa83af15d0f37f2d3a8f63e43c",
   "_assiette.qmd": "9256d684d720c6915061bad33444ac16b332e31c",
   "_autres_branches.qmd": "79bc0d9709fc3a4ab6cc12d5ceb5d836fe736bb7",
-  "_bilan.qmd": "6a5383aa6107842b53c25636a923401b19735855",
+  "_bilan.qmd": "421c3cc89b64d730bede6e0b763e23acfaea5950",
   "_maladie.qmd": "f9246dcc28b840aa42d698232d049623006090a4",
   "_pensions.qmd": "a24b80a360a3c6de564cccd3f7c64cb07c087c68",
   "_prelevements_salaires.qmd": "48f5daf1a523e087cbf20db360155d74d9868d75",
@@ -21,7 +21,7 @@
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/figdata/fig_atmp_declares.csv": "s1:92f0d6329e66d2c27154be492ca0aad1964bd0cf",
   "site/fr/cotisations_sociales/figdata/fig_atmp_declares.csv.yml": "s1:03e4df47ad4b4d28596b323b1f3c71974c623a18",
@@ -54,7 +54,7 @@
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv": "s1:13696f69bf4f7f9b1fe399b6dd35c43b6fa047f2",
   "site/fr/cotisations_sociales/figdata/fig_cotisations_branches_1990_2004.csv.yml": "s1:39e43669509e876105b20e73b77fa877a3c99a7f",
@@ -107,7 +107,7 @@
   "site/fr/encadres-comptes/cotisations-cnrps-2021-2023.md": "a700060657803566394e7a2b0ee9cfeaaacdf1a9",
   "site/fr/encadres-comptes/cotisations-cnrps.md": "d6b0c2316813e8d492724464fa2112ccdcfd4de3",
   "site/fr/postes-comptables.csv": "87bbd63fe1e56612f145a7ade5d1d423b60b3ae1",
-  "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
+  "site/fr/sommaire-comptes.csv": "1ac919887e1e422a6ee9268c03f495e9fc7a8fef"
  },
  "_prelevements_salaires.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
