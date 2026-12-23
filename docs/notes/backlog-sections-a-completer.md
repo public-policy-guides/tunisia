@@ -92,6 +92,12 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   déjà leurs libellés ar) puis diff des qmd ar ; changerait si des modules ar ont des corrections absentes de fr.
   Reste fr après ce lot : part_etat des figures de dette et de soldes (TOF, dette ×4, inflation_canaux, cadre
   endettement, synthèse soldes) = **D2** ; part_population (lacune série). ar : chantier à part (backlog-edition-ar).
+- **24/12** : socle monté 6435d9d → d340bbb (#33 glossaire local des pages générales, #35 `gdp_share` /
+  `gdp_by_base`, #36 zigzag) ; inventaire inchangé sauf `fig_ep_carte_graphe` (repli PNG du graphe OJS, hors
+  `figure_tabs`, signalé `non_inventoriee` par le socle à jour) → inscrit `exempt` (schéma de réseau) depuis
+  `preparer_graphe`. Glossaire : 4 définitions disaient encore « ce précis » (renommage « le guide » de 781828bcd non
+  porté dans `glossaire.yml`) → corrigées dans la source et les annexes engendrées ; à confirmer au prochain rendu
+  complet. Piste : `gdp_by_base` (#35) pour les % PIB de séries longues à cheval sur deux bases.
 - **23/12 soir** : lot des 6 volumes rendu et commité (f11ded4b1, PR #64) ; S1314 : légendes en clés brutes
   corrigées ; décompositions du taux d'équilibre (retraites) déclarées `taux` ; 2 PNG orphelins de retraites retirés.
   Lot 3 (rendu /tmp/rendu/lot3.log) :
