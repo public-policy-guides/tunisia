@@ -341,7 +341,10 @@ def fig_rapports():
 
 
 def vues_rapports():
-    return fig_rapports()
+    fig = fig_rapports()
+    # Rapports entre salaires minimums (sans unité) : un taux, quoique les séries soient en dinars.
+    fig.denominateur_nature = "taux"
+    return fig
 
 
 def table_rapports():
@@ -475,10 +478,19 @@ def _dotations_emploi():
     return lignes
 
 
-def _fig_dotations_emploi(log: bool):
+def _fig_dotations_emploi(log: bool, mesure: str = "md"):
+    """Dotations des programmes d'emploi : MD (échelle linéaire ou `log`), ou rapportées
+    (`mesure` = "pib" | "depenses_etat", dénominateurs de `figtools.denominateur`)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
-    r = _dotations_emploi()
+    den = None if mesure == "md" else figtools.denominateur(mesure)
+    r = [dict(l) for l in _dotations_emploi() if den is None or l["annee"] in den]
+    if den is not None:
+        for l in r:
+            k = 100 / den[l["annee"]]
+            for c in ["total"] + [ident for ident, *_ in _LIGNES_EMPLOI]:
+                if l[c] is not None:
+                    l[c] = l[c] * k
     fig, ax = plt.subplots(figsize=(10, 5.8))
     # Le total, en deux segments : il change de périmètre entre 1993 et 1994.
     for i, (debut, fin) in enumerate(((1987, RUPTURE_TOTAL - 1), (RUPTURE_TOTAL, 2008))):
@@ -519,7 +531,8 @@ def _fig_dotations_emploi(log: bool):
         ax.set_ylim(0, None)
     ax.set_xticks(range(1987, 2009, 3))
     ax.set_xlabel(ft(_lab("x_annee")))
-    ax.set_ylabel(ft(_lab("y_md")))
+    ax.set_ylabel(ft(_lab({"md": "y_md", "pib": "y_pct_pib",
+                           "depenses_etat": "y_pct_dep"}[mesure])))
     ax.grid(True, alpha=0.3)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.12), fontsize=8, frameon=False, ncol=4)
     fig.tight_layout()
@@ -528,7 +541,9 @@ def _fig_dotations_emploi(log: bool):
 
 def vues_dotations_emploi():
     return [(_lab("vue_lin"), _fig_dotations_emploi(False)),
-            (_lab("vue_log"), _fig_dotations_emploi(True))]
+            (_lab("vue_log"), _fig_dotations_emploi(True)),
+            (_lab("vue_pct_pib"), _fig_dotations_emploi(False, "pib")),
+            (_lab("vue_pct_dep"), _fig_dotations_emploi(False, "depenses_etat"))]
 
 
 def table_dotations_emploi():
@@ -1810,6 +1825,13 @@ _L.update({
                 "ar": "تعداد آخر: قرارات الملاحق في الطبعة الفرنسية (1994-2025)"},
     "cc_y_horaire": {"fr": "Dinars courants par heure (échelle logarithmique)",
                      "ar": "دينار جارٍ في الساعة (سلّم لوغاريتمي)"},
+    "y_pct_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "y_pct_dep": {"fr": "En % des dépenses de l'État hors service de la dette",
+                  "ar": "% من نفقات الدولة دون خدمة الدين"},
+    "vue_pct_pib": {"fr": "En % du PIB", "ar": "% من الناتج"},
+    "vue_pct_dep": {"fr": "En % des dépenses de l'État", "ar": "% من نفقات الدولة"},
+    "cc_y_horaire_c": {"fr": f"Dinars de {ANNEE_BASE} par heure (échelle logarithmique)",
+                       "ar": f"بدينار سنة {ANNEE_BASE} في الساعة (سلّم لوغاريتمي)"},
     "cc_y_rapport": {"fr": "Salaire horaire d'entrée, en SMIG horaire de 48 heures",
                      "ar": "أجر الساعة عند الدخول، بعدد مرّات الأجر الأدنى بالساعة (48 ساعة)"},
     "cc_textile": {"fr": "Textile : catégorie I, échelon 0",
@@ -1908,7 +1930,9 @@ def fig_cc_agrements():
 
 
 def vues_cc_agrements():
-    return fig_cc_agrements()
+    fig = fig_cc_agrements()
+    fig.denominateur_exempt = "dénombrement de textes agréés (conventions, avenants), non de personnes"
+    return fig
 
 
 def table_cc_agrements():
@@ -2086,16 +2110,36 @@ def _cc_rapport_en_vigueur(pts, smig):
     return xs, ys
 
 
-def _fig_cc_salaire_entree(rapport: bool):
+def _fig_cc_salaire_entree(rapport: bool, constants: bool = False):
+    """Salaire d'entrée des grilles : dinars courants (échelle log), dinars constants de
+    ANNEE_BASE (`constants`, même échelle ; IPC du volume, coefficient de l'année du point) ou
+    rapport au SMIG (`rapport`)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     r, smig = _cc_grilles(), _serie()
+    ipc = _ipc() if constants else {}
+
+    def _k(x: float) -> float:
+        """Coefficient de déflation au point d'abscisse `x` (1 en dinars courants)."""
+        if not constants:
+            return 1.0
+        a = min(int(x), max(ipc))
+        return ipc[ANNEE_BASE] / ipc[a]
+
     fig, ax = plt.subplots(figsize=(10, 5.8))
     if not rapport:
         s = smig[(smig["jour"] >= dt.date(1974, 1, 1)) & (smig["jour"] <= dt.date(2026, 1, 1))]
-        ax.plot([figtools.abscisse_date(j.isoformat()) for j in s["jour"]],
-                list(s["smig_48h_horaire"]), drawstyle="steps-post", color=GRIS, lw=1.6,
-                label=ft(_lab("cc_smig")))
+        xs = [figtools.abscisse_date(j.isoformat()) for j in s["jour"]]
+        if constants:
+            # Escalier constant : chaque palier déflaté année par année (un point par 1er janvier).
+            pts = sorted(set(xs) | {float(a) for a in range(int(min(xs)) + 1, 2026)})
+            val = [s["smig_48h_horaire"].iloc[max(i for i, x0 in enumerate(xs) if x0 <= x)] * _k(x)
+                   for x in pts]
+            ax.plot(pts, val, drawstyle="steps-post", color=GRIS, lw=1.6,
+                    label=ft(_lab("cc_smig")))
+        else:
+            ax.plot(xs, list(s["smig_48h_horaire"]), drawstyle="steps-post", color=GRIS, lw=1.6,
+                    label=ft(_lab("cc_smig")))
     for branche, lib, couleur, marqueur in (("textile", "cc_textile", BLEU, "o"),
                                             ("bâtiment et travaux publics", "cc_btp", ORANGE, "s")):
         propres = [l for l in r if l["branche"] == branche]
@@ -2110,12 +2154,12 @@ def _fig_cc_salaire_entree(rapport: bool):
                     ax.plot(*_cc_rapport_en_vigueur(pts, smig), drawstyle="steps-post",
                             color=couleur, lw=1.1)
             else:
-                ax.plot([l["x"] for l in pts], [l["bas"] for l in pts], drawstyle="steps-post",
-                        **style)
+                ax.plot([l["x"] for l in pts], [l["bas"] * _k(l["x"]) for l in pts],
+                        drawstyle="steps-post", **style)
             cle = "rapport" if rapport else "bas"
             for l in pts:
                 copie = l["origine"] == "copie"
-                ax.plot([l["x"]], [l[cle]], ls="none",
+                ax.plot([l["x"]], [l[cle] * (1 if rapport else _k(l["x"]))], ls="none",
                         marker="x" if hors else "^" if copie else marqueur,
                         ms=5 if hors else 7 if copie else 4, mew=1.3, mec=couleur,
                         mfc=couleur, zorder=4)
@@ -2139,11 +2183,15 @@ def _fig_cc_salaire_entree(rapport: bool):
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: _fr(v, 2)))
     else:
         ax.set_yscale("log")
-        ax.set_ylim(0.1, 6.5)
-        ax.set_yticks([0.1, 0.2, 0.5, 1, 2, 5])
+        if constants:   # niveaux de 2 à 4 dinars de l'année de base : axe resserré
+            ax.set_ylim(1.5, 5.5)
+            ax.set_yticks([1.5, 2, 3, 4, 5])
+        else:
+            ax.set_ylim(0.1, 6.5)
+            ax.set_yticks([0.1, 0.2, 0.5, 1, 2, 5])
         ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: _fr(v, 1)))
         ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
-        ax.set_ylabel(ft(_lab("cc_y_horaire")))
+        ax.set_ylabel(ft(_lab("cc_y_horaire_c" if constants else "cc_y_horaire")))
     ax.set_xlim(1972.5, 2027.5)
     ax.set_xticks(range(1974, 2027, 4))
     ax.set_xlabel(ft(_lab("x_annee")))
@@ -2155,6 +2203,7 @@ def _fig_cc_salaire_entree(rapport: bool):
 
 def vues_cc_salaire_entree():
     return [(_lab("vue_courants_log"), _fig_cc_salaire_entree(False)),
+            (_lab("vue_constants"), _fig_cc_salaire_entree(False, constants=True)),
             (_lab("vue_rapport"), _fig_cc_salaire_entree(True))]
 
 

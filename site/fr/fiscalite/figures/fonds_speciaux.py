@@ -38,6 +38,9 @@ GRIS = "#8c959f"
 _L = {
     "vue_md": {"fr": "Millions de dinars courants", "ar": "بملايين الدنانير الجارية"},
     "vue_pct": {"fr": "% des recettes fiscales", "ar": "% من المداخيل الجبائية"},
+    "vue_pib": {"fr": "% du PIB", "ar": "% من الناتج"},
+    "y_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "col_pib": {"fr": "% du PIB", "ar": "% من الناتج"},
     "y_md": {"fr": "Millions de dinars courants", "ar": "ملايين الدنانير الجارية"},
     "y_pct": {"fr": "En % des recettes fiscales de l'État",
               "ar": "% من المداخيل الجبائية للدولة"},
@@ -63,6 +66,10 @@ def _realisations() -> pd.DataFrame:
     d = figtools.series(SERIE)
     d = d[d["nature"] == "réalisation"].copy()
     d["annee"] = d["annee"].astype(int)
+    # Part du PIB (dénominateur `pib` de figtools : PIB base 2015, raccords documentés).
+    pib = figtools.denominateur("pib")
+    d["part_pib_pct"] = [100 * float(v) / pib[a] if a in pib else float("nan")
+                         for a, v in zip(d["annee"], d["valeur_md"])]
     return d.sort_values("annee").reset_index(drop=True)
 
 
@@ -81,6 +88,7 @@ def table() -> pd.DataFrame:
         _lab("col_annee"): d["annee"],
         _lab("col_md"): d["valeur_md"].round(1),
         _lab("col_pct"): d["part_recettes_fiscales_pct"].round(2),
+        _lab("col_pib"): d["part_pib_pct"].round(3),
         _lab("col_rem"): d["remarque"].fillna(""),
         "source": d["cle"],
     })
@@ -94,6 +102,8 @@ def _vue(colonne: str, ylabel: str):
         ax.axvspan(min(rupture) - 0.5, max(rupture) + 0.5, color=GRIS, alpha=0.15, lw=0)
     for _, r in d.iterrows():
         a, v = int(r["annee"]), float(r[colonne])
+        if v != v:   # année sans dénominateur
+            continue
         if a in provisoire:
             ax.bar(a, v, width=0.8, facecolor="none", edgecolor=BLEU, lw=1.2)
         elif a in rupture:
@@ -121,6 +131,7 @@ def _vue(colonne: str, ylabel: str):
 
 
 def figure():
-    """Deux vues : millions de dinars courants ; part des recettes fiscales."""
+    """Trois vues : millions de dinars courants ; part des recettes fiscales ; part du PIB."""
     return [(_lab("vue_md"), _vue("valeur_md", _lab("y_md"))),
-            (_lab("vue_pct"), _vue("part_recettes_fiscales_pct", _lab("y_pct")))]
+            (_lab("vue_pct"), _vue("part_recettes_fiscales_pct", _lab("y_pct"))),
+            (_lab("vue_pib"), _vue("part_pib_pct", _lab("y_pib")))]

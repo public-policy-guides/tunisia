@@ -2563,6 +2563,12 @@ FIGURES = {
     "effectifs": (fig_effectifs, table_effectifs_ep, (S_EFFECTIFS_EP,), "fig_ep_effectifs"),
     "cdf": (fig_cdf, table_cdf, (S_CDF,), "fig_ep_cdf"),
 }
+# Exemptées de la règle des dénominateurs (`fig.denominateur_exempt`).
+EXEMPTIONS = {
+    "effectifs": "comptes d'entité : effectif de chaque gros employeur, en petits multiples ; "
+                 "l'emploi public rapporté est dans fig-ep-masse",
+    "cdf": "dénombrement d'affaires de la Cour de discipline financière, non de personnes",
+}
 
 
 def figure(nom: str, caption: str, note_lecture: str | None = None,
@@ -2572,6 +2578,9 @@ def figure(nom: str, caption: str, note_lecture: str | None = None,
     `nominal=False` pour une figure qui ne compte pas des dinars (des affaires, des agents) :
     la ligne « Source » ne dit alors pas « valeurs courantes »."""
     trace, table, series, slug = FIGURES[nom]
-    figtools.figure_tabs(trace(), table(), *series, slug=slug, caption=caption,
+    fig = trace()
+    if nom in EXEMPTIONS:
+        (fig[0][1] if isinstance(fig, list) else fig).denominateur_exempt = EXEMPTIONS[nom]
+    figtools.figure_tabs(fig, table(), *series, slug=slug, caption=caption,
                          note_lecture=note_lecture, nominal=nominal)
     plt.close("all")

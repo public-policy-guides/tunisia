@@ -27,7 +27,8 @@ from figures import grandes_entreprises as ge
 ge.figure(
     "transferts",
     caption=("Transferts du budget reçus par onze entreprises de l'échantillon du rapport sur les "
-             "entreprises publiques, 2017-2022, en millions de dinars courants : pour chaque "
+             "entreprises publiques, 2017-2022, en millions de dinars courants, en % du PIB et "
+             "en % des dépenses de l'État hors service de la dette : pour chaque "
              "année, la dernière édition qui la donne. Source : ministère des Finances "
              "[@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105 ; @minfin-ep-2023, p. 200 ; "
              "@minfin-ep-2024, p. 154]"),

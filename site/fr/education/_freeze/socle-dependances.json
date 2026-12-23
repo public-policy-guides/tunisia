@@ -1,12 +1,14 @@
 {
  "#resultats": {
-  "_aides.qmd": "af4b410382db3691043a36d51ede407cfbc21a77",
-  "_depense.qmd": "ad479abb47b60eaff5eb7f1882620584e5ea3809",
-  "_histoire.qmd": "7a7a03156a6bbad004471d966e32c88573bd7a5a",
-  "_scolaire.qmd": "efdb914860f86d8af234d5f5096b0da1ab293a6a",
-  "_superieur.qmd": "63c60e61db0ae09b6dc2037e43f392c20b6697a2"
+  "_aides.qmd": "1939d648a6bd724439b122123741d74acd4a6566",
+  "_depense.qmd": "18ebbaad3356eab316eb8871ad8c771ab0eb7e1f",
+  "_histoire.qmd": "edf99e98f72232f594eb3f52afdfeacdecb40e35",
+  "_scolaire.qmd": "79343e6682388dce637ae3f99c4b31da7bcaef77",
+  "_superieur.qmd": "f5edc5931c5a11644c9776e58b463b3ffcfe9150"
  },
  "_aides.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
@@ -20,7 +22,9 @@
   "data/seriescache/education-personnels-fonction-publique.csv": "4274ad43d831eba4778ccdd4ed9b043e1a4d1ce9",
   "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/education/figdata/educ-tarifs-pension.csv": "s1:d148e3927cebbb694d9d255663ebf396ee70b358",
   "site/fr/education/figdata/educ-tarifs-pension.csv.yml": "s1:88cf06b3a1a3ea3f29682d9eb434f26187575401",
   "site/fr/education/figdata/fig_educ_boursiers.csv": "s1:ba69e7ec934eed7a6584cb65cc2211fe1221ea9a",
@@ -47,16 +51,21 @@
   "site/fr/education/figdata/fig_educ_superieur_montants.csv.yml": "s1:663dc8468eb2ed9c9c0d376988b0c1e130261123",
   "site/fr/education/figures/fig_educ_boursiers.py": "14f3eb03225c42523895a4ab3fc0ec961144670d",
   "site/fr/education/figures/fig_educ_credits_aides.py": "aa4a265d680c7d55b37bb0862d65c100312c81e9",
-  "site/fr/education/figures/fig_educ_depense.py": "ef23ef487666dd24a852f8aa8ef254c503c00b44",
+  "site/fr/education/figures/fig_educ_depense.py": "62d2df40800ad57f16d3d6d6a29ec5f1b9ced7fd",
   "site/fr/education/figures/fig_educ_depense_donnees.py": "25820b6d9346bc6d9d8b47352b84dbd250ef7e90",
   "site/fr/education/figures/fig_educ_scolaire.py": "3c810153df4688a7d012c89b986236c7920ae45a",
   "site/fr/education/figures/fig_educ_superieur.py": "2516c9434087050004f633d0aaf12ce541a5b360",
   "site/fr/education/releves/tarifs-pension.csv": "085af704154f4f627dd75e13f089e3d2e1fe9e44"
  },
  "_depense.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/education/figdata/fig_educ_communes.csv": "s1:91cd616e135f65494019db2b13c95cdd6eeb9d47",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "s1:a183a496f264633b1e5ef3d30c3346e37f70c447",
@@ -69,9 +78,11 @@
   "site/fr/education/figdata/fig_educ_depense_parts.csv.yml": "6752d9812bfdf6c651189bbe52828161d771c07d",
   "site/fr/education/figdata/fig_educ_depense_uis.csv": "s1:d9701298820f27034603453e90e03c5863b907d9",
   "site/fr/education/figdata/fig_educ_depense_uis.csv.yml": "s1:4241d58b56c6886dfc8182136c600d3555fac45e",
-  "site/fr/education/figures/fig_educ_depense.py": "ef23ef487666dd24a852f8aa8ef254c503c00b44"
+  "site/fr/education/figures/fig_educ_depense.py": "62d2df40800ad57f16d3d6d6a29ec5f1b9ced7fd"
  },
  "_histoire.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
@@ -85,8 +96,10 @@
   "data/seriescache/education-personnels-fonction-publique.csv": "4274ad43d831eba4778ccdd4ed9b043e1a4d1ce9",
   "data/seriescache/education-uis-depense.csv": "42504263b1355a7c2d59970a678de8bfe0eef045",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/offices.json": "56f6be098a71f4d263020f1e3add8a361a2895b6",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/education/figdata/fig_educ_communes.csv": "s1:91cd616e135f65494019db2b13c95cdd6eeb9d47",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "s1:a183a496f264633b1e5ef3d30c3346e37f70c447",
@@ -103,15 +116,20 @@
   "site/fr/education/figdata/fig_educ_eleves.csv.yml": "s1:9cf6b7466b0b236d2ef150438363e421f30e6925",
   "site/fr/education/figdata/fig_educ_histoire_frise.csv": "s1:5ed46fbffac8da952cd0609eb69714c2357aa68f",
   "site/fr/education/figdata/fig_educ_histoire_frise.csv.yml": "s1:8af95213832162b5f27f1d19413ccca56bd263e6",
-  "site/fr/education/figures/fig_educ_depense.py": "ef23ef487666dd24a852f8aa8ef254c503c00b44",
+  "site/fr/education/figures/fig_educ_depense.py": "62d2df40800ad57f16d3d6d6a29ec5f1b9ced7fd",
   "site/fr/education/figures/fig_educ_depense_donnees.py": "25820b6d9346bc6d9d8b47352b84dbd250ef7e90",
   "site/fr/education/figures/fig_educ_eleves.py": "d90779e7d3233e0ea899211eb941e3b1cf9e092e",
   "site/fr/education/figures/fig_educ_histoire.py": "a47e3ba9e3541f69991676b3455d4f448f5456b7"
  },
  "_scolaire.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/education/figdata/fig_educ_scolaire_bac.csv": "s1:5571667eb6cd724c6fbd4bb6035735356aa1af69",
   "site/fr/education/figdata/fig_educ_scolaire_bac.csv.yml": "s1:e624703814685e3b28ace562f5c37c19cd7558ec",
   "site/fr/education/figdata/fig_educ_scolaire_flux.csv": "s1:aaf7f71ce637a0e66e1bff8741b3a2bd81bf7df1",
@@ -119,10 +137,15 @@
   "site/fr/education/figures/fig_educ_scolaire.py": "3c810153df4688a7d012c89b986236c7920ae45a"
  },
  "_superieur.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/education-superieur-diplomes.csv": "2695518f4320a5d7ba9b4b232ff773f5444291cf",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/education/figdata/fig_educ_communes.csv": "s1:91cd616e135f65494019db2b13c95cdd6eeb9d47",
   "site/fr/education/figdata/fig_educ_communes.csv.yml": "6f699e3ea442490c18b213812237782d8b340c25",
   "site/fr/education/figdata/fig_educ_depense_enseignants.csv": "s1:a183a496f264633b1e5ef3d30c3346e37f70c447",
@@ -137,7 +160,7 @@
   "site/fr/education/figdata/fig_educ_depense_uis.csv.yml": "s1:4241d58b56c6886dfc8182136c600d3555fac45e",
   "site/fr/education/figdata/fig_educ_superieur_diplomes.csv": "s1:515c777f69f34f1766a37049883744ce04604c61",
   "site/fr/education/figdata/fig_educ_superieur_diplomes.csv.yml": "s1:bc5ad40eb47f8b2636cb4cbef7d030694951f148",
-  "site/fr/education/figures/fig_educ_depense.py": "ef23ef487666dd24a852f8aa8ef254c503c00b44",
+  "site/fr/education/figures/fig_educ_depense.py": "62d2df40800ad57f16d3d6d6a29ec5f1b9ced7fd",
   "site/fr/education/figures/fig_educ_superieur_diplomes.py": "0fd1459503fd5c8d14d951554bc0eb8487e6c66e"
  }
 }

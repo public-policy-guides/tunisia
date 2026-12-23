@@ -74,6 +74,25 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   retraites (planchers, limite de calcul, niveaux CNRPS : vue en dinars de 2025 ; ratios actifs/pensionnés = taux).
   Restent : `part_population` (lacune population), D2 (synthese soldes, cadre endettement), ar (copies plus anciennes des
   modules : à resynchroniser depuis fr), compensation, fiscalite, education, marche_travail, entreprises publiques (29).
+- **23/12 soir** : lot des 6 volumes rendu et commité (f11ded4b1, PR #64) ; S1314 : légendes en clés brutes
+  corrigées ; décompositions du taux d'équilibre (retraites) déclarées `taux` ; 2 PNG orphelins de retraites retirés.
+  Lot 3 (rendu /tmp/rendu/lot3.log) :
+  compensation (vues % PIB des décompositions par produit / bénéficiaire, % dépenses de l'État des carburants et du
+  transport ; dénominateurs du module = PIB et dépenses de `compensation-parts`, ceux de la figure longue période ;
+  exemptions motivées des lectures de lois de finances, prévu/réalisé, prix à quelques dates, incidence 2010, trafic
+  en voyageurs ; taxe unique déclarée `montant_individuel` ; gaz en ktep exempté), entreprises publiques (transferts
+  aux grandes entreprises et RFR/SRT en % PIB et % dépenses ; `EXEMPTS_ENTITE` étendu à `_comptes`, `_rapports`,
+  `_groupe` ; cotées : CAC, résultats, capital, engagements BNA = comptes d'entité), énergie (FBCF en % du PIB de la
+  même base via `pib-courant-par-base` ; transferts STIR-STEG rapportés), VA de l'énergie, de l'industrie et du
+  logement exemptées (rapportées au total des VA, dénominateur propre), fiscalité (FST en % du PIB, épargne en % PIB
+  et des recettes de l'État ; TVA crédit/restitutions exemptée : 4 documents 2009-2014, rapportée aux recettes de
+  TVA), éducation (gestion et rémunérations en % du PIB), marché du travail (salaire d'entrée des conventions en dinars
+  de l'année de base ; dotations emploi rapportées ; rapports SMAG/SMIG = taux).
+  Nouvelle catégorie d'exemption : **dénombrements d'entités** (entreprises, textes agréés, délégations, affaires de
+  la CDF, entités par contrôleur) — `effectif` mais pas des personnes, la part de la population n'a pas de sens.
+  Lacunes : (a) figdata de l'éducation (écrit par `fig_educ_depense_donnees.py`) sans colonne % PIB : l'onglet
+  Données ne montre pas la nouvelle vue ; (b) TVA et VA exemptées par jugement (à revoir si l'on veut le % PIB
+  partout) ; (c) ar non resynchronisé.
 - Piège : `uv run` sans `--all-extras` re-synchronise le venv SANS jupyter (le rendu échoue, nbformat absent). Toujours
   `uv run --all-extras …` tant qu'un rendu tourne.
 - Lacune : aucune série de population dans le cache (pivot `population-ins-cnat` épinglé sans série) → les 40

@@ -868,10 +868,15 @@ def _fig_pct():
 
 
 def vues_credit_restitutions():
-    return [(_lab("vue_restitutions"), _fig_restitutions()),
+    vues = [(_lab("vue_restitutions"), _fig_restitutions()),
             (_lab("vue_credit"), _fig_credit()),
             (_lab("vue_retenue"), _fig_retenue()),
             (_lab("vue_pct"), _fig_pct())]
+    # Comparaison de quatre documents sur six exercices : le dénominateur propre de la
+    # restitution est la recette de TVA (vue « % »), non le PIB.
+    vues[0][1].denominateur_exempt = ("comparaison de quatre documents, 2009-2014 ; rapportée aux "
+                                      "recettes de TVA, dénominateur propre de la restitution")
+    return vues
 
 
 def table_credit_restitutions():

@@ -1,11 +1,14 @@
 {
  "#resultats": {
-  "_promotion_immobiliere.qmd": "7220db7f56e5414ad29a612d06e9610bc7b07d9d",
-  "_renovation_travaux.qmd": "4fabc1ccbf92bb247a00541d1d4cb439870f8df2",
-  "index.qmd": "7c353867f0b6bb5b89df0ea732ecca3477b34fc2"
+  "_promotion_immobiliere.qmd": "7d14922999beee10477a64e314a128fc1ad178e3",
+  "_renovation_travaux.qmd": "b39e8a94af573cdbe195963e4766c4283bee372f",
+  "index.qmd": "d2030d05c7d035e4202c8e559c6a7567baa12635"
  },
  "_promotion_immobiliere.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -15,11 +18,13 @@
   "data/seriescache/entreprises-publiques-transferts-par-entreprise.csv": "df5286112f9c29485dc3cd6ed68ac22e8b9dbab4",
   "data/seriescache/etap-rapports-annuels.csv": "280d446df1dd7b1488d61df4875357eafdff2e91",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/steg-etats-financiers.csv": "919458151002cbf81ea40f91eeb5ca5923c76ac5",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_budget.csv": "s1:63607c6d3399bf4436d48ee04afdd4cfc6992d02",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_budget.csv.yml": "bc772cb905ad405b57c413e2a3b4d2e75f76d2bf",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_fiches.csv": "s1:472764c7edc5a9756db68b5d2d07ae829cd619a6",
@@ -218,8 +223,8 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_fiches.csv.yml": "s1:ad0596c146530f6b1bd16759655cec58cf7d35f1",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
-  "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
+  "site/fr/entreprises_publiques/figures/cotees.py": "24ee7d680f5bdd918451741b4631b479eca672ed",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "50b0563a01ed58a841add9e4bc75cb7c80f49c1e",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
@@ -251,7 +256,10 @@
   "site/fr/logement/figures/ep.py": "572b8688dc0316c8ca19e48398bb97848802e8a0"
  },
  "_renovation_travaux.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -261,11 +269,13 @@
   "data/seriescache/entreprises-publiques-transferts-par-entreprise.csv": "df5286112f9c29485dc3cd6ed68ac22e8b9dbab4",
   "data/seriescache/etap-rapports-annuels.csv": "280d446df1dd7b1488d61df4875357eafdff2e91",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/steg-etats-financiers.csv": "919458151002cbf81ea40f91eeb5ca5923c76ac5",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_budget.csv": "s1:63607c6d3399bf4436d48ee04afdd4cfc6992d02",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_budget.csv.yml": "bc772cb905ad405b57c413e2a3b4d2e75f76d2bf",
   "site/fr/entreprises_publiques/figdata/fig_ep_afi_fiches.csv": "s1:472764c7edc5a9756db68b5d2d07ae829cd619a6",
@@ -464,8 +474,8 @@
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_fiches.csv.yml": "s1:ad0596c146530f6b1bd16759655cec58cf7d35f1",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv": "s1:98ff1fde282b19af9cb938faebc5338b6d2d7c69",
   "site/fr/entreprises_publiques/figdata/fig_ep_tunisair_va.csv.yml": "s1:1b1c6b6af23a7237556eaec3f3d60b5423f119eb",
-  "site/fr/entreprises_publiques/figures/cotees.py": "231400816fed29911f821773a9f09413ef6fe133",
-  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "a466842b2fc6e8676b58e187cf6f6dbf485622d6",
+  "site/fr/entreprises_publiques/figures/cotees.py": "24ee7d680f5bdd918451741b4631b479eca672ed",
+  "site/fr/entreprises_publiques/figures/grandes_entreprises.py": "50b0563a01ed58a841add9e4bc75cb7c80f49c1e",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv": "71efb5455b5099f71db923b3c160d8765891ea63",
   "site/fr/entreprises_publiques/listes/bna-engagements-entreprises-publiques.csv.yml": "0113db3d972f00392a5ca3568d2a0b2c3cd64342",
   "site/fr/entreprises_publiques/listes/delais-publication.csv": "c89d09539b1c4287b1f081c6e3a0c8996bc6c274",
@@ -497,15 +507,20 @@
   "site/fr/logement/figures/ep.py": "572b8688dc0316c8ca19e48398bb97848802e8a0"
  },
  "index.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
   "site/fr/logement/_gen/overview-adjacent.md": "499af189f515ec198ea2cf47711c34a75a984fea",
   "site/fr/logement/_gen/overview-families.md": "fb41fe7069d96b35ab0c5f9a3d1c45ecd4b0538a",
   "site/fr/logement/_gen/overview-policies.md": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
   "site/fr/logement/figdata/fig_logement_va.csv": "s1:87ef4f3fa1fb703fcc416f5475ee9755a43032bd",
   "site/fr/logement/figdata/fig_logement_va.csv.yml": "s1:bdec6a2025bb37bfc0b79d64958841ae0b618a90",
-  "site/fr/logement/figures/logement.py": "552f34227ed4965e6f85497c35bc61cbfcbbe57c"
+  "site/fr/logement/figures/logement.py": "3ed8bf6f9f4e50623479dfcc2355499303260c4d"
  }
 }

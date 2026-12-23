@@ -324,14 +324,25 @@ def _transferts_ep() -> pd.DataFrame:
     return t[t["entite"].isin(ENTREPRISES_TRANSFERTS + ("total",))]
 
 
-def fig_transferts():
+UNITES_TRANSFERTS = {"md": "millions de dinars courants", "pib": "en % du PIB",
+                     "depenses_etat": "en % des dépenses de l'État hors service de la dette"}
+
+
+def fig_transferts(mesure: str = "md"):
+    """Transferts du budget aux grandes entreprises : "md", ou rapportés ("pib", "depenses_etat",
+    dénominateurs de `figtools.denominateur`)."""
     figtools.apply_lang_font()
     t = _transferts_ep()
     d = _derniere_edition(t, ["entite", "annee"])
     annees = sorted(int(a) for a in d["annee"].unique())
+    den = None if mesure == "md" else figtools.denominateur(mesure)
+    if den is not None:
+        annees = [a for a in annees if a in den]
+    dec = 0 if mesure == "md" else 2
     fig, ax = plt.subplots(figsize=(9.6, 5.6))
     etiquettes = []
     for a in annees:
+        k = 1.0 if den is None else 100 / den[a]
         bas = 0.0
         for ent in ENTREPRISES_TRANSFERTS:
             r = d[(d["entite"] == ent) & (d["annee"] == a)]
@@ -340,22 +351,24 @@ def fig_transferts():
             r = r.iloc[0]
             v = float(r["valeur_md"])
             ferme = r["statut"] == "réalisé"
-            _barre(ax, a, v, COULEURS_TRANSFERTS[ent], bas=bas, ferme=ferme,
-                   texte=f"{a} — {NOMS[ent]} : {_n(v)} MD, édition {_ed(r['edition'])}"
+            rap = "" if den is None else f" ({_n(v * k, 2)} %)"
+            _barre(ax, a, v * k, COULEURS_TRANSFERTS[ent], bas=bas, ferme=ferme,
+                   texte=f"{a} — {NOMS[ent]} : {_n(v)} MD{rap}, édition {_ed(r['edition'])}"
                          + ("" if ferme else ", provisoire"))
-            bas += v
+            bas += v * k
         tot = d[(d["entite"] == "total") & (d["annee"] == a)].iloc[0]
-        trait, = ax.plot([a - 0.42, a + 0.42], [tot["valeur_md"]] * 2, color=NOIR, lw=1.8)
+        y_tot = float(tot["valeur_md"]) * k
+        trait, = ax.plot([a - 0.42, a + 0.42], [y_tot] * 2, color=NOIR, lw=1.8)
         figtools.infobulle(trait, f"{a} — total imprimé de l'échantillon de l'édition "
                                   f"{_ed(tot['edition'])} ({int(tot['echantillon'])} entreprises)"
                                   f" : {_n(tot['valeur_md'])} MD")
-        ax.annotate(_n(tot["valeur_md"]), xy=(a, tot["valeur_md"]), xytext=(0, 3),
+        ax.annotate(_n(y_tot, dec), xy=(a, y_tot), xytext=(0, 3),
                     textcoords="offset points", ha="center", va="bottom", fontsize=7)
         st = "" if tot["statut"] == "réalisé" else ", prov."
         etiquettes.append(f"{a}\n{_ed(tot['edition'])}{st}\n({int(tot['echantillon'])} entr.)")
     ax.set_xticks(annees, etiquettes)
     _style(ax)
-    _axe_md(ax, "millions de dinars courants")
+    _axe_md(ax, UNITES_TRANSFERTS[mesure])
     ax.set_ylim(0, ax.get_ylim()[1] * 1.06)
     poignees = [Patch(color=COULEURS_TRANSFERTS[e], label=NOMS[e])
                 for e in reversed(ENTREPRISES_TRANSFERTS)]
@@ -378,6 +391,12 @@ def _table_transferts_ep(t: pd.DataFrame) -> pd.DataFrame:
         "Transferts (MD courants)": t["valeur_md"], "Imprimé": t["imprime"],
         "Dernière édition de l'année": t["derniere_edition"], "Tableau": t["tableau"],
         "Page du fichier": t["page_pdf"]})
+
+
+def vues_transferts():
+    """Les trois vues de la figure des transferts (onglets)."""
+    return [("Millions de dinars", fig_transferts("md")), ("En % du PIB", fig_transferts("pib")),
+            ("En % des dépenses de l'État", fig_transferts("depenses_etat"))]
 
 
 def table_transferts():
@@ -1648,7 +1667,7 @@ FIGURES = {
                    (S_ECART,), "fig_ep_bte_groupe"),
     "bte_efficience": (lambda: fig_efficience_bancaire("bte"), lambda: table_efficience_bancaire("bte"),
                        (S_RATIOS,), "fig_ep_bte_efficience"),
-    "transferts": (fig_transferts, table_transferts, (S_TRANSFERTS_EP,),
+    "transferts": (vues_transferts, table_transferts, (S_TRANSFERTS_EP,),
                    "fig_ep_ge_transferts"),
     "resultats": (fig_resultats, table_resultats, (S_NETS_EP,), "fig_ep_ge_resultats"),
     "revisions": (fig_revisions, table_revisions, (S_TRANSFERTS_EP,), "fig_ep_ge_revisions"),
@@ -1818,7 +1837,14 @@ FIGURES = {
 }
 
 
-EXEMPTS_ENTITE = ("_fiches", "_budget", "_va")
+# Comptes publiés (`_comptes`, `_rapports`) et comptes de groupe d'une banque (`_groupe`) sont
+# aussi des comptes d'entité.
+EXEMPTS_ENTITE = ("_fiches", "_budget", "_va", "_comptes", "_rapports", "_groupe")
+EXEMPTS_AUTRES = {
+    "fig_ep_ge_resultats": "comptes d'entité : résultat net de chaque entreprise, en petits multiples",
+    "fig_ep_ge_revisions": "révisions entre éditions des rapports, entreprise par entreprise ; les "
+                           "transferts rapportés au PIB et aux dépenses sont dans fig-ep-ge-transferts",
+}
 
 
 def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
@@ -1827,7 +1853,10 @@ def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
     fig = trace()
     # Fiches, budgets et valeur ajoutée d'UNE entreprise : comptes d'entité, ni % du PIB ni part
     # de l'État (décision du 23/12). Les figures de transferts du budget restent soumises.
-    if slug.endswith(EXEMPTS_ENTITE):
+    if slug in EXEMPTS_AUTRES:
+        premiere = fig[0][1] if isinstance(fig, list) else fig
+        premiere.denominateur_exempt = EXEMPTS_AUTRES[slug]
+    elif slug.endswith(EXEMPTS_ENTITE):
         for f in (fig if isinstance(fig, list) else [fig]):
             f = f[1] if isinstance(f, tuple) else f
             f.denominateur_exempt = "comptes d'entité"

@@ -15,11 +15,13 @@ from figures import energie as en
 import figtools
 figtools.figure_tabs(
     en.vues_transferts(), en.table_transferts(), "entreprises-publiques-transferts-par-etablissement",
+    "denominateurs-depenses-etat-pib",
     slug="fig_energie_transferts",
-    caption="Transferts du budget à la STIR et à la STEG, 2017-2024 (millions de dinars courants ; 2024 : loi de finances)",
+    caption="Transferts du budget à la STIR et à la STEG, 2017-2024 (millions de dinars courants, % du PIB et % des dépenses de l'État hors service de la dette ; 2024 : loi de finances)",
     note_lecture=(
         "Chaque barre est la somme des lignes STIR et STEG du tableau des transferts ; les années 2017 "
-        "à 2023 sont des réalisations, 2024 le montant voté (barre grise)."))
+        "à 2023 sont des réalisations, 2024 le montant voté (barre grise). Les deux derniers onglets "
+        "rapportent ces montants au PIB et aux dépenses de l'État hors service de la dette."))
 ```
 
 Ces transferts passent de 1 550,0 millions de dinars en 2017 à 7 628,0 en 2022, puis 7 030,0 en 2023 ; la loi de finances de 2024 en prévoit 7 086,0 [@minfin-transferts-garanties].

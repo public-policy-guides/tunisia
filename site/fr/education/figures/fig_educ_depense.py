@@ -231,11 +231,21 @@ MINISTERES = [("Éducation", BLEU), ("Enseignement supérieur", VERT),
 
 
 PART = "Part de la dépense de l'État hors dette (%)"
+PIB = "PIB"   # vue calculée : montant ÷ PIB (dénominateur `pib` de figtools, base 2015 raccordée)
+
+
+def _en_pib(md: pd.Series) -> pd.Series:
+    """Série en MD (index = année) → % du PIB ; années sans PIB omises."""
+    pib = figtools.denominateur("pib")
+    return pd.Series({a: 100 * v / pib[int(a)] for a, v in md.items()
+                      if int(a) in pib and pd.notna(v)}, dtype=float)
 
 
 def _serie_min(d, ministere, titre, colonne):
     s = d[(d["Ministère"] == ministere) & (d["Titre"] == titre)].set_index("Année")
     prov = [a for a, st in s["Stade"].items() if str(st).startswith("provisoire")]
+    if colonne == PIB:
+        return _en_pib(pd.to_numeric(s["Montant (milliers D courants)"], errors="coerce") / 1000), prov
     v = pd.to_numeric(s[colonne], errors="coerce")
     return (v if colonne == PART else v / 1000), prov
 
@@ -251,13 +261,15 @@ def vues_ministeres():
          "Développement, dinars courants (deux segments)", (2009,)),
         ("gestion", PART, "% de la dépense de l'État hors dette (réalisée)",
          "Gestion, part de la dépense de l'État", ()),
+        ("gestion", PIB, "% du PIB", "Gestion, part du PIB", ()),
     ):
         fig, ax = plt.subplots(figsize=(9.3, 5.0))
         for m, c in MINISTERES:
             s, prov = _serie_min(d, m, titre, colonne)
             if s.empty:
                 continue
-            _courbe(ax, s, c, m, "%" if colonne == PART else "MD", dec=2 if colonne == PART else 1,
+            rel = colonne in (PART, PIB)
+            _courbe(ax, s, c, m, "%" if rel else "MD", dec=2 if rel else 1,
                     provisoires=prov, coupures=coupures)
         if titre == "développement":
             _rupture(ax, 2009, "changement de périmètre", 0)
@@ -270,7 +282,7 @@ def vues_ministeres():
             _rupture(ax, 2020, "formation à part", 3)
         _rupture(ax, 2005, "recherche à part", 2)
         _habille(ax, unite[0].upper() + unite[1:], 1997, 2023, ymin=0, pas=2)
-        if colonne == PART:
+        if colonne in (PART, PIB):
             ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
         _legende(ax, 3)
         fig.tight_layout()
@@ -361,19 +373,24 @@ def vues_enseignants():
 
     for colonne, unite, nom in (("Valeur", "millions de dinars courants", "Rémunérations, dinars courants"),
                                 (PART, "% de la dépense de l'État hors dette (réalisée)",
-                                 "Rémunérations, part de la dépense de l'État")):
+                                 "Rémunérations, part de la dépense de l'État"),
+                                (PIB, "% du PIB", "Rémunérations, part du PIB")):
         fig, ax = plt.subplots(figsize=(9.3, 4.8))
         for serie, libelle, c in (("Rémunérations, ministère de l'Éducation", "Ministère de l'Éducation", BLEU),
                                   ("Rémunérations, ministère de l'Enseignement supérieur",
                                    "Ministère de l'Enseignement supérieur", VERT)):
             s = d[d["Série"] == serie].copy()
             s.index = s["Période"].astype(int)
-            s = pd.to_numeric(s[colonne]) / (1 if colonne == PART else 1000)
-            _courbe(ax, s, c, libelle, "%" if colonne == PART else "MD", dec=2 if colonne == PART else 1,
+            if colonne == PIB:
+                s = _en_pib(pd.to_numeric(s["Valeur"]) / 1000)
+            else:
+                s = pd.to_numeric(s[colonne]) / (1 if colonne == PART else 1000)
+            rel = colonne in (PART, PIB)
+            _courbe(ax, s, c, libelle, "%" if rel else "MD", dec=2 if rel else 1,
                     provisoires=list(s.index))
         _rupture(ax, 2005, "recherche hors du supérieur", 0)
         _habille(ax, unite[0].upper() + unite[1:], 2001, 2023, ymin=0)
-        if colonne == PART:
+        if colonne in (PART, PIB):
             ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:g}".replace(".", ",")))
         _legende(ax, 2)
         fig.tight_layout()

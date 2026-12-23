@@ -23,6 +23,7 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import MaxNLocator
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import figtools  # noqa: E402
@@ -99,8 +100,14 @@ def _parts() -> plt.Figure:
     return fig
 
 
+EXEMPT_VA = ("valeur ajoutée d'une branche : rapportée au total des valeurs ajoutées (vue « Part "
+             "du total »), dénominateur propre des comptes par branche")
+
+
 def vues_va():
-    return [("Montants", _barres()), ("Part du total", _parts())]
+    vues = [("Montants", _barres()), ("Part du total", _parts())]
+    vues[0][1].denominateur_exempt = EXEMPT_VA
+    return vues
 
 
 def table_va():
@@ -147,17 +154,34 @@ def fbcf():
     return out
 
 
-def _fbcf_lignes() -> plt.Figure:
+SERIE_PIB_BASE = "pib-courant-par-base"
+
+
+def pib_par_base() -> dict[str, dict[int, float]]:
+    """{base: {année: PIB courant (MD)}} de la série `pib-courant-par-base`."""
+    d = figtools.series(SERIE_PIB_BASE)
+    return {b: {int(r.annee): float(r.pib_MD) for r in g.itertuples()}
+            for b, g in d.groupby("base")}
+
+
+def _fbcf_lignes(mesure: str = "md") -> plt.Figure:
+    """FBCF des branches, en MD ("md") ou en % du PIB de la même base ("pib")."""
     figtools.apply_lang_font()
     f = fbcf()
+    pib = pib_par_base() if mesure == "pib" else {}
     fig, ax = plt.subplots(figsize=(8.8, 4.6))
     for base, style in (("base 1997", "--"), ("base 2015", "-")):
         for lib, pts in f[base].items():
-            ans = sorted(pts)
-            ax.plot(ans, [pts[a] for a in ans], style, marker="o", ms=3, color=COULEURS[lib],
+            ans = sorted(a for a in pts if mesure == "md" or a in pib.get(base, {}))
+            ys = [pts[a] if mesure == "md" else 100 * pts[a] / pib[base][a] for a in ans]
+            ax.plot(ans, ys, style, marker="o", ms=3, color=COULEURS[lib],
                     label=figtools.fig_text(f"{lib} ({base})"))
-    ax.set_title(figtools.fig_text("FBCF des branches de l'énergie, par base des comptes"), fontsize=10.5)
-    ax.set_ylabel(figtools.fig_text("millions de dinars courants"), fontsize=9)
+    titre = ("FBCF des branches de l'énergie, par base des comptes" if mesure == "md" else
+             "FBCF des branches de l'énergie, en % du PIB de la même base")
+    ax.set_title(figtools.fig_text(titre), fontsize=10.5)
+    ax.set_ylabel(figtools.fig_text("millions de dinars courants" if mesure == "md"
+                                    else "en % du PIB"), fontsize=9)
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
     ax.spines[["top", "right"]].set_visible(False)
     ax.tick_params(labelsize=8)
     ax.legend(fontsize=7, framealpha=0.9, ncol=2)
@@ -166,17 +190,21 @@ def _fbcf_lignes() -> plt.Figure:
 
 
 def vues_fbcf():
-    return [("Deux bases", _fbcf_lignes())]
+    return [("Deux bases", _fbcf_lignes()), ("En % du PIB", _fbcf_lignes("pib"))]
 
 
 def table_fbcf():
     import pandas as pd
     f = fbcf()
+    pib = pib_par_base()
     rows = []
     for base, branches in f.items():
         for lib, pts in branches.items():
             for a in sorted(pts):
-                rows.append({"Base": base, "Branche": lib, "Année": a, "FBCF (MD courants)": pts[a]})
+                p = pib.get(base, {}).get(a)
+                rows.append({"Base": base, "Branche": lib, "Année": a, "FBCF (MD courants)": pts[a],
+                             "PIB de la même base (MD)": p,
+                             "En % du PIB": None if p is None else round(100 * pts[a] / p, 3)})
     return pd.DataFrame(rows)
 
 
@@ -192,28 +220,37 @@ def transferts_stir_steg():
     return {int(r.annee): (float(r.valeur_md), r.etat) for r in d.itertuples()}
 
 
-def _barres_transferts() -> plt.Figure:
+UNITES_TRANSFERTS = {"md": "millions de dinars courants", "pib": "en % du PIB",
+                     "depenses_etat": "en % des dépenses de l'État hors service de la dette"}
+
+
+def _barres_transferts(mesure: str = "md") -> plt.Figure:
+    """Transferts STIR + STEG en MD, ou rapportés (dénominateurs de `figtools.denominateur`)."""
     figtools.apply_lang_font()
     t = transferts_stir_steg()
-    ans = sorted(t)
+    den = None if mesure == "md" else figtools.denominateur(mesure)
+    ans = sorted(a for a in t if den is None or a in den)
     fig, ax = plt.subplots(figsize=(8.5, 4.4))
     for i, a in enumerate(ans):
         v, etat = t[a]
+        if den is not None:
+            v = 100 * v / den[a]
         b = ax.bar(i, v, width=0.6, color="#0b4f6c" if etat == "réalisations" else "#8c959f")
-        figtools.infobulle(b[0], f"{a} · {_nombre(v)} ({etat})")
-        ax.annotate(_nombre(v), xy=(i, v), xytext=(0, 3), textcoords="offset points", ha="center",
+        figtools.infobulle(b[0], f"{a} · {_nombre(v, 1 if den is None else 2)} ({etat})")
+        ax.annotate(_nombre(v, 1 if den is None else 2), xy=(i, v), xytext=(0, 3), textcoords="offset points", ha="center",
                     fontsize=7.5, color=GRIS)
     ax.set_xticks(range(len(ans)))
     ax.set_xticklabels([str(a) for a in ans], fontsize=8)
     ax.set_title(figtools.fig_text("Transferts du budget à la STIR et à la STEG"), fontsize=10.5)
-    ax.set_ylabel(figtools.fig_text("millions de dinars courants"), fontsize=9)
+    ax.set_ylabel(figtools.fig_text(UNITES_TRANSFERTS[mesure]), fontsize=9)
     ax.spines[["top", "right"]].set_visible(False)
     fig.tight_layout()
     return fig
 
 
 def vues_transferts():
-    return [("Montants", _barres_transferts())]
+    return [("Montants", _barres_transferts()), ("En % du PIB", _barres_transferts("pib")),
+            ("En % des dépenses de l'État", _barres_transferts("depenses_etat"))]
 
 
 def table_transferts():

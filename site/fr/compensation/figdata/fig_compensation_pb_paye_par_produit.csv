@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : compensation-produits-base-paye-par-produit-2011-2024
 # sources (citation) : @cdc-cloture-2013; @cdc-cloture-2014; @cdc-cloture-2018; @cdc-cloture-2020; @cdc-cloture-2024
 # fiches : 
 # méthode/hypothèses : Le total est égal au poste « produits de base » du ministère des Finances en 2011-2014 et 2017-2024 ; il en diffère de 19 millions de dinars en 2015 et en 2016, et de 7,4 millions de dinars en 2019, où le poste est le crédit de la loi de finances. En 2011, il diffère des charges de la Caisse que relaie la Banque centrale (céréales : 833,7 contre 883,2). Un tiret de la source est un zéro.
-# note : La dépense de compensation des produits de base par produit, 2011-2024, selon les rapports de la Cour des comptes sur la clôture du budget de l'État : en millions de dinars courants et en part du total payé de l'année
+# note : La dépense de compensation des produits de base par produit, 2011-2024, selon les rapports de la Cour des comptes sur la clôture du budget de l'État : en millions de dinars courants, en part du total payé de l'année et en % du PIB
 Année,Produit,Montant (millions de dinars courants),"Part du total payé de l'année (%, calculée)",Source,Localisation
 2011,total,1100.0,100.0,cdc-cloture-2013,p. 76
 2011,céréales,833.673,75.8,cdc-cloture-2013,p. 76

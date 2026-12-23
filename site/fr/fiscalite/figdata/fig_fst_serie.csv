@@ -1,41 +1,41 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
-# séries (tunisia_data) : minfin-fonds-speciaux-tresor
-# sources (citation) : @minfin-recettes-fiscales
-# fiches : sources/minfin-fonds-speciaux-tresor.md
-# méthode/hypothèses : LA LIGNE AGRÈGE TOUS LES FONDS SPÉCIAUX alimentés par une recette affectée (FODEC, FOPROLOS, TFP, FTE, FODEP…) : elle mesure le poids des recettes affectées, non celui d'un dispositif. 1986-1990 : pas de sous-ligne (la rubrique « Autres » porte seule le total). 2000 : case vide. RUPTURE 2014-2015 : réalisations 627,7 et 615,1 MD contre 1 534 et 1 582,7-1 635 en prévision, tandis que « Autres » bondit de 1 090,0 (2013) à 2 091,8 (2014) et 2 443,4 (2015) puis revient à 1 457,0 en 2016 : reclassement entre sous-lignes probable, cause écrite nulle part. 2022 : saut de 2 125,6 à 3 001,0 MD sans explication ; ne pas l'attribuer à la contribution sociale de solidarité (rangée en impôt direct par la LF 2019). 2025 : la « réalisation » (4 119) égale la prévision de la LF 2025 : valeur provisoire ou recopiée, non exécutée. 2021 : la rubrique « Autres impôts indirects » (4 335,9) n'inclut pas les 2,0 MD de fonds de concours. PRÉVISIONS : l'en-tête de certaines colonnes (L.F, L.F.C, LF, LFC de 2013 à 2016) n'écrit pas l'année ; elle est déduite de la position (une colonne de prévision précède la réalisation de la même année), colonne annee_lue ; confirmée par le précis pour 2014 et 2015, la prévision LFC de 2013 (1 322) repose sur la seule position. Aucun PIB ici : la part du PIB se calcule sur denominateurs-depenses-etat-pib / irpp-ratios (PIB du ministère, segments de base).
-# note : Recettes des fonds spéciaux du Trésor, en millions de dinars courants et en part des recettes fiscales de l'État, 1991-2025
-Année,Fonds spéciaux du Trésor (millions de dinars),% des recettes fiscales,Remarque,source
-1991,36.7,1.49,,minfin-recettes-fiscales
-1992,41.8,1.49,,minfin-recettes-fiscales
-1993,43.3,1.41,,minfin-recettes-fiscales
-1994,44.9,1.37,,minfin-recettes-fiscales
-1995,96.8,2.77,,minfin-recettes-fiscales
-1996,175.5,4.64,,minfin-recettes-fiscales
-1997,187.2,4.42,,minfin-recettes-fiscales
-1998,199.9,4.2,,minfin-recettes-fiscales
-1999,271.7,5.22,,minfin-recettes-fiscales
-2001,364.5,5.86,,minfin-recettes-fiscales
-2002,384.1,5.97,,minfin-recettes-fiscales
-2003,392.4,5.92,,minfin-recettes-fiscales
-2004,345.3,4.76,,minfin-recettes-fiscales
-2005,333.7,4.22,,minfin-recettes-fiscales
-2006,512.5,6.05,,minfin-recettes-fiscales
-2007,462.4,4.86,,minfin-recettes-fiscales
-2008,447.8,3.95,,minfin-recettes-fiscales
-2009,652.5,5.58,,minfin-recettes-fiscales
-2010,887.6,6.99,,minfin-recettes-fiscales
-2011,892.1,6.55,,minfin-recettes-fiscales
-2012,1109.0,7.46,,minfin-recettes-fiscales
-2013,1228.5,7.53,,minfin-recettes-fiscales
-2014,627.7,3.36,"rupture 2014-2015 : réalisation très inférieure à la prévision (1 534 MD) tandis que « Autres » bondit ; reclassement entre sous-lignes probable, cause non écrite dans le classeur",minfin-recettes-fiscales
-2015,615.1,3.32,"rupture 2014-2015 : réalisation très inférieure aux prévisions (1 582,7 et 1 635 MD) tandis que « Autres » bondit ; reclassement entre sous-lignes probable, cause non écrite dans le classeur",minfin-recettes-fiscales
-2016,1704.9,9.12,,minfin-recettes-fiscales
-2017,1759.6,8.31,,minfin-recettes-fiscales
-2018,2038.0,8.32,,minfin-recettes-fiscales
-2019,2102.8,7.28,,minfin-recettes-fiscales
-2020,1989.8,7.33,,minfin-recettes-fiscales
-2021,2125.6,6.99,,minfin-recettes-fiscales
-2022,3001.0,8.47,"saut de 2 125,6 à 3 001,0 MD sans explication dans le classeur",minfin-recettes-fiscales
-2023,3246.2,8.53,,minfin-recettes-fiscales
-2024,3587.8,8.6,,minfin-recettes-fiscales
-2025,4119.0,9.2,"égale à la prévision de la LF 2025 (4 119) : valeur provisoire ou recopiée, à ne pas présenter comme exécutée",minfin-recettes-fiscales
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : minfin-fonds-speciaux-tresor, denominateurs-depenses-etat-pib
+# sources (citation) : @minfin-recettes-fiscales; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/minfin-fonds-speciaux-tresor.md, sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LA LIGNE AGRÈGE TOUS LES FONDS SPÉCIAUX alimentés par une recette affectée (FODEC, FOPROLOS, TFP, FTE, FODEP…) : elle mesure le poids des recettes affectées, non celui d'un dispositif. 1986-1990 : pas de sous-ligne (la rubrique « Autres » porte seule le total). 2000 : case vide. RUPTURE 2014-2015 : réalisations 627,7 et 615,1 MD contre 1 534 et 1 582,7-1 635 en prévision, tandis que « Autres » bondit de 1 090,0 (2013) à 2 091,8 (2014) et 2 443,4 (2015) puis revient à 1 457,0 en 2016 : reclassement entre sous-lignes probable, cause écrite nulle part. 2022 : saut de 2 125,6 à 3 001,0 MD sans explication ; ne pas l'attribuer à la contribution sociale de solidarité (rangée en impôt direct par la LF 2019). 2025 : la « réalisation » (4 119) égale la prévision de la LF 2025 : valeur provisoire ou recopiée, non exécutée. 2021 : la rubrique « Autres impôts indirects » (4 335,9) n'inclut pas les 2,0 MD de fonds de concours. PRÉVISIONS : l'en-tête de certaines colonnes (L.F, L.F.C, LF, LFC de 2013 à 2016) n'écrit pas l'année ; elle est déduite de la position (une colonne de prévision précède la réalisation de la même année), colonne annee_lue ; confirmée par le précis pour 2014 et 2015, la prévision LFC de 2013 (1 322) repose sur la seule position. Aucun PIB ici : la part du PIB se calcule sur denominateurs-depenses-etat-pib / irpp-ratios (PIB du ministère, segments de base)., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Recettes des fonds spéciaux du Trésor, en millions de dinars courants, en part des recettes fiscales de l'État et en part du PIB, 1991-2025
+Année,Fonds spéciaux du Trésor (millions de dinars),% des recettes fiscales,% du PIB,Remarque,source
+1991,36.7,1.49,0.305,,minfin-recettes-fiscales
+1992,41.8,1.49,0.305,,minfin-recettes-fiscales
+1993,43.3,1.41,0.295,,minfin-recettes-fiscales
+1994,44.9,1.37,0.284,,minfin-recettes-fiscales
+1995,96.8,2.77,0.568,,minfin-recettes-fiscales
+1996,175.5,4.64,0.921,,minfin-recettes-fiscales
+1997,187.2,4.42,0.816,,minfin-recettes-fiscales
+1998,199.9,4.2,0.805,,minfin-recettes-fiscales
+1999,271.7,5.22,0.998,,minfin-recettes-fiscales
+2001,364.5,5.86,1.148,,minfin-recettes-fiscales
+2002,384.1,5.97,1.196,,minfin-recettes-fiscales
+2003,392.4,5.92,1.133,,minfin-recettes-fiscales
+2004,345.3,4.76,0.918,,minfin-recettes-fiscales
+2005,333.7,4.22,0.797,,minfin-recettes-fiscales
+2006,512.5,6.05,1.12,,minfin-recettes-fiscales
+2007,462.4,4.86,0.927,,minfin-recettes-fiscales
+2008,447.8,3.95,0.81,,minfin-recettes-fiscales
+2009,652.5,5.58,1.108,,minfin-recettes-fiscales
+2010,887.6,6.99,1.342,,minfin-recettes-fiscales
+2011,892.1,6.55,1.317,,minfin-recettes-fiscales
+2012,1109.0,7.46,1.501,,minfin-recettes-fiscales
+2013,1228.5,7.53,1.553,,minfin-recettes-fiscales
+2014,627.7,3.36,0.736,"rupture 2014-2015 : réalisation très inférieure à la prévision (1 534 MD) tandis que « Autres » bondit ; reclassement entre sous-lignes probable, cause non écrite dans le classeur",minfin-recettes-fiscales
+2015,615.1,3.32,0.685,"rupture 2014-2015 : réalisation très inférieure aux prévisions (1 582,7 et 1 635 MD) tandis que « Autres » bondit ; reclassement entre sous-lignes probable, cause non écrite dans le classeur",minfin-recettes-fiscales
+2016,1704.9,9.12,1.789,,minfin-recettes-fiscales
+2017,1759.6,8.31,1.725,,minfin-recettes-fiscales
+2018,2038.0,8.32,1.804,,minfin-recettes-fiscales
+2019,2102.8,7.28,1.71,,minfin-recettes-fiscales
+2020,1989.8,7.33,1.665,,minfin-recettes-fiscales
+2021,2125.6,6.99,1.616,,minfin-recettes-fiscales
+2022,3001.0,8.47,2.152,"saut de 2 125,6 à 3 001,0 MD sans explication dans le classeur",minfin-recettes-fiscales
+2023,3246.2,8.53,2.167,,minfin-recettes-fiscales
+2024,3587.8,8.6,2.244,,minfin-recettes-fiscales
+2025,4119.0,9.2,2.386,"égale à la prévision de la LF 2025 (4 119) : valeur provisoire ou recopiée, à ne pas présenter comme exécutée",minfin-recettes-fiscales

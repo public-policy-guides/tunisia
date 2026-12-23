@@ -23,6 +23,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
+from matplotlib.ticker import FuncFormatter  # noqa: E402
 
 from figures.entreprises_publiques import BLEU, GRIS, ORANGE, VERT, VIOLET, _n, _style  # noqa: E402
 
@@ -88,9 +89,37 @@ def _vue(d: pd.DataFrame, nom: str):
     return fig
 
 
+def _vue_rapportee(d: pd.DataFrame, groupe: str):
+    """Total imprimé de chaque entité, en % du PIB (haut) et en % des dépenses de l'État hors
+    service de la dette (bas) : dénominateurs de `figtools.denominateur`."""
+    fig, axes = plt.subplots(2, 1, figsize=(8, 5.6), sharex=True)
+    couleurs = (BLEU, ORANGE)
+    for ax, (mesure, unite) in zip(axes, (("pib", "en % du PIB"),
+                                          ("depenses_etat", "en % des dépenses de l'État\n"
+                                                            "hors service de la dette"))):
+        den = figtools.denominateur(mesure)
+        for (e, nom), coul in zip(GROUPES[groupe][1], couleurs):
+            tot = d[(d["entite"] == e) & (d["nature"] == "total")].set_index("annee")["valeur_md"]
+            xs = [int(a) for a in tot.index if int(a) in den and pd.notna(tot[a])]
+            ys = [100 * float(tot[a]) / den[a] for a in xs]
+            ax.plot(xs, ys, "-o", color=coul, ms=4.5, lw=1.5, label=nom)
+            for x, y in zip(xs, ys):
+                pt, = ax.plot([x], [y], "o", color=coul, ms=4.5)
+                figtools.infobulle(pt, f"{nom}, {x} : {_n(y, 3)} % ({unite.replace(chr(10), ' ')})")
+        ax.set_ylabel(unite, fontsize=8)
+        ax.set_ylim(bottom=0)
+        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _n(v, 2)))
+        _style(ax)
+    axes[0].legend(fontsize=8, frameon=False, loc="upper left")
+    axes[1].set_xticks(sorted(int(a) for a in d["annee"].unique()))
+    fig.tight_layout()
+    return fig
+
+
 def vues(groupe: str):
     d = donnees(groupe)
-    return [(nom, _vue(d[d["entite"] == e], nom)) for e, nom in GROUPES[groupe][1]]
+    return ([(nom, _vue(d[d["entite"] == e], nom)) for e, nom in GROUPES[groupe][1]]
+            + [("En % du PIB et des dépenses de l'État", _vue_rapportee(d, groupe))])
 
 
 def figure(groupe: str, caption: str, note_lecture: str | None = None) -> None:

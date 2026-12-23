@@ -107,12 +107,15 @@ def _panneaux_cpe():
 def fig_cpe():
     """Deux cadres (barèmes de 1962 à 1980, de 1983 et 1986) : marginal en escalier, moyen en courbe."""
     p = _panneaux_cpe()
-    return taux_bareme.fig_taux_moyens_marginaux(
+    fig = taux_bareme.fig_taux_moyens_marginaux(
         [(lib, etats) for lib, etats, _g in p], couleurs=COULEURS_CPE,
         libelles_etats={e: _lab("etat_cpe_" + e) for e in ETATS_CPE},
         assiette_max=[m for _g, _e, m, _t in GROUPES_CPE],
         xticks=[t for _g, _e, _m, t in GROUPES_CPE],
         xlabel=_lab("x_cpe"), ylabel=_lab("y_taux"), titre=_lab("title_cpe"), ymax=92)
+    # Barème : taux par tranche (le revenu en dinars courants n'est que l'abscisse).
+    fig.denominateur_nature = "taux"
+    return fig
 
 
 def table_cpe():

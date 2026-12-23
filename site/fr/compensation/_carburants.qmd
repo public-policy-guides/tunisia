@@ -56,7 +56,7 @@ from figures import compensation as cm
 cm.figure(
     "carburants_beneficiaires",
     caption=("La ligne budgétaire « carburants » par entreprise bénéficiaire, 2010-2012 et "
-             "2014-2016 : en millions de dinars courants et en part de la ligne"),
+             "2014-2016 : en millions de dinars courants, en part de la ligne et en % du PIB"),
     note_lecture=(
         "Chaque barre empile les versements du budget à l'ETAP, à la STEG et à la STIR ; le "
         "nombre qui la surmonte est la ligne « carburants » de l'année. La répartition de "
@@ -104,7 +104,8 @@ cm.figure(
     "carburants_directe_totale",
     caption=("La subvention des carburants selon le rapport du 21 juillet 2014, 2010-2012 : "
              "subvention directe et indirecte dans ses deux ventilations, ligne budgétaire "
-             "et besoins de financement, en millions de dinars courants et en part du PIB"),
+             "et besoins de financement, en millions de dinars courants, en part du PIB et en "
+             "part des dépenses de l'État hors service de la dette"),
     note_lecture=(
         "Pour chaque année, deux barres qui ne s'additionnent pas : à gauche (orange), la "
         "ventilation du rapport entre subvention directe, inscrite au budget, et subvention "
