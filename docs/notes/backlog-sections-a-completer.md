@@ -90,6 +90,14 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   de l'année de base ; dotations emploi rapportées ; rapports SMAG/SMIG = taux).
   Nouvelle catégorie d'exemption : **dénombrements d'entités** (entreprises, textes agréés, délégations, affaires de
   la CDF, entités par contrôleur) — `effectif` mais pas des personnes, la part de la population n'a pas de sens.
+  Lot 3 rendu et commité (f2ed7352d) ; socle #31 (`figure_escalier(denominateur_nature=…)`) monté (fe95bc7) pour les
+  timbres ; barèmes CPE et successions = taux ; carte des secteurs des EP = dénombrement. PNG orphelins retirés.
+  **Reste fr** : 13 `part_population` (lacune de série) et 19 figures des annexes racine — annexe-budget-etat
+  (missions_execute, recettes, recettes_totales, serie, service_dette), annexe-comptes-nation (cn_tof, cn_tre),
+  annexe-dette-publique (echeancier, echeancier_creanciers, effet_change, garanties_encours, inflation_canaux,
+  interieure), series-longues (sl_bdp, sl_recettes, sl_reglement), cadre_endettement_etat, synthese_soldes_budget ;
+  plusieurs dépendent de D2 (dette, solde : % du PIB suffit ?). a_juger fr : 10 (frises, parkings, etc.).
+  `fig_ep_carte_graphe` non inventoriée : image statique d'un schéma, normal.
   Lacunes : (a) figdata de l'éducation (écrit par `fig_educ_depense_donnees.py`) sans colonne % PIB : l'onglet
   Données ne montre pas la nouvelle vue ; (b) TVA et VA exemptées par jugement (à revoir si l'on veut le % PIB
   partout) ; (c) ar non resynchronisé.
