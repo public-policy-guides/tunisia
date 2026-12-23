@@ -77,6 +77,9 @@ quarto_version = "1.6.39"
 manifestes = ["structure-ar.yml", "structure-fr.yml"]   # assembly order (command-line order since socle 813a166); root redirect follows langue_defaut
 optimiser = true
 budget_ko = 4500
+# `_freeze` versionné : exception déclarée (décision de l'utilisateur du 24/12/2026, D1) — le CI publie
+# depuis les gels du poste (calculs lourds, données locales hors du CI).
+freeze = "tracked"
 # Lignes propres au dépôt ajoutées à « Assembler le site public » (préservées par ppg-deploy install).
 assemble_extra = [
   "# Page publique des questions pour le comptable national (/qa/), engendrée par",

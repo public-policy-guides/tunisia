@@ -326,8 +326,11 @@ def _trace_soldes_budget(df: pd.DataFrame, pct: bool):
 def fig_soldes_budget():
     """Vues : milliards de dinars courants, puis % du PIB (base 2015, même PIB pour les deux soldes)."""
     df = table_soldes()
-    return [("Milliards de dinars", _trace_soldes_budget(df, False)),
+    vues = [("Milliards de dinars", _trace_soldes_budget(df, False)),
             ("En % du PIB", _trace_soldes_budget(df, True))]
+    # Un solde se lit en % du PIB seulement, sans part des dépenses de l'État (décision du 24/12).
+    vues[0][1].denominateur_budgetaire = False
+    return vues
 
 
 # --------------------------------------------------------------------------- recoupements

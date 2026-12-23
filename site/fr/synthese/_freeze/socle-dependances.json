@@ -1,13 +1,14 @@
 {
  "#resultats": {
-  "_apu.qmd": "943f5286c3e9312b78c09614a115331a4f8b2b6d",
+  "_apu.qmd": "a09b18ab12fbf2e55100af96c2cc4cd1330c1412",
   "_etat_art.qmd": "b872f01807b2f4679da06553296f9989d1178c4a",
-  "_prelevements.qmd": "561fb449076bc00b4875cd0324743a2039c1a516",
-  "_recoupements.qmd": "7d98aff6b468f971ec92e3844e14f115f40d311c",
-  "_soldes_dette.qmd": "24ccc9a927c1189230172548691705902a85bff3"
+  "_prelevements.qmd": "b4705d06fa3890654df5c63d6f0ac11e95a50676",
+  "_recoupements.qmd": "55c19c0401b7d2c9bee3a8d006d79a9b3e8efa0e",
+  "_soldes_dette.qmd": "0a5db517af05539defdba4439defc356adbf0bb1"
  },
  "_apu.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-solde-dette.csv": "604817392c6fc4178f0d737074313beddecbaca8",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
@@ -18,11 +19,11 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/correspondance-comptes.csv": "2873bf391c022d7dbfd4d736b9c3f54230463b91",
   "site/fr/synthese/figdata/fig_synthese_apu_depenses.csv": "s1:f74d99af5cacebf019f067c15fc0df7ae15150e6",
   "site/fr/synthese/figdata/fig_synthese_apu_depenses.csv.yml": "s1:d753ccb6e92813f5cd25b94d3c37a2d2447c3965",
-  "site/fr/synthese/figures/synthese.py": "52c6e8a955e046d12ca0ddeeca6e869e0f9cc761"
+  "site/fr/synthese/figures/synthese.py": "d4161641d523da5e3c68be54f7a9c82c09a58be5"
  },
  "_etat_art.qmd": {
   "site/fr/synthese/_quarto.yml": "85a25aef398118bcf172e5b9bb5f8f3c400260de",
@@ -30,6 +31,7 @@
  },
  "_prelevements.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-solde-dette.csv": "604817392c6fc4178f0d737074313beddecbaca8",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
@@ -40,14 +42,15 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/correspondance-comptes.csv": "2873bf391c022d7dbfd4d736b9c3f54230463b91",
   "site/fr/synthese/figdata/fig_synthese_prelevements.csv": "s1:141d55bc99ff8e024da1eb39f049406d85328c68",
   "site/fr/synthese/figdata/fig_synthese_prelevements.csv.yml": "s1:d753ccb6e92813f5cd25b94d3c37a2d2447c3965",
-  "site/fr/synthese/figures/synthese.py": "52c6e8a955e046d12ca0ddeeca6e869e0f9cc761"
+  "site/fr/synthese/figures/synthese.py": "d4161641d523da5e3c68be54f7a9c82c09a58be5"
  },
  "_recoupements.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-solde-dette.csv": "604817392c6fc4178f0d737074313beddecbaca8",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
@@ -58,14 +61,15 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/correspondance-comptes.csv": "2873bf391c022d7dbfd4d736b9c3f54230463b91",
   "site/fr/synthese/figdata/fig_synthese_recoupements.csv": "s1:7c5f18e391f5b247f95defc75be20b31cfa8ae2c",
   "site/fr/synthese/figdata/fig_synthese_recoupements.csv.yml": "s1:581522fb27bbd924975c506836e30f5fa8f14399",
-  "site/fr/synthese/figures/synthese.py": "52c6e8a955e046d12ca0ddeeca6e869e0f9cc761"
+  "site/fr/synthese/figures/synthese.py": "d4161641d523da5e3c68be54f7a9c82c09a58be5"
  },
  "_soldes_dette.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-solde-dette.csv": "604817392c6fc4178f0d737074313beddecbaca8",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
@@ -76,12 +80,12 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/correspondance-comptes.csv": "2873bf391c022d7dbfd4d736b9c3f54230463b91",
   "site/fr/synthese/figdata/fig_synthese_soldes_budget.csv": "s1:d550b6016d1030a655b3a42f704ae36a66aeaaa6",
   "site/fr/synthese/figdata/fig_synthese_soldes_budget.csv.yml": "s1:c18d61a700a165d51182f38a5d865b33f3e9d860",
   "site/fr/synthese/figdata/fig_synthese_soldes_secteurs.csv": "s1:d550b6016d1030a655b3a42f704ae36a66aeaaa6",
   "site/fr/synthese/figdata/fig_synthese_soldes_secteurs.csv.yml": "s1:097da6b3d3ff6cc6a33db7a28c6aa5d71a344076",
-  "site/fr/synthese/figures/synthese.py": "52c6e8a955e046d12ca0ddeeca6e869e0f9cc761"
+  "site/fr/synthese/figures/synthese.py": "d4161641d523da5e3c68be54f7a9c82c09a58be5"
  }
 }

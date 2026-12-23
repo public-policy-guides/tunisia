@@ -129,15 +129,15 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   `uv run --all-extras …` tant qu'un rendu tourne.
 - Lacune : aucune série de population dans le cache (pivot `population-ins-cnat` épinglé sans série) → les 40
   `manquant:part_population` fr attendent la série (agent data, tunisia-data).
-- **Décisions en attente (utilisateur)** :
-  (D1) `_freeze` : le socle (#18, décision du 23/12) veut un `_freeze` non versionné et un rendu à froid en CI ; la Tunisie
-  versionne 248 fichiers, dont les figures tirées d'openfisca-tunisia (non dépendance du site). Options : déclarer
-  `[publication] freeze = "tracked"` (pas de changement de CI ; avantage : figures openfisca préservées ; inconvénient :
-  exception à la règle) ou dé-versionner (CI doit installer openfisca-tunisia et tout rendre à froid, long). **Reco :
-  `tracked`** ; changerait si la CI pouvait rendre à froid en un temps raisonnable avec openfisca.
-  (D2) soldes et dette (« déficit », « dette » dans les agrégats budgétaires du classeur) : exiger aussi la part de l'État
-  ou se contenter du % du PIB ? **Reco : % du PIB suffit** (usage standard ; « déficit en % des dépenses » n'est pas un
-  repère courant) ; changerait si l'on voulait la dette en % des recettes (soutenabilité).
+- **Décisions tranchées par l'utilisateur le 24/12 (« je suis tes recos »)** :
+  (D1) `_freeze` versionné : `[publication] freeze = "tracked"` déclaré dans `socle.toml` (ppg-doctor ne le signale plus).
+  (D2) dette et solde lus en % du PIB seulement : socle #43 (c534bee) retire « déficit »/« dette » de
+  `_AGREGAT_BUDGETAIRE` (le « service de la dette » reste une dépense) ; `fig_synthese_soldes_budget` porte
+  `denominateur_budgetaire = False` (sa légende dit « budget »). Rendu `.`, cadre, synthese : les 8 figures D2 passent
+  `ok` ; inventaire fr : manquant = 16 `part_population` seulement.
+  (D3) exemptions par jugement (TVA crédit/restitutions, VA des branches, dénombrements d'entités) : gardées.
+  (D4) édition ar : recopier les modules fr (porteurs des libellés ar) puis comparer les qmd ar — chantier ouvert,
+  voir backlog-edition-ar.md.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 
