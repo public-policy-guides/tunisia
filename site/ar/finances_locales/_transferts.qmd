@@ -22,6 +22,7 @@ figtools.figure_tabs(
     "finances-locales-communes-agregats", "finances-locales-fccl-lois-de-finances",
     "finances-locales-bm-1985-2012",
     "finances-locales-bm-1992", "finances-locales-bm-1997", "cnat-pib-nominal",
+    "denominateurs-depenses-etat-pib",
     slug="fig_fl_fccl",
     caption=("المال المشترك للجماعات المحلية، ثم المنح السنوية لميزانية الدولة، بملايين "
              "الدنانير الجارية وكنسبة مئوية من الناتج المحلي الإجمالي، 1976-2023"),
@@ -462,7 +463,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import finances_locales as fl
 import figtools
 figtools.figure_tabs(
-    fl.vues_cpscl(), fl.table_cpscl(), "finances-locales-cpscl",
+    fl.vues_cpscl(), fl.table_cpscl(), "finances-locales-cpscl", "cnat-pib-nominal",
+    "denominateurs-depenses-etat-pib",
     slug="fig_fl_cpscl",
     caption=("صندوق القروض ومساعدة الجماعات المحلية: التدفقات السنوية "
              "والمتخلدات، بملايين الدنانير الجارية، 2005-2024"),

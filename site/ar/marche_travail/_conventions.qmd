@@ -164,7 +164,7 @@ de 1996 à 2012 et de 2022 à compter sur l'édition arabe. -->
 #| output: asis
 figtools.figure_tabs(
     mt.vues_cc_salaire_entree(), mt.table_cc_salaire_entree(), mt.SERIE_CC_GRILLES,
-    "marche-travail-smig-smag",
+    "marche-travail-smig-smag", mt.SERIE_IPC, mt.SERIE_IPC_RECENT,
     slug="fig_mt_cc_salaire_entree",
     caption=("أجر الدخول بالساعة لاتفاقيتي النسيج والبناء والأشغال العامة والأجر "
              "الأدنى بالساعة في نظام 48 ساعة، بالدينار الجاري؛ نسبة أجر الدخول "

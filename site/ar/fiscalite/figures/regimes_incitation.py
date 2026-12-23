@@ -287,6 +287,7 @@ def fig_zones():
     ax.legend(handles=[Patch(facecolor=c, label=ft(t)) for _, c, t in RANGS],
               loc="upper center", bbox_to_anchor=(0.5, -0.09), ncol=3, fontsize=8, frameon=False)
     fig.tight_layout()
+    fig.denominateur_exempt = "dénombrement de délégations classées, non de personnes"
     return fig
 
 

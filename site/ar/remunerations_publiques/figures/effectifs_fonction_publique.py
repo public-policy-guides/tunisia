@@ -97,6 +97,10 @@ _L = {
     "sal_sans":  {"fr": "Salaire brut", "ar": "الأجر الخام"},
     "sal_net":   {"fr": "Salaire net", "ar": "الأجر الصافي"},
     "sal_y":     {"fr": "Salaire mensuel (dinars courants)", "ar": "الأجر الشهري (دينار جارٍ)"},
+    "sal_y_reel": {"fr": "Salaire mensuel (dinars de {base})",
+                   "ar": "الأجر الشهري (بدينار سنة {base})"},
+    "vue_courants": {"fr": "Dinars courants", "ar": "بالدينار الجاري"},
+    "vue_reel": {"fr": "Dinars de {base}", "ar": "بدينار سنة {base}"},
     "sal_title": {"fr": "Salaire mensuel moyen dans la fonction publique, 2010-2025",
                   "ar": "متوسّط الأجر الشهري في الوظيفة العمومية، 2010-2025"},
 }
@@ -211,10 +215,28 @@ def salaire_table():
     })
 
 
-def fig_salaire():
+def _salaires_reels():
+    """Les trois salaires en dinars constants de l'année de base du précis
+    (`scripts/dinars_constants.py`, indice des prix longue période)."""
+    import dinars_constants as dc
+    w, ipc = _salaires().copy(), dc.ipc()
+    w = w[w["annee"].isin(ipc)]
+    for c in (_BRUT_AVEC, _BRUT_SANS, _NET):
+        w[c] = [dc.en_dinars_constants(v, int(a), ipc) for a, v in zip(w["annee"], w[c])]
+    return w
+
+
+def vues_salaire():
+    """Dinars courants, puis dinars constants (pour figtools.figure_tabs)."""
+    import dinars_constants as dc
+    return [(_lab("vue_courants"), fig_salaire()),
+            (_lab("vue_reel").format(base=dc.ANNEE_BASE), fig_salaire("reel"))]
+
+
+def fig_salaire(mesure: str = "courant"):
     figtools.apply_lang_font()
     ft = figtools.fig_text
-    w = _salaires()
+    w = _salaires() if mesure == "courant" else _salaires_reels()
     y = w["annee"]
     fig, ax = plt.subplots(figsize=(9, 5))
     ax.plot(y, w[_BRUT_AVEC], "o-", color="#1f6feb", lw=2, ms=4, label=ft(_lab("sal_avec")))
@@ -226,7 +248,11 @@ def fig_salaire():
                 xy=(2014.6, 0.12), xycoords=("data", "axes fraction"),
                 fontsize=7, color="#57606a", ha="left", va="center")
     ax.set_xlabel(ft(_lab("xlabel")))
-    ax.set_ylabel(ft(_lab("sal_y")))
+    if mesure == "courant":
+        ax.set_ylabel(ft(_lab("sal_y")))
+    else:
+        import dinars_constants as dc
+        ax.set_ylabel(ft(_lab("sal_y_reel").format(base=dc.ANNEE_BASE)))
     ax.set_title(ft(_lab("sal_title")))
     ax.set_ylim(bottom=0)
     ax.set_xticks(list(range(int(y.min()), int(y.max()) + 1)))

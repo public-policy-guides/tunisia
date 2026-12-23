@@ -32,8 +32,10 @@
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import medecins_conventionnes as mc
 import figtools
+_fig = mc.fig_effectifs()
+_fig.denominateur_nature = "effectif"   # médecins conventionnés
 figtools.figure_tabs(
-    mc.fig_effectifs(), mc.table(), mc.SERIE,
+    _fig, mc.table(), mc.SERIE,
     slug="fig_medecins_conventionnes",
     caption="الأطباء العامّون والأخصائيون المتعاقدون مع الصندوق الوطني للتأمين على المرض، 2007-2021",
     note_lecture=(

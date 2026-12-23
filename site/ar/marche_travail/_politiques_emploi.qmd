@@ -1098,6 +1098,7 @@ from figures import marche_travail as mt
 import figtools
 figtools.figure_tabs(
     mt.vues_dotations_emploi(), mt.table_dotations_emploi(), mt.SERIE_EMPLOI,
+    "denominateurs-depenses-etat-pib",
     slug="fig_mt_emploi_dotations",
     caption=("اعتمادات برامج مساندة التشغيل حسب التقارير السنوية للبنك المركزي، "
              "الذي ينقلها عن الوزارات المُكلّفة بالمخطط ثم بالتنمية، "

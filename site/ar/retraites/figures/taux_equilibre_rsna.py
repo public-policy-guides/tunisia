@@ -399,4 +399,6 @@ def fig_decomposition():
         Line2D([], [], color=GRIS, lw=1.6, marker="^", ms=6, mfc="white", mew=1.4, label=ft(_lab("lg_bm"))),
         Line2D([], [], color=GRIS, lw=1.6, marker="o", ms=5, label=ft(_lab("lg_ann")))],
         loc="upper center", bbox_to_anchor=(0.5, 0.125), ncol=2, fontsize=8, frameon=False)
+    # Indices et rapports (taux) : l'axe « Année » d'un panneau ne fait pas un agrégat.
+    fig.denominateur_nature = "taux"
     return fig

@@ -182,4 +182,6 @@ def figure(nom: str, generated: str | None = None) -> None:
         generated=generated, fin=f["fin"], constants=True, base=BASE,
         ipc=dinars_constants.ipc(), series_ipc=dinars_constants.SERIES_IPC,
         decimales_constants=f["dec"], ylabel=f["ylabel"], ylabel_constants=f["yc"],
-        format_valeur=_d, log=f["log"], **({"ncol": f["ncol"]} if "ncol" in f else {}))
+        format_valeur=_d, log=f["log"], **({"ncol": f["ncol"]} if "ncol" in f else {}),
+        # Droit par page, par effet, par facture : un montant unitaire, non un agrégat.
+        denominateur_nature="montant_individuel")

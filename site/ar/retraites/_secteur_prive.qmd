@@ -104,7 +104,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import bareme_planchers as bp
 import figtools
 figtools.figure_tabs(
-    bp.fig_limite(), bp.table_limite(), "retraites-smig-planchers", "cnss-rsna-taux-equilibre",
+    bp.vues_limite(), bp.table_limite(), "retraites-smig-planchers", "cnss-rsna-taux-equilibre",
+    "ipc-longue-periode",
     slug="fig_limite_calcul",
     caption="حدّ احتساب المنافع (2000-2026) والأجر المتوسط المصرح به (2000-2018)، نظام الأجراء غير الفلاحيين",
     note_lecture=(
@@ -481,8 +482,9 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import bareme_planchers as bp
 import figtools
 figtools.figure_tabs(
-    bp.fig_planchers(), bp.table_planchers(),
+    bp.vues_planchers(), bp.table_planchers(),
     "retraites-smig-planchers", "cnrps-taux-equilibre", "cnss-rsna-taux-equilibre",
+    "ipc-longue-periode",
     slug="fig_pension_minimale",
     caption="الجراية الدنيا للصندوقين والجراية المتوسطة، بالدينار الجاري شهرياً، 1980-2026",
     note_lecture=(

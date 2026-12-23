@@ -466,8 +466,10 @@ figtools.figure_tabs(
 #| label: fig-mt-rc-licenciements-economiques
 #| echo: false
 #| output: asis
+_vues = rc.vues_licenciements()
+_vues[0][1].denominateur_nature = "effectif"   # salariés visés par les demandes
 figtools.figure_tabs(
-    rc.vues_licenciements(), rc.table_licenciements(),
+    _vues, rc.table_licenciements(),
     "banque-mondiale-2004-licenciements-economiques",
     slug="fig_mt_rc_licenciements", nominal=False,
     caption=("مطالب الطرد لأسباب اقتصادية أو تكنولوجية: الأجراء "

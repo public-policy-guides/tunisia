@@ -457,9 +457,16 @@ def _fig_flux():
     return fig
 
 
+def _effectifs(vues):
+    """Décomptes de personnes ou de ménages : la série citée mêle des millions de dinars
+    à ses effectifs (unité « selon la ligne »), qui ne disent pas la nature de la figure."""
+    vues[0][1].denominateur_nature = "effectif"
+    return vues
+
+
 def vues_allocataires():
-    return [("Allocataires en décembre", _fig_stock()),
-            ("Entrées et sorties de l'année", _fig_flux())]
+    return _effectifs([("Allocataires en décembre", _fig_stock()),
+                       ("Entrées et sorties de l'année", _fig_flux())])
 
 
 # --- la montée en charge, 2010-2026 -----------------------------------------------------------
@@ -718,8 +725,8 @@ def _fig_montee_enfants():
 
 
 def vues_montee_en_charge():
-    return [("Transfert permanent, 2010-2026", _fig_montee_transfert()),
-            ("Enfants allocataires, 2022-2026", _fig_montee_enfants())]
+    return _effectifs([("Transfert permanent, 2010-2026", _fig_montee_transfert()),
+                       ("Enfants allocataires, 2022-2026", _fig_montee_enfants())])
 
 
 # --- les crédits affectés, 2021-2023 ----------------------------------------------------------
@@ -771,6 +778,12 @@ def table_credits():
         lignes.append({"Crédits affectés (MD courants, sauf mention)":
                        f"{lib}, en % du PIB (base {base})",
                        **{str(a): _fr(parts[cle][a], 2) for a in annees}})
+    dep = parts_depenses_credits()
+    for cle, lib in ((TOTAL, "Total"), (TRANSFERT, "Transfert mensuel")):
+        lignes.append({"Crédits affectés (MD courants, sauf mention)":
+                       f"{lib}, en % des dépenses de l'État hors dette",
+                       **{str(a): (_fr(dep[cle][a], 2) if a in dep[cle] else "—")
+                          for a in annees}})
     return pd.DataFrame(lignes)
 
 
@@ -795,10 +808,19 @@ def parts_pib_credits() -> dict[str, dict[int, float]]:
     return {cle: {a: 100 * d[cle][a] / pib[a] for a in pib} for cle in (TOTAL, TRANSFERT)}
 
 
-def fig_credits_pib():
+def parts_depenses_credits() -> dict[str, dict[int, float]]:
+    """Crédits affectés en % des dépenses de l'État hors service de la dette (réalisations)."""
+    d = donnees_credits()
+    dep = figtools.denominateur("depenses_etat")
+    return {cle: {a: 100 * v / dep[a] for a, v in d[cle].items() if a in dep}
+            for cle in (TOTAL, TRANSFERT)}
+
+
+def fig_credits_pib(mesure: str = "pib"):
+    """Total et transfert mensuel en % du PIB ("pib") ou des dépenses de l'État ("dep")."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
-    parts = parts_pib_credits()
+    parts = parts_pib_credits() if mesure == "pib" else parts_depenses_credits()
     _, base = pib_credits()
     annees = sorted(parts[TOTAL])
     fig, ax = plt.subplots(figsize=(9.5, 5))
@@ -813,7 +835,9 @@ def fig_credits_pib():
                         xytext=(0, 4), textcoords="offset points", ha="center", fontsize=9)
     ax.set_xticks(annees)
     ax.set_ylim(0, max(parts[TOTAL].values()) * 1.15)
-    ax.set_ylabel(ft(f"Crédits affectés, en % du PIB aux prix courants (base {base})"))
+    ax.set_ylabel(ft(f"Crédits affectés, en % du PIB aux prix courants (base {base})"
+                     if mesure == "pib" else
+                     "Crédits affectés, en % des dépenses de l'État hors dette"))
     ax.set_xlabel(ft("Année"))
     ax.grid(True, axis="y", alpha=0.3)
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2, fontsize=8,
@@ -823,7 +847,8 @@ def fig_credits_pib():
 
 
 def vues_credits():
-    return [("En millions de dinars", fig_credits()), ("En % du PIB", fig_credits_pib())]
+    return [("En millions de dinars", fig_credits()), ("En % du PIB", fig_credits_pib()),
+            ("En % des dépenses de l'État", fig_credits_pib("dep"))]
 
 
 def fig_credits():

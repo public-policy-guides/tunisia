@@ -47,6 +47,9 @@ _L = {
     "col_annee": {"fr": "Année", "ar": "السنة"},
     "col_montant": {"fr": "Cotisations (MD)", "ar": "الاشتراكات (م.د)"},
     "col_var": {"fr": "Variation annuelle (%)", "ar": "التغيّر السنوي (٪)"},
+    "y_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "vue_md": {"fr": "Montants", "ar": "المبالغ"},
+    "col_pib": {"fr": "Cotisations (% du PIB)", "ar": "الاشتراكات (% من الناتج)"},
 }
 
 
@@ -62,19 +65,29 @@ def _donnees():
 def table():
     import pandas as pd
     d = _donnees()
+    pib = figtools.denominateur("pib")
     lignes = []
     for i, (a, v) in enumerate(d):
         var = None if i == 0 else round(100 * (v - d[i - 1][1]) / d[i - 1][1], 1)
         lignes.append({_lab("col_annee"): a,
                        _lab("col_montant"): int(v),
-                       _lab("col_var"): var})
+                       _lab("col_var"): var,
+                       _lab("col_pib"): round(100 * v / pib[a], 2) if a in pib else None})
     return pd.DataFrame(lignes)
 
 
-def fig_cotisations():
+def vues():
+    """Montants, puis en % du PIB (pour figtools.figure_tabs)."""
+    return [(_lab("vue_md"), fig_cotisations()), (_lab("y_pib"), fig_cotisations("pib"))]
+
+
+def fig_cotisations(mesure: str | None = None):
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = _donnees()
+    if mesure == "pib":
+        pib = figtools.denominateur("pib")
+        d = [(a, 100 * v / pib[a]) for a, v in d if a in pib]
     annees = [a for a, _ in d]
     vals = [v for _, v in d]
 
@@ -96,7 +109,7 @@ def fig_cotisations():
                               ec="#8b949e", lw=0.6, alpha=0.95))
 
     ax.set_xlabel(ft(_lab("x")))
-    ax.set_ylabel(ft(_lab("y")))
+    ax.set_ylabel(ft(_lab("y_pib" if mesure == "pib" else "y")))
     ax.set_title(ft(_lab("titre")))
     # Une série annuelle ne se gradue pas en demi-années : matplotlib place sinon des
     # repères à 2002,5 et 2007,5, qui ne désignent aucune observation.

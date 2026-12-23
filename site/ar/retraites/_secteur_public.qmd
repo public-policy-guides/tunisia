@@ -1203,7 +1203,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import taux_equilibre as te
 import figtools
 figtools.figure_tabs(
-    te.fig_niveaux(), te.table_niveaux(), "cnrps-taux-equilibre",
+    te.vues_niveaux(), te.table_niveaux(), "cnrps-taux-equilibre", "ipc-longue-periode",
     slug="fig_cnrps_pension_salaire_niveaux",
     caption="الصندوق الوطني للتقاعد والحيطة الاجتماعية: متوسط الجراية ومتوسط أجر المنتسبين النشطين، بالدينار الجاري شهريًا، 1980-2021",
     note_lecture=(

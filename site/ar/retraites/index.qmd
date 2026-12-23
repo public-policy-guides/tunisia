@@ -118,8 +118,10 @@ figtools.figure_tabs(
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_caisses as ec
 import figtools
+_fig = ec.fig_ratio()
+_fig.denominateur_nature = "taux"   # actifs par pensionné : un rapport, non un effectif
 figtools.figure_tabs(
-    ec.fig_ratio(), ec.cnss_table(), "cnss-effectifs",
+    _fig, ec.cnss_table(), "cnss-effectifs",
     slug="fig_ratio_demographique",
     caption="الصندوق الوطني للضمان الاجتماعي: عدد المضمونين النشيطين لكل متقاعد، 2000-2020",
     note_lecture=(
@@ -145,8 +147,10 @@ figtools.figure_tabs(
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_caisses as ec
 import figtools
+_fig = ec.fig_ratio_regime()
+_fig.denominateur_nature = "taux"   # actifs par pensionné : un rapport, non un effectif
 figtools.figure_tabs(
-    ec.fig_ratio_regime(), ec.ratio_regime_table(), "cnss-effectifs-par-regime",
+    _fig, ec.ratio_regime_table(), "cnss-effectifs-par-regime",
     slug="fig_ratio_regime",
     caption="الصندوق الوطني للضمان الاجتماعي: عدد المضمونين النشيطين لكل متقاعد، حسب النظام، 2020",
     note_lecture=(

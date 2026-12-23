@@ -142,7 +142,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import depenses_sante as ds
 import figtools
 figtools.figure_tabs(
-    ds.vues_cnam(), ds.table_cnam(), ds.CNAM,
+    ds.vues_cnam(), ds.table_cnam(), ds.CNAM, "denominateurs-depenses-etat-pib",
     slug="fig_sante_cnam_comptes",
     caption="الصندوق الوطني للتأمين على المرض: الأعباء الفنية والإدارية، ثم المنافع المصروفة، لكافة الأنظمة، 2011-2021",
     note_lecture=(
@@ -479,31 +479,31 @@ import figtools
 _SERIE_GHED = "oms-ghed-financement-sante-tunisie-2000-2023"
 _GL = {
     "annee": {"fr": "Année", "ar": "السنة"},
-    "axe_che": {"fr": "حصة النفقات الجارية للصحة (%)",
+    "axe_che": {"fr": "Part de la dépense courante de santé (%)",
                 "ar": "الحصة من النفقات الجارية للصحة (%)"},
-    "axe_pib": {"fr": "حصة الناتج المحلي الإجمالي (%)", "ar": "الحصة من الناتج المحلي الإجمالي (%)"},
-    "vue_oop": {"fr": "الدفع المباشر للأسر", "ar": "الدفع المباشر للأسر"},
-    "vue_public": {"fr": "التمويل العمومي الداخلي", "ar": "التمويل العمومي الداخلي"},
-    "vue_pib": {"fr": "النفقات الجارية كحصة من الناتج المحلي الإجمالي", "ar": "النفقات الجارية كحصة من الناتج"},
+    "axe_pib": {"fr": "Part du PIB (%)", "ar": "الحصة من الناتج المحلي الإجمالي (%)"},
+    "vue_oop": {"fr": "Paiements directs des ménages", "ar": "الدفع المباشر للأسر"},
+    "vue_public": {"fr": "Financement public intérieur", "ar": "التمويل العمومي الداخلي"},
+    "vue_pib": {"fr": "Dépense courante en part du PIB", "ar": "النفقات الجارية كحصة من الناتج"},
 }
 _COLS = {
-    "che_pib": {"fr": "النفقات الجارية للصحة (% من الناتج المحلي الإجمالي)",
+    "che_pib": {"fr": "Dépense courante de santé (% du PIB)",
                 "ar": "النفقات الجارية للصحة (% من الناتج)"},
-    "che_hab_usd": {"fr": "النفقات الجارية للفرد (بالدولار الجاري)",
+    "che_hab_usd": {"fr": "Dépense courante par habitant (USD courants)",
                     "ar": "النفقات الجارية للفرد (دولار جاري)"},
-    "public_che": {"fr": "التمويل العمومي الداخلي (% من النفقات الجارية)",
+    "public_che": {"fr": "Financement public intérieur (% de la dépense courante)",
                    "ar": "التمويل العمومي الداخلي (% من النفقات الجارية)"},
-    "public_pib": {"fr": "التمويل العمومي الداخلي (% من الناتج المحلي الإجمالي)",
+    "public_pib": {"fr": "Financement public intérieur (% du PIB)",
                    "ar": "التمويل العمومي الداخلي (% من الناتج)"},
-    "public_dep_adm": {"fr": "التمويل العمومي الداخلي (% من نفقات الإدارات)",
+    "public_dep_adm": {"fr": "Financement public intérieur (% des dépenses des administrations)",
                        "ar": "التمويل العمومي الداخلي (% من نفقات الإدارات)"},
-    "prive_che": {"fr": "التمويل الخاص الداخلي (% من النفقات الجارية)",
+    "prive_che": {"fr": "Financement privé intérieur (% de la dépense courante)",
                   "ar": "التمويل الخاص الداخلي (% من النفقات الجارية)"},
-    "exterieur_che": {"fr": "الموارد الخارجية (% من النفقات الجارية)",
+    "exterieur_che": {"fr": "Ressources extérieures (% de la dépense courante)",
                       "ar": "الموارد الخارجية (% من النفقات الجارية)"},
-    "oop_che": {"fr": "الدفع المباشر للأسر (% من النفقات الجارية)",
+    "oop_che": {"fr": "Paiements directs des ménages (% de la dépense courante)",
                 "ar": "الدفع المباشر للأسر (% من النفقات الجارية)"},
-    "oop_hab_usd": {"fr": "الدفع المباشر للفرد (بالدولار الجاري)",
+    "oop_hab_usd": {"fr": "Paiements directs par habitant (USD courants)",
                     "ar": "الدفع المباشر للفرد (دولار جاري)"},
 }
 

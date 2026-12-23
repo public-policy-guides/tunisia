@@ -735,7 +735,10 @@ def _figure_gaz_sources():
                    "remarque"]]
     table.columns = ["Année", "Source du gaz", "ktep (PCS)", "État", "Lignes réunies", "Source",
                      "Page", "Lecture", "Remarque"]
-    return ([(None, fig_gaz_sources())], table.reset_index(drop=True),
+    fig = fig_gaz_sources()
+    fig.denominateur_exempt = ("quantités physiques (ktep) : ressources en gaz par origine, "
+                               "sans agrégat monétaire à rapporter")
+    return ([(None, fig)], table.reset_index(drop=True),
             {GAZ: _cles(d)}, "fig_compensation_eg_gaz_sources")
 
 

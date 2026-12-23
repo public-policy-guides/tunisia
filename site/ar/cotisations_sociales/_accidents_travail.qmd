@@ -285,8 +285,12 @@ figtools.figure_tabs(
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import atmp_sinistres as ats
 import figtools
+_declares = ats.fig_declares()
+# Nombres de sinistres déclarés : leur rapport aux salariés est la figure suivante
+# (indices de fréquence publiés) ; pas de part de la population.
+_declares.denominateur_exempt = "sinistres déclarés, rapportés aux salariés dans fig-atmp-frequence"
 figtools.figure_tabs(
-    [(ats._lab("v_declares"), ats.fig_declares()), (ats._lab("v_mortels"), ats.fig_mortels())],
+    [(ats._lab("v_declares"), _declares), (ats._lab("v_mortels"), ats.fig_mortels())],
     ats.table_declares(), ats.SERIE,
     slug="fig_atmp_declares", nominal=False,
     caption="حوادث الشغل، حوادث الطريق والأمراض المهنية المصرح بها، 2013-2022",

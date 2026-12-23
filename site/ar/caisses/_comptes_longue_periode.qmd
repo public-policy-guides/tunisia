@@ -263,6 +263,7 @@ from figures import s1314_organismes_2001_2025 as og
 import figtools
 figtools.figure_tabs(
     og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "irpp-ratios",
+    "denominateurs-depenses-etat-pib",
     slug="fig_caisses_s1314_organismes",
     caption=("الحسابات المدمجة لمجموع هياكل الضمان الاجتماعي (القطاع S1314): "
              "الاشتراكات المقبوضة، المنافع المسداة، التحويلات بين الإدارات "
@@ -319,6 +320,7 @@ from figures import tableau_a_caisses_1985_2005 as ta
 import figtools
 figtools.figure_tabs(
     ta.vues(), ta.table(), "lf-tableau-a-caisses", "irpp-ratios",
+    "budget-recettes-totales",
     slug="fig_caisses_versements_budget",
     caption=("تحويلات الصناديق إلى ميزانية الدولة المُدرجة بالجدول أ (مقابيض الميزانية العامة) لقوانين "
              "المالية: المبالغ الجزافية الاستشفائية للصندوق الوطني للضمان الاجتماعي والصندوق الوطني "
@@ -362,6 +364,7 @@ from figures import cnrps_css_2018_2023 as cs
 import figtools
 figtools.figure_tabs(
     cs.vues(), cs.table(), "cnrps-ratios-charges-produits", "cnrps-ue-jumelage-2021",
+    "denominateurs-depenses-etat-pib",
     slug="fig_caisses_css_cnrps",
     caption=("المساهمة الاجتماعية التضامنية المخصصة للصندوق الوطني للتقاعد والحيطة الاجتماعية، "
              "2018-2023، والحاجة إلى التمويل لنظام جرايات الصندوق، 2015-2020، بملايين "

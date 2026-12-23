@@ -91,6 +91,9 @@ _EAU = {
 
 _L_EAU = {
     "y": {"fr": "Prix de gros (millime/m³)", "ar": "سعر الجملة (مليم/م³)"},
+    "y_cst": {"fr": "Prix de gros (millimes de {base} par m³)", "ar": "سعر الجملة (مليمات سنة {base}/م³)"},
+    "vue": {"fr": "Millimes courants", "ar": "بالمليم الجاري"},
+    "vue_cst": {"fr": "Millimes de {base}", "ar": "بمليمات سنة {base}"},
     "med": {"fr": "Médiane", "ar": "الوسيط"},
     "band": {"fr": "Fourchette selon la zone (min–max)",
              "ar": "المجال حسب المنطقة (أدنى–أقصى)"},
@@ -98,47 +101,66 @@ _L_EAU = {
     "c_med": {"fr": "Médiane (millime/m³)", "ar": "الوسيط (مليم/م³)"},
     "c_min": {"fr": "Minimum (millime/m³)", "ar": "الأدنى (مليم/م³)"},
     "c_max": {"fr": "Maximum (millime/m³)", "ar": "الأقصى (مليم/م³)"},
+    "c_med_cst": {"fr": "Médiane (millimes de {base} par m³, calculée)",
+                  "ar": "الوسيط (مليمات سنة {base}/م³، محسوبة)"},
 }
 
 
-def _fig_eau():
+def _fig_eau(constant: bool = False):
     figtools.apply_lang_font()
     ft = figtools.fig_text
     annees = sorted(_EAU)
-    med = [_EAU[a][0] for a in annees]
-    lo = [_EAU[a][1] for a in annees]
-    hi = [_EAU[a][2] for a in annees]
+    if constant:
+        import dinars_constants as dc
+        ind, base = dc.ipc(), dc.ANNEE_BASE
+        cv = {a: dc.en_dinars_constants(1.0, a, ind) for a in annees}
+    else:
+        cv, base = {a: 1.0 for a in annees}, None
+    med = [_EAU[a][0] * cv[a] for a in annees]
+    lo = [_EAU[a][1] * cv[a] for a in annees]
+    hi = [_EAU[a][2] * cv[a] for a in annees]
     fig, ax = plt.subplots(figsize=(8, 5))
     ax.fill_between(annees, lo, hi, color=BLEU_CLAIR, alpha=0.5,
                     label=ft(_lab(_L_EAU["band"])))
     ax.plot(annees, med, color=BLEU, lw=2.2, marker="o", ms=4,
             label=ft(_lab(_L_EAU["med"])))
     figtools.marque_rupture(ax, 2022)
-    ax.set_ylabel(ft(_lab(_L_EAU["y"])))
+    ax.set_ylabel(ft(_lab(_L_EAU["y_cst"]).format(base=base) if constant else _lab(_L_EAU["y"])))
     ax.set_xticks(annees)
     ax.set_xticklabels([str(a) for a in annees], rotation=45, fontsize=8)
-    ax.set_ylim(0, 145)
+    ax.set_ylim(0, max(145, max(hi) * 1.1))
     ax.grid(True, axis="y", alpha=0.3)
     ax.legend(loc="upper left", fontsize=8, frameon=False)
     fig.tight_layout()
     return fig
 
 
+def _vues_eau():
+    import dinars_constants as dc
+    return [(_lab(_L_EAU["vue"]), _fig_eau()),
+            (_lab(_L_EAU["vue_cst"]).format(base=dc.ANNEE_BASE), _fig_eau(constant=True))]
+
+
 def _table_eau():
+    import dinars_constants as dc
     import pandas as pd
+    ind = dc.ipc()
     annees = sorted(_EAU)
     return pd.DataFrame({
         _lab(_L_EAU["c_annee"]): annees,
         _lab(_L_EAU["c_med"]): [_EAU[a][0] for a in annees],
         _lab(_L_EAU["c_min"]): [_EAU[a][1] for a in annees],
         _lab(_L_EAU["c_max"]): [_EAU[a][2] for a in annees],
+        _lab(_L_EAU["c_med_cst"]).format(base=dc.ANNEE_BASE): [
+            round(dc.en_dinars_constants(_EAU[a][0], a, ind), 1) for a in annees],
     })
 
 
 def fig_eau_secadenord(caption: str, note_lecture: str | None = None,
                        generated: str | None = None) -> None:
+    import dinars_constants as dc
     figtools.figure_tabs(
-        _fig_eau(), _table_eau(), SERIE_EAU,
+        _vues_eau(), _table_eau(), SERIE_EAU, *dc.SERIES_IPC,
         slug="fig_agri_eau_secadenord", caption=caption, note_lecture=note_lecture,
         nominal=False, generated=generated)
 
@@ -487,11 +509,21 @@ _CTAMA = {2017: 80.0, 2018: 90.5, 2019: 100.1, 2020: 123.1}
 
 
 def fig_ctama_primes(caption, note_lecture=None, generated=None):
-    fig = _fig_lignes([({"fr": "Primes encaissées", "ar": "المبالغ المقبوضة"}, _CTAMA, BLEU, "o")],
-                      {"fr": "Millions de dinars", "ar": "مليون دينار"}, ymax=140)
-    df = _table_wide(sorted(_CTAMA),
+    # Primes d'un assureur (flux privé) : millions de dinars et % du PIB ; la part des dépenses
+    # de l'État n'a pas de sens ici.
+    courbes = [({"fr": "Primes encaissées", "ar": "المبالغ المقبوضة"}, _CTAMA, BLEU, "o")]
+    ylab = {"fr": "Millions de dinars", "ar": "مليون دينار"}
+    vues = [(_lab(_L_PART[f"vue_{m}"]),
+             _fig_lignes_mesure(courbes, ylab, m, ymax=140 if m == "md" else None))
+            for m in ("md", "pib")]
+    annees = sorted(_CTAMA)
+    df = _table_wide(annees,
                      [({"fr": "Primes encaissées (MD)", "ar": "المبالغ المقبوضة (م.د)"}, _CTAMA)])
-    figtools.figure_tabs(fig, df, SERIE_CTAMA, slug="fig_agri_ctama_primes",
+    pib = _en_mesure(_CTAMA, "pib")
+    df[_lab({"fr": "Primes encaissées, % PIB", "ar": "المبالغ المقبوضة، ٪ الناتج"})] = [
+        round(pib[a], 3) if a in pib else None for a in annees]
+    df[_lab(_L_PART["c_den_pib"])] = [_den().loc[a, "pib_MDT"] for a in annees]
+    figtools.figure_tabs(vues, df, SERIE_CTAMA, SERIE_DEN, slug="fig_agri_ctama_primes",
                          caption=caption, note_lecture=note_lecture, generated=generated)
 
 

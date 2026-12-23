@@ -1,94 +1,94 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
-# séries (tunisia_data) : finances-locales-communes-agregats, finances-locales-bm-1985-2012
-# المصادر (للاستشهاد) : @dgct-donnees-ouvertes; @hifl-rapport-annuel-2020; @wb-pforr-pad-2014
-# البطاقات : sources/finances-locales-communes.md, sources/finances-locales-banque-mondiale.md
-# المنهجية/الفرضيات : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants., Valeurs saisies depuis la page du document ; face aux agrégats de la Direction générale des collectivités locales de 2008 à 2012, recettes du titre I concordantes, écarts de 10 à 14 MD sur les dépenses du titre I et les ressources du titre II. Série séparée, jamais fusionnée avec les autres.
+# séries (tunisia_data) : finances-locales-communes-agregats, finances-locales-bm-1985-2012, cnat-pib-nominal, denominateurs-depenses-etat-pib
+# المصادر (للاستشهاد) : @dgct-donnees-ouvertes; @hifl-rapport-annuel-2020; @wb-pforr-pad-2014; @ins-cnat-2015; @minfin-remunerations; @minfin-indicateurs-fp; @wb-wdi
+# البطاقات : sources/finances-locales-communes.md, sources/finances-locales-banque-mondiale.md, docs/croissances-revenus-prix.md, sources/jort-lois-de-finances-fonds-credits.md
+# المنهجية/الفرضيات : DEUX SOURCES, GARDÉES TOUTES DEUX SUR 2018-2019 (colonne `retenu` : DGCT jusqu'en 2019, somme des communes ensuite). Les recettes concordent à l'arrondi près ; LES DÉPENSES NON (titre 1 : +1,7 MD en 2018, +7,2 MD en 2019 ; titre 2 : +0,6 et +5,9), écart non expliqué, figé dans les tests. 2021 : RECETTES = SITUATION AU 25/12/2021, non définitive (droits et redevances 54,8 MD contre 90-114 les autres années) ; DÉPENSES RETENUES = classeur détaillé Budget2021_details_depenses.xlsx (source dgct_budget2021_details, statut posterieur_au_2021-12-25 : réalisations jamais inférieures à la situation au 25/12, + 70,2 MD sur la gestion ; clôture non établie), la situation au 25/12 gardée non retenue. 2023 = PROVISOIRE (arrêté au 10/01/2024). IMPÔTS UN À UN (TIB, TNB, TCL, taxe hôtelière, marchés) VIDES EN 2020-2021 : fichiers par commune sans détail d'article ; rien n'est interpolé. Le FCCL est supprimé au 1er janvier 2018 mais la DGCT garde l'intitulé « subventions annuelles » en 2018-2019 : rupture de nature ; réserve à 18 % jusqu'en 2017, 15 % ensuite. Les recettes du titre 2 comprennent l'épargne et les excédents reportés du titre 1 : T1 + T2 n'est pas un total consolidé. RÉMUNÉRATIONS, MOYENS DES SERVICES, INTERVENTIONS 2020 = HIFL, rapport annuel 2020, p. 51 et annexe 12 p. 179 (source hifl_rapport_2020, niveau hifl_2020 ; détail et pages dans communes_hifl_depenses_2017_2020.csv) ; 2021 selon le classeur détaillé (672,0 ; 297,7 ; 66,0 MD) ; interventions 2019 : 92 MD à la DGCT contre 72,4 à la HIFL, rupture non tranchée. Recettes fiscales = catégories 1 et 2 (nomenclature 2018-2022), qui exclut les catégories 3-4 rangées parmi les recettes fiscales en 2023. PÉRIMÈTRE NON CONSTANT : 264 communes en 2012, 350 à partir de 2016-2017. Montants courants., Valeurs saisies depuis la page du document ; face aux agrégats de la Direction générale des collectivités locales de 2008 à 2012, recettes du titre I concordantes, écarts de 10 à 14 MD sur les dépenses du titre I et les ressources du titre II. Série séparée, jamais fusionnée avec les autres., LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
 # ملاحظة : نفقات البلديات حسب العنوان، وخدمة الدين والاقتراض، بملايين الدنانير الجارية، 2002-2023
-السنة,المقدار,المصدر,المبلغ (م.د),الوضعية
-2002,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,258.0,publie
-2002,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,154.0,publie
-2002,تسديد أصل الدين,البنك الدولي، وثيقة 2014,25.0,publie
-2003,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,272.0,publie
-2003,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,130.0,publie
-2003,تسديد أصل الدين,البنك الدولي، وثيقة 2014,32.0,publie
-2004,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,289.0,publie
-2004,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,166.0,publie
-2004,تسديد أصل الدين,البنك الدولي، وثيقة 2014,31.0,publie
-2005,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,306.0,publie
-2005,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,160.0,publie
-2005,تسديد أصل الدين,البنك الدولي، وثيقة 2014,34.0,publie
-2006,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,332.0,publie
-2006,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,149.0,publie
-2006,تسديد أصل الدين,البنك الدولي، وثيقة 2014,34.0,publie
-2007,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,350.0,publie
-2007,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,141.0,publie
-2007,تسديد أصل الدين,البنك الدولي، وثيقة 2014,40.0,publie
-2008,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,376.0,publie
-2008,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,132.0,publie
-2008,تسديد أصل الدين,البنك الدولي، وثيقة 2014,43.0,publie
-2009,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,403.0,publie
-2009,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,188.0,publie
-2009,تسديد أصل الدين,البنك الدولي، وثيقة 2014,45.0,publie
-2010,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,428.0,publie
-2010,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,194.0,publie
-2010,تسديد أصل الدين,البنك الدولي، وثيقة 2014,48.0,publie
-2011,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,460.0,publie
-2011,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,140.0,publie
-2011,تسديد أصل الدين,البنك الدولي، وثيقة 2014,54.0,publie
-2012,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,502.0,publie
-2012,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,129.0,publie
-2012,تسديد أصل الدين,البنك الدولي، وثيقة 2014,60.0,publie
-2008,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,375.0,definitif
-2008,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,132.0,definitif
-2009,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,398.0,definitif
-2009,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,185.0,definitif
-2010,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,414.0,definitif
-2010,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,188.0,definitif
-2011,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,446.0,definitif
-2011,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,138.0,definitif
-2012,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,513.0,definitif
-2012,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,128.0,definitif
-2013,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,530.0,definitif
-2013,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,171.0,definitif
-2014,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,547.0,definitif
-2014,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,289.0,definitif
-2015,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,624.0,definitif
-2015,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,281.0,definitif
-2016,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,658.0,definitif
-2016,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,275.0,definitif
-2017,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,730.0,definitif
-2017,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,315.0,definitif
-2018,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,788.0,definitif
-2018,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,333.0,definitif
-2019,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,933.0,definitif
-2019,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,327.0,definitif
-2018,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,789.7,definitif
-2018,نفقات العنوان الثاني,مجموع ميزانيات البلديات,333.6,definitif
-2018,تسديد أصل الدين,مجموع ميزانيات البلديات,45.1,definitif
-2018,فوائد الدين,مجموع ميزانيات البلديات,25.2,definitif
-2018,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,53.2,definitif
-2019,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,940.2,definitif
-2019,نفقات العنوان الثاني,مجموع ميزانيات البلديات,332.9,definitif
-2019,تسديد أصل الدين,مجموع ميزانيات البلديات,43.5,definitif
-2019,فوائد الدين,مجموع ميزانيات البلديات,26.2,definitif
-2019,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,47.4,definitif
-2020,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,975.9,definitif
-2020,نفقات العنوان الثاني,مجموع ميزانيات البلديات,279.8,definitif
-2020,تسديد أصل الدين,مجموع ميزانيات البلديات,37.0,definitif
-2020,فوائد الدين,مجموع ميزانيات البلديات,21.2,definitif
-2020,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,40.2,definitif
-2021,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,993.6,situation_au_2021-12-25
-2021,نفقات العنوان الثاني,مجموع ميزانيات البلديات,308.3,situation_au_2021-12-25
-2021,تسديد أصل الدين,مجموع ميزانيات البلديات,43.2,situation_au_2021-12-25
-2021,فوائد الدين,مجموع ميزانيات البلديات,27.9,situation_au_2021-12-25
-2021,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,39.6,situation_au_2021-12-25
-2022,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,1145.1,definitif
-2022,نفقات العنوان الثاني,مجموع ميزانيات البلديات,426.1,definitif
-2022,تسديد أصل الدين,مجموع ميزانيات البلديات,48.3,definitif
-2022,فوائد الدين,مجموع ميزانيات البلديات,28.7,definitif
-2022,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,54.6,definitif
-2023,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,1082.1,provisoire_au_2024-01-10
-2023,نفقات العنوان الثاني,مجموع ميزانيات البلديات,362.5,provisoire_au_2024-01-10
-2023,تسديد أصل الدين,مجموع ميزانيات البلديات,40.1,provisoire_au_2024-01-10
-2023,فوائد الدين,مجموع ميزانيات البلديات,25.6,provisoire_au_2024-01-10
-2023,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,54.8,provisoire_au_2024-01-10
+السنة,المقدار,المصدر,المبلغ (م.د),% من الناتج,% من نفقات الدولة دون الدين,الوضعية
+2002,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,258.0,0.862,3.43,publie
+2002,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,154.0,0.515,2.05,publie
+2002,تسديد أصل الدين,البنك الدولي، وثيقة 2014,25.0,0.084,0.33,publie
+2003,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,272.0,0.846,3.43,publie
+2003,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,130.0,0.404,1.64,publie
+2003,تسديد أصل الدين,البنك الدولي، وثيقة 2014,32.0,0.099,0.4,publie
+2004,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,289.0,0.821,3.39,publie
+2004,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,166.0,0.471,1.95,publie
+2004,تسديد أصل الدين,البنك الدولي، وثيقة 2014,31.0,0.088,0.36,publie
+2005,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,306.0,0.731,3.33,publie
+2005,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,160.0,0.382,1.74,publie
+2005,تسديد أصل الدين,البنك الدولي، وثيقة 2014,34.0,0.081,0.37,publie
+2006,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,332.0,0.726,3.33,publie
+2006,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,149.0,0.326,1.49,publie
+2006,تسديد أصل الدين,البنك الدولي، وثيقة 2014,34.0,0.074,0.34,publie
+2007,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,350.0,0.702,3.13,publie
+2007,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,141.0,0.283,1.26,publie
+2007,تسديد أصل الدين,البنك الدولي، وثيقة 2014,40.0,0.08,0.36,publie
+2008,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,376.0,0.68,2.94,publie
+2008,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,132.0,0.239,1.03,publie
+2008,تسديد أصل الدين,البنك الدولي، وثيقة 2014,43.0,0.078,0.34,publie
+2009,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,403.0,0.687,2.84,publie
+2009,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,188.0,0.32,1.33,publie
+2009,تسديد أصل الدين,البنك الدولي، وثيقة 2014,45.0,0.077,0.32,publie
+2010,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,428.0,0.679,3.0,publie
+2010,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,194.0,0.308,1.36,publie
+2010,تسديد أصل الدين,البنك الدولي، وثيقة 2014,48.0,0.076,0.34,publie
+2011,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,460.0,0.713,2.68,publie
+2011,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,140.0,0.217,0.82,publie
+2011,تسديد أصل الدين,البنك الدولي، وثيقة 2014,54.0,0.084,0.31,publie
+2012,نفقات العنوان الأوّل,البنك الدولي، وثيقة 2014,502.0,0.714,2.62,publie
+2012,نفقات العنوان الثاني,البنك الدولي، وثيقة 2014,129.0,0.183,0.67,publie
+2012,تسديد أصل الدين,البنك الدولي، وثيقة 2014,60.0,0.085,0.31,publie
+2008,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,375.0,0.679,2.93,definitif
+2008,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,132.0,0.239,1.03,definitif
+2009,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,398.0,0.678,2.81,definitif
+2009,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,185.0,0.315,1.31,definitif
+2010,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,414.0,0.657,2.9,definitif
+2010,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,188.0,0.298,1.32,definitif
+2011,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,446.0,0.692,2.6,definitif
+2011,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,138.0,0.214,0.8,definitif
+2012,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,513.0,0.729,2.68,definitif
+2012,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,128.0,0.182,0.67,definitif
+2013,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,530.0,0.705,2.41,definitif
+2013,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,171.0,0.228,0.78,definitif
+2014,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,547.0,0.676,2.44,definitif
+2014,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,289.0,0.357,1.29,definitif
+2015,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,624.0,0.695,2.8,definitif
+2015,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,281.0,0.313,1.26,definitif
+2016,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,658.0,0.691,2.73,definitif
+2016,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,275.0,0.289,1.14,definitif
+2017,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,730.0,0.716,2.68,definitif
+2017,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,315.0,0.309,1.15,definitif
+2018,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,788.0,0.697,2.64,definitif
+2018,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,333.0,0.295,1.12,definitif
+2019,نفقات العنوان الأوّل,الإدارة العامة، المجاميع المنشورة,933.0,0.759,2.86,definitif
+2019,نفقات العنوان الثاني,الإدارة العامة، المجاميع المنشورة,327.0,0.266,1.0,definitif
+2018,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,789.7,0.699,2.65,definitif
+2018,نفقات العنوان الثاني,مجموع ميزانيات البلديات,333.6,0.295,1.12,definitif
+2018,تسديد أصل الدين,مجموع ميزانيات البلديات,45.1,0.04,0.15,definitif
+2018,فوائد الدين,مجموع ميزانيات البلديات,25.2,0.022,0.08,definitif
+2018,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,53.2,0.047,0.18,definitif
+2019,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,940.2,0.765,2.88,definitif
+2019,نفقات العنوان الثاني,مجموع ميزانيات البلديات,332.9,0.271,1.02,definitif
+2019,تسديد أصل الدين,مجموع ميزانيات البلديات,43.5,0.035,0.13,definitif
+2019,فوائد الدين,مجموع ميزانيات البلديات,26.2,0.021,0.08,definitif
+2019,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,47.4,0.039,0.15,definitif
+2020,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,975.9,0.817,2.59,definitif
+2020,نفقات العنوان الثاني,مجموع ميزانيات البلديات,279.8,0.234,0.74,definitif
+2020,تسديد أصل الدين,مجموع ميزانيات البلديات,37.0,0.031,0.1,definitif
+2020,فوائد الدين,مجموع ميزانيات البلديات,21.2,0.018,0.06,definitif
+2020,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,40.2,0.034,0.11,definitif
+2021,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,993.6,0.755,2.47,situation_au_2021-12-25
+2021,نفقات العنوان الثاني,مجموع ميزانيات البلديات,308.3,0.234,0.77,situation_au_2021-12-25
+2021,تسديد أصل الدين,مجموع ميزانيات البلديات,43.2,0.033,0.11,situation_au_2021-12-25
+2021,فوائد الدين,مجموع ميزانيات البلديات,27.9,0.021,0.07,situation_au_2021-12-25
+2021,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,39.6,0.03,0.1,situation_au_2021-12-25
+2022,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,1145.1,0.821,2.48,definitif
+2022,نفقات العنوان الثاني,مجموع ميزانيات البلديات,426.1,0.306,0.92,definitif
+2022,تسديد أصل الدين,مجموع ميزانيات البلديات,48.3,0.035,0.1,definitif
+2022,فوائد الدين,مجموع ميزانيات البلديات,28.7,0.021,0.06,definitif
+2022,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,54.6,0.039,0.12,definitif
+2023,نفقات العنوان الأوّل,مجموع ميزانيات البلديات,1082.1,0.722,2.23,provisoire_au_2024-01-10
+2023,نفقات العنوان الثاني,مجموع ميزانيات البلديات,362.5,0.242,0.75,provisoire_au_2024-01-10
+2023,تسديد أصل الدين,مجموع ميزانيات البلديات,40.1,0.027,0.08,provisoire_au_2024-01-10
+2023,فوائد الدين,مجموع ميزانيات البلديات,25.6,0.017,0.05,provisoire_au_2024-01-10
+2023,موارد الاقتراض الداخلي,مجموع ميزانيات البلديات,54.8,0.037,0.11,provisoire_au_2024-01-10

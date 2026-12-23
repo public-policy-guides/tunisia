@@ -552,6 +552,7 @@ import figtools
 figtools.figure_tabs(
     fl.vues_depenses(), fl.table_depenses(),
     "finances-locales-communes-agregats", "finances-locales-bm-1985-2012",
+    "cnat-pib-nominal", "denominateurs-depenses-etat-pib",
     slug="fig_fl_budg_depenses",
     caption=("نفقات البلديات حسب العنوان، وخدمة الدين والاقتراض، بملايين "
              "الدنانير الجارية، 2002-2023"),

@@ -168,8 +168,10 @@ def _fig_empile(groupes: dict, couleurs: dict, prefixe: str, ylab: str, ruptures
 
 def vues_entreprises():
     formes, _ = _formes(SERIE_ENT_FORME)
-    return [(_lab("vue_ent_taille"), _fig_entreprises_taille()),
+    vues = [(_lab("vue_ent_taille"), _fig_entreprises_taille()),
             (_lab("vue_ent_forme"), _fig_empile(formes, COULEURS_FORMES, "fm_", "y_ent_lin"))]
+    vues[0][1].denominateur_exempt = "dénombrement d'entreprises du répertoire, non de personnes"
+    return vues
 
 
 def table_entreprises():

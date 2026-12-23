@@ -1061,7 +1061,7 @@ numérique, inscrits au registre, enquêtes sociales). -->
 #| output: asis
 figtools.figure_tabs(
     fig_as.vues_credits(), fig_as.table_credits(),
-    fig_as.SERIE_CREDITS, fig_as.SERIE_PIB,
+    fig_as.SERIE_CREDITS, fig_as.SERIE_PIB, "denominateurs-depenses-etat-pib",
     slug="fig_nc_credits",
     caption=("الاعتمادات المُخصّصة لبرنامج الأمان الاجتماعي، حسب التدخل، بملايين الدنانير "
              "الجارية، ثم المجموع والتحويل الشهري كنسبة من الناتج المحلي الإجمالي "

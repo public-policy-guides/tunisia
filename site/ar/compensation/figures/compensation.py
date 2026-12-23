@@ -429,6 +429,24 @@ def _prevu():
     return figtools.series(SERIE_PREVU)
 
 
+def _den(mesure: str) -> dict[int, float]:
+    """{année: dénominateur} des vues rapportées des figures de détail : le PIB ("pib") et les
+    dépenses de l'État hors service de la dette ("dep") que porte la série des parts, ceux de
+    @fig-compensation-longue-periode (même segment de PIB par année)."""
+    col = {"pib": "pib_MDT", "dep": "depenses_etat_hors_dette_MDT"}[mesure]
+    d = _parts()[["annee", col]].dropna().drop_duplicates("annee")
+    return {int(a): float(v) for a, v in d.itertuples(index=False)}
+
+
+def _rapporte(v: float, a: int, mesure: str) -> float | None:
+    """`v` (MD, année `a`) dans l'unité de `mesure` : tel quel ("md"), sinon en % du dénominateur
+    (None si l'année n'en a pas)."""
+    if mesure == "md":
+        return v
+    d = _den(mesure).get(int(a))
+    return None if not d else 100 * v / d
+
+
 def _recettes():
     return figtools.series(SERIE_RECETTES)
 
@@ -1495,7 +1513,7 @@ def _par_produit():
 def fig_par_produit(mesure: str = "md"):
     figtools.apply_lang_font()
     d = _par_produit()
-    col = "valeur_MDT" if mesure == "md" else "part_total_charges_pct"
+    col = "part_total_charges_pct" if mesure == "struct" else "valeur_MDT"
     fig, ax = plt.subplots(figsize=(9.5, 5.4))
     annees = sorted(d["annee"].astype(int).unique())
     presents = []
@@ -1508,6 +1526,10 @@ def fig_par_produit(mesure: str = "md"):
                 continue
             r = next(r.itertuples(index=False))
             v = float(getattr(r, col))
+            if mesure == "pib":
+                v = _rapporte(v, a, "pib")
+                if v is None:
+                    continue
             barre = ax.bar([a], [v], bottom=bas, width=0.78, color=couleur, hatch=hachure,
                            edgecolor="white", linewidth=0.6, zorder=2)
             figtools.infobulle(barre[0], f"{a} · {rub} : {_nombre(r.valeur_MDT)}{_unite('md')}"
@@ -1522,11 +1544,12 @@ def fig_par_produit(mesure: str = "md"):
                 p, = ax.plot([a], [tv], "_", ms=11, mew=2, color=NOIR, zorder=4)
                 figtools.infobulle(p, f"{a} · {RUB_CHARGES} : {_nombre(tv)}{_unite('md')}")
     x0, x1 = annees[0], annees[-1]
-    _cadre(ax, "md" if mesure == "md" else "pct_charges", x0, x1)
+    _cadre(ax, {"md": "md", "pib": "pct_pib"}.get(mesure, "pct_charges"), x0, x1)
     ax.set_xticks(range(x0, x1 + 1))
     ax.tick_params(axis="x", labelsize=7, rotation=90)
-    if mesure == "md":
-        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
+    if mesure != "struct":
+        if mesure == "md":
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
         ax.set_ylim(top=ax.get_ylim()[1] * 1.08)
     else:
         ax.set_ylim(0, 108)
@@ -1551,7 +1574,8 @@ def fig_par_produit(mesure: str = "md"):
 def _figure_par_produit():
     d = _par_produit().sort_values(["annee", "rubrique"])
     vues = [(_lab("vue_md"), fig_par_produit("md")),
-            (_lab("vue_charges"), fig_par_produit("struct"))]
+            (_lab("vue_charges"), fig_par_produit("struct")),
+            (_lab("vue_pib"), fig_par_produit("pib"))]
     return (vues, _table(d, COLS_COMPTE), {SERIE_COMPTE: list(d["source"])},
             "fig_compensation_par_produit")
 
@@ -1671,7 +1695,7 @@ def _ligne_carburants():
 def fig_carburants_directe_totale(mesure: str = "md"):
     figtools.apply_lang_font()
     d = _audit()
-    col = "valeur" if mesure == "md" else "part_pib_pct"
+    col = "part_pib_pct" if mesure == "pib" else "valeur"
     dec = 1 if mesure == "md" else 2
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
     annees = [2010, 2011, 2012]
@@ -1684,6 +1708,8 @@ def fig_carburants_directe_totale(mesure: str = "md"):
                 if r.empty:
                     continue
                 v = float(r.iloc[0][col])
+                if mesure == "dep":
+                    v = _rapporte(v, a, "dep")
                 barre = ax.bar([x], [v], bottom=bas, width=0.32, color=couleur,
                                alpha=0.9 if not hachure else 0.45, hatch=hachure,
                                edgecolor="white", zorder=2)
@@ -1694,17 +1720,20 @@ def fig_carburants_directe_totale(mesure: str = "md"):
     # la ligne budgétaire (série des parts) et les besoins de financement réalisés
     lb = _ligne_carburants()
     lb = lb[lb["annee"].isin(annees)]
-    cb = "valeur_MDT" if mesure == "md" else "part_pib_pct"
+    cb = COLONNE[mesure]
     for r in lb.itertuples(index=False):
         p, = ax.plot([int(r.annee) - 0.43], [getattr(r, cb)], "o", ms=7, color=NOIR, zorder=4)
         figtools.infobulle(p, f"{int(r.annee)} · {_lab('lg_ligne_carb')} : "
                               f"{_nombre(getattr(r, cb), dec)}{_unite(mesure)}")
     bf = d[(d["rubrique"] == RUB_BESOINS) & (d["etat_norme"] == "réalisé")]
     for r in bf.itertuples(index=False):
-        p, = ax.plot([int(r.annee) + 0.43], [getattr(r, col)], "D", ms=6.5, color=VIOLET, zorder=4)
-        figtools.infobulle(p, f"{int(r.annee)} · {RUB_BESOINS} : {_nombre(getattr(r, col), dec)}"
+        y = getattr(r, col)
+        if mesure == "dep":
+            y = _rapporte(y, int(r.annee), "dep")
+        p, = ax.plot([int(r.annee) + 0.43], [y], "D", ms=6.5, color=VIOLET, zorder=4)
+        figtools.infobulle(p, f"{int(r.annee)} · {RUB_BESOINS} : {_nombre(y, dec)}"
                               f"{_unite(mesure)}")
-    _cadre(ax, "md" if mesure == "md" else "pct_pib", 2010, 2012)
+    _cadre(ax, YLABEL[mesure], 2010, 2012)
     ax.set_xlim(2009.4, 2012.6)
     ax.set_xticks(annees)
     ax.set_ylim(top=ax.get_ylim()[1] * 1.06)
@@ -1726,7 +1755,8 @@ def fig_carburants_directe_totale(mesure: str = "md"):
 def _figure_carburants_directe_totale():
     d = _audit().sort_values(["rubrique", "annee"])
     vues = [(_lab("vue_md"), fig_carburants_directe_totale("md")),
-            (_lab("vue_pib"), fig_carburants_directe_totale("pib"))]
+            (_lab("vue_pib"), fig_carburants_directe_totale("pib")),
+            (_lab("vue_dep"), fig_carburants_directe_totale("dep"))]
     lb = _ligne_carburants()
     lb = lb[lb["annee"].isin([2010, 2011, 2012])]
     cles = {SERIE_AUDIT: list(d["source"]) + ["ins-cnat-2015"], SERIE_PARTS: list(lb["source"])}
@@ -1744,7 +1774,7 @@ COLS_BENEF = ["annee", "famille", "nature", "rubrique", "valeur", "unite",
 def fig_carburants_beneficiaires(mesure: str = "md"):
     figtools.apply_lang_font()
     d = _serie(SERIE_BENEF)
-    col = "valeur" if mesure == "md" else "part_de_la_ligne_pct"
+    col = "part_de_la_ligne_pct" if mesure == "struct" else "valeur"
     fig, ax = plt.subplots(figsize=(9.5, 5.0))
     annees = sorted(d["annee"].astype(int).unique())
     for a in annees:
@@ -1754,23 +1784,26 @@ def fig_carburants_beneficiaires(mesure: str = "md"):
             if r.empty or float(r.iloc[0][col]) == 0:
                 continue
             r = r.iloc[0]
-            v = float(r[col])
+            v = _rapporte(float(r[col]), a, mesure) if mesure == "pib" else float(r[col])
+            if v is None:
+                continue
             barre = ax.bar([a], [v], bottom=bas, width=0.7, color=couleur, hatch=hachure,
                            edgecolor="white", zorder=2)
             figtools.infobulle(barre[0], f"{a} · {ent} : {_nombre(r['valeur'])}{_unite('md')} "
                                          f"({_nombre(r['part_de_la_ligne_pct'])} %) — {r['document']}")
-            if mesure != "md" and v >= 6:
+            if mesure == "struct" and v >= 6:
                 ax.annotate(_nombre(v, 0), xy=(a, bas + v / 2), ha="center", va="center",
                             fontsize=7, bbox=dict(facecolor="white", edgecolor="none",
                                                   alpha=0.75, pad=0.6))
             bas += v
-        if mesure == "md":
-            ax.annotate(_nombre(bas, 0), xy=(a, bas), xytext=(0, 2), textcoords="offset points",
-                        ha="center", va="bottom", fontsize=7)
-    _cadre(ax, "md" if mesure == "md" else "pct_ligne", annees[0], annees[-1])
+        if mesure != "struct" and bas:
+            ax.annotate(_nombre(bas, 0 if mesure == "md" else 2), xy=(a, bas), xytext=(0, 2),
+                        textcoords="offset points", ha="center", va="bottom", fontsize=7)
+    _cadre(ax, {"md": "md", "pib": "pct_pib"}.get(mesure, "pct_ligne"), annees[0], annees[-1])
     ax.set_xticks(range(annees[0], annees[-1] + 1))
-    if mesure == "md":
-        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
+    if mesure != "struct":
+        if mesure == "md":
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
         ax.set_ylim(top=ax.get_ylim()[1] * 1.15)
     else:
         ax.set_ylim(0, 118)
@@ -1788,7 +1821,8 @@ def fig_carburants_beneficiaires(mesure: str = "md"):
 def _figure_carburants_beneficiaires():
     d = _serie(SERIE_BENEF).sort_values(["annee", "rubrique"])
     vues = [(_lab("vue_md"), fig_carburants_beneficiaires("md")),
-            (_lab("vue_ligne"), fig_carburants_beneficiaires("struct"))]
+            (_lab("vue_ligne"), fig_carburants_beneficiaires("struct")),
+            (_lab("vue_pib"), fig_carburants_beneficiaires("pib"))]
     return (vues, _table_simple(d, COLS_BENEF), {SERIE_BENEF: list(d["source"])},
             "fig_compensation_carburants_beneficiaires")
 
@@ -2506,6 +2540,8 @@ def _table_taxe():
 def _figure_taxe_unique():
     vues = [(_lab("vue_dhl"), fig_taxe_unique()),
             (_lab("vue_dhl_c"), fig_taxe_unique(constants=True))]
+    # Taux d'une taxe par hectolitre : un montant unitaire (« par hectolitre » n'est pas reconnu).
+    vues[0][1].denominateur_nature = "montant_individuel"
     return (vues, _table_taxe(), {SERIE_TAXE: tr.cles(tr.TAXE_UNIQUE, 4), **_cles_ipc()},
             "fig_compensation_taxe_unique")
 
@@ -2840,7 +2876,9 @@ def fig_pb_paye_par_produit(mesure: str = "md"):
             if not lignes or not lignes[0][2]:
                 continue
             _a, _p, v, cle, loc = lignes[0]
-            y = v if mesure == "md" else 100 * v / total
+            y = 100 * v / total if mesure == "struct" else _rapporte(v, a, mesure)
+            if y is None:
+                continue
             barre = ax.bar([a], [y], bottom=bas, width=0.78, color=couleur, hatch=hachure,
                            edgecolor="white", linewidth=0.6, zorder=2)
             figtools.infobulle(barre[0], f"{a} · {produit} : {_nombre(v)} MD "
@@ -2849,11 +2887,12 @@ def fig_pb_paye_par_produit(mesure: str = "md"):
         if mesure == "md":
             ax.annotate(_nombre(total, 0), xy=(a, bas), xytext=(0, 2), textcoords="offset points",
                         ha="center", va="bottom", fontsize=6.2, color=NOIR)
-    _cadre(ax, "md" if mesure == "md" else "pct_pb_cdc", annees[0], annees[-1])
+    _cadre(ax, {"md": "md", "pib": "pct_pib"}.get(mesure, "pct_pb_cdc"), annees[0], annees[-1])
     ax.set_xticks(annees)
     ax.tick_params(axis="x", labelsize=7)
-    if mesure == "md":
-        ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
+    if mesure != "struct":
+        if mesure == "md":
+            ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nombre(v, 0)))
         ax.set_ylim(0, ax.get_ylim()[1] * 1.08)
     else:
         ax.set_ylim(0, 100)
@@ -2875,7 +2914,8 @@ def _figure_pb_paye_par_produit():
                 _lab("c_localisation"): tr._CDC[a][1]} for a, t in tr.PB_TOTAL_CDC.items()]
     table = pd.DataFrame(lignes).sort_values([_lab("x"), _lab("c_MDT")], ascending=[True, False])
     vues = [(_lab("vue_md"), fig_pb_paye_par_produit("md")),
-            (_lab("vue_pb_cdc"), fig_pb_paye_par_produit("struct"))]
+            (_lab("vue_pb_cdc"), fig_pb_paye_par_produit("struct")),
+            (_lab("vue_pib"), fig_pb_paye_par_produit("pib"))]
     return (vues, table.reset_index(drop=True), {SERIE_PB_CDC: tr.cles(tr.PB_PAR_PRODUIT_CDC, 3)},
             "fig_compensation_pb_paye_par_produit")
 
@@ -2909,6 +2949,21 @@ FIGURES = {
     "lf_caisse_2005": _figure_lf_caisse_2005,
     "pb_paye_par_produit": _figure_pb_paye_par_produit,
 }
+# Figures exemptées de la règle des dénominateurs (`fig.denominateur_exempt`) : lecture de
+# documents ou comparaison interne, la charge rapportée au PIB et aux dépenses de l'État étant
+# tracée par @fig-compensation-longue-periode et @fig-compensation-par-poste.
+EXEMPTIONS = {
+    "prevu_realise": "prévu et réalisé : l'écart est rapporté au prévu ; la charge en % du PIB et "
+                     "des dépenses de l'État est dans fig-compensation-longue-periode",
+    "prevu_realise_postes": "prévu et réalisé par poste : écart rapporté au prévu ; les postes en "
+                            "% du PIB et des dépenses sont dans fig-compensation-par-poste",
+    "carburants_recettes": "met en regard deux montants de la même année (recettes pétrolières, "
+                           "subvention) ; la subvention rapportée est dans fig-compensation-par-poste",
+    "lf_caisse": "lecture du tableau des fonds spéciaux de la loi de finances (1987-1994) ; la "
+                 "charge rapportée est dans fig-compensation-longue-periode",
+    "lf_caisse_2005": "lecture du tableau B de la loi de finances (2005-2010) ; la charge rapportée "
+                      "est dans fig-compensation-longue-periode",
+}
 # Figures qui portent une vue en monnaie constante : la ligne « Source » ne dit pas « valeurs
 # courantes », la note de lecture donne la règle de déflation.
 AVEC_CONSTANTS = {"prix_pompe", "taxe_unique", "import_cession"}
@@ -2934,6 +2989,9 @@ def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
     provenance des séries est restreinte, le temps de l'appel, aux documents que la figure
     emploie (voir l'en-tête du module)."""
     vues, table, cles, slug = FIGURES[nom]()
+    if nom in EXEMPTIONS:
+        premiere = vues[0][1] if isinstance(vues, list) else vues
+        premiere.denominateur_exempt = EXEMPTIONS[nom]
     for sid, liste in cles.items():
         _declarer(sid, liste)
     figtools.figure_tabs(vues, table, *cles, slug=slug, caption=caption,

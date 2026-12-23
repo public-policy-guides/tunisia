@@ -120,6 +120,12 @@ _L = {
     "panneau_rec": {"fr": "2000-2021 : base 100 en 2000", "ar": "2000-2021: أساس 100 سنة 2000"},
     "y_niveaux": {"fr": "Dinars courants par mois (échelle logarithmique)",
                   "ar": "دنانير جارية شهرياً (سلّم لوغاريتمي)"},
+    "y_niveaux_reel": {"fr": "Dinars de {base} par mois", "ar": "بدينار سنة {base} شهرياً"},
+    "titre_niveaux_reel": {
+        "fr": "CNRPS : pension moyenne et salaire moyen des affiliés actifs, en dinars de {base}",
+        "ar": "الصندوق الوطني للتقاعد والحيطة الاجتماعية: معدّل الجراية ومعدّل الأجر، بدينار سنة {base}"},
+    "vue_courants": {"fr": "Dinars courants", "ar": "بالدينار الجاري"},
+    "vue_reel": {"fr": "Dinars de {base}", "ar": "بدينار سنة {base}"},
     "lg_pm": {"fr": "Pension moyenne, toutes natures (p̄)", "ar": "معدّل الجراية، بجميع الأصناف (p̄)"},
     "lg_sm": {"fr": "Salaire moyen des affiliés actifs (w̄)", "ar": "معدّل أجر المنخرطين النشيطين (w̄)"},
     "trou": {"fr": "1992-1999 :\naucune donnée", "ar": "1992-1999:\nلا معطيات"},
@@ -453,14 +459,34 @@ def fig_decomposition():
                                               {EST: "lg_est_2021"} if an[-1] == 2021 else None),
                loc="upper right", bbox_to_anchor=(0.99, 0.235), fontsize=8, frameon=False,
                title=ft(_lab("titre_lg_den")), title_fontsize=8)
+    # Indices et rapports (taux) : l'axe « Année » d'un panneau ne fait pas un agrégat.
+    fig.denominateur_nature = "taux"
     return fig
 
 
-def fig_niveaux():
-    """Pension moyenne et salaire moyen, dinars courants par mois, échelle logarithmique."""
+def vues_niveaux():
+    """Dinars courants (échelle logarithmique), puis dinars constants (échelle linéaire)."""
+    import dinars_constants as dc
+    vues = [(_lab("vue_courants"), fig_niveaux()),
+            (_lab("vue_reel").format(base=dc.ANNEE_BASE), fig_niveaux(reel=True))]
+    # Montants mensuels par personne ; l'unité de la série (taux, millions de dinars, dinars
+    # par mois…) n'en dit pas la nature.
+    vues[0][1].denominateur_nature = "montant_individuel"
+    return vues
+
+
+def fig_niveaux(reel: bool = False):
+    """Pension moyenne et salaire moyen, dinars courants par mois, échelle logarithmique ;
+    `reel` : en dinars constants de l'année de base du précis, échelle linéaire."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = {a: v for a, v in _donnees().items() if "pm" in v and "sm" in v}
+    if reel:
+        import dinars_constants as dc
+        ipc = dc.ipc()
+        d = {a: {**v, "pm": dc.en_dinars_constants(v["pm"], a, ipc),
+                 "sm": dc.en_dinars_constants(v["sm"], a, ipc)}
+             for a, v in d.items() if a in ipc}
     an = list(d)
     nat = [d[a]["nature"] for a in an]
 
@@ -473,12 +499,15 @@ def fig_niveaux():
         for k, c, dy in (("sm", BLEU, 7), ("pm", ORANGE, -13)):
             ax.annotate(f"{d[a][k]:,.0f}".replace(",", "\u202f"), (a, d[a][k]),
                         textcoords="offset points", xytext=(0, dy), ha="center", fontsize=8, color=c)
-    ax.set_yscale("log")
-    ax.set_yticks([50, 100, 200, 500, 1000, 2000])
+    if not reel:
+        ax.set_yscale("log")
+        ax.set_yticks([50, 100, 200, 500, 1000, 2000])
+        ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
+        ax.set_ylim(40, 3000)
+    else:
+        ax.set_ylim(0, None)
     ax.get_yaxis().set_major_formatter(matplotlib.ticker.FuncFormatter(
         lambda v, _: f"{v:,.0f}".replace(",", "\u202f")))
-    ax.yaxis.set_minor_formatter(matplotlib.ticker.NullFormatter())
-    ax.set_ylim(40, 3000)
     principale = ax.legend(handles=[
         Line2D([], [], color=BLEU, lw=2.2, label=ft(_lab("lg_sm"))),
         Line2D([], [], color=ORANGE, lw=2.2, label=ft(_lab("lg_pm")))],
@@ -487,8 +516,13 @@ def fig_niveaux():
     _legende_denominateur(ax, ft, "lower right", nat, {EST: "lg_est_2021"} if an[-1] == 2021 else None)
     _axe_annees(ax, an[-1], debut=1980, pas=5)
     ax.set_xlabel(ft(_lab("x")))
-    ax.set_ylabel(ft(_lab("y_niveaux")))
-    ax.set_title(ft(_lab("titre_niveaux")))
+    if reel:
+        import dinars_constants as dc
+        ax.set_ylabel(ft(_lab("y_niveaux_reel").format(base=dc.ANNEE_BASE)))
+        ax.set_title(ft(_lab("titre_niveaux_reel").format(base=dc.ANNEE_BASE)))
+    else:
+        ax.set_ylabel(ft(_lab("y_niveaux")))
+        ax.set_title(ft(_lab("titre_niveaux")))
     ax.grid(True, which="major", alpha=0.3)
     fig.tight_layout()
     return fig
