@@ -1,0 +1,135 @@
+# La dépense des ménages selon l'enquête budget-consommation {#sec-conso-enquete}
+
+L'enquête nationale sur le budget, la consommation et le niveau de vie des ménages (EBCNV) mesure ce que dépensent les ménages résidant en Tunisie, poste par poste, et la manière dont cette dépense se répartit entre eux. L'INS la conduit tous les cinq ans ; celle de 2021, tenue du 13 mars 2021 au 8 mars 2022, est la douzième depuis 1968 [@ins-ebcnv-2021-note-synthese, p. 3]. Elle est la source de la mesure officielle de la pauvreté et des inégalités, et des coefficients budgétaires qui pondèrent l'indice des prix à la consommation (@sec-conso-prix).
+
+Ce chapitre présente la dépense par personne et sa structure, de 2010 à 2021, sa répartition selon le niveau de vie, puis les seuils et les taux de pauvreté de 2005 à 2021 et l'indice de Gini. Toutes les valeurs viennent des publications de l'INS sur l'enquête de 2021 : la note de synthèse de février 2023 [@ins-ebcnv-2021-note-synthese], le communiqué de presse [@ins-ebcnv-2021-communique] et l'annexe 3, qui détaille la dépense par produit et par décile [@ins-ebcnv-2021-annexe3].
+
+::: {.callout-note title="Comment les montants sont lus dans ce chapitre"}
+Les dépenses par personne et les seuils de pauvreté sont des montants individuels : ils sont donnés en dinars courants, et en regard en dinars de 2025, calculés avec l'indice des prix à la consommation de l'INS (base 100 en 1970), prolongé en 2024 et 2025 par la variation de l'indice en base 2015 que relaie la BCT [@ins-annuaire-statistique; @bct-ra]. Les dinars de 2025 sont des valeurs calculées, non observées. L'INS publie ses propres taux de croissance en dinars courants ; ils sont repris tels quels.
+:::
+
+## Vue d'ensemble {#sec-conso-enquete-vue}
+
+- **La dépense annuelle moyenne par personne passe de 3 871 dinars en 2015 à 5 468 dinars en 2021** ; aux prix constants, l'INS la dit en « quasi-stagnation » sur la période [@ins-ebcnv-2021-note-synthese, p. 7].
+- **Le dixième le plus aisé dépense 9,6 fois plus par personne que le dixième le plus modeste en 2021** : 15 499 dinars contre 1 614 [@ins-ebcnv-2021-annexe3].
+- **Le taux de pauvreté remonte de 15,2 % en 2015 à 16,6 % en 2021**, après avoir baissé de 23,1 % en 2005 à 20,5 % en 2010 ; la pauvreté extrême reste à 2,9 % [@ins-ebcnv-2021-note-synthese, p. 10].
+- **L'indice de Gini de la dépense baisse de 36,5 à 35,3 %** de 2015 à 2021, baisse que l'INS attribue au seul Grand Tunis [@ins-ebcnv-2021-note-synthese, p. 13].
+
+La première section définit la dépense que mesure l'enquête et la distingue de la consommation des comptes de la nation (@sec-conso-enquete-concept) ; la deuxième en donne le niveau et la structure (@sec-conso-enquete-niveau) ; la troisième la répartition selon le niveau de vie et les régions (@sec-conso-enquete-repartition) ; la dernière la pauvreté et les inégalités (@sec-conso-pauvrete).
+
+## Ce que l'enquête mesure {#sec-conso-enquete-concept}
+
+L'enquête retient la dépense comme mesure du niveau de vie, faute de pouvoir recueillir directement auprès des ménages des revenus fiables : la dépense y sert de variable approchée du revenu [@ins-ebcnv-2021-note-synthese, p. 4]. Elle comprend les dépenses destinées à la consommation — achats, produits autoconsommés, valeur locative des logements occupés par leur propriétaire, biens et services reçus en nature, avantages en nature des salariés — et des dépenses non destinées à la consommation, comme les impôts non liés à une activité professionnelle et certains transferts d'argent [@ins-ebcnv-2021-note-synthese, pp. 4-5]. Les dépenses sont classées dans une nomenclature d'environ 1 400 postes, dérivée de la classification internationale des fonctions de consommation (COICOP), et regroupées en douze divisions. L'échantillon théorique compte 21 600 ménages, tirés dans le fichier du recensement de 2014 et stratifiés selon la région, le milieu et le taux de pauvreté de 2015 ; les entretiens sont répartis sur toute l'année pour tenir compte des saisons et des fêtes [@ins-ebcnv-2021-note-synthese, pp. 5-6].
+
+Cette dépense n'est pas la consommation finale des ménages des comptes de la nation (@sec-conso-menages). L'une est une moyenne par personne tirée d'un échantillon ; l'autre est un agrégat national établi par l'équilibre des ressources et des emplois de chaque produit, auquel l'enquête fournit des éléments [@ins-ebcnv-2021-note-synthese, p. 4]. Le classeur de l'annexe 3 range en outre dans la dépense, d'après ses libellés, des postes que la consommation finale exclut : remboursements d'emprunts, mêlés aux loyers dans le poste « loyer, remboursement, taxes et charges », et transferts en espèces [@ins-ebcnv-2021-annexe3]. Aucune publication de l'INS identifiée ne raccorde les deux mesures.
+
+Le « milieu urbain » et le « milieu rural » de la note de synthèse sont les milieux communal et non communal du recensement de 2014, dans le découpage communal d'avant 2016 [@ins-ebcnv-2021-note-synthese, p. 7, note 1].
+
+## Le niveau et la structure de la dépense, 2010-2021 {#sec-conso-enquete-niveau}
+
+**La dépense de consommation annuelle moyenne d'un ménage est de 20 328 dinars en 2021** : 22 152 dinars en milieu urbain, 16 065 dinars en milieu rural ; la médiane est de 16 627 dinars, et 64,1 % des ménages dépensent moins que la moyenne [@ins-ebcnv-2021-note-synthese, p. 7]. Par personne, la dépense passe de 3 871 dinars en 2015 à 5 468 dinars en 2021, soit +41,3 % en dinars courants et 5,9 % par an. En dinars de 2025, elle passe de 7 236 à 7 302 dinars, soit +0,9 % en six ans (@tbl-conso-quintiles) : c'est la « quasi-stagnation » que l'INS constate aux prix constants.
+
+La structure de la dépense change peu entre 2010 et 2015, puis davantage en 2021 (@tbl-conso-divisions). L'alimentation, première division, passe de 28,9 % de la dépense en 2015 à 30,1 % en 2021 ; l'INS l'attribue à la crise sanitaire, qui « a interrompu la baisse tendancielle de la part de ce poste », les restrictions de déplacement ayant reporté vers le domicile une partie de la dépense faite au dehors [@ins-ebcnv-2021-note-synthese, p. 8]. Le logement, l'électricité et l'eau reculent de 26,6 à 23,9 % ; le transport perd trois points (9,3 à 6,9 %), les vacances, restaurants et cafés un point ; la santé et l'hygiène gagnent un peu moins de deux points (9,4 à 11,1 %), que l'INS rattache à l'épidémie, dont le pic a coïncidé avec la collecte. L'habillement passe de 7,6 à 11,6 %.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import consommation as co
+print(co.table_divisions_md())
+print("\n: Dépense annuelle moyenne par personne et coefficients budgétaires par division, 2010, 2015 et 2021 (dinars courants par personne et par an ; % de la dépense totale) {#tbl-conso-divisions}")
+```
+
+Note : douze divisions de la nomenclature de l'enquête, proche de la COICOP. Les [coefficients budgétaires](#g-coefficient-budgetaire) sont la part de chaque division dans la dépense totale. Source : INS, note de synthèse, tableau 4, p. 9 [@ins-ebcnv-2021-note-synthese].
+
+Ces coefficients servent d'ordinaire à réviser les pondérations de l'indice des prix à la consommation. Ceux de 2021, marqués par la crise sanitaire, ne peuvent pas y servir, selon l'INS, qui annonce pour cette mise à jour une enquête complémentaire en 2023 [@ins-ebcnv-2021-note-synthese, p. 9].
+
+<!-- TODO (données) : résultats de l'enquête complémentaire de 2023 sur les coefficients budgétaires,
+     si l'INS les publie. -->
+
+## La dépense selon le niveau de vie et les régions, 2015-2021 {#sec-conso-enquete-repartition}
+
+L'annexe 3 de l'enquête donne la dépense par personne de chacun des dix déciles de la population, classée par dépense par personne croissante (@fig-conso-deciles) [@ins-ebcnv-2021-annexe3]. **En 2021, le premier décile dépense 1 614 dinars par personne et par an, le dernier 15 499 dinars**, soit 9,6 fois plus ; le neuvième décile, à 8 043 dinars, dépense à peine plus de la moitié du dixième. La moyenne nationale, 5 468 dinars, n'est dépassée qu'à partir du huitième décile.
+
+```{python}
+#| label: fig-conso-deciles
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import consommation as co
+import figtools
+figtools.figure_tabs(
+    co.vues_deciles(), co.table_deciles(), "conso-ebcnv-2021-deciles",
+    slug="fig_conso_deciles",
+    caption="Dépense annuelle moyenne par personne selon le décile de dépense par personne, 2021 (dinars courants par personne et par an, et structure en %)",
+    note_lecture=(
+        "Déciles de la population classée par dépense annuelle par personne croissante : D1 réunit le "
+        "dixième le plus modeste. Premier onglet : dépense totale par personne de chaque décile ; le "
+        "trait pointillé est la moyenne nationale. Second onglet : part de quatre groupes de divisions "
+        "dans la dépense de chaque décile, calculée sur l'annexe 3 ; « Ens. » est l'ensemble de la "
+        "population. Valeurs du classeur en millimes, converties en dinars."))
+```
+
+**La structure de la dépense change avec le niveau de vie.** L'alimentation représente 35,6 % de la dépense du premier décile et 28,5 % de celle du dixième ; le transport 3,4 % de la première et 10,2 % de la seconde (calcul sur l'annexe 3) [@ins-ebcnv-2021-annexe3]. Le logement, l'eau et l'énergie pèsent un peu moins de 30 % de la dépense du premier décile et un peu moins d'un quart de celle du dixième.
+
+La note de synthèse donne la dépense par [quintile](#g-quintile-niveau-de-vie) en 2015 et en 2021 (@tbl-conso-quintiles). La dépense du premier quintile croît de 6,3 % par an en dinars courants, celle du cinquième de 5,5 % : selon l'INS, les disparités « ont relativement diminué », le dernier quintile restant cinq fois plus dépensier par personne que le premier et étant celui dont la dépense croît le moins [@ins-ebcnv-2021-note-synthese, p. 8]. En dinars de 2025, la dépense du premier quintile passe de 2 602 à 2 689 dinars, celle du cinquième baisse de 15 979 à 15 713 dinars.
+
+```{python}
+#| echo: false
+#| output: asis
+print(co.table_quintiles_md())
+print("\n: Dépense annuelle moyenne par personne selon le quintile, le milieu et la région, 2015 et 2021 (dinars courants et dinars de 2025 par personne et par an) {#tbl-conso-quintiles}")
+```
+
+Note : quintiles de la population classée par dépense par personne. Dinars de 2025 : valeurs calculées avec l'indice des prix à la consommation (base 100 en 1970, prolongé par l'indice en base 2015), non observées. Croissance annuelle moyenne : taux publiés par l'INS, en dinars courants. Source : INS, note de synthèse, tableaux 1 à 3, pp. 7-8 [@ins-ebcnv-2021-note-synthese].
+
+Entre régions, l'écart est d'un à presque deux : en 2021, la dépense par personne est de 6 874 dinars dans le Grand Tunis et de 6 130 dinars au Centre-Est, de 4 493 dinars au Nord-Ouest et de 3 614 dinars au Centre-Ouest [@ins-ebcnv-2021-note-synthese, p. 8]. Le Nord-Ouest et le Sud-Ouest ont la croissance la plus forte depuis 2015 (8,9 et 7,9 % par an en dinars courants), le Grand Tunis la plus faible (4,4 %), seule région où la dépense baisse en dinars de 2025 (9 930 à 9 179 dinars). En milieu rural, la dépense par personne croît de 7,7 % par an, contre 5,5 % en milieu urbain.
+
+## La pauvreté et les inégalités, 2005-2021 {#sec-conso-pauvrete}
+
+L'INS mesure la pauvreté monétaire par la dépense de consommation. Le *seuil de pauvreté* est le niveau de consommation par habitant en deçà duquel une personne est tenue pour pauvre ; le *taux de pauvreté*, ou incidence, est la part de la population dont la dépense par habitant est inférieure à ce seuil [@ins-ebcnv-2021-note-synthese, p. 9]. Un seuil distinct est fixé pour chaque milieu, urbain et rural, selon les modes de consommation et le coût de la vie ; le taux national agrège les taux des deux milieux. L'INS publie aussi un seuil et un taux de pauvreté *extrême*. Les seuils de 2021 ne sont pas réestimés : ce sont ceux de l'enquête de 2015, « actualisés par les indices de prix à la consommation entre les deux périodes » [@ins-ebcnv-2021-note-synthese, p. 10].
+
+<!-- TODO (terminologue) : entrées « seuil de pauvreté », « taux de pauvreté », « pauvreté extrême »,
+     « indice de Gini » au glossaire, puis ancres #g- dans ce paragraphe. -->
+
+```{python}
+#| echo: false
+#| output: asis
+print(co.table_seuils_md())
+print("\n: Seuils de pauvreté et de pauvreté extrême, 2005-2021 (dinars courants et dinars de 2025 par habitant et par an) {#tbl-conso-seuils}")
+```
+
+Note : dinars de 2025 calculés avec l'indice des prix à la consommation (base 100 en 1970, prolongé par l'indice en base 2015), valeurs non observées. Source : INS, note de synthèse, tableau 5, p. 10 [@ins-ebcnv-2021-note-synthese].
+
+Le seuil de pauvreté national passe de 1 706 dinars par habitant en 2015 à 2 536 dinars en 2021, soit +48,7 % en dinars courants (@tbl-conso-seuils), quand l'indice général des prix à la consommation monte de 40,0 % sur la même période [@ins-annuaire-statistique]. La note de synthèse ne précise pas quels indices de prix ont servi à l'actualisation ; elle renvoie à une méthode de la Commission économique des Nations unies pour l'Amérique latine et les Caraïbes (CEPALC) [@ins-ebcnv-2021-note-synthese, p. 10, note 2]. En dinars de 2025, le seuil national passe ainsi de 3 189 à 3 386 dinars.
+
+```{python}
+#| label: fig-conso-pauvrete
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import consommation as co
+import figtools
+figtools.figure_tabs(
+    co.vues_pauvrete(), co.table_pauvrete(), "conso-ebcnv-note-synthese",
+    slug="fig_conso_pauvrete",
+    caption="Taux de pauvreté et de pauvreté extrême, Tunisie, milieux et grandes régions, 2005, 2010, 2015 et 2021 (% de la population)",
+    note_lecture=(
+        "Part de la population dont la dépense de consommation par habitant est inférieure au seuil "
+        "de pauvreté de son milieu. Quatre enquêtes, à cinq ou six ans d'intervalle : les segments "
+        "relient des points d'enquête, sans valeur intermédiaire observée. Les seuils de 2021 sont "
+        "ceux de 2015 actualisés par les prix. Second onglet : taux de pauvreté des sept grandes "
+        "régions de l'INS."))
+```
+
+**Le taux de pauvreté baisse de 23,1 % en 2005 à 20,5 % en 2010 et à 15,2 % en 2015, puis remonte à 16,6 % en 2021** (@fig-conso-pauvrete) [@ins-ebcnv-2021-note-synthese, p. 10]. La hausse est urbaine : le taux passe de 10,1 à 12,7 % en milieu urbain, et baisse de 26,0 à 24,8 % en milieu rural. Le taux de pauvreté extrême, de 7,4 % en 2005 et de 6,0 % en 2010, est de 2,9 % en 2015 comme en 2021. L'INS donne aussi un taux de 13,8 % pour 2019, estimé sur un panel de ménages de l'enquête de 2015 revisités en 2018 et 2019, dont la dépense n'a pas été relevée mais estimée par une méthode économétrique ; cette estimation ne permet pas de calculer la pauvreté extrême, et la figure ne la retient pas.
+
+Les régions s'écartent nettement (@fig-conso-pauvrete, second onglet). En 2021, le taux de pauvreté est de 4,7 % dans le Grand Tunis et de 37,0 % au Centre-Ouest, en hausse depuis 30,8 % en 2015 ; le Nord-Ouest est la seule région où il baisse sensiblement, de 28,4 à 22,5 % [@ins-ebcnv-2021-note-synthese, p. 11]. Selon la catégorie socioprofessionnelle du chef de ménage, il va de 5,1 % chez les patrons des petits métiers de l'industrie et 5,4 % chez les retraités à 31,9 % chez les ouvriers agricoles et 41,3 % chez les chômeurs ; les personnes vivant dans un ménage dont le chef est ouvrier non agricole forment 22,2 % de la population et 32,7 % des pauvres [@ins-ebcnv-2021-note-synthese, p. 12]. Selon l'instruction du chef de ménage, il va de 23,5 % (aucune instruction) à 5,1 % (niveau universitaire).
+
+**L'indice de Gini de la dépense par personne baisse de 36,5 % en 2015 à 35,3 % en 2021** [@ins-ebcnv-2021-note-synthese, p. 13]. L'INS attribue cette baisse entièrement au Grand Tunis, où l'indice passe de 35,6 à 30,4 %, en raison de la baisse, pendant la crise sanitaire, de certaines dépenses des ménages les plus aisés (transports, voyages, loisirs, biens durables) ; dans toutes les autres régions, écrit-il, « les inégalités auraient légèrement augmenté ».
+
+L'enquête renseigne enfin l'affiliation aux caisses de sécurité sociale et la couverture maladie. En 2021, 18,1 % des pauvres sont affiliés à la Caisse nationale de sécurité sociale (CNSS) ou à la Caisse nationale de retraite et de prévoyance sociale (CNRPS), contre 40,5 % des non-pauvres ; la part couverte par une assurance ou une aide médicale est presque la même (79,0 et 78,7 %), mais 17,6 % des pauvres couverts relèvent de l'aide médicale gratuite et 39,5 % de l'aide médicale à tarif réduit, contre 6,0 et 20,1 % des non-pauvres [@ins-ebcnv-2021-note-synthese, pp. 13-14]. Ces dispositifs relèvent du volume sur la santé.
+
+<!-- TODO (données) : enquêtes de 1975 à 2005 (dépense par personne, coefficients budgétaires,
+     pauvreté selon les méthodes successives de l'INS) : absentes de tunisia-data ; résultats de 2010
+     et 2015 par décile ; annexe 2 (structure détaillée) au-delà du poste logement. -->
