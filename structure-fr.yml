@@ -658,10 +658,15 @@ parties:
   volumes:
   - slug: echanges
     titre: Les échanges extérieurs
-    resume: Exportations et importations selon les comptes nationaux, la douane et la balance des
-      paiements, périmètres déclarés. Ce volume, une ébauche, n'existe pour l'instant qu'en français.
+    resume: Le commerce de marchandises selon la douane, les comptes nationaux et la balance des
+      paiements, régime général et régime off shore ; la balance des paiements de 1965 à 2024, le
+      solde courant et les envois de fonds ; le reste du monde dans les comptes. Ce volume n'existe
+      pour l'instant qu'en français.
     chapitres:
     - index.qmd
+    - _commerce.qmd
+    - _balance_paiements.qmd
+    - _reste_du_monde.qmd
     annexes:
     - _glossaire.qmd
     adjacent_topics:
