@@ -1,0 +1,47 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : budget-desagregation-nature, denominateurs-depenses-etat-pib
+# sources (citation) : @minfin-repartition-depenses-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Dépenses d'équipement de l'État réalisées, en % des dépenses de l'État hors dette et en % du PIB, 1986-2025, et en millions de dinars courants
+Année,Équipement (MD courants),Dépenses de l'État hors dette (MD),"Part des dépenses hors dette (%, calculée)",PIB retenu (MD),Source et base du PIB,"Part du PIB (%, calculée)"
+1986,989.8,2395.0,41.3,7160.4,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),13.82
+1987,769.7,2316.6,33.2,8035.3,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),9.58
+1988,834.5,2603.3,32.1,8660.6,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),9.64
+1989,853.2,2969.8,28.7,9589.8,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),8.9
+1990,900.5,3181.8,28.3,10815.7,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),8.33
+1991,1084.6,3514.0,30.9,12028.8,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983 présumée (aucune série de base connue avant 1992 dans l'entrepôt),9.02
+1992,1041.6,3656.4,28.5,13705.9,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983,7.6
+1993,1195.9,4014.2,29.8,14662.9,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983,8.16
+1994,1223.9,4276.6,28.6,15813.8,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983,7.74
+1995,1311.8,4584.2,28.6,17051.8,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983,7.69
+1996,1437.5,4858.3,29.6,19066.2,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1983,7.54
+1997,1463.0,5292.7,27.6,22943.9,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,6.38
+1998,1584.5,5607.9,28.3,24827.6,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,6.38
+1999,1894.5,6165.3,30.7,27215.9,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,6.96
+2000,2097.0,6638.0,31.6,29433.4,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,7.12
+2001,2351.6,7205.2,32.6,31746.4,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,7.41
+2002,2339.8,7515.8,31.1,32112.0,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; non rattachée (valeur propre au ministère),7.29
+2003,2405.1,7931.5,30.3,34630.0,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; non rattachée (valeur propre au ministère),6.95
+2004,2550.8,8527.8,29.9,37601.2,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; non rattachée (valeur propre au ministère),6.78
+2005,2525.7,9191.4,27.5,41871.0,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,6.03
+2006,2646.1,9973.9,26.5,45756.2,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,5.78
+2007,2793.7,11166.1,25.0,49874.2,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,5.6
+2008,3315.0,12791.8,25.9,55296.6,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,5.99
+2009,4013.7,14174.5,28.3,58883.3,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; base 1997,6.82
+2010,4302.2,14267.4,30.2,66139.7,"pib-courant-par-base (INS, classeur du 15 août 2021, base 2015 rétropolée) ; base 2015",6.5
+2011,4729.4,17143.3,27.6,67747.3,"pib-courant-par-base (INS, classeur du 15 août 2021, base 2015 rétropolée) ; base 2015",6.98
+2012,4765.9,19141.9,24.9,73895.4,"pib-courant-par-base (INS, classeur du 15 août 2021, base 2015 rétropolée) ; base 2015",6.45
+2013,4392.6,22011.6,20.0,79096.6,"pib-courant-par-base (INS, classeur du 15 août 2021, base 2015 rétropolée) ; base 2015",5.55
+2014,4791.7,22452.7,21.3,85345.7,"pib-courant-par-base (INS, classeur du 15 août 2021, base 2015 rétropolée) ; base 2015",5.61
+2015,4798.9,22248.5,21.6,89802.2,"pib-courant-par-base (INS, édition 2015-2020) ; base 2015",5.34
+2016,5421.6,24112.7,22.5,95286.9,"pib-courant-par-base (INS, édition 2015-2020) ; base 2015",5.69
+2017,5729.7,27286.7,21.0,102011.5,"pib-courant-par-base (INS, édition 2017-2021) ; base 2015",5.62
+2018,5944.5,29822.5,19.9,112985.5,"pib-courant-par-base (INS, édition 2018-2022) ; base 2015",5.26
+2019,6157.9,32672.9,18.8,122969.3,"pib-courant-par-base (INS, édition 2019-2023) ; base 2015",5.01
+2020,7207.3,37702.9,19.1,119502.1,"pib-courant-par-base (INS, édition 2020-2024) ; base 2015",6.03
+2021,8680.1,40234.1,21.6,131544.6,"pib-courant-par-base (INS, édition 2021-2025) ; base 2015",6.6
+2022,8281.5,46219.2,17.9,139444.5,"pib-courant-par-base (INS, édition 2021-2025) ; base 2015",5.94
+2023,9147.0,48622.6,18.8,149793.6,"pib-courant-par-base (INS, édition 2021-2025) ; base 2015",6.11
+2024,9874.1,51180.6,19.3,159852.7,"pib-courant-par-base (INS, édition 2021-2025) ; base 2015",6.18
+2025,9704.4,52495.0,18.5,172614.0,pib-minfin (déficit en dinars ÷ déficit en points de PIB) ; non rattachée (valeur propre au ministère),5.62

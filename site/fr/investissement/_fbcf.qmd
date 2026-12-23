@@ -1,0 +1,133 @@
+# La formation brute de capital fixe {#sec-invest-fbcf}
+
+La formation brute de capital fixe (FBCF) est, dans les comptes de la nation, l'opération P.51g [@ins-cnat-2015] : les acquisitions de biens durables — bâtiments, ouvrages, équipements — que les unités résidentes affectent à la production, comptées « brutes », c'est-à-dire avant déduction de l'usure du capital.
+<!-- TODO (documentaliste) : citer la définition de la FBCF dans la présentation du SCNT97 de l'INS (clé ins-scnt97-presentation), page à relever. -->
+Elle mesure l'investissement de toute l'économie, qu'il soit le fait d'une société privée, d'une [entreprise publique](#g-entreprises-publiques), d'un ménage qui bâtit son logement ou d'une administration qui équipe une école. Ce chapitre en donne le niveau et la composition : sur longue période d'abord, de 1974 à 2024, puis par secteur institutionnel, par branche et, pour les administrations publiques, par domaine.
+
+::: {.callout-note title="Comment les séries sont lues dans ce chapitre"}
+Deux sources se partagent le chapitre. La **série rétrospective de la Banque centrale de Tunisie** (BCT) donne le produit intérieur brut ([PIB](#g-pib)) et la FBCF de 1974 à 2024 ; elle relaie les comptes de l'Institut national de la statistique (INS) en **accolant ses bases sans les raccorder** : base 1983 pour 1992-1996, base 1997 pour 1997-2009, base 2015 pour 2010-2022 ; avant 1992 et après 2022, la base reproduite n'est pas établie [@bct-stat-comptes-nation]. Les **Comptes de la nation de l'INS** donnent la ventilation fine, en deux bases jamais chaînées, base 1997 (années 2005 à 2017) et base 2015 (années 2015 à 2025) ; pour chaque année et chaque base, le chiffre retenu est celui de l'édition la plus récente qui l'imprime [@ins-cnat-2015]. Tous les montants sont en millions de dinars courants (MD). Un rapport à la FBCF ou au PIB est calculé ici, numérateur et dénominateur pris la même année dans la même source, donc dans la même base.
+:::
+
+## Vue d'ensemble {#sec-invest-fbcf-vue}
+
+L'investissement tunisien se lit en trois temps. Il culmine au début des années 1980, avec une FBCF égale à 34,0 % du PIB en 1982 ; il se replie à 20,6 % en 1988, oscille ensuite entre 21 et 28 % jusqu'en 2010, puis décroît presque sans interruption pour tomber à 15,8 % en 2020 et 15,2 % en 2024 [@bct-stat-comptes-nation].
+
+- **Un taux d'investissement divisé par deux en quarante ans.** Le rapport de la FBCF au PIB passe de 34,0 % en 1982 à 15,2 % en 2024 ; les changements de base le déplacent sans l'expliquer, puisque le recul le plus fort, de 26,0 % en 2010 à 15,8 % en 2020, se produit à l'intérieur d'une même base (@sec-invest-taux).
+- **Les sociétés non financières font environ deux cinquièmes de l'investissement.** En 2023, elles investissent 9 929,2 MD sur 23 537,3, soit 42,2 % ; les administrations publiques 5 346,0 MD (22,7 %), les entreprises individuelles 3 892,5 MD, les ménages pour leur logement 3 838,0 MD [@ins-cnat-2015] (@sec-invest-secteurs).
+- **Les entreprises publiques portent un peu plus du quart de l'investissement des sociétés non financières** : de 24,0 % à 31,5 % selon les années de la base 2015 (@sec-invest-entreprises-publiques).
+- **Le logement et les « autres services marchands » dominent la ventilation par branche** : en 2025, les autres services marchands, logement compris, représentent 32,7 % de la FBCF, dont 16,3 points pour le seul logement (@sec-invest-branches).
+
+Le chapitre suit cet ordre : le taux d'investissement sur longue période et la part de chaque agent (@sec-invest-taux) ; la FBCF par secteur institutionnel, 2005-2025 (@sec-invest-secteurs), et la place des entreprises publiques (@sec-invest-entreprises-publiques) ; la FBCF par branche (@sec-invest-branches) ; celle des administrations publiques par domaine (@sec-invest-apu-domaine). L'investissement de l'État, du budget d'équipement à la FBCF, fait l'objet du chapitre suivant (@sec-invest-etat).
+
+## Le taux d'investissement, 1974-2024 (BCT, bases de l'INS accolées) {#sec-invest-taux}
+
+Le taux d'investissement rapporte la FBCF de l'année au PIB de la même année, l'un et l'autre aux prix courants. La série de la BCT permet de le suivre sur un demi-siècle, au prix d'une précaution : chaque segment reproduit une base différente de l'INS, et ni les niveaux ni les taux ne se raccordent exactement d'un segment à l'autre [@bct-stat-comptes-nation].
+
+```{python}
+#| label: fig-invest-taux
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import investissement as inv
+import figtools
+figtools.figure_tabs(
+    inv.vues_taux(), inv.table_taux(), "bct-pib-emplois-long",
+    slug="fig_invest_taux",
+    caption="Taux d'investissement (FBCF en % du PIB aux prix courants), 1974-2024, et part de chaque agent dans la FBCF, 1974-2005",
+    note_lecture=(
+        "Numérateur : FBCF de l'année ; dénominateur : PIB aux prix courants de la même année, tous deux "
+        "lus dans la série rétrospective de la BCT, qui relaie l'INS ; le rapport est calculé. Les bandes de "
+        "fond marquent la base de l'INS reproduite : non établie avant 1992 et après 2022, base 1983 "
+        "(1992-1996), base 1997 (1997-2009), base 2015 (2010-2022). Les segments ne sont pas raccordés. "
+        "Second onglet : part des entreprises, de l'administration et des ménages dans la FBCF totale, "
+        "1974-2005 ; les trois composantes publiées ne somment pas exactement au total, et l'administration "
+        "manque en 1988 et 1991."))
+```
+
+**Le sommet du début des années 1980.** Le taux d'investissement monte de 20,7 % en 1974 à 31,0 % en 1978, puis à 34,0 % en 1982, son maximum sur la période ; la FBCF passe dans le même temps de 321,0 à 1 635,0 MD (@fig-invest-taux) [@bct-stat-comptes-nation]. La décrue est ensuite rapide : 26,8 % en 1985, 21,6 % en 1987, 20,6 % en 1988, point bas de la décennie.
+
+**Entre 1989 et 2010**, le taux remonte et se stabilise : 24,4 % en 1990, 28,1 % en 1993, entre 23,2 et 25,3 % de 1995 à 2002, puis un creux à 21,4 % en 2005 et une remontée à 26,0 % en 2010. Les années de changement de base, 1997 (base 1983 puis base 1997) et 2010 (base 1997 puis base 2015), ne se raccordent pas à l'année qui précède : la variation de ces deux années mêle le mouvement de l'investissement et l'effet du changement de base, que la source ne sépare pas.
+
+**Depuis 2010**, la baisse est continue à l'intérieur de la base 2015 : 23,1 % en 2011, 21,0 % en 2015, 19,4 % en 2019, puis 15,8 % en 2020, année où la FBCF recule de 23 898,7 à 18 935,8 MD. Elle ne retrouve pas son niveau relatif ensuite : 16,3 % en 2022, 15,2 % en 2024, alors que la FBCF en dinars courants dépasse en 2024 (24 302,2 MD) son niveau de 2019 [@bct-stat-comptes-nation].
+
+**La part des agents, 1974-2005.** De 1974 à 2005, la BCT ventile la FBCF entre entreprises, administration et ménages [@bct-stat-comptes-nation]. De 1974 à 1982, les trois composantes somment exactement au total : les entreprises en font de 64,0 à 70,6 %, l'administration de 14,3 à 19,2 %, les ménages de 13,6 à 16,8 %. De 1990 à 1996, la somme boucle de nouveau ; les entreprises font de 58,6 à 66,2 %, l'administration de 18,9 à 25,7 %, les ménages de 14,8 à 17,3 % (@fig-invest-taux, second onglet). Les autres années, la ventilation publiée ne forme pas toujours une partition : les trois composantes dépassent le total de 4 à 12 % de 1983 à 1986, n'en font que 93 à 95 % de 1997 à 2005, et l'administration manque en 1988 et 1991. Deux épisodes y placent les ménages bien au-dessus de leur niveau habituel, de 24,1 à 30,9 % de 1983 à 1989 et de 25,7 à 25,8 % de 2003 à 2005 ; en 2003, la part des entreprises tombe de 57,7 à 46,6 % quand la FBCF totale reste stable (8 147,7 puis 8 100,7 MD), ce qui désigne un changement de classement plutôt qu'un mouvement de l'investissement. La source n'explique ni ces écarts ni ces épisodes ; la ventilation par agent se lit donc en ordre de grandeur.
+<!-- RECHERCHE r-invest-agents-2003 : rupture de classement entre entreprises et ménages en 2003 dans la ventilation de la FBCF de la BCT, et écart des composantes au total (fiche à créer, voir docs/notes/backlog-investissement.md) -->
+
+## La FBCF par secteur institutionnel, 2005-2025 (INS, bases 1997 et 2015) {#sec-invest-secteurs}
+
+Les comptes de la nation ventilent la FBCF par secteur institutionnel : les sociétés non financières, qu'elles soient publiques ou privées ; les entreprises individuelles ; les institutions financières ; les administrations publiques, avec leurs trois sous-secteurs, administration centrale, collectivités locales et organismes de sécurité sociale ; enfin les ménages, pour leur seul logement [@ins-cnat-2015]. La @fig-invest-secteurs donne cette ventilation de 2005 à 2025, en deux segments que l'INS ne raccorde pas : la base 1997 jusqu'en 2017, la base 2015 depuis 2015.
+
+```{python}
+#| label: fig-invest-secteurs
+#| echo: false
+#| output: asis
+figtools.figure_tabs(
+    inv.vues_fbcf(), inv.table_fbcf(), "cnat-fbcf",
+    slug="fig_invest_secteurs",
+    caption="FBCF par secteur institutionnel, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants, part de chaque secteur en base 2015 et part du PIB",
+    note_lecture=(
+        "Chaque année est lue dans l'édition la plus récente qui l'imprime, base par base. Les années "
+        "2015 à 2017, publiées dans les deux bases, montrent l'écart de niveau entre elles. Second onglet : "
+        "part de chaque secteur dans la FBCF totale de la base 2015, calculée. Troisième onglet : FBCF de "
+        "chaque secteur rapportée au PIB aux prix courants de la même base (INS), base 1997 de 2005 à "
+        "2017, base 2015 de 2015 à 2025, calculée. 2024 est semi-définitif, 2025 provisoire."))
+```
+
+**Deux bases, deux niveaux.** Pour 2015, la base 1997 compte 16 808,8 MD de FBCF, la base 2015 en compte 18 841,8, soit 12,1 % de plus ; l'écart vient surtout des entreprises (9 839,0 contre 10 878,4 MD) et des administrations publiques (3 981,5 contre 4 622,0 MD) [@ins-cnat-2015]. Les deux segments de la @fig-invest-secteurs ne se mettent donc pas bout à bout.
+
+**En base 1997, 2005-2017.** La FBCF passe de 8 981,2 MD en 2005 à 15 502,5 en 2010, recule à 14 096,0 en 2011, puis remonte lentement à 18 138,7 en 2017 [@ins-cnat-2015]. La baisse de 2011 porte sur les entreprises (de 10 022,2 à 8 006,7 MD) ; les administrations publiques et les ménages continuent d'investir davantage (3 197,2 et 2 892,0 MD).
+
+**En base 2015, 2015-2025.** La FBCF des sociétés non financières passe de 8 016,9 MD en 2015 à 10 536,7 en 2019, tombe à 7 079,3 en 2020 et atteint 11 338,6 en 2025 ; celle des administrations publiques varie de 4 622,0 à 6 190,7 MD (2024), sans le creux de 2020 (5 479,1 MD) ; celle des ménages pour leur logement passe de 3 341,3 à 4 266,0 MD en 2019, tombe à 2 700,1 en 2020 et revient à 4 306,4 en 2025 [@ins-cnat-2015]. L'année 2020 frappe donc l'investissement marchand et le logement, non celui des administrations, dont la part dans la FBCF monte de 20,8 % en 2019 à 28,9 % en 2020.
+
+Dans les administrations publiques, l'administration centrale fait l'essentiel : 4 899,2 MD sur 5 346,0 en 2023, contre 436,0 MD pour les collectivités locales et 10,8 MD pour les organismes de sécurité sociale [@ins-cnat-2015]. Les collectivités locales et leurs ressources sont exposées au volume [« Les finances locales »](../finances_locales/index.html).
+
+### Les entreprises publiques dans la FBCF des sociétés non financières {#sec-invest-entreprises-publiques}
+
+L'INS sépare, dans les sociétés non financières, les entreprises publiques des sociétés privées [@ins-cnat-2015]. Le @tbl-invest-entreprises-publiques en donne les montants dans les deux bases.
+
+```{python}
+#| echo: false
+#| output: asis
+print(inv.table_entreprises_publiques())
+print("\n: FBCF des sociétés non financières, dont entreprises publiques et sociétés privées, base 1997 (2005-2017) et base 2015 (2015-2025), années choisies (millions de dinars courants ; pour chaque année, l'édition la plus récente qui l'imprime) {#tbl-invest-entreprises-publiques}")
+```
+
+Source : comptes de la nation [@ins-cnat-2015]. La part des entreprises publiques est calculée.
+
+**En base 1997**, les entreprises publiques font 38,5 % de la FBCF des sociétés non financières en 2005, puis environ un tiers de 2010 à 2017. **En base 2015**, leur part est plus basse, de 24,0 % (2016) à 31,5 % (2021) ; leur FBCF passe de 2 306,7 MD en 2015 à 3 179,4 MD en 2025 [@ins-cnat-2015]. En 2021, la part monte parce que l'investissement des sociétés privées recule (4 894,9 MD, contre 7 902,5 en 2019), non parce que celui des entreprises publiques progresse fortement. Leurs comptes, entreprise par entreprise, et les concours que l'État leur apporte sont exposés au volume [« Les entreprises publiques »](../entreprises_publiques/index.html).
+
+## La FBCF par branche, 2015-2025 (INS, base 2015) {#sec-invest-branches}
+
+L'INS ventile aussi la FBCF par branche d'activité de l'investisseur, en dix-neuf branches marchandes et un agrégat des activités non marchandes, égal à la FBCF des administrations publiques [@ins-cnat-2015].
+
+```{python}
+#| echo: false
+#| output: asis
+print(inv.table_branches())
+print("\n: FBCF par branche, base 2015, années choisies, 2015-2025 (millions de dinars courants ; pour chaque année, l'édition la plus récente qui l'imprime ; 2025 provisoire) {#tbl-invest-branches}")
+```
+
+Source : comptes de la nation [@ins-cnat-2015]. La part en 2025 est calculée ; « dont logement » est compris dans les autres services marchands.
+
+**Le logement pèse plus que l'industrie manufacturière entière.** En 2025, le logement représente 4 306,4 MD, soit 16,3 % de la FBCF ; les sept branches manufacturières, des industries agro-alimentaires aux industries diverses, raffinage compris, en font 3 244,3 MD ensemble [@ins-cnat-2015]. Le montant du logement par branche est égal, chaque année, à la FBCF des ménages pour leur logement de la @sec-invest-secteurs. L'investissement des ménages dans leur logement est traité au volume [« Le logement »](../logement/index.html).
+
+**Le transport ne retrouve pas son niveau de 2015.** La FBCF du transport et de l'entreposage passe de 1 861,5 MD en 2015 et 1 900,0 en 2019 à 744,7 en 2020, et n'est encore que de 1 006,8 MD en 2025 ; celle de l'hébergement et de la restauration, de 470,0 MD en 2019 à 278,6 en 2025 [@ins-cnat-2015]. L'extraction de pétrole et de gaz naturel reste la première branche industrielle par l'investissement, avec 1 762,8 MD en 2025 ; les branches de l'énergie sont détaillées au volume [« L'énergie »](../energie/index.html).
+
+Les tableaux de la base 1997 portent la même ventilation sous une autre nomenclature, codée, et l'INS ne publie pas de table de passage entre les deux ; aucune série par branche ne se suit donc d'une base à l'autre.
+
+## La FBCF des administrations publiques par domaine, 2015-2023 (INS, base 2015) {#sec-invest-apu-domaine}
+
+L'INS ventile la formation brute de capital fixe des administrations publiques par domaine : les branches marchandes où elles investissent, et les équipements collectifs — éducation et formation, santé, assainissement, urbanisme, social et culturel, services administratifs divers [@ins-cnat-2015].
+
+```{python}
+#| echo: false
+#| output: asis
+print(inv.table_apu_domaine())
+print("\n: FBCF des administrations publiques par domaine, base 2015, 2015-2023 (millions de dinars courants ; pour chaque année, l'édition la plus récente qui l'imprime) {#tbl-invest-apu-domaine}")
+```
+
+Source : comptes de la nation [@ins-cnat-2015].
+
+Le total de ce tableau est la FBCF des trois sous-secteurs des administrations publiques, administration centrale, collectivités locales et sécurité sociale. Les montants de l'État seul, et leur rapport aux dépenses d'équipement du budget, sont au chapitre suivant (@sec-invest-etat).
+
+<!-- TODO (rédacteur) : FBCF par produit (bâtiment, travaux publics, matériel de transport, autres équipements) : non relevée dans tunisia-data (la série cnat-fbcf ne lit que les tableaux par secteur, branche, entreprises par branche et APU par domaine). Backlog : docs/notes/backlog-investissement.md. -->

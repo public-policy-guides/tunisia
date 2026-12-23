@@ -635,10 +635,13 @@ parties:
 # Leur place définitive suivra le plan A (par les comptes) : voir docs/notes/portage-precis.md.
   - slug: investissement
     titre: L'investissement
-    resume: La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce
-      volume, une ébauche, n'existe pour l'instant qu'en français.
+    resume: La formation brute de capital fixe, 1974-2025, par secteur, par branche et par domaine, et
+      l'investissement de l'État, du budget d'équipement à la FBCF. Ce volume n'existe pour l'instant
+      qu'en français.
     chapitres:
     - index.qmd
+    - _fbcf.qmd
+    - _etat.qmd
     annexes:
     - _glossaire.qmd
     adjacent_topics:
