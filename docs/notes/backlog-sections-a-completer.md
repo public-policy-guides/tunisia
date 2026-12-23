@@ -74,6 +74,21 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   retraites (planchers, limite de calcul, niveaux CNRPS : vue en dinars de 2025 ; ratios actifs/pensionnés = taux).
   Restent : `part_population` (lacune population), D2 (synthese soldes, cadre endettement), ar (copies plus anciennes des
   modules : à resynchroniser depuis fr), compensation, fiscalite, education, marche_travail, entreprises publiques (29).
+- **23/12 nuit — annexes racine fr** (rendu /tmp/rendu/annexes.log) : socle #32 (`fig.denominateur_budgetaire =
+  False` : agrégat déclaré non budgétaire, p. ex. « recettes/dépenses » de la balance des paiements). `figtools` :
+  dénominateur `pib_long` (PIB courant publié accolé base par base, 1961-, `pib-courant-enchaine` « accolee »).
+  annexe-budget-etat : recettes fiscales + composition en % des recettes de l'État ; missions exécutées, missions
+  votées, chapitres en % des dépenses / du budget et du PIB ; service de la dette en % PIB ; recettes totales en % PIB
+  et en % des dépenses hors dette (taux de couverture) ; série longue des dépenses exemptée (dénominateur lui-même ;
+  % PIB = fig-bud-pib). annexe-comptes-nation : TOF et TRE en % PIB. annexe-dette-publique : échéancier (service
+  réalisé, encours) en % du PIB en dollars (PIB ÷ cours moyen `change-dinar` — approximation pour un encours),
+  effet de change, dette intérieure/extérieure, garanties en % PIB ; mur d'échéances par créancier exempté (années
+  projetées). series-longues : lois de règlement (gestions calendaires 1961-) et recettes BCT en % de `pib_long`
+  (exemptées pour la part de l'État : recettes et paiements de l'État eux-mêmes), balance des paiements en % PIB et
+  non budgétaire, Protectorat exempté (pas de PIB en francs). a_juger : frises exemptées ; cours de change `taux` ;
+  diplômés, licenciements, médecins conventionnés `effectif` ; parkings `montant_individuel`.
+  Reste fr après ce lot : part_etat des figures de dette et de soldes (TOF, dette ×4, inflation_canaux, cadre
+  endettement, synthèse soldes) = **D2** ; part_population (lacune série). ar : chantier à part (backlog-edition-ar).
 - **23/12 soir** : lot des 6 volumes rendu et commité (f11ded4b1, PR #64) ; S1314 : légendes en clés brutes
   corrigées ; décompositions du taux d'équilibre (retraites) déclarées `taux` ; 2 PNG orphelins de retraites retirés.
   Lot 3 (rendu /tmp/rendu/lot3.log) :

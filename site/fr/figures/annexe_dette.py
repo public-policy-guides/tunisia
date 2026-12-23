@@ -134,11 +134,43 @@ def _trace_encours(df: pd.DataFrame):
     return fig
 
 
+_L["y_pct_pib"] = {"fr": "en % du PIB", "ar": "٪ من الناتج المحلي الإجمالي"}
+_L["v_service_pib"] = {"fr": "service réalisé, en % du PIB", "ar": "الخدمة المنجزة، ٪ من الناتج"}
+_L["v_encours_pib"] = {"fr": "encours, en % du PIB", "ar": "الأصل القائم، ٪ من الناتج"}
+_L["v_pib"] = {"fr": "en % du PIB", "ar": "٪ من الناتج المحلي الإجمالي"}
+
+
+def _pib_musd() -> dict[int, float]:
+    """PIB en millions de dollars : PIB nominal (base 2015, `figtools.denominateur`) divisé par
+    le cours moyen annuel du dinar (`change-dinar`, dinars par dollar). Pour un encours de fin
+    d'année, le cours moyen n'est qu'une approximation du cours de fin d'année."""
+    pib = figtools.denominateur("pib")
+    cours = {int(r.annee): float(r.dinar_par_usd)
+             for r in figtools.series(SERIE_CHANGE).itertuples() if r.dinar_par_usd == r.dinar_par_usd}
+    return {a: v / cours[a] for a, v in pib.items() if a in cours}
+
+
+def _en_pib(d: pd.DataFrame, cols, pib: dict[int, float]) -> pd.DataFrame:
+    d = d[d["annee"].isin(pib)].copy()
+    for c in cols:
+        d[c] = [100 * v / pib[int(a)] for a, v in zip(d["annee"], d[c])]
+    return d
+
+
 def vues_echeancier():
     df = _data()
+    pib = _pib_musd()
+    reel = _en_pib(df[df["statut"] == "réalisé"],
+                   ["principal_MUSD", "interets_MUSD", "encours_MUSD"], pib)
+    service_pib = _trace_service(reel)
+    service_pib.axes[0].set_ylabel(_ft("y_pct_pib"))
+    encours_pib = _trace_encours(reel)
+    encours_pib.axes[0].set_ylabel(_ft("y_pct_pib"))
     return [
         (_lab("v_service"), _trace_service(df)),
         (_lab("v_encours"), _trace_encours(df)),
+        (_lab("v_service_pib"), service_pib),
+        (_lab("v_encours_pib"), encours_pib),
     ]
 
 
@@ -187,6 +219,7 @@ _L["l_effet_change"] = {"fr": "effet de change", "ar": "أثر الصرف"}
 _L["l_effet_volume"] = {"fr": "effet de volume (emprunt net)", "ar": "أثر الحجم"}
 _L["l_variation_enc"] = {"fr": "variation de l'encours", "ar": "تغيّر الأصل القائم"}
 _L["y_mdt"] = {"fr": "millions de dinars", "ar": "مليون دينار"}
+_L["v_md"] = {"fr": "en millions de dinars", "ar": "بملايين الدنانير"}
 
 
 def fig_devises():
@@ -228,10 +261,17 @@ def table_devises() -> pd.DataFrame:
     return figtools.series(SERIE_DEVISES).round(1)
 
 
-def fig_effet_change():
+def vues_effet_change():
+    return [(_lab("v_md"), fig_effet_change()), (_lab("v_pib"), fig_effet_change(pib=True))]
+
+
+def fig_effet_change(pib: bool = False):
     d = figtools.series(SERIE_FX).copy()
     d["annee"] = d["annee"].astype(int)
     d = d.sort_values("annee")
+    if pib:
+        d = _en_pib(d, ["effet_change_MDT", "effet_volume_MDT", "variation_MDT"],
+                    figtools.denominateur("pib")).reset_index(drop=True)
     fig, ax = plt.subplots(figsize=(9.0, 5.0))
     ec, ev = d["effet_change_MDT"], d["effet_volume_MDT"]
     # Empilement séparé côté positif et négatif (effet-change et effet-volume peuvent être de signes
@@ -252,7 +292,7 @@ def fig_effet_change():
     ax.axhline(0, color="black", lw=0.8)
     ax.set_xticks(d["annee"])
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_mdt"))
+    ax.set_ylabel(_ft("y_pct_pib") if pib else _ft("y_mdt"))
     ax.legend(fontsize=9, loc="best")
     ax.grid(alpha=0.25, axis="y")
     _axe_annees(ax)
@@ -421,8 +461,12 @@ def _trace_etat_parts(d: pd.DataFrame):
 
 def vues_dette_interieure():
     d = _etat_ie()
+    niveaux_pib = _trace_etat_niveaux(
+        _en_pib(d, ["etat_interieur_MDT", "etat_exterieur_MDT"], figtools.denominateur("pib")))
+    niveaux_pib.axes[0].set_ylabel(_ft("y_pct_pib"))
     return [(_lab("v_niveaux"), _trace_etat_niveaux(d)),
-            (_lab("v_parts"), _trace_etat_parts(d))]
+            (_lab("v_parts"), _trace_etat_parts(d)),
+            (_lab("v_pib"), niveaux_pib)]
 
 
 def table_dette_interieure() -> pd.DataFrame:
@@ -438,20 +482,30 @@ _L["l_g_interieur"] = {"fr": "garanti intérieur", "ar": "مضمون داخلي"
 _L["l_g_exterieur"] = {"fr": "garanti extérieur", "ar": "مضمون خارجي"}
 
 
-def fig_garanties_encours():
-    """Encours de dette garantie par l'État, intérieur + extérieur, en stock de fin d'année."""
+def vues_garanties_encours():
+    return [(_lab("v_md"), fig_garanties_encours()),
+            (_lab("v_pib"), fig_garanties_encours(pib=True))]
+
+
+def fig_garanties_encours(pib: bool = False):
+    """Encours de dette garantie par l'État, intérieur + extérieur, en stock de fin d'année ;
+    `pib` : rapporté au PIB (base 2015)."""
     d = figtools.series(SERIE_GARANTIES)
     d = d[(d["grandeur"].isin(["encours_interieur", "encours_exterieur"]))
           & (d["portee"] == "année")].copy()
     d["annee"] = d["annee"].astype(int)
     d = d.drop_duplicates(["grandeur", "annee"])
     piv = d.pivot_table(index="annee", columns="grandeur", values="valeur").sort_index()
+    if pib:
+        den = figtools.denominateur("pib")
+        piv = piv[[int(a) in den for a in piv.index]]
+        piv = piv.apply(lambda col: [100 * v / den[int(a)] for a, v in zip(piv.index, col)])
     fig, ax = plt.subplots(figsize=(9.0, 5.0))
     ax.bar(piv.index, piv["encours_interieur"], color="#1f4e79", label=_ft("l_g_interieur"))
     ax.bar(piv.index, piv["encours_exterieur"], bottom=piv["encours_interieur"],
            color="#c0392b", label=_ft("l_g_exterieur"))
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_mdt"))
+    ax.set_ylabel(_ft("y_pct_pib") if pib else _ft("y_mdt"))
     ax.grid(alpha=0.25, axis="y")
     ax.legend(fontsize=9, loc="upper left")
     _axe_annees(ax)
@@ -520,6 +574,12 @@ def table_liquidite() -> pd.DataFrame:
 def table_echeancier() -> pd.DataFrame:
     d = _data()[["annee", "encours_MUSD", "principal_MUSD", "interets_MUSD",
                  "service_MUSD", "statut"]].copy()
+    pib = _pib_musd()
+    d["pib_MUSD"] = [round(pib[a], 1) if a in pib else None for a in d["annee"]]
+    for c in ("encours_MUSD", "service_MUSD"):
+        d[c.replace("_MUSD", "_pct_pib")] = [
+            round(100 * v / pib[a], 2) if a in pib and st == "réalisé" else None
+            for a, v, st in zip(d["annee"], d[c], d["statut"])]
     return d.round(1)
 
 
@@ -538,6 +598,13 @@ def _nom(c: str) -> str:
 
 
 def fig_creanciers():
+    fig = _fig_creanciers()
+    fig.denominateur_exempt = ("échéancier contractuel par créancier : années surtout projetées, "
+                               "sans PIB ; total rapporté au PIB dans fig-dette-echeancier")
+    return fig
+
+
+def _fig_creanciers():
     d = _creanciers_fenetre()
     totaux = d.groupby("creancier")["service_MUSD"].sum().sort_values(ascending=False)
     tete = list(totaux.head(N_CREANCIERS).index)

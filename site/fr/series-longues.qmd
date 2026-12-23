@@ -190,7 +190,7 @@ La gestion `{python} NEUF` ne dure que neuf mois, comme l'imprime sa loi de règ
 #| output: asis
 import figtools
 figtools.figure_tabs(
-    sl.fig_reglement(), sl.table_reglement(), sl.S_REGL,
+    sl.vues_reglement(), sl.table_reglement(), sl.S_REGL, "pib-courant-enchaine",
     slug="fig_sl_reglement",
     caption=(f"Recouvrements et paiements du budget de l'État arrêtés par les lois de règlement, "
              f"gestions {G0} à {G1}, et paiements du titre II à partir de {T2_0}"),
@@ -200,7 +200,10 @@ figtools.figure_tabs(
         "présentation, et les segments ne se raccordent pas. Les paiements du titre II additionnent "
         "ceux de ses sections I et II, imprimés par la même loi. L'axe des abscisses suit les "
         "gestions dans l'ordre des lois, sans durée : la gestion de neuf mois y occupe une place "
-        "comme les autres. Millions de dinars courants, montants imprimés divisés par un million."),
+        "comme les autres. Millions de dinars courants, montants imprimés divisés par un million. "
+        "La seconde vue rapporte les gestions calendaires de douze mois (1961 et suivantes) au PIB "
+        "courant publié de l'année, valeurs accolées base par base sans rétropolation ; les "
+        "exercices à cheval et la gestion de neuf mois de 1960 n'y figurent pas."),
 )
 ```
 
@@ -234,7 +237,7 @@ Quatre ruptures de présentation se lisent dans les éditions successives :
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    sl.vues_recettes(), sl.table_recettes(), sl.S_REC, sl.S_REC_CTL,
+    sl.vues_recettes(), sl.table_recettes(), sl.S_REC, sl.S_REC_CTL, "pib-courant-enchaine",
     slug="fig_sl_recettes", colonnes_table=sl.COLONNES_RECETTES,
     caption=(f"Recettes ordinaires de l'État par catégorie, exercices {R['premier_exercice']} à "
              f"{R['dernier_exercice']}, d'après les rapports annuels de la Banque centrale, en "
@@ -244,7 +247,9 @@ figtools.figure_tabs(
         "d'un même exercice peuvent venir d'éditions différentes : ils ne s'additionnent pas, et le "
         "total est celui qu'imprime une édition. Les traits pointillés verticaux marquent l'entrée "
         "des monopoles au budget général et la sortie des budgets annexes du tableau. Un total "
-        "absent est un total que l'édition retenue n'imprime pas ou qu'elle rend illisible."),
+        "absent est un total que l'édition retenue n'imprime pas ou qu'elle rend illisible. La "
+        "troisième vue rapporte le total et les recettes fiscales des exercices de douze mois au "
+        "PIB courant publié de l'année (valeurs accolées base par base, sans rétropolation)."),
 )
 ```
 
@@ -287,7 +292,7 @@ Cette présentation est antérieure à la cinquième édition du manuel de la ba
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    sl.fig_bdp(), sl.table_bdp(), sl.S_BDP, sl.S_BDP_CTL, sl.S_BDP_RAC,
+    sl.vues_bdp(), sl.table_bdp(), sl.S_BDP, sl.S_BDP_CTL, sl.S_BDP_RAC, "pib-courant-enchaine",
     slug="fig_sl_bdp",
     caption=(f"Principaux soldes de la balance des paiements, {B['premiere_annee']} à "
              f"{B['derniere_annee']}, d'après les rapports annuels de la Banque centrale, en "
@@ -296,7 +301,8 @@ figtools.figure_tabs(
         "Les traits pleins sont les grands soldes (paiements courants, mouvements de capitaux, "
         "solde général) ; les tirets, les composantes des paiements courants. Chaque année est lue "
         "dans l'édition la plus récente du rapport annuel qui la publie. Un solde négatif est un "
-        "déficit."),
+        "déficit. La seconde vue rapporte les soldes au PIB courant publié de l'année (valeurs "
+        "accolées base par base, sans rétropolation : un changement de base reste une rupture)."),
 )
 ```
 

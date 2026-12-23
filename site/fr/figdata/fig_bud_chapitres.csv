@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-10
-# séries (tunisia_data) : budget-chapitres-paye
-# sources (citation) : @mizaniatouna-boost
-# fiches : 
-# méthode/hypothèses : 
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : budget-chapitres-paye, denominateurs-depenses-etat-pib
+# sources (citation) : @mizaniatouna-boost; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
 # note : Les dépenses payées de l'État par chapitre (ministère), 2008-2014
 annee,chapitre,chapitre_source,paye_MDT,vote_lf_MDT
 2008,Dette Publique,51 Dette Publique,3371.9,0.0

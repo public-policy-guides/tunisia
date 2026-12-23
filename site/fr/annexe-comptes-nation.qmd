@@ -138,13 +138,14 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../scripts")
 from figures import annexe_comptes_nation as acn
 import figtools
 figtools.figure_tabs(
-    acn.vues_tof(), acn.table_tof(), "cnat-tof",
+    acn.vues_tof(), acn.table_tof(), "cnat-tof", "denominateurs-depenses-etat-pib",
     slug="fig_cn_tof",
     caption="Solde des créances et dettes par secteur institutionnel, 2015-2025 (millions de dinars courants, base 2015)",
     note_lecture=(
         "Un solde négatif est un besoin de financement couvert par l'endettement net ; un solde positif, "
         "une capacité de financement placée. L'onglet « Données » donne aussi la somme des quatre "
-        "secteurs et le solde imprimé pour le reste du monde, qui lui est égal à l'arrondi près."))
+        "secteurs et le solde imprimé pour le reste du monde, qui lui est égal à l'arrondi près. La "
+        "seconde vue rapporte les soldes au PIB de l'année (base 2015)."))
 ```
 
 Les administrations publiques ont un besoin de financement chaque année, de 2 512,4 millions de dinars en 2015 à 10 709,9 en 2022 ; les sociétés financières et les ménages ont une capacité de financement chaque année. Les sociétés non financières passent d'un besoin de 10 210,9 en 2018 à une capacité en 2023 et 2024. La somme des quatre secteurs est égale, à 0,1 près, au solde imprimé pour le reste du monde : c'est l'endettement net de la nation envers l'extérieur [@ins-cnat-2015].
@@ -156,12 +157,13 @@ Le tableau des ressources et des emplois (TRE) équilibre, pour chaque produit, 
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    acn.vues_tre(), acn.table_tre(), "cnat-tre",
+    acn.vues_tre(), acn.table_tre(), "cnat-tre", "denominateurs-depenses-etat-pib",
     slug="fig_cn_tre",
     caption="Emplois de l'ensemble des produits dans le tableau des ressources et des emplois, 2015-2025 (millions de dinars courants, base 2015)",
     note_lecture=(
         "Chaque groupe de barres donne, pour une année, les cinq emplois des produits ; leur somme est "
-        "égale au total des ressources, donné dans l'onglet « Données »."))
+        "égale au total des ressources, donné dans l'onglet « Données ». La seconde vue les rapporte au PIB "
+        "de l'année (base 2015)."))
 ```
 
 Le total des ressources de l'ensemble des produits passe de 302 072,2 millions de dinars en 2021 à 405 862,4 en 2025 (compte provisoire) [@ins-cnat-2015]. Les deux tableaux sont lus dans les PDF de l'INS et contrôlés à l'arrondi de la publication : pour le TOF, égalité des créances et des dettes par instrument et raccord du solde avec la capacité de financement des comptes de secteur ; pour le TRE, ressources égales aux emplois par produit, 3 496 contrôles satisfaits sur 3 507, les autres écarts étant listés.

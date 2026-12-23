@@ -124,8 +124,10 @@ Le nombre de diplômés du secteur public passe d'environ 40 000 en 2003-2004 à
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import fig_educ_depense as fd, fig_educ_superieur_diplomes as fs
+_vues = fs.vues()
+_vues[0][1].denominateur_nature = "effectif"   # diplômés
 fd.onglets(
-    fs.vues(), "fig_educ_superieur_diplomes",
+    _vues, "fig_educ_superieur_diplomes",
     caption=("Diplômés de fin d'études de l'enseignement supérieur (secteur public) et part des "
              "femmes, année universitaire 2001-02 à 2022-23"),
     source=("Source : [@ins-annuaire-statistique], tableau des diplômés de fin d'études par filières "

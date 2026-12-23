@@ -1,11 +1,11 @@
 {
  "#resultats": {
-  "_budgets.qmd": "8e9dda02b1010b756b277530a38b0628e87e2093",
-  "_histoire.qmd": "dbe5b482fdb2495d7278adda308a661322a5f616",
-  "_impots_activite.qmd": "a1ff75764556172d99eca7e648dd96e4084fbcda",
-  "_impots_immeubles.qmd": "80b9f8e8fe48e9e5ffc4f03a6ed986257c447fea",
-  "_taxes_redevances.qmd": "3d6f96b25e5d79e3bfd777f1c32e0b2e98fce8a6",
-  "_transferts.qmd": "cecd9a3de1f16d1548ba576c70fe8cd5d1c46a72"
+  "_budgets.qmd": "2a3ddc233a2930f7e2e9752f7bcd39fcc18bfc7c",
+  "_histoire.qmd": "dfd058f22576d97cac672990c2e5335a41c0f11c",
+  "_impots_activite.qmd": "5e81042fc8ac0e97c28e0f7678e3b16708777918",
+  "_impots_immeubles.qmd": "b7718cb4c99a5ec22e3d13d4d09371e9c5585546",
+  "_taxes_redevances.qmd": "dea7ca3cae6966adad056fb3a86e53d5024ffce9",
+  "_transferts.qmd": "6315f82d54f9dea812aec856d89d240c65da4e51"
  },
  "_budgets.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
@@ -34,7 +34,7 @@
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
   "scripts/couverture_comptes.py": "d8913c419ef28d880e29c7d9a55d3a84fba4dede",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/libelles_comptes.py": "f8d257551fdbdd864115602ba76c66d792f974bc",
   "scripts/passage_comptes.py": "7f8d2a797e20490dd68e1b0d77b9052bdba43b11",
   "scripts/reconstruire_comptes.py": "de7f36ef05f3c4166d9d1bcbcc1d0a6610e03c50",
@@ -75,7 +75,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/population-milieu-communal-recensements.csv": "54b5b3a126733c0551e1221ee0578d71fa63170f",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/finances_locales/figdata/fig_fl_hist_population.csv": "s1:1b04c1503fc8bf0709f9f922c68028f8a5602d4a",
   "site/fr/finances_locales/figdata/fig_fl_hist_population.csv.yml": "s1:7f19a0fa4171656a564a5febab0c5912937311e2",
   "site/fr/finances_locales/figures/population.py": "d397d8266216dd0e4c1774abb4ec95e4cce1241c"
@@ -106,7 +106,7 @@
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/finances_locales/figdata/fig_fl_activite_rendement.csv": "s1:10f5c0ce5acaf58c92736bb6d62f7c63ca7233b0",
   "site/fr/finances_locales/figdata/fig_fl_activite_rendement.csv.yml": "s1:7154b06170bf092e2b5ed09e8499ac931e2d4e67",
@@ -122,7 +122,7 @@
   "site/fr/finances_locales/figdata/fig_fl_tib_prix_reference.csv.yml": "s1:0178d8017139978678010a73c320d2258605452d",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv": "s1:3a01f27972c56f185adb0770e49a19117acb761c",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv.yml": "s1:b2515a7672754d60efbaf3682d0ae1264a4b14d4",
-  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d",
+  "site/fr/finances_locales/figures/baremes.py": "9bb1e50c2df56bd619c5e38b934fb5f3af36d5cc",
   "site/fr/finances_locales/figures/finances_locales.py": "97342b8090c751432f9b03a064fb6d835170c73a",
   "site/fr/finances_locales/references.json": "96605fcba6df4cbb5bf551e67d29fd6314378b39"
  },
@@ -152,7 +152,7 @@
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/finances_locales/figdata/fig_fl_immeubles_rendement.csv": "s1:308bc4aa09f48e52803cad2974e3129a7ac3fb1c",
   "site/fr/finances_locales/figdata/fig_fl_immeubles_rendement.csv.yml": "s1:7154b06170bf092e2b5ed09e8499ac931e2d4e67",
@@ -170,7 +170,7 @@
   "site/fr/finances_locales/figdata/fig_fl_tib_recouvrement.csv.yml": "s1:309493010b5d626f618d8eac1fc65ba1c8c7cdb9",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv": "s1:3a01f27972c56f185adb0770e49a19117acb761c",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv.yml": "s1:b2515a7672754d60efbaf3682d0ae1264a4b14d4",
-  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d",
+  "site/fr/finances_locales/figures/baremes.py": "9bb1e50c2df56bd619c5e38b934fb5f3af36d5cc",
   "site/fr/finances_locales/figures/finances_locales.py": "97342b8090c751432f9b03a064fb6d835170c73a",
   "site/fr/finances_locales/references.json": "96605fcba6df4cbb5bf551e67d29fd6314378b39"
  },
@@ -189,7 +189,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/finances_locales/figdata/fig_fl_parkings.csv": "s1:6d3fcf0f9d7460895e436858c99cf509cc18346a",
   "site/fr/finances_locales/figdata/fig_fl_parkings.csv.yml": "s1:b163745e381be138dc3949a4fa8f5a08c5d1909c",
@@ -203,7 +203,7 @@
   "site/fr/finances_locales/figdata/fig_fl_tib_prix_reference.csv.yml": "s1:0178d8017139978678010a73c320d2258605452d",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv": "s1:3a01f27972c56f185adb0770e49a19117acb761c",
   "site/fr/finances_locales/figdata/fig_fl_tnb_tarif.csv.yml": "s1:b2515a7672754d60efbaf3682d0ae1264a4b14d4",
-  "site/fr/finances_locales/figures/baremes.py": "8e2b8b684bc7971eb435d390906f0b5d5fe1793d",
+  "site/fr/finances_locales/figures/baremes.py": "9bb1e50c2df56bd619c5e38b934fb5f3af36d5cc",
   "site/fr/finances_locales/references.json": "96605fcba6df4cbb5bf551e67d29fd6314378b39"
  },
  "_transferts.qmd": {
@@ -225,7 +225,7 @@
   "docs/notes/relecture-entreprises-publiques/recettes.json": "ba765c84c94ba4309e35fbf357f1cd40dfd26e6d",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/encadres-comptes/transferts-collectivites.md": "5aa72776d7e1821adbdd200c41ad835f918c6046",
   "site/fr/finances_locales/figdata/fig_fl_cpscl.csv": "s1:bfa59dac019bfe712f0b176d0ffdb4f88475c916",
   "site/fr/finances_locales/figdata/fig_fl_cpscl.csv.yml": "s1:0f364a159558cd3a66f4519c3ad2b06809a2ab59",

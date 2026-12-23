@@ -1,11 +1,12 @@
 {
  "#resultats": {
-  "_balance_paiements.qmd": "c730e8d8391391b4d0549d2e901520f4e72cba1d",
-  "_commerce.qmd": "b12a547d1609e04620502864459c24cb3fd252ab",
+  "_balance_paiements.qmd": "a043f2a75233157106e5a68943d1d99a8a4b900f",
+  "_commerce.qmd": "5d46038e82e78d3ea1ee0497e84b11e0f82e9b3d",
   "_reste_du_monde.qmd": "9da6ac0990b022cd6de87f6d9df1a8c245b223c6"
  },
  "_balance_paiements.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/change-dinar.csv": "af6c66cb300a0037120e54edde22ffbefc6da1c1",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
@@ -13,7 +14,7 @@
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/echanges/figdata/fig_echanges_change.csv": "s1:50c217ecfd803e627add40ba1782290ab439805b",
   "site/fr/echanges/figdata/fig_echanges_change.csv.yml": "s1:3a6f9288978b7fcda5c065a0837cb2ba8d6956a3",
   "site/fr/echanges/figdata/fig_echanges_envois.csv": "s1:45d38ac7bbc337ba1c540de1dcc3aca967a5e19f",
@@ -29,13 +30,14 @@
  },
  "_commerce.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/echanges-rapprochement.csv": "655d4482681bd2bb6b91166977c71ad5627f47e2",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/echanges/figdata/fig_echanges_familles.csv": "s1:4bc7f73ea1305c19e4a93c7dfbf3a1a8818c67ea",
   "site/fr/echanges/figdata/fig_echanges_familles.csv.yml": "s1:749bdee3cfa104acc2d7d65f4d4df94eb11682b1",
   "site/fr/echanges/figdata/fig_echanges_regimes.csv": "s1:b13d593767a332fa5b860503cbf13d51b659ed47",

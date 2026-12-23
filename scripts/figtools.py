@@ -56,6 +56,13 @@ set_denominateurs({
     "recettes_etat": lambda: {
         int(a): float(v) for a, v in series("budget-recettes-totales")[
             ["annee", "recettes_totales_MDT"]].dropna().itertuples(index=False)},
+    # PIB courant publié sur longue période (1961-), valeurs accolées base par base sans
+    # rétropolation (`pib-courant-enchaine`, variante « accolee ») : pour les séries antérieures
+    # à 1986, que le PIB en base 2015 ne couvre pas. Les changements de base y restent des ruptures.
+    "pib_long": lambda: {
+        int(a): float(v) for a, v, var in series("pib-courant-enchaine")[
+            ["annee", "pib_MD", "variante"]].dropna(subset=["pib_MD"]).itertuples(index=False)
+        if var == "accolee"},
 }, autres_series=(
     # Séries qui ne servent que de dénominateur ou de déflateur dans les figures : leur titre
     # (« dépenses de l'État », « indice des prix ») ne dit rien de la nature de la figure.

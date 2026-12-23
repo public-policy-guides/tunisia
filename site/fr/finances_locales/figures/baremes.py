@@ -915,6 +915,7 @@ def figure_parkings(caption: str) -> None:
     """`fig-fl-parkings` : dinars courants en escalier, dinars constants par année."""
     figtools.figure_escalier(
         SERIE_PARKINGS, courbes_parkings(), slug="fig_fl_parkings", caption=caption, fin=FIN,
+        denominateur_nature="montant_individuel",  # contribution par place de stationnement
         constants=True, base=BASE, ipc=dinars_constants.ipc(),
         series_ipc=dinars_constants.SERIES_IPC, ylabel=_m("parkings_axe"),
         ylabel_constants=_m("parkings_axe_constant", base=BASE), ncol=2,

@@ -21,8 +21,10 @@ Une frise donne d'un coup d'œil les périodes du chapitre et, pour chaque règl
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import tva as fig_tva
 import figtools
+_fig = fig_tva.fig_frise()
+_fig.denominateur_exempt = "frise chronologique (schéma des réformes, sans grandeur)"
 figtools.figure_tabs(
-    fig_tva.fig_frise(), fig_tva.table_frise(), fig_tva.FRISE,
+    _fig, fig_tva.table_frise(), fig_tva.FRISE,
     slug="fig_tva_frise",
     caption="Les réformes de la TVA, 1988-2026 : périodes du chapitre, naissance des dispositifs et ruptures désignées par les registres",
     note_lecture=(
