@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : depenses-fiscales-par-rapport
-# sources (citation) : @gbo-depenses-fiscales; @minfin-depenses-fiscales-plf2022; @minfin-depenses-fiscales-plf2023; @minfin-recettes-fiscales; @ins-cnat-2015
-# fiches : 
-# méthode/hypothèses : Une lecture par rapport, sans chaînage : les rapports se révisent et n'ont pas le même périmètre (médicaments et engrais exclus à partir du rapport pour 2024). Les rapports pour 2022 et 2023 ne sont connus que par leur total d'introduction. Les parts sont calculées ici ; celles qu'imprime chaque rapport, sans dire son dénominateur, sont données à côté.
-# note : النفقات الجبائية حسب السنة المالية وحسب الضريبة، تقريراً تلو تقرير: السنوات المالية من 2017 إلى 2023، استناداً إلى التقارير المرفقة بمشاريع قوانين المالية للسنوات من 2021 إلى 2025
+# المصادر (للاستشهاد) : @gbo-depenses-fiscales; @minfin-depenses-fiscales-plf2022; @minfin-depenses-fiscales-plf2023; @minfin-recettes-fiscales; @ins-cnat-2015
+# البطاقات : 
+# المنهجية/الفرضيات : Une lecture par rapport, sans chaînage : les rapports se révisent et n'ont pas le même périmètre (médicaments et engrais exclus à partir du rapport pour 2024). Les rapports pour 2022 et 2023 ne sont connus que par leur total d'introduction. Les parts sont calculées ici ; celles qu'imprime chaque rapport, sans dire son dénominateur, sont données à côté.
+# ملاحظة : النفقات الجبائية حسب السنة المالية وحسب الضريبة، تقريراً تلو تقرير: السنوات المالية من 2017 إلى 2023، استناداً إلى التقارير المرفقة بمشاريع قوانين المالية للسنوات من 2021 إلى 2025
 Rapport annexé au projet de loi de finances pour,Exercice,Périmètre,Droit de consommation (MD),Taxe sur la valeur ajoutée (MD),Droits de douane (MD),Impôt sur les sociétés (MD),Impôt sur le revenu (MD),Total (MD),Recettes fiscales de l'État (MD),"Total, % des recettes fiscales (calculé)",% des ressources fiscales imprimé par le rapport,PIB (MD),Base du PIB,"Total, % du PIB (calculé)",% du PIB imprimé par le rapport
 2021,2017,médicaments et engrais comptés,1454.1,1326.4,382.3,559.8,65.3,3787.8,21186.5,17.88,,102011.5,"base 2015, non rétropolée",3.71,
 2021,2018,médicaments et engrais comptés,1806.4,1616.8,834.8,551.2,73.5,4882.7,24503.3,19.93,,112985.5,"base 2015, non rétropolée",4.32,

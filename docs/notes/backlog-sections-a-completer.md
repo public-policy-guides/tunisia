@@ -17,7 +17,15 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
 1. **Synthèse** (_apu, _prelevements, _soldes_dette, _depense_fonction, _redistribution, _recoupements, _etat_art) — livré (PR #58, 22/12) ; `_depense_fonction` et `_redistribution` restent en ébauche.
 2. **Energie / industrie / logement** : plan fait ; découpage industrie et logement fait (non commité, 22/12) ; énergie faite ; livré ensemble (PR #60, 22/12). Reports : purger `energie/_freeze/_energie` orphelin, recapturer le golden, `ppg-verify-all` complet.
 3. **Cadre** (_monnaie_credit, _comptabilite_nationale, _regions) — livré (PR #57, 22/12).
-4. **Investissement, consommation, echanges** — à faire.
+4. **Investissement, consommation, echanges** — livré (PR #61, #62, #63, fusionnées le 23/12) : chapitres rédigés, 4 figures par volume, onglets % du PIB, relevés, notes des sources. Reports dans `backlog-{investissement,consommation,echanges}.md`.
+
+### Après fusion des lots (23/12)
+- Socle monté (b383349 : graduations d'années + tri des abscisses, socle #5 ; inventaire des dénominateurs des figures, socle #6).
+- Décision (utilisateur, 23/12, reco suivie) : **versionner `figures-denominateurs.csv`** (à vérifier : stable d'un rendu à l'autre).
+- `_freeze` fr purgé et ré-exécuté en entier pour remplir l'inventaire (sauvegarde : `/tmp/freeze-fr-sauvegarde-2026-12-23.tgz`) ;
+  `energie/_freeze/_energie` orphelin supprimé. Ensuite : `ppg-verify-all`, golden, `ppg-check-figures` → figures « manquant » volume par volume.
+- Report socle : `figures_denominateurs.collecter` fait lire-modifier-écrire sans verrou ; avec `--jobs N` une ligne peut se perdre
+  (rattrapée en `non_inventoriee` par `ppg-check-figures`). Poser un verrou (`fcntl.flock`) sur le CSV.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 

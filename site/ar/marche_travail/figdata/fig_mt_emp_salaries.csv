@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : ins-repertoire-emploi-tranche, ins-repertoire-emploi-forme
-# sources (citation) : @ins-repertoire-entreprises-2016; @ins-repertoire-entreprises-2017; @ins-repertoire-entreprises-2018; @ins-repertoire-entreprises-2021; @ins-repertoire-entreprises-2025
-# fiches : sources/ins-rne-statistiques.md
-# méthode/hypothèses : SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS) : ni le public, ni l'informel. Le total imprimé s'écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d'une unité d'une édition à l'autre ; la somme est retenue. 2020 : recul de 1 144 215 à 1 076 128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444 576). Éditions antérieures à 2016 non reprises., Voir ins-repertoire-emploi-tranche. Les totaux des deux tableaux concordent à quelques unités près (arrondis) ; la somme des formes est retenue.
-# note : الأُجَراء المُصرَّح بهم من قِبل المؤسسات الخاصة المسجلة بدليل مؤسسات المعهد الوطني للإحصاء، حسب حجم المؤسسة وشكلها القانوني، 2000-2024
+# المصادر (للاستشهاد) : @ins-repertoire-entreprises-2016; @ins-repertoire-entreprises-2017; @ins-repertoire-entreprises-2018; @ins-repertoire-entreprises-2021; @ins-repertoire-entreprises-2025
+# البطاقات : sources/ins-rne-statistiques.md
+# المنهجية/الفرضيات : SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS) : ni le public, ni l'informel. Le total imprimé s'écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d'une unité d'une édition à l'autre ; la somme est retenue. 2020 : recul de 1 144 215 à 1 076 128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444 576). Éditions antérieures à 2016 non reprises., Voir ins-repertoire-emploi-tranche. Les totaux des deux tableaux concordent à quelques unités près (arrondis) ; la somme des formes est retenue.
+# ملاحظة : الأُجَراء المُصرَّح بهم من قِبل المؤسسات الخاصة المسجلة بدليل مؤسسات المعهد الوطني للإحصاء، حسب حجم المؤسسة وشكلها القانوني، 2000-2024
 السنة,من 1 إلى 9 أجراء,من 10 إلى 49 أجيرًا,من 50 إلى 199 أجيرًا,200 أجير فأكثر,المجموع,شخص طبيعي,شركة ذات مسؤولية محدودة,شركة ذات الشخص الوحيد وذات المسؤولية المحدودة,شركة خفية الاسم,أشكال أخرى,طبعة المعهد
 2000,124263,140977,214471,277917,757628,130173,354590,2583,249903,20380,2016
 2001,125529,143202,224671,309422,802824,129410,395019,3549,255819,19026,2017

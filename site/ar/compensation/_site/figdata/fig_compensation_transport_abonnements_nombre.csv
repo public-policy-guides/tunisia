@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : transport-abonnements-scolaires
-# sources (citation) : @minfin-budget-transport-2013; @minfin-budget-transport-2014; @minfin-budget-transport-2015; @minfin-budget-transport-2016; @minfin-budget-transport-2017
-# fiches : sources/minfin-budget-transport.md
-# méthode/hypothèses : Deux segments qui ne se raccordent pas : éditions 2013 à 2016, puis édition 2017. L'année 2016 a deux valeurs, 565 649 et 433 032, sans explication de la source. Prévisions et chiffres de documents budgétaires, non un dénombrement constaté ; la source ne dit pas l'unité.
-# note : عدد الاشتراكات المدرسية حسب شركة النقل، 2012-2017، وفقاً لميزانيات وزارة النقل: جزآن
+# المصادر (للاستشهاد) : @minfin-budget-transport-2013; @minfin-budget-transport-2014; @minfin-budget-transport-2015; @minfin-budget-transport-2016; @minfin-budget-transport-2017
+# البطاقات : sources/minfin-budget-transport.md
+# المنهجية/الفرضيات : Deux segments qui ne se raccordent pas : éditions 2013 à 2016, puis édition 2017. L'année 2016 a deux valeurs, 565 649 et 433 032, sans explication de la source. Prévisions et chiffres de documents budgétaires, non un dénombrement constaté ; la source ne dit pas l'unité.
+# ملاحظة : عدد الاشتراكات المدرسية حسب شركة النقل، 2012-2017، وفقاً لميزانيات وزارة النقل: جزآن
 Année,État du chiffre,Édition du budget,Segment,Ligne,Abonnements scolaires,Lecture tracée,Page
 2012,loi de finances,2013,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,14000,oui,10
 2012,loi de finances,2013,éditions 2013 à 2016,Sociétés régionales de transport,290565,oui,10

@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : compensation-carburants-subvention-unitaire-2021-2024
-# sources (citation) : @minfin-budget-citoyen-2021; @minfin-budget-citoyen-2022; @minfin-budget-citoyen-2023; @minfin-budget-citoyen-2024
-# fiches : 
-# méthode/hypothèses : Montants prévisionnels, à l'hypothèse de prix du baril du budget (45, 75, 89 et 81 dollars). Pour la bouteille, les budgets de 2022 à 2024 arrondissent au dinar.
-# note : الدعم الوحدوي التقديري للمنتجات النفطية حسب ميزانيات المواطن، 2021-2024 (مليمات للتر؛ قارورة الغاز بالدينار)
+# المصادر (للاستشهاد) : @minfin-budget-citoyen-2021; @minfin-budget-citoyen-2022; @minfin-budget-citoyen-2023; @minfin-budget-citoyen-2024
+# البطاقات : 
+# المنهجية/الفرضيات : Montants prévisionnels, à l'hypothèse de prix du baril du budget (45, 75, 89 et 81 dollars). Pour la bouteille, les budgets de 2022 à 2024 arrondissent au dinar.
+# ملاحظة : الدعم الوحدوي التقديري للمنتجات النفطية حسب ميزانيات المواطن، 2021-2024 (مليمات للتر؛ قارورة الغاز بالدينار)
 الميزانية,المنتوج,Coût (millimes),Prix payé (millimes),Subvention unitaire (millimes),المصدر,الموضع
 2021,bouteille de gaz,18500,7700,10800,minfin-budget-citoyen-2021,p. 3
 2022,"essence, le litre",3325,2220,1105,minfin-budget-citoyen-2022,p. 4

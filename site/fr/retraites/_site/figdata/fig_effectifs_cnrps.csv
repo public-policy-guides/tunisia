@@ -1,6 +1,6 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : caisses-effectifs-minfin
-# sources (citation) : @minfin-ep, @minfin-ep-2020
+# sources (citation) : @minfin-ep; @minfin-ep-2020
 # fiches : sources/minfin-entreprises-publiques-caisses.md
 # méthode/hypothèses : SEULE SOURCE IDENTIFIÉE POUR LES EFFECTIFS DE LA CNRPS : la caisse ne publie aucune statistique. Valeurs ARRONDIES AU MILLIER dans le texte du rapport. Prévisions et réalisations coexistent : la colonne statut les distingue, la colonne millesime_source dit de quelle édition vient chaque valeur, et l'arbitrage retient la plus récente — l'édition LF 2020 annonçait 779 milliers d'affiliés CNRPS pour 2018, l'édition LF 2021 en constate 766. Les éditions à partir de la LF 2022 sont en arabe et ne sont pas reprises ici.
 # note : CNRPS : affiliés et titulaires de pensions, 2016-2021

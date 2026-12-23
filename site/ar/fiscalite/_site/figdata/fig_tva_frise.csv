@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : tva-frise-reformes
-# sources (citation) : @loi-88-61-tva; @lf-1993; @lf-1995; @lf-1996; @decret-97-1339-tva-carburants; @lf-1998; @lf-1999; @lf-2010; @lf-2014; @lf-2015; @lf-2016; @loi-2006-80-reduction-taux; @loi-avantages-fiscaux-2017; @dl2021-21-lf2022
-# fiches : 
-# méthode/hypothèses : Les jalons reprennent les registres du chapitre ; les étapes et les ajustements n'y figurent pas. Une loi a une date d'effet non établie (forfaits de 1993) : elle est posée à l'année de la loi. Le classement en rupture de 2014 (achats en espèces) et de 2016 (facture électronique) attend confirmation.
-# note : إصلاحات الضريبة على القيمة المضافة، 1988-2026: فترات الفصل، نشأة الأنظمة والانقطاعات المبينة في السجلات
+# المصادر (للاستشهاد) : @loi-88-61-tva; @lf-1993; @lf-1995; @lf-1996; @decret-97-1339-tva-carburants; @lf-1998; @lf-1999; @lf-2010; @lf-2014; @lf-2015; @lf-2016; @loi-2006-80-reduction-taux; @loi-avantages-fiscaux-2017; @dl2021-21-lf2022
+# البطاقات : 
+# المنهجية/الفرضيات : Les jalons reprennent les registres du chapitre ; les étapes et les ajustements n'y figurent pas. Une loi a une date d'effet non établie (forfaits de 1993) : elle est posée à l'année de la loi. Le classement en rupture de 2014 (achats en espèces) et de 2016 (facture électronique) attend confirmation.
+# ملاحظة : إصلاحات الضريبة على القيمة المضافة، 1988-2026: فترات الفصل، نشأة الأنظمة والانقطاعات المبينة في السجلات
 Ligne,Nature,État,Date d'effet,Libellé,Ce que dit le registre,Ancre du registre,Texte,Article
 Périodes du chapitre,periode,établi,1988-1990,mise en place,code de la TVA de 1988 et entrée en vigueur par étapes,sec-tva-mise-en-place,,
 Périodes du chapitre,periode,établi,1995-1996,R1,réforme de 1995-1996 : taux de 10 % et commerce de détail,sec-tva-reforme-1995-1996,,

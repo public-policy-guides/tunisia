@@ -33,7 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="plan-comptes_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="plan-comptes_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="plan-comptes_files/libs/bootstrap/bootstrap-1e43149811b7e11c9f02a30fd15a4614.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+<!-- Style de la page d'accueil engendrée par ppg-structure (asset du socle, repris du précis
      tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
      `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
      Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
@@ -347,7 +347,7 @@ ul.task-list li input[type="checkbox"] {
 <p><em>L’utilisation du revenu.</em> Ce que les ménages consomment et épargnent.</p>
 <ul>
 <li><p><a href="./consommation/">La consommation et les niveaux de vie</a></p>
-<p>La consommation finale par famille de produits depuis 2015&nbsp;; à venir, la dépense des ménages selon leur niveau de vie. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<p>La consommation finale dans les comptes de la nation depuis 1974, la dépense des ménages selon leur niveau de vie et la pauvreté d’après l’enquête budget-consommation, les prix à la consommation depuis 1962. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
 </ul>
 </section>
 <section id="vii.-linvestissement-et-les-entreprises-publiques" class="level3">
@@ -357,7 +357,7 @@ ul.task-list li input[type="checkbox"] {
 <li><p><a href="./entreprises_publiques/">Les entreprises publiques</a></p>
 <p>La relation financière entre l’État et les entreprises publiques&nbsp;: ce que le budget leur verse, ce que l’État garantit de leur dette, ce que l’État et elles se doivent, ce qu’elles lui versent, et ce que l’État a tiré de leur cession. Ce volume, un premier jet, n’existe pour l’instant qu’en français.</p></li>
 <li><p><a href="./investissement/">L’investissement</a></p>
-<p>La formation brute de capital fixe par secteur institutionnel, 2005-2025, en deux bases. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<p>La formation brute de capital fixe, 1974-2025, par secteur, par branche et par domaine, et l’investissement de l’État, du budget d’équipement à la FBCF. Ce volume n’existe pour l’instant qu’en français.</p></li>
 </ul>
 <p>Voir aussi&nbsp;: <a href="fiscalite/_regimes_incitation.html">les régimes d’incitation à l’investissement</a> et <a href="fiscalite/_patrimoine_immobilier.html#sec-pi-donations-successions">les donations et les successions</a>, dans la fiscalité&nbsp;; l’annexe sur <a href="annexe-dette-publique.html">la dette publique</a>.</p>
 </section>
@@ -366,7 +366,7 @@ ul.task-list li input[type="checkbox"] {
 <p><em>Le reste du monde.</em> Ce que le pays échange avec l’extérieur.</p>
 <ul>
 <li><p><a href="./echanges/">Les échanges extérieurs</a></p>
-<p>Exportations et importations selon les comptes nationaux, la douane et la balance des paiements, périmètres déclarés. Ce volume, une ébauche, n’existe pour l’instant qu’en français.</p></li>
+<p>Le commerce de marchandises selon la douane, les comptes nationaux et la balance des paiements, régime général et régime off shore&nbsp;; la balance des paiements de 1965 à 2024, le solde courant et les envois de fonds&nbsp;; le reste du monde dans les comptes. Ce volume n’existe pour l’instant qu’en français.</p></li>
 </ul>
 </section>
 <section id="ix.-la-vue-densemble" class="level3">
@@ -391,7 +391,7 @@ function socleLangue() {
   return "fr";
 }
 
-// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
@@ -491,7 +491,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
 // ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
 // section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
-//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
 //   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
 //   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
 //      mène au même endroit ;
@@ -926,7 +926,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <!-- Déposé par le socle (socle.structure) : ne pas éditer, ne pas suivre dans git. -->
-<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://public-policy-guides.github.io/">Tous les pays</a></div></div></footer>
+<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="contribute.html">Contribuer</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">Tous les pays</a></div></div></footer>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

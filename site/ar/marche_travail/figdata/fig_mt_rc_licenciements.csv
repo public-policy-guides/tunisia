@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : banque-mondiale-2004-licenciements-economiques
-# sources (citation) : @bm-2004-employment-strategy
-# fiches : sources/banque-mondiale-2004-licenciements-economiques.md
-# méthode/hypothèses : SÉRIE DE SALARIÉS TOUCHÉS = LIGNE « Total Layoffs » ; la ligne « Number of Employees » (effectif total des entreprises demanderesses) n'est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image : valeurs saisies à la main, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d'origine de l'inspection du travail non obtenue. Étude extérieure : à ne pas mêler au budgétaire.
-# note : مطالب الطرد لأسباب اقتصادية أو تكنولوجية: الأجراء المستهدفون حسب مآل الطلب، ونسبة المرور بلجنة المراقبة، 1998-2001
+# المصادر (للاستشهاد) : @bm-2004-employment-strategy
+# البطاقات : sources/banque-mondiale-2004-licenciements-economiques.md
+# المنهجية/الفرضيات : SÉRIE DE SALARIÉS TOUCHÉS = LIGNE « Total Layoffs » ; la ligne « Number of Employees » (effectif total des entreprises demanderesses) n'est PAS transcrite et ne se trace jamais comme série de licenciés. Demandes de licenciement et leurs issues, pas des licenciements constatés. Tableau en image : valeurs saisies à la main, recoupées (issues = total, voies = total, parts imprimées). Une ligne du tableau est masquée par une tache noire. Série d'origine de l'inspection du travail non obtenue. Étude extérieure : à ne pas mêler au budgétaire.
+# ملاحظة : مطالب الطرد لأسباب اقتصادية أو تكنولوجية: الأجراء المستهدفون حسب مآل الطلب، ونسبة المرور بلجنة المراقبة، 1998-2001
 السنة,الأجراء المعنيّون بالمطالب,طرد فعلي,إيقاف مؤقّت عن العمل,عمل بنصف الوقت,تقاعد مبكّر,مآلات أخرى,الأجراء المعنيّون الذين يمرّ مطلبهم باللجنة (%)
 1998,16882.0,5102.0,7624.0,2350.0,1642.0,164.0,59.5
 1999,17565.0,3807.0,7271.0,4645.0,1333.0,509.0,52.8

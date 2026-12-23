@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : transport-transferts-par-entreprise, compensation-parts
-# sources (citation) : @minfin-transferts-garanties; @minfin-note-execution-2018-12; @bct-ra-2020; @bct-ra-2021; @bct-ra-2022; @bct-ra-2023; @bct-ra-2024; @bct-ra-2025
-# fiches : sources/minfin-transferts-transport.md, docs/compensation-depense-par-poste.md
-# méthode/hypothèses : Les interventions dépassent chaque année le poste « transport » : elles comptent la société du réseau ferroviaire rapide, l'entretien du réseau ferré et, en 2017, des prises en charge de dettes. Le rapprochement avec le poste n'est établi que pour 2016. Réalisations de 2016 à 2023, loi de finances pour 2024., Colonnes annuelles des rapports du ministère des Finances, relayées par la Banque centrale à partir de 2019 ; 2024 est une colonne que la source ne qualifie pas.
-# note : التدخلات العمومية للميزانية لفائدة مؤسسات وزارة النقل، 2016-2024، مقارنة ببند « النقل » لنفقة الدعم: بملايين الدنانير الجارية وكنسبة من الناتج المحلي الإجمالي
+# المصادر (للاستشهاد) : @minfin-transferts-garanties; @minfin-note-execution-2018-12; @bct-ra-2020; @bct-ra-2021; @bct-ra-2022; @bct-ra-2023; @bct-ra-2024; @bct-ra-2025
+# البطاقات : sources/minfin-transferts-transport.md, docs/compensation-depense-par-poste.md
+# المنهجية/الفرضيات : Les interventions dépassent chaque année le poste « transport » : elles comptent la société du réseau ferroviaire rapide, l'entretien du réseau ferré et, en 2017, des prises en charge de dettes. Le rapprochement avec le poste n'est établi que pour 2016. Réalisations de 2016 à 2023, loi de finances pour 2024., Colonnes annuelles des rapports du ministère des Finances, relayées par la Banque centrale à partir de 2019 ; 2024 est une colonne que la source ne qualifie pas.
+# ملاحظة : التدخلات العمومية للميزانية لفائدة مؤسسات وزارة النقل، 2016-2024، مقارنة ببند « النقل » لنفقة الدعم: بملايين الدنانير الجارية وكنسبة من الناتج المحلي الإجمالي
 Année,État du chiffre,Édition du rapport,Lecture tracée,Entité,Interventions (millions de dinars),Page,En % du PIB,PIB (millions de dinars),Base du PIB
 2016,réalisations,LF2020,oui,Institut national de la météorologie,1.089,76,0.001,95286.9,base 2015
 2016,réalisations,LF2020,oui,Société nouvelle de transport de Kerkennah,9.5,76,0.01,95286.9,base 2015

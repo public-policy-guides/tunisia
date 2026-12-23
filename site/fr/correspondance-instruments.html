@@ -4068,7 +4068,7 @@ function socleLangue() {
   return "fr";
 }
 
-// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
@@ -4168,7 +4168,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
 // ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
 // section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
-//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
 //   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
 //   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
 //      mène au même endroit ;
@@ -4603,7 +4603,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <!-- Déposé par le socle (socle.structure) : ne pas éditer, ne pas suivre dans git. -->
-<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://public-policy-guides.github.io/">Tous les pays</a></div></div></footer>
+<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="contribute.html">Contribuer</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">Tous les pays</a></div></div></footer>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

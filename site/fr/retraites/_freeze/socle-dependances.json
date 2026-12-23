@@ -1,11 +1,11 @@
 {
  "#resultats": {
-  "_secteur_prive.qmd": "e11839e280e7540064c1bb91f5ce225e2596035b",
-  "_secteur_public.qmd": "67c80629b782d98d21a1eae245f4a4573b851cb7",
-  "index.qmd": "ba3390ecb7dde9eb7bc178797492b4830a7708ed"
+  "_secteur_prive.qmd": "6e3d8c413d1c0e4a1593671d2f06f3de588cc429",
+  "_secteur_public.qmd": "9991a3c58235520f403bcf356064bec5864664f8",
+  "index.qmd": "07b8c4a81c5cf425b88419cf8f0eafee436ebf9d"
  },
  "_secteur_prive.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/cnss-regimes-taux-equilibre.csv": "075d863e83a45615a5ae7531874c79d0f92366bb",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
@@ -55,7 +55,7 @@
   "site/fr/retraites/references.json": "5e4bc522d892f64580be895ba0020139e57cc5d3"
  },
  "_secteur_public.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnrps-taux-equilibre.csv": "81004d17978b2b155529d9ec5979cf3d3a6b46fe",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/retraites-deputes-retenue.csv": "cab8ed64cb41683979d6dbaf3bba38a2a62a49ed",
@@ -78,13 +78,16 @@
  },
  "index.qmd": {
   "data/seriescache/caisses-effectifs-minfin.csv": "6a024370ea12690e14c67fa487197fa5eec962af",
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-effectifs.csv": "1ff914e17b4ade2634e69c81171f52c20f3d218d",
   "data/seriescache/cnss-pensionnes-par-nature.csv": "2224f7ea0af667c19cd6e7e30a2b5bf7b1485a67",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "site/fr/retraites/_encadre_caisses.qmd": "2547e2af97c6997e85b4d2f8c4fc27e156be9be4",
+  "site/fr/retraites/_gen/overview-adjacent.md": "8f4f121b6b802f1fc43d2c97932f971b45e1d262",
+  "site/fr/retraites/_gen/overview-families.md": "fb41fe7069d96b35ab0c5f9a3d1c45ecd4b0538a",
+  "site/fr/retraites/_gen/overview-policies.md": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
   "site/fr/retraites/figdata/fig_effectifs_cnrps.csv": "s1:b53ff85795eaf0e30cec9a25b55603f49572c023",
   "site/fr/retraites/figdata/fig_effectifs_cnrps.csv.yml": "s1:f944a848005fdff9c97141c7c714a53b262cde0c",
   "site/fr/retraites/figdata/fig_effectifs_cnss.csv": "s1:6fca422db8d51f1f75e78fbe16573d33c1175c56",

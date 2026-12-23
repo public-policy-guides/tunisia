@@ -1,9 +1,9 @@
 {
  "#resultats": {
-  "_comptes_longue_periode.qmd": "f2c96404b2b16ef5bc73f7e15a1b50865cffd327"
+  "_comptes_longue_periode.qmd": "700cc75529f0acedfde86d5e2e50d893d011a0a9"
  },
  "_comptes_longue_periode.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
   "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
   "data/seriescache/cnat-secteurs-base1997-controles.csv": "6de1f1252cc1d96978796564e074c8e585325580",
@@ -51,14 +51,15 @@
   "site/fr/caisses/figures/s1314_organismes_2001_2025.py": "23805c49ded594ca4c1684ea5488a21c752ace62",
   "site/fr/caisses/figures/tableau_a_caisses_1985_2005.py": "e908fdb6d9476d7f3a6c16a41086f90927adfc21",
   "site/fr/compte-apu-controles.csv": "5a91ae781cbb721d6d44db5db61e43735f8f4ba4",
-  "site/fr/compte-apu-flux.csv": "68fdad15a93d4578ae328327279d464d53c26289",
+  "site/fr/compte-apu-flux.csv": "9907f06c193a5057fc9a6dd9369b35c34dcf8d18",
   "site/fr/compte-apu-qui-verse.csv": "851488e889c8318acb276e701898aad1dda2d7bb",
   "site/fr/compte-apu-reconstruit.csv": "81f3470330d0a93beee5d93d304c5c05e82776ee",
   "site/fr/compte-couverture-annees.csv": "d025630d05b7f6673ed3324f97463b58e500cfae",
   "site/fr/compte-couverture-controles-echec.csv": "efd18a1521768618d5df6e58fcc2cbba98de2b5e",
   "site/fr/compte-couverture-operations-exclues.csv": "2eb83a4d4c30666d6d6083d269419b04acf00270",
   "site/fr/encadres-comptes/cotisations-cnss-2021-2023.md": "a700060657803566394e7a2b0ee9cfeaaacdf1a9",
-  "site/fr/postes-comptables.csv": "693a909fe74f7415efc0f50416213ee7d255bf7c",
-  "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
+  "site/fr/postes-comptables.csv": "62b8d1039a084de542519bd772150e1be88b166d",
+  "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5",
+  "tables/prestations.yml": "d6d3ca2c1bbd7612d01eb74778d65610d1f131aa"
  }
 }

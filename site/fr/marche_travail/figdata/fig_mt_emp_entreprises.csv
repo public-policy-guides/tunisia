@@ -1,6 +1,6 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : ins-repertoire-entreprises-tranche, ins-repertoire-entreprises-forme
-# sources (citation) : @ins-repertoire-entreprises-2016, @ins-repertoire-entreprises-2017, @ins-repertoire-entreprises-2018, @ins-repertoire-entreprises-2021, @ins-repertoire-entreprises-2025
+# sources (citation) : @ins-repertoire-entreprises-2016; @ins-repertoire-entreprises-2017; @ins-repertoire-entreprises-2018; @ins-repertoire-entreprises-2021; @ins-repertoire-entreprises-2025
 # fiches : sources/ins-rne-statistiques.md
 # méthode/hypothèses : SECTEUR PRIVÉ SEULEMENT : les administrations, les associations et les entreprises publiques sont dans le répertoire mais non publiées. Statut administratif et non statistique d'activité : la tranche 0 (aucun salarié), surtout des indépendants, est probablement surestimée de 11 % (faux actifs, estimation de 2009). La taille vient des déclarations trimestrielles des employeurs à la CNSS. 2018 : la tranche 0 passe de 676 140 à 635 571 alors que les autres tranches augmentent, sans explication de l'INS. Éditions antérieures à 2016 non reprises ; éditions 2019, 2020 et 2023 absentes d'ins.tn., Voir ins-repertoire-entreprises-tranche (secteur privé, statut administratif, faux actifs). Les personnes physiques sont environ 75 % des entreprises.
 # note : Entreprises privées inscrites au répertoire des entreprises de l'Institut national de la statistique, selon le nombre de salariés et selon la forme juridique, 2001-2024
