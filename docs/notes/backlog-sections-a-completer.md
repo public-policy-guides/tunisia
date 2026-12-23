@@ -159,7 +159,7 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   cache → dénominateur vrai de `fig_nc_beneficiaires` ; (c) population par âge (0-5, 6-18 ans) pour les allocations
   d'enfants ; population 2026 absente (points 2026 sans valeur) ; (d) annuaires 1998-2002 → 2019-2023 non lus pour
   la population au 1er juillet ; avant 1995 rien ; (e) `caveats_ar` amont de la série dit encore « العائلتان »
-  (réécrit côté guide par les réserves ; à corriger dans tunisia-data) ; (f) faux `part_etat` du classifieur sur
+  (corrigé dans tunisia-data #195 ; au prochain rafraîchissement du cache de la série, RETIRER le remplacement `caveats_ar` de `data/reserves-lecteur.yml`, devenu introuvable) ; (f) faux `part_etat` du classifieur sur
   « de l'État » + « % » (rémunérations) ; (g) table de `depenses_sante` : libellés en dur en français (colonnes
   mixtes en ar) ; (h) acceptance locale : « actifs manquants » des pages générales, artefact d'un `_site` partiel
   (pages générales non rendues dans le worktree).
