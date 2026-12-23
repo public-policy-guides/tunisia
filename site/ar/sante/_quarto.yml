@@ -10,7 +10,8 @@ book:
   author: Mahdi Ben Jelloul
   page-footer:
     center: '[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ar)
-      · [كل البلدان](https://tax-benefit.org/)'
+      · [كل البلدان](https://tax-benefit.org/) · [Français](../../fr/sante/index.html){lang="fr"
+      hreflang="fr"}'
   chapters:
   - index.qmd
   - _histoire.qmd

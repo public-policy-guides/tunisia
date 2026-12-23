@@ -11,7 +11,8 @@ book:
   page-footer:
     center: '[Accueil](../index.html) · [À propos](../a-propos.html) · [Contribuer](../contribute.html)
       · [Le PIB](../annexe-pib.html) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.fr)
-      · [Tous les pays](https://tax-benefit.org/)'
+      · [Tous les pays](https://tax-benefit.org/) · [العربية](../../ar/marche_travail/index.html){lang="ar"
+      hreflang="ar"}'
   chapters:
   - index.qmd
   - _notions.qmd
