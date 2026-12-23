@@ -71,11 +71,12 @@ import figtools
 figtools.figure_tabs(
     co.vues_menages(), co.table_menages(), "cnat-secteurs", "cnat-produits",
     slug="fig_conso_menages",
-    caption="Consommation finale des ménages et des administrations publiques, 2015-2025 (millions de dinars courants, base 2015)",
+    caption="Consommation finale des ménages et des administrations publiques, 2015-2025 (millions de dinars courants et % du PIB, base 2015)",
     note_lecture=(
         "Chaque barre empile la consommation finale des ménages et celle des administrations, lues "
         "dans les comptes de secteur ; le point gris est le total du tableau par produit, égal à "
-        "leur somme."))
+        "leur somme. L'onglet « En % du PIB » rapporte chaque montant au PIB aux prix courants de "
+        "la même base (base 2015, INS) ; 2025 est un compte provisoire."))
 ```
 
 Le partage entre ménages et administrations n'est pas le même dans les comptes de secteur et dans les emplois du PIB que relaie la BCT. En 2015, la série de la BCT porte une consommation privée de 63 583,8 millions de dinars et une consommation publique de 16 079,6 millions [@bct-stat-comptes-nation] ; les comptes de secteur portent 62 317,7 et 17 345,7 millions. La somme est la même, 79 663,4 millions, et l'écart, 1 266,1 millions, est égal aux prestations sociales en nature que versent les administrations (D.631, @tbl-conso-effective) ; l'égalité se vérifie au dixième près en 2016 et en 2017. La « consommation privée » des emplois du PIB comprend donc ces prestations, que les comptes de secteur rangent dans la dépense des administrations.
@@ -94,11 +95,14 @@ import figtools
 figtools.figure_tabs(
     co.vues_conso(), co.table_conso(), "cnat-produits",
     slug="fig_conso_familles",
-    caption="Consommation finale par famille de produits, 2015-2025 (millions de dinars courants, base 2015)",
+    caption="Consommation finale par famille de produits, 2015-2025 (millions de dinars courants et % du PIB, base 2015)",
     note_lecture=(
         "Chaque barre empile cinq familles de produits ; la correction territoriale, négative, est "
         "dans l'onglet « Données » avec le total imprimé par l'INS, auquel la somme des familles et de "
-        "la correction est égale."))
+        "la correction est égale. L'onglet « En % du PIB » rapporte chaque famille au PIB aux prix "
+        "courants de la même base (base 2015, INS) : la hauteur des barres y dépasse la part de la "
+        "consommation finale dans le PIB, donnée dans l'onglet « Données », du montant de la "
+        "correction territoriale, et peut excéder 100 %."))
 ```
 
 La consommation finale passe de 79 663,4 millions de dinars en 2015 à 167 844,2 en 2025 (compte provisoire) [@ins-cnat-2015]. Les services marchands en sont la première famille chaque année, sauf en 2020 et 2021 : en 2020, ils reculent de 33 575,5 millions (2019) à 27 248,9, sous les services d'administration, d'enseignement et de santé (28 908,5 millions). Les produits agricoles et agro-alimentaires passent de 17 555,6 à 39 128,9 millions de 2015 à 2025, l'énergie et l'eau de 4 287,9 à 8 320,4 millions. La correction territoriale, qui retranche les achats des non-résidents en Tunisie et ajoute ceux des résidents à l'étranger, est négative chaque année, entre −1 313,3 millions (2016) et −6 850,3 millions (2025).

@@ -36,6 +36,18 @@ FAMILLES = [
 ]
 
 
+PIB_CACHE = Path(__file__).resolve().parents[4] / "data" / "seriescache" / "pib-courant-par-base.csv"
+
+
+def pib_base_2015() -> dict[int, float]:
+    """PIB aux prix courants, base 2015 (INS), millions de dinars, 2010-2025 : dénominateur des
+    parts du PIB des séries base 2015 (même base que le numérateur)."""
+    import pandas as pd
+    d = pd.read_csv(PIB_CACHE)
+    d = d[d["base"] == "base 2015"]
+    return {int(a): float(v) for a, v in zip(d["annee"], d["pib_MD"])}
+
+
 def _nombre(v: float, dec: int = 1) -> str:
     return f"{v:,.{dec}f}".replace(",", "\u202f").replace(".", ",")
 
@@ -54,37 +66,49 @@ def conso():
     return out
 
 
-def _barres() -> plt.Figure:
+def _barres(pct: bool = False) -> plt.Figure:
     figtools.apply_lang_font()
     c = conso()
-    ans = sorted(c)
+    pib = pib_base_2015()
+    ans = sorted(a for a in c if not pct or a in pib)
+    div = {a: (pib[a] / 100 if pct else 1.0) for a in ans}
     fig, ax = plt.subplots(figsize=(8.8, 4.6))
     bas = [0.0] * len(ans)
     for nom, couleur, _ in FAMILLES:
-        vals = [c[a][nom] for a in ans]
+        vals = [c[a][nom] / div[a] for a in ans]
         barres = ax.bar(range(len(ans)), vals, bottom=bas, color=couleur, width=0.66, label=figtools.fig_text(nom))
         for a, b, v in zip(ans, barres, vals):
-            figtools.infobulle(b, f"{a} · {nom} · {_nombre(v)}")
+            figtools.infobulle(b, f"{a} · {nom} · {_nombre(v)}" + (" % du PIB" if pct else ""))
         bas = [x + v for x, v in zip(bas, vals)]
     ax.set_xticks(range(len(ans)))
     ax.set_xticklabels([str(a) for a in ans], fontsize=8)
-    ax.set_title(figtools.fig_text("Consommation finale par famille de produits"), fontsize=10.5)
-    ax.set_ylabel(figtools.fig_text("millions de dinars courants"), fontsize=9)
+    ax.set_title(figtools.fig_text("Consommation finale par famille de produits"
+                                   + (", en part du PIB" if pct else "")), fontsize=10.5)
+    ax.set_ylabel(figtools.fig_text("% du PIB courant (base 2015)" if pct else "millions de dinars courants"), fontsize=9)
     ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(fontsize=7.5, loc="upper left", framealpha=0.9)
+    if pct:
+        ax.legend(fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=3, frameon=False)
+    else:
+        ax.legend(fontsize=7.5, loc="upper left", framealpha=0.9)
     fig.tight_layout()
     return fig
 
 
 def vues_conso():
-    return [("Par famille", _barres())]
+    return [("Par famille", _barres()), ("En % du PIB", _barres(pct=True))]
 
 
 def table_conso():
     import pandas as pd
     c = conso()
-    return pd.DataFrame([{"Année": a, **{k: round(v, 1) if v is not None else None for k, v in c[a].items()}}
-                         for a in sorted(c)])
+    pib = pib_base_2015()
+    rows = []
+    for a in sorted(c):
+        tot = c[a]["Ensemble (imprimé)"]
+        rows.append({"Année": a, **{k: round(v, 1) if v is not None else None for k, v in c[a].items()},
+                     "PIB courant, base 2015 (MD)": pib.get(a),
+                     "Ensemble (% du PIB, calculé)": round(100 * tot / pib[a], 1) if tot and a in pib else None})
+    return pd.DataFrame(rows)
 
 
 # --- Consommation finale des ménages et des administrations (comptes de secteur) -------------
@@ -102,41 +126,53 @@ def menages_apu():
             for a in p.index}
 
 
-def _barres_menages() -> plt.Figure:
+def _barres_menages(pct: bool = False) -> plt.Figure:
     figtools.apply_lang_font()
     m = menages_apu()
-    ans = sorted(m)
+    pib = pib_base_2015()
+    ans = sorted(a for a in m if not pct or a in pib)
+    div = {a: (pib[a] / 100 if pct else 1.0) for a in ans}
+    u = " % du PIB" if pct else ""
     fig, ax = plt.subplots(figsize=(8.8, 4.6))
-    men = [m[a][0] for a in ans]
-    apu = [m[a][1] for a in ans]
+    men = [m[a][0] / div[a] for a in ans]
+    apu = [m[a][1] / div[a] for a in ans]
     b1 = ax.bar(range(len(ans)), men, color="#0b4f6c", width=0.66, label=figtools.fig_text("Ménages"))
     b2 = ax.bar(range(len(ans)), apu, bottom=men, color="#bf3989", width=0.66,
                 label=figtools.fig_text("Administrations publiques"))
     for a, b, v in zip(ans, b1, men):
-        figtools.infobulle(b, f"{a} · ménages · {_nombre(v)}")
+        figtools.infobulle(b, f"{a} · ménages · {_nombre(v)}{u}")
     for a, b, v in zip(ans, b2, apu):
-        figtools.infobulle(b, f"{a} · administrations · {_nombre(v)}")
-    tot = [m[a][2] for a in ans]
+        figtools.infobulle(b, f"{a} · administrations · {_nombre(v)}{u}")
+    tot = [m[a][2] / div[a] if m[a][2] is not None else None for a in ans]
     ax.plot(range(len(ans)), tot, "o", color="#57606a", ms=4, label=figtools.fig_text("Total du tableau par produit"))
     ax.set_xticks(range(len(ans)))
     ax.set_xticklabels([str(a) for a in ans], fontsize=8)
-    ax.set_title(figtools.fig_text("Consommation finale des ménages et des administrations"), fontsize=10.5)
-    ax.set_ylabel(figtools.fig_text("millions de dinars courants"), fontsize=9)
+    ax.set_title(figtools.fig_text("Consommation finale des ménages et des administrations"
+                                   + (", en part du PIB" if pct else "")), fontsize=10.5)
+    ax.set_ylabel(figtools.fig_text("% du PIB courant (base 2015)" if pct else "millions de dinars courants"), fontsize=9)
     ax.spines[["top", "right"]].set_visible(False)
-    ax.legend(fontsize=7.5, loc="upper left", framealpha=0.9)
+    if pct:
+        ax.legend(fontsize=7.5, loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=3, frameon=False)
+    else:
+        ax.legend(fontsize=7.5, loc="upper left", framealpha=0.9)
     fig.tight_layout()
     return fig
 
 
 def vues_menages():
-    return [("Ménages et administrations", _barres_menages())]
+    return [("Ménages et administrations", _barres_menages()), ("En % du PIB", _barres_menages(pct=True))]
 
 
 def table_menages():
     import pandas as pd
     m = menages_apu()
+    pib = pib_base_2015()
+    pc = lambda x, a: round(100 * x / pib[a], 1) if a in pib else None
     return pd.DataFrame([{"Année": a, "Ménages (MD)": v[0], "Administrations publiques (MD)": v[1],
-                          "Somme": round(v[0] + v[1], 1), "Total du tableau par produit (MD)": v[2]}
+                          "Somme": round(v[0] + v[1], 1), "Total du tableau par produit (MD)": v[2],
+                          "PIB courant, base 2015 (MD)": pib.get(a),
+                          "Ménages (% du PIB, calculé)": pc(v[0], a),
+                          "Administrations publiques (% du PIB, calculé)": pc(v[1], a)}
                          for a, v in sorted(m.items())])
 
 
