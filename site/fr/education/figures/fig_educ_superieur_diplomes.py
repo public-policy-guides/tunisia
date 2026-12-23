@@ -89,6 +89,13 @@ def _serie(d: pd.DataFrame, nom: str) -> pd.Series:
     return s["Valeur"].astype(float)
 
 
+def _pour_100k(s: pd.Series) -> pd.Series:
+    """Diplômés pour 100 000 habitants. Une année universitaire qui commence en a s'achève en
+    juin de a + 1 : ses diplômés sont rapportés à la population (INS) du 1er juillet de a + 1."""
+    return pd.Series(figtools.part_population([a + 1 for a in s.index], s.tolist(),
+                                              echelle=100_000), index=s.index, dtype=float)
+
+
 def vues():
     figtools.apply_lang_font()
     d = fd.lire(SLUG)
@@ -121,6 +128,16 @@ def vues():
     fd._legende(ax, 1)
     fig.tight_layout()
     vues.append(("Part des femmes", fig))
+
+    fig, ax = plt.subplots(figsize=(9.3, 4.8))
+    fd._courbe(ax, _pour_100k(tot), fd.BLEU, "Diplômés (secteur public)", "pour 100 000 habitants",
+               dec=0, coupures=(2003,))
+    fd._rupture(ax, 2003, "diplômés par filière (public) ; avant : admis de juin par secteur", 0)
+    fd._habille(ax, "Diplômés pour 100 000 habitants", 2001, 2022, ymin=0)
+    ax.set_xlabel(figtools.fig_text("Année universitaire commençant en"), fontsize=8)
+    fd._legende(ax, 1)
+    fig.tight_layout()
+    vues.append((figtools.LIB_POUR_100K["fr"], fig))
     return vues
 
 

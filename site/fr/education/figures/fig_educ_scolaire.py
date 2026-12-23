@@ -214,7 +214,7 @@ def vues_flux():
             etiquette=etiq)
     _courbe(ax, 100 * pd.to_numeric(d["Redoublent"]) / ens, BLEU, "Redoublent", "% des élèves",
             creux=(2014,), mention_creux="347 redoublants, tel qu'imprimé", etiquette=etiq)
-    _habille(ax, "En % des élèves du premier cycle public", 1984, 2022, ymin=0, pas=3)
+    _habille(ax, "En % de la population scolaire du premier cycle public", 1984, 2022, ymin=0, pas=3)
     ax.set_xlabel(figtools.fig_text("Année scolaire commençant en"), fontsize=8)
     _legende(ax, 2)
     fig.tight_layout()

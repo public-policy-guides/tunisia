@@ -59,6 +59,9 @@ _L = {
                        "ar": "المضمونون في منظومات العلاج الثلاث"},
     "rupture_2010": {"fr": "2010 : étudiants inscrits", "ar": "2010: الطلبة المرسمون"},
     "rupture_2019": {"fr": "2019 : affiliés ouvrant droit", "ar": "2019: المضمونون المنتفعون بالحق"},
+    "vue_effectifs": {"fr": "Effectifs", "ar": "الأعداد"},
+    "y_pop": figtools.LIB_POPULATION,
+    "pct_pop": {"fr": "% de la population", "ar": "% من السكان"},
 }
 
 
@@ -232,26 +235,43 @@ def table_cres():
     })
 
 
-def fig_effectifs():
-    """Deux panneaux sans axe vertical commun : bénéficiaires (CRES), puis affiliés (CNAM)."""
+def vues_effectifs():
+    """Effectifs, puis les mêmes en % de la population (INS, milieu d'année)."""
+    return [(_lab("vue_effectifs"), fig_effectifs()), (_lab("y_pop"), fig_effectifs(part=True))]
+
+
+def fig_effectifs(part: bool = False):
+    """Deux panneaux sans axe vertical commun : bénéficiaires (CRES), puis affiliés (CNAM).
+
+    `part` : effectifs en % de la population de l'année (sinon en millions de personnes)."""
     figtools.apply_lang_font()
     b = _serie(BENEFICIAIRES, 2008, 2013)
     a = _serie(AFFILIES, 2008, 2021)
     annees = a.annee.tolist()
+    annees_b = b.annee.tolist()
+    if part:
+        benef = figtools.part_population(annees_b, (b.beneficiaires_millions * 1e6).tolist())
+        total = figtools.part_population(annees, a.total_general.tolist())
+        trois = figtools.part_population(annees, a.total_trois_filieres.tolist())
+        unite, ylab, ymax_h, ymax_b, ytxt = "%", _lab("y_pop"), 80, 42, 0.8
+    else:
+        benef = b.beneficiaires_millions
+        total = a.total_general / 1e6
+        trois = a.total_trois_filieres / 1e6
+        unite, ylab, ymax_h, ymax_b, ytxt = _lab("millions"), _lab("millions_pers"), 8, 4.5, 0.15
+    dec = 1 if part else 3
     fig, (haut, bas) = plt.subplots(2, 1, figsize=(9.3, 6.4), sharex=True)
-    _courbe(haut, b.annee.tolist(), b.beneficiaires_millions, BLEU, "beneficiaires",
-            _lab("millions"), dec=3)
-    _courbe(bas, annees, a.total_general / 1e6, ORANGE, "affilies_total", _lab("millions"), dec=3)
-    _courbe(bas, annees, a.total_trois_filieres / 1e6, VERT, "affilies_trois", _lab("millions"),
-            "s", dec=3)
+    _courbe(haut, annees_b, benef, BLEU, "beneficiaires", unite, dec=dec)
+    _courbe(bas, annees, total, ORANGE, "affilies_total", unite, dec=dec)
+    _courbe(bas, annees, trois, VERT, "affilies_trois", unite, "s", dec=dec)
     # Axes partant de zéro, d'échelles distinctes : deux unités, aucune comparaison de niveau.
-    _habille(haut, annees, _lab("millions_pers"))
-    _habille(bas, annees, _lab("millions_pers"))
-    haut.set_ylim(0, 8)
-    bas.set_ylim(0, 4.5)
+    _habille(haut, annees, ylab)
+    _habille(bas, annees, ylab)
+    haut.set_ylim(0, ymax_h)
+    bas.set_ylim(0, ymax_b)
     for annee, cle in ((2010, "rupture_2010"), (2019, "rupture_2019")):
         bas.axvline(annee - 0.5, color=GRIS, ls=(0, (2, 2)), lw=1, zorder=1)
-        bas.text(annee - 0.4, 0.15, figtools.fig_text(_lab(cle)), fontsize=8,
+        bas.text(annee - 0.4, ytxt, figtools.fig_text(_lab(cle)), fontsize=8,
                  color=GRIS, va="bottom")
     haut.legend(frameon=False, fontsize=9, loc="lower right")
     bas.legend(frameon=False, fontsize=9, loc="upper left")
@@ -268,6 +288,12 @@ def table_effectifs():
            "filiere_publique", "filiere_privee", "systeme_remboursement",
            "faibles_revenus", "etudiants"]]
     # Années sans bénéficiaires publiés : case vide, et non « NaN », dans l'onglet Données.
+    annees = d["annee"].tolist()
+    d["beneficiaires_pop"] = [
+        "" if v is None else round(v, 1) for v in figtools.part_population(
+            annees, [x * 1e6 if x == x else None for x in d["beneficiaires_millions"]])]
+    d["total_general_pop"] = [None if v is None else round(v, 1) for v in
+                              figtools.part_population(annees, d["total_general"].tolist())]
     d["beneficiaires_millions"] = d["beneficiaires_millions"].astype(object).where(
         d["beneficiaires_millions"].notna(), "")
     return d.rename(columns={
@@ -280,6 +306,8 @@ def table_effectifs():
         "systeme_remboursement": "Système de remboursement",
         "faibles_revenus": "Salariés à faibles revenus",
         "etudiants": "Étudiants",
+        "beneficiaires_pop": f"Bénéficiaires, CRES ({_lab('pct_pop')})",
+        "total_general_pop": f"Affiliés CNAM, total général ({_lab('pct_pop')})",
     })
 
 

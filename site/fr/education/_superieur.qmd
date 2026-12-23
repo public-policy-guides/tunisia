@@ -131,12 +131,15 @@ fd.onglets(
     caption=("Diplômés de fin d'études de l'enseignement supérieur (secteur public) et part des "
              "femmes, année universitaire 2001-02 à 2022-23"),
     source=("Source : [@ins-annuaire-statistique], tableau des diplômés de fin d'études par filières "
-            "et par genre ; 2012-13 : [@ins-tunisie-en-chiffres-diplomes] et [@mesrs-chiffres2013-2014]"),
+            "et par genre ; 2012-13 : [@ins-tunisie-en-chiffres-diplomes] et [@mesrs-chiffres2013-2014]"
+            "; population au milieu de l'année : Comptes de la nation [@ins-cnat-2015]"),
     note_lecture=("Diplômés du secteur public, tous diplômes confondus ; le privé est exclu. Les années "
                   "2001-02 et 2002-03 comptent les admis de la session de juin ventilés par secteur, et "
                   "non les diplômés par filière des années suivantes : le trait ne relie pas 2002-03 à "
                   "2003-04. Le pic de 2009-2010 réunit les dernières maîtrises de l'ancien régime et les "
-                  "premières cohortes LMD. L'année 2012-13, absente de l'annuaire, est reconstituée."))
+                  "premières cohortes LMD. L'année 2012-13, absente de l'annuaire, est reconstituée. L'onglet "
+                  "« Pour 100 000 habitants » rapporte les diplômés d'une année universitaire à la "
+                  "population de l'année où elle s'achève."))
 ```
 
 <!-- TODO (documentaliste) : effectifs d'étudiants et de diplômés du secteur privé (publication « L'enseignement supérieur et la recherche scientifique en chiffres » du ministère, éditions successives), pour une série du privé à côté de celle du public. -->

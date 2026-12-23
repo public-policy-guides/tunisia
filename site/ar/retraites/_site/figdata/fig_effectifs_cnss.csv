@@ -1,28 +1,28 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
-# séries (tunisia_data) : cnss-effectifs
-# المصادر (للاستشهاد) : @cnss-chiffres
-# البطاقات : sources/cnss-donnees-statistiques.md
-# المنهجية/الفرضيات : Valeurs lues sur des ÉTIQUETTES DE GRAPHIQUE, non dans un tableau : elles sont réassemblées fragment par fragment, et deux ancres (2020 et 2000) contrôlent le réassemblage. NE JAMAIS TRIER la série : les actifs BAISSENT en 2020 (2 353 743 après 2 402 269), un tri intervertirait les deux dernières années. Deux millésimes ont été lus (2019 et 2020) : ils donnent les mêmes valeurs sur les vingt années communes, aucune révision. Contrôle externe par le rapport du ministère des Finances (2 345 / 2 364 / 2 401 milliers en 2017-2019).
+# séries (tunisia_data) : cnss-effectifs, ins-population-estimations
+# المصادر (للاستشهاد) : @cnss-chiffres; @ins-estimation-population-2022; @ins-estimation-population-2023; @ins-estimation-population-2024; @ins-cnat-2015; @ins-annuaire
+# البطاقات : sources/cnss-donnees-statistiques.md, sources/ins-population-estimations.md
+# المنهجية/الفرضيات : Valeurs lues sur des ÉTIQUETTES DE GRAPHIQUE, non dans un tableau : elles sont réassemblées fragment par fragment, et deux ancres (2020 et 2000) contrôlent le réassemblage. NE JAMAIS TRIER la série : les actifs BAISSENT en 2020 (2 353 743 après 2 402 269), un tri intervertirait les deux dernières années. Deux millésimes ont été lus (2019 et 2020) : ils donnent les mêmes valeurs sur les vingt années communes, aucune révision. Contrôle externe par le rapport du ministère des Finances (2 345 / 2 364 / 2 401 milliers en 2017-2019)., TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE. LES ESTIMATIONS AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169 habitants) et n'ont pas été révisées ici : aucune estimation au 1er janvier 2025 ou révisée n'a été lue. DATE DE RÉFÉRENCE : 1er janvier pour les estimations ; non imprimée pour les Comptes de la nation — pour 2021, 2022 et 2023 la valeur des Comptes de la nation (éditions jusqu'à 2020-2024) égale, à 0,05 millier près, la moyenne des deux 1er janvier qui encadrent l'année, ce qui la situe au milieu de l'année ; c'est un constat arithmétique, pas une définition donnée par l'INS. RÉVISIONS : 2024 vaut 11 972,2 dans l'édition 2020-2024 et 11 958,9 dans l'édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de 10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3, 2008 de 10 326,6 à 10 328,9 ; l'édition 2015-2020 « base 2015 » porte 2019 à 11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions 2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou non lues). AVANT 2001 : la seule source lue est l'Annuaire statistique 1995-2001 (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation 2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation au milieu de l'année . Les séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l'ONU sont d'autres estimations, plus hautes d'environ 280 000 personnes. Le découpage par gouvernorat et par délégation des rapports n'est pas versé.
 # ملاحظة : الصندوق الوطني للضمان الاجتماعي: المضمونون الاجتماعيون النشيطون وأصحاب الجرايات، 2000-2020
-السنة,النشطون,أصحاب الجرايات,النشطون لكلّ صاحب جراية
-2000,1013483,287700,3.52
-2001,1096825,316899,3.46
-2002,1162446,338936,3.43
-2003,1230628,362038,3.4
-2004,1320067,385875,3.42
-2005,1409477,410862,3.43
-2006,1533471,428989,3.57
-2007,1673047,454605,3.68
-2008,1828995,478666,3.82
-2009,1963413,502442,3.91
-2010,2087439,516986,4.04
-2011,2114016,531028,3.98
-2012,2139289,574713,3.72
-2013,2185994,602602,3.63
-2014,2213734,637663,3.47
-2015,2229114,665178,3.35
-2016,2280372,727802,3.13
-2017,2345464,787012,2.98
-2018,2364623,821688,2.88
-2019,2402269,871152,2.76
-2020,2353743,904621,2.6
+السنة,النشطون,أصحاب الجرايات,النشطون لكلّ صاحب جراية,النشطون (% من السكان),أصحاب الجرايات (% من السكان)
+2000,1013483,287700,3.52,10.6,3.01
+2001,1096825,316899,3.46,11.34,3.28
+2002,1162446,338936,3.43,11.88,3.46
+2003,1230628,362038,3.4,12.51,3.68
+2004,1320067,385875,3.42,13.28,3.88
+2005,1409477,410862,3.43,14.05,4.1
+2006,1533471,428989,3.57,15.14,4.24
+2007,1673047,454605,3.68,16.36,4.45
+2008,1828995,478666,3.82,17.71,4.63
+2009,1963413,502442,3.91,18.81,4.81
+2010,2087439,516986,4.04,19.79,4.9
+2011,2114016,531028,3.98,19.8,4.97
+2012,2139289,574713,3.72,19.84,5.33
+2013,2185994,602602,3.63,20.06,5.53
+2014,2213734,637663,3.47,20.1,5.79
+2015,2229114,665178,3.35,19.97,5.96
+2016,2280372,727802,3.13,20.17,6.44
+2017,2345464,787012,2.98,20.51,6.88
+2018,2364623,821688,2.88,20.47,7.11
+2019,2402269,871152,2.76,20.64,7.49
+2020,2353743,904621,2.6,20.07,7.71

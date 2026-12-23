@@ -80,7 +80,7 @@ from figures import employeurs as emp
 import figtools
 figtools.figure_tabs(
     emp.vues_salaries(), emp.table_salaries(),
-    emp.SERIE_EMP_TRANCHE, emp.SERIE_EMP_FORME,
+    emp.SERIE_EMP_TRANCHE, emp.SERIE_EMP_FORME, "ins-population-estimations",
     slug="fig_mt_emp_salaries",
     caption=("Salariés déclarés par les entreprises privées inscrites au répertoire des "
              "entreprises de l'Institut national de la statistique, selon la taille de "

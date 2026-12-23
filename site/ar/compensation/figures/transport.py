@@ -124,6 +124,11 @@ _L = {
     "scolaires": {"fr": "Scolaires"},
     "gratuits": {"fr": "Gratuits"},
     "abonnements": {"fr": "Abonnements scolaires (milliers)"},
+    "abonnements_pop": {"fr": "Abonnements scolaires,\nen % de la population",
+                        "ar": "الاشتراكات المدرسية،\n% من السكان"},
+    "vue_ab_nombre": {"fr": "Milliers d'abonnements", "ar": "آلاف الاشتراكات"},
+    "c_ab_pop": {"fr": "Abonnements scolaires (% de la population)",
+                 "ar": "الاشتراكات المدرسية (% من السكان)"},
     "seg1": {"fr": "éditions 2013 à 2016 du budget"},
     "seg2": {"fr": "édition 2017"},
     "rupture_ab": {"fr": "changement de mesure,\nnon expliqué par la source"},
@@ -1008,7 +1013,8 @@ def _abonnements_retenus():
     return d[d["edition"] == edition]
 
 
-def fig_abonnements_nombre():
+def fig_abonnements_nombre(part: bool = False):
+    """`part` : abonnements (un par élève abonné) en % de la population de l'année (INS)."""
     figtools.apply_lang_font()
     d = _abonnements_retenus()
     segments = sorted(d["segment"].unique(), key=lambda s: int(d[d["segment"] == s]["edition"].max()))
@@ -1024,13 +1030,16 @@ def fig_abonnements_nombre():
             etat = str(da["etat"].iloc[0])
             bas = 0.0
             for cle, ligne, couleur, hachure in SOCIETES_AB:
-                v = float(da[da["ligne"] == ligne]["nombre"].iloc[0]) / 1000
+                n = float(da[da["ligne"] == ligne]["nombre"].iloc[0])
+                v = figtools.part_population([a], [n])[0] if part else n / 1000
+                if v is None:
+                    v = 0.0
                 barre = ax.bar([x], [v], bottom=bas, width=0.7, color=couleur, hatch=hachure,
                                edgecolor="white", zorder=2)
                 figtools.infobulle(barre[0], f"{a} ({etat}, édition {int(da['edition'].iloc[0])}) · "
-                                             f"{_lab(cle)} : {_nb(v * 1000, 0)}")
+                                             f"{_lab(cle)} : {_nb(n, 0)}")
                 bas += v
-            ax.annotate(_nb(bas * 1000, 0), xy=(x, bas), xytext=(0, 2),
+            ax.annotate(_nb(bas, 2) if part else _nb(bas * 1000, 0), xy=(x, bas), xytext=(0, 2),
                         textcoords="offset points", ha="center", va="bottom", fontsize=7)
             etiquettes.append((x, f"{a}\n({etat.replace('loi de finances complémentaire', 'LFC').replace('loi de finances', 'LF').replace('prévisions', 'prév.')})"))
             x += 1
@@ -1045,11 +1054,11 @@ def fig_abonnements_nombre():
         ax.annotate(_ft("seg2"), xy=(coupure, 1), xycoords=("data", "axes fraction"),
                     xytext=(6, 4), textcoords="offset points", ha="left", va="bottom",
                     fontsize=7.5, color="#57606a")
-    _cadre(ax, "abonnements")
+    _cadre(ax, "abonnements_pop" if part else "abonnements")
     ax.set_xticks([p for p, _ in etiquettes])
     ax.set_xticklabels([figtools.fig_text(e) for _, e in etiquettes], fontsize=7.5)
     ax.set_ylim(top=ax.get_ylim()[1] * 1.18)
-    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nb(v, 0)))
+    ax.yaxis.set_major_formatter(FuncFormatter(lambda v, _: _nb(v, 1 if part else 0)))
     _legende(ax, [Patch(facecolor=c, hatch=h, edgecolor="white",
                         label=figtools.fig_text(_lab(k))) for k, _, c, h in SOCIETES_AB], ncol=3,
              y=-0.2)
@@ -1065,10 +1074,16 @@ def _figure_abonnements_nombre():
     table["segment"] = table["segment"].map(
         lambda s: "édition 2017" if "2017" in str(s) and "2013" not in str(s)
         else "éditions 2013 à 2016")
+    table.insert(6, "pop", [None if x is None else round(x, 3) for x in figtools.part_population(
+        list(table["annee"]), [float(v) for v in table["nombre"]])])
     table.columns = ["Année", "État du chiffre", "Édition du budget", "Segment", "Ligne",
-                     "Abonnements scolaires", "Lecture tracée", "Page"]
-    return ([(None, fig_abonnements_nombre())], table.reset_index(drop=True),
-            {ABONNEMENTS: None}, "fig_compensation_transport_abonnements_nombre")
+                     "Abonnements scolaires", _lab("c_ab_pop"),
+                     "Lecture tracée", "Page"]
+    return ([(_lab("vue_ab_nombre"), fig_abonnements_nombre()),
+             (figtools.LIB_POPULATION.get(figtools.lang(), figtools.LIB_POPULATION["fr"]),
+              fig_abonnements_nombre(part=True))], table.reset_index(drop=True),
+            {ABONNEMENTS: None, figtools.SERIE_POPULATION: None},
+            "fig_compensation_transport_abonnements_nombre")
 
 
 # --- registre ---------------------------------------------------------------------------

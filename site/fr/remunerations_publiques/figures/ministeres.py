@@ -102,6 +102,10 @@ _L = {
               "ar": "أعداد أعوان الوظيفة العمومية حسب الوزارة، 2015-2025"},
     "xlabel": {"fr": "Année", "ar": "السنة"},
     "ylabel": {"fr": "Effectifs (milliers d’agents)", "ar": "الأعداد (بآلاف الأعوان)"},
+    "ylabel_pop": figtools.LIB_POPULATION,
+    "vue_effectifs": {"fr": "Effectifs", "ar": "الأعداد"},
+    "col_total_pop": {"fr": "Ensemble des entités (% de la population)",
+                      "ar": "مجموع الهياكل (% من السكان)"},
     "col_annee": {"fr": "Année", "ar": "السنة"},
     "col_source": {"fr": "Source", "ar": "المصدر"},
     "src_2021": {"fr": "INS, enquête 2010-2021", "ar": "المعهد الوطني للإحصاء، مسح 2010-2021"},
@@ -157,16 +161,38 @@ def ministeres_table():
     a.insert(1, "source", _lab("src_2021"))
     r.insert(1, "source", _lab("src_2025"))
     t = pd.concat([a, r], ignore_index=True)
+    total = t[[c for c in _ORDRE if c in t.columns]].sum(axis=1, min_count=1)
     t[_ORDRE] = t[_ORDRE].round(3)
+    t["total_pop"] = [None if v is None else round(v, 2) for v in figtools.part_population(
+        t["annee"].tolist(), (total * 1000).tolist())]
     return t.rename(columns={"annee": _lab("col_annee"), "source": _lab("col_source"),
+                             "total_pop": _lab("col_total_pop"),
                              **{fr: _nom(fr) for fr in _ORDRE}})
 
 
-def fig_ministeres():
+def _en_part(w):
+    """Milliers d'agents → % de la population de l'année (INS, milieu d'année)."""
+    for c in _ORDRE:
+        if c in w.columns:
+            w[c] = [float("nan") if v is None else v for v in figtools.part_population(
+                w["annee"].tolist(), (w[c] * 1000).tolist())]
+    return w
+
+
+def vues():
+    """Effectifs, puis les mêmes en % de la population."""
+    return [(_lab("vue_effectifs"), fig_ministeres()),
+            (_lab("ylabel_pop"), fig_ministeres(part=True))]
+
+
+def fig_ministeres(part: bool = False):
+    """`part` : effectifs en % de la population de l'année (sinon en milliers)."""
     from matplotlib.lines import Line2D
     figtools.apply_lang_font()
     ft = figtools.fig_text
     a, r = _wide(), _wide_2025()
+    if part:
+        a, r = _en_part(a), _en_part(r)
     fig, ax = plt.subplots(figsize=(10, 5.8))
     for fr in _TRACEES:
         c = _COULEURS[fr]
@@ -204,7 +230,7 @@ def fig_ministeres():
                     arrowprops=dict(arrowstyle="->", color="#1f6feb", lw=0.7,
                                     shrinkA=4, shrinkB=2))
     ax.set_xlabel(ft(_lab("xlabel")))
-    ax.set_ylabel(ft(_lab("ylabel")))
+    ax.set_ylabel(ft(_lab("ylabel_pop" if part else "ylabel")))
     ax.set_title(ft(_lab("title")))
     ax.set_ylim(bottom=0)
     ax.set_xticks(list(range(int(a["annee"].min()), int(r["annee"].max()) + 1)))

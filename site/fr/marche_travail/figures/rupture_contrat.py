@@ -72,9 +72,10 @@ _L = {
     "x_moy": {"fr": "{a}\nmoyenne", "ar": "{a}\nالمعدّل"},
     "x_trim": {"fr": "{a}\nT{n}", "ar": "{a}\nث{n}"},
     "vue_milliers": {"fr": "Milliers d'occupés", "ar": "آلاف المشتغلين"},
-    "vue_parts": {"fr": "Parts du total", "ar": "النسب من المجموع"},
+    "vue_parts": {"fr": "Parts de la population occupée", "ar": "النسب من السكان المشتغلين"},
     "y_milliers": {"fr": "Occupés (milliers)", "ar": "المشتغلون (بالآلاف)"},
-    "y_pct_occ": {"fr": "% des occupés", "ar": "% من المشتغلين"},
+    "y_pct_occ": {"fr": "% de la population occupée", "ar": "% من السكان المشتغلين"},
+    "c_pct_occ": {"fr": "{t} (% de la population occupée)", "ar": "{t} (% من السكان المشتغلين)"},
     # OIT
     "x_annee": {"fr": "Année", "ar": "السنة"},
     "y_pct_sal": {"fr": "% des salariés", "ar": "% من الأجراء"},
@@ -97,6 +98,10 @@ _L = {
     # Banque mondiale 2004
     "y_salaries": {"fr": "Salariés visés par une demande", "ar": "الأجراء المعنيّون بمطلب"},
     "y_pct_comm": {"fr": "% des salariés visés", "ar": "% من الأجراء المعنيّين"},
+    "y_sal_100k": {"fr": "Salariés visés par une demande, pour 100 000 habitants",
+                   "ar": "الأجراء المعنيّون بمطلب، لكل 100 ألف ساكن"},
+    "c_sal_100k": {"fr": "Salariés visés par les demandes, pour 100 000 habitants",
+                   "ar": "الأجراء المعنيّون بالمطالب، لكل 100 ألف ساكن"},
     "licenciement_effectif": {"fr": "Licenciement effectif", "ar": "طرد فعلي"},
     "chomage_temporaire": {"fr": "Chômage temporaire", "ar": "إيقاف مؤقّت عن العمل"},
     "temps_partiel": {"fr": "Travail à temps partiel", "ar": "عمل بنصف الوقت"},
@@ -253,6 +258,10 @@ def table_contrats():
     for t in ("cdd", "cdi", "sans_contrat", "non_declare", "total"):
         cle = NOMS_CONTRATS.get(t, "c_total")
         cols[_lab_texte(cle)] = [v[t] for _, v in lignes]
+    for t in ("cdd", "cdi", "sans_contrat", "non_declare"):
+        nom = _lab_texte(NOMS_CONTRATS[t]).replace(" (milliers)", "").replace(" (بالآلاف)", "")
+        cols[_lab("c_pct_occ").format(t=nom)] = [round(v[t] / v["total"] * 100, 1)
+                                                 for _, v in lignes]
     return pd.DataFrame(cols)
 
 
@@ -334,7 +343,8 @@ def _bm(voie: str = "total"):
     return {(g, int(a)): float(v) for g, a, v in zip(d["grandeur"], d["annee"], d["valeur"])}
 
 
-def _fig_issues():
+def _fig_issues(pour_100k: bool = False):
+    """`pour_100k` : salariés visés pour 100 000 habitants (population INS au milieu de l'année)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     v = _bm()
@@ -342,6 +352,8 @@ def _fig_issues():
     bas = [0.0] * len(ANNEES_BM)
     for issue, couleur in zip(ISSUES, COULEURS_ISSUES):
         hauteurs = [v[(issue, a)] for a in ANNEES_BM]
+        if pour_100k:
+            hauteurs = figtools.part_population(ANNEES_BM, hauteurs, echelle=100_000)
         ax.bar(ANNEES_BM, hauteurs, bottom=bas, color=couleur, width=0.6,
                label=ft(_lab(issue)))
         bas = [b + h for b, h in zip(bas, hauteurs)]
@@ -350,7 +362,7 @@ def _fig_issues():
                     ha="center", fontsize=8)
     ax.set_xticks(ANNEES_BM)
     ax.set_xlabel(ft(_lab("x_annee")))
-    ax.set_ylabel(ft(_lab("y_salaries")))
+    ax.set_ylabel(ft(_lab("y_sal_100k" if pour_100k else "y_salaries")))
     ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(
         lambda x, _: _nombre(x, 0)))
     ax.grid(True, axis="y", alpha=0.3)
@@ -381,7 +393,9 @@ def _fig_commission():
 
 def vues_licenciements():
     return [(_lab("vue_issues"), _fig_issues()),
-            (_lab("vue_commission"), _fig_commission())]
+            (_lab("vue_commission"), _fig_commission()),
+            (figtools.LIB_POUR_100K.get(figtools.lang(), figtools.LIB_POUR_100K["fr"]),
+             _fig_issues(pour_100k=True))]
 
 
 def _lab_texte(cle: str) -> str:
@@ -395,6 +409,8 @@ def table_licenciements():
     colonnes = {_lab("c_annee"): ANNEES_BM}
     for g in ["total_licencies"] + ISSUES + ["part_commission_salaries_pct"]:
         colonnes[_lab_texte(g)] = [v[(g, a)] for a in ANNEES_BM]
+    colonnes[_lab("c_sal_100k")] = [round(x, 1) for x in figtools.part_population(
+        ANNEES_BM, [v[("total_licencies", a)] for a in ANNEES_BM], echelle=100_000)]
     return pd.DataFrame(colonnes)
 
 

@@ -81,7 +81,7 @@ def vues():
     fd._courbe(ax, pa, fd.VERT, "Part des étudiants qui sont boursiers", "%", dec=1, provisoires=(PREVISION,))
     fd._rupture(ax, 2011, "régime de 2012, dès 2011-2012", 0)
     fd._rupture(ax, PREVISION, "2016-2017 : chiffres ronds, probable prévision", 1)
-    fd._habille(ax, "Part des étudiants (%)", 2008, 2016, ymin=0, pas=1)
+    fd._habille(ax, "Part des boursiers dans la population étudiante (%)", 2008, 2016, ymin=0, pas=1)
     ax.set_xlabel(figtools.fig_text("Année universitaire commençant en"), fontsize=8)
     fd._legende(ax, 1)
     fig.tight_layout()

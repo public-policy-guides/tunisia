@@ -470,7 +470,7 @@ _vues = rc.vues_licenciements()
 _vues[0][1].denominateur_nature = "effectif"   # salariés visés par les demandes
 figtools.figure_tabs(
     _vues, rc.table_licenciements(),
-    "banque-mondiale-2004-licenciements-economiques",
+    "banque-mondiale-2004-licenciements-economiques", "ins-population-estimations",
     slug="fig_mt_rc_licenciements", nominal=False,
     caption=("Demandes de licenciement pour motif économique ou technologique : salariés "
              "visés selon l'issue de la demande, et part passée par la commission de "

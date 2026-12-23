@@ -1,18 +1,18 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
-# séries (tunisia_data) : fonction-publique-categories, fonction-publique-categories-2018-2025, fonction-publique-ouvriers-unite-2018-2025
-# sources (citation) : @ins-fonction-publique-2021; @ins-fonction-publique-2025
-# fiches : sources/ins-fonction-publique-salaires-2010-2021.md, sources/ins-fonction-publique-2018-2025.md
-# méthode/hypothèses : catégories statutaires A1/A2/A3/B/C/D ; champ = fonctionnaires (tab8 INS), Prolonge `fonction-publique-categories` (2015-2021), qu'elle reproduit à l'identique sur 2018-2020 et à l'arrondi en 2021 ; même libellés. Écarts d'arrondi de 0,1 millier entre la somme des catégories et le total (2019, 2023), et entre ce total et les fonctionnaires du tableau 5 en 2024 (518,2 contre 518,1). La catégorie D passe de 28,4 (2023) à 39,8 milliers (2024) sans que le rapport l'explique ; le mouvement est contemporain de la baisse de l'unité 1 des ouvriers (48,9 → 35,4 milliers), rapprochement qui n'est qu'une hypothèse., Le total publié s'écarte de 0,1 millier de la somme des unités en 2018, 2022 et 2023, et de l'effectif des ouvriers du tableau 5 en 2023 (116,4 contre 116,3) et 2024 (103,2 contre 103,3) : arrondis. Recul de l'unité 1 de 48,9 à 35,4 milliers entre 2023 et 2024, non expliqué par le rapport.
+# séries (tunisia_data) : fonction-publique-categories, fonction-publique-categories-2018-2025, fonction-publique-ouvriers-unite-2018-2025, ins-population-estimations
+# sources (citation) : @ins-fonction-publique-2021; @ins-fonction-publique-2025; @ins-estimation-population-2022; @ins-estimation-population-2023; @ins-estimation-population-2024; @ins-cnat-2015; @ins-annuaire
+# fiches : sources/ins-fonction-publique-salaires-2010-2021.md, sources/ins-fonction-publique-2018-2025.md, sources/ins-population-estimations.md
+# méthode/hypothèses : catégories statutaires A1/A2/A3/B/C/D ; champ = fonctionnaires (tab8 INS), Prolonge `fonction-publique-categories` (2015-2021), qu'elle reproduit à l'identique sur 2018-2020 et à l'arrondi en 2021 ; même libellés. Écarts d'arrondi de 0,1 millier entre la somme des catégories et le total (2019, 2023), et entre ce total et les fonctionnaires du tableau 5 en 2024 (518,2 contre 518,1). La catégorie D passe de 28,4 (2023) à 39,8 milliers (2024) sans que le rapport l'explique ; le mouvement est contemporain de la baisse de l'unité 1 des ouvriers (48,9 → 35,4 milliers), rapprochement qui n'est qu'une hypothèse., Le total publié s'écarte de 0,1 millier de la somme des unités en 2018, 2022 et 2023, et de l'effectif des ouvriers du tableau 5 en 2023 (116,4 contre 116,3) et 2024 (103,2 contre 103,3) : arrondis. Recul de l'unité 1 de 48,9 à 35,4 milliers entre 2023 et 2024, non expliqué par le rapport., TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE. LES ESTIMATIONS AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169 habitants) et n'ont pas été révisées ici : aucune estimation au 1er janvier 2025 ou révisée n'a été lue. DATE DE RÉFÉRENCE : 1er janvier pour les estimations ; non imprimée pour les Comptes de la nation — pour 2021, 2022 et 2023 la valeur des Comptes de la nation (éditions jusqu'à 2020-2024) égale, à 0,05 millier près, la moyenne des deux 1er janvier qui encadrent l'année, ce qui la situe au milieu de l'année ; c'est un constat arithmétique, pas une définition donnée par l'INS. RÉVISIONS : 2024 vaut 11 972,2 dans l'édition 2020-2024 et 11 958,9 dans l'édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de 10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3, 2008 de 10 326,6 à 10 328,9 ; l'édition 2015-2020 « base 2015 » porte 2019 à 11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions 2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou non lues). AVANT 2001 : la seule source lue est l'Annuaire statistique 1995-2001 (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation 2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation au milieu de l'année . Les séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l'ONU sont d'autres estimations, plus hautes d'environ 280 000 personnes. Le découpage par gouvernorat et par délégation des rapports n'est pas versé.
 # note : Fonctionnaires de l'État par catégorie statutaire, 2015-2025
-Année,A1,A2,A3,B,C,D,"Ouvriers, unité 1 (pour comparaison)",Source
-2015,98.7,166.3,78.0,59.5,48.5,23.1,,"INS, enquête 2010-2021"
-2016,139.5,150.9,67.8,54.8,50.2,22.6,,"INS, enquête 2010-2021"
-2017,143.5,163.2,55.6,57.4,50.7,26.0,,"INS, enquête 2010-2021"
-2018,151.3,154.4,53.1,59.7,55.1,29.5,63.8,"INS, rapport 2018-2025"
-2019,166.3,145.1,51.3,61.5,50.6,29.0,63.3,"INS, rapport 2018-2025"
-2020,177.4,158.8,39.1,65.8,41.1,29.6,58.7,"INS, rapport 2018-2025"
-2021,198.3,155.3,36.4,67.4,31.8,29.1,55.8,"INS, rapport 2018-2025"
-2022,199.6,158.4,34.5,64.5,33.5,29.0,50.9,"INS, rapport 2018-2025"
-2023,196.9,161.0,33.1,62.7,33.9,28.4,48.9,"INS, rapport 2018-2025"
-2024,192.7,156.8,32.5,62.5,33.9,39.8,35.4,"INS, rapport 2018-2025"
-2025,194.2,163.2,32.8,61.5,31.2,40.0,36.9,"INS, rapport 2018-2025"
+Année,A1,A2,A3,B,C,D,"Ouvriers, unité 1 (pour comparaison)",Ensemble des fonctionnaires (% de la population),Source
+2015,98.7,166.3,78.0,59.5,48.5,23.1,,4.25,"INS, enquête 2010-2021"
+2016,139.5,150.9,67.8,54.8,50.2,22.6,,4.3,"INS, enquête 2010-2021"
+2017,143.5,163.2,55.6,57.4,50.7,26.0,,4.34,"INS, enquête 2010-2021"
+2018,151.3,154.4,53.1,59.7,55.1,29.5,63.8,4.36,"INS, rapport 2018-2025"
+2019,166.3,145.1,51.3,61.5,50.6,29.0,63.3,4.33,"INS, rapport 2018-2025"
+2020,177.4,158.8,39.1,65.8,41.1,29.6,58.7,4.36,"INS, rapport 2018-2025"
+2021,198.3,155.3,36.4,67.4,31.8,29.1,55.8,4.4,"INS, rapport 2018-2025"
+2022,199.6,158.4,34.5,64.5,33.5,29.0,50.9,4.39,"INS, rapport 2018-2025"
+2023,196.9,161.0,33.1,62.7,33.9,28.4,48.9,4.35,"INS, rapport 2018-2025"
+2024,192.7,156.8,32.5,62.5,33.9,39.8,35.4,4.33,"INS, rapport 2018-2025"
+2025,194.2,163.2,32.8,61.5,31.2,40.0,36.9,4.36,"INS, rapport 2018-2025"

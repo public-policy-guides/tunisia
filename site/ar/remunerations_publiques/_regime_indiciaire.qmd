@@ -101,8 +101,9 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import categories_statutaires as cs
 import figtools
 figtools.figure_tabs(
-    cs.fig_structure(), cs.structure_table(), "fonction-publique-categories",
+    cs.vues(), cs.structure_table(), "fonction-publique-categories",
     "fonction-publique-categories-2018-2025", "fonction-publique-ouvriers-unite-2018-2025",
+    "ins-population-estimations",
     slug="fig_categories_statutaires",
     caption="موظفو الدولة حسب الصنف الأساسي، 2015-2025",
     note_lecture=(
@@ -1200,8 +1201,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import ministeres as mi
 import figtools
 figtools.figure_tabs(
-    mi.fig_ministeres(), mi.ministeres_table(), "ins-ministere-effectifs",
-    "ins-ministere-effectifs-2018-2025",
+    mi.vues(), mi.ministeres_table(), "ins-ministere-effectifs",
+    "ins-ministere-effectifs-2018-2025", "ins-population-estimations",
     slug="fig_ministeres",
     caption=("أعوان الوظيفة العمومية حسب الوزارات، 2015-2021 و2018-2025: "
              "منشوران غير مترابطين"),

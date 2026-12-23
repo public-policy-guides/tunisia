@@ -1,9 +1,9 @@
 """Figures « affiliés et pensionnés des caisses » (sources CNSS et ministère des Finances).
 
     from figures import effectifs_caisses as ec
-    ec.fig_cnss()      # CNSS : actifs et pensionnés, 2000-2020
+    ec.vues_cnss()     # CNSS : actifs et pensionnés, 2000-2020 (effectifs ; % de la population)
     ec.cnss_table()    # les deux séries et leur rapport (onglet Données)
-    ec.fig_cnrps()     # CNRPS : affiliés et pensionnés, 2016-2021
+    ec.vues_cnrps()    # CNRPS : affiliés et pensionnés, 2016-2021 (idem)
     ec.cnrps_table()
 
 POURQUOI DEUX FIGURES ET NON UNE. Les deux caisses ne se mesurent ni sur la même période
@@ -81,6 +81,11 @@ _L = {
     "x": {"fr": "Année", "ar": "السنة"},
     "y_cnss": {"fr": "Effectif (millions de personnes)", "ar": "العدد (بملايين الأشخاص)"},
     "y_cnrps": {"fr": "Effectif (milliers de personnes)", "ar": "العدد (بآلاف الأشخاص)"},
+    "y_pop": {"fr": "En % de la population", "ar": "% من السكان"},
+    "vue_effectifs": {"fr": "Effectifs", "ar": "الأعداد"},
+    "col_actifs_pop": {"fr": "Actifs (% de la population)", "ar": "النشطون (% من السكان)"},
+    "col_pens_pop": {"fr": "Pensionnés (% de la population)", "ar": "أصحاب الجرايات (% من السكان)"},
+    "col_affilies_pop": {"fr": "Affiliés (% de la population)", "ar": "المنخرطون (% من السكان)"},
     "lg_actifs": {"fr": "Assurés sociaux actifs", "ar": "المضمونون الاجتماعيون النشطون"},
     "lg_pens": {"fr": "Titulaires de pensions", "ar": "أصحاب الجرايات"},
     "lg_affilies": {"fr": "Affiliés", "ar": "المنخرطون"},
@@ -144,7 +149,9 @@ def cnss_table():
         {_lab("col_annee"): a,
          _lab("col_actifs"): act,
          _lab("col_pens"): pen,
-         _lab("col_rapport"): round(act / pen, 2)}
+         _lab("col_rapport"): round(act / pen, 2),
+         _lab("col_actifs_pop"): _arrondi(figtools.part_population([a], [act])[0]),
+         _lab("col_pens_pop"): _arrondi(figtools.part_population([a], [pen])[0])}
         for a, act, pen in _cnss()])
 
 
@@ -154,17 +161,37 @@ def cnrps_table():
         {_lab("col_annee"): a,
          _lab("col_affilies"): aff,
          _lab("col_pens_k"): pen,
-         _lab("col_rapport"): round(aff / pen, 2) if aff and pen else None}
+         _lab("col_rapport"): round(aff / pen, 2) if aff and pen else None,
+         _lab("col_affilies_pop"): _arrondi(figtools.part_population([a], [aff and aff * 1000])[0]),
+         _lab("col_pens_pop"): _arrondi(figtools.part_population([a], [pen and pen * 1000])[0])}
         for a, aff, pen in _cnrps()])
 
 
-def fig_cnss():
+def _arrondi(x, n: int = 2):
+    return None if x is None else round(x, n)
+
+
+def vues_cnss():
+    """Effectifs, puis les mêmes en % de la population (INS, milieu d'année)."""
+    return [(_lab("vue_effectifs"), fig_cnss()), (_lab("y_pop"), fig_cnss(part=True))]
+
+
+def vues_cnrps():
+    return [(_lab("vue_effectifs"), fig_cnrps()), (_lab("y_pop"), fig_cnrps(part=True))]
+
+
+def fig_cnss(part: bool = False):
+    """`part` : effectifs en % de la population de l'année (sinon en millions)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = _cnss()
     annees = [a for a, _, _ in d]
-    actifs = [x / 1e6 for _, x, _ in d]
-    pens = [x / 1e6 for _, _, x in d]
+    if part:
+        actifs = figtools.part_population(annees, [x for _, x, _ in d])
+        pens = figtools.part_population(annees, [x for _, _, x in d])
+    else:
+        actifs = [x / 1e6 for _, x, _ in d]
+        pens = [x / 1e6 for _, _, x in d]
 
     fig, ax = plt.subplots(figsize=(9.5, 5.5))
     ax.plot(annees, actifs, "o-", color="#08519c", lw=2.2, ms=4, label=ft(_lab("lg_actifs")))
@@ -183,7 +210,7 @@ def fig_cnss():
                               ec="#8b949e", lw=0.6, alpha=0.95))
 
     ax.set_xlabel(ft(_lab("x")))
-    ax.set_ylabel(ft(_lab("y_cnss")))
+    ax.set_ylabel(ft(_lab("y_pop" if part else "y_cnss")))
     ax.set_title(ft(_lab("titre_cnss")))
     ax.set_ylim(0, max(actifs) * 1.15)
     ax.grid(True, alpha=0.3)
@@ -192,11 +219,15 @@ def fig_cnss():
     return fig
 
 
-def fig_cnrps():
+def fig_cnrps(part: bool = False):
+    """`part` : effectifs en % de la population de l'année (sinon en milliers)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = [(a, aff, pen) for a, aff, pen in _cnrps() if aff is not None and pen is not None]
     annees = [a for a, _, _ in d]
+    if part:
+        d = list(zip(annees, figtools.part_population(annees, [x * 1000 for _, x, _ in d]),
+                     figtools.part_population(annees, [x * 1000 for _, _, x in d])))
 
     fig, ax = plt.subplots(figsize=(9.5, 5))
     ax.plot(annees, [x for _, x, _ in d], "o-", color="#08519c", lw=2.2, ms=5,
@@ -204,7 +235,7 @@ def fig_cnrps():
     ax.plot(annees, [x for _, _, x in d], "s--", color="#bf8700", lw=1.8, ms=5,
             label=ft(_lab("lg_pens")))
     ax.set_xlabel(ft(_lab("x")))
-    ax.set_ylabel(ft(_lab("y_cnrps")))
+    ax.set_ylabel(ft(_lab("y_pop" if part else "y_cnrps")))
     ax.set_title(ft(_lab("titre_cnrps")))
     ax.set_xticks(annees)
     ax.set_ylim(0, max(x for _, x, _ in d) * 1.2)

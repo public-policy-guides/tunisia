@@ -220,7 +220,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import depenses_sante as ds
 import figtools
 figtools.figure_tabs(
-    ds.fig_effectifs(), ds.table_effectifs(), ds.BENEFICIAIRES, ds.AFFILIES,
+    ds.vues_effectifs(), ds.table_effectifs(), ds.BENEFICIAIRES, ds.AFFILIES,
+    "ins-population-estimations",
     slug="fig_soins_beneficiaires_cnam",
     caption="مستفيدو التأمين على المرض حسب مذكرة مركز البحوث والدراسات الاجتماعية، 2008-2013، ومنخرطو الصندوق الوطني للتأمين على المرض، 2008-2021",
     note_lecture=(
