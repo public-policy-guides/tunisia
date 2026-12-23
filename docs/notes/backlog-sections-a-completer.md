@@ -25,7 +25,20 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
 - `_freeze` fr purgé et ré-exécuté en entier pour remplir l'inventaire (sauvegarde : `/tmp/freeze-fr-sauvegarde-2026-12-23.tgz`) ;
   `energie/_freeze/_energie` orphelin supprimé. Ensuite : `ppg-verify-all`, golden, `ppg-check-figures` → figures « manquant » volume par volume.
 - Report socle : `figures_denominateurs.collecter` fait lire-modifier-écrire sans verrou ; avec `--jobs N` une ligne peut se perdre
-  (rattrapée en `non_inventoriee` par `ppg-check-figures`). Poser un verrou (`fcntl.flock`) sur le CSV.
+  (rattrapée en `non_inventoriee` par `ppg-check-figures`). Poser un verrou (`fcntl.flock`) sur le CSV. → FAIT (socle #8).
+- PR #64 (socle b383349, rendu complet, golden) ; socle #8 fusionné (calibrage du classeur : « dinars de AAAA » = constant,
+  ylabels tous en % / indice = taux, part de l'État cherchée par fragment, figure sans libellé = a_juger, libellés par vue,
+  `ppg-check-figures --reclasser`, verrou). Premier inventaire (ancien classeur) : manquant 475, ok 103, sans_objet 63, a_juger 20.
+- Corrigés au passage : 9 postes d'échanges → `_reste_du_monde` (postes-comptables.csv) ; tableau des transferts d'industrie
+  engendré ; 3 références citées par des glossaires sans être dans le references.json du volume (ins-cres-bad-2013-subventions
+  → consommation, loi-avantages-fiscaux-2017 → echanges, loi75-35 → synthese) ; images périmées fig_cnss_* de ar/cotisations_sociales.
+- Report socle : les glossaires de volume (ppg-structure) reprennent des termes qui citent des références absentes du volume ;
+  ppg-structure devrait copier la référence ou le signaler.
+- **Décisions de règle attendues** (avant de corriger les « manquant ») :
+  (a) fiches d'entreprises publiques (89 figures fig_ep_*_fiches/_budget/_va) : exiger % du PIB (+ part de l'État) pour les
+  comptes d'une seule entreprise, ou les exempter (raison : comptes d'entité) sauf les transferts du budget (part de l'État) ?
+  (b) « % du total des charges / payé / des ressources de la CNSS » : dénominateur de structure accepté à la place de part_etat ?
+  (≤ 3 figures concernées).
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 
