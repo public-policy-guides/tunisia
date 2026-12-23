@@ -109,7 +109,7 @@ La dépense de gestion du ministère de l'Éducation passe de **956 millions de 
 
 ```{python}
 #| label: fig-educ-depense-ministeres
-#| fig-cap: "Dépense de l'État par ministère : gestion et développement, en dinars courants, et gestion en part de la dépense de l'État hors dette, 1997-2023."
+#| fig-cap: "Dépense de l'État par ministère : gestion et développement, en dinars courants, et gestion en part de la dépense de l'État hors dette et du PIB, 1997-2023."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -117,10 +117,11 @@ from figures import fig_educ_depense as fd
 fd.onglets(
     fd.vues_ministeres(), "fig_educ_depense_ministeres",
     caption=("Dépense de l'État par ministère, 1997-2023 : gestion et développement, en millions de "
-             "dinars courants, et gestion en part de la dépense de l'État hors dette"),
+             "dinars courants, et gestion en part de la dépense de l'État hors dette et du PIB"),
     source=("Source : [@ins-annuaire-statistique], tableaux 16.8 (gestion) et 16.10 (développement), "
             "édition et page de chaque année dans l'onglet « Données » ; dépense réalisée de l'État hors "
-            "service de la dette : ministère des Finances [@minfin-repartition-depenses-xls]"),
+            "service de la dette : ministère des Finances [@minfin-repartition-depenses-xls] ; PIB : "
+            "comptes de la nation [@ins-cnat-2015], base 2015, raccords documentés"),
     note_lecture=(
         "Chaque ligne est celle d'un ministère dans l'*Annuaire statistique*. Les traits verticaux "
         "marquent les changements de périmètre : la formation professionnelle est dans l'Éducation "
@@ -321,13 +322,13 @@ fd.onglets(
     fd.vues_enseignants(), "fig_educ_depense_enseignants",
     caption=("Enseignants du public par cycle (1995-1996 à 2023-2024) ; rémunérations des ministères "
              "de l'Éducation et de l'Enseignement supérieur (2001-2023) et rémunération par agent du "
-             "ministère (2010-2023) : rémunérations en dinars courants et en part de la dépense de "
-             "l'État hors dette ; rémunération par agent en dinars courants et de 2023"),
+             "ministère (2010-2023) : rémunérations en dinars courants, en part de la dépense de "
+             "l'État hors dette et du PIB ; rémunération par agent en dinars courants et de 2023"),
     source=("Source : [@ins-annuaire-statistique], chapitre « Enseignement et culture », tableau des "
             "données générales (effectifs) et tableau 16.9 (rémunérations) ; agents des ministères, "
             "base INSAF : annexes annuelles 2010-2017, tableau 1 [@ins-fonction-publique-2021], puis "
             "2018-2023 [@ins-fonction-publique-2025, tableau 8, p. 11] ; dépense réalisée de l'État "
-            "hors dette : [@minfin-repartition-depenses-xls] ; dinars de 2023 (par agent) : indice "
+            "hors dette : [@minfin-repartition-depenses-xls] ; PIB : comptes de la nation [@ins-cnat-2015] ; dinars de 2023 (par agent) : indice "
             "des prix à la consommation [@bct-ra; @ins-annuaire]"),
     note_lecture=(
         "Les effectifs sont ceux des enseignants du **public**, par année scolaire (l'abscisse est "

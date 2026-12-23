@@ -1098,13 +1098,16 @@ from figures import marche_travail as mt
 import figtools
 figtools.figure_tabs(
     mt.vues_dotations_emploi(), mt.table_dotations_emploi(), mt.SERIE_EMPLOI,
+    "denominateurs-depenses-etat-pib",
     slug="fig_mt_emploi_dotations",
     caption=("Dotations des programmes de soutien à l'emploi d'après les rapports annuels de la "
              "Banque centrale, qui relaie les ministères chargés du Plan puis du Développement, "
-             "en millions de dinars courants, 1987-2008"),
+             "en millions de dinars courants, en % du PIB et en % des dépenses de l'État hors "
+             "service de la dette, 1987-2008"),
     note_lecture=(
         "Ce sont des dotations — des enveloppes allouées ou engagées —, non des dépenses "
-        "constatées. La Banque centrale relaie les chiffres des ministères chargés du Plan, "
+        "constatées ; les deux derniers onglets les rapportent pourtant au PIB et aux dépenses "
+        "réalisées de l'État, pour l'ordre de grandeur. La Banque centrale relaie les chiffres des ministères chargés du Plan, "
         "puis du Développement, et du Commissariat général au développement régional. Chaque "
         "édition du rapport n'imprime que quelques années : la série réunit 21 éditions, et "
         "c'est la dernière édition qui imprime une année qui fait foi. Le total est celui du "

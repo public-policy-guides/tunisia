@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-14
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : bm-livre-blanc-2016-transport-trafic-comptes
-# sources (citation) : @banque-mondiale-2016-livre-blanc-transports
-# fiches : sources/transport-trafic-comptes.md
-# méthode/hypothèses : Rapport extérieur. La Banque reproduit un tableau de la société sans dire la définition des catégories ni le mode de comptage (billets vendus, comptages, estimation des abonnés).
-# note : حركة المسافرين بشركة النقل بتونس حسب فئة المسافرين، 2007-2014، وفقاً للكتاب الأبيض للبنك الدولي: بملايين المسافرين وكنسبة مئوية من الإجمالي
+# المصادر (للاستشهاد) : @banque-mondiale-2016-livre-blanc-transports
+# البطاقات : sources/transport-trafic-comptes.md
+# المنهجية/الفرضيات : Rapport extérieur. La Banque reproduit un tableau de la société sans dire la définition des catégories ni le mode de comptage (billets vendus, comptages, estimation des abonnés).
+# ملاحظة : حركة المسافرين بشركة النقل بتونس حسب فئة المسافرين، 2007-2014، وفقاً للكتاب الأبيض للبنك الدولي: بملايين المسافرين وكنسبة مئوية من الإجمالي
 Année,Catégorie de voyageurs,Millions de voyageurs,Source déclarée par la Banque mondiale,Page
 2007,gratuits,45.6,TRANSTU 2015,72
 2007,payants non scolaires,207.0,TRANSTU 2015,72

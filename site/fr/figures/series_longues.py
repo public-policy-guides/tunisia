@@ -85,6 +85,8 @@ _AR = {
     "Recettes non fiscales et budgets annexes": "المداخيل غير الجبائية والميزانيات الملحقة",
     "monopoles au budget": "إدراج الاحتكارات في الميزانية",
     "budgets annexes hors du tableau": "خروج الميزانيات الملحقة من الجدول",
+    "en % du PIB": "٪ من الناتج المحلي الإجمالي",
+    "soldes, en % du PIB": "الأرصدة، ٪ من الناتج المحلي الإجمالي",
 }
 
 
@@ -247,6 +249,51 @@ def fig_reglement():
     return fig
 
 
+def _pib_long() -> dict[int, float]:
+    """PIB courant publié, valeurs accolées base par base (1961-) : `figtools.denominateur`."""
+    return figtools.denominateur("pib_long")
+
+
+def _annee_civile(g: str) -> int | None:
+    """Année d'une gestion calendaire de douze mois (« 1961 »), None sinon (exercices à
+    cheval, gestion de 9 mois de 1960 : leur rapport au PIB d'une année n'aurait pas de sens)."""
+    return int(g) if str(g).isdigit() else None
+
+
+def fig_reglement_pib():
+    """Recouvrements et paiements des gestions calendaires, en % du PIB publié de l'année."""
+    t = table_reglement()
+    pib = _pib_long()
+    t = t.assign(annee=[_annee_civile(g) for g in t.gestion])
+    t = t[[a is not None and a in pib and "9 mois" not in str(d)
+           for a, d in zip(t.annee, t.duree)]]
+    figtools.apply_lang_font()
+    fig, ax = plt.subplots(figsize=(9, 4.6))
+    for col, coul, ls, lib in (("recouvrements_md", "#1f4e79", "-", "recouvrements"),
+                               ("paiements_md", "#c0392b", "--", "paiements"),
+                               ("t2_paiements_md", "#1a9850", "-",
+                                "paiements, titre II (sections I et II)")):
+        u = t[t[col].notna()]
+        ax.plot(u.annee, [100 * v / pib[int(a)] for a, v in zip(u.annee, u[col])], color=coul,
+                ls=ls, marker="o", ms=3, lw=1.6, label=_f(lib))
+    ax.set_ylabel(_f("en % du PIB"))
+    ax.xaxis.set_major_locator(MaxNLocator(integer=True))
+    ax.grid(axis="y", alpha=0.3)
+    ax.legend(fontsize=7, loc="upper left", frameon=False)
+    for s_ in ("top", "right"):
+        ax.spines[s_].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
+def vues_reglement():
+    vues = [(_f("millions de dinars courants"), fig_reglement()),
+            (_f("en % du PIB"), fig_reglement_pib())]
+    vues[0][1].denominateur_exempt = ("recouvrements et paiements du budget de l'État eux-mêmes "
+                                      "(le dénominateur de la part de l'État) ; vue en % du PIB")
+    return vues
+
+
 def _jort_ar(j: str) -> str:
     """« JORT 1966 n° 5, p. 150 » -> « الرائد الرسمي 1966 عدد 5، ص 150 »."""
     import re
@@ -363,10 +410,37 @@ def _vue(postes, titre):
     return fig
 
 
+def fig_recettes_pib():
+    """Total et recettes fiscales, exercices de douze mois, en % du PIB publié de l'année."""
+    r = recettes_retenues()
+    r = r[~r.exercice.astype(str).str.contains("mois")]
+    pib = _pib_long()
+    figtools.apply_lang_font()
+    fig, ax = plt.subplots(figsize=(9, 4.4))
+    for p, c in zip(VUE_FISCALE, _COUL):
+        s_ = r[(r.poste == p) & r.annee.isin(pib)].sort_values("annee")
+        if s_.empty:
+            continue
+        ax.plot(s_.annee, [100 * v / pib[int(a)] for a, v in zip(s_.annee, s_.valeur_mdt)],
+                marker="o", ms=2.5, lw=2.2 if p == "total" else 1.5, color=c,
+                label=figtools.fig_text(lib_rec(p)))
+    ax.set_ylabel(_f("en % du PIB"))
+    ax.grid(axis="y", alpha=0.3)
+    ax.legend(fontsize=7, loc="upper left", frameon=False)
+    for s_ in ("top", "right"):
+        ax.spines[s_].set_visible(False)
+    fig.tight_layout()
+    return fig
+
+
 def vues_recettes():
-    return [(_l("Recettes fiscales et total"), _vue(VUE_FISCALE, "Recettes fiscales et total")),
+    vues = [(_l("Recettes fiscales et total"), _vue(VUE_FISCALE, "Recettes fiscales et total")),
             (_l("Recettes non fiscales et budgets annexes"),
-             _vue(VUE_AUTRES, "Recettes non fiscales et budgets annexes"))]
+             _vue(VUE_AUTRES, "Recettes non fiscales et budgets annexes")),
+            (_f("en % du PIB"), fig_recettes_pib())]
+    vues[0][1].denominateur_exempt = ("recettes du budget de l'État elles-mêmes (le dénominateur "
+                                      "de la part de l'État) ; vue en % du PIB")
+    return vues
 
 
 # Colonnes de l'onglet « Données » : la page et le mode de lecture du fichier restent dans le
@@ -485,8 +559,20 @@ def soldes_retenus() -> pd.DataFrame:
              & (d.tableau == "soldes")]
 
 
-def fig_bdp():
+def vues_bdp():
+    vues = [(_f("millions de dinars courants"), fig_bdp()), (_f("en % du PIB"), fig_bdp(pib=True))]
+    # « recettes » et « dépenses » de la balance des paiements : crédits et débits des
+    # opérations avec l'extérieur, non des flux du budget de l'État.
+    vues[0][1].denominateur_budgetaire = False
+    return vues
+
+
+def fig_bdp(pib: bool = False):
     r = soldes_retenus()
+    if pib:
+        den = _pib_long()
+        r = r[r.annee.isin(den)].copy()
+        r["valeur_md"] = [100 * v / den[int(a)] for a, v in zip(r.annee, r.valeur_md)]
     figtools.apply_lang_font()
     fig, ax = plt.subplots(figsize=(9, 4.6))
     styles = {"paiements_courants": ("#1f4e79", 2.4, "-"), "solde_general": ("#000000", 2.0, "-"),
@@ -498,7 +584,7 @@ def fig_bdp():
         ax.plot(s.annee, s.valeur_md, color=c, lw=lw, ls=ls, marker="o", ms=2.5,
                 label=figtools.fig_text(lib_bdp(p)))
     ax.axhline(0, color=GRIS, lw=0.8)
-    ax.set_ylabel(_f("millions de dinars courants (soldes)"))
+    ax.set_ylabel(_f("soldes, en % du PIB") if pib else _f("millions de dinars courants (soldes)"))
     ax.xaxis.set_major_locator(MaxNLocator(integer=True))  # années entières (pas 1977,5)
     ax.grid(axis="y", alpha=0.3)
     ax.legend(fontsize=7, loc="lower left", frameon=False, ncol=2)
@@ -717,6 +803,13 @@ def bornes_protectorat() -> dict:
 
 
 def fig_protectorat():
+    fig = _fig_protectorat()
+    fig.denominateur_exempt = ("recettes publiées en francs sous le Protectorat : aucun PIB de la "
+                               "période dans les séries du précis")
+    return fig
+
+
+def _fig_protectorat():
     d = protectorat()
     figtools.apply_lang_font()
     fig, ax = plt.subplots(figsize=(9, 4.8))

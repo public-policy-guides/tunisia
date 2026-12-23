@@ -164,14 +164,15 @@ Dans le textile, le salaire d'entrée est celui de l'agent payé à l'heure de l
 #| output: asis
 figtools.figure_tabs(
     mt.vues_cc_salaire_entree(), mt.table_cc_salaire_entree(), mt.SERIE_CC_GRILLES,
-    "marche-travail-smig-smag",
+    "marche-travail-smig-smag", mt.SERIE_IPC, mt.SERIE_IPC_RECENT,
     slug="fig_mt_cc_salaire_entree",
     caption=("Salaire horaire d'entrée des conventions du textile et du bâtiment-travaux "
-             "publics et SMIG horaire du régime de 48 heures, en dinars courants ; rapport du "
-             "salaire d'entrée au SMIG ; 1974-2026"),
+             "publics et SMIG horaire du régime de 48 heures, en dinars courants et en dinars "
+             f"de {mt.ANNEE_BASE} ; rapport du salaire d'entrée au SMIG ; 1974-2026"),
     note_lecture=(
         "Chaque point est le salaire horaire de base du bas d'une grille, à sa date d'effet, "
-        "hors indemnités de la convention. Dans la vue du rapport, le trait en escalier divise "
+        "hors indemnités de la convention. La vue en dinars constants déflate chaque point par "
+        "l'indice des prix de son année, et le SMIG année par année. Dans la vue du rapport, le trait en escalier divise "
         "la grille en vigueur par le SMIG horaire en vigueur le même jour : une marche qui "
         "monte, marquée d'un point, est une nouvelle grille ; une marche qui descend, sans "
         "point, est un relèvement du SMIG. Chaque branche a un trait continu — le textile de "

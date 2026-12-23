@@ -95,8 +95,14 @@ def _parts() -> plt.Figure:
     return fig
 
 
+EXEMPT_VA = ("valeur ajoutée d'une branche : rapportée au total des valeurs ajoutées (vue « Part "
+             "du total »), dénominateur propre des comptes par branche")
+
+
 def vues_va():
-    return [("Montants", _barres()), ("Part du total", _parts())]
+    vues = [("Montants", _barres()), ("Part du total", _parts())]
+    vues[0][1].denominateur_exempt = EXEMPT_VA
+    return vues
 
 
 def table_va():

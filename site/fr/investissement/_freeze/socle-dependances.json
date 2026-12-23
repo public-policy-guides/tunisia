@@ -1,17 +1,63 @@
 {
  "#resultats": {
-  "index.qmd": "7e8f9e6c017bbca13987dfe09f4467115a65879d"
+  "_etat.qmd": "297907098fbb37684d5dac1266272c7c14b0194e",
+  "_fbcf.qmd": "4d685fa5b9ecf16a829e884a4bfc5f4e9f303bd1",
+  "index.qmd": "da8c967189ca2a0f3e477b7c185af1fc030df1fa"
  },
- "index.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "746f5499eb9f9b8fdf8a09e56bdb5dfa2cefcb48",
+ "_etat.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-desagregation-nature.csv": "1e2788353a7d4117834e7b231024d5f7ddd13037",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "data/seriescache/tn.ins_s13_editions.csv": "ad5c3a413e70e6eedc0c281d1d87ee1fa6f22c2f",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
   "site/fr/encadres-comptes/equipement-etat.md": "73896a119356e327dfb2964bb2f2b8d0919f1ec5",
   "site/fr/encadres-comptes/passage-fbcf.md": "edd87adb24d88c06ead2ca1aa14d4ba9aae14401",
   "site/fr/encadres-comptes/transferts-capital-etat.md": "7cfa936692f1a8b640f52b8231310d1bcb3e6490",
-  "site/fr/investissement/figdata/fig_invest_secteurs.csv": "s1:63d17c76b15a9269cbeaef98a786d2ba49dd4d69",
+  "site/fr/investissement/figdata/fig_invest_equipement.csv": "s1:26e83d6c336bdd48c061755c4e3ccdfd61643edd",
+  "site/fr/investissement/figdata/fig_invest_equipement.csv.yml": "s1:17e3211df44284393e8f0ededf035db302ce8082",
+  "site/fr/investissement/figures/investissement.py": "f206ae7477cb44fa529003a86e91554bcb3fba96"
+ },
+ "_fbcf.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-desagregation-nature.csv": "1e2788353a7d4117834e7b231024d5f7ddd13037",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "data/seriescache/tn.ins_s13_editions.csv": "ad5c3a413e70e6eedc0c281d1d87ee1fa6f22c2f",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "site/fr/investissement/figdata/fig_invest_secteurs.csv": "s1:1a820ecb43f4b5186eb54b78af068204a3d5a232",
   "site/fr/investissement/figdata/fig_invest_secteurs.csv.yml": "s1:1814d2e05d783d7849b5d9884c406cbe7a98fd74",
-  "site/fr/investissement/figures/investissement.py": "d2b4efc19dc8a1e841a33e940177f4ac1f9b0378"
+  "site/fr/investissement/figdata/fig_invest_taux.csv": "s1:43616c65165d411544099be81d2313e47b7c02e9",
+  "site/fr/investissement/figdata/fig_invest_taux.csv.yml": "s1:bcdb0dd28904b9098203c72cf2cc92bb42b64c8c",
+  "site/fr/investissement/figures/investissement.py": "f206ae7477cb44fa529003a86e91554bcb3fba96"
+ },
+ "index.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
+  "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-desagregation-nature.csv": "1e2788353a7d4117834e7b231024d5f7ddd13037",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/cnat-fbcf.csv": "9f9543cfe4e6aef40fa818c2256d001c66eb7f16",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "data/seriescache/tn.ins_s13_editions.csv": "ad5c3a413e70e6eedc0c281d1d87ee1fa6f22c2f",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "site/fr/investissement/_gen/overview-adjacent.md": "c220e1d3243839f2982086f65933c80ba4f6f53a",
+  "site/fr/investissement/_gen/overview-families.md": "fb41fe7069d96b35ab0c5f9a3d1c45ecd4b0538a",
+  "site/fr/investissement/_gen/overview-policies.md": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+  "site/fr/investissement/figdata/fig_invest_poids.csv": "s1:0b0375168b112a69c0d36018af89f1d7d240db50",
+  "site/fr/investissement/figdata/fig_invest_poids.csv.yml": "s1:bd9991d1035a01d95ebed1f84079d856611de55c",
+  "site/fr/investissement/figures/investissement.py": "f206ae7477cb44fa529003a86e91554bcb3fba96"
  }
 }

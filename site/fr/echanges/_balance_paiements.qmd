@@ -101,8 +101,10 @@ Toutes les valeurs de ce volume sont en dinars ; les échanges, eux, se règlent
 #| label: fig-echanges-change
 #| echo: false
 #| output: asis
+_vues = ech.vues_change()
+_vues[0][1].denominateur_nature = "taux"   # cours de change : un prix relatif, non un montant
 figtools.figure_tabs(
-    ech.vues_change(), ech.table_change(), "change-dinar",
+    _vues, ech.table_change(), "change-dinar",
     slug="fig_echanges_change",
     caption="Cours du dinar contre le dollar des États-Unis, 1960-2025 (dinars pour un dollar, moyenne annuelle)",
     note_lecture=(

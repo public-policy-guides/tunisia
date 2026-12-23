@@ -89,7 +89,10 @@ def _croissance() -> plt.Figure:
 
 
 def vues_population():
-    return [("Population", _barres()), ("Croissance", _croissance())]
+    barres = _barres()
+    # La population elle-même : la rapporter à la population n'a pas de sens.
+    barres.denominateur_exempt = "population totale (le dénominateur lui-même)"
+    return [("Population", barres), ("Croissance", _croissance())]
 
 
 def table_population():

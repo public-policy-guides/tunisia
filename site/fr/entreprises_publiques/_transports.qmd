@@ -433,8 +433,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import transferts_transport as tt
 tt.figure(
     "rfr_sfax",
-    caption=("Transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, par nature, 2016-2024, en millions de dinars courants"),
-    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants."),
+    caption=("Transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, par nature, 2016-2024, en millions de dinars courants, puis le total en % du PIB et des dépenses de l'État hors service de la dette"),
+    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants. La dernière vue rapporte le total de chaque entité au PIB et aux dépenses de l'État hors service de la dette (réalisations ; 2024 rapporté aux dépenses réalisées)."),
 )
 ```
 
@@ -1447,8 +1447,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import transferts_transport as tt
 tt.figure(
     "srt_sntri",
-    caption=("Transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, par nature, 2016-2024, en millions de dinars courants"),
-    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants."),
+    caption=("Transferts du budget à l'ensemble des sociétés régionales de transport et à la SNTRI, par nature, 2016-2024, en millions de dinars courants, puis le total en % du PIB et des dépenses de l'État hors service de la dette"),
+    note_lecture=("Pour chaque exercice, la dernière édition du rapport sur les transferts et les garanties qui le donne ; 2016 à 2023 : réalisations ; 2024 : loi de finances (hachures). Le nombre au-dessus de la barre est le total imprimé ; les couleurs sont les natures imprimées. Dinars courants. La dernière vue rapporte le total de chaque entité au PIB et aux dépenses de l'État hors service de la dette (réalisations ; 2024 rapporté aux dépenses réalisées)."),
 )
 ```
 

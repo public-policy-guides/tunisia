@@ -33,7 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="a-propos_files/libs/bootstrap/bootstrap.min.js"></script>
 <link href="a-propos_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="a-propos_files/libs/bootstrap/bootstrap-41dcca731516dd637855e031970282da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<!-- Style de la page d'accueil engendrée par socle-structurer (asset du socle, repris du précis
+<!-- Style de la page d'accueil engendrée par ppg-structure (asset du socle, repris du précis
      tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
      `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
      Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
@@ -330,7 +330,7 @@ function socleLangue() {
   return "fr";
 }
 
-// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
@@ -430,7 +430,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
 // ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
 // section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
-//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
 //   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
 //   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
 //      mène au même endroit ;
@@ -865,7 +865,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <!-- Déposé par le socle (socle.structure) : ne pas éditer, ne pas suivre dans git. -->
-<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ar">CC BY-SA 4.0</a> · <a href="https://public-policy-guides.github.io/">كل البلدان</a></div></div></footer>
+<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ar">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">كل البلدان</a></div></div></footer>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

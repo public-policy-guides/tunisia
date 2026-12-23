@@ -173,7 +173,9 @@ def table_perimetre() -> pd.DataFrame:
 
 def figure(caption: str, note_lecture: str | None = None) -> None:
     """Émet la figure du périmètre en onglets (chunk `output: asis`, étiqueté `fig-…`)."""
-    figtools.figure_tabs(fig_perimetre(), table_perimetre(), ENSEMBLE, ETABLISSEMENTS,
+    fig = fig_perimetre()
+    fig.denominateur_exempt = "dénombrement d'entreprises du périmètre, liste par liste, non de personnes"
+    figtools.figure_tabs(fig, table_perimetre(), ENSEMBLE, ETABLISSEMENTS,
                          slug="fig_ep_liste_perimetre", caption=caption,
                          note_lecture=note_lecture, nominal=False)
     plt.close("all")

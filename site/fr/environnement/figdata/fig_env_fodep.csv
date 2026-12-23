@@ -1,19 +1,19 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-11
-# séries (tunisia_data) : env-fodep-previsions, budget-vote-realise
-# sources (citation) : @lf-1993, @decret-93-2120, @lf-2013, @minfin-repartition-depenses-xls
-# fiches : 
-# méthode/hypothèses : Prévisions votées, et non des décaissements réalisés. Les primes effectivement versées par le fonds ne figurent pas dans les lois de finances.
-# note : Fonds de dépollution : prévision des lois de finances, en millions de dinars courants et en part de la dépense de l'État, 2011-2020
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : env-fodep-previsions, budget-vote-realise, denominateurs-depenses-etat-pib
+# sources (citation) : @lf-1993; @decret-93-2120; @lf-2013; @minfin-repartition-depenses-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : Prévisions votées, et non des décaissements réalisés. Les primes effectivement versées par le fonds ne figurent pas dans les lois de finances., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Fonds de dépollution : prévision des lois de finances, en millions de dinars courants, en part de la dépense de l'État et en % du PIB, 2011-2020
 Année (loi de finances),"Prévision
 (millions de dinars)","Part de la dépense
-de l'État (%)"
-2011,33.0,0.192
-2012,44.0,0.23
-2013,44.0,0.2
-2014,40.0,0.178
-2015,40.0,0.18
-2016,18.0,0.075
-2017,18.0,0.066
-2018,17.0,0.057
-2019,17.0,0.052
-2020,17.0,0.045
+de l'État (%)",En % du PIB
+2011,33.0,0.192,0.0487
+2012,44.0,0.23,0.0595
+2013,44.0,0.2,0.0556
+2014,40.0,0.178,0.0469
+2015,40.0,0.18,0.0445
+2016,18.0,0.075,0.0189
+2017,18.0,0.066,0.0176
+2018,17.0,0.057,0.015
+2019,17.0,0.052,0.0138
+2020,17.0,0.045,0.0142

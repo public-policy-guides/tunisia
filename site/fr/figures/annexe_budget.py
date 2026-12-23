@@ -76,6 +76,14 @@ _L = {
     "v_compo":   {"fr": "composition (millions de dinars)", "ar": "التركيبة (مليون دينار)"},
     "v_pression":{"fr": "pression fiscale (% du PIB)",   "ar": "الضغط الجبائي (٪ من الناتج)"},
     "v_compo_pib": {"fr": "composition (% du PIB)", "ar": "التركيبة (٪ من الناتج)"},
+    "v_compo_rec": {"fr": "composition (% des recettes de l'État)",
+                    "ar": "التركيبة (٪ من موارد الدولة)"},
+    "y_pct_rec_imp": {"fr": "recettes fiscales par impôt, en % des recettes totales de l'État",
+                      "ar": "الجباية حسب الأداء، ٪ من جملة موارد الدولة"},
+    "v_pct_pib": {"fr": "en % du PIB", "ar": "٪ من الناتج المحلي الإجمالي"},
+    "v_pct_dep": {"fr": "en % des dépenses de l'État", "ar": "٪ من نفقات الدولة"},
+    "y_pct_dep": {"fr": "en % des dépenses de l'État hors dette",
+                  "ar": "٪ من نفقات الدولة دون الدين"},
     "y_pct_pib_imp": {"fr": "recettes fiscales par impôt, en % du PIB", "ar": "الجباية حسب الأداء، ٪ من الناتج"},
     "irpp":      {"fr": "IRPP",     "ar": "الدخل"},
     "is":        {"fr": "IS",       "ar": "الشركات"},
@@ -181,11 +189,14 @@ def _trace_serie(df: pd.DataFrame, col_v: str, col_r: str, ylabel: str):
 
 def vues_serie():
     df = _courant()
-    return [
+    vues = [
         (_lab("y_md"), _trace_serie(df, "vote_MDT", "reel_MDT", _lab("y_md"))),
         (_lab("y_const", a=ANNEE_PRIX),
          _trace_serie(df, "vote_const", "reel_const", _lab("y_const", a=ANNEE_PRIX))),
     ]
+    vues[0][1].denominateur_exempt = ("les dépenses de l'État elles-mêmes (dénominateur) ; "
+                                      "en % du PIB : fig-bud-pib")
+    return vues
 
 
 def table_serie() -> pd.DataFrame:
@@ -322,11 +333,40 @@ def fig_recettes_compo_pib():
     return fig
 
 
+def _compo_recettes_etat() -> pd.DataFrame:
+    """Chaque impôt rapporté aux recettes totales réalisées de l'État de l'année."""
+    cols = [c for c, _, _ in _POSTES]
+    den = figtools.denominateur("recettes_etat")
+    d = figtools.series(SERIE_RECETTES)[["annee"] + cols].sort_values("annee").copy()
+    d = d[d["annee"].isin(den)]
+    for c in cols:
+        d[c.replace("_MDT", "_pct_rec")] = [100 * v / den[int(a)]
+                                            for a, v in zip(d["annee"], d[c])]
+    return d
+
+
+def fig_recettes_compo_etat():
+    d = _compo_recettes_etat()
+    cols = [c.replace("_MDT", "_pct_rec") for c, _, _ in _POSTES]
+    fig, ax = plt.subplots(figsize=(9.5, 5.2))
+    ax.stackplot(d["annee"], *[d[c] for c in cols], labels=[_ft(k) for _, k, _ in _POSTES],
+                 colors=[c for *_, c in _POSTES])
+    ax.set_xlabel(_ft("x_annee"))
+    ax.set_ylabel(_ft("y_pct_rec_imp"))
+    ax.set_xlim(d["annee"].min(), d["annee"].max())
+    ax.set_ylim(0, 100)
+    ax.legend(fontsize=8, loc="lower left", ncol=2)
+    ax.grid(alpha=0.2)
+    fig.tight_layout()
+    return fig
+
+
 def vues_recettes():
     return [
         (_lab("v_compo"), fig_recettes()),
         (_lab("v_pression"), fig_recettes_pib()),
         (_lab("v_compo_pib"), fig_recettes_compo_pib()),
+        (_lab("v_compo_rec"), fig_recettes_compo_etat()),
     ]
 
 
@@ -339,7 +379,10 @@ def table_recettes() -> pd.DataFrame:
     cp = _compo_pib()
     pct_cols = [c.replace("_MDT", "_pct_pib") for c, _, _ in _POSTES]
     out = out.merge(cp[["annee"] + pct_cols], on="annee", how="left")
-    return out.round({c: 1 for c in ["pression_fiscale_pct_pib"] + pct_cols})
+    ce = _compo_recettes_etat()
+    rec_cols = [c.replace("_MDT", "_pct_rec") for c, _, _ in _POSTES]
+    out = out.merge(ce[["annee"] + rec_cols], on="annee", how="left")
+    return out.round({c: 1 for c in ["pression_fiscale_pct_pib"] + pct_cols + rec_cols})
 
 
 # --- figure 4 : désagrégation des dépenses par nature (vue budgétaire) ---------
@@ -520,14 +563,20 @@ def _service() -> pd.DataFrame:
     return figtools.series(SERIE_SERVICE).sort_values("annee")
 
 
-def fig_service_md():
+def fig_service_md(mesure: str | None = None):
+    """Principal et intérêts empilés, en millions de dinars ou (`mesure="pib"`) en % du PIB."""
     d = _service()
+    if mesure == "pib":
+        pib = figtools.denominateur("pib")
+        d = d[d["annee"].isin(pib)].copy()
+        for c in ("principal_MDT", "interets_MDT"):
+            d[c] = [100 * v / pib[int(a)] for a, v in zip(d["annee"], d[c])]
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
     ax.stackplot(d["annee"], d["principal_MDT"], d["interets_MDT"],
                  labels=[figtools.fig_text(_sl("l_princ")), figtools.fig_text(_sl("l_inter"))],
                  colors=["#999999", "#c0392b"])
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_md"))
+    ax.set_ylabel(_ft("y_pct") if mesure == "pib" else _ft("y_md"))
     ax.set_xlim(d["annee"].min(), d["annee"].max())
     ax.legend(fontsize=9, loc="upper left")
     ax.grid(alpha=0.2)
@@ -553,6 +602,7 @@ def vues_service():
     return [
         (_sl("v_md"),       fig_service_md()),
         (_sl("v_part_dep"), fig_service_part()),
+        (_lab("v_pct_pib"), fig_service_md("pib")),
     ]
 
 
@@ -562,6 +612,10 @@ _MI_L = {
     "v_2025": {"fr": "les missions du budget 2025",        "ar": "مهمات ميزانية 2025"},
     "v_evo":  {"fr": "évolution 2021-2025 (principales missions)", "ar": "التطور 2021-2025"},
     "l_reste": {"fr": "autres missions",                   "ar": "مهمات أخرى"},
+    "v_part": {"fr": "2025, en % du budget de l'État",     "ar": "2025، ٪ من ميزانية الدولة"},
+    "x_part": {"fr": "en % du budget de l'État (total des missions)",
+               "ar": "٪ من ميزانية الدولة (مجموع المهمات)"},
+    "v_pib":  {"fr": "évolution, en % du PIB",             "ar": "التطور، ٪ من الناتج"},
 }
 
 
@@ -570,9 +624,12 @@ def _mi(key):
     return st.get(figtools.lang(), st["fr"])
 
 
-def fig_missions_2025():
+def fig_missions_2025(part: bool = False):
+    """Les missions de 2025, en millions de dinars ou (`part`) en % du total des missions."""
     d = figtools.series(SERIE_MISSIONS)
     d = d[d["annee"] == 2025].dropna(subset=["plf_MDT"]).sort_values("plf_MDT")
+    if part:
+        d = d.assign(plf_MDT=100 * d["plf_MDT"] / d["plf_MDT"].sum())
     top = d.nlargest(12, "plf_MDT").sort_values("plf_MDT")
     reste = d[~d["mission_fr"].isin(top["mission_fr"])]["plf_MDT"].sum()
     labels = [figtools.fig_text(_mi("l_reste"))] + [figtools.fig_text(m) for m in top["mission_fr"]]
@@ -582,14 +639,18 @@ def fig_missions_2025():
     fig, ax = plt.subplots(figsize=(9.5, 6.2))
     ax.barh(range(len(vals)), vals, color=couleurs)
     ax.set_yticks(range(len(vals)), labels, fontsize=8)
-    ax.set_xlabel(_ft("y_md"))
+    ax.set_xlabel(figtools.fig_text(_mi("x_part")) if part else _ft("y_md"))
     ax.grid(alpha=0.25, axis="x")
     fig.tight_layout()
     return fig
 
 
-def fig_missions_evo():
+def fig_missions_evo(pib: bool = False):
     d = figtools.series(SERIE_MISSIONS).dropna(subset=["plf_MDT"])
+    if pib:
+        den = figtools.denominateur("pib")
+        d = d[d["annee"].isin(den)].copy()
+        d["plf_MDT"] = [100 * v / den[int(a)] for a, v in zip(d["annee"], d["plf_MDT"])]
     top6 = d[d["annee"] == 2025].nlargest(6, "plf_MDT")["mission_fr"]
     pal = ["#1f4e79", "#e08214", "#c0392b", "#1a9850", "#8e44ad", "#4393c3"]
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
@@ -598,7 +659,7 @@ def fig_missions_evo():
         ax.plot(s["annee"], s["plf_MDT"], color=c, lw=1.8, marker="o", ms=3,
                 label=figtools.fig_text(m))
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_md"))
+    ax.set_ylabel(_ft("y_pct") if pib else _ft("y_md"))
     ax.set_xticks(sorted(d["annee"].unique()))
     ax.grid(alpha=0.25)
     ax.legend(fontsize=8, loc="upper left")
@@ -610,6 +671,8 @@ def vues_missions():
     return [
         (_mi("v_2025"), fig_missions_2025()),
         (_mi("v_evo"),  fig_missions_evo()),
+        (_mi("v_part"), fig_missions_2025(part=True)),
+        (_mi("v_pib"),  fig_missions_evo(pib=True)),
     ]
 
 
@@ -637,17 +700,25 @@ def _me(key):
     return st.get(figtools.lang(), st["fr"])
 
 
-def fig_missions_exe_evo():
+def fig_missions_exe_evo(mesure: str | None = None):
+    """Payé par mission : millions de dinars, ou en % du PIB ("pib") ou des dépenses de
+    l'État hors dette ("depenses_etat")."""
     d = figtools.series(SERIE_MISSIONS_EXE)
+    den = figtools.denominateur(mesure) if mesure else None
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
     for cle, lab, c in _ME_TOP:
         s = d[d["mission"] == cle].dropna(subset=["paye_MDT"]).sort_values("annee")
+        if den is not None:
+            s = s[s["annee"].isin(den)]
+            y = [100 * v / den[int(a)] for a, v in zip(s["annee"], s["paye_MDT"])]
+        else:
+            y = s["paye_MDT"]
         if s.empty:
             continue
-        ax.plot(s["annee"], s["paye_MDT"], color=c, lw=1.8, marker="o", ms=3,
+        ax.plot(s["annee"], y, color=c, lw=1.8, marker="o", ms=3,
                 label=figtools.fig_text(lab))
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_md"))
+    ax.set_ylabel(_ft({None: "y_md", "pib": "y_pct", "depenses_etat": "y_pct_dep"}[mesure]))
     ax.grid(alpha=0.25)
     ax.legend(fontsize=8, loc="upper left")
     fig.tight_layout()
@@ -690,6 +761,8 @@ def vues_missions_execute():
     return [
         (_me("v_evo"),  fig_missions_exe_evo()),
         (_me("v_taux"), fig_missions_exe_taux()),
+        (_lab("v_pct_dep"), fig_missions_exe_evo("depenses_etat")),
+        (_lab("v_pct_pib"), fig_missions_exe_evo("pib")),
     ]
 
 
@@ -710,6 +783,10 @@ _CH_L = {
     "v_2014": {"fr": "les chapitres du budget payé 2014", "ar": "أبواب الميزانية 2014"},
     "v_evo":  {"fr": "évolution 2008-2014 (principaux chapitres)", "ar": "التطور 2008-2014"},
     "l_reste": {"fr": "autres chapitres", "ar": "أبواب أخرى"},
+    "v_part": {"fr": "2014, en % du budget payé de l'État", "ar": "2014، ٪ من ميزانية الدولة"},
+    "x_part": {"fr": "en % du budget payé de l'État (total des chapitres)",
+               "ar": "٪ من ميزانية الدولة المدفوعة (مجموع الأبواب)"},
+    "v_pib":  {"fr": "évolution, en % du PIB", "ar": "التطور، ٪ من الناتج"},
 }
 
 
@@ -724,9 +801,11 @@ def _chap_court(c: str) -> str:
              .replace("Ministère de ", ""))
 
 
-def fig_chapitres_2014():
+def fig_chapitres_2014(part: bool = False):
     d = figtools.series(SERIE_CHAPITRES)
     d = d[d["annee"] == 2014].copy()
+    if part:
+        d["paye_MDT"] = 100 * d["paye_MDT"] / d["paye_MDT"].sum()
     top = d.nlargest(12, "paye_MDT").sort_values("paye_MDT")
     reste = d[~d["chapitre"].isin(top["chapitre"])]["paye_MDT"].sum()
     labels = [figtools.fig_text(_ch("l_reste"))] + \
@@ -736,14 +815,18 @@ def fig_chapitres_2014():
     fig, ax = plt.subplots(figsize=(9.5, 6.2))
     ax.barh(range(len(vals)), vals, color=coul)
     ax.set_yticks(range(len(vals)), labels, fontsize=8)
-    ax.set_xlabel(_ft("y_md"))
+    ax.set_xlabel(figtools.fig_text(_ch("x_part")) if part else _ft("y_md"))
     ax.grid(alpha=0.25, axis="x")
     fig.tight_layout()
     return fig
 
 
-def fig_chapitres_evo():
+def fig_chapitres_evo(pib: bool = False):
     d = figtools.series(SERIE_CHAPITRES)
+    if pib:
+        den = figtools.denominateur("pib")
+        d = d[d["annee"].isin(den)].copy()
+        d["paye_MDT"] = [100 * v / den[int(a)] for a, v in zip(d["annee"], d["paye_MDT"])]
     top6 = d[d["annee"] == 2014].nlargest(6, "paye_MDT")["chapitre"]
     pal = ["#c0392b", "#1f4e79", "#e08214", "#1a9850", "#8e44ad", "#4393c3"]
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
@@ -752,7 +835,7 @@ def fig_chapitres_evo():
         ax.plot(s["annee"], s["paye_MDT"], color=col, lw=1.8, marker="o", ms=3,
                 label=figtools.fig_text(_chap_court(c)))
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_md"))
+    ax.set_ylabel(_ft("y_pct") if pib else _ft("y_md"))
     ax.grid(alpha=0.25)
     ax.legend(fontsize=8, loc="upper left")
     fig.tight_layout()
@@ -763,6 +846,8 @@ def vues_chapitres():
     return [
         (_ch("v_2014"), fig_chapitres_2014()),
         (_ch("v_evo"),  fig_chapitres_evo()),
+        (_ch("v_part"), fig_chapitres_2014(part=True)),
+        (_ch("v_pib"),  fig_chapitres_evo(pib=True)),
     ]
 
 
@@ -786,11 +871,24 @@ def _rt(key):
     return st.get(figtools.lang(), st["fr"])
 
 
-def fig_recettes_totales():
+def fig_recettes_totales(mesure: str | None = None):
+    """Recettes face aux dépenses : millions de dinars, en % du PIB ("pib"), ou en % des
+    dépenses hors dette ("dep" : taux de couverture des dépenses par les recettes)."""
     d = figtools.series(SERIE_RECETTES_TOT).merge(
         figtools.series(SERIE_NATURE)[["annee", "total_hors_dette_MDT"]], on="annee")
     d = d.merge(figtools.series(SERIE_SERVICE)[["annee", "interets_MDT"]], on="annee", how="left")
     d = d.sort_values("annee")
+    if mesure:
+        if mesure == "pib":
+            pib = figtools.denominateur("pib")
+            d = d[d["annee"].isin(pib)].copy()
+            den = [pib[int(a)] for a in d["annee"]]
+        else:
+            d = d.copy()
+            den = list(d["total_hors_dette_MDT"])
+        for c in ("recettes_fiscales_MDT", "recettes_non_fiscales_MDT", "interets_MDT"):
+            d[c] = [100 * v / x for v, x in zip(d[c], den)]
+        d["total_hors_dette_MDT"] = [100 * v / x for v, x in zip(d["total_hors_dette_MDT"], den)]
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
     ax.stackplot(d["annee"], d["recettes_fiscales_MDT"], d["recettes_non_fiscales_MDT"],
                  labels=[figtools.fig_text(_rt("l_fisc")), figtools.fig_text(_rt("l_nf"))],
@@ -800,7 +898,7 @@ def fig_recettes_totales():
     ax.plot(d["annee"], d["total_hors_dette_MDT"] + d["interets_MDT"], color="#c0392b",
             lw=1.2, ls="--", label=figtools.fig_text(_rt("l_dep_i")))
     ax.set_xlabel(_ft("x_annee"))
-    ax.set_ylabel(_ft("y_md"))
+    ax.set_ylabel(_ft({None: "y_md", "pib": "y_pct", "dep": "y_pct_dep"}[mesure]))
     ax.set_xlim(d["annee"].min(), d["annee"].max())
     ax.legend(fontsize=9, loc="upper left")
     ax.grid(alpha=0.2)
@@ -808,9 +906,20 @@ def fig_recettes_totales():
     return fig
 
 
+def vues_recettes_totales():
+    return [(_rt("v_face"), fig_recettes_totales()),
+            (_lab("v_pct_pib"), fig_recettes_totales("pib")),
+            (_lab("v_pct_dep"), fig_recettes_totales("dep"))]
+
+
 def table_recettes_totales() -> pd.DataFrame:
     d = figtools.series(SERIE_RECETTES_TOT).merge(
         figtools.series(SERIE_NATURE)[["annee", "total_hors_dette_MDT"]], on="annee", how="left")
+    pib = figtools.denominateur("pib")
+    d["recettes_totales_pct_pib"] = [round(100 * v / pib[int(a)], 1) if int(a) in pib else None
+                                     for a, v in zip(d["annee"], d["recettes_totales_MDT"])]
+    d["recettes_pct_depenses_hors_dette"] = (100 * d["recettes_totales_MDT"]
+                                             / d["total_hors_dette_MDT"]).round(1)
     return d
 
 

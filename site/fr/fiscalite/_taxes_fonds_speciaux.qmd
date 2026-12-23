@@ -324,9 +324,9 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import fonds_speciaux as fig_fst
 import figtools
 figtools.figure_tabs(
-    fig_fst.figure(), fig_fst.table(), *fig_fst.SERIES,
+    fig_fst.figure(), fig_fst.table(), *fig_fst.SERIES, "denominateurs-depenses-etat-pib",
     slug="fig_fst_serie",
-    caption="Recettes des fonds spéciaux du Trésor, en millions de dinars courants et en part des recettes fiscales de l'État, 1991-2025",
+    caption="Recettes des fonds spéciaux du Trésor, en millions de dinars courants, en part des recettes fiscales de l'État et en part du PIB, 1991-2025",
     note_lecture=(
         "Une barre par année de réalisation, ligne « Fonds Spéciaux de Trésor » de la rubrique "
         "« Autres impôts indirects » du classeur des recettes fiscales du ministère des Finances. "

@@ -328,6 +328,9 @@ def preparer_graphe(caption: str) -> dict:
     png_dir = Path("_fig")
     png_dir.mkdir(parents=True, exist_ok=True)
     mfig = fig_graphe()
+    mfig.denominateur_exempt = "schéma de réseau (liens de contrôle), aucun montant"
+    from socle import figures_denominateurs   # repli PNG hors figure_tabs : inventaire explicite
+    figures_denominateurs.collecter(_SLUG_GRAPHE, [(None, mfig)], caption=caption)
     mfig.savefig(png_dir / f"{_SLUG_GRAPHE}.png", dpi=150, bbox_inches="tight")
     plt.close(mfig)
     return donnees_ojs()
@@ -424,14 +427,18 @@ def graphe(caption: str, note_lecture: str | None = None) -> None:
 
 
 def barres_controleurs(caption: str, note_lecture: str | None = None) -> None:
-    figtools.figure_tabs(fig_barres_controleurs(), table_controleurs(), CARTE,
+    fig = fig_barres_controleurs()
+    fig.denominateur_exempt = "dénombrement d'entités contrôlées, par contrôleur, non de personnes"
+    figtools.figure_tabs(fig, table_controleurs(), CARTE,
                          slug="fig_ep_carte_controleurs", caption=caption,
                          note_lecture=note_lecture, nominal=False)
     plt.close("all")
 
 
 def repartition_secteurs(caption: str, note_lecture: str | None = None) -> None:
-    figtools.figure_tabs(fig_barres_secteurs(), table_secteurs(), CARTE,
+    fig = fig_barres_secteurs()
+    fig.denominateur_exempt = "dénombrement d'entités contrôlées, par secteur, non de personnes"
+    figtools.figure_tabs(fig, table_secteurs(), CARTE,
                          slug="fig_ep_carte_secteurs", caption=caption,
                          note_lecture=note_lecture, nominal=False)
     plt.close("all")

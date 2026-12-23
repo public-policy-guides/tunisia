@@ -22,9 +22,11 @@ figtools.figure_tabs(
     "finances-locales-communes-agregats", "finances-locales-fccl-lois-de-finances",
     "finances-locales-bm-1985-2012",
     "finances-locales-bm-1992", "finances-locales-bm-1997", "cnat-pib-nominal",
+    "denominateurs-depenses-etat-pib",
     slug="fig_fl_fccl",
     caption=("Le fonds commun des collectivités locales, puis les subventions annuelles du "
-             "budget de l'État, en millions de dinars courants et en % du PIB, 1976-2023"),
+             "budget de l'État, en millions de dinars courants, en % du PIB et en % des dépenses "
+             "de l'État, 1976-2023"),
     note_lecture=(
         "Chaque source est tracée à part. Les croix violettes sont le montant du fonds "
         "inscrit aux lois de finances pour 1976 à 1995 : le fonds entier — toutes "
@@ -55,7 +57,10 @@ figtools.figure_tabs(
         "raccordées : chaque changement, marqué d'un trait, est une rupture du seul "
         "dénominateur (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Les "
         "points de 1985 à 1991 sont rapportés au PIB du rapport de 1992, qui ne dit pas sa "
-        "base ; le rapport de 1997 ne publie pas de PIB."),
+        "base ; le rapport de 1997 ne publie pas de PIB. La troisième vue rapporte les mêmes "
+        "montants aux dépenses de l'État hors service de la dette (réalisations, depuis "
+        "1986) : les montants votés de 1986 à 1995 y sont rapportés à des dépenses "
+        "réalisées, ce qui en fait un ordre de grandeur."),
 )
 ```
 
@@ -462,15 +467,20 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import finances_locales as fl
 import figtools
 figtools.figure_tabs(
-    fl.vues_cpscl(), fl.table_cpscl(), "finances-locales-cpscl",
+    fl.vues_cpscl(), fl.table_cpscl(), "finances-locales-cpscl", "cnat-pib-nominal",
+    "denominateurs-depenses-etat-pib",
     slug="fig_fl_cpscl",
     caption=("La Caisse des prêts et de soutien des collectivités locales : flux de l'année "
-             "et impayés, en millions de dinars courants, 2005-2024"),
+             "et impayés, en millions de dinars courants, puis flux en % du PIB et des dépenses "
+             "de l'État, 2005-2024"),
     note_lecture=(
         "Les montants sont ceux des états de flux de trésorerie et du bilan de la caisse, en "
         "valeur absolue : les états portent les décaissements et les provisions en négatif. "
         "Ce sont des flux de trésorerie de la caisse ; ils ne se comparent pas sans précaution "
-        "aux transferts inscrits au budget de l'État ou reçus par les communes."),
+        "aux transferts inscrits au budget de l'État ou reçus par les communes. Les deux "
+        "dernières vues rapportent les flux au PIB (comptes de la nation, dernière édition "
+        "de chaque année) et aux dépenses de l'État hors service de la dette, pour en "
+        "donner l'ordre de grandeur."),
 )
 ```
 

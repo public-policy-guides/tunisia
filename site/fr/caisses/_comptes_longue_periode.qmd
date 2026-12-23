@@ -255,7 +255,7 @@ Pris ensemble, les organismes de sécurité sociale encaissent chaque année un 
 
 ```{python}
 #| label: fig-caisses-s1314-organismes
-#| fig-cap: "Comptes consolidés de l'ensemble des organismes de sécurité sociale (secteur S1314) : cotisations reçues, prestations versées, transferts entre administrations publiques et capacité ou besoin de financement, en dinars courants et rapportés au PIB, 2001-2025."
+#| fig-cap: "Comptes consolidés de l'ensemble des organismes de sécurité sociale (secteur S1314) : cotisations reçues, prestations versées, transferts entre administrations publiques et capacité ou besoin de financement, en dinars courants, rapportés au PIB et aux dépenses de l'État, 2001-2025."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -263,21 +263,24 @@ from figures import s1314_organismes_2001_2025 as og
 import figtools
 figtools.figure_tabs(
     og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "irpp-ratios",
+    "denominateurs-depenses-etat-pib",
     slug="fig_caisses_s1314_organismes",
     caption=("Comptes consolidés de l'ensemble des organismes de sécurité sociale "
              "(secteur S1314) : cotisations reçues, prestations versées, transferts entre "
              "administrations publiques et capacité ou besoin de financement, en dinars "
-             "courants et rapportés au PIB, 2001-2025"),
+             "courants, rapportés au PIB et aux dépenses de l'État, 2001-2025"),
     note_lecture=(
         "Les comptes portent sur l'**ensemble** des organismes de sécurité sociale pris "
         "comme un seul sous-secteur des administrations publiques — le secteur S1314 de la "
         "comptabilité nationale —, **sans ventilation par caisse** (CNSS, CNRPS, CNAM) **ni "
         "par branche** : la source ne la donne pas. Les montants sont en millions de dinars "
-        "**courants**. Quatre vues se partagent le graphique : cotisations reçues et "
+        "**courants**. Cinq vues se partagent le graphique : cotisations reçues et "
         "prestations versées ; capacité (+) ou besoin (−) de financement en millions de "
         "dinars ; le même solde en pourcentage du PIB que retient le ministère des Finances "
         "[@minfin-indicateurs-fp] ; transferts courants reçus et versés entre "
-        "administrations publiques — la ligne où s'inscrivent les concours de l'État. Chaque "
+        "administrations publiques — la ligne où s'inscrivent les concours de l'État — en "
+        "millions de dinars, puis en pourcentage des dépenses de l'État hors service de la "
+        "dette, pour en donner l'ordre de grandeur au regard du budget. Chaque "
         "grandeur est tracée en **deux tronçons séparés, jamais raccordés** : la base 1983 "
         "des comptes nationaux pour les années 2001-2014, la base 2015 pour les années "
         "2015-2025 ; la ligne pointillée en marque le passage. Sur les années 2015 à 2017, "
@@ -311,7 +314,7 @@ Ces montants sont des prévisions des lois de finances, non des recettes réalis
 
 ```{python}
 #| label: fig-caisses-versements-budget
-#| fig-cap: "Versements des caisses au budget de l'État inscrits au tableau A (recettes du budget général) des lois de finances : forfaits hospitaliers CNSS et CNRPS, contribution au programme des familles nécessiteuses et majoration FSE, puis ligne agrégée, en dinars courants et en pourcentage du PIB, 1985-2005."
+#| fig-cap: "Versements des caisses au budget de l'État inscrits au tableau A (recettes du budget général) des lois de finances : forfaits hospitaliers CNSS et CNRPS, contribution au programme des familles nécessiteuses et majoration FSE, puis ligne agrégée, en dinars courants, en pourcentage du PIB et des recettes de l'État, 1985-2005."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
@@ -319,11 +322,13 @@ from figures import tableau_a_caisses_1985_2005 as ta
 import figtools
 figtools.figure_tabs(
     ta.vues(), ta.table(), "lf-tableau-a-caisses", "irpp-ratios",
+    "budget-recettes-totales",
     slug="fig_caisses_versements_budget",
     caption=("Versements des caisses au budget de l'État inscrits au tableau A (recettes du "
              "budget général) des lois de finances : forfaits hospitaliers CNSS et CNRPS, "
              "contribution au programme des familles nécessiteuses et majoration FSE, puis "
-             "ligne agrégée, en dinars courants et en pourcentage du PIB, 1985-2005"),
+             "ligne agrégée, en dinars courants, en pourcentage du PIB et des recettes de l'État, "
+             "1985-2005"),
     note_lecture=(
         "Les montants sont ceux que **prévoit** chaque loi de finances au tableau A de ses "
         "recettes — des prévisions, non des réalisations —, en millions de dinars "
@@ -339,7 +344,10 @@ figtools.figure_tabs(
         "permet pas de décomposer le saut. La seconde vue donne le total des versements en "
         "pourcentage du PIB que retient le ministère des Finances [@minfin-indicateurs-fp], "
         "en deux tronçons séparés à la même date ; la gestion 1985, sans PIB disponible "
-        "dans cette source, n'y est pas tracée. L'onglet Données donne chaque ligne du "
+        "dans cette source, n'y est pas tracée. La troisième vue rapporte le même total aux "
+        "recettes totales **réalisées** du budget de l'État, faute de réalisation connue "
+        "de la ligne elle-même : c'est un ordre de grandeur, pas une part exacte ; elle "
+        "commence en 1986, première année de la série des recettes. L'onglet Données donne chaque ligne du "
         "tableau A et la loi de finances dont elle est tirée."),
 )
 ```
@@ -362,6 +370,7 @@ from figures import cnrps_css_2018_2023 as cs
 import figtools
 figtools.figure_tabs(
     cs.vues(), cs.table(), "cnrps-ratios-charges-produits", "cnrps-ue-jumelage-2021",
+    "denominateurs-depenses-etat-pib",
     slug="fig_caisses_css_cnrps",
     caption=("Contribution sociale de solidarité attribuée à la CNRPS, 2018-2023, et besoin "
              "de financement du régime des pensions de la caisse, 2015-2020, en millions de "
@@ -379,7 +388,8 @@ figtools.figure_tabs(
         "aucune source identifiée. La seconde vue donne, pour situer cette part, le besoin "
         "de financement du régime des pensions de la CNRPS de 2015 à 2020, tel que la fiche "
         "de jumelage le mesure avant imputation de la contribution ; les deux vues viennent "
-        "de sources et d'années différentes et ne sont pas raccordées."),
+        "de sources et d'années différentes et ne sont pas raccordées. La troisième vue "
+        "rapporte les deux grandeurs au PIB nominal (base 2015)."),
 )
 ```
 

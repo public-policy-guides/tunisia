@@ -56,13 +56,14 @@ figtools.figure_tabs(
     sy.fig_soldes_budget(), sy.table_soldes(),
     "cnat-secteurs", "budget-solde-dette",
     slug="fig_synthese_soldes_budget",
-    caption="Besoin de financement de l'administration centrale (comptes) et déficit du budget de l'État, 2015-2024 (milliards de dinars courants)",
+    caption="Besoin de financement de l'administration centrale (comptes) et déficit du budget de l'État, 2015-2024 (milliards de dinars courants ; en % du PIB)",
     note_lecture=(
         "Trait plein : solde B.9 de l'administration centrale, comptes des secteurs de l'INS en "
         "base 2015, chaque année dans la dernière édition qui la publie. Trait tireté : déficit "
         "budgétaire publié par le ministère des Finances, hors privatisation, dons extérieurs et "
-        "revenus confisqués. Les deux grandeurs sont en dinars courants : aucune n'est rapportée "
-        "au PIB. 2024 est semi-définitive dans les comptes."))
+        "revenus confisqués. Onglet « En % du PIB » : les deux soldes rapportés au même PIB "
+        "(comptes de l'INS, base 2015) ; le déficit y diffère donc du ratio publié par le "
+        "ministère, calculé sur son propre PIB. 2024 est semi-définitive dans les comptes."))
 ```
 
 **Les deux soldes ne se suivent pas d'une année à l'autre.** Le déficit budgétaire excède le besoin de l'administration centrale de 1 579,4 millions de dinars en 2015, de 2 127,7 millions en 2018, de 3 174,6 millions en 2020 et de 2 386,6 millions en 2023 ; l'écart tombe à 90,0 millions en 2022 et change de signe en 2019 (@fig-synthese-soldes-budget) [@ins-cnat-2015; @minfin-indicateurs-fp-xls]. Dans les tests du [compte reconstruit des administrations publiques](../compte-apu.html#sec-capu-residus), un écart dont l'ampleur et le signe changent d'une année à l'autre évoque un décalage d'enregistrement plutôt qu'une différence de périmètre, qui serait stable ; les séries réunies ici ne mesurent ni l'un ni l'autre.

@@ -374,10 +374,22 @@ def _barres_groupees(p, series, titre, ylabel):
     return fig
 
 
+def _en_pib(p):
+    """Le tableau `p` (index : années) rapporté au PIB de l'année (× 100) ; années sans PIB omises."""
+    pib = figtools.denominateur("pib")
+    p = p[[int(a) in pib for a in p.index]]
+    return p.apply(lambda col: [100 * float(v) / pib[int(a)] for a, v in zip(p.index, col)])
+
+
 def vues_tof():
-    return [("Par secteur", _barres_groupees(solde_tof(), SECTEURS_TOF,
+    p = solde_tof()
+    return [("Par secteur", _barres_groupees(p, SECTEURS_TOF,
                                              "Solde des créances et dettes par secteur (flux)",
-                                             "millions de dinars courants"))]
+                                             "millions de dinars courants")),
+            ("En % du PIB", _barres_groupees(_en_pib(p[[c for c, _, _ in SECTEURS_TOF]]),
+                                             SECTEURS_TOF,
+                                             "Solde des créances et dettes par secteur (flux)",
+                                             "en % du PIB"))]
 
 
 def table_tof():
@@ -390,13 +402,21 @@ def table_tof():
             row[lib] = float(p.loc[a, cle])
         row["Somme des quatre secteurs"] = round(sum(float(p.loc[a, c]) for c, _, _ in SECTEURS_TOF), 1)
         row["Reste du monde (imprimé)"] = float(p.loc[a, "S2"]) if "S2" in p.columns else None
+        pib = figtools.denominateur("pib").get(int(a))
+        for cle, lib, _ in SECTEURS_TOF:
+            row[f"{lib} (% du PIB)"] = round(100 * float(p.loc[a, cle]) / pib, 2) if pib else None
         rows.append(row)
     return pd.DataFrame(rows)
 
 
 def vues_tre():
-    return [("Emplois", _barres_groupees(emplois_tre(), EMPLOIS_TRE, "Emplois de l'ensemble des produits (TRE)",
-                                  "millions de dinars courants"))]
+    p = emplois_tre()
+    cles = [c for c, _, _ in EMPLOIS_TRE]
+    return [("Emplois", _barres_groupees(p, EMPLOIS_TRE, "Emplois de l'ensemble des produits (TRE)",
+                                  "millions de dinars courants")),
+            ("En % du PIB", _barres_groupees(_en_pib(p[cles]), EMPLOIS_TRE,
+                                             "Emplois de l'ensemble des produits (TRE)",
+                                             "en % du PIB"))]
 
 
 def table_tre():
@@ -407,5 +427,8 @@ def table_tre():
         row = {"Année": int(a), "Total des ressources": float(p.loc[a, "total_ressources"])}
         for cle, lib, _ in EMPLOIS_TRE:
             row[lib] = float(p.loc[a, cle])
+        pib = figtools.denominateur("pib").get(int(a))
+        for cle, lib, _ in EMPLOIS_TRE:
+            row[f"{lib} (% du PIB)"] = round(100 * float(p.loc[a, cle]) / pib, 2) if pib else None
         rows.append(row)
     return pd.DataFrame(rows)

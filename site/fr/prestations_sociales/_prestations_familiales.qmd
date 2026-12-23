@@ -481,8 +481,10 @@ Les allocations familiales sont un pourcentage du salaire, mais d'un salaire pla
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import prestations_familiales as pf
 import figtools
+_fig = pf.fig_plafond_smig()
+_fig.denominateur_exempt = "rapport sans unité (plafond ÷ SMIG du trimestre), déjà rapporté au salaire minimum"
 figtools.figure_tabs(
-    pf.fig_plafond_smig(), pf.table_plafond_smig(),
+    _fig, pf.table_plafond_smig(),
     pf.SERIE, pf.SERIE_SMIG,
     slug="fig_pf_plafond_smig",
     caption=("Plafond de l'assiette trimestrielle des allocations familiales, rapporté au "

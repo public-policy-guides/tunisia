@@ -411,7 +411,11 @@ def _structure_deciles() -> plt.Figure:
 
 
 def vues_deciles():
-    return [("Niveau", _barres_deciles()), ("Structure", _structure_deciles())]
+    niveau = _barres_deciles()
+    # Coupe d'une seule année (2021) : la monnaie constante n'ajoute rien à une comparaison
+    # entre déciles de la même année.
+    niveau.denominateur_exempt = "coupe d'une seule année (2021), comparaison entre déciles"
+    return [("Niveau", niveau), ("Structure", _structure_deciles())]
 
 
 def table_deciles() -> pd.DataFrame:

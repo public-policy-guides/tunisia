@@ -24,8 +24,10 @@ En 1958, l'État ouvre l'école gratuite à tous les enfants dès six ans. En 19
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import fig_educ_histoire as fig_eh
 import figtools
+_fig = fig_eh.fig_frise()
+_fig.denominateur_exempt = "frise chronologique (schéma des textes, sans grandeur)"
 figtools.figure_tabs(
-    fig_eh.fig_frise(), fig_eh.table_frise(), fig_eh.FRISE,
+    _fig, fig_eh.table_frise(), fig_eh.FRISE,
     slug="fig_educ_histoire_frise",
     caption="Les lois du système éducatif, 1956-2026 : une bande par ordre d'enseignement ou par règle, et la naissance des organes et des aides",
     note_lecture=(

@@ -28,8 +28,8 @@ attendu INS **126 610,6 MD** · reconstruit **2 576,2 MD** (2/2 sections chiffr�
 attendu INS **66 291,3 MD** · reconstruit **25 995,7 MD** (5/5 sections chiffrées) · couverture **39 %**
 
 - [Repères budgétaires et statistiques](remunerations_publiques/_regime_indiciaire.html#sec-ri-reperes-budgetaires) · Les rémunérations dans le secteur public · administration centrale → ménages · 21 696,6 MD (2023) · source : [@minfin-repartition-depenses-xls]
-- [Rémunération reçue des non-résidents](echanges/index.html#sec-echanges-d1-recue) · Les échanges extérieurs · reste du monde → ménages · 1 265,6 MD (2023) · source : [@bct-balance-paiements]
-- [Rémunération versée aux non-résidents](echanges/index.html#sec-echanges-d1-versee) · Les échanges extérieurs · sociétés non financières, sociétés financières, administration centrale → reste du monde · 53,8 MD (2023) · source : [@bct-balance-paiements]
+- [Rémunération reçue des non-résidents](echanges/_reste_du_monde.html#sec-echanges-d1-recue) · Les échanges extérieurs · reste du monde → ménages · 1 265,6 MD (2023) · source : [@bct-balance-paiements]
+- [Rémunération versée aux non-résidents](echanges/_reste_du_monde.html#sec-echanges-d1-versee) · Les échanges extérieurs · sociétés non financières, sociétés financières, administration centrale → reste du monde · 53,8 MD (2023) · source : [@bct-balance-paiements]
 - [Les rémunérations](finances_locales/_budgets.html#sec-fl-budg-comptes-remunerations) · Les finances locales · administrations locales → ménages · 689,4 MD (2023) · source : [@dgct-donnees-ouvertes]
 - [Dans les comptes](entreprises_publiques/_emploi_comptes.html#sec-ep-comptes) · Les entreprises publiques · sociétés non financières → ménages · 2 290,3 MD (2023) · source : [@minfin-ep-2022; @minfin-ep-2024; @minfin-ep-2025]
 
@@ -83,7 +83,7 @@ attendu INS **22 462,0 MD** · reconstruit **5 856,1 MD** (2/2 sections chiffré
 
 attendu INS **2 990,4 MD** · reconstruit **2 064,6 MD** (1/1 section chiffrée) · couverture **69 %**
 
-- [La redevance du gazoduc](echanges/index.html#sec-echanges-redevance-gaz) · Les échanges extérieurs · reste du monde → administration centrale · 2 064,6 MD (2023) · source : [@minfin-recettes-non-fiscales-xls]
+- [La redevance du gazoduc](echanges/_reste_du_monde.html#sec-echanges-redevance-gaz) · Les échanges extérieurs · reste du monde → administration centrale · 2 064,6 MD (2023) · source : [@minfin-recettes-non-fiscales-xls]
 
 ## Compte de distribution secondaire du revenu
 
@@ -120,7 +120,7 @@ attendu INS **15 430,4 MD** · reconstruit **0,0 MD** (+ 9 862,9 MD figés sur u
 
 attendu INS **23 051,3 MD** · reconstruit **944,6 MD** (1/1 section chiffrée) · couverture **4 %**
 
-- [Transferts courants versés aux non-résidents](echanges/index.html#sec-echanges-d7-versee) · Les échanges extérieurs · sociétés non financières, sociétés financières, ménages → reste du monde · 944,6 MD (2023) · source : [@bct-balance-paiements]
+- [Transferts courants versés aux non-résidents](echanges/_reste_du_monde.html#sec-echanges-d7-versee) · Les échanges extérieurs · sociétés non financières, sociétés financières, ménages → reste du monde · 944,6 MD (2023) · source : [@bct-balance-paiements]
 
 ### D.73 · Transferts courants entre admini. publiques
 
@@ -132,7 +132,7 @@ attendu INS **5 872,0 MD** · reconstruit **599,1 MD** (1/1 section chiffrée) �
 
 attendu INS **13 548,9 MD** · reconstruit **7 655,7 MD** (1/1 section chiffrée) · couverture **57 %**
 
-- [Transferts personnels reçus des non-résidents](echanges/index.html#sec-echanges-d75-recue) · Les échanges extérieurs · reste du monde → ménages · 7 655,7 MD (2023) · source : [@bct-balance-paiements]
+- [Transferts personnels reçus des non-résidents](echanges/_reste_du_monde.html#sec-echanges-d75-recue) · Les échanges extérieurs · reste du monde → ménages · 7 655,7 MD (2023) · source : [@bct-balance-paiements]
 
 ## Compte d'utilisation du revenu disponible
 
@@ -164,23 +164,23 @@ attendu INS **23 537,2 MD** · reconstruit **9 147,0 MD** (1/1 section chiffrée
 
 attendu INS **62 824,1 MD** · reconstruit **63 181,6 MD** (1/1 section chiffrée) · couverture **101 %**
 
-- [Exportations de biens](echanges/index.html#sec-echanges-p61) · Les échanges extérieurs · reste du monde → — · 63 181,6 MD (2023) · source : [@bct-balance-paiements]
+- [Exportations de biens](echanges/_reste_du_monde.html#sec-echanges-p61) · Les échanges extérieurs · reste du monde → — · 63 181,6 MD (2023) · source : [@bct-balance-paiements]
 
 ### P.62 · Exportation de services
 
 attendu INS **16 593,8 MD** · reconstruit **16 703,4 MD** (1/1 section chiffrée) · couverture **101 %**
 
-- [Exportations de services](echanges/index.html#sec-echanges-p62) · Les échanges extérieurs · reste du monde → — · 16 703,4 MD (2023) · source : [@bct-balance-paiements]
+- [Exportations de services](echanges/_reste_du_monde.html#sec-echanges-p62) · Les échanges extérieurs · reste du monde → — · 16 703,4 MD (2023) · source : [@bct-balance-paiements]
 
 ### P.71 · Importation de biens
 
 attendu INS **77 435,9 MD** · reconstruit **76 881,8 MD** (1/1 section chiffrée) · couverture **99 %**
 
-- [Importations de biens](echanges/index.html#sec-echanges-p71) · Les échanges extérieurs · — → reste du monde · 76 881,8 MD (2023) · source : [@bct-balance-paiements]
+- [Importations de biens](echanges/_reste_du_monde.html#sec-echanges-p71) · Les échanges extérieurs · — → reste du monde · 76 881,8 MD (2023) · source : [@bct-balance-paiements]
 
 ### P.72 · Importation de services
 
 attendu INS **11 041,1 MD** · reconstruit **12 004,5 MD** (1/1 section chiffrée) · couverture **109 %**
 
-- [Importations de services](echanges/index.html#sec-echanges-p72) · Les échanges extérieurs · — → reste du monde · 12 004,5 MD (2023) · source : [@bct-balance-paiements]
+- [Importations de services](echanges/_reste_du_monde.html#sec-echanges-p72) · Les échanges extérieurs · — → reste du monde · 12 004,5 MD (2023) · source : [@bct-balance-paiements]
 

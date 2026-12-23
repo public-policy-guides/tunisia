@@ -1,18 +1,18 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-07
-# séries (tunisia_data) : cnam-comptes-2011-2021
-# sources (citation) : @cnam-etats-financiers-2011-2015, @cnam-etats-financiers-2016-2018, @cnam-etats-financiers-2018-2019, @cnam-etats-financiers-2020-2021
-# fiches : sources/sante-series-depenses.md
-# méthode/hypothèses : CHANGEMENT D'ÉDITION EN 2015-2016, SANS ANNÉE COMMUNE : 2011-2015 viennent de l'édition 2011-2015 (même publication, même présentation que les suivantes), 2016-2021 des trois éditions suivantes ; l'édition 2016-2018 imprime « 2015 » en tête de son état des flux sans aucune valeur, si bien que 2015 ne peut pas être recoupée entre deux éditions (2018 l'est, identique). 2011-2015 SAISIS À LA MAIN (document scanné, pp. 3 et 4) : produits − charges techniques = marge brute, marge − provisions = résultat technique net et huit lignes d'exploitation = flux net imprimé pour les cinq années ; résultat technique net + produits financiers − charges administratives = résultat d'exploitation à 1 millier près en 2011 (arrondi imprimé), exactement ensuite. La version texte publiée par la CNAM décale les colonnes et lit mal certains chiffres : elle ne sert qu'à recouper cinq valeurs. Les décaissements baissent de 1 766,5 MD (2015) à 1 486,7 MD (2016) sans explication dans les états : ne pas l'interpréter sans les notes aux états financiers. Ne pas additionner charges et décaissements : deux comptabilités. Les charges techniques ne ventilent pas maladie, assurances sociales et AT/MP.
-# note : CNAM : charges techniques et administratives, puis prestations décaissées, tous régimes, 2011-2021
-Année,Charges techniques (milliers D),Charges administratives (milliers D),Prestations décaissées (milliers D),Édition des comptes
-2011,1510622,71893,1291089,2011-2015
-2012,1738751,83844,1594648,2011-2015
-2013,1802790,103094,1748750,2011-2015
-2014,1900913,107667,1766517,2011-2015
-2015,2013350,126739,1766499,2011-2015
-2016,2074070,140772,1486719,2016-2018
-2017,2191280,146713,1437156,2016-2018
-2018,2236255,219538,2156471,2019-2018
-2019,2367411,171464,2013924,2019-2018
-2020,2369875,177416,2094310,2020-2021
-2021,2452805,193518,1906781,2020-2021
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : cnam-comptes-2011-2021, denominateurs-depenses-etat-pib
+# sources (citation) : @cnam-etats-financiers-2011-2015; @cnam-etats-financiers-2016-2018; @cnam-etats-financiers-2018-2019; @cnam-etats-financiers-2020-2021; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/sante-series-depenses.md, sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : CHANGEMENT D'ÉDITION EN 2015-2016, SANS ANNÉE COMMUNE : 2011-2015 viennent de l'édition 2011-2015 (même publication, même présentation que les suivantes), 2016-2021 des trois éditions suivantes ; l'édition 2016-2018 imprime « 2015 » en tête de son état des flux sans aucune valeur, si bien que 2015 ne peut pas être recoupée entre deux éditions (2018 l'est, identique). 2011-2015 SAISIS À LA MAIN (document scanné, pp. 3 et 4) : produits − charges techniques = marge brute, marge − provisions = résultat technique net et huit lignes d'exploitation = flux net imprimé pour les cinq années ; résultat technique net + produits financiers − charges administratives = résultat d'exploitation à 1 millier près en 2011 (arrondi imprimé), exactement ensuite. La version texte publiée par la CNAM décale les colonnes et lit mal certains chiffres : elle ne sert qu'à recouper cinq valeurs. Les décaissements baissent de 1 766,5 MD (2015) à 1 486,7 MD (2016) sans explication dans les états : ne pas l'interpréter sans les notes aux états financiers. Ne pas additionner charges et décaissements : deux comptabilités. Les charges techniques ne ventilent pas maladie, assurances sociales et AT/MP., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : CNAM : charges techniques et administratives, puis prestations décaissées, tous régimes, 2011-2021 (millions de dinars courants ; en % du PIB)
+Année,Charges techniques (milliers D),Charges administratives (milliers D),Prestations décaissées (milliers D),Édition des comptes,"PIB (MD, série denominateurs-depenses-etat-pib)",Charges techniques (% du PIB),Prestations décaissées (% du PIB)
+2011,1510622,71893,1291089,2011-2015,67747.3,2.23,1.906
+2012,1738751,83844,1594648,2011-2015,73895.4,2.353,2.158
+2013,1802790,103094,1748750,2011-2015,79096.6,2.279,2.211
+2014,1900913,107667,1766517,2011-2015,85345.7,2.227,2.07
+2015,2013350,126739,1766499,2011-2015,89802.2,2.242,1.967
+2016,2074070,140772,1486719,2016-2018,95286.9,2.177,1.56
+2017,2191280,146713,1437156,2016-2018,102011.5,2.148,1.409
+2018,2236255,219538,2156471,2019-2018,112985.5,1.979,1.909
+2019,2367411,171464,2013924,2019-2018,122969.3,1.925,1.638
+2020,2369875,177416,2094310,2020-2021,119502.1,1.983,1.753
+2021,2452805,193518,1906781,2020-2021,131544.6,1.865,1.45

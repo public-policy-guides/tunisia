@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : budget-recettes-totales
-# sources (citation) : @minfin-recettes-fiscales; @minfin-recettes-non-fiscales-xls
-# fiches : 
-# méthode/hypothèses : 
-# note : تقديرات إيرادات صندوق النهوض بالمسكن لفائدة الأجراء في قوانين المالية، 2011-2020، كنسبة من إيرادات الدولة الجملية المنجزة
+# المصادر (للاستشهاد) : @minfin-recettes-fiscales; @minfin-recettes-non-fiscales-xls
+# البطاقات : 
+# المنهجية/الفرضيات : 
+# ملاحظة : تقديرات إيرادات صندوق النهوض بالمسكن لفائدة الأجراء في قوانين المالية، 2011-2020، كنسبة من إيرادات الدولة الجملية المنجزة
 annee,prevision_md,loi,cle,page,remarque,recettes_etat_md,part_recettes_etat_pct
 2011,32,القانون عدد 58 لسنة 2010، قانون المالية لسنة 2011,lf-2011,3482,,16753.1,0.191
 2012,25,القانون عدد 1 لسنة 2012، قانون المالية التكميلي لسنة 2012,lfc-2012,938,تقدير مُراجع,18488.4,0.135

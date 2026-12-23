@@ -1,17 +1,17 @@
 {
  "#resultats": {
-  "_carburants.qmd": "c2dc9150336d0892d68c6cbfc1478c841e8cde4e",
-  "_depense.qmd": "8af478cad5008807792ee8be4856f93d1596518b",
-  "_electricite_gaz.qmd": "aa3455285633b3ed24d962e18d1d89245f8965d0",
-  "_exterieurs.qmd": "d97b830d7d8e7251163480ee4851737b6d7c1184",
-  "_incidence.qmd": "a66ded00cbebaa8326dcc9b9e44cbf850d04a235",
-  "_institution.qmd": "10aa02be0dd05cb11e3e0be3ba45c1c376f2ede0",
-  "_produits_base.qmd": "26ba7798c20da3538d46544d2027c65509373efe",
-  "_transport.qmd": "78df5b65262b704be2f3d9109b3bb17bf1baf1e2"
+  "_carburants.qmd": "d6a755b6a7b35a766c7e16af20fc5236ff233e7e",
+  "_depense.qmd": "440699cca9a1c043f1fc1a54dc12a5cf26ee7f4c",
+  "_electricite_gaz.qmd": "9355e7bfc89aad73cafd75c149652c8aa39a053e",
+  "_exterieurs.qmd": "c346d575dbd3c3405278f6671779d207191afca6",
+  "_incidence.qmd": "2e4a4ec7e539ca048b52ac9e78ff4099ee09b62a",
+  "_institution.qmd": "a136ac41835e71318b5877d90c931b080fb52605",
+  "_produits_base.qmd": "6e6ec2d99d1b831764b85f91c23c72c4061edb45",
+  "_transport.qmd": "3d43ac034fbc01b17f1fc70fedae536048366039"
  },
  "_carburants.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",
@@ -89,7 +89,7 @@
  },
  "_depense.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",
@@ -144,7 +144,7 @@
  },
  "_electricite_gaz.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-parts.csv": "d4f17375512688e5f49271e765891ae75114c617",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/one-gaz-prix-cout.csv": "df9b13ec9d2e6a77b2c71d52dcc8533d2e4b97d9",
@@ -189,7 +189,7 @@
  },
  "_exterieurs.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",
@@ -242,7 +242,7 @@
  },
  "_incidence.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",
@@ -320,7 +320,7 @@
  },
  "_institution.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",
@@ -400,7 +400,7 @@
  },
  "_produits_base.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-cereales-parametres.csv": "fa81e5f2cc30a51cc645ea92d59d589e9f7a69e3",
@@ -473,7 +473,7 @@
  "_transport.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/bm-livre-blanc-2016-transport-trafic-comptes.csv": "fba31e6de6831b8a366b7573313621a99bd4be01",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/compensation-carburants-audit-2014.csv": "e33b5b31663d21b30a3e25e5196efe0b8670ec95",
   "data/seriescache/compensation-carburants-beneficiaires.csv": "8d8b9615ecb85f22ba5ded8490b512eb4aa8801a",
   "data/seriescache/compensation-compte-caisse.csv": "acddaeae7929021af5b59f94cc6536acf1919bbf",

@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : masse-salariale-ratios
-# sources (citation) : @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @ins-pib-base-2015-2010-2020
-# fiches : sources/minfinances-indicateurs.md
-# méthode/hypothèses : Le PIB n'est pas d'une seule base : base 1983 jusqu'en 1996 (présumée pour 1990-1991) ; base 1997 rétropolée par l'INS en 1997-2001 ; valeurs propres au ministère des Finances en 2002-2004 et en 2025, dont la source ne précise pas la base ; base 1997 en 2005-2009 ; base 2015 de l'INS de 2010 à 2024, rétropolée par l'INS pour 2010-2014. Ruptures de série en 1997, 2002, 2005, 2010 et 2025 : la part du PIB se lit à l'intérieur d'un segment, les bases n'étant ni chaînées ni raccordées. La part dans les dépenses de l'État ne dépend d'aucune base.
-# note : كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي وإلى نفقات الدولة، 1990-2025
+# المصادر (للاستشهاد) : @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @ins-pib-base-2015-2010-2020
+# البطاقات : sources/minfinances-indicateurs.md
+# المنهجية/الفرضيات : Le PIB n'est pas d'une seule base : base 1983 jusqu'en 1996 (présumée pour 1990-1991) ; base 1997 rétropolée par l'INS en 1997-2001 ; valeurs propres au ministère des Finances en 2002-2004 et en 2025, dont la source ne précise pas la base ; base 1997 en 2005-2009 ; base 2015 de l'INS de 2010 à 2024, rétropolée par l'INS pour 2010-2014. Ruptures de série en 1997, 2002, 2005, 2010 et 2025 : la part du PIB se lit à l'intérieur d'un segment, les bases n'étant ni chaînées ni raccordées. La part dans les dépenses de l'État ne dépend d'aucune base.
+# ملاحظة : كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي وإلى نفقات الدولة، 1990-2025
 السنة,% من الناتج المحلي الإجمالي,سنة أساس الناتج,هل أُعيد احتساب الناتج؟,انقطاع في السلسلة,% من إجمالي النفقات,% من نفقات التسيير,كتلة الأجور (م.د),الناتج المعتمد (م.د),مصدر الناتج
 1990,11.49,أساس 1983 (مفترض),إعادة الاحتساب غير محدَّدة في المصدر,,39.07,58.94,1243.0,10815.7,وزارة المالية (ناتج مستخرج من العجز المنشور بالدينار وبنقاط الناتج)
 1991,11.71,أساس 1983 (مفترض),إعادة الاحتساب غير محدَّدة في المصدر,,40.1,61.4,1409.0,12028.8,وزارة المالية (ناتج مستخرج من العجز المنشور بالدينار وبنقاط الناتج)

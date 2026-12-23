@@ -1,15 +1,13 @@
 {
  "#resultats": {
-  "_autres_risques.qmd": "eb52641e4990778ec6d96681f791ca04c5a8db6d",
-  "_logement_social.qmd": "3ac218ad4ae3c6be55f405b8c68c9ac5c4473300",
-  "_non_contributives.qmd": "de6ac8f82ba4a164d354db2bb71ea8f9ff516809",
-  "_prestations_familiales.qmd": "839048d78bba889fa88ce5921666a02bb6f1c9a6",
-  "_soins.qmd": "a67f4e32895b5014e0dce29774804b5545828a1e"
+  "_logement_social.qmd": "5ba5612d4144f0cc82445b25e263caa5077f68bf",
+  "_non_contributives.qmd": "86abb82a5c6280ce2a451efb2e2481aa91862e41",
+  "_prestations_familiales.qmd": "197774cae50b1dac3145350b6334af0c4cdf0faf",
+  "_soins.qmd": "765804143ff23c4d1720199e1ce60c6b8b07b1c9"
  },
- "_autres_risques.qmd": {},
  "_logement_social.qmd": {
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/log-prelevements-fonds.csv": "a57aa0ec6d3d8dec4fad22d71ed0e7a88f88852a",
@@ -27,7 +25,7 @@
  "_non_contributives.qmd": {
   "data/seriescache/amen-social-allocataires-tableau.csv": "5fbf8555fd317b7d84732b9b0b39a5505f14428a",
   "data/seriescache/amen-social-effectifs-suivi.csv": "74ea58d15dd92c776760503338647e9141e6c421",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-pib-nominal.csv": "ee80629c0ce753235432a221f01bb5cd7821c6e3",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/marche-travail-smig-smag.csv": "70672786306bdf89c79033a5c77d8e2b2129f5ae",
@@ -52,7 +50,7 @@
  },
  "_prestations_familiales.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnss-retrospective-ressources-emplois.csv": "fb0ae1bf599d96d61da2c9c9f6eef1fd92d1981d",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/irpp-ratios.csv": "c6311cbf2c50c1cc3c1c7409b17e70ebf7643e26",

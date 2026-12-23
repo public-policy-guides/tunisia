@@ -1662,9 +1662,10 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import epargne_capital as fig_ep
 import figtools
 figtools.figure_tabs(
-    fig_ep.fig(), fig_ep.table(), fig_ep.SERIE,
+    fig_ep.vues(), fig_ep.table(), fig_ep.SERIE, "denominateurs-depenses-etat-pib",
+    "budget-recettes-totales",
     slug="fig_irpp_epargne_depenses_fiscales",
-    caption="Coût des déductions liées à l'épargne selon les rapports sur les dépenses fiscales annexés aux projets de loi de finances pour 2021, 2024 et 2025, exercices 2017-2023",
+    caption="Coût des déductions liées à l'épargne selon les rapports sur les dépenses fiscales annexés aux projets de loi de finances pour 2021, 2024 et 2025, exercices 2017-2023, en millions de dinars courants, en % du PIB et en % des recettes de l'État",
     note_lecture=(
         "Une marque par rapport ; les points d'un même rapport sont seuls reliés, et rien "
         "n'est raccordé d'un rapport à l'autre. Pour l'exercice 2022, les rapports pour 2024 "

@@ -17,7 +17,127 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
 1. **Synthèse** (_apu, _prelevements, _soldes_dette, _depense_fonction, _redistribution, _recoupements, _etat_art) — livré (PR #58, 22/12) ; `_depense_fonction` et `_redistribution` restent en ébauche.
 2. **Energie / industrie / logement** : plan fait ; découpage industrie et logement fait (non commité, 22/12) ; énergie faite ; livré ensemble (PR #60, 22/12). Reports : purger `energie/_freeze/_energie` orphelin, recapturer le golden, `ppg-verify-all` complet.
 3. **Cadre** (_monnaie_credit, _comptabilite_nationale, _regions) — livré (PR #57, 22/12).
-4. **Investissement, consommation, echanges** — à faire.
+4. **Investissement, consommation, echanges** — livré (PR #61, #62, #63, fusionnées le 23/12) : chapitres rédigés, 4 figures par volume, onglets % du PIB, relevés, notes des sources. Reports dans `backlog-{investissement,consommation,echanges}.md`.
+
+### Après fusion des lots (23/12)
+- Socle monté (b383349 : graduations d'années + tri des abscisses, socle #5 ; inventaire des dénominateurs des figures, socle #6).
+- Décision (utilisateur, 23/12, reco suivie) : **versionner `figures-denominateurs.csv`** (à vérifier : stable d'un rendu à l'autre).
+- `_freeze` fr purgé et ré-exécuté en entier pour remplir l'inventaire (sauvegarde : `/tmp/freeze-fr-sauvegarde-2026-12-23.tgz`) ;
+  `energie/_freeze/_energie` orphelin supprimé. Ensuite : `ppg-verify-all`, golden, `ppg-check-figures` → figures « manquant » volume par volume.
+- Report socle : `figures_denominateurs.collecter` fait lire-modifier-écrire sans verrou ; avec `--jobs N` une ligne peut se perdre
+  (rattrapée en `non_inventoriee` par `ppg-check-figures`). Poser un verrou (`fcntl.flock`) sur le CSV. → FAIT (socle #8).
+- PR #64 (socle b383349, rendu complet, golden) ; socle #8 fusionné (calibrage du classeur : « dinars de AAAA » = constant,
+  ylabels tous en % / indice = taux, part de l'État cherchée par fragment, figure sans libellé = a_juger, libellés par vue,
+  `ppg-check-figures --reclasser`, verrou). Premier inventaire (ancien classeur) : manquant 475, ok 103, sans_objet 63, a_juger 20.
+- Corrigés au passage : 9 postes d'échanges → `_reste_du_monde` (postes-comptables.csv) ; tableau des transferts d'industrie
+  engendré ; 3 références citées par des glossaires sans être dans le references.json du volume (ins-cres-bad-2013-subventions
+  → consommation, loi-avantages-fiscaux-2017 → echanges, loi75-35 → synthese) ; images périmées fig_cnss_* de ar/cotisations_sociales.
+- Report socle : les glossaires de volume (ppg-structure) reprennent des termes qui citent des références absentes du volume ;
+  ppg-structure devrait copier la référence ou le signaler.
+- **Décisions de règle (utilisateur, 23/12 : « je suis tes recos »)** :
+  (a) fiches d'entreprises publiques (89 figures fig_ep_*_fiches/_budget/_va) : exiger % du PIB (+ part de l'État) pour les
+  comptes d'une seule entreprise, ou les exempter (raison : comptes d'entité) sauf les transferts du budget (part de l'État) ?
+  (b) « % du total des charges / payé / des ressources de la CNSS » : dénominateur de structure accepté à la place de part_etat ?
+  (≤ 3 figures concernées).
+  → TRANCHÉ : (a) exempter les fiches d'entreprise (`fig.denominateur_exempt = "comptes d'entité"`), SAUF les figures de
+  transferts du budget, qui gardent la part de l'État ; (b) accepter « % du total des charges / payé / des ressources » comme
+  dénominateur de structure (changement du classeur dans le socle) ; (c) supprimer `_demo_figure_onglets.qmd`.
+- Inventaire après socle #8 (5026aad, rendu complet fr+ar, gels purgés) : manquant 333 (fr 237, ar 96), ok 150, sans_objet 161,
+  a_juger 20 ; ppg-verify-all OK ; golden inchangé. ar : 42 `manquant:constant` contre 21 en fr → vérifier si une tournure
+  arabe de la monnaie constante échappe encore au classeur (socle).
+- Images orphelines retirées (31 fichiers, antérieures au rendu du 23/12, slug non cité ou déplacé par le découpage).
+  Restent `non_inventoriee` : images fig_ep_* écrites par entreprises_publiques mais affichées en énergie/industrie
+  (module partagé grandes_entreprises.py), fig_ep_carte_graphe (image statique) et `_demo_figure_onglets.qmd` (fr et ar, hors
+  manifeste) → SUPPRIMÉ le 23/12 (décision c).
+- **23/12 après-midi** : socle #20 (dénominateur de structure — décision b ; monnaie constante en millimes et tournures
+  arabes « بدينار سنة 2025 »), #22 (`--reclasser` garde la nature et l'exigence de part de l'État établies au rendu : la
+  légende n'est pas stockée), #23 (`figtools.vues_rapportees` + `set_denominateurs` : vues « % du PIB / des dépenses de
+  l'État / de la population » en un appel). Reclassement : manquant 287, ok 196. Décision (a) appliquée dans
+  `grandes_entreprises.figure()` (slugs `_fiches/_budget/_va` exemptés « comptes d'entité ») ; rendu des 4 volumes EP lancé.
+- Après rendu EP (23/12 midi) : exempt 88, manquant 199. Socle #24 (xlabel des barh), #26 (séries de dénominateurs
+  ignorées pour juger la nature ; « envois de fonds » non budgétaire). Corrigés (non commités, rendu en cours) : synthese,
+  cadre, consommation, agriculture, transport, sante, environnement. Restent à instruire (fr) : caisses (4), cotisations (3),
+  retraites (9 : pension_minimale et ratio_demographique mal classés — montant individuel / taux), prestations (4),
+  rémunérations (5), finances locales (3), compensation, fiscalite, education, marche_travail ; puis l'édition ar.
+- **23/12 après-midi (2)** : petits volumes rendus et commités (PR #64). Socle #28 (`fig.denominateur_series` : série
+  citée par UNE figure comme seul dénominateur, p. ex. `irpp-ratios` pour son PIB — son titre « ratios au budget » rendait
+  budgétaires les comptes des caisses ; « pour 1 000 … »/« ‰ »/« لكل ألف » = taux ; « ٪ » arabe = %) et #29
+  (`fig.denominateur_nature` : nature déclarée par l'auteur quand les unités des séries mêlent agrégats et montants
+  individuels ; `"taux"` pour un rapport actifs/pensionnés). `figtools` : dénominateur `recettes_etat` (appelable sur
+  `budget-recettes-totales`, pour ne pas retirer la série des figures du budget qui la tracent).
+  Corrigés (rendu lancé, /tmp/rendu/six.log) : caisses (css_cnrps % PIB ; tableau A en % des recettes de l'État ;
+  S1314 transferts en % des dépenses ; CNSS post-2004 `denominateur_series`), cotisations (CNSS cotisations et
+  pensions/cotisations en % PIB ; ATMP déclarés exemptés — rapportés aux salariés dans fig-atmp-frequence),
+  finances locales (FCCL, CPSCL, dépenses des communes en % PIB et des dépenses de l'État), prestations (crédits Amen
+  social en % des dépenses ; plafond ÷ SMIG exempté — rapport sans unité ; allocataires déclarés `effectif`),
+  rémunérations (salaire moyen en dinars de 2025 ; augmentations et salaires par catégorie exemptés — compagnes `_reel`),
+  retraites (planchers, limite de calcul, niveaux CNRPS : vue en dinars de 2025 ; ratios actifs/pensionnés = taux).
+  Restent : `part_population` (lacune population), D2 (synthese soldes, cadre endettement), ar (copies plus anciennes des
+  modules : à resynchroniser depuis fr), compensation, fiscalite, education, marche_travail, entreprises publiques (29).
+- **23/12 nuit — annexes racine fr** (rendu /tmp/rendu/annexes.log) : socle #32 (`fig.denominateur_budgetaire =
+  False` : agrégat déclaré non budgétaire, p. ex. « recettes/dépenses » de la balance des paiements). `figtools` :
+  dénominateur `pib_long` (PIB courant publié accolé base par base, 1961-, `pib-courant-enchaine` « accolee »).
+  annexe-budget-etat : recettes fiscales + composition en % des recettes de l'État ; missions exécutées, missions
+  votées, chapitres en % des dépenses / du budget et du PIB ; service de la dette en % PIB ; recettes totales en % PIB
+  et en % des dépenses hors dette (taux de couverture) ; série longue des dépenses exemptée (dénominateur lui-même ;
+  % PIB = fig-bud-pib). annexe-comptes-nation : TOF et TRE en % PIB. annexe-dette-publique : échéancier (service
+  réalisé, encours) en % du PIB en dollars (PIB ÷ cours moyen `change-dinar` — approximation pour un encours),
+  effet de change, dette intérieure/extérieure, garanties en % PIB ; mur d'échéances par créancier exempté (années
+  projetées). series-longues : lois de règlement (gestions calendaires 1961-) et recettes BCT en % de `pib_long`
+  (exemptées pour la part de l'État : recettes et paiements de l'État eux-mêmes), balance des paiements en % PIB et
+  non budgétaire, Protectorat exempté (pas de PIB en francs). a_juger : frises exemptées ; cours de change `taux` ;
+  diplômés, licenciements, médecins conventionnés `effectif` ; parkings `montant_individuel`.
+  (D4, décision) édition ar : resynchroniser les modules ar depuis fr (copie + reprise des traductions arabes
+  propres à ar) ou porter figure par figure les seules vues rapportées. Reco : copie des modules fr (ils portent
+  déjà leurs libellés ar) puis diff des qmd ar ; changerait si des modules ar ont des corrections absentes de fr.
+  Reste fr après ce lot : part_etat des figures de dette et de soldes (TOF, dette ×4, inflation_canaux, cadre
+  endettement, synthèse soldes) = **D2** ; part_population (lacune série). ar : chantier à part (backlog-edition-ar).
+- **24/12** : socle monté 6435d9d → d340bbb (#33 glossaire local des pages générales, #35 `gdp_share` /
+  `gdp_by_base`, #36 zigzag) ; inventaire inchangé sauf `fig_ep_carte_graphe` (repli PNG du graphe OJS, hors
+  `figure_tabs`, signalé `non_inventoriee` par le socle à jour) → inscrit `exempt` (schéma de réseau) depuis
+  `preparer_graphe`. Glossaire : 4 définitions disaient encore « ce précis » (renommage « le guide » de 781828bcd non
+  porté dans `glossaire.yml`) → corrigées dans la source et les annexes engendrées ; à confirmer au prochain rendu
+  complet. Piste : `gdp_by_base` (#35) pour les % PIB de séries longues à cheval sur deux bases.
+- **23/12 soir** : lot des 6 volumes rendu et commité (f11ded4b1, PR #64) ; S1314 : légendes en clés brutes
+  corrigées ; décompositions du taux d'équilibre (retraites) déclarées `taux` ; 2 PNG orphelins de retraites retirés.
+  Lot 3 (rendu /tmp/rendu/lot3.log) :
+  compensation (vues % PIB des décompositions par produit / bénéficiaire, % dépenses de l'État des carburants et du
+  transport ; dénominateurs du module = PIB et dépenses de `compensation-parts`, ceux de la figure longue période ;
+  exemptions motivées des lectures de lois de finances, prévu/réalisé, prix à quelques dates, incidence 2010, trafic
+  en voyageurs ; taxe unique déclarée `montant_individuel` ; gaz en ktep exempté), entreprises publiques (transferts
+  aux grandes entreprises et RFR/SRT en % PIB et % dépenses ; `EXEMPTS_ENTITE` étendu à `_comptes`, `_rapports`,
+  `_groupe` ; cotées : CAC, résultats, capital, engagements BNA = comptes d'entité), énergie (FBCF en % du PIB de la
+  même base via `pib-courant-par-base` ; transferts STIR-STEG rapportés), VA de l'énergie, de l'industrie et du
+  logement exemptées (rapportées au total des VA, dénominateur propre), fiscalité (FST en % du PIB, épargne en % PIB
+  et des recettes de l'État ; TVA crédit/restitutions exemptée : 4 documents 2009-2014, rapportée aux recettes de
+  TVA), éducation (gestion et rémunérations en % du PIB), marché du travail (salaire d'entrée des conventions en dinars
+  de l'année de base ; dotations emploi rapportées ; rapports SMAG/SMIG = taux).
+  Nouvelle catégorie d'exemption : **dénombrements d'entités** (entreprises, textes agréés, délégations, affaires de
+  la CDF, entités par contrôleur) — `effectif` mais pas des personnes, la part de la population n'a pas de sens.
+  Lot 3 rendu et commité (f2ed7352d) ; socle #31 (`figure_escalier(denominateur_nature=…)`) monté (fe95bc7) pour les
+  timbres ; barèmes CPE et successions = taux ; carte des secteurs des EP = dénombrement. PNG orphelins retirés.
+  **Reste fr** : 13 `part_population` (lacune de série) et 19 figures des annexes racine — annexe-budget-etat
+  (missions_execute, recettes, recettes_totales, serie, service_dette), annexe-comptes-nation (cn_tof, cn_tre),
+  annexe-dette-publique (echeancier, echeancier_creanciers, effet_change, garanties_encours, inflation_canaux,
+  interieure), series-longues (sl_bdp, sl_recettes, sl_reglement), cadre_endettement_etat, synthese_soldes_budget ;
+  plusieurs dépendent de D2 (dette, solde : % du PIB suffit ?). a_juger fr : 10 (frises, parkings, etc.).
+  `fig_ep_carte_graphe` non inventoriée : image statique d'un schéma, normal.
+  Lacunes : (a) figdata de l'éducation (écrit par `fig_educ_depense_donnees.py`) sans colonne % PIB : l'onglet
+  Données ne montre pas la nouvelle vue ; (b) TVA et VA exemptées par jugement (à revoir si l'on veut le % PIB
+  partout) ; (c) ar non resynchronisé.
+- Piège : `uv run` sans `--all-extras` re-synchronise le venv SANS jupyter (le rendu échoue, nbformat absent). Toujours
+  `uv run --all-extras …` tant qu'un rendu tourne.
+- Lacune : aucune série de population dans le cache (pivot `population-ins-cnat` épinglé sans série) → les 40
+  `manquant:part_population` fr attendent la série (agent data, tunisia-data).
+- **Décisions tranchées par l'utilisateur le 24/12 (« je suis tes recos »)** :
+  (D1) `_freeze` versionné : `[publication] freeze = "tracked"` déclaré dans `socle.toml` (ppg-doctor ne le signale plus).
+  (D2) dette et solde lus en % du PIB seulement : socle #43 (c534bee) retire « déficit »/« dette » de
+  `_AGREGAT_BUDGETAIRE` (le « service de la dette » reste une dépense) ; `fig_synthese_soldes_budget` porte
+  `denominateur_budgetaire = False` (sa légende dit « budget »). Rendu `.`, cadre, synthese : les 8 figures D2 passent
+  `ok` ; inventaire fr : manquant = 16 `part_population` seulement.
+  (D3) exemptions par jugement (TVA crédit/restitutions, VA des branches, dénombrements d'entités) : gardées.
+  (D4) édition ar : recopier les modules fr (porteurs des libellés ar) puis comparer les qmd ar — chantier ouvert,
+  voir backlog-edition-ar.md.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 

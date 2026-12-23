@@ -46,14 +46,14 @@ Les taux décrits jusqu'ici fixent ce qui est dû ; ils ne disent pas ce qui est
 
 ```{python}
 #| label: fig-cotisations-cnss
-#| fig-cap: "Cotisations encaissées par la CNSS, tous régimes, 2000-2020 (source CNSS)."
+#| fig-cap: "Cotisations encaissées par la CNSS, tous régimes, 2000-2020, en millions de dinars courants et en % du PIB (source CNSS)."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import cotisations_encaissees as ce
 import figtools
 figtools.figure_tabs(
-    ce.fig_cotisations(), ce.table(), "cnss-cotisations",
+    ce.vues(), ce.table(), "cnss-cotisations", "denominateurs-depenses-etat-pib",
     slug="fig_cotisations_cnss",
     caption="Cotisations encaissées par la CNSS, tous régimes, 2000-2020",
     note_lecture=(
@@ -64,7 +64,8 @@ figtools.figure_tabs(
         "sans qu'aucun taux ait baissé. La série n'est donc pas homogène de part et "
         "d'autre de cette date. Le second, en **2020**, est un vrai recul — 3 445 puis "
         "3 430 millions — le premier depuis le transfert. Les montants sont en dinars "
-        "**courants** : c'est la forme de la courbe, non son niveau, qui s'interprète."),
+        "**courants** : c'est la forme de la courbe, non son niveau, qui s'interprète ; la "
+        "seconde vue les rapporte au PIB nominal (base 2015)."),
 )
 ```
 
@@ -158,14 +159,15 @@ Reste à rapprocher ce que les cotisations rapportent de ce que la caisse verse 
 
 ```{python}
 #| label: fig-pensions-vs-cotisations
-#| fig-cap: "CNSS : pensions versées et cotisations encaissées, 2000-2020 (source CNSS)."
+#| fig-cap: "CNSS : pensions versées et cotisations encaissées, 2000-2020, en millions de dinars courants et en % du PIB (source CNSS)."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import pensions_vs_cotisations as pvc
 import figtools
 figtools.figure_tabs(
-    pvc.fig_couverture(), pvc.table(), "cnss-cotisations", "cnss-pensions-versees",
+    pvc.vues(), pvc.table(), "cnss-cotisations", "cnss-pensions-versees",
+    "denominateurs-depenses-etat-pib",
     slug="fig_pensions_vs_cotisations",
     caption="CNSS : pensions versées et cotisations encaissées, 2000-2020",
     note_lecture=(
@@ -179,7 +181,8 @@ figtools.figure_tabs(
         "de la caisse. Ensuite, la rupture de 2006 n'affecte qu'une des deux courbes — "
         "celle des cotisations, amputée cette année-là des recettes maladie et "
         "accidents du travail — de sorte que l'écart antérieur tient pour partie à une "
-        "différence de champ. Les deux séries sont en dinars courants."),
+        "différence de champ. Les deux séries sont en dinars courants ; la seconde vue "
+        "les rapporte au PIB nominal (base 2015)."),
 )
 ```
 

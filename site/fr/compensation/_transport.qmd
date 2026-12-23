@@ -582,7 +582,8 @@ tr.figure(
     "interventions",
     caption=("Les interventions du budget au profit des entreprises du ministère du "
              "Transport, 2016-2024, en regard du poste « transport » de la dépense de "
-             "compensation : en millions de dinars courants et en part du PIB"),
+             "compensation : en millions de dinars courants, en part du PIB et en part des "
+             "dépenses de l'État hors service de la dette"),
     note_lecture=(
         "Chaque barre empile les « interventions » versées par le budget aux sociétés "
         "régionales de transport, à la société des transports de Tunis, à la Société "

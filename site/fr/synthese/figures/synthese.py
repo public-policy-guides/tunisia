@@ -281,6 +281,7 @@ def table_soldes() -> pd.DataFrame:
     b["annee"] = b["annee"].astype(int)
     b = b.set_index("annee")
     df["deficit_budget_md"] = df["annee"].map(b["deficit_MDT"])
+    df["deficit_budget_pct_pib"] = (100 * df["deficit_budget_md"] / df["pib_md"]).round(2)
     df["deficit_budget_pct_pib_publie"] = df["annee"].map(b["deficit_pct_pib"])
     df["ecart_b9_etat_moins_budget_md"] = (df["b9_apu_centrale_md"] - df["deficit_budget_md"]).round(1)
     df["statut"] = df["annee"].map(statuts())
@@ -303,19 +304,33 @@ def fig_soldes_secteurs():
     return fig
 
 
-def fig_soldes_budget():
-    df = table_soldes()
+def _trace_soldes_budget(df: pd.DataFrame, pct: bool):
     fig, ax = _axes()
-    ax.plot(df["annee"], df["b9_apu_centrale_md"] / 1000, marker="o", ms=3.5, color=COULEURS[0],
+    b9, dfc = df["b9_apu_centrale_md"], df["deficit_budget_md"]
+    if pct:
+        b9, dfc = 100 * b9 / df["pib_md"], 100 * dfc / df["pib_md"]
+    else:
+        b9, dfc = b9 / 1000, dfc / 1000
+    ax.plot(df["annee"], b9, marker="o", ms=3.5, color=COULEURS[0],
             label="Besoin de financement de l'administration centrale (comptes, B.9)")
-    ax.plot(df["annee"], df["deficit_budget_md"] / 1000, marker="s", ms=3.5, color=COULEURS[1], ls="--",
+    ax.plot(df["annee"], dfc, marker="s", ms=3.5, color=COULEURS[1], ls="--",
             label="Déficit du budget de l'État (ministère des Finances)")
     ax.axhline(0, color="black", lw=0.8)
     _marque_2020(ax)
-    ax.set_ylabel("milliards de dinars courants")
+    ax.set_ylabel("% du PIB (base 2015)" if pct else "milliards de dinars courants")
     ax.legend(fontsize=8, frameon=False, loc="lower left")
     fig.tight_layout()
     return fig
+
+
+def fig_soldes_budget():
+    """Vues : milliards de dinars courants, puis % du PIB (base 2015, même PIB pour les deux soldes)."""
+    df = table_soldes()
+    vues = [("Milliards de dinars", _trace_soldes_budget(df, False)),
+            ("En % du PIB", _trace_soldes_budget(df, True))]
+    # Un solde se lit en % du PIB seulement, sans part des dépenses de l'État (décision du 24/12).
+    vues[0][1].denominateur_budgetaire = False
+    return vues
 
 
 # --------------------------------------------------------------------------- recoupements

@@ -1,9 +1,9 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
 # séries (tunisia_data) : steg-prelevements-gaz
-# sources (citation) : @steg-ra-2005; @steg-ra-2007; @steg-ra-2008; @steg-ra-2009; @steg-ra-2010; @steg-ra-2011; @steg-ra-2012; @steg-ra-2013; @steg-ra-2014; @steg-ra-2015; @steg-ra-2016; @steg-ra-2017; @steg-ra-2018; @steg-ra-2019; @steg-ra-2020; @steg-ra-2021; @steg-ra-2023; @steg-ra-2024
-# fiches : docs/steg-gaz-electricite.md
-# méthode/hypothèses : Le total égale la somme des parties chaque année. De 2001 à 2006 les tableaux ne séparent pas la redevance des achats de gaz algérien. Le « total des achats gaz » de 2019-2024 vient d'un autre tableau et n'est pas le total des prélèvements. Quantités en ktep, pouvoir calorifique supérieur.
-# note : الغاز المسحوب من طرف الشركة التونسية للكهرباء والغاز حسب المصدر، 2001-2024 (ألاف أطنان مكافئة بترول، القيمة الحرارية العليا)
+# المصادر (للاستشهاد) : @steg-ra-2005; @steg-ra-2007; @steg-ra-2008; @steg-ra-2009; @steg-ra-2010; @steg-ra-2011; @steg-ra-2012; @steg-ra-2013; @steg-ra-2014; @steg-ra-2015; @steg-ra-2016; @steg-ra-2017; @steg-ra-2018; @steg-ra-2019; @steg-ra-2020; @steg-ra-2021; @steg-ra-2023; @steg-ra-2024
+# البطاقات : docs/steg-gaz-electricite.md
+# المنهجية/الفرضيات : Le total égale la somme des parties chaque année. De 2001 à 2006 les tableaux ne séparent pas la redevance des achats de gaz algérien. Le « total des achats gaz » de 2019-2024 vient d'un autre tableau et n'est pas le total des prélèvements. Quantités en ktep, pouvoir calorifique supérieur.
+# ملاحظة : الغاز المسحوب من طرف الشركة التونسية للكهرباء والغاز حسب المصدر، 2001-2024 (ألاف أطنان مكافئة بترول، القيمة الحرارية العليا)
 Année,Source du gaz,ktep (PCS),État,Lignes réunies,Source,Page,Lecture,Remarque
 2001,"Gaz algérien, redevance et achats non distingués (2001-2006)",927,publié,,rapport annuel 2005,p. 26,texte,gaz algérien : redevance consommée et achats non distingués dans ces tableaux
 2001,Gaz du champ de Miskar,1734,publié,,rapport annuel 2005,p. 26,texte,

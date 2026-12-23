@@ -30,14 +30,42 @@ Ce que le budget verse à l'ensemble des entreprises est exposé au chapitre « 
 
 Les tableaux des transferts de l'État par entreprise du rapport sur les entreprises publiques, éditions LF 2021 à LF 2024, donnent quatre des sept entreprises du secteur (@tbl-industrie-transferts). La SNCPA reçoit chaque année de 7,7 à 35,0 millions de dinars et l'Agence foncière industrielle de 3,4 à 6,0 ; El Fouladh ne reçoit que 10,0 millions de dinars en 2019 et les Ciments de Bizerte au plus 0,1 par an. La série s'arrête à l'exercice 2022, provisoire, et ne comprend ni la CPG, ni le Groupe chimique tunisien, ni les Ciments d'Oum El Kélil, dont les sections disent ce que le budget leur verse (@sec-ep-ge-cpg, @sec-ep-ge-gct, @sec-ep-ge-cimoek).
 
-| Entreprise | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 |
-|---|--:|--:|--:|--:|--:|--:|
-| SNCPA | 30,3 | 31,0 | 35,0 | 9,3 | 24,0 | 7,7 (p) |
-| Agence foncière industrielle | — | 3,4 | 4,0 | 5,0 | 6,0 | 5,0 (p) |
-| El Fouladh | 0 | 0 | 10,0 | 0 | 0 (p) | — |
-| Ciments de Bizerte | — | 0,068 | 0,1 | 0,1 | 0 | 0 (p) |
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "../../../scripts")
+import pandas as pd
+import figtools
 
-: Transferts du budget de l'État à quatre entreprises publiques de l'industrie, 2017-2022 (millions de dinars courants) {#tbl-industrie-transferts}
+# Dernière édition qui donne chaque exercice (colonne `derniere_edition` de la série).
+_t = pd.read_csv("../../../data/seriescache/entreprises-publiques-transferts-par-entreprise.csv")
+_t = _t[_t["derniere_edition"] & (_t["annee"] >= 2017)]
+_noms = {"sncpa": "SNCPA", "afi": "Agence foncière industrielle", "el_fouladh": "El Fouladh",
+         "ciments_bizerte": "Ciments de Bizerte"}
+_annees = list(range(2017, 2023))
+
+
+def _cellule(e, a):
+    x = _t[(_t["entite"] == e) & (_t["annee"] == a)]
+    if x.empty:
+        return "—"
+    v = x.iloc[0]
+    txt = str(v["imprime"]) if 0 < v["valeur_md"] < 0.1 else (
+        "0" if v["valeur_md"] == 0 else f"{v['valeur_md']:.1f}".replace(".", ","))
+    return txt + (" (p)" if v["statut"] == "provisoire" else "")
+
+
+_df = pd.DataFrame([{"Entreprise": n, **{str(a): _cellule(e, a) for a in _annees}}
+                    for e, n in _noms.items()])
+print(figtools.tableau_tabs_md(
+    _df, "entreprises-publiques-transferts-par-entreprise", slug="industrie_transferts",
+    tbl_id="tbl-industrie-transferts",
+    caption=("Transferts du budget de l'État à quatre entreprises publiques de l'industrie, "
+             "2017-2022 (millions de dinars courants ; (p) : provisoire ; — : non donné)"),
+    note_lecture=("Chaque exercice est lu dans la dernière édition du rapport sur les entreprises "
+                  "publiques qui le donne (LF 2021 à LF 2024) ; le dernier exercice d'une édition "
+                  "est provisoire.")))
+```
 
 Note : pour chaque exercice, la dernière édition du rapport qui l'imprime (LF 2021, tableau 31 ; LF 2022, tableau 38 ; LF 2023, tableau 40 ; LF 2024, tableau 45) ; (p) : exercice provisoire ; « — » : exercice non couvert par la série. Source : [@minfin-ep, p. 149-150 ; @minfin-ep-2022, p. 105-106 ; @minfin-ep-2023, p. 200-201 ; @minfin-ep-2024, p. 154-155].
 

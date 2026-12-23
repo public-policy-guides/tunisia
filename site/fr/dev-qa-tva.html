@@ -40,21 +40,8 @@ ul.task-list li input[type="checkbox"] {
 <body>
 
 <div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
-<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-  <nav id="TOC" role="doc-toc" class="toc-active">
-    <h2 id="toc-title">Table des matières</h2>
-   
-  <ul>
-  <li><a href="#verdict" id="toc-verdict" class="nav-link active" data-scroll-target="#verdict">Verdict</a></li>
-  <li><a href="#le-69-est-un-artefact-de-millésime-pas-un-trou" id="toc-le-69-est-un-artefact-de-millésime-pas-un-trou" class="nav-link" data-scroll-target="#le-69-est-un-artefact-de-millésime-pas-un-trou">Le «&nbsp;69&nbsp;%&nbsp;» est un artefact de millésime, pas un trou</a>
-  <ul class="collapse">
-  <li><a href="#décomposition-de-lécart-apparent" id="toc-décomposition-de-lécart-apparent" class="nav-link" data-scroll-target="#décomposition-de-lécart-apparent">Décomposition de l’écart apparent</a></li>
-  </ul></li>
-  <li><a href="#cascade-de-contrôle-attendu-ins-vs-reconstruit-budgétaire-par-année" id="toc-cascade-de-contrôle-attendu-ins-vs-reconstruit-budgétaire-par-année" class="nav-link" data-scroll-target="#cascade-de-contrôle-attendu-ins-vs-reconstruit-budgétaire-par-année">Cascade de contrôle — attendu INS vs reconstruit budgétaire, par année</a></li>
-  <li><a href="#limites-ne-pas-surconclure" id="toc-limites-ne-pas-surconclure" class="nav-link" data-scroll-target="#limites-ne-pas-surconclure">Limites — ne pas surconclure</a></li>
-  <li><a href="#correctif-suggéré-hors-de-cette-sonde" id="toc-correctif-suggéré-hors-de-cette-sonde" class="nav-link" data-scroll-target="#correctif-suggéré-hors-de-cette-sonde">Correctif suggéré (hors de cette sonde)</a></li>
-  </ul>
-</nav>
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+  
 </div>
 <main class="content" id="quarto-document-content">
 
@@ -78,6 +65,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="controle-source">
 <div class="callout callout-style-default callout-warning callout-titled" title="Page de contrôle interne (mode dev)">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -258,6 +246,7 @@ Page de contrôle interne (mode dev)
 <hr>
 <p><em>Engendré par <code>scripts/qa_reconstruction_tva.py</code>. Données&nbsp;: <code>postes-comptables.csv</code>, <code>_seriescache/cnat-secteurs.csv</code>, <code>_seriescache/recettes-fiscales-composition.csv</code>.</em></p>
 </section>
+</div>
 
 </main>
 <!-- /main column -->
@@ -271,7 +260,7 @@ function socleLangue() {
   return "fr";
 }
 
-// Met en forme les légendes des tableaux et des figures (voir legendes.scss) : le numéro
+// Met en forme les légendes des tableaux et des figures (styles : infobulles.scss, déposé en _socle_theme.scss) : le numéro
 // (« Tableau 2.3 », « جدول 2.3 ») est isolé dans un <span> stylable.
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("figure.quarto-float > figcaption.quarto-float-caption").forEach(cap => {
@@ -371,7 +360,7 @@ document.addEventListener("DOMContentLoaded", () => {
 // Renvois homogènes : une seule façon d'interagir pour tout ce qui, dans la phrase, renvoie
 // ailleurs — texte de loi (`#r-…`, ligne d'une chronologie), notion du glossaire (`#g-…`),
 // section, tableau ou figure (`a.quarto-xref`), référence bibliographique.
-//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, legendes.scss) ;
+//   1. le mot porte un soulignement pointillé (classe `renvoi-infobulle`, infobulles.scss) ;
 //   2. au survol et au focus clavier, une infobulle donne l'essentiel ;
 //   3. l'infobulle est interactive : son pied porte un lien « Voir… » ; le clic sur le mot
 //      mène au même endroit ;
@@ -806,7 +795,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 </script>
 <!-- Déposé par le socle (socle.structure) : ne pas éditer, ne pas suivre dans git. -->
-<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://public-policy-guides.github.io/">Tous les pays</a></div></div></footer>
+<footer class="footer socle-pied"><div class="nav-footer"><div class="nav-footer-center"><a href="index.html">Accueil</a> · <a href="a-propos.html">À propos</a> · <a href="contribute.html">Contribuer</a> · <a href="annexe-pib.html">Le PIB</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.fr">CC BY-SA 4.0</a> · <a href="https://tax-benefit.org/">Tous les pays</a></div></div></footer>
 <script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {

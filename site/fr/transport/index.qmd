@@ -149,8 +149,8 @@ pd_fig.figure(
     "transferts",
     caption=("Les transferts du budget aux entreprises et établissements du ministère du "
              "Transport, 2016-2024 : interventions, investissements et autres transferts, en "
-             "millions de dinars courants et en part des dépenses de l'État (hors service de la "
-             "dette) — périmètre plus étroit que les deux missions, sans raccord avec elles"),
+             "millions de dinars courants, en part des dépenses de l'État (hors service de la "
+             "dette) et en % du PIB — périmètre plus étroit que les deux missions, sans raccord avec elles"),
     note_lecture=(
         "Chaque barre empile les transferts du budget au ministère du Transport par nature : "
         "interventions (subventions d'exploitation), investissements, et les autres transferts "
@@ -163,7 +163,8 @@ pd_fig.figure(
         "réalisées. Ce concept est **plus étroit** que les deux missions du @fig-transport-poids : "
         "il ne porte que sur les organismes du ministère du Transport — la mission Équipement "
         "et Habitat en est absente — et compte des transferts, non des crédits de mission. Il "
-        "**ne se raccorde pas** à la dépense exécutée des deux missions."))
+        "**ne se raccorde pas** à la dépense exécutée des deux missions. Troisième vue : le "
+        "total rapporté au PIB (base 2015)."))
 ```
 
 <!-- TODO (rédacteur) : prolonger la dépense exécutée des deux missions au-delà de 2023 dès publication des rapports annuels de performance 2024-2026 (série budget-missions-execute). -->

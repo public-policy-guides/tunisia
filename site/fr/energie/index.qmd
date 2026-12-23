@@ -68,13 +68,14 @@ L'investissement des branches de l'énergie se lit sur une période plus longue.
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    en.vues_fbcf(), en.table_fbcf(), "cnat-fbcf",
+    en.vues_fbcf(), en.table_fbcf(), "cnat-fbcf", "pib-courant-par-base",
     slug="fig_energie_fbcf",
     caption=("Formation brute de capital fixe des branches de l'énergie, 2005-2025, base 1997 "
-             "(tirets) et base 2015 (traits pleins), millions de dinars courants"),
+             "(tirets) et base 2015 (traits pleins), millions de dinars courants et % du PIB"),
     note_lecture=(
         "Chaque année est lue dans l'édition la plus récente qui l'imprime, base par base. Les deux "
-        "bases ne sont pas raccordées : leurs années communes (2015-2017) se lisent comme un écart."))
+        "bases ne sont pas raccordées : leurs années communes (2015-2017) se lisent comme un écart. "
+        "Le second onglet rapporte chaque base au PIB courant de la même base."))
 ```
 
 Dans la base 2015, la FBCF annuelle de l'extraction du pétrole et du gaz est comprise entre 1 226,2 millions de dinars (2020) et 1 762,8 (2025), celle de l'électricité et du gaz entre 464,0 (2020) et 1 161,2 (2018), celle du raffinage entre 60,3 (2016) et 200,0 (2025) [@ins-cnat-2015]. Dans la base 1997, celle de l'extraction culmine à 2 379,0 en 2008.

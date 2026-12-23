@@ -458,10 +458,23 @@ def fig_cac(groupe: str, societe: str, delais_ecartes: tuple[int, ...] = ()):
     return fig
 
 
+# Comptes et opinions d'UNE société : comptes d'entité, ni % du PIB ni part de l'État (décision
+# du 23/12, comme `grandes_entreprises.EXEMPTS_ENTITE`).
+ENTITE = "comptes d'entité"
+
+
+def _entite(fig, raison: str = ENTITE):
+    """`fig` exemptée de la règle des dénominateurs (comptes d'une entité) ; la rend."""
+    fig.denominateur_exempt = raison
+    return fig
+
+
 def figure_cac(groupe: str, societe: str, caption: str, note_lecture: str | None = None,
                delais_ecartes: tuple[int, ...] = ()) -> None:
     d = _lire("opinions-cac")
-    figtools.figure_tabs(fig_cac(groupe, societe, delais_ecartes), d[d["groupe"] == groupe], "opinions-cac",
+    fig = _entite(fig_cac(groupe, societe, delais_ecartes),
+                  "comptes d'entité : opinions des commissaires aux comptes d'une société")
+    figtools.figure_tabs(fig, d[d["groupe"] == groupe], "opinions-cac",
                          slug=f"fig_ep_cotees_cac_{societe}", caption=caption, note_lecture=note_lecture, nominal=False)
     plt.close("all")
 
@@ -518,7 +531,7 @@ def fig_engagements_bna():
 
 def figure_engagements_bna(caption: str, note_lecture: str | None = None) -> None:
     d = _lire(ENGAGEMENTS_BNA)
-    figtools.figure_tabs(fig_engagements_bna(), d, ENGAGEMENTS_BNA, slug="fig_ep_bna_engagements",
+    figtools.figure_tabs(_entite(fig_engagements_bna()), d, ENGAGEMENTS_BNA, slug="fig_ep_bna_engagements",
                          caption=caption, note_lecture=note_lecture, nominal=False)
     plt.close("all")
 
@@ -617,7 +630,7 @@ def table_resultats() -> pd.DataFrame:
 
 def figure_resultats(caption: str, note_lecture: str | None = None) -> None:
     """Émet la figure des résultats et dividendes en onglets (chunk `output: asis`, `fig-…`)."""
-    figtools.figure_tabs(fig_resultats(), table_resultats(), RESULTATS,
+    figtools.figure_tabs(_entite(fig_resultats()), table_resultats(), RESULTATS,
                          slug="fig_ep_cotees_resultats", caption=caption,
                          note_lecture=note_lecture, nominal=False)
     plt.close("all")
@@ -675,7 +688,7 @@ def table_capital() -> pd.DataFrame:
 
 def figure_capital(caption: str, note_lecture: str | None = None) -> None:
     """Émet la figure du capital en onglets (chunk `output: asis`, étiqueté `fig-…`)."""
-    figtools.figure_tabs(fig_capital(), table_capital(), CAPITAL,
+    figtools.figure_tabs(_entite(fig_capital()), table_capital(), CAPITAL,
                          slug="fig_ep_cotees_capital", caption=caption,
                          note_lecture=note_lecture, nominal=False)
     plt.close("all")

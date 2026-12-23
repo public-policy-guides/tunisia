@@ -138,10 +138,10 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_recettes(), annexe_budget.table_recettes(),
-    "recettes-fiscales-composition", "denominateurs-depenses-etat-pib",
+    "recettes-fiscales-composition", "denominateurs-depenses-etat-pib", "budget-recettes-totales",
     slug="fig_bud_recettes",
     caption=("Les recettes fiscales de l'État : composition en dinars, pression fiscale "
-             "et composition en % du PIB, 1986-2025"),
+             "et composition en % du PIB et des recettes de l'État, 1986-2025"),
     note_lecture=(
         "Première vue : chaque bande est un impôt, empilé pour donner le total des recettes "
         "fiscales — on y lit le poids montant des impôts directs (IRPP, IS) et de la TVA, et le "
@@ -150,7 +150,9 @@ figtools.figure_tabs(
         "abaisse mécaniquement le ratio (voir l'[annexe sur le PIB](annexe-pib.html#sec-pib-ruptures)). "
         "Troisième vue : chaque impôt rapporté au PIB de l'année, empilé ; la surface est coupée à "
         "chaque changement de base du PIB, et la hauteur totale est la pression fiscale de la "
-        "deuxième vue."),
+        "deuxième vue. Quatrième vue : chaque impôt rapporté aux recettes totales réalisées de "
+        "l'État (fiscales et non fiscales) ; le complément à 100 % est la part des recettes "
+        "non fiscales."),
 )
 ```
 
@@ -338,7 +340,7 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_missions(), annexe_budget.table_missions(),
-    "budget-missions-vote",
+    "budget-missions-vote", "denominateurs-depenses-etat-pib",
     slug="fig_bud_missions",
     caption=("Les crédits du budget de l'État par mission : répartition 2025 et évolution "
              "2021-2025 (projets de loi de finances)"),
@@ -348,7 +350,9 @@ figtools.figure_tabs(
         "autres missions sont agrégées en gris. Seconde vue : l'évolution des six premières "
         "missions, 2021-2025, à périmètre parfois mouvant (voir le texte). Crédits des projets "
         "de loi de finances ; la loi votée, quand l'édition suivante la rappelle, figure dans "
-        "l'onglet des données."),
+        "l'onglet des données. Troisième vue : la répartition de 2025 en % du total des "
+        "missions ; quatrième vue : l'évolution des six premières missions en % du PIB "
+        "(base 2015)."),
 )
 ```
 
@@ -373,17 +377,20 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_missions_execute(), annexe_budget.table_missions_execute(),
-    "budget-missions-execute",
+    "budget-missions-execute", "denominateurs-depenses-etat-pib",
     slug="fig_bud_missions_execute",
     caption=("Les crédits exécutés par mission, tirés des rapports annuels de performance, "
-             "2016-2023"),
+             "en millions de dinars, en % des dépenses de l'État et du PIB, 2016-2023"),
     note_lecture=(
         "Première vue : les crédits payés de six grandes missions, en millions de dinars — "
         "avant la gestion 2020, les rapports ne publient que les paiements ; depuis, le payé "
         "hors ressources propres. Seconde vue : le payé rapporté aux crédits proposés de la "
         "même année, 2021-2023 — au-dessus de 100 %, la mission a dépensé plus que la "
         "proposition initiale (lois rectificatives, compensation). Intérieur, Défense et "
-        "présidence de la République ne publient pas de rapport : série trouée. Chaque valeur "
+        "présidence de la République ne publient pas de rapport : série trouée. Troisième et "
+        "quatrième vues : le payé rapporté aux dépenses réalisées de l'État hors service de la "
+        "dette, puis au PIB (base 2015) ; le payé d'une mission peut comprendre des dépenses que "
+        "l'agrégat des dépenses hors dette ne retient pas, d'où un ordre de grandeur. Chaque valeur "
         "porte son rapport source et sa page dans les données."),
 )
 ```
@@ -408,7 +415,7 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_chapitres(), annexe_budget.table_chapitres(),
-    "budget-chapitres-paye",
+    "budget-chapitres-paye", "denominateurs-depenses-etat-pib",
     slug="fig_bud_chapitres",
     caption=("Les dépenses payées de l'État par chapitre (ministère), 2008-2014"),
     note_lecture=(
@@ -416,7 +423,9 @@ figtools.figure_tabs(
         "— la dette publique en rouge, les autres chapitres agrégés en gris. Seconde vue : "
         "l'évolution des six premiers, 2008-2014. Dépenses payées (exécution), dette comprise : "
         "ce total ne se compare pas aux séries « hors dette » de cette annexe. La base s'arrête "
-        "en 2014 en données complètes ; 2015 et 2016, partielles, sont écartées."),
+        "en 2014 en données complètes ; 2015 et 2016, partielles, sont écartées. Troisième vue : "
+        "la répartition de 2014 en % du total payé, dette comprise ; quatrième vue : "
+        "l'évolution des six premiers chapitres en % du PIB (base 2015)."),
 )
 ```
 
@@ -565,14 +574,16 @@ from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
     annexe_budget.vues_service(), annexe_budget.table_service(),
-    "budget-service-dette", "budget-desagregation-nature",
+    "budget-service-dette", "budget-desagregation-nature", "denominateurs-depenses-etat-pib",
     slug="fig_bud_service_dette",
-    caption=("Le service de la dette publique : principal remboursé et intérêts, 1986-2025"),
+    caption=("Le service de la dette publique : principal remboursé et intérêts, en millions de "
+             "dinars et en % du PIB, 1986-2025"),
     note_lecture=(
         "Première vue : le service de la dette en dinars, empilé — principal remboursé puis "
         "intérêts. Seconde vue : les seuls intérêts, rapportés aux dépenses de l'État hors "
         "dette — la série de cette annexe excluant le service, ce ratio dit ce que l'exclusion "
-        "masque. Il rapporte deux grandeurs budgétaires de même source, sans passer par le PIB."),
+        "masque. Il rapporte deux grandeurs budgétaires de même source, sans passer par le PIB. "
+        "Troisième vue : principal et intérêts empilés, rapportés au PIB (base 2015)."),
 )
 ```
 
@@ -595,17 +606,20 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../scripts")
 from figures import annexe_budget
 import figtools
 figtools.figure_tabs(
-    annexe_budget.fig_recettes_totales(), annexe_budget.table_recettes_totales(),
+    annexe_budget.vues_recettes_totales(), annexe_budget.table_recettes_totales(),
     "budget-recettes-totales", "budget-desagregation-nature", "budget-service-dette",
+    "denominateurs-depenses-etat-pib",
     slug="fig_bud_recettes_totales",
-    caption=("Les recettes totales de l'État (fiscales et non fiscales) face aux dépenses, "
-             "1986-2025"),
+    caption=("Les recettes totales de l'État (fiscales et non fiscales) face aux dépenses, en "
+             "millions de dinars, en % du PIB et en % des dépenses hors dette, 1986-2025"),
     note_lecture=(
         "Les bandes empilées sont les recettes réalisées — fiscales puis non fiscales (y compris "
         "dons extérieurs et privatisation, exposés à part dans l'onglet des données). Le trait "
         "plein est la dépense hors service de la dette ; le trait pointillé y ajoute les seuls "
         "intérêts. L'écart ne reproduit pas exactement le déficit publié, calculé hors "
-        "privatisation, dons et revenus confisqués."),
+        "privatisation, dons et revenus confisqués. La deuxième vue rapporte les mêmes grandeurs "
+        "au PIB (base 2015) ; la troisième aux dépenses hors dette, dont le trait vaut alors 100 % : "
+        "la hauteur des bandes est le taux de couverture des dépenses par les recettes."),
 )
 ```
 

@@ -66,6 +66,29 @@
       },
       "URL": "https://www.ins.tn/sites/default/files-ftp3/files/2023-05/Annexe3_2021_D%C3%A9pense%20annuelle%20moyenne%20par%20personne%20selon%20le%20produit.xlsx",
       "note": "citation-key: ins-ebcnv-2021-annexe3\nClasseur xlsx de sept feuilles (964 748 octets, SHA-256 cdd279c7…), déposé le 25 novembre 2026 dans tunisia-data (série ins-enbcnv-2021-depense-produit). Valeurs en millimes par personne et par an, unité non écrite dans le classeur et déduite du total national (5 468 349,59 millimes = 5 468 dinars du communiqué). Date d'émission déduite du répertoire de l'adresse (2023-05)."
+    },
+    {
+      "id": "ins-cres-bad-2013-subventions",
+      "type": "report",
+      "title": "Analyse de l'impact des subventions alimentaires et des programmes d'assistance sociale sur la population pauvre et vulnérable",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            6
+          ]
+        ]
+      },
+      "URL": "http://www.cres.tn/uploads/tx_wdbiblio/rapport_impact_des_subvention_01.pdf",
+      "title-short": "INS, Impact des subventions alimentaires (2013)",
+      "note": "citation-key: ins-cres-bad-2013-subventions\nTitre, éditeur et date (« Copyright © Institut National de la statistique, Juin 2013 ») lus sur la couche texte de la page de titre le 6 octobre 2026 ; 52 pages. Les remerciements disent que le rapport a été réalisé « sous la Haute direction de l'Institut National de la Statistique en collaboration avec le Centre de Recherche et d'Études sociales [CRES] et l'appui technique de la Banque africaine de développement [BAD] » : l'INS est l'auteur retenu, le CRES et la BAD sont cités ici. Données : enquête nationale sur le budget, la consommation et le niveau de vie des ménages de 2010. Chiffres utilisés d'après la note documentaire (docs/notes/compensation.md, § 3), lus sur couche texte nette. URL servie en HTTP seulement (200, application/pdf, 1 168 269 octets le 6 octobre 2026) ; HTTPS refuse la connexion. Consulté le 6 octobre 2026. ÉCHANTILLON ET MÉTHODE (note compensation-etudes-incidence-calculs, § D) : enquête nationale de 2010 sur le budget, la consommation et le niveau de vie : volet budgétaire 11 281 ménages ; volet « accès aux services » (module III) 5 690 ménages, « soit la moitié » (p. 40) ; prix de vente et prix de revient des produits de base fournis par le ministère du Commerce (annexe 1, p. 49) ; subvention reçue = quantité consommée × (prix de revient − prix de vente) à panier constant (annexe 1, p. 49) ; quintiles de dépense par tête ; indices de ciblage, pp. 22-25 ; effet immédiat de la suppression, pp. 32-33 (revenu nominal fixe, consommation inchangée : l'étude écrit qu'il « surestime ») ; effet après adaptation, pp. 35-36 et annexe 2, p. 50 (système de demande quadratique presque idéal, QAIDS) ; solde « hors ménages » (262 MD, 22,8 % ; p. 19) ; la répartition 9,2 / 60,5 / 7,5 / 22,8 % du budget de la Caisse ne définit nulle part les classes « moyenne » et « aisée ». Deux inversions de chiffres dans les tableaux 2 et 5 (78,231 pour 87,231 ; 46,777 pour 64,777)."
     }
   ]
 }

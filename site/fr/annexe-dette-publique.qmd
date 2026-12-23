@@ -120,10 +120,11 @@ from figures import annexe_dette
 import figtools
 figtools.figure_tabs(
     annexe_dette.vues_echeancier(), annexe_dette.table_echeancier(),
-    "dette-exterieure-echeancier",
+    "dette-exterieure-echeancier", "denominateurs-depenses-etat-pib", "change-dinar",
     slug="fig_dette_echeancier",
     caption=("La dette extérieure publique et garantie : service à rembourser chaque année "
-             "(principal et intérêts) et encours de fin d'année, en millions de dollars courants"),
+             "(principal et intérêts) et encours de fin d'année, en millions de dollars courants "
+             "et en % du PIB"),
     note_lecture=(
         "La première vue empile, pour chaque année, le remboursement du principal et les intérêts ; "
         "les barres hachurées et translucides, au-delà du trait vertical, sont l'échéancier "
@@ -131,7 +132,10 @@ figtools.figure_tabs(
         "ce n'est pas une prévision du service total à venir. La seconde vue donne l'encours de fin "
         "d'année, connu jusqu'à l'année de déclaration. Le périmètre est la dette extérieure publique "
         "et garantie, tous créanciers confondus, en dollars courants : un encours en devises se "
-        "réévalue en dinars avec la dépréciation, sans emprunt nouveau."),
+        "réévalue en dinars avec la dépréciation, sans emprunt nouveau. Les deux dernières vues "
+        "rapportent le service réalisé et l'encours au PIB converti en dollars au cours moyen de "
+        "l'année (le cours de fin d'année, qui convient à un encours, n'est pas dans la série) ; "
+        "les années projetées n'ont pas de PIB et n'y figurent pas."),
 )
 ```
 
@@ -209,8 +213,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../scripts")
 from figures import annexe_dette
 import figtools
 figtools.figure_tabs(
-    annexe_dette.fig_effet_change(), annexe_dette.table_effet_change(),
-    "dette-exterieure-effet-change",
+    annexe_dette.vues_effet_change(), annexe_dette.table_effet_change(),
+    "dette-exterieure-effet-change", "denominateurs-depenses-etat-pib",
     slug="fig_dette_effet_change",
     caption=("La variation annuelle de l'encours de la dette extérieure, partagée entre effet de "
              "change et effet de volume, 1999-2024 (trou 2013-2018)"),
@@ -218,7 +222,7 @@ figtools.figure_tabs(
         "Chaque année, la variation de l'encours (points noirs) se décompose en effet de change "
         "— la réévaluation en dinars de la dette en devises quand le change bouge, sans emprunt "
         "nouveau — et effet de volume, les emprunts nets de l'année. Les deux peuvent être de signes "
-        "opposés."),
+        "opposés. La seconde vue rapporte les mêmes grandeurs au PIB (base 2015)."),
 )
 ```
 
@@ -264,15 +268,16 @@ from figures import annexe_dette
 import figtools
 figtools.figure_tabs(
     annexe_dette.vues_dette_interieure(), annexe_dette.table_dette_interieure(),
-    "dette-publique-interieur-exterieur",
+    "dette-publique-interieur-exterieur", "denominateurs-depenses-etat-pib",
     slug="fig_dette_interieure",
-    caption="L'encours de la dette publique, part intérieure et part extérieure : niveaux et parts, 2000-2025",
+    caption="L'encours de la dette publique, part intérieure et part extérieure : niveaux, parts et % du PIB, 2000-2025",
     note_lecture=(
         "Encours de la dette de l'État en fin d'année, séparé entre dette intérieure (en dinars, "
         "marché local) et dette extérieure (en devises), au sens des statistiques monétaires de la "
         "Banque centrale (encours de la dette publique, source ministère des Finances). La "
         "première vue donne les niveaux en millions de dinars, la seconde les parts dans le total "
-        "(le trait à 50 % marque le moment où l'intérieur passe devant l'extérieur)."),
+        "(le trait à 50 % marque le moment où l'intérieur passe devant l'extérieur), la troisième "
+        "les niveaux en % du PIB (base 2015)."),
 )
 ```
 
@@ -305,14 +310,15 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../scripts")
 from figures import annexe_dette
 import figtools
 figtools.figure_tabs(
-    annexe_dette.fig_garanties_encours(), annexe_dette.table_garanties_encours(),
-    "garanties-etat",
+    annexe_dette.vues_garanties_encours(), annexe_dette.table_garanties_encours(),
+    "garanties-etat", "denominateurs-depenses-etat-pib",
     slug="fig_dette_garanties_encours",
-    caption="L'encours de la dette garantie par l'État, part intérieure et part extérieure, 2016-2023",
+    caption="L'encours de la dette garantie par l'État, part intérieure et part extérieure, en millions de dinars et en % du PIB, 2016-2023",
     note_lecture=(
         "Stock de dette garantie par l'État en fin d'année, en millions de dinars, séparé entre "
         "dette garantie intérieure et extérieure. Il s'agit d'un encours garanti, non d'une dette "
-        "directe de l'État : il ne pèse sur le budget qu'en cas de défaut du débiteur garanti."),
+        "directe de l'État : il ne pèse sur le budget qu'en cas de défaut du débiteur garanti. La "
+        "seconde vue rapporte l'encours au PIB (base 2015)."),
 )
 ```
 

@@ -211,6 +211,16 @@ _L = {
     "md": {"fr": "Millions de dinars courants", "ar": "ملايين الدنانير الجارية"},
     "pct_r1": {"fr": "En % des recettes de fonctionnement", "ar": "% من موارد العنوان الأوّل"},
     "pct_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "pct_dep": {"fr": "En % des dépenses de l'État hors dette",
+                "ar": "% من نفقات الدولة دون الدين"},
+    "vue_dep": {"fr": "En % des dépenses de l'État", "ar": "% من نفقات الدولة"},
+    "vue_depenses_pib": {"fr": "Dépenses, % du PIB", "ar": "النفقات، % من الناتج"},
+    "vue_depenses_dep": {"fr": "Dépenses, % des dépenses de l'État",
+                         "ar": "النفقات، % من نفقات الدولة"},
+    "vue_flux_pib": {"fr": "Flux, % du PIB", "ar": "التدفّقات، % من الناتج"},
+    "vue_flux_dep": {"fr": "Flux, % des dépenses de l'État", "ar": "التدفّقات، % من نفقات الدولة"},
+    "col_pct_dep": {"fr": "% des dépenses de l'État hors dette",
+                    "ar": "% من نفقات الدولة دون الدين"},
     "pct": {"fr": "En %", "ar": "%"},
     "vue_md": {"fr": "En millions de dinars", "ar": "بملايين الدنانير"},
     "vue_r1": {"fr": "En part des recettes de fonctionnement",
@@ -487,6 +497,29 @@ def _ruptures_pib(annees) -> list[tuple[int, int]]:
     p = _pib()
     ans = sorted(a for a in annees if a in p)
     return [(a, p[a][1]) for a0, a in zip(ans, ans[1:]) if p[a][1] != p[a0][1]]
+
+
+def _denominateur(mesure: str) -> dict[int, float]:
+    """{année: dénominateur} d'une vue rapportée : "pib" (PIB du module, dernière édition de
+    chaque année) ou "dep" (dépenses de l'État hors service de la dette, réalisations)."""
+    if mesure == "pib":
+        return {a: v for a, (v, _) in _pib().items()}
+    if mesure == "dep":
+        return figtools.denominateur("depenses_etat")
+    raise ValueError(mesure)
+
+
+def _rapporte(pts: dict, mesure: str) -> dict:
+    """Les points `pts` (année → MD) en MD ("md") ou en % du dénominateur de `mesure` ; les
+    années sans dénominateur sont omises."""
+    if mesure == "md":
+        return pts
+    d = _denominateur(mesure)
+    return {a: None if v is None else 100 * v / d[a] for a, v in pts.items() if a in d}
+
+
+def _ylabel(mesure: str) -> str:
+    return _lab({"md": "md", "pib": "pct_pib", "dep": "pct_dep"}[mesure])
 
 
 # --- tracé générique ---------------------------------------------------------------------
@@ -994,13 +1027,16 @@ def _pib_ligne(l, pib):
 def table_fccl():
     import pandas as pd
     pib = _pib()
+    dep = _denominateur("dep")
     rows = []
     for l in _fccl():
         p = _pib_ligne(l, pib)
+        d = dep.get(l["annee"])
         rows.append({_lab("col_annee"): l["annee"], _lab("col_grandeur"): _lab(l["grandeur"]),
                      _lab("col_source"): _lab("src_" + l["source"]),
                      _lab("col_md"): round(l["v"], 1),
                      _lab("col_pct_pib"): None if p is None else round(100 * l["v"] / p, 3),
+                     _lab("col_pct_dep"): None if d is None else round(100 * l["v"] / d, 3),
                      _lab("col_statut"): l["statut"]})
     return pd.DataFrame(rows)
 
@@ -1008,6 +1044,7 @@ def table_fccl():
 def fig_fccl(mesure: str = "md"):
     figtools.apply_lang_font()
     pib = _pib()
+    dep = _denominateur("dep")
     lignes = _fccl()
     fig, ax = plt.subplots(figsize=(9.5, 5.6))
     couleurs = dict(FCCL_DGCT, fccl_bm=ORANGE, dotation_annuelle=BLEU,
@@ -1019,6 +1056,11 @@ def fig_fccl(mesure: str = "md"):
         for l in ls:
             if mesure == "md":
                 pts[l["annee"]] = l["v"]
+            elif mesure == "dep":
+                # Même nature budgétaire au numérateur et au dénominateur : les montants
+                # votés de 1986-1995 sont rapportés aux dépenses réalisées (ordre de grandeur).
+                if l["annee"] in dep:
+                    pts[l["annee"]] = 100 * l["v"] / dep[l["annee"]]
             else:
                 p = _pib_ligne(l, pib)
                 if p is not None:
@@ -1032,16 +1074,16 @@ def fig_fccl(mesure: str = "md"):
             # tracée à part (jamais reliée à 2017) et en points creux.
             if s == "dgct":
                 creux |= {a for a in pts if a >= RUPTURE_FCCL}
-            _courbe(ax, pts, couleurs[g], s, _lab(g), mesure, dec=3 if mesure == "pib" else 1,
+            _courbe(ax, pts, couleurs[g], s, _lab(g), mesure, dec=1 if mesure == "md" else 3,
                     creux=creux)
     annees = sorted({l["annee"] for l in lignes
-                     if mesure == "md" or _pib_ligne(l, pib) is not None})
-    _cadre(ax, _lab("t_fccl"), _lab("md" if mesure == "md" else "pct_pib"),
-           annees[0], annees[-1])
+                     if mesure == "md" or (mesure == "dep" and l["annee"] in dep)
+                     or (mesure == "pib" and _pib_ligne(l, pib) is not None)})
+    _cadre(ax, _lab("t_fccl"), _ylabel(mesure), annees[0], annees[-1])
     _ruptures(ax, mesure, annees, communes=False, fccl=True)
     ax.set_ylim(0, ax.get_ylim()[1] * 1.18)  # de la place en haut pour les libellés
     _marques_textes(ax, MARQUES_FCCL, annees[0], annees[-1])
-    vote = mesure == "md"  # la série votée n'a pas de vue au PIB
+    vote = mesure != "pib"  # la série votée n'a pas de vue au PIB
     if vote:  # le trou de 1996-2007 est dit sur la figure, là où il se voit
         ax.annotate(_ft("lg_absence_fccl").replace(" : ", " :\n"), xy=(2001.5, 0.30),
                     xycoords=("data", "axes fraction"), ha="center", va="center",
@@ -1060,7 +1102,8 @@ def fig_fccl(mesure: str = "md"):
 
 
 def vues_fccl():
-    return [(_lab("vue_md"), fig_fccl("md")), (_lab("vue_pib"), fig_fccl("pib"))]
+    return [(_lab("vue_md"), fig_fccl("md")), (_lab("vue_pib"), fig_fccl("pib")),
+            (_lab("vue_dep"), fig_fccl("dep"))]
 
 
 # --- 5. CPSCL ----------------------------------------------------------------------------
@@ -1079,30 +1122,38 @@ def _cpscl() -> dict[tuple[str, int], float]:
 def table_cpscl():
     import pandas as pd
     c = _cpscl()
+    pib, dep = _denominateur("pib"), _denominateur("dep")
     rows = []
     for k, _ in CPSCL_FLUX + CPSCL_IMPAYES:
         for a in range(2005, 2025):
             if (k, a) in c:
+                v = abs(c[(k, a)])
                 rows.append({_lab("col_annee"): a, _lab("col_grandeur"): _lab(k),
-                             _lab("col_md"): round(c[(k, a)], 3)})
+                             _lab("col_md"): round(c[(k, a)], 3),
+                             _lab("col_pct_pib"): round(100 * v / pib[a], 4) if a in pib
+                             else None,
+                             _lab("col_pct_dep"): round(100 * v / dep[a], 3) if a in dep
+                             else None})
     return pd.DataFrame(rows)
 
 
-def fig_cpscl(vue: str = "flux"):
-    """Valeurs absolues : la page porte les décaissements et les provisions en négatif."""
+def fig_cpscl(vue: str = "flux", mesure: str = "md"):
+    """Valeurs absolues : la page porte les décaissements et les provisions en négatif.
+    `mesure` : "md", "pib" ou "dep" (% des dépenses de l'État hors dette)."""
     figtools.apply_lang_font()
     c = _cpscl()
     fig, ax = plt.subplots(figsize=(9.5, 5.2))
     paires = CPSCL_FLUX if vue == "flux" else CPSCL_IMPAYES
     for k, coul in paires:
-        pts = {a: abs(c[(k, a)]) for a in range(2005, 2025) if (k, a) in c}
+        pts = _rapporte({a: abs(c[(k, a)]) for a in range(2005, 2025) if (k, a) in c}, mesure)
         st = STYLE_SOURCE["dgct"]
         ans = sorted(pts)
         ax.plot(ans, [pts[a] for a in ans], ls="-", lw=1.8, color=coul)
+        dec = 1 if mesure == "md" else 3
         for a in ans:
             p, = ax.plot([a], [pts[a]], "o", ms=st["ms"], color=coul)
-            figtools.infobulle(p, f"{a} · {_lab(k)} : {_nombre(pts[a])} MD")
-    _cadre(ax, _lab("t_cpscl"), _lab("md"), 2005, 2024)
+            figtools.infobulle(p, f"{a} · {_lab(k)} : {_nombre(pts[a], dec)}{_unite(mesure)}")
+    _cadre(ax, _lab("t_cpscl"), _ylabel(mesure), 2005, 2024)
     ax.set_ylim(bottom=0)
     ax.legend(handles=_legende_grandeurs(paires), loc="upper left", fontsize=8)
     fig.tight_layout()
@@ -1110,7 +1161,9 @@ def fig_cpscl(vue: str = "flux"):
 
 
 def vues_cpscl():
-    return [(_lab("vue_flux"), fig_cpscl("flux")), (_lab("vue_impayes"), fig_cpscl("impayes"))]
+    return [(_lab("vue_flux"), fig_cpscl("flux")), (_lab("vue_impayes"), fig_cpscl("impayes")),
+            (_lab("vue_flux_pib"), fig_cpscl("flux", "pib")),
+            (_lab("vue_flux_dep"), fig_cpscl("flux", "dep"))]
 
 
 # --- 6. Comptes de la nation -------------------------------------------------------------
@@ -1304,13 +1357,18 @@ def _depenses() -> list[dict]:
 
 def table_depenses():
     import pandas as pd
+    pib, dep = _denominateur("pib"), _denominateur("dep")
     return pd.DataFrame([{
         _lab("col_annee"): l["annee"], _lab("col_grandeur"): _lab(l["grandeur"]),
         _lab("col_source"): _lab("src_" + l["source"]), _lab("col_md"): round(l["v"], 1),
+        _lab("col_pct_pib"): round(100 * l["v"] / pib[l["annee"]], 3)
+        if l["annee"] in pib else None,
+        _lab("col_pct_dep"): round(100 * l["v"] / dep[l["annee"]], 2)
+        if l["annee"] in dep else None,
         _lab("col_statut"): l["statut"]} for l in _depenses()])
 
 
-def fig_depenses(vue: str = "depenses"):
+def fig_depenses(vue: str = "depenses", mesure: str = "md"):
     figtools.apply_lang_font()
     lignes = [l for l in _depenses() if l["vue"] == vue]
     grandeurs = DEPENSES_TITRES if vue == "depenses" else DEPENSES_DETTE
@@ -1321,13 +1379,15 @@ def fig_depenses(vue: str = "depenses"):
             ls = [l for l in lignes if l["grandeur"] == k and l["source"] == s]
             if ls:
                 creux = {l["annee"] for l in ls if l["statut"] not in ("definitif", "publie")}
-                _courbe(ax, {l["annee"]: l["v"] for l in ls}, coul, s, _lab(k), "md",
-                        creux=creux)
+                pts = _rapporte({l["annee"]: l["v"] for l in ls}, mesure)
+                if pts:
+                    _courbe(ax, pts, coul, s, _lab(k), mesure,
+                            dec=1 if mesure == "md" else 3, creux=creux)
     annees = sorted({l["annee"] for l in lignes})
-    _cadre(ax, _lab("t_depenses" if vue == "depenses" else "t_dette"), _lab("md"),
+    _cadre(ax, _lab("t_depenses" if vue == "depenses" else "t_dette"), _ylabel(mesure),
            annees[0], annees[-1])
     ax.set_ylim(0, ax.get_ylim()[1] * 1.22)  # de la place en haut pour les libellés
-    _ruptures(ax, "md", annees)
+    _ruptures(ax, mesure, annees)
     _marques_textes(ax, MARQUES_BUDGETS, annees[0], annees[-1])
     poignees = _legende_grandeurs(list(grandeurs)) + _legende_sources(list(sources))
     poignees.append(Line2D([], [], color=GRIS, marker="o", mfc="white", ls="",
@@ -1341,4 +1401,6 @@ def fig_depenses(vue: str = "depenses"):
 
 def vues_depenses():
     return [(_lab("vue_depenses"), fig_depenses("depenses")),
-            (_lab("vue_dette"), fig_depenses("dette"))]
+            (_lab("vue_dette"), fig_depenses("dette")),
+            (_lab("vue_depenses_pib"), fig_depenses("depenses", "pib")),
+            (_lab("vue_depenses_dep"), fig_depenses("depenses", "dep"))]

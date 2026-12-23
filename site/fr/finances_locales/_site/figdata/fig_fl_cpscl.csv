@@ -1,127 +1,127 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-10-04
-# séries (tunisia_data) : finances-locales-cpscl
-# sources (citation) : @cpscl-etats-financiers
-# fiches : sources/finances-locales-cpscl.md
-# méthode/hypothèses : CHAQUE EXERCICE EST PUBLIÉ DEUX FOIS (colonne N, puis colonne N-1 de l'édition suivante) : édition la plus récente RETENUE, l'autre gardée (`retenu`). 17 RETRAITEMENTS entre éditions (reclassements vers les opérations pour compte en 2006, prêts nets/bruts en 2007, opérations spéciales en 2009-2010), listés dans cpscl_doublons_ecarts.csv et figés dans les tests ; la Banque mondiale (PforR 2014, tabl. 2.11) cite les valeurs de l'édition de l'exercice, non les retraitées. TROIS COQUILLES CORRIGÉES ET TRACÉES (`lecture = corrige`, valeur imprimée gardée) et deux incohérences internes laissées telles quelles (édition 2010, flux de financement ; flux d'exploitation 2018, écart de 90 000 DT). Signes de la page : décaissements et provisions négatifs. PAS DE LIGNE « ENCOURS » : créances = prêts en cours de remboursement et de réalisation + bloc courant (annuités, impayés, provisions, intérêts courus) ; aucune somme calculée. Changement de présentation du passif en 2012. Chute des impayés en 2007 (67,2 → 16,9 MD) avec apparition d'une provision sur créances rééchelonnées. Flux de trésorerie de la caisse, non recoupés avec les budgets des communes.
-# note : La Caisse des prêts et de soutien des collectivités locales : flux de l'année et impayés, en millions de dinars courants, 2005-2024
-Année,Grandeur,Montant (MD)
-2005,Dotations reçues de l'État,48.474
-2006,Dotations reçues de l'État,30.112
-2007,Dotations reçues de l'État,49.036
-2008,Dotations reçues de l'État,48.674
-2009,Dotations reçues de l'État,50.664
-2010,Dotations reçues de l'État,61.886
-2011,Dotations reçues de l'État,61.363
-2012,Dotations reçues de l'État,35.0
-2013,Dotations reçues de l'État,87.179
-2014,Dotations reçues de l'État,88.771
-2015,Dotations reçues de l'État,135.32
-2016,Dotations reçues de l'État,107.892
-2017,Dotations reçues de l'État,59.148
-2018,Dotations reçues de l'État,216.323
-2019,Dotations reçues de l'État,176.715
-2020,Dotations reçues de l'État,270.814
-2021,Dotations reçues de l'État,337.668
-2022,Dotations reçues de l'État,189.307
-2023,Dotations reçues de l'État,227.591
-2024,Dotations reçues de l'État,155.302
-2005,Subventions accordées aux collectivités,-50.395
-2006,Subventions accordées aux collectivités,-26.301
-2007,Subventions accordées aux collectivités,-22.908
-2008,Subventions accordées aux collectivités,-24.578
-2009,Subventions accordées aux collectivités,-63.622
-2010,Subventions accordées aux collectivités,-59.032
-2011,Subventions accordées aux collectivités,-25.001
-2012,Subventions accordées aux collectivités,-23.442
-2013,Subventions accordées aux collectivités,-42.18
-2014,Subventions accordées aux collectivités,-99.639
-2015,Subventions accordées aux collectivités,-80.051
-2016,Subventions accordées aux collectivités,-74.286
-2017,Subventions accordées aux collectivités,-72.613
-2018,Subventions accordées aux collectivités,-141.421
-2019,Subventions accordées aux collectivités,-174.477
-2020,Subventions accordées aux collectivités,-162.707
-2021,Subventions accordées aux collectivités,-277.533
-2022,Subventions accordées aux collectivités,-82.135
-2023,Subventions accordées aux collectivités,-168.116
-2024,Subventions accordées aux collectivités,-182.527
-2005,Prêts accordés aux collectivités,-43.316
-2006,Prêts accordés aux collectivités,-33.588
-2007,Prêts accordés aux collectivités,-31.364
-2008,Prêts accordés aux collectivités,-36.569
-2009,Prêts accordés aux collectivités,-42.79
-2010,Prêts accordés aux collectivités,-43.411
-2011,Prêts accordés aux collectivités,-23.176
-2012,Prêts accordés aux collectivités,-22.136
-2013,Prêts accordés aux collectivités,-33.331
-2014,Prêts accordés aux collectivités,-56.334
-2015,Prêts accordés aux collectivités,-50.15
-2016,Prêts accordés aux collectivités,-30.612
-2017,Prêts accordés aux collectivités,-39.557
-2018,Prêts accordés aux collectivités,-41.621
-2019,Prêts accordés aux collectivités,-36.258
-2020,Prêts accordés aux collectivités,-28.645
-2021,Prêts accordés aux collectivités,-24.804
-2022,Prêts accordés aux collectivités,-36.502
-2023,Prêts accordés aux collectivités,-39.353
-2024,Prêts accordés aux collectivités,-33.803
-2005,Remboursements de prêts reçus,38.53
-2006,Remboursements de prêts reçus,38.465
-2007,Remboursements de prêts reçus,38.518
-2008,Remboursements de prêts reçus,45.678
-2009,Remboursements de prêts reçus,41.373
-2010,Remboursements de prêts reçus,57.933
-2011,Remboursements de prêts reçus,45.229
-2012,Remboursements de prêts reçus,68.874
-2013,Remboursements de prêts reçus,67.302
-2014,Remboursements de prêts reçus,61.267
-2015,Remboursements de prêts reçus,58.564
-2016,Remboursements de prêts reçus,56.479
-2017,Remboursements de prêts reçus,52.59
-2018,Remboursements de prêts reçus,46.399
-2019,Remboursements de prêts reçus,44.663
-2020,Remboursements de prêts reçus,39.659
-2021,Remboursements de prêts reçus,44.774
-2022,Remboursements de prêts reçus,68.723
-2023,Remboursements de prêts reçus,44.043
-2024,Remboursements de prêts reçus,72.806
-2005,Annuités échues et impayées,51.407
-2006,Annuités échues et impayées,67.217
-2007,Annuités échues et impayées,16.914
-2008,Annuités échues et impayées,32.488
-2009,Annuités échues et impayées,54.416
-2010,Annuités échues et impayées,57.612
-2011,Annuités échues et impayées,86.066
-2012,Annuités échues et impayées,89.116
-2013,Annuités échues et impayées,85.634
-2014,Annuités échues et impayées,86.563
-2015,Annuités échues et impayées,89.489
-2016,Annuités échues et impayées,92.794
-2017,Annuités échues et impayées,92.192
-2018,Annuités échues et impayées,87.247
-2019,Annuités échues et impayées,85.242
-2020,Annuités échues et impayées,92.349
-2021,Annuités échues et impayées,105.426
-2022,Annuités échues et impayées,93.065
-2023,Annuités échues et impayées,106.509
-2024,Annuités échues et impayées,88.864
-2005,Provisions pour impayés,-47.455
-2006,Provisions pour impayés,-53.355
-2007,Provisions pour impayés,-7.651
-2008,Provisions pour impayés,-16.697
-2009,Provisions pour impayés,-31.111
-2010,Provisions pour impayés,-45.974
-2011,Provisions pour impayés,-53.943
-2012,Provisions pour impayés,-61.121
-2013,Provisions pour impayés,-66.336
-2014,Provisions pour impayés,-69.783
-2015,Provisions pour impayés,-71.968
-2016,Provisions pour impayés,-74.924
-2017,Provisions pour impayés,-78.215
-2018,Provisions pour impayés,-78.237
-2019,Provisions pour impayés,-77.321
-2020,Provisions pour impayés,-80.785
-2021,Provisions pour impayés,-87.487
-2022,Provisions pour impayés,-76.043
-2023,Provisions pour impayés,-78.697
-2024,Provisions pour impayés,-63.097
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : finances-locales-cpscl, cnat-pib-nominal, denominateurs-depenses-etat-pib
+# sources (citation) : @cpscl-etats-financiers; @ins-cnat-2015; @minfin-remunerations; @minfin-indicateurs-fp; @wb-wdi
+# fiches : sources/finances-locales-cpscl.md, docs/croissances-revenus-prix.md, sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : CHAQUE EXERCICE EST PUBLIÉ DEUX FOIS (colonne N, puis colonne N-1 de l'édition suivante) : édition la plus récente RETENUE, l'autre gardée (`retenu`). 17 RETRAITEMENTS entre éditions (reclassements vers les opérations pour compte en 2006, prêts nets/bruts en 2007, opérations spéciales en 2009-2010), listés dans cpscl_doublons_ecarts.csv et figés dans les tests ; la Banque mondiale (PforR 2014, tabl. 2.11) cite les valeurs de l'édition de l'exercice, non les retraitées. TROIS COQUILLES CORRIGÉES ET TRACÉES (`lecture = corrige`, valeur imprimée gardée) et deux incohérences internes laissées telles quelles (édition 2010, flux de financement ; flux d'exploitation 2018, écart de 90 000 DT). Signes de la page : décaissements et provisions négatifs. PAS DE LIGNE « ENCOURS » : créances = prêts en cours de remboursement et de réalisation + bloc courant (annuités, impayés, provisions, intérêts courus) ; aucune somme calculée. Changement de présentation du passif en 2012. Chute des impayés en 2007 (67,2 → 16,9 MD) avec apparition d'une provision sur créances rééchelonnées. Flux de trésorerie de la caisse, non recoupés avec les budgets des communes., LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : La Caisse des prêts et de soutien des collectivités locales : flux de l'année et impayés, en millions de dinars courants, puis flux en % du PIB et des dépenses de l'État, 2005-2024
+Année,Grandeur,Montant (MD),% du PIB,% des dépenses de l'État hors dette
+2005,Dotations reçues de l'État,48.474,0.1158,0.527
+2006,Dotations reçues de l'État,30.112,0.0658,0.302
+2007,Dotations reçues de l'État,49.036,0.0984,0.439
+2008,Dotations reçues de l'État,48.674,0.0881,0.381
+2009,Dotations reçues de l'État,50.664,0.0863,0.357
+2010,Dotations reçues de l'État,61.886,0.0981,0.434
+2011,Dotations reçues de l'État,61.363,0.0951,0.358
+2012,Dotations reçues de l'État,35.0,0.0497,0.183
+2013,Dotations reçues de l'État,87.179,0.116,0.396
+2014,Dotations reçues de l'État,88.771,0.1098,0.395
+2015,Dotations reçues de l'État,135.32,0.1507,0.608
+2016,Dotations reçues de l'État,107.892,0.1132,0.447
+2017,Dotations reçues de l'État,59.148,0.058,0.217
+2018,Dotations reçues de l'État,216.323,0.1915,0.725
+2019,Dotations reçues de l'État,176.715,0.1437,0.541
+2020,Dotations reçues de l'État,270.814,0.2266,0.718
+2021,Dotations reçues de l'État,337.668,0.2567,0.839
+2022,Dotations reçues de l'État,189.307,0.1358,0.41
+2023,Dotations reçues de l'État,227.591,0.1519,0.468
+2024,Dotations reçues de l'État,155.302,0.0972,0.303
+2005,Subventions accordées aux collectivités,-50.395,0.1204,0.548
+2006,Subventions accordées aux collectivités,-26.301,0.0575,0.264
+2007,Subventions accordées aux collectivités,-22.908,0.0459,0.205
+2008,Subventions accordées aux collectivités,-24.578,0.0445,0.192
+2009,Subventions accordées aux collectivités,-63.622,0.1084,0.449
+2010,Subventions accordées aux collectivités,-59.032,0.0936,0.414
+2011,Subventions accordées aux collectivités,-25.001,0.0388,0.146
+2012,Subventions accordées aux collectivités,-23.442,0.0333,0.122
+2013,Subventions accordées aux collectivités,-42.18,0.0561,0.192
+2014,Subventions accordées aux collectivités,-99.639,0.1232,0.444
+2015,Subventions accordées aux collectivités,-80.051,0.0891,0.36
+2016,Subventions accordées aux collectivités,-74.286,0.078,0.308
+2017,Subventions accordées aux collectivités,-72.613,0.0712,0.266
+2018,Subventions accordées aux collectivités,-141.421,0.1252,0.474
+2019,Subventions accordées aux collectivités,-174.477,0.1419,0.534
+2020,Subventions accordées aux collectivités,-162.707,0.1362,0.432
+2021,Subventions accordées aux collectivités,-277.533,0.211,0.69
+2022,Subventions accordées aux collectivités,-82.135,0.0589,0.178
+2023,Subventions accordées aux collectivités,-168.116,0.1122,0.346
+2024,Subventions accordées aux collectivités,-182.527,0.1142,0.357
+2005,Prêts accordés aux collectivités,-43.316,0.1035,0.471
+2006,Prêts accordés aux collectivités,-33.588,0.0734,0.337
+2007,Prêts accordés aux collectivités,-31.364,0.0629,0.281
+2008,Prêts accordés aux collectivités,-36.569,0.0662,0.286
+2009,Prêts accordés aux collectivités,-42.79,0.0729,0.302
+2010,Prêts accordés aux collectivités,-43.411,0.0688,0.304
+2011,Prêts accordés aux collectivités,-23.176,0.0359,0.135
+2012,Prêts accordés aux collectivités,-22.136,0.0315,0.116
+2013,Prêts accordés aux collectivités,-33.331,0.0444,0.151
+2014,Prêts accordés aux collectivités,-56.334,0.0697,0.251
+2015,Prêts accordés aux collectivités,-50.15,0.0558,0.225
+2016,Prêts accordés aux collectivités,-30.612,0.0321,0.127
+2017,Prêts accordés aux collectivités,-39.557,0.0388,0.145
+2018,Prêts accordés aux collectivités,-41.621,0.0368,0.14
+2019,Prêts accordés aux collectivités,-36.258,0.0295,0.111
+2020,Prêts accordés aux collectivités,-28.645,0.024,0.076
+2021,Prêts accordés aux collectivités,-24.804,0.0189,0.062
+2022,Prêts accordés aux collectivités,-36.502,0.0262,0.079
+2023,Prêts accordés aux collectivités,-39.353,0.0263,0.081
+2024,Prêts accordés aux collectivités,-33.803,0.0211,0.066
+2005,Remboursements de prêts reçus,38.53,0.092,0.419
+2006,Remboursements de prêts reçus,38.465,0.0841,0.386
+2007,Remboursements de prêts reçus,38.518,0.0773,0.345
+2008,Remboursements de prêts reçus,45.678,0.0826,0.357
+2009,Remboursements de prêts reçus,41.373,0.0705,0.292
+2010,Remboursements de prêts reçus,57.933,0.0919,0.406
+2011,Remboursements de prêts reçus,45.229,0.0701,0.264
+2012,Remboursements de prêts reçus,68.874,0.0979,0.36
+2013,Remboursements de prêts reçus,67.302,0.0896,0.306
+2014,Remboursements de prêts reçus,61.267,0.0758,0.273
+2015,Remboursements de prêts reçus,58.564,0.0652,0.263
+2016,Remboursements de prêts reçus,56.479,0.0593,0.234
+2017,Remboursements de prêts reçus,52.59,0.0516,0.193
+2018,Remboursements de prêts reçus,46.399,0.0411,0.156
+2019,Remboursements de prêts reçus,44.663,0.0363,0.137
+2020,Remboursements de prêts reçus,39.659,0.0332,0.105
+2021,Remboursements de prêts reçus,44.774,0.034,0.111
+2022,Remboursements de prêts reçus,68.723,0.0493,0.149
+2023,Remboursements de prêts reçus,44.043,0.0294,0.091
+2024,Remboursements de prêts reçus,72.806,0.0455,0.142
+2005,Annuités échues et impayées,51.407,0.1228,0.559
+2006,Annuités échues et impayées,67.217,0.1469,0.674
+2007,Annuités échues et impayées,16.914,0.0339,0.151
+2008,Annuités échues et impayées,32.488,0.0588,0.254
+2009,Annuités échues et impayées,54.416,0.0927,0.384
+2010,Annuités échues et impayées,57.612,0.0914,0.404
+2011,Annuités échues et impayées,86.066,0.1335,0.502
+2012,Annuités échues et impayées,89.116,0.1267,0.466
+2013,Annuités échues et impayées,85.634,0.114,0.389
+2014,Annuités échues et impayées,86.563,0.107,0.386
+2015,Annuités échues et impayées,89.489,0.0997,0.402
+2016,Annuités échues et impayées,92.794,0.0974,0.385
+2017,Annuités échues et impayées,92.192,0.0904,0.338
+2018,Annuités échues et impayées,87.247,0.0772,0.293
+2019,Annuités échues et impayées,85.242,0.0693,0.261
+2020,Annuités échues et impayées,92.349,0.0773,0.245
+2021,Annuités échues et impayées,105.426,0.0801,0.262
+2022,Annuités échues et impayées,93.065,0.0667,0.201
+2023,Annuités échues et impayées,106.509,0.0711,0.219
+2024,Annuités échues et impayées,88.864,0.0556,0.174
+2005,Provisions pour impayés,-47.455,0.1133,0.516
+2006,Provisions pour impayés,-53.355,0.1166,0.535
+2007,Provisions pour impayés,-7.651,0.0153,0.069
+2008,Provisions pour impayés,-16.697,0.0302,0.131
+2009,Provisions pour impayés,-31.111,0.053,0.219
+2010,Provisions pour impayés,-45.974,0.0729,0.322
+2011,Provisions pour impayés,-53.943,0.0836,0.315
+2012,Provisions pour impayés,-61.121,0.0869,0.319
+2013,Provisions pour impayés,-66.336,0.0883,0.301
+2014,Provisions pour impayés,-69.783,0.0863,0.311
+2015,Provisions pour impayés,-71.968,0.0801,0.323
+2016,Provisions pour impayés,-74.924,0.0786,0.311
+2017,Provisions pour impayés,-78.215,0.0767,0.287
+2018,Provisions pour impayés,-78.237,0.0692,0.262
+2019,Provisions pour impayés,-77.321,0.0629,0.237
+2020,Provisions pour impayés,-80.785,0.0676,0.214
+2021,Provisions pour impayés,-87.487,0.0665,0.217
+2022,Provisions pour impayés,-76.043,0.0545,0.165
+2023,Provisions pour impayés,-78.697,0.0525,0.162
+2024,Provisions pour impayés,-63.097,0.0395,0.123

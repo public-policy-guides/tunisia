@@ -1,20 +1,20 @@
 {
  "#resultats": {
-  "_accidents_travail.qmd": "b1b0389fc8ce7bc3c9cbc8758d60ff6449b3b1fd",
-  "_assiette.qmd": "fada4f550dbd46ec2b6f233a4fcc7b5105d2a333",
-  "_autres_branches.qmd": "8dd0fef5666e5f17ae1fc67ae40b02c47e57bc2f",
-  "_bilan.qmd": "f007234c86022e78fc9f30f5978782511bbefea2",
-  "_maladie.qmd": "9224a5c554369d9c2803e04b6ab7d944d0ed49ae",
+  "_accidents_travail.qmd": "7c88cefadac057e4222ce3b9645e38b49920ba23",
+  "_assiette.qmd": "cb758709c49968dac743ba5d2e34126410b7a01a",
+  "_autres_branches.qmd": "089653760b29ef8ef4b2beccbfa20251c87a9ca4",
+  "_bilan.qmd": "488c566b4146b1e5fbb04312018188faf6fde9d5",
+  "_maladie.qmd": "ad51228d0016cdfb0c641b2b3bb04d0f4db3f3fa",
   "_pensions.qmd": "20c1e8e3e1dfeacb2bf41529b1952feb73e73423",
   "_prelevements_salaires.qmd": "fb44d9c8f253409a1d8ebb50507e449748515069",
-  "_regimes.qmd": "3faaa04031a8318169e2199a74827f0a93b06d01",
-  "_taux_global.qmd": "cc7366b0f77e7f834ca04b55c8b63ed52d7f136b",
-  "index.qmd": "659bc715a8c08104dd47ba7fc53707688550218e"
+  "_regimes.qmd": "cbe4916261e0db020c077d0feda54cfbd439820c",
+  "_taux_global.qmd": "e35f75850e7ac01a3782c76b792311bca61c441e",
+  "index.qmd": "62fd6902f138fba55d89c021139c6679fe195d79"
  },
  "_accidents_travail.qmd": {
   "data/seriescache/atmp-echelles-1995-1999.csv": "03dd0167d6d3148c1f3ba6104f9f285de74f12a4",
   "data/seriescache/atmp-sinistres-declares-2012-2022-bruts.csv": "5e35cc4134e85c349626fcca27941ed66a379420",
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
@@ -37,7 +37,7 @@
   "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0"
  },
  "_bilan.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnss-cotisations.csv": "e6820aabb22515a3608df4958b70c680bb00a564",
   "data/seriescache/cnss-effectifs-par-regime.csv": "997d8e1b1983b95a62cba35c772aacd96265d7e3",
   "data/seriescache/cnss-pensions-versees.csv": "5a2e5f2650fd94d2869fb2029212a32674fa931c",
@@ -67,7 +67,7 @@
   "site/ar/encadres-comptes/cotisations-cnam.md": "0fea5cd8d206642b2cb53228b380ab1acbaefaa1"
  },
  "_pensions.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
   "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
   "data/seriescache/cnat-secteurs-base1997-controles.csv": "6de1f1252cc1d96978796564e074c8e585325580",
@@ -90,13 +90,13 @@
   "site/ar/libelles-comptes.csv": "aa8a063951dfad7218336f0261b0a05b8290bab5",
   "site/fr/annee-reference.yml": "a9bc426d7c72ad682528bd18cfc05becbbfe2271",
   "site/fr/compte-apu-controles.csv": "5a91ae781cbb721d6d44db5db61e43735f8f4ba4",
-  "site/fr/compte-apu-flux.csv": "68fdad15a93d4578ae328327279d464d53c26289",
+  "site/fr/compte-apu-flux.csv": "9907f06c193a5057fc9a6dd9369b35c34dcf8d18",
   "site/fr/compte-apu-qui-verse.csv": "851488e889c8318acb276e701898aad1dda2d7bb",
   "site/fr/compte-apu-reconstruit.csv": "81f3470330d0a93beee5d93d304c5c05e82776ee",
   "site/fr/compte-couverture-annees.csv": "d025630d05b7f6673ed3324f97463b58e500cfae",
   "site/fr/compte-couverture-controles-echec.csv": "efd18a1521768618d5df6e58fcc2cbba98de2b5e",
   "site/fr/compte-couverture-operations-exclues.csv": "2eb83a4d4c30666d6d6083d269419b04acf00270",
-  "site/fr/postes-comptables.csv": "693a909fe74f7415efc0f50416213ee7d255bf7c",
+  "site/fr/postes-comptables.csv": "87bbd63fe1e56612f145a7ade5d1d423b60b3ae1",
   "site/fr/sommaire-comptes.csv": "17740599b11b37db3bd5dab60690ded71e019db5"
  },
  "_prelevements_salaires.qmd": {
@@ -116,6 +116,9 @@
  "index.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/ar/cotisations_sociales/_encadre_caisses.qmd": "2faf749dc40edb1eeaf01ceb1e59ced598f86ee7",
+  "site/ar/cotisations_sociales/_gen/overview-adjacent.md": "e22b018b79e307cfaa786df88fc888f0cbbe07ff",
+  "site/ar/cotisations_sociales/_gen/overview-families.md": "39c498968c1a3904d705549b4cb9562315aa006c",
+  "site/ar/cotisations_sociales/_gen/overview-policies.md": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
   "site/ar/cotisations_sociales/references.json": "4dbb7290c666756c958e6c4876f0e09979285fb0"
  }
 }

@@ -625,14 +625,15 @@ from figures import compensation as cm
 cm.figure(
     "par_produit",
     caption=("Les charges de la Caisse générale de compensation par produit, 1985-2011, pour "
-             "les années où le détail est publié : en millions de dinars courants et en part "
-             "du total des charges"),
+             "les années où le détail est publié : en millions de dinars courants, en part "
+             "du total des charges et en % du PIB"),
     note_lecture=(
         "Une barre par année où les rapports annuels de la Banque centrale détaillent les "
         "charges ; 1989 à 1991 et 1994 n'ont pas de détail et restent vides. Le tiret noir "
         "est le total des charges de l'année : là où la barre ne l'atteint pas, une partie "
         "des charges n'est pas ventilée par la source (1985, 1992, 1995). La seconde vue "
-        "rapporte chaque produit à ce total.\n\n"
+        "rapporte chaque produit à ce total, la troisième au PIB de l'année (celui des "
+        "figures de la dépense).\n\n"
         "Les traits verticaux marquent les changements des produits détaillés par les "
         "rapports de la Banque centrale, dont le texte est en infobulle : produits qui ne "
         "figurent plus en 1991 et de 1992 à 1994, fin de la subvention de certains engrais "
@@ -685,12 +686,13 @@ cm.figure(
     "pb_paye_par_produit",
     caption=("La dépense de compensation des produits de base par produit, 2011-2024, selon "
              "les rapports de la Cour des comptes sur la clôture du budget de l'État : en "
-             "millions de dinars courants et en part du total payé de l'année"),
+             "millions de dinars courants, en part du total payé de l'année et en % du PIB"),
     note_lecture=(
         "Crédits ordonnancés en 2011-2014, dépenses payées ensuite, sur le budget du "
         "ministère du Commerce ; le chiffre au-dessus de chaque barre est le total de l'année. "
         "Le concentré de tomate sort de la subvention à la fin de 2013 ; la viande n'a de "
-        "dépense qu'en 2018, 2019 et 2021.\n\n"
+        "dépense qu'en 2018, 2019 et 2021. La dernière vue rapporte les montants au PIB de "
+        "l'année (celui des figures de la dépense).\n\n"
         "Ce total n'est pas raccordé aux autres séries : il diffère du poste « produits de "
         "base » du ministère des Finances en 2015 et en 2016 (19 millions de dinars) et en "
         "2019 (7,4 millions de dinars, le poste étant le crédit de la loi de finances), et des "

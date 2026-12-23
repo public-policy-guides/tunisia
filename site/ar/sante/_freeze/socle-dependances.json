@@ -1,11 +1,11 @@
 {
  "#resultats": {
-  "_couverture.qmd": "63e6db3c9bd61601737cf9693528918f20d50ab2",
-  "_hopital.qmd": "ad00c05981425af6949692cd43def21472e78b54",
-  "_medecine_ville.qmd": "c52bb988a01e3f6668ed732ff333f65568756efd"
+  "_couverture.qmd": "109e095cae826ed494c7ca3c283cbd3fb4929ffd",
+  "_hopital.qmd": "28e2d97b65795537382978cc6bbdc666831374cf",
+  "_medecine_ville.qmd": "1e6c6cc39f6d2407d6f769dc4e96ec3409faf000"
  },
  "_couverture.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnam-affilies-filieres-2008-2021.csv": "e77251d327a2190d1818085aeab7eb3c4131b822",
   "data/seriescache/cnam-beneficiaires-cres-2008-2013.csv": "45de202216b5e7a5ac3ac32de275254aeeaae9b6",
   "data/seriescache/cnam-comptes-2011-2021.csv": "41dd7cb6ec90d00eaf5ffd8731a05f096b98a14d",
@@ -35,7 +35,7 @@
   "site/ar/sante/references.json": "a15a9ca65e7a95358f7710819ebb216d94ff3fa5"
  },
  "_medecine_ville.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "05c98be7a2284ce0278699337a45ce16da1cf75f",
+  "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnam-medecins-conventionnes-2007-2021.csv": "f6af7c771e6d241b8728765bbfcb76feaccb7787",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",

@@ -49,11 +49,11 @@ from figures import environnement as env
 import figtools
 figtools.figure_tabs(
     env.vues_transferts(), env.table_transferts(),
-    "env-transferts-etablissements",
+    "env-transferts-etablissements", "budget-vote-realise", "denominateurs-depenses-etat-pib",
     slug="fig_env_transferts",
     caption=("Transferts du budget de l'État aux établissements sous tutelle du ministère "
              "chargé de l'environnement, par établissement, 2020-2025 (millions de dinars "
-             "courants ; 2025 : loi de finances)"),
+             "courants, part de la dépense de l'État et % du PIB ; 2025 : loi de finances)"),
     note_lecture=(
         "Chaque barre empile, pour une année, le transfert versé à chacun des cinq "
         "établissements ; sa hauteur est le total du ministère. L'Office national de "
