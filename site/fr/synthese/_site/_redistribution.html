@@ -20,7 +20,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -176,12 +195,18 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Table des matières</h2>
+   
+  <ul>
+  <li><a href="#sec-synthese-redistribution-ceq" id="toc-sec-synthese-redistribution-ceq" class="nav-link active" data-scroll-target="#sec-synthese-redistribution-ceq"><span class="header-section-number">5.1</span> L’étude de référence&nbsp;: Jouini, Lustig, Moummi et Shimeles, sur l’enquête de 2010</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
-<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
 <style>
 /* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
    et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
@@ -271,13 +296,27 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Chapitre en <strong>ébauche</strong>&nbsp;: sa trame est posée, sa rédaction reste à faire.</p>
+<p>Chapitre en <strong>ébauche</strong>&nbsp;: l’étude de référence et sa méthode y sont présentées&nbsp;; ses résultats d’ensemble attendent d’être relevés sur le document, et les études plus récentes d’être réunies.</p>
 </div>
 </div>
-<p>Ce chapitre présentera ce que mesurent les études d’incidence sur la Tunisie — qui paie les prélèvements, qui reçoit les transferts, en espèces et en nature, selon le niveau de vie —, chacune avec sa méthode&nbsp;: qui l’a conduite, sur quelles données, sur quel périmètre, par quel calcul. Les chiffres budgétaires n’y sont pas mêlés&nbsp;; les études se comparent sur graphique. Les études sur les seules subventions sont exposées dans «&nbsp;La compensation », <a href="../compensation/_incidence.html#sec-compensation-incidence">chapitre «&nbsp;Les études d’impact&nbsp;»</a>.</p>
-<!-- TODO (économiste et rédacteur : étude CEQ sur l'enquête de 2021 en premier, fiche de l'économiste sur l'incidence (une fiche, environ 150 lignes) ; PDF des études citées récupérés) -->
+<p>Ce chapitre présente ce que mesurent les études d’incidence sur la Tunisie&nbsp;: qui paie les prélèvements, qui reçoit les transferts, en espèces et en nature, selon le niveau de vie. Chaque étude est présentée avec sa méthode — qui l’a conduite, sur quelles données, sur quel périmètre, par quel calcul —, et ses chiffres ne sont pas mêlés aux montants budgétaires des chapitres précédents&nbsp;: une étude d’<a href="#g-incidence-fiscale">incidence fiscale</a> répartit entre les ménages des montants qu’elle a elle-même imputés et remis à l’échelle, sur une année et un champ qui lui sont propres. Les études qui portent sur les seules subventions sont exposées dans «&nbsp;La compensation », <a href="../compensation/_incidence.html#sec-compensation-incidence">chapitre «&nbsp;Les études d’impact&nbsp;»</a>.</p>
+<section id="sec-synthese-redistribution-ceq" class="level2" data-number="5.1">
+<h2 data-number="5.1" class="anchored" data-anchor-id="sec-synthese-redistribution-ceq"><span class="header-section-number">5.1</span> L’étude de référence&nbsp;: Jouini, Lustig, Moummi et Shimeles, sur l’enquête de 2010</h2>
+<p><strong>Qui, et quoi.</strong> Jouini, Lustig, Moummi et Shimeles appliquent à la Tunisie la méthode de l’initiative <em>Commitment to Equity</em> (CEQ), qui mesure l’effet de l’ensemble des prélèvements et des transferts publics sur l’inégalité et la pauvreté <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38</a>)</span>. Le document est cité dans les volumes «&nbsp;La compensation », pour les subventions, et «&nbsp;L’éducation et la formation », pour les bourses et l’enseignement supérieur.</p>
+<p><strong>Les données.</strong> L’étude part de l’enquête de l’INS de 2010 sur le budget et la consommation des ménages, réduite aux 5&nbsp;456 ménages présents dans ses trois volets&nbsp;; les impôts indirects et les subventions sont pris dans les données du ministère des Finances (<a href="../compensation/_incidence.html#sec-compensation-incidence">la présentation de l’étude dans «&nbsp;La compensation&nbsp;»</a>).</p>
+<p><strong>Le calcul.</strong> L’enquête ne donnant pas les revenus, la consommation tient lieu de revenu disponible, et les auteurs remontent au revenu d’avant impôts et transferts. Les montants que l’enquête ne donne pas sont imputés puis remis à l’échelle des comptes&nbsp;: les subventions selon la consommation déclarée de chaque ménage, réduites en proportion pour s’accorder avec les comptes de l’administration <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38</a>)</span>&nbsp;; les bourses, par le total administratif divisé par le nombre de bénéficiaires de l’enquête&nbsp;; l’enseignement supérieur, au coût moyen par étudiant tiré du budget du ministère <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38, p. 16</a>)</span>. L’étude ne retient aucune réaction de comportement, et les ménages sont rangés en dixièmes de revenu par tête avant impôts et transferts.</p>
+<p><strong>Ce que l’étude établit, déjà repris dans les volumes.</strong> Les subventions, produits de base, énergie et transport confondus, vont pour 11,7&nbsp;% aux deux dixièmes les plus modestes et pour 18,3&nbsp;% au dixième le plus aisé&nbsp;; elles représentent 23,6&nbsp;% du revenu du premier dixième, contre 5,1&nbsp;% de celui du dernier <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38</a>, tableaux 18-7 et 18-8)</span>. Les auteurs qualifient la dépense d’enseignement supérieur de «&nbsp;progressive in relative terms only&nbsp;» <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38, p. 22</a>)</span>&nbsp;; le volume «&nbsp;L’éducation et la formation&nbsp;» en expose le détail (<a href="../education/_depense.html">la dépense d’éducation</a>). Le document distingue enfin une subvention «&nbsp;progressive en termes relatifs », qui réduit l’inégalité, d’une subvention «&nbsp;pro-pauvre en termes absolus », qui donne plus par tête aux pauvres <span class="citation" data-cites="jouini-lustig-moummi-shimeles-2017-ceq38">(<a href="#ref-jouini-lustig-moummi-shimeles-2017-ceq38" role="doc-biblioref">Jouini et al. (2017), CEQ WP 38, p. 6</a>)</span>.</p>
+<p><strong>Ce que l’étude dit de ses limites.</strong> Pas de données de revenu&nbsp;; des montants imputés depuis les comptes administratifs et remis à l’échelle&nbsp;; un impôt sur le revenu simulé.</p>
+<!-- TODO (documentaliste) : relever sur le document de 2017 (CEQ Working Paper 38) ses résultats d'ensemble — indice de Gini et taux de pauvreté aux revenus de marché, disponible, consommable et final ; incidence des impôts directs, des cotisations et des transferts en espèces par dixième —, avec tableau et page ; confronter cellule par cellule les tableaux 18-7 et 18-8 déjà cités (voir le TODO de compensation/_incidence.qmd). -->
+<!-- TODO (économiste et rédacteur) : fiche de l'économiste sur l'incidence (docs/notes/eco-redistribution.md, environ 150 lignes) ; études CEQ ou de la Banque mondiale sur l'enquête de 2015 ou de 2021, si elles existent, à verser au bibliographe avec leur PDF ; comparaison des études sur graphique (même concept de revenu, même découpage en dixièmes), une étude par série, jamais agrégées. -->
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-jouini-lustig-moummi-shimeles-2017-ceq38" class="csl-entry" role="listitem">
+Nizar Jouini, Nora Lustig, Ahmed Moummi et Abebe Shimeles (2017), Fiscal Policy, Income Redistribution and Poverty Reduction: Evidence from Tunisia <a href="https://web.archive.org/web/20180413124145/http://www.commitmentoequity.org:80/wp-content/uploads/2017/08/CEQ_WP38_Jouini-Lustig-Moummi-Shimeles_June2017.pdf">https://web.archive.org/web/20180413124145/http://www.commitmentoequity.org:80/wp-content/uploads/2017/08/CEQ_WP38_Jouini-Lustig-Moummi-Shimeles_June2017.pdf</a> [Internet Archive (Wayback Machine), adresse d’origine : http://www.commitmentoequity.org:80/wp-content/uploads/2017/08/CEQ_WP38_Jouini-Lustig-Moummi-Shimeles_June2017.pdf].
+</div>
+</div>
+</section>
 
 </main> <!-- /main -->
 <!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->

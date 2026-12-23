@@ -20,7 +20,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -181,7 +200,7 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
-<!-- Engendré par socle-structurer (socle.structure) — ne pas éditer à la main. -->
+<!-- Engendré par ppg-structure (socle.structure) — ne pas éditer à la main. -->
 <style>
 /* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
    et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
@@ -271,13 +290,24 @@ Note
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Chapitre en <strong>ébauche</strong>&nbsp;: sa trame est posée, sa rédaction reste à faire.</p>
+<p>Chapitre en <strong>ébauche</strong>&nbsp;: la dépense par nature et par mission y est située&nbsp;; la ventilation par fonction attend l’établissement d’une source publiée.</p>
 </div>
 </div>
-<p>Ce chapitre donnera la dépense publique ventilée par fonction si une ventilation publiée existe&nbsp;; à défaut, la dépense par mission du budget, dite comme telle.</p>
-<!-- TODO (documentaliste : existence d'une ventilation fonctionnelle publiée par le ministère des Finances ou l'INS) -->
+<p>Ventiler la dépense publique par fonction, c’est la répartir selon l’objet de l’action publique — enseignement, santé, protection sociale, défense, affaires économiques — plutôt que selon la nature de l’opération ou l’administration qui la porte. Ce chapitre doit donner cette ventilation si une ventilation publiée existe&nbsp;; à défaut, la dépense par mission du budget, dite comme telle. Deux découpages sont aujourd’hui exposés dans le guide, ni l’un ni l’autre fonctionnel.</p>
+<p><strong>Par nature, dans les comptes.</strong> Le compte des administrations publiques de l’INS ventile la dépense par opération&nbsp;: rémunérations, consommation intermédiaire, subventions, intérêts, prestations sociales en espèces, transferts, formation brute de capital fixe <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>. Le chapitre «&nbsp;Le compte des administrations publiques&nbsp;» en donne la séquence et l’évolution depuis 2015 (<a href="_apu.html#sec-synthese-apu-compte" class="quarto-xref"><span>Section 2.2</span></a>, <a href="_apu.html#sec-synthese-apu-depenses" class="quarto-xref"><span>Section 2.3</span></a>). La <a href="#g-consommation-finale">consommation finale</a> des administrations, 30 841,0 millions de dinars en 2023, soit 20,6&nbsp;% du PIB (<a href="_apu.html#tbl-synthese-apu-compte" class="quarto-xref">tableau&nbsp;<span>2.1</span></a>), approche la dépense de services non marchands&nbsp;; sa part individualisable — soins et enseignement — est exposée, par sa dépense budgétaire, dans les volumes «&nbsp;<a href="../sante/_couverture.html">La santé</a>&nbsp;» et «&nbsp;<a href="../education/_depense.html">L’éducation et la formation</a> ».</p>
+<p><strong>Par mission, dans le budget de l’État.</strong> Depuis l’exercice 2020, la loi organique du budget classe les dépenses de l’État par missions — une par grand domaine de l’action publique, portée par un ministère — et par missions spéciales sans ministère de rattachement <span class="citation" data-cites="loi-org-2019-15-lob">(<a href="#ref-loi-org-2019-15-lob" role="doc-biblioref">Loi organique n° 2019-15 du 13 février 2019</a>, art.&nbsp;18-19)</span>. Une <a href="#g-mission-budgetaire">mission budgétaire</a> dit qui dépense, non à quelle fonction la dépense sert&nbsp;: la mission de l’industrie, des mines et de l’énergie porte la compensation de l’énergie, celle des dépenses de financement les intérêts de la dette. La répartition des crédits par mission, du projet de loi de finances au réalisé, et les changements de périmètre des missions d’une année à l’autre sont exposés dans <a href="../annexe-budget-etat.html#sec-bud-missions">l’annexe sur le budget de l’État</a>.</p>
+<!-- TODO (documentaliste) : existence d'une ventilation fonctionnelle publiée de la dépense des administrations publiques (classification des fonctions des administrations publiques, CFAP/COFOG) par l'INS, le ministère des Finances ou une organisation internationale ; appliquer la règle d'affirmation d'une absence (inventaire des tableaux de toutes les éditions des comptes de la nation et des rapports sur le budget, recherche par script, seconde voie) avant toute phrase sur sa publication. Piste : revue des dépenses publiques de la Banque mondiale [@wb-tunisia-per-2020]. -->
+<!-- TODO (rédacteur) : quand la source est établie, ventilation par fonction des administrations publiques en part du PIB et en part de la dépense totale, série dans le temps, avec renvoi au volume domicile de chaque fonction ; sinon, série des crédits par mission 2020-2025 tirée de l'annexe sur le budget, dite comme telle. -->
 
 
+<div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-ins-cnat-2015" class="csl-entry" role="listitem">
+Institut national de la statistique, Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025</a>.
+</div>
+<div id="ref-loi-org-2019-15-lob" class="csl-entry" role="listitem">
+Loi organique n° 2019-15 du 13 février 2019, relative à la loi organique du budget, Journal officiel de la République tunisienne, n° 15, p. 395‑405 <a href="https://www.pist.tn/jort/2019/2019F/Jo0152019.pdf">https://www.pist.tn/jort/2019/2019F/Jo0152019.pdf</a>.
+</div>
+</div>
 
 </main> <!-- /main -->
 <!-- Fichier engendré par le socle (socle.glossaire) — ne pas éditer. Source : glossaire.yml -->

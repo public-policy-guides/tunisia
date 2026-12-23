@@ -1,9 +1,15 @@
 # La dépense publique par fonction {#sec-synthese-depense-fonction}
 
 ::: {.callout-note}
-Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
+Chapitre en **ébauche** : la dépense par nature et par mission y est située ; la ventilation par fonction attend l'établissement d'une source publiée.
 :::
 
-Ce chapitre donnera la dépense publique ventilée par fonction si une ventilation publiée existe ; à défaut, la dépense par mission du budget, dite comme telle.
+Ventiler la dépense publique par fonction, c'est la répartir selon l'objet de l'action publique — enseignement, santé, protection sociale, défense, affaires économiques — plutôt que selon la nature de l'opération ou l'administration qui la porte. Ce chapitre doit donner cette ventilation si une ventilation publiée existe ; à défaut, la dépense par mission du budget, dite comme telle. Deux découpages sont aujourd'hui exposés dans le guide, ni l'un ni l'autre fonctionnel.
 
-<!-- TODO (documentaliste : existence d'une ventilation fonctionnelle publiée par le ministère des Finances ou l'INS) -->
+**Par nature, dans les comptes.** Le compte des administrations publiques de l'INS ventile la dépense par opération : rémunérations, consommation intermédiaire, subventions, intérêts, prestations sociales en espèces, transferts, formation brute de capital fixe [@ins-cnat-2015]. Le chapitre « Le compte des administrations publiques » en donne la séquence et l'évolution depuis 2015 (@sec-synthese-apu-compte, @sec-synthese-apu-depenses). La [consommation finale](#g-consommation-finale) des administrations, 30 841,0 millions de dinars en 2023, soit 20,6 % du PIB (@tbl-synthese-apu-compte), approche la dépense de services non marchands ; sa part individualisable — soins et enseignement — est exposée, par sa dépense budgétaire, dans les volumes « [La santé](../sante/_couverture.html) » et « [L'éducation et la formation](../education/_depense.html) ».
+
+**Par mission, dans le budget de l'État.** Depuis l'exercice 2020, la loi organique du budget classe les dépenses de l'État par missions — une par grand domaine de l'action publique, portée par un ministère — et par missions spéciales sans ministère de rattachement [@loi-org-2019-15-lob, art. 18-19]. Une [mission budgétaire](#g-mission-budgetaire) dit qui dépense, non à quelle fonction la dépense sert : la mission de l'industrie, des mines et de l'énergie porte la compensation de l'énergie, celle des dépenses de financement les intérêts de la dette. La répartition des crédits par mission, du projet de loi de finances au réalisé, et les changements de périmètre des missions d'une année à l'autre sont exposés dans [l'annexe sur le budget de l'État](../annexe-budget-etat.html#sec-bud-missions).
+
+<!-- TODO (documentaliste) : existence d'une ventilation fonctionnelle publiée de la dépense des administrations publiques (classification des fonctions des administrations publiques, CFAP/COFOG) par l'INS, le ministère des Finances ou une organisation internationale ; appliquer la règle d'affirmation d'une absence (inventaire des tableaux de toutes les éditions des comptes de la nation et des rapports sur le budget, recherche par script, seconde voie) avant toute phrase sur sa publication. Piste : revue des dépenses publiques de la Banque mondiale [@wb-tunisia-per-2020]. -->
+
+<!-- TODO (rédacteur) : quand la source est établie, ventilation par fonction des administrations publiques en part du PIB et en part de la dépense totale, série dans le temps, avec renvoi au volume domicile de chaque fonction ; sinon, série des crédits par mission 2020-2025 tirée de l'annexe sur le budget, dite comme telle. -->

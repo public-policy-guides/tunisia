@@ -1,9 +1,77 @@
 # Les prélèvements obligatoires {#sec-synthese-prelevements}
 
-::: {.callout-note}
-Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
+Les prélèvements obligatoires sont les impôts et les cotisations sociales que les administrations publiques reçoivent sans contrepartie directe. Ce chapitre en donne le niveau et la structure en part du PIB, tels qu'ils se lisent dans les comptes des administrations publiques de l'INS en base 2015 [@ins-cnat-2015], puis renvoie à la longue période que retrace le budget de l'État. Les deux familles de chiffres ne se mêlent pas : les comptes mesurent ce que reçoivent toutes les administrations, en droits constatés ; le budget, ce qu'encaisse l'État seul. Les règles de chaque impôt et de chaque cotisation sont dans leur volume : « [La fiscalité](../fiscalite/) », « [Les cotisations sociales](../cotisations_sociales/) », « [Les finances locales](../finances_locales/) ».
+
+::: {.callout-note title="Comment les chiffres sont lus dans ce chapitre"}
+Le total des prélèvements obligatoires est ici, au sens des comptes, la somme de quatre opérations publiées reçues par les administrations publiques : les impôts sur la production et les importations (D.2), les impôts courants sur le revenu et le patrimoine (D.5), les impôts en capital (D.91) et les cotisations sociales (D.61). Ce total est calculé ici à partir des lignes de l'INS. Chaque année est lue dans la dernière édition qui la publie, et le PIB dans la même édition ; 2024 est semi-définitive [@ins-cnat-2015]. Les comptes en base 1983 et 1997 ne sont pas raccordés à la base 2015 ([les bases successives](../annexe-pib.html#sec-pib-bases)).
 :::
 
-Ce chapitre donnera le niveau et la structure des prélèvements obligatoires — impôts sur les produits, sur le revenu et le patrimoine, cotisations sociales — en part du PIB, la base des comptes étant déclarée, et leur longue période par le budget de l'État, les familles de chiffres restant séparées.
+## Vue d'ensemble {#sec-synthese-prelevements-ensemble}
 
-<!-- TODO (données : comptes des secteurs (D.2, D.5, D.61 reçus par les administrations) ; annexe du budget de l'État) -->
+**Le niveau monte de six points de PIB en neuf ans.** Les prélèvements obligatoires reçus par les administrations publiques passent de 29,3 % du PIB en 2015 à 35,1 % en 2023 ; ils sont de 34,8 % en 2024, année semi-définitive (@fig-synthese-prelevements) [@ins-cnat-2015].
+
+**Les impôts sur le revenu et le patrimoine portent la hausse.** Ils passent de 9,0 % du PIB en 2015 à 11,2 % en 2023 ; la TVA de 5,6 à 7,0 % ; les cotisations sociales de 8,6 à 9,9 %.
+
+**L'État reçoit les impôts, la sécurité sociale les cotisations.** En 2023, l'administration centrale reçoit 20 379,8 des 20 896,8 millions de dinars d'impôts sur la production et les importations et 16 695,2 des 16 774,9 millions d'impôts courants ; la sécurité sociale, 14 098,7 des 14 855,2 millions de cotisations sociales [@ins-cnat-2015]. Les collectivités locales reçoivent 517,0 millions d'impôts sur la production et 79,7 millions d'impôts courants (@tbl-synthese-apu-compte).
+
+La section suivante donne le niveau et la structure de 2015 à 2024 (@sec-synthese-prelevements-structure) ; la dernière, la longue période du budget de l'État (@sec-synthese-prelevements-budget).
+
+## Niveau et structure, comptes des administrations publiques, 2015-2024 {#sec-synthese-prelevements-structure}
+
+```{python}
+#| label: fig-synthese-prelevements
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+import figtools
+figtools.figure_tabs(
+    sy.fig_prelevements(), sy.table_prelevements(),
+    "cnat-secteurs", "cnat-pib-nominal",
+    slug="fig_synthese_prelevements",
+    caption="Les prélèvements obligatoires reçus par les administrations publiques, par opération, 2015-2024 (% du PIB, base 2015)",
+    note_lecture=(
+        "Numérateur : impôts et cotisations sociales reçus par les administrations publiques "
+        "(somme des trois sous-secteurs), en ressources de leur compte ; dénominateur : PIB aux prix "
+        "courants de la même édition des comptes de la nation. Le chiffre au-dessus de chaque barre "
+        "est le total. Les autres impôts sur les produits et les importations réunissent les droits "
+        "et impôts sur les importations hors TVA (D.212), les impôts sur les exportations (D.213) et "
+        "les autres impôts sur les produits (D.214), dont les droits de consommation. 2024 est "
+        "semi-définitive."))
+```
+
+**Les impôts sur les produits et la production.** La TVA (D.211) vaut 5,6 % du PIB en 2015 et 7,0 % en 2023 ; les autres impôts sur les produits et les importations, 4,6 puis 5,4 % ; les autres impôts sur la production (D.29), entre 1,4 et 1,7 % sur toute la période (@fig-synthese-prelevements). Ensemble, ces impôts forment le D.2, 14,0 % du PIB en 2023 [@ins-cnat-2015]. Les dispositifs sont exposés dans « La fiscalité » : [la TVA](../fiscalite/_tva.html#sec-tva), [les droits de douane](../fiscalite/_droits_douane.html#sec-dd), [les droits de consommation](../fiscalite/_droits_consommation.html#sec-droits-consommation) et [les taxes affectées aux fonds spéciaux](../fiscalite/_taxes_fonds_speciaux.html) ; les impôts locaux sur l'activité, dans « Les finances locales » ([les impôts sur l'activité](../finances_locales/_impots_activite.html)).
+
+**Les impôts courants sur le revenu et le patrimoine.** Leur part monte de 9,0 % du PIB en 2015 à 9,7 % en 2020 et 11,2 % en 2023, avant 10,9 % en 2024 [@ins-cnat-2015]. L'annexe sur les comptes de la nation les rapproche de l'impôt sur le revenu et de l'impôt sur les sociétés encaissés par l'État, dont ils s'écartent de moins de 6 % la plupart des années ([les comptes face au budget](../annexe-comptes-nation.html#sec-cn-recoupements)). Les règles de ces deux impôts sont dans « La fiscalité » : [l'impôt sur le revenu](../fiscalite/_impot_revenu.html) et [l'impôt sur les sociétés](../fiscalite/_impot_societes.html).
+
+**Les cotisations sociales.** Reçues presque toutes par la sécurité sociale, elles passent de 8,6 % du PIB en 2015 à 10,3 % en 2020 et se tiennent depuis entre 9,8 et 10,4 % [@ins-cnat-2015]. Leurs taux et leurs assiettes sont dans « [Les cotisations sociales](../cotisations_sociales/) », les comptes des caisses qui les reçoivent dans « [Les caisses de sécurité sociale](../caisses/) ».
+
+**Les impôts en capital** (D.91) restent sous 0,1 % du PIB sur toute la période [@ins-cnat-2015].
+
+::: {.callout-note collapse="true" title="Les prélèvements obligatoires en millions de dinars et en part du PIB, 2015-2024"}
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+t = sy.table_prelevements()
+cols = [("tva", "TVA"), ("autres_produits", "Autres impôts sur les produits"), ("autres_production", "Autres impôts sur la production"),
+        ("impots_courants", "Impôts courants"), ("impots_capital", "Impôts en capital"), ("cotisations", "Cotisations sociales"), ("total", "Total")]
+print("| Année | Édition | " + " | ".join(f"{l}<br>(MD)" for _, l in cols) + " |")
+print("|---|---|" + "--:|" * len(cols))
+for _, r in t.iterrows():
+    print(f"| {int(r['annee'])} | {r['edition']} | "
+          + " | ".join(f"{sy.nb(r[c + '_md'])} ({sy.nb(r[c + '_pct_pib'])} %)" for c, _ in cols) + " |")
+print("\n: Les prélèvements obligatoires reçus par les administrations publiques, 2015-2024 (millions de dinars courants et, entre parenthèses, % du PIB ; base 2015) {#tbl-synthese-prelevements}\n")
+```
+:::
+
+## La longue période : les recettes fiscales du budget de l'État, 1986-2025 {#sec-synthese-prelevements-budget}
+
+Avant 2015, le guide ne dispose pas encore de comptes des administrations contrôlés et raccordables ; la longue période se lit dans le budget de l'État. Le ministère des Finances publie depuis 1986 les recettes fiscales de l'État et leur rapport au PIB, la pression fiscale [@minfin-indicateurs-fp-xls]. Celle-ci vaut 22,8 % du PIB en 1986, descend à 18,4 % en 1997 et se tient entre 18,5 et 20,5 % jusqu'en 2009 ; elle remonte ensuite, de 20,1 % en 2010 à 26,1 % en 2024. Le dénominateur hérite des bases successives du PIB : la base 1983 jusqu'en 1996 (présumée avant 1992), la base 1997 de 1997 à 2009, la base 2015 à partir de 2010 ; pour 2002 à 2004 et pour 2025, le ratio publié n'est rattaché à aucune base identifiée. L'INS le dit en présentant la base 2015 : « les ratios usuels du compte des administrations publiques, comme le déficit budgétaire, la pression fiscale et le taux d'endettement sont mécaniquement tirés vers le bas par le relèvement du niveau du PIB » [@ins-changement-base-2015, p. 2]. Un segment ne se lit donc pas dans le prolongement du précédent.
+
+La composition de ces recettes impôt par impôt, et sa figure par segment de base, sont dans [l'annexe sur le budget de l'État](../annexe-budget-etat.html#sec-bud-recettes) ; les recettes fiscales sous le Protectorat et les recettes ordinaires de l'État d'après les rapports de la Banque centrale, dans les séries longues ([le Protectorat](../series-longues.html#sec-sl-protectorat), [les rapports de la Banque centrale](../series-longues.html#sec-sl-recettes)).
+
+La pression fiscale du ministère et les impôts des comptes ne mesurent pas la même chose : la première rapporte au PIB les recettes fiscales encaissées par l'État seul ; les seconds comptent, en droits constatés, les impôts reçus par toutes les administrations. Le chapitre « Recoupements et manques » rapproche les deux familles impôt par impôt (@sec-synthese-recoupements).
+
+<!-- TODO (rédacteur) : prélèvements obligatoires des comptes en base 1983 (2001-2014) et en base 1997, par segments non raccordés, quand le compte de l'administration centrale sera versé dans ces bases (voir compte-apu.qmd, TODO comptable-national). -->

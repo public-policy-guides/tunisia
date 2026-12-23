@@ -1,9 +1,100 @@
 # Le compte des administrations publiques {#sec-synthese-apu}
 
-::: {.callout-note}
-Chapitre en **ébauche** : sa trame est posée, sa rédaction reste à faire.
+Les administrations publiques forment, dans les comptes de la nation, un [secteur institutionnel](#g-secteur-institutionnel) : l'ensemble des unités qui produisent des services non marchands financés pour l'essentiel par des prélèvements obligatoires, et qui redistribuent le revenu. L'Institut national de la statistique (INS) en publie le compte, avec celui de ses trois sous-secteurs — l'administration centrale, les collectivités locales et les organismes de sécurité sociale —, dans *Les comptes de la nation* [@ins-cnat-2015]. Ce chapitre en donne la séquence, du compte de production au besoin de financement, pour une année définitive, puis l'évolution des principales dépenses depuis 2015. Chaque ligne renvoie au volume qui documente le dispositif correspondant ; le guide ne redit ici aucune règle de droit.
+
+::: {.callout-note title="Comment les chiffres sont lus dans ce chapitre"}
+Tous les montants viennent des comptes des secteurs de l'INS en **base 2015**, de 2015 à 2024 [@ins-cnat-2015]. Chaque année est lue dans la dernière édition qui la publie (2015-2020 pour 2015 et 2016, 2017-2021 pour 2017, 2018-2022 pour 2018, 2019-2023 pour 2019, 2020-2024 pour 2020, 2021-2025 de 2021 à 2024), et le PIB qui sert de dénominateur est lu dans la même édition. 2024 y est semi-définitive ; 2025, encore provisoire, n'est pas retenue. Les comptes en base 1983 et en base 1997 ne sont pas raccordés à la base 2015 ; leur lecture, année par année, est dans [le compte reconstruit des administrations publiques](../compte-apu.html) et le choix des bases dans [l'annexe sur le PIB](../annexe-pib.html#sec-pib-bases). Les montants sont en millions de dinars courants : ce sont des agrégats, qui se lisent en part du PIB et non en dinars constants.
 :::
 
-Ce chapitre donnera les comptes des administrations publiques et de leurs sous-secteurs — administration centrale, collectivités locales, sécurité sociale — opération par opération, du compte de production au compte financier, chaque ligne renvoyant au volume qui la porte (voir [la correspondance entre les opérations des comptes et les volumes](../correspondance-comptes.html)).
+## Vue d'ensemble {#sec-synthese-apu-ensemble}
 
-<!-- TODO (données : comptes des secteurs de l'INS en base 2015 (cnat-secteurs) et TOF (cnat-tof) ; base 1997 à part, jamais chaînée) -->
+**Le compte des administrations publiques suit la séquence des comptes.** La valeur de leur production non marchande est mesurée par ses coûts, rémunérations des agents en tête ; leur revenu vient ensuite des impôts, des cotisations sociales et des revenus de la propriété ; il se répartit en transferts aux ménages et aux entreprises, en [consommation finale](#g-consommation-finale) et en investissement. Le solde du dernier compte non financier est la [capacité ou le besoin de financement](#g-capacite-besoin-financement) (B.9) ; l'annexe [Les comptes de la nation](../annexe-comptes-nation.html#sec-cn-sequence) en expose la mécanique.
+
+**En base 2015, le compte des administrations publiques que publie l'INS est la somme de ses trois sous-secteurs.** Opération par opération, la somme de l'administration centrale, des collectivités locales et de la sécurité sociale retombe sur le total des administrations publiques à 0,1 million de dinars près en 2023 : les transferts entre administrations (D.73), 5 872,0 millions de dinars cette année-là, figurent donc à la fois en emplois et en ressources du total [@ins-cnat-2015]. Ce compte n'est pas consolidé ; ses ressources et ses emplois de transferts courants s'en trouvent grossis d'autant.
+
+**L'administration centrale porte l'essentiel du compte, la sécurité sociale l'essentiel des cotisations et des prestations.** En 2023, l'administration centrale verse 21 797,1 des 22 945,6 millions de dinars de rémunérations des administrations et reçoit 20 379,8 des 20 896,8 millions d'impôts sur la production et les importations ; la sécurité sociale reçoit 14 098,7 des 14 855,2 millions de cotisations sociales et verse 12 602,5 des 13 691,3 millions de prestations sociales en espèces [@ins-cnat-2015].
+
+**Le besoin de financement est celui de l'administration centrale.** En 2023, les administrations publiques ont un besoin de financement de 8 874,9 millions de dinars, 5,9 % du PIB ; l'administration centrale en a un de 9 271,8 millions, que les capacités des collectivités locales (302,5 millions) et de la sécurité sociale (94,4 millions) réduisent à peine [@ins-cnat-2015]. Le chapitre « Les soldes et la dette » (@sec-synthese-soldes) en suit l'évolution.
+
+Le chapitre donne d'abord le compte de 2023, sous-secteur par sous-secteur (@sec-synthese-apu-compte), puis l'évolution de cinq grandes dépenses depuis 2015 (@sec-synthese-apu-depenses). Les recettes sont l'objet du chapitre suivant (@sec-synthese-prelevements).
+
+## Le compte de 2023, par sous-secteur {#sec-synthese-apu-compte}
+
+2023 est la dernière année définitive de l'édition 2021-2025 des comptes de la nation. @tbl-synthese-apu-compte en donne les principales opérations, du compte de production au compte de capital, pour chaque sous-secteur et pour l'ensemble des administrations publiques, avec leur poids dans le PIB et le volume du guide qui documente le dispositif.
+
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+print(sy.compte_md(2023))
+print("\n: Le compte des administrations publiques et de leurs sous-secteurs, 2023 (millions de dinars courants ; base 2015, édition 2021-2025) {#tbl-synthese-apu-compte}\n")
+```
+
+Source : INS, *Les comptes de la nation*, édition 2021-2025, comptes des secteurs institutionnels [@ins-cnat-2015]. Les soldes (B.) sont en gras. Les subventions (D.3) sont inscrites par l'INS en ressources négatives du secteur qui les verse, d'où leur signe. Les administrations publiques sont la somme des trois sous-secteurs, non consolidée ; un tiret signale une case que l'édition n'imprime pas. Le volume est celui de la [correspondance entre les opérations des comptes et les volumes](../correspondance-comptes.html) ; une case vide signale une opération qu'aucun volume ne documente encore (@sec-synthese-recoupements).
+
+**Le compte de production.** Les administrations produisent pour 30 958,9 millions de dinars en 2023, à 94 % des services non marchands, dont la valeur est par convention la somme de leurs coûts ; leur [valeur ajoutée brute](#g-valeur-ajoutee-brute), 26 939,5 millions, pèse 18,0 % du PIB et se compose surtout des rémunérations (15,3 % du PIB) [@ins-cnat-2015]. Les règles qui fixent ces rémunérations sont exposées dans le volume « [Les rémunérations dans le secteur public](../remunerations_publiques/) ».
+
+**Le revenu primaire et sa redistribution.** Les impôts sur la production et les importations (14,0 % du PIB) et les revenus de la propriété reçus (2,8 %) forment, avec la valeur ajoutée, les ressources primaires ; les subventions (8,1 % du PIB, presque toutes sur les produits) et les revenus de la propriété versés, des intérêts pour l'essentiel (3,9 %), en sont déduits. Le compte de distribution secondaire ajoute les impôts courants sur le revenu et le patrimoine (11,2 % du PIB) et les cotisations sociales (9,9 %), et retranche les prestations sociales en espèces (9,1 %) et les autres transferts courants [@ins-cnat-2015]. Les dispositifs correspondants sont dans les volumes « [La fiscalité](../fiscalite/) », « [La compensation](../compensation/_depense.html) », « [Les cotisations sociales](../cotisations_sociales/) », « [Les retraites](../retraites/) » et « [Les prestations sociales](../prestations_sociales/) » ; les intérêts, dans [l'annexe sur la dette publique](../annexe-dette-publique.html#sec-dette-service).
+
+**L'utilisation du revenu et l'accumulation.** Le [revenu disponible brut](#g-revenu-disponible-brut) des administrations, 29 351,3 millions de dinars, est inférieur à leur consommation finale, 30 841,0 millions : leur épargne brute est négative, −1 489,7 millions (−1,0 % du PIB), et c'est l'administration centrale qui la rend négative (−1 891,5 millions). La [formation brute de capital fixe](#g-formation-brute-capital-fixe) (3,6 % du PIB) et les transferts en capital versés nets des transferts reçus s'y ajoutent pour former le besoin de financement [@ins-cnat-2015].
+
+::: {.callout-note collapse="true" title="Le compte financier des administrations publiques, 2015-2024 : où le lire"}
+Le compte financier des administrations — acquisitions nettes d'actifs financiers et accroissements nets de passifs, instrument par instrument — est publié par l'INS dans le tableau des opérations financières ; la lecture instrument par instrument et sa concordance avec la dette publique sont exposées dans [l'annexe sur les comptes de la nation](../annexe-comptes-nation.html#sec-cn-tof-tre) et dans [l'annexe sur la dette publique](../annexe-dette-publique.html#sec-dette-perimetres). Le [compte financier](#g-compte-financier) de l'ensemble des secteurs est dans [les comptes des autres secteurs](../compte-secteurs.html).
+:::
+
+<!-- TODO (rédacteur) : compte financier des administrations publiques par instrument (F.2 à F.8), 2015-2024, quand la série du tableau des opérations financières (cnat-tof) sera rattachée aux sous-secteurs ; le solde B.9f y égale B.9 en base 2015. -->
+
+## Les grandes dépenses depuis 2015 {#sec-synthese-apu-depenses}
+
+La @fig-synthese-apu-depenses suit, de 2015 à 2024, cinq grandes opérations de dépense des administrations publiques, en part du PIB de la même édition.
+
+```{python}
+#| label: fig-synthese-apu-depenses
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+import figtools
+figtools.figure_tabs(
+    sy.fig_depenses(), sy.table_depenses(),
+    "cnat-secteurs", "cnat-pib-nominal",
+    slug="fig_synthese_apu_depenses",
+    caption="Cinq dépenses des administrations publiques, 2015-2024 (% du PIB, base 2015)",
+    note_lecture=(
+        "Numérateur : opération du compte des administrations publiques (somme des trois "
+        "sous-secteurs) ; dénominateur : PIB aux prix courants de la même édition des comptes de "
+        "la nation. Les subventions, inscrites par l'INS en ressources négatives, sont tracées en "
+        "valeur positive. Le trait pointillé marque 2020, année de la pandémie de COVID-19, où le "
+        "PIB recule. 2024 est semi-définitive."))
+```
+
+**Rémunérations.** La rémunération des salariés des administrations passe de 13,8 % du PIB en 2015 à 17,2 % en 2020, année où le PIB recule, puis revient à 15,3 % en 2023 et 14,9 % en 2024 (@fig-synthese-apu-depenses) [@ins-cnat-2015].
+
+**Prestations sociales en espèces.** Elles passent de 7,2 % du PIB en 2015 à 9,6 % en 2020 et se tiennent depuis entre 8,9 et 9,4 % ; la sécurité sociale en verse plus de neuf dixièmes en 2023 (12 602,5 millions de dinars sur 13 691,3). Les pensions et les autres prestations qui les composent sont exposées dans les volumes « [Les retraites](../retraites/) » et « [Les prestations sociales](../prestations_sociales/) ».
+
+**Subventions.** Les plus variables : 3,3 % du PIB en 2015, 2,4 % en 2016, 5,1 % en 2018, 11,0 % en 2022, puis 8,1 % en 2023 et 7,4 % en 2024. Les subventions sur les produits en forment presque tout le montant ; leur part tient à la compensation des produits de base et des carburants, dont le volume « La compensation » expose [la dépense budgétaire](../compensation/_depense.html).
+
+**Intérêts.** Les intérêts versés doublent en part du PIB, de 1,9 % en 2015 à près de 4 % en 2023 et en 2024 ; l'encours qui les porte est décrit dans [l'annexe sur la dette publique](../annexe-dette-publique.html#sec-dette-dynamique).
+
+**Formation brute de capital fixe.** C'est la seule des cinq dépenses qui recule : 5,1 % du PIB en 2015, 3,3 % en 2022, 3,9 % en 2024. L'écart entre cette FBCF et les dépenses d'équipement du budget de l'État, qui se creuse depuis 2021, est traité au chapitre « Recoupements et manques » (@sec-synthese-recoupements).
+
+::: {.callout-note collapse="true" title="Les cinq dépenses en millions de dinars et en part du PIB, 2015-2024"}
+```{python}
+#| echo: false
+#| output: asis
+import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
+from figures import synthese as sy
+t = sy.table_depenses()
+cols = [("remuneration_salaries", "Rémunérations (D.1)"), ("prestations_especes", "Prestations en espèces (D.62)"),
+        ("subventions", "Subventions (D.3)"), ("interets", "Intérêts (D.41)"), ("fbcf", "FBCF (P.51g)")]
+print("| Année | Édition | PIB<br>(MD) | " + " | ".join(f"{l}<br>(MD)" for _, l in cols) + " |")
+print("|---|---|--:|" + "--:|" * len(cols))
+for _, r in t.iterrows():
+    print(f"| {int(r['annee'])} | {r['edition']} | {sy.nb(r['pib_md'])} | "
+          + " | ".join(f"{sy.nb(r[c + '_md'])} ({sy.nb(r[c + '_pct_pib'])} %)" for c, _ in cols) + " |")
+print("\n: Cinq dépenses des administrations publiques, 2015-2024 (millions de dinars courants et, entre parenthèses, % du PIB ; base 2015) {#tbl-synthese-apu-depenses}\n")
+```
+:::
+
+<!-- TODO (rédacteur) : longue période du compte des administrations en base 1983 (2001-2014) et en base 1997, par segments non raccordés, quand les séries cnat-secteurs-base1983 et cnat-secteurs-base1997 seront contrôlées pour le compte de l'administration centrale (voir compte-apu.qmd). -->
