@@ -1975,22 +1975,22 @@
   - data/processed/banque-mondiale/wdi_tunisie.csv
   output: data/processed/ins-comptes-nationaux/pib_courant_enchaine.csv
   unite: millions de dinars courants ; indice 100 en 2015 ; % par an
-  perimetre: 'cinq variantes (colonne `variante`) : `accolee` (niveaux publiés mis
-    bout à bout, 1961-2025), `ins_base_1983` (1992-2009), `ins_base_1997` (1997-2017)
-    et `ins_base_2015` (2010-2025), sur la profondeur publiée ou recalculée par l''INS,
-    et `enchainee` (indice chaîné sur les taux de `pib-croissance-par-base`, 100 en
-    2015, et niveau à la base 2015, 1961-2025) ; `construction` : publiée, rétropolée
-    par l''INS, enchaînée par nos soins'
+  perimetre: 'cinq variantes : la série accolée (niveaux publiés mis bout à bout,
+    1961-2025), les bases 1983 (1992-2009), 1997 (1997-2017) et 2015 (2010-2025) de
+    l''INS, sur la profondeur publiée ou recalculée par l''INS, et la série enchaînée
+    (indice chaîné sur les taux de croissance de chaque base, 100 en 2015, et niveau
+    à la base 2015, 1961-2025) ; chaque valeur dit si elle est publiée, rétropolée
+    par l''INS ou enchaînée par nos soins'
   base_pib: 1983 / 1997 / 2015 (colonnes base et variante)
-  caveats: 'SÉRIE CONSTRUITE POUR ILLUSTRATION ; filtrer `variante`. LA VARIANTE ENCHAÎNÉE
-    EST UNE CONSTRUCTION DU PRÉCIS, NON UNE DONNÉE DE L''INS : elle préserve la croissance,
-    pas les niveaux ni les structures, ne remplace pas une rétropolation et ne doit
-    servir de dénominateur à aucun ratio. La variante accolée porte deux taux FAUX
-    (`croissance_fausse`) : + 20,34 % en 1997 (croissance + 9,61 %, changement de
-    base + 9,79 %) et + 12,72 % en 2010 (croissance + 7,46 %, changement de base +
-    4,89 %). Règle d''enchaînement : le taux de l''année est celui de la base la plus
-    récente qui porte l''année et la précédente ; les années de jonction 2010 et 1997
-    prennent donc leur taux dans l''ancienne base. Voir docs/pib-courant-enchaine.md.'
+  caveats: 'SÉRIE CONSTRUITE POUR ILLUSTRATION ; chaque variante se lit à part. LA
+    VARIANTE ENCHAÎNÉE EST UNE CONSTRUCTION DU PRÉCIS, NON UNE DONNÉE DE L''INS :
+    elle préserve la croissance, pas les niveaux ni les structures, ne remplace pas
+    une rétropolation et ne doit servir de dénominateur à aucun ratio. La variante
+    accolée porte deux taux FAUX : + 20,34 % en 1997 (croissance + 9,61 %, changement
+    de base + 9,79 %) et + 12,72 % en 2010 (croissance + 7,46 %, changement de base
+    + 4,89 %). Règle d''enchaînement : le taux de l''année est celui de la base la
+    plus récente qui porte l''année et la précédente ; les années de jonction 2010
+    et 1997 prennent donc leur taux dans l''ancienne base.'
   titre_ar: 'الناتج المحلي الإجمالي بالأسعار الجارية على المدى الطويل: سلسلة موصولة
     دون تصحيح، أسس المعهد الوطني للإحصاء، سلسلة مسلسلة، 1961-2025'
   unite_ar: بملايين الدنانير الجارية؛ مؤشر 100 في 2015؛ % سنويًا
@@ -2002,6 +2002,21 @@
     ولا تعوّض إعادة الاحتساب، ولا تُستعمل مقامًا لأي نسبة. في الصيغة الموصولة دون
     تصحيح نسبتان خاطئتان: + 20,34 % في 1997 و+ 12,72 % في 2010، بسبب تغيير الأساس.'
   fiche: docs/pib-courant-enchaine.md
+  _amont_perimetre: 'cinq variantes (colonne `variante`) : `accolee` (niveaux publiés
+    mis bout à bout, 1961-2025), `ins_base_1983` (1992-2009), `ins_base_1997` (1997-2017)
+    et `ins_base_2015` (2010-2025), sur la profondeur publiée ou recalculée par l''INS,
+    et `enchainee` (indice chaîné sur les taux de `pib-croissance-par-base`, 100 en
+    2015, et niveau à la base 2015, 1961-2025) ; `construction` : publiée, rétropolée
+    par l''INS, enchaînée par nos soins'
+  _amont_caveats: 'SÉRIE CONSTRUITE POUR ILLUSTRATION ; filtrer `variante`. LA VARIANTE
+    ENCHAÎNÉE EST UNE CONSTRUCTION DU PRÉCIS, NON UNE DONNÉE DE L''INS : elle préserve
+    la croissance, pas les niveaux ni les structures, ne remplace pas une rétropolation
+    et ne doit servir de dénominateur à aucun ratio. La variante accolée porte deux
+    taux FAUX (`croissance_fausse`) : + 20,34 % en 1997 (croissance + 9,61 %, changement
+    de base + 9,79 %) et + 12,72 % en 2010 (croissance + 7,46 %, changement de base
+    + 4,89 %). Règle d''enchaînement : le taux de l''année est celui de la base la
+    plus récente qui porte l''année et la précédente ; les années de jonction 2010
+    et 1997 prennent donc leur taux dans l''ancienne base. Voir docs/pib-courant-enchaine.md.'
 - id: pib-croissance-par-base
   titre: Croissance du PIB aux prix courants calculée à l'intérieur de chaque base,
     1962-2025
@@ -10105,74 +10120,120 @@
     منقولة. سنة بعض أعمدة التقديرات مستنتجة من موضعها.'
   fiche: sources/minfin-fonds-speciaux-tresor.md
 - id: tn.ins_s13_editions
-  titre: "Comptes non financiers des administrations publiques et de leurs sous-secteurs (centrale, locale, sécurité sociale), par édition de l'INS"
+  titre: Comptes non financiers des administrations publiques et de leurs sous-secteurs
+    (centrale, locale, sécurité sociale), par édition de l'INS
   unite: millions de dinars courants
-  perimetre: "Tunisie, administrations publiques (S.13, S.1311, S.1313, S.1314) ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  perimetre: Tunisie, administrations publiques (S.13, S.1311, S.1313, S.1314) ; production,
+    exploitation, affectation des revenus primaires, distribution secondaire, utilisation
+    du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans
+    la colonne code_scn2008
   frequence: A
-  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  base: 2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire,
+    2025 provisoire selon l'édition (colonnes statut_<édition>)
   sources:
-    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
-      url: https://www.ins.tn/publication
-      consulte_le: 2026-12-22
-    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
-      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
-      consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022,
+      2019-2023, 2020-2024
+    url: https://www.ins.tn/publication
+    consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+    url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+    consulte_le: 2026-12-22
   caveats:
-    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
-    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
-    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
-    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+  - 'Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées
+    ; case vide = l''édition ne publie pas cette année ou cette ligne.'
+  - 'Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier).
+    Contrôle d''équilibre des comptes à l''arrondi de l''INS : cnat_secteurs_editions_controles.csv
+    (scripts/construire_cnat_secteurs_editions.py).'
+  - 'Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde
+    imprimé), entreprises individuelles (compte de capital), auxiliaires financiers
+    (quelques années).'
+  - 'Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants
+    (0,5 MD, voir cnat-secteurs).'
 - id: tn.ins_s14_editions
-  titre: "Comptes non financiers des ménages et des entreprises individuelles, par édition de l'INS"
+  titre: Comptes non financiers des ménages et des entreprises individuelles, par
+    édition de l'INS
   unite: millions de dinars courants
-  perimetre: "Tunisie, ménages (S.14) dont entreprises individuelles ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  perimetre: Tunisie, ménages (S.14) dont entreprises individuelles ; production,
+    exploitation, affectation des revenus primaires, distribution secondaire, utilisation
+    du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans
+    la colonne code_scn2008
   frequence: A
-  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  base: 2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire,
+    2025 provisoire selon l'édition (colonnes statut_<édition>)
   sources:
-    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
-      url: https://www.ins.tn/publication
-      consulte_le: 2026-12-22
-    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
-      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
-      consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022,
+      2019-2023, 2020-2024
+    url: https://www.ins.tn/publication
+    consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+    url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+    consulte_le: 2026-12-22
   caveats:
-    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
-    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
-    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
-    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+  - 'Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées
+    ; case vide = l''édition ne publie pas cette année ou cette ligne.'
+  - 'Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier).
+    Contrôle d''équilibre des comptes à l''arrondi de l''INS : cnat_secteurs_editions_controles.csv
+    (scripts/construire_cnat_secteurs_editions.py).'
+  - 'Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde
+    imprimé), entreprises individuelles (compte de capital), auxiliaires financiers
+    (quelques années).'
+  - 'Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants
+    (0,5 MD, voir cnat-secteurs).'
 - id: tn.ins_s2_editions
-  titre: "Comptes du reste du monde, par édition de l'INS"
+  titre: Comptes du reste du monde, par édition de l'INS
   unite: millions de dinars courants
-  perimetre: "Tunisie, reste du monde (S.2) ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  perimetre: Tunisie, reste du monde (S.2) ; production, exploitation, affectation
+    des revenus primaires, distribution secondaire, utilisation du revenu disponible,
+    capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008
   frequence: A
-  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  base: 2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire,
+    2025 provisoire selon l'édition (colonnes statut_<édition>)
   sources:
-    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
-      url: https://www.ins.tn/publication
-      consulte_le: 2026-12-22
-    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
-      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
-      consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022,
+      2019-2023, 2020-2024
+    url: https://www.ins.tn/publication
+    consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+    url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+    consulte_le: 2026-12-22
   caveats:
-    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
-    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
-    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
-    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+  - 'Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées
+    ; case vide = l''édition ne publie pas cette année ou cette ligne.'
+  - 'Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier).
+    Contrôle d''équilibre des comptes à l''arrondi de l''INS : cnat_secteurs_editions_controles.csv
+    (scripts/construire_cnat_secteurs_editions.py).'
+  - 'Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde
+    imprimé), entreprises individuelles (compte de capital), auxiliaires financiers
+    (quelques années).'
+  - 'Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants
+    (0,5 MD, voir cnat-secteurs).'
 - id: tn.ins_s11_s12_editions
-  titre: "Comptes non financiers des sociétés non financières et des sociétés financières (et sous-secteurs), par édition de l'INS"
+  titre: Comptes non financiers des sociétés non financières et des sociétés financières
+    (et sous-secteurs), par édition de l'INS
   unite: millions de dinars courants
-  perimetre: "Tunisie, sociétés non financières (S.11), sociétés financières (S.12) et crédit, assurances, auxiliaires ; production, exploitation, affectation des revenus primaires, distribution secondaire, utilisation du revenu disponible, capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008"
+  perimetre: Tunisie, sociétés non financières (S.11), sociétés financières (S.12)
+    et crédit, assurances, auxiliaires ; production, exploitation, affectation des
+    revenus primaires, distribution secondaire, utilisation du revenu disponible,
+    capital ; codes SCN 2008 (B.1g, D.61, D.62, B.6g…) dans la colonne code_scn2008
   frequence: A
-  base: "2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire, 2025 provisoire selon l'édition (colonnes statut_<édition>)"
+  base: 2015 ; années 2023 définitive/semi-définitive, 2024 semi-définitive/provisoire,
+    2025 provisoire selon l'édition (colonnes statut_<édition>)
   sources:
-    - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022, 2019-2023, 2020-2024
-      url: https://www.ins.tn/publication
-      consulte_le: 2026-12-22
-    - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
-      url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
-      consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation, éditions 2015-2020, 2017-2021, 2018-2022,
+      2019-2023, 2020-2024
+    url: https://www.ins.tn/publication
+    consulte_le: 2026-12-22
+  - nom: INS — Les comptes de la nation 2021-2025 (éd. 2026)
+    url: https://ins.tn/sites/default/files-ftp3/files/publication/pdf/Rapport_CNAT_2021_2025.pdf
+    consulte_le: 2026-12-22
   caveats:
-    - "Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées ; case vide = l'édition ne publie pas cette année ou cette ligne."
-    - "Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier). Contrôle d'équilibre des comptes à l'arrondi de l'INS : cnat_secteurs_editions_controles.csv (scripts/construire_cnat_secteurs_editions.py)."
-    - "Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde imprimé), entreprises individuelles (compte de capital), auxiliaires financiers (quelques années)."
-    - "Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants (0,5 MD, voir cnat-secteurs)."
+  - 'Dérivée de cnat-secteurs : une colonne ed_<édition> par édition, jamais raccordées
+    ; case vide = l''édition ne publie pas cette année ou cette ligne.'
+  - 'Valeurs lues, jamais calculées ; page du PDF dans cnat_secteurs.csv (page_fichier).
+    Contrôle d''équilibre des comptes à l''arrondi de l''INS : cnat_secteurs_editions_controles.csv
+    (scripts/construire_cnat_secteurs_editions.py).'
+  - 'Écarts à relire, hors secteurs principaux : reste du monde (comptes sans solde
+    imprimé), entreprises individuelles (compte de capital), auxiliaires financiers
+    (quelques années).'
+  - 'Incohérence de la publication : édition 2019-2023, 2023, autres transferts courants
+    (0,5 MD, voir cnat-secteurs).'
