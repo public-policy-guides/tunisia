@@ -703,3 +703,24 @@ jort-lois-reglement-1954-1985:
       - ["(loi de règlement de 1986 et suivantes non lues)", "(lois de règlement de 1986 et suivantes non reprises)"]
       - ["Tableaux annexés non transcrits", "Tableaux annexés non repris"]
       - ["Lecture : 825 montants à l'image, 923 par OCR confirmé par au moins une identité imprimée.", "Saisie : 825 montants à la main, 923 par lecture automatique confirmée par au moins une identité imprimée."]
+
+ins-population-estimations:
+  perimetre:
+    remplacer:
+      - ["trois familles, une ligne par (famille, édition, année) : `estimation_1er_janvier` — total", "trois mesures, une valeur par édition et par année : estimations au 1er janvier — total"]
+      - ["; `comptes_de_la_nation` — ligne", " ; Comptes de la nation — ligne"]
+      - ["; `annuaire_1er_juillet` — ligne", " ; Annuaire statistique — ligne"]
+      - [" ; colonne `retenu` = oui pour l'édition la plus récente lue de chaque année", " ; pour chaque année, l'édition la plus récente fait foi"]
+  caveats:
+    remplacer:
+      - ["FAMILLES JAMAIS CHAÎNÉES : filtrer `famille` et `retenu`.", "TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE."]
+      - ["1er janvier pour la première famille ; non imprimée pour la seconde", "1er janvier pour les estimations ; non imprimée pour les Comptes de la nation"]
+      - [" (contrôle du script)", ""]
+      - ["; famille distincte, à ne pas chaîner sans le dire.", "."]
+      - [" Voir sources/ins-population-estimations.md.", ""]
+  unite:
+    remplacer:
+      - ["selon la famille (colonne `unite`) : habitants (`estimation_1er_janvier`) ou milliers d'habitants (`comptes_de_la_nation`, `annuaire_1er_juillet`)", "habitants (estimations au 1er janvier) ou milliers d'habitants (Comptes de la nation, Annuaire statistique)"]
+  caveats_ar:
+    remplacer:
+      - ["العائلتان لا تُربطان.", "المقاييس الثلاثة لا تُربط."]

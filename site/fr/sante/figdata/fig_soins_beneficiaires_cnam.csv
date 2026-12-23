@@ -1,21 +1,21 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
-# séries (tunisia_data) : cnam-beneficiaires-cres-2008-2013, cnam-affilies-filieres-2008-2021
-# sources (citation) : @blel-chahed2014-depenses-cnam; @cnam-indicateurs-globaux-2021
-# fiches : sources/sante-series-depenses.md
-# méthode/hypothèses : Note du CRES qui reprend le rapport du Conseil national de l'assurance maladie sans décrire de méthode. Valeurs du graphe en millions, arrondies à trois décimales ; le texte de la même page donne 6 940 135 bénéficiaires en 2013, « soit 64 % de la population totale ». Saisi à la main et recoupé sur le texte du document. Unité différente de celle des affiliés de la CNAM (cnam-affilies-filieres-2008-2021), qui ne comptent pas les ayants droit : les deux séries ne s'additionnent ni ne se superposent., DEUX RUPTURES DE DÉFINITION. En 2019, la CNAM compte les affiliés ouvrant droit aux soins durant l'année en cours (note * du tableau) : la hausse de la filière publique entre 2018 et 2019 vient de ce changement. En 2010, les étudiants ne sont plus les porteurs de cartes de soins valides mais les inscrits dans l'enseignement supérieur (note **) : de 30 620 à 351 280, ce qui fait l'essentiel de la hausse du total entre 2009 et 2010. Affiliés seulement, sans les ayants droit : à ne pas comparer aux bénéficiaires (cnam-beneficiaires-cres-2008-2013). Droits ouverts et choix de filière, non consultations réalisées. Sous-totaux et total imprimés contrôlés à l'extraction.
+# séries (tunisia_data) : cnam-beneficiaires-cres-2008-2013, cnam-affilies-filieres-2008-2021, ins-population-estimations
+# sources (citation) : @blel-chahed2014-depenses-cnam; @cnam-indicateurs-globaux-2021; @ins-estimation-population-2022; @ins-estimation-population-2023; @ins-estimation-population-2024; @ins-cnat-2015; @ins-annuaire
+# fiches : sources/sante-series-depenses.md, sources/ins-population-estimations.md
+# méthode/hypothèses : Note du CRES qui reprend le rapport du Conseil national de l'assurance maladie sans décrire de méthode. Valeurs du graphe en millions, arrondies à trois décimales ; le texte de la même page donne 6 940 135 bénéficiaires en 2013, « soit 64 % de la population totale ». Saisi à la main et recoupé sur le texte du document. Unité différente de celle des affiliés de la CNAM (cnam-affilies-filieres-2008-2021), qui ne comptent pas les ayants droit : les deux séries ne s'additionnent ni ne se superposent., DEUX RUPTURES DE DÉFINITION. En 2019, la CNAM compte les affiliés ouvrant droit aux soins durant l'année en cours (note * du tableau) : la hausse de la filière publique entre 2018 et 2019 vient de ce changement. En 2010, les étudiants ne sont plus les porteurs de cartes de soins valides mais les inscrits dans l'enseignement supérieur (note **) : de 30 620 à 351 280, ce qui fait l'essentiel de la hausse du total entre 2009 et 2010. Affiliés seulement, sans les ayants droit : à ne pas comparer aux bénéficiaires (cnam-beneficiaires-cres-2008-2013). Droits ouverts et choix de filière, non consultations réalisées. Sous-totaux et total imprimés contrôlés à l'extraction., TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE. LES ESTIMATIONS AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169 habitants) et n'ont pas été révisées ici : aucune estimation au 1er janvier 2025 ou révisée n'a été lue. DATE DE RÉFÉRENCE : 1er janvier pour les estimations ; non imprimée pour les Comptes de la nation — pour 2021, 2022 et 2023 la valeur des Comptes de la nation (éditions jusqu'à 2020-2024) égale, à 0,05 millier près, la moyenne des deux 1er janvier qui encadrent l'année, ce qui la situe au milieu de l'année ; c'est un constat arithmétique, pas une définition donnée par l'INS. RÉVISIONS : 2024 vaut 11 972,2 dans l'édition 2020-2024 et 11 958,9 dans l'édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de 10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3, 2008 de 10 326,6 à 10 328,9 ; l'édition 2015-2020 « base 2015 » porte 2019 à 11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions 2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou non lues). AVANT 2001 : la seule source lue est l'Annuaire statistique 1995-2001 (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation 2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation au milieu de l'année . Les séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l'ONU sont d'autres estimations, plus hautes d'environ 280 000 personnes. Le découpage par gouvernorat et par délégation des rapports n'est pas versé.
 # note : Bénéficiaires de l'assurance maladie selon une note du CRES, 2008-2013, et affiliés de la CNAM, 2008-2021
-Année,"Bénéficiaires, CRES (millions)","Affiliés CNAM, total général",Affiliés des trois filières,Filière publique,Filière privée,Système de remboursement,Salariés à faibles revenus,Étudiants
-2008,6.232,2846362,2676352,2037506,273770,365076,159321,10689
-2009,6.834,2949050,2736505,2060998,280807,394700,181925,30620
-2010,7.006,3340929,2808350,2014052,330345,463953,181299,351280
-2011,7.021,3409254,2874932,1980129,373579,521224,172392,361930
-2012,6.927,3413718,2896723,1906784,419211,570728,159603,357392
-2013,6.94,3447611,2940020,1826160,498513,615347,170198,337393
-2014,,3456681,2981058,1754764,579572,646722,143821,331802
-2015,,3492406,3020512,1738403,598426,683683,149269,322625
-2016,,3555600,3111076,1785451,608463,717162,150038,294486
-2017,,3576901,3139034,1779270,617075,742689,152080,285787
-2018,,3680794,3241757,1818443,629250,794064,163715,275322
-2019,,3990214,3554434,2107719,632902,813813,180546,255234
-2020,,3962839,3525372,2076518,619112,829742,168043,269424
-2021,,4031707,3599265,2102200,623607,873458,162012,270430
+Année,"Bénéficiaires, CRES (millions)","Affiliés CNAM, total général",Affiliés des trois filières,Filière publique,Filière privée,Système de remboursement,Salariés à faibles revenus,Étudiants,"Bénéficiaires, CRES (% de la population)","Affiliés CNAM, total général (% de la population)"
+2008,6.232,2846362,2676352,2037506,273770,365076,159321,10689,60.3,27.6
+2009,6.834,2949050,2736505,2060998,280807,394700,181925,30620,65.5,28.2
+2010,7.006,3340929,2808350,2014052,330345,463953,181299,351280,66.4,31.7
+2011,7.021,3409254,2874932,1980129,373579,521224,172392,361930,65.8,31.9
+2012,6.927,3413718,2896723,1906784,419211,570728,159603,357392,64.2,31.7
+2013,6.94,3447611,2940020,1826160,498513,615347,170198,337393,63.7,31.6
+2014,,3456681,2981058,1754764,579572,646722,143821,331802,,31.4
+2015,,3492406,3020512,1738403,598426,683683,149269,322625,,31.3
+2016,,3555600,3111076,1785451,608463,717162,150038,294486,,31.5
+2017,,3576901,3139034,1779270,617075,742689,152080,285787,,31.3
+2018,,3680794,3241757,1818443,629250,794064,163715,275322,,31.9
+2019,,3990214,3554434,2107719,632902,813813,180546,255234,,34.3
+2020,,3962839,3525372,2076518,619112,829742,168043,269424,,33.8
+2021,,4031707,3599265,2102200,623607,873458,162012,270430,,34.2

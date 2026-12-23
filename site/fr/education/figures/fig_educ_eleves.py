@@ -56,6 +56,14 @@ def _serie(d: pd.DataFrame, nom: str) -> pd.Series:
     return s["Valeur"].astype(float)
 
 
+def _en_population(s: pd.Series) -> pd.Series:
+    """Élèves ou étudiants en % de la population (INS, milieu d'année) de l'année où commence
+    l'année scolaire : la rentrée d'octobre est plus proche du 1er juillet de cette année-là
+    que du suivant."""
+    return pd.Series(figtools.part_population(s.index.tolist(), s.tolist()),
+                     index=s.index, dtype=float)
+
+
 def vues():
     figtools.apply_lang_font()
     d = fd.lire(SLUG)
@@ -87,6 +95,22 @@ def vues():
     fd._legende(ax, 2)
     fig.tight_layout()
     vues.append(("Part du privé", fig))
+
+    fig, ax = plt.subplots(figsize=(9.3, 4.8))
+    fd._courbe(ax, _en_population(c1), fd.BLEU, "Premier cycle de la base", "% de la population",
+               dec=1)
+    fd._courbe(ax, _en_population(c2), fd.VERT, "Second cycle de la base et secondaire",
+               "% de la population", dec=1)
+    fd._courbe(ax, _en_population(et), fd.ORANGE, "Étudiants", "% de la population", dec=1,
+               coupures=(2006,))
+    fd._rupture(ax, 2003, "secondaire en 1 + 3", 0)
+    fd._rupture(ax, 2006, "licence LMD, étudiants réguliers", 1)
+    fd._rupture(ax, 2011, "fin de l'ancien régime", 2)
+    fd._habille(ax, figtools.LIB_POPULATION["fr"], 1995, 2023, ymin=0)
+    ax.set_xlabel(figtools.fig_text("Année scolaire commençant en"), fontsize=8)
+    fd._legende(ax, 3)
+    fig.tight_layout()
+    vues.append((figtools.LIB_POPULATION["fr"], fig))
     return vues
 
 

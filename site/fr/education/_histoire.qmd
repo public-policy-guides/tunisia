@@ -164,9 +164,11 @@ fd.onglets(
     caption=("Élèves du premier cycle de la base, du second cycle de la base et du secondaire "
              "(public et privé), et étudiants, 1995-1996 à 2023-2024"),
     source=("Source : [@ins-annuaire-statistique], chapitre « Enseignement et culture », tableau des "
-            "données générales de l'enseignement"),
+            "données générales de l'enseignement"
+            "; population au milieu de l'année : Comptes de la nation [@ins-cnat-2015] et, avant 2001, Annuaire statistique de l'INS"),
     note_lecture=("Chaque courbe additionne le public et le privé ; l'onglet « Part du privé » donne "
-                  "la part du privé dans chaque cycle. Les écoles de qualification technique ne sont "
+                  "la part du privé dans chaque cycle, l'onglet « En % de la population » rapporte "
+                  "chaque effectif à la population de l'année où commence l'année scolaire. Les écoles de qualification technique ne sont "
                   "pas comprises. Les étudiants sont comptés en « étudiants réguliers » à partir de "
                   "2006-2007 : le trait ne relie pas 2005-2006 à 2006-2007."))
 ```

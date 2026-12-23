@@ -954,7 +954,7 @@ Cette section réunit les décomptes de l'administration : allocataires, enfants
 #| output: asis
 figtools.figure_tabs(
     fig_as.vues_montee_en_charge(), fig_as.table_montee_en_charge(),
-    fig_as.SERIE_ALLOCATAIRES, fig_as.SERIE_SUIVI,
+    fig_as.SERIE_ALLOCATAIRES, fig_as.SERIE_SUIVI, "ins-population-estimations",
     slug="fig_nc_montee_en_charge",
     caption=("La montée en charge de l'aide permanente et des allocations pour enfants : "
              "allocataires et ménages du transfert permanent, 2010-2026, et enfants "

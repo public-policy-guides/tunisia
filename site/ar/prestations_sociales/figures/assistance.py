@@ -465,8 +465,14 @@ def _effectifs(vues):
 
 
 def vues_allocataires():
-    return _effectifs([("Allocataires en décembre", _fig_stock()),
+    vues = _effectifs([("Allocataires en décembre", _fig_stock()),
                        ("Entrées et sorties de l'année", _fig_flux())])
+    # Allocataires « individus ou familles » du ministère et ménages de la Banque mondiale : aucune
+    # ligne ne compte des personnes, la part de la population serait fausse ; le vrai dénominateur
+    # (nombre de ménages, INS) n'est pas au cache (backlog-sections-a-completer, 24/12).
+    vues[0][1].denominateur_exempt = ("allocataires (individus ou familles) et ménages, non des "
+                                      "personnes : nombre de ménages absent du cache")
+    return vues
 
 
 # --- la montée en charge, 2010-2026 -----------------------------------------------------------
@@ -576,11 +582,33 @@ def donnees_montee_en_charge() -> list[tuple[str, str, list[dict]]]:
     ]
 
 
+# Enfants allocataires rapportés à la population (INS, milieu de l'année du décompte, 1995-2025) :
+# les seuls décomptes de PERSONNES de la figure ; les allocataires du transfert permanent
+# (individus ou familles) et les ménages ne sont pas rapportés à des habitants.
+_LIB_POP = {
+    "vue": {"fr": "Enfants allocataires, en % de la population",
+            "ar": "الأطفال المنتفعون، % من السكان"},
+    "y": {"fr": "Enfants allocataires, en % de la population",
+          "ar": "الأطفال المنتفعون، % من السكان"},
+    "col": {"fr": "En % de la population", "ar": "% من السكان"},
+}
+
+
+def _lib_pop(cle: str) -> str:
+    return _LIB_POP[cle].get(figtools.lang(), _LIB_POP[cle]["fr"])
+
+
+def _part_pop(p: dict):
+    """Décompte en % de la population de son année ; None hors 1995-2025."""
+    return figtools.part_population([int(p["x"])], [p["valeur"]])[0]
+
+
 def table_montee_en_charge():
     import pandas as pd
     lignes = []
     for grandeur, unite, points in donnees_montee_en_charge():
         for p in sorted(points, key=lambda q: (q["x"], q["valeur"])):
+            pop = _part_pop(p) if unite == "enfants" and p["trace"] else None
             lignes.append({
                 "Grandeur": grandeur,
                 "Date du décompte": _date_lisible(p["date"], p["precision"]),
@@ -588,7 +616,8 @@ def table_montee_en_charge():
                 "Unité": unite,
                 "Famille de sources": p["famille"],
                 "Pièce": " ; ".join(p["pieces"]),
-                "Remarque": p["remarque"]})
+                "Remarque": p["remarque"],
+                _lib_pop("col"): None if pop is None else round(pop, 2)})
     return pd.DataFrame(lignes)
 
 
@@ -676,7 +705,9 @@ def _fig_montee_transfert():
     return fig
 
 
-def _fig_montee_enfants():
+def _fig_montee_enfants(part: bool = False):
+    """`part` : décomptes en % de la population de leur année (INS, 1995-2025) ; les décomptes
+    de 2026 n'ont pas de population et ne sont pas tracés."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = donnees_montee_en_charge()
@@ -689,10 +720,16 @@ def _fig_montee_enfants():
                                                    (d[3], VERT, "6 à 18 ans")]:
         for famille in (MINISTERE, UNICEF, BANQUE):
             pts = [p for p in points if p["famille"] == famille and p["trace"]]
+            if part:
+                pts = [dict(p, part=_part_pop(p)) for p in pts]
+                pts = [p for p in pts if p["part"] is not None]
             if not pts:
                 continue
             marque, plein = marques[famille]
-            xs, ys = [p["x"] for p in pts], [p["valeur"] / 1000 for p in pts]
+
+            def y(p):
+                return p["part"] if part else p["valeur"] / 1000
+            xs, ys = [p["x"] for p in pts], [y(p) for p in pts]
             libelle = ft(f"{tranche} : {noms[famille]}")
             if famille == MINISTERE and len(pts) > 1:
                 ax.plot(xs, ys, color=couleur, lw=2, marker=marque, ms=6.5, zorder=4,
@@ -705,15 +742,15 @@ def _fig_montee_enfants():
                 # Décembre 2023, 6 à 18 ans : deux décomptes à 141 enfants d'écart, l'un au-dessus
                 # du point, l'autre au-dessous.
                 dessous = famille == MINISTERE and grandeur.endswith("18 ans")
-                ax.annotate(_fr(p["valeur"]), xy=(p["x"], p["valeur"] / 1000),
+                ax.annotate(_fr(p["part"], 2) if part else _fr(p["valeur"]), xy=(p["x"], y(p)),
                             xytext=(0, -15 if dessous else 8), textcoords="offset points",
                             ha="center", fontsize=8, color=couleur)
     ax.axvline(RUPTURE_6_18, color=ROUGE, lw=1.4, ls="-.", zorder=2,
                label=ft("Rupture de série, 6 à 18 ans : indicateur créé le 27 mars 2026"))
     ax.set_xlim(2022.0, 2026.75)
-    ax.set_ylim(0, 540)
+    ax.set_ylim(0, 4.5 if part else 540)
     ax.set_xticks(range(2022, 2027))
-    ax.set_ylabel(ft("Enfants allocataires (milliers)"))
+    ax.set_ylabel(ft(_lib_pop("y") if part else "Enfants allocataires (milliers)"))
     ax.set_xlabel(ft("Année (graduation au 1er janvier)"))
     ax.grid(True, alpha=0.3)
     pied = _traits_de_droit(ax, ("2", "3", "4"), 2022.0, 2026.75)
@@ -726,7 +763,8 @@ def _fig_montee_enfants():
 
 def vues_montee_en_charge():
     return _effectifs([("Transfert permanent, 2010-2026", _fig_montee_transfert()),
-                       ("Enfants allocataires, 2022-2026", _fig_montee_enfants())])
+                       ("Enfants allocataires, 2022-2026", _fig_montee_enfants()),
+                       (_lib_pop("vue"), _fig_montee_enfants(part=True))])
 
 
 # --- les crédits affectés, 2021-2023 ----------------------------------------------------------

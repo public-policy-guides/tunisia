@@ -4,6 +4,7 @@ Fonctionnaires par catégorie A1/A2/A3/B/C/D, en milliers, 2015-2025. Barres emp
 structure **et** évolution.
 
     from figures import categories_statutaires as cs
+    cs.vues()             # barres empilées : effectifs, puis en % de la population
     cs.fig_structure()    # barres empilées par catégorie
     cs.structure_table()  # tableau (onglet Données)
 
@@ -52,6 +53,10 @@ _L = {
               "ar": "موظفو الدولة حسب الصنف القانوني، 2015-2025"},
     "xlabel": {"fr": "Année", "ar": "السنة"},
     "ylabel": {"fr": "Effectifs (milliers d’agents)", "ar": "الأعداد (بآلاف الأعوان)"},
+    "ylabel_pop": figtools.LIB_POPULATION,
+    "vue_effectifs": {"fr": "Effectifs", "ar": "الأعداد"},
+    "col_total_pop": {"fr": "Ensemble des fonctionnaires (% de la population)",
+                      "ar": "مجموع الموظفين (% من السكان)"},
     "col_annee": {"fr": "Année", "ar": "السنة"},
     "col_source": {"fr": "Source", "ar": "المصدر"},
     "col_ouvriers": {"fr": "Ouvriers, unité 1 (pour comparaison)",
@@ -94,18 +99,34 @@ def structure_table():
     ouv = {int(r.annee): float(r.valeur) for r in ouv.itertuples()
            if str(r.categorie).strip() == _UNITE1}
     w["ouvriers"] = [ouv.get(a) for a in w["annee"]]
+    total = w[[c for c in _CATS if c in w.columns]].sum(axis=1, min_count=1)
+    w["total_pop"] = [None if v is None else round(v, 2) for v in figtools.part_population(
+        w["annee"].tolist(), (total * 1000).tolist())]
     w["source"] = [_lab("src_2025") if a >= _DEBUT_2025 else _lab("src_2021")
                    for a in w["annee"]]
     return w.rename(columns={"annee": _lab("col_annee"),
                              **{c: _SHORT[c] for c in _CATS},
                              "ouvriers": _lab("col_ouvriers"),
+                             "total_pop": _lab("col_total_pop"),
                              "source": _lab("col_source")})
 
 
-def fig_structure():
+def vues():
+    """Effectifs, puis les mêmes en % de la population (INS, milieu d'année)."""
+    return [(_lab("vue_effectifs"), fig_structure()),
+            (_lab("ylabel_pop"), fig_structure(part=True))]
+
+
+def fig_structure(part: bool = False):
+    """`part` : effectifs en % de la population de l'année (sinon en milliers)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     w = _wide()
+    if part:
+        for cat in _CATS:
+            if cat in w.columns:
+                w[cat] = [float("nan") if v is None else v for v in figtools.part_population(
+                    w["annee"].tolist(), (w[cat] * 1000).tolist())]
     y = w["annee"].astype(int).astype(str)
     fig, ax = plt.subplots(figsize=(9.5, 5))
     bottom = [0.0] * len(w)
@@ -122,7 +143,7 @@ def fig_structure():
                 xy=(i - 0.45, 0.965), xycoords=("data", "axes fraction"),
                 fontsize=7, color="#57606a", ha="left", va="top")
     ax.set_xlabel(ft(_lab("xlabel")))
-    ax.set_ylabel(ft(_lab("ylabel")))
+    ax.set_ylabel(ft(_lab("ylabel_pop" if part else "ylabel")))
     ax.set_title(ft(_lab("title")))
     ax.set_ylim(0, max(bottom) * 1.12)
     ax.grid(True, axis="y", alpha=0.3)

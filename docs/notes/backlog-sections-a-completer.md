@@ -143,7 +143,26 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   `donnees_*` gardées), GHED (santé) et sinistres AT-MP à la main. Socle #45 (3884065) : « % de la ligne » /
   « من سطر » = structure. Rendu ar (11 volumes + pages générales) : inventaire manquant 28 = `part_population`
   seulement (fr 16, ar 12), a_juger 0.
-- **Reste** : `part_population` (série de population absente du cache : agent data, tunisia-data).
+- **24/12 (bis) — part_population levée** : série `ins-population-estimations` étendue dans tunisia-data (#194 :
+  Comptes de la nation 2001-2005 → 2011-2015 et 2015-2020 « base 2015 », Annuaire statistique 1995-2001, valeurs
+  recontrôlées par script contre `pdftotext`) et versée au cache ; `figtools.population_habitants()` (INS, milieu
+  d'année, 1995-2025 ; Comptes de la nation, édition la plus récente ; avant 2001 Annuaire au 1er juillet) et
+  `figtools.part_population()`. Socle #50 : « pour 100 000 habitants » / « لكل 100 ألف ساكن » = part de la population
+  (densité). 27 figures (fr 16, ar 11) ont leur vue « En % de la population » ou « Pour 100 000 habitants »
+  (médecins conventionnés, diplômés du supérieur, licenciements 1998-2001) ou nomment leur population de référence
+  (« population étudiante », « population scolaire du premier cycle public », « population occupée »).
+  `fig_nc_beneficiaires` (fr, ar) **exemptée** : allocataires « individus ou familles » et ménages, aucune ligne en
+  personnes (rattachée par analogie à D3, dénombrements non personnes). Réserves lecteur de la série
+  (`data/reserves-lecteur.yml`). Inventaire : manquant 0, a_juger 0 (ok 304, exempt 186, sans_objet 175).
+- Reports (population) : (a) figdata de l'éducation (écrits par `fig_educ_depense_donnees.py`) sans les nouvelles
+  vues : l'onglet Données ne les montre pas (autre session sur ces fichiers) ; (b) nombre de ménages (INS) absent du
+  cache → dénominateur vrai de `fig_nc_beneficiaires` ; (c) population par âge (0-5, 6-18 ans) pour les allocations
+  d'enfants ; population 2026 absente (points 2026 sans valeur) ; (d) annuaires 1998-2002 → 2019-2023 non lus pour
+  la population au 1er juillet ; avant 1995 rien ; (e) `caveats_ar` amont de la série dit encore « العائلتان »
+  (réécrit côté guide par les réserves ; à corriger dans tunisia-data) ; (f) faux `part_etat` du classifieur sur
+  « de l'État » + « % » (rémunérations) ; (g) table de `depenses_sante` : libellés en dur en français (colonnes
+  mixtes en ar) ; (h) acceptance locale : « actifs manquants » des pages générales, artefact d'un `_site` partiel
+  (pages générales non rendues dans le worktree).
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 

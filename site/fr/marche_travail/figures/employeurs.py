@@ -2,7 +2,7 @@
 
     from figures import employeurs as emp
     emp.vues_entreprises(), emp.table_entreprises()  # entreprises privées, 2001-2024
-    emp.vues_salaries(), emp.table_salaries()        # salariés déclarés, 2000-2024
+    emp.vues_salaries(), emp.table_salaries()        # salariés déclarés, 2000-2024 (et en % de la population)
 
 D'OÙ VIENNENT LES DONNÉES. Le module ne lit que `figtools.series()` : quatre séries de
 l'Institut national de la statistique tirées des éditions 2016 à 2025 de « Statistiques
@@ -66,6 +66,9 @@ _L = {
     "y_ent": {"fr": "Entreprises (échelle logarithmique)", "ar": "عدد المؤسسات (سلّم لوغاريتمي)"},
     "y_ent_lin": {"fr": "Entreprises, en milliers", "ar": "عدد المؤسسات، بالآلاف"},
     "y_sal": {"fr": "Salariés déclarés, en milliers", "ar": "الأجراء المصرّح بهم، بالآلاف"},
+    "y_sal_pop": {"fr": "Salariés déclarés, en % de la population",
+                  "ar": "الأجراء المصرّح بهم، % من السكان"},
+    "c_total_pop": {"fr": "Total (% de la population)", "ar": "المجموع (% من السكان)"},
     "vue_ent_taille": {"fr": "Selon le nombre de salariés", "ar": "حسب عدد الأجراء"},
     "vue_ent_forme": {"fr": "Selon la forme juridique", "ar": "حسب الشكل القانوني"},
     "vue_sal_taille": {"fr": "Selon la taille de l'entreprise", "ar": "حسب حجم المؤسسة"},
@@ -145,14 +148,19 @@ def _fig_entreprises_taille():
     return fig
 
 
-def _fig_empile(groupes: dict, couleurs: dict, prefixe: str, ylab: str, ruptures=()):
+def _fig_empile(groupes: dict, couleurs: dict, prefixe: str, ylab: str, ruptures=(),
+                part: bool = False):
+    """`part` : effectifs (en personnes) en % de la population de l'année (sinon en milliers)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     fig, ax = plt.subplots(figsize=(10, 5.6))
     annees = list(next(iter(groupes.values())).index)
     bas = [0.0] * len(annees)
     for g, s in groupes.items():
-        v = [x / 1000 for x in s.values]
+        if part:
+            v = [0.0 if x is None else x for x in figtools.part_population(annees, list(s.values))]
+        else:
+            v = [x / 1000 for x in s.values]
         ax.bar(annees, v, bottom=bas, color=couleurs[g], width=0.8, label=ft(_lab(f"{prefixe}{g}")))
         bas = [b + x for b, x in zip(bas, v)]
     for a, cle in ruptures:
@@ -195,7 +203,10 @@ def vues_salaries():
     formes, _ = _formes(SERIE_EMP_FORME)
     return [(_lab("vue_sal_taille"),
              _fig_empile(cl, COULEURS_CLASSES, "cl_", "y_sal", ruptures=((2020, "r_2020"),))),
-            (_lab("vue_sal_forme"), _fig_empile(formes, COULEURS_FORMES, "fm_", "y_sal"))]
+            (_lab("vue_sal_forme"), _fig_empile(formes, COULEURS_FORMES, "fm_", "y_sal")),
+            (figtools.LIB_POPULATION.get(figtools.lang(), figtools.LIB_POPULATION["fr"]),
+             _fig_empile(cl, COULEURS_CLASSES, "cl_", "y_sal_pop", ruptures=((2020, "r_2020"),),
+                         part=True))]
 
 
 def table_salaries():
@@ -208,5 +219,7 @@ def table_salaries():
     cols[_lab("c_total")] = list(tot.values)
     for f, s in fm.items():
         cols[_lab(f"fm_{f}")] = list(s.values)
+    cols[_lab("c_total_pop")] = [None if x is None else round(x, 2) for x in
+                                 figtools.part_population(list(tot.index), list(tot.values))]
     cols[_lab("c_edition")] = list(_editions(SERIE_EMP_TRANCHE).reindex(tot.index).values)
     return pd.DataFrame(cols)
