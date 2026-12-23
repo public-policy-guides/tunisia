@@ -833,8 +833,10 @@ Les tranches de 2016 à 2028 — celles de 2026 à 2028 sont programmées — se
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import augmentations as fa
 import figtools
+_fig = fa.fig_augmentations()
+_fig.denominateur_exempt = "montants fixés par décret ; en dinars constants : fig-augmentations-reel"
 figtools.figure_tabs(
-    fa.fig_augmentations(), fa.table(), "augmentations-fonction-publique",
+    _fig, fa.table(), "augmentations-fonction-publique",
     slug="fig_augmentations",
     caption="Augmentations générales cumulées par catégorie statutaire, 2016-2028",
     note_lecture=(
@@ -1032,15 +1034,16 @@ Le salaire moyen de l'ensemble des agents donne d'abord le niveau. L'INS le publ
 
 ```{python}
 #| label: fig-salaire-moyen
-#| fig-cap: "Salaire mensuel moyen dans la fonction publique, 2010-2025 (source INS)."
+#| fig-cap: "Salaire mensuel moyen dans la fonction publique, 2010-2025, en dinars courants et en dinars de 2025 (source INS)."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_fonction_publique as efp
 import figtools
 figtools.figure_tabs(
-    efp.fig_salaire(), efp.salaire_table(),
+    efp.vues_salaire(), efp.salaire_table(),
     "fonction-publique-brut-contributions-2010-2025", "fonction-publique-salaires-2015-2025",
+    "ipc-longue-periode",
     slug="fig_salaire_moyen",
     caption="Salaire mensuel moyen dans la fonction publique, 2010-2025",
     note_lecture=(
@@ -1049,7 +1052,9 @@ figtools.figure_tabs(
         "d'évolution appellent aussi le salaire brut « sans contributions ». Le **brut + "
         "contributions** est suivi depuis 2010 ; le brut et le net sont affichés à partir "
         "de 2015 seulement. La source ne ventile pas ces contributions ; elles ne sont donc pas requalifiées ici. "
-        "Montants en **dinars courants**, non déflatés.\n\n"
+        "La première vue donne les montants en **dinars courants** ; la seconde les "
+        "convertit en dinars de 2025 par l'indice des prix à la consommation de longue "
+        "période (base 1970).\n\n"
         "**Une série raccordée.** Pour le brut + contributions, les années 2010-2014 "
         "viennent des anciens rapports INS, 2015-2017 de l'enquête 2010-2021, "
         "et 2018-2025 du rapport 2018-2025, qui fait foi sur les années communes. "
@@ -1076,8 +1081,10 @@ Les deux publications de l'INS suivent le salaire brut effectivement perçu dans
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import salaires_categories as sc
 import figtools
+_fig = sc.fig_salaires()
+_fig.denominateur_exempt = "en dinars constants : fig-salaires-categories-reel"
 figtools.figure_tabs(
-    sc.fig_salaires(), sc.salaires_table(),
+    _fig, sc.salaires_table(),
     "ins-salaire-par-categorie-hors-contributions-2018-2025", "ins-salaire-par-categorie",
     slug="fig_salaires_categories",
     caption=("Salaire mensuel brut sans contributions des fonctionnaires par catégorie "

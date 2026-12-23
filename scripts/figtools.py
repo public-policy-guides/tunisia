@@ -51,6 +51,11 @@ set_ipc_escalier(("ipc-longue-periode", "annee", "indice_base1970"))
 set_denominateurs({
     "pib": ("denominateurs-depenses-etat-pib", "annee", "pib_MDT"),
     "depenses_etat": ("denominateurs-depenses-etat-pib", "annee", "depenses_etat_hors_dette_MDT"),
+    # Recettes totales de l'État (réalisations, 1986-) : appelable, pour que la série reste une
+    # donnée de nature budgétaire dans les figures du budget qui la tracent.
+    "recettes_etat": lambda: {
+        int(a): float(v) for a, v in series("budget-recettes-totales")[
+            ["annee", "recettes_totales_MDT"]].dropna().itertuples(index=False)},
 }, autres_series=(
     # Séries qui ne servent que de dénominateur ou de déflateur dans les figures : leur titre
     # (« dépenses de l'État », « indice des prix ») ne dit rien de la nature de la figure.

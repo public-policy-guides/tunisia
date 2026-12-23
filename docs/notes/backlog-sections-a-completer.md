@@ -59,6 +59,21 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   cadre, consommation, agriculture, transport, sante, environnement. Restent à instruire (fr) : caisses (4), cotisations (3),
   retraites (9 : pension_minimale et ratio_demographique mal classés — montant individuel / taux), prestations (4),
   rémunérations (5), finances locales (3), compensation, fiscalite, education, marche_travail ; puis l'édition ar.
+- **23/12 après-midi (2)** : petits volumes rendus et commités (PR #64). Socle #28 (`fig.denominateur_series` : série
+  citée par UNE figure comme seul dénominateur, p. ex. `irpp-ratios` pour son PIB — son titre « ratios au budget » rendait
+  budgétaires les comptes des caisses ; « pour 1 000 … »/« ‰ »/« لكل ألف » = taux ; « ٪ » arabe = %) et #29
+  (`fig.denominateur_nature` : nature déclarée par l'auteur quand les unités des séries mêlent agrégats et montants
+  individuels ; `"taux"` pour un rapport actifs/pensionnés). `figtools` : dénominateur `recettes_etat` (appelable sur
+  `budget-recettes-totales`, pour ne pas retirer la série des figures du budget qui la tracent).
+  Corrigés (rendu lancé, /tmp/rendu/six.log) : caisses (css_cnrps % PIB ; tableau A en % des recettes de l'État ;
+  S1314 transferts en % des dépenses ; CNSS post-2004 `denominateur_series`), cotisations (CNSS cotisations et
+  pensions/cotisations en % PIB ; ATMP déclarés exemptés — rapportés aux salariés dans fig-atmp-frequence),
+  finances locales (FCCL, CPSCL, dépenses des communes en % PIB et des dépenses de l'État), prestations (crédits Amen
+  social en % des dépenses ; plafond ÷ SMIG exempté — rapport sans unité ; allocataires déclarés `effectif`),
+  rémunérations (salaire moyen en dinars de 2025 ; augmentations et salaires par catégorie exemptés — compagnes `_reel`),
+  retraites (planchers, limite de calcul, niveaux CNRPS : vue en dinars de 2025 ; ratios actifs/pensionnés = taux).
+  Restent : `part_population` (lacune population), D2 (synthese soldes, cadre endettement), ar (copies plus anciennes des
+  modules : à resynchroniser depuis fr), compensation, fiscalite, education, marche_travail, entreprises publiques (29).
 - Piège : `uv run` sans `--all-extras` re-synchronise le venv SANS jupyter (le rendu échoue, nbformat absent). Toujours
   `uv run --all-extras …` tant qu'un rendu tourne.
 - Lacune : aucune série de population dans le cache (pivot `population-ins-cnat` épinglé sans série) → les 40

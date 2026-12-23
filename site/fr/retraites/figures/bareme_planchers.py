@@ -205,10 +205,25 @@ _L = {
                      "ar": "سقف احتساب المنافع (2000-2026) ومعدّل الأجر المصرّح به "
                            "(2000-2018)، نظام الأجراء غير الفلاحيين"},
     "sous_dinars": {"fr": "Dinars courants par mois", "ar": "دينار جارٍ في الشهر"},
+    "y_reel": {"fr": "Dinars de {base} par mois", "ar": "بدينار سنة {base} في الشهر"},
+    "titre_planchers_reel": {"fr": "Pension minimale et pension moyenne, en dinars de {base} "
+                                   "par mois (moyennes annuelles), 1980-{fin}",
+                             "ar": "الجراية الدنيا ومعدّل الجراية، بدينار سنة {base} في الشهر "
+                                   "(معدّلات سنوية)، 1980-{fin}"},
+    "titre_limite_reel": {"fr": "Limite de calcul et salaire moyen déclaré, en dinars de {base} "
+                                "par mois, régime non agricole",
+                          "ar": "سقف الاحتساب ومعدّل الأجر المصرّح به، بدينار سنة {base} في "
+                                "الشهر، النظام غير الفلاحي"},
+    "vue_courants": {"fr": "Dinars courants", "ar": "بالدينار الجاري"},
+    "vue_reel": {"fr": "Dinars de {base}", "ar": "بدينار سنة {base}"},
     "sous_ratio": {"fr": "Limite ÷ salaire moyen", "ar": "السقف ÷ معدّل الأجر"},
     "lg_limite": {"fr": "Limite de calcul L = 6 × SMIG × 2 400 h, par mois",
                   "ar": "سقف احتساب المنافع = 6 × الأجر الأدنى × 2400 ساعة، في الشهر"},
     "lg_limite_moy": {"fr": "Limite, moyenne de l'année", "ar": "السقف، معدّل السنة"},
+    "col_limite_reel": {"fr": "Limite, moyenne de l'année (dinars de {base})",
+                        "ar": "السقف، معدّل السنة (بدينار سنة {base})"},
+    "col_sm_reel": {"fr": "Salaire moyen déclaré (dinars de {base})",
+                    "ar": "معدّل الأجر المصرّح به (بدينار سنة {base})"},
     "lg_sm": {"fr": "Salaire moyen déclaré (masse déclarée ÷ actifs)",
               "ar": "معدّل الأجر المصرّح به (الكتلة المصرّح بها ÷ النشيطين)"},
     "lg_ratio": {"fr": "Limite de l'année ÷ salaire moyen déclaré",
@@ -456,6 +471,76 @@ def fig_planchers():
     return fig
 
 
+# ---------------------------------------------------------------- dinars constants
+
+def _annuelle(d, col: str) -> dict[int, float]:
+    """Montant en vigueur, moyenne des douze mois de chaque année (années sans montant
+    défini omises), 1980-FIN."""
+    paliers = sorted((j, v) for j, v in zip(d["jour"], d[col]) if v == v)
+    out = {}
+    for annee in range(1980, FIN + 1):
+        mois = [[v for j, v in paliers if j <= dt.date(annee, m, 1)] for m in range(1, 13)]
+        if all(mois):
+            out[annee] = sum(m[-1] for m in mois) / 12
+    return out
+
+
+def _constants(d: dict[int, float]) -> dict[int, float]:
+    """Montants annuels en dinars de l'année de base du précis ; les années que l'indice des
+    prix ne couvre pas encore sont écartées, jamais extrapolées."""
+    import dinars_constants as dc
+    ipc = dc.ipc()
+    return {a: dc.en_dinars_constants(v, a, ipc) for a, v in d.items() if a in ipc}
+
+
+def _base() -> int:
+    import dinars_constants as dc
+    return dc.ANNEE_BASE
+
+
+def fig_planchers_reel():
+    """Les planchers (moyenne annuelle des montants en vigueur) et les pensions moyennes,
+    en dinars constants, échelle linéaire."""
+    figtools.apply_lang_font()
+    ft = figtools.fig_text
+    d = _smig()
+    fig, ax = plt.subplots(figsize=(10.5, 6.0))
+    for col, coul, cle in (("minimum_rsna", VERT, "lg_deux_tiers"),
+                           ("minimum_rsna_reduit", ROUGE, "lg_moitie")):
+        v = _constants(_annuelle(d, col))
+        ans = sorted(v)
+        ax.plot([a + 0.5 for a in ans], [v[a] for a in ans], "-", color=coul, lw=2.0,
+                label=ft(_lab(cle)))
+    _points(ax, _constants(_moyennes(SERIE_CNRPS)), BLEU, _creuse_cnrps, "o")
+    _points(ax, _constants(_moyennes(SERIE_RSNA)), ORANGE, _creuse_rsna, "s")
+    ax.set_ylim(0, None)
+    ax.set_xlim(1980, FIN + 1)
+    ax.set_xticks(range(1980, FIN + 1, 5))
+    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: _nombre(v)))
+    ax.set_xlabel(ft(_lab("x_annee")))
+    ax.set_ylabel(ft(_lab("y_reel").format(base=_base())))
+    ax.set_title(ft(_lab("titre_planchers_reel").format(base=_base(), fin=FIN)))
+    ax.grid(True, alpha=0.3)
+    poignees = ax.get_legend_handles_labels()[0] + [
+        Line2D([], [], color=BLEU, marker="o", lw=1.2, label=ft(_lab("lg_pm_cnrps"))),
+        Line2D([], [], color=ORANGE, marker="s", lw=1.2, label=ft(_lab("lg_pm_rsna"))),
+        Line2D([], [], color=GRIS, marker="^", mfc="white", lw=0, label=ft(_lab("lg_cavis"))),
+    ]
+    ax.legend(handles=poignees, loc="upper center", bbox_to_anchor=(0.5, -0.1), ncol=1,
+              fontsize=7.5, frameon=False)
+    fig.tight_layout()
+    return fig
+
+
+def vues_planchers():
+    vues = [(_lab("vue_courants"), fig_planchers()),
+            (_lab("vue_reel").format(base=_base()), fig_planchers_reel())]
+    # Montants mensuels par personne : les unités des séries citées (taux, millions de
+    # dinars, dinars par mois) n'en disent pas la nature.
+    vues[0][1].denominateur_nature = "montant_individuel"
+    return vues
+
+
 # ---------------------------------------------------------------- limite de calcul
 
 def _limite_annuelle() -> dict[int, float]:
@@ -483,13 +568,17 @@ def table_limite():
     """La limite de 2000 à FIN ; le salaire moyen et les rapports là où il est connu."""
     import pandas as pd
     lim, sal = _limite_annuelle(), _salaires()
+    limr, salr = _constants(lim), _constants(sal)
     lignes = []
     for a in range(min(sal), FIN + 1):
         s = sal.get(a)
         lignes.append({
             _lab("col_annee"): a, _lab("col_limite"): round(lim[a], 3), _lab("col_sm"): s,
             _lab("col_ratio"): round(lim[a] / s, 2) if s else None,
-            _lab("col_part"): round(100 * s / lim[a], 1) if s else None})
+            _lab("col_part"): round(100 * s / lim[a], 1) if s else None,
+            _lab("col_limite_reel").format(base=_base()):
+                round(limr[a], 1) if a in limr else None,
+            _lab("col_sm_reel").format(base=_base()): round(salr[a], 1) if a in salr else None})
     return pd.DataFrame(lignes)
 
 
@@ -538,3 +627,38 @@ def fig_limite():
     bx.legend(loc="lower left", fontsize=8)
     fig.tight_layout()
     return fig
+
+
+def fig_limite_reel():
+    """La limite (moyenne annuelle) et le salaire moyen déclaré en dinars constants ; leur
+    rapport ne dépend pas des prix et reste sur la vue en dinars courants."""
+    figtools.apply_lang_font()
+    ft = figtools.fig_text
+    lim, sal = _constants(_limite_annuelle()), _constants(_salaires())
+    ans = sorted(sal)
+    fig, ax = plt.subplots(figsize=(9.5, 5.4))
+    tous = [a for a in sorted(lim) if a >= ans[0]]
+    ax.plot([a + 0.5 for a in tous], [lim[a] for a in tous], "o-", color=BLEU, ms=4, lw=1.4,
+            label=ft(_lab("lg_limite_moy")))
+    ax.plot([a + 0.5 for a in ans], [sal[a] for a in ans], "s-", color=ORANGE, ms=4, lw=1.4,
+            label=ft(_lab("lg_sm")))
+    ax.set_ylim(0, None)
+    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: _nombre(v)))
+    ax.set_ylabel(ft(_lab("y_reel").format(base=_base())))
+    ax.set_xlabel(ft(_lab("x_annee")))
+    ax.set_title(ft(_lab("titre_limite_reel").format(base=_base())))
+    ax.set_xlim(ans[0], FIN + 1)
+    ax.set_xticks(range(ans[0], FIN + 2, 2))
+    ax.grid(True, alpha=0.3)
+    ax.legend(loc="upper left", fontsize=8)
+    fig.tight_layout()
+    return fig
+
+
+def vues_limite():
+    vues = [(_lab("vue_courants"), fig_limite()),
+            (_lab("vue_reel").format(base=_base()), fig_limite_reel())]
+    # Montants mensuels par personne : les unités des séries citées (taux, millions de
+    # dinars, dinars par mois) n'en disent pas la nature.
+    vues[0][1].denominateur_nature = "montant_individuel"
+    return vues

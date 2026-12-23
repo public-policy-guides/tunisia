@@ -1087,11 +1087,11 @@ Le rapport du ministère donne les crédits affectés à chaque intervention du 
 #| output: asis
 figtools.figure_tabs(
     fig_as.vues_credits(), fig_as.table_credits(),
-    fig_as.SERIE_CREDITS, fig_as.SERIE_PIB,
+    fig_as.SERIE_CREDITS, fig_as.SERIE_PIB, "denominateurs-depenses-etat-pib",
     slug="fig_nc_credits",
     caption=("Crédits affectés au programme Amen social, par intervention, en millions de "
-             "dinars courants, puis total et transfert mensuel en part du PIB (base 2015), "
-             "2021-2023, selon le ministère des Affaires sociales"),
+             "dinars courants, puis total et transfert mensuel en part du PIB (base 2015) et "
+             "des dépenses de l'État, 2021-2023, selon le ministère des Affaires sociales"),
     note_lecture=(
         "Première vue : chaque barre empile les crédits affectés aux interventions du "
         "programme. Seconde vue : le total des crédits et, parmi eux, le transfert mensuel, "
@@ -1100,8 +1100,9 @@ figtools.figure_tabs(
         "2023 pour le total ; 0,49 %, 0,49 % et 0,58 % pour le transfert mensuel. Les trois "
         "années relèvent de cette seule base et y sont établies directement, sans "
         "rétropolation ; leur PIB est celui de l'édition 2021-2025 des comptes de la nation "
-        "(voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Dans les deux "
-        "vues, ce sont des crédits affectés, non des dépenses exécutées. Les documents de la "
+        "(voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Troisième vue : "
+        "les mêmes crédits rapportés aux dépenses réalisées de l'État hors service de la "
+        "dette. Dans les trois vues, ce sont des crédits affectés, non des dépenses exécutées. Les documents de la "
         "Banque mondiale donnent pour le seul transfert 0,6 % du PIB en 2021 et 0,61 % en "
         "2022 : ces estimations ne sont pas tracées ici, et "
         "l'écart avec les parts calculées sur les crédits est constaté, non expliqué. Le rapport n'imprime pas de "

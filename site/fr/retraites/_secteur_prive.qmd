@@ -97,14 +97,15 @@ français. -->
 
 ```{python}
 #| label: fig-limite-calcul
-#| fig-cap: "Limite de calcul des prestations (2000-2026) et salaire moyen déclaré (2000-2018) du régime des salariés non agricoles, dinars courants par mois."
+#| fig-cap: "Limite de calcul des prestations (2000-2026) et salaire moyen déclaré (2000-2018) du régime des salariés non agricoles, en dinars courants et en dinars de 2025 par mois."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import bareme_planchers as bp
 import figtools
 figtools.figure_tabs(
-    bp.fig_limite(), bp.table_limite(), "retraites-smig-planchers", "cnss-rsna-taux-equilibre",
+    bp.vues_limite(), bp.table_limite(), "retraites-smig-planchers", "cnss-rsna-taux-equilibre",
+    "ipc-longue-periode",
     slug="fig_limite_calcul",
     caption="Limite de calcul des prestations (2000-2026) et salaire moyen déclaré (2000-2018), régime des salariés non agricoles",
     note_lecture=(
@@ -121,7 +122,9 @@ figtools.figure_tabs(
         r"salariés déclarés alors que 950 non-assujettis sont publiés à part : la moyenne "
         r"conserve l'effectif d'actifs imprimé, sans lui ajouter 950. La figure compare deux "
         r"moyennes : elle ne dit pas quelle part des salariés "
-        r"dépasse la limite."),
+        r"dépasse la limite. La seconde vue donne la limite et le salaire moyen en dinars de "
+        r"2025 (indice des prix à la consommation de longue période) ; leur rapport ne dépend "
+        r"pas des prix."),
 )
 ```
 
@@ -474,17 +477,18 @@ En 1982, la pension minimale est ramenée à la moitié du SMIG pour les retrait
 
 ```{python}
 #| label: fig-pension-minimale
-#| fig-cap: "Pension minimale des deux caisses et pension moyenne, dinars courants par mois, 1980-2026."
+#| fig-cap: "Pension minimale des deux caisses et pension moyenne, dinars courants et dinars de 2025 par mois, 1980-2026."
 #| echo: false
 #| output: asis
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import bareme_planchers as bp
 import figtools
 figtools.figure_tabs(
-    bp.fig_planchers(), bp.table_planchers(),
+    bp.vues_planchers(), bp.table_planchers(),
     "retraites-smig-planchers", "cnrps-taux-equilibre", "cnss-rsna-taux-equilibre",
+    "ipc-longue-periode",
     slug="fig_pension_minimale",
-    caption="Pension minimale des deux caisses et pension moyenne, dinars courants par mois, 1980-2026",
+    caption="Pension minimale des deux caisses et pension moyenne, dinars courants et dinars de 2025 par mois, 1980-2026",
     note_lecture=(
         r"**Exprimés en fraction $\pi$ du SMIG, les planchers en suivent chaque hausse.** La "
         r"pension minimale $P_{\min} = \tfrac{2}{3}\,S$, celle du régime non agricole depuis "
@@ -502,7 +506,9 @@ figtools.figure_tabs(
         r"est inférieure aux deux tiers du SMIG. Les pensions moyennes sont de toutes natures, "
         r"réversions comprises, qui sont des fractions de la pension de l'assuré : elles ne se "
         r"comparent pas terme à terme au plancher d'une pension de vieillesse. L'échelle est "
-        r"logarithmique, et les dinars sont courants. Les hausses du SMIG dont la date ou le "
+        r"logarithmique, et les dinars sont courants ; la seconde vue, en échelle linéaire, "
+        r"donne les moyennes annuelles des planchers et les pensions moyennes en dinars de "
+        r"2025. Les hausses du SMIG dont la date ou le "
         r"montant n'est pas vérifié sur le *Journal officiel* sont signalées dans les tableaux "
         r"de la revalorisation (@tbl-rsna-revalo-montant ; @tbl-rsna-revalo-taux)."),
 )

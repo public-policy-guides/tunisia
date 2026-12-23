@@ -553,16 +553,21 @@ import figtools
 figtools.figure_tabs(
     fl.vues_depenses(), fl.table_depenses(),
     "finances-locales-communes-agregats", "finances-locales-bm-1985-2012",
+    "cnat-pib-nominal", "denominateurs-depenses-etat-pib",
     slug="fig_fl_budg_depenses",
     caption=("Dépenses des communes par titre, service de la dette et emprunt, en millions "
-             "de dinars courants, 2002-2023"),
+             "de dinars courants, puis dépenses en % du PIB et des dépenses de l'État, "
+             "2002-2023"),
     note_lecture=(
         "Ronds : agrégats de la Direction générale des collectivités locales ; losanges : "
         "somme des budgets par commune, 2021 et 2023 non clos en points creux ; triangles : "
         "document de la Banque mondiale de 2014, où le titre II comprend le remboursement "
         "du capital. La ligne pointillée de 2016 marque l'extension du périmètre communal. "
         "Les traits rouges placent deux textes à leur date d'effet (budgets de 2008, "
-        "budgets communaux de 2019) sans établir de lien de cause."),
+        "budgets communaux de 2019) sans établir de lien de cause. Les deux dernières vues "
+        "rapportent les dépenses des deux titres au PIB (comptes de la nation, dernière "
+        "édition de chaque année, bases non raccordées) et aux dépenses de l'État hors "
+        "service de la dette."),
 )
 ```
 
