@@ -136,8 +136,14 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   `denominateur_budgetaire = False` (sa légende dit « budget »). Rendu `.`, cadre, synthese : les 8 figures D2 passent
   `ok` ; inventaire fr : manquant = 16 `part_population` seulement.
   (D3) exemptions par jugement (TVA crédit/restitutions, VA des branches, dénombrements d'entités) : gardées.
-  (D4) édition ar : recopier les modules fr (porteurs des libellés ar) puis comparer les qmd ar — chantier ouvert,
-  voir backlog-edition-ar.md.
+  (D4) édition ar resynchronisée (branche `edition-ar-resync`) : 28 modules `site/ar/*/figures/*.py` recopiés de fr
+  (aucune chaîne arabe propre à ar perdue, vérifié par script) ; `fne_budget.py` et `logement_previsions.py` gardés
+  (traductions ar à jour de fr, 19/12) ; têtes des blocs de figure des qmd ar portées depuis fr (code seul, options
+  `#|`, légendes et notes ar gardées ; script /tmp/arsync/port.py), dont `series-longues.qmd` (tables ar
+  `donnees_*` gardées), GHED (santé) et sinistres AT-MP à la main. Socle #45 (3884065) : « % de la ligne » /
+  « من سطر » = structure. Rendu ar (11 volumes + pages générales) : inventaire manquant 28 = `part_population`
+  seulement (fr 16, ar 12), a_juger 0.
+- **Reste** : `part_population` (série de population absente du cache : agent data, tunisia-data).
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 

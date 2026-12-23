@@ -53,7 +53,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import cotisations_encaissees as ce
 import figtools
 figtools.figure_tabs(
-    ce.fig_cotisations(), ce.table(), "cnss-cotisations",
+    ce.vues(), ce.table(), "cnss-cotisations", "denominateurs-depenses-etat-pib",
     slug="fig_cotisations_cnss",
     caption="الاشتراكات المقبوضة من قبل الصندوق الوطني للضمان الاجتماعي، جميع الأنظمة، 2000-2020",
     note_lecture=(
@@ -165,7 +165,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import pensions_vs_cotisations as pvc
 import figtools
 figtools.figure_tabs(
-    pvc.fig_couverture(), pvc.table(), "cnss-cotisations", "cnss-pensions-versees",
+    pvc.vues(), pvc.table(), "cnss-cotisations", "cnss-pensions-versees",
+    "denominateurs-depenses-etat-pib",
     slug="fig_pensions_vs_cotisations",
     caption="الصندوق الوطني للضمان الاجتماعي: الجرايات المدفوعة والاشتراكات المقبوضة، 2000-2020",
     note_lecture=(

@@ -467,4 +467,6 @@ def fig_rtns_decomposition():
         Line2D([], [], color=VERT, lw=1.8, marker="s", ms=4.5, label=ft(_lab("lg_D"))),
         Line2D([], [], color=ORANGE, lw=1.8, marker="^", ms=4.5, label=ft(_lab("lg_R")))],
         loc="upper center", bbox_to_anchor=(0.5, 0.115), ncol=2, fontsize=8, frameon=False)
+    # Indices et rapports (taux) : l'axe « Année » d'un panneau ne fait pas un agrégat.
+    fig.denominateur_nature = "taux"
     return fig

@@ -52,6 +52,11 @@ RAPPORTS = [
 
 _L = {
     "y": {"fr": "Millions de dinars courants", "ar": "ملايين الدنانير الجارية"},
+    "y_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "y_recettes_etat": {"fr": "En % des recettes de l'État", "ar": "% من موارد الدولة"},
+    "vue_md": {"fr": "Millions de dinars", "ar": "ملايين الدنانير"},
+    "vue_pib": {"fr": "En % du PIB", "ar": "% من الناتج"},
+    "vue_recettes_etat": {"fr": "En % des recettes de l'État", "ar": "% من موارد الدولة"},
     "titre": {"fr": "Coût des déductions liées à l'épargne, par rapport, exercices 2017-2023",
               "ar": "كلفة الطرح المرتبط بالادخار، حسب التقرير، السنوات 2017-2023"},
     "nv": {"fr": "non valorisé", "ar": "غير مقيّم"},
@@ -93,10 +98,17 @@ def table() -> pd.DataFrame:
     })
 
 
-def fig():
+def fig(mesure: str = "md"):
+    """Petits multiples par mesure : coût en MD ("md"), ou rapporté au PIB ("pib") ou aux
+    recettes totales de l'État ("recettes_etat"), dénominateurs de `figtools.denominateur`."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = _donnees()
+    if mesure != "md":
+        den = figtools.denominateur(mesure)
+        d = d[d["annee"].isin(list(den))].copy()
+        d["montant_MDT"] = [100 * v / den[a] for a, v in zip(d["annee"], d["montant_MDT"])]
+    unite, dec = ("MD", 3) if mesure == "md" else ("%", 4)
     fig, axes = plt.subplots(2, 2, figsize=(10, 6.6), sharex=True)
     for ax, (code, nom) in zip(axes.flat, MESURES):
         bloc = d[(d["code"] == code) & d["valorise"] & d["montant_MDT"].notna()]
@@ -109,7 +121,7 @@ def fig():
             for x, y in zip(r["annee"], r["montant_MDT"]):
                 pt, = ax.plot([x], [y], marker=marque, color=couleur, ms=6, ls="")
                 figtools.infobulle(pt, f"{nom['fr']} · exercice {x}, "
-                                       f"{libelle['fr']} : {_nb(y, 3)} MD")
+                                       f"{libelle['fr']} : {_nb(y, dec)} {unite}")
         ax.set_title(ft(nom.get(figtools.lang(), nom["fr"])), fontsize=9.5)
         ax.grid(True, axis="y", alpha=0.3)
         ax.set_ylim(bottom=0)
@@ -118,9 +130,14 @@ def fig():
         for cote in ("top", "right"):
             ax.spines[cote].set_visible(False)
     for ax in axes[:, 0]:
-        ax.set_ylabel(ft(_t("y")), fontsize=8.5)
+        ax.set_ylabel(ft(_t("y" if mesure == "md" else "y_" + mesure)), fontsize=8.5)
     poignees, libelles = axes.flat[0].get_legend_handles_labels()
     fig.legend(poignees, libelles, loc="lower center", ncol=3, frameon=False, fontsize=8.5)
     fig.suptitle(ft(_t("titre")), fontsize=11)
     fig.tight_layout(rect=(0, 0.06, 1, 0.96))
     return fig
+
+
+def vues():
+    """Les trois vues de la figure (onglets)."""
+    return [(_t("vue_" + m), fig(m)) for m in ("md", "pib", "recettes_etat")]

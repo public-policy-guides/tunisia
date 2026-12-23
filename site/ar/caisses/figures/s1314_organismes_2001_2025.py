@@ -44,7 +44,7 @@ import figtools  # noqa: E402
 SERIE = "ins-comptes-organismes-securite-sociale"
 SERIE_PIB = "irpp-ratios"
 RUPTURE = 2015  # base 1983 (2001-2014) → base 2015 (2015-2025)
-VUES = ("flux", "solde", "solde_pib", "transferts")
+VUES = ("flux", "solde", "solde_pib", "transferts", "transferts_dep")
 
 BLEU, ORANGE, VERT, GRIS = "#08519c", "#bc4c00", "#1a7f37", "#6e7781"
 
@@ -72,6 +72,16 @@ _L = {
     "st_transferts": {"fr": "Transferts courants entre administrations publiques, "
                             "millions de dinars courants",
                       "ar": "التحويلات الجارية بين الإدارات العمومية، بملايين الدنانير الجارية"},
+    "st_transferts_dep": {"fr": "Transferts courants entre administrations publiques, "
+                                "% des dépenses de l'État hors dette",
+                          "ar": "التحويلات الجارية بين الإدارات العمومية، "
+                                "% من نفقات الدولة دون الدين"},
+    "vue_transferts_dep": {"fr": "Transferts, % des dépenses de l'État",
+                           "ar": "التحويلات، % من نفقات الدولة"},
+    "ib_dep": {"fr": "{grandeur}, {a} : {v} % des dépenses de l'État{st}",
+               "ar": "{grandeur}، {a}: {v} % من نفقات الدولة{st}"},
+    "col_transf_recus_dep": {"fr": "Transferts entre APU reçus (% des dépenses de l'État)",
+                             "ar": "التحويلات المقبوضة (% من نفقات الدولة)"},
     "vue_flux": {"fr": "Cotisations et prestations", "ar": "المساهمات والمنافع"},
     "vue_solde": {"fr": "Solde, millions de dinars", "ar": "الرصيد، بملايين الدنانير"},
     "vue_solde_pib": {"fr": "Solde, % du PIB", "ar": "الرصيد، % من الناتج"},
@@ -79,6 +89,8 @@ _L = {
                        "ar": "التحويلات بين الإدارات العمومية"},
     "cotisations": {"fr": "Cotisations reçues", "ar": "المساهمات المقبوضة"},
     "prestations": {"fr": "Prestations versées", "ar": "المنافع المصروفة"},
+    "lg_solde": {"fr": "Capacité (+) ou besoin (−) de financement",
+                 "ar": "قدرة (+) أو حاجة (−) التمويل"},
     "transf_recus": {"fr": "Transferts reçus", "ar": "التحويلات المقبوضة"},
     "transf_verses": {"fr": "Transferts versés", "ar": "التحويلات المصروفة"},
     "rupture": {"fr": "base des\ncomptes", "ar": "أساس\nالحسابات"},
@@ -172,7 +184,7 @@ def _trace_ligne(ax, serie: dict[int, tuple[float, int, str]], couleur: str, lab
             xs.append(a)
             ys.append(y)
         ax.plot(xs, ys, "-", color=couleur, lw=1.6,
-                label=ft(label) if i == 0 else None, zorder=2)
+                label=ft(_lab(label)) if i == 0 else None, zorder=2)
         for a, y in zip(xs, ys):
             v, _, statut = serie[a]
             evide = statut != "definitif"
@@ -180,7 +192,8 @@ def _trace_ligne(ax, serie: dict[int, tuple[float, int, str]], couleur: str, lab
                          mfc="white" if evide else couleur, zorder=3)
             v_aff = y if pib is not None else v
             dec = 2 if pib is not None else 1
-            texte = _lab(ib_key).format(a=a, v=_nombre(v_aff, dec), grandeur=ft(grandeur),
+            texte = _lab(ib_key).format(a=a, v=_nombre(v_aff, dec),
+                                        grandeur=ft(_lab(grandeur)) if grandeur else "",
                                         st=_statut_suffixe(statut))
             figtools.infobulle(p, texte)
 
@@ -192,6 +205,7 @@ def fig_vue(vue: str = "flux"):
     ft = figtools.fig_text
     fig, ax = plt.subplots(figsize=(9, 5.2))
     pib = _pib() if vue == "solde_pib" else None
+    dep = figtools.denominateur("depenses_etat") if vue == "transferts_dep" else None
 
     if vue == "flux":
         _trace_ligne(ax, _grandeur("cotisations"), BLEU, "cotisations", "ib_flux",
@@ -200,13 +214,18 @@ def fig_vue(vue: str = "flux"):
                      grandeur="prestations")
     elif vue in ("solde", "solde_pib"):
         ax.axhline(0, color="#57606a", lw=0.8)
-        _trace_ligne(ax, _grandeur("solde"), VERT, "vue_solde",
+        _trace_ligne(ax, _grandeur("solde"), VERT, "lg_solde",
                      "ib_solde" if vue == "solde" else "ib_solde_pib", pib=pib)
     elif vue == "transferts":
         _trace_ligne(ax, _grandeur("transf_recus"), BLEU, "transf_recus", "ib_flux",
                      grandeur="transf_recus")
         _trace_ligne(ax, _grandeur("transf_verses"), ORANGE, "transf_verses", "ib_flux",
                      grandeur="transf_verses")
+    elif vue == "transferts_dep":
+        _trace_ligne(ax, _grandeur("transf_recus"), BLEU, "transf_recus", "ib_dep",
+                     grandeur="transf_recus", pib=dep)
+        _trace_ligne(ax, _grandeur("transf_verses"), ORANGE, "transf_verses", "ib_dep",
+                     grandeur="transf_verses", pib=dep)
     else:
         raise ValueError(vue)
 
@@ -228,7 +247,7 @@ def fig_vue(vue: str = "flux"):
 
 
 def vues() -> list[tuple[str, object]]:
-    """Les quatre vues de la figure, pour `figtools.figure_tabs`."""
+    """Les cinq vues de la figure, pour `figtools.figure_tabs`."""
     return [(_lab(f"vue_{v}"), fig_vue(v)) for v in VUES]
 
 
@@ -238,6 +257,7 @@ def table():
     sol = _grandeur("solde")
     tr, tv = _grandeur("transf_recus"), _grandeur("transf_verses")
     pib = _pib()
+    dep = figtools.denominateur("depenses_etat")
     lignes = []
     for a in sorted(cot):
         base = sol[a][1]
@@ -252,6 +272,8 @@ def table():
             _lab("col_solde_pib"): round(100 * sol[a][0] / pib[a], 2) if a in pib else None,
             _lab("col_transf_recus"): round(tr[a][0], 1) if a in tr else None,
             _lab("col_transf_verses"): round(tv[a][0], 1) if a in tv else None,
+            _lab("col_transf_recus_dep"): round(100 * tr[a][0] / dep[a], 2)
+            if a in tr and a in dep else None,
             _lab("col_pib"): round(pib[a], 1) if a in pib else None,
         }
         lignes.append(ligne)

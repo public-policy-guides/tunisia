@@ -235,7 +235,11 @@ def fig_vue(vue: str = "flux"):
 
 def vues() -> list[tuple[str, object]]:
     """Les trois vues de la figure, pour `figtools.figure_tabs`."""
-    return [(_lab(f"vue_{v}"), fig_vue(v)) for v in VUES]
+    out = [(_lab(f"vue_{v}"), fig_vue(v)) for v in VUES]
+    # `irpp-ratios` n'est cité que pour son PIB : le titre de la série (« ratios au budget »)
+    # ne rend pas budgétaires les comptes d'une caisse de sécurité sociale.
+    out[-1][1].denominateur_series = (SERIE_PIB,)
+    return out
 
 
 def table():

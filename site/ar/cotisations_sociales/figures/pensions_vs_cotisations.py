@@ -58,6 +58,10 @@ _L = {
     "col_cotis": {"fr": "Cotisations (MD)", "ar": "الاشتراكات (م.د)"},
     "col_pens": {"fr": "Pensions (MD)", "ar": "الجرايات (م.د)"},
     "col_couv": {"fr": "Couverture (%)", "ar": "نسبة التغطية (٪)"},
+    "y_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "vue_md": {"fr": "Montants", "ar": "المبالغ"},
+    "col_cotis_pib": {"fr": "Cotisations (% du PIB)", "ar": "الاشتراكات (% من الناتج)"},
+    "col_pens_pib": {"fr": "Pensions (% du PIB)", "ar": "الجرايات (% من الناتج)"},
 }
 
 
@@ -76,18 +80,29 @@ def _donnees():
 
 def table():
     import pandas as pd
+    pib = figtools.denominateur("pib")
     return pd.DataFrame([
         {_lab("col_annee"): a,
          _lab("col_cotis"): int(c),
          _lab("col_pens"): p,
-         _lab("col_couv"): round(100 * c / p, 1)}
+         _lab("col_couv"): round(100 * c / p, 1),
+         _lab("col_cotis_pib"): round(100 * c / pib[a], 2) if a in pib else None,
+         _lab("col_pens_pib"): round(100 * p / pib[a], 2) if a in pib else None}
         for a, c, p in _donnees()])
 
 
-def fig_couverture():
+def vues():
+    """Montants, puis en % du PIB (pour figtools.figure_tabs)."""
+    return [(_lab("vue_md"), fig_couverture()), (_lab("y_pib"), fig_couverture("pib"))]
+
+
+def fig_couverture(mesure: str | None = None):
     figtools.apply_lang_font()
     ft = figtools.fig_text
     d = _donnees()
+    if mesure == "pib":
+        pib = figtools.denominateur("pib")
+        d = [(a, 100 * c / pib[a], 100 * p / pib[a]) for a, c, p in d if a in pib]
     annees = [a for a, _, _ in d]
     cot = [c for _, c, _ in d]
     pen = [p for _, _, p in d]
@@ -123,7 +138,7 @@ def fig_couverture():
                               ec="#8b949e", lw=0.6, alpha=0.95))
 
     ax.set_xlabel(ft(_lab("x")))
-    ax.set_ylabel(ft(_lab("y")))
+    ax.set_ylabel(ft(_lab("y_pib" if mesure == "pib" else "y")))
     ax.set_title(ft(_lab("titre")))
     # Une série annuelle ne se gradue pas en demi-années.
     ax.set_xticks([a for a in annees if a % 5 == 0])

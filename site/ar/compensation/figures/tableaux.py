@@ -936,6 +936,22 @@ FIGURES = {
     "wps_unitaire": _figure_wps_unitaire,
     "wps_quintiles": _figure_wps_quintiles,
 }
+# Transcriptions de tableaux exemptées de la règle des dénominateurs (`fig.denominateur_exempt`) :
+# la charge rapportée au PIB et aux dépenses de l'État est tracée par
+# fig-compensation-longue-periode, les prix en dinars constants par fig-compensation-prix-pompe.
+_RAPPORTEE = "la charge rapportée est dans fig-compensation-longue-periode"
+_PRIX = "décomposition d'un prix à quelques dates ; prix en dinars constants dans fig-compensation-prix-pompe"
+EXEMPTIONS = {
+    "avant_1975": "lecture des comptes de la Caisse avant 1975 ; " + _RAPPORTEE,
+    "lf_commerce": "lecture des interventions inscrites à la loi de finances ; " + _RAPPORTEE,
+    "lfc_2015": "facteurs de révision d'une loi de finances complémentaire (une année) ; "
+                + _RAPPORTEE,
+    "structure_synthese": _PRIX,
+    "structure_2020_2022": _PRIX,
+    "subvention_unitaire": "subvention par litre et par bouteille de quelques budgets ; "
+                           "prix en dinars constants dans fig-compensation-prix-pompe",
+    "incidence": "une seule année (2010) : comparaison entre quintiles, sans évolution à déflater",
+}
 # Figures qui portent une vue en monnaie constante, ou dont les montants ne sont pas des dinars
 # courants de l'année : la ligne « Source » ne dit pas « valeurs courantes ».
 NON_NOMINALES = {"lait", "bm2013_par_tete", "wps_unitaire", "wps_quintiles", "bm2013_quintiles"}
@@ -957,6 +973,9 @@ def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
     """Émet la figure `nom` en onglets (graphique, données, sources), dans un chunk Quarto
     étiqueté `#| label: fig-…`, `#| output: asis`."""
     vues, table, cles, slug = FIGURES[nom]()
+    if nom in EXEMPTIONS:
+        premiere = vues[0][1] if isinstance(vues, list) else vues
+        premiere.denominateur_exempt = EXEMPTIONS[nom]
     for sid, liste in cles.items():
         cm._declarer(sid, liste)
     figtools.figure_tabs(vues, table, *cles, slug=slug, caption=caption,

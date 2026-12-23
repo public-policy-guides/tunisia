@@ -261,8 +261,9 @@ print(sl.md_protectorat())
 #| label: fig-sl-reglement
 #| echo: false
 #| output: asis
+import figtools
 figtools.figure_tabs(
-    sl.fig_reglement(), donnees_reglement(), sl.S_REGL,
+    sl.vues_reglement(), donnees_reglement(), sl.S_REGL, "pib-courant-enchaine",
     slug="fig_sl_reglement",
     caption=(f"المقابيض المستخلصة والدفوعات لميزانية الدولة كما ضبطتها قوانين غلق الميزانية، "
              f"التصرّفات من {G0} إلى {G1}، ودفوعات العنوان الثاني ابتداءً من {T2_0}"),
@@ -306,7 +307,7 @@ print(sl.md_reglement())
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    sl.vues_recettes(), donnees_recettes(), sl.S_REC, sl.S_REC_CTL,
+    sl.vues_recettes(), donnees_recettes(), sl.S_REC, sl.S_REC_CTL, "pib-courant-enchaine",
     slug="fig_sl_recettes",
     caption=(f"المداخيل الاعتيادية للدولة حسب الصنف، السنوات المالية من {R['premier_exercice']} إلى "
              f"{R['dernier_exercice']}، حسب التقارير السنوية للبنك المركزي، بملايين الدنانير الجارية"),
@@ -358,7 +359,7 @@ if RB:
 #| echo: false
 #| output: asis
 figtools.figure_tabs(
-    sl.fig_bdp(), donnees_bdp(), sl.S_BDP, sl.S_BDP_CTL, sl.S_BDP_RAC,
+    sl.vues_bdp(), donnees_bdp(), sl.S_BDP, sl.S_BDP_CTL, sl.S_BDP_RAC, "pib-courant-enchaine",
     slug="fig_sl_bdp",
     caption=(f"الأرصدة الرئيسية لميزان المدفوعات، من {B['premiere_annee']} إلى "
              f"{B['derniere_annee']}، حسب التقارير السنوية للبنك المركزي، بملايين الدنانير الجارية"),

@@ -34,7 +34,7 @@ SERIE_CSS = "cnrps-ratios-charges-produits"
 SERIE_JUM = "cnrps-ue-jumelage-2021"
 IND_CSS = "contribution sociale de solidarité (CSS) attribuée à la CNRPS"
 IND_DEF = "déficit pension (« CNRPS (déficit - pension) »)"
-VUES = ("css", "besoin")
+VUES = ("css", "besoin", "pib")
 
 BLEU, ORANGE = "#08519c", "#bc4c00"
 
@@ -49,6 +49,14 @@ _L = {
                   "ar": "حاجة تمويل نظام جرايات الصندوق، بملايين الدنانير"},
     "vue_css": {"fr": "CSS reçue par la CNRPS", "ar": "المساهمة المسندة للصندوق"},
     "vue_besoin": {"fr": "Besoin du régime des pensions", "ar": "حاجة نظام الجرايات"},
+    "vue_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "st_pib": {"fr": "CSS reçue et besoin de financement, en % du PIB",
+               "ar": "المساهمة المسندة وحاجة التمويل، % من الناتج المحلي الإجمالي"},
+    "ib_pib": {"fr": "{a} : {v} % du PIB", "ar": "{a}: {v} ٪ من الناتج"},
+    "col_css_pib": {"fr": "CSS attribuée à la CNRPS (% du PIB)",
+                    "ar": "المساهمة المسندة للصندوق (% من الناتج)"},
+    "col_besoin_pib": {"fr": "Besoin de financement, pensions (% du PIB)",
+                       "ar": "حاجة التمويل، الجرايات (% من الناتج)"},
     "css": {"fr": "CSS attribuée à la CNRPS", "ar": "المساهمة المسندة للصندوق"},
     "besoin": {"fr": "Besoin de financement (régime des pensions)",
                "ar": "حاجة التمويل (نظام الجرايات)"},
@@ -125,6 +133,20 @@ def fig_vue(vue: str = "css"):
             figtools.infobulle(p, _lab("ib_besoin").format(a=a, v=_nombre(bes[a])))
         ax.set_ylabel(ft(_lab("st_besoin")), fontsize=8)
         ax.set_xticks(xs)
+    elif vue == "pib":
+        pib = figtools.denominateur("pib")
+        css = {a: 100 * v[0] / pib[a] for a, v in _css().items() if a in pib}
+        bes = {a: 100 * v / pib[a] for a, v in _besoin().items() if a in pib}
+        for d, coul, cle in ((css, BLEU, "css"), (bes, ORANGE, "besoin")):
+            xs = sorted(d)
+            ax.plot(xs, [d[a] for a in xs], "-o", color=coul, lw=1.6, ms=4.5,
+                    label=ft(_lab(cle)))
+            for a in xs:
+                p, = ax.plot([a], [d[a]], "o", color=coul, ms=4.5)
+                figtools.infobulle(p, _lab("ib_pib").format(a=a, v=_nombre(d[a], 2)))
+        ax.set_ylabel(ft(_lab("st_pib")), fontsize=8)
+        ax.set_xticks(sorted(set(css) | set(bes)))
+        ax.legend(fontsize=8, frameon=False)
     else:
         raise ValueError(vue)
 
@@ -144,6 +166,7 @@ def table():
     import pandas as pd
     css = _css()
     bes = _besoin()
+    pib = figtools.denominateur("pib")
     annees = sorted(set(css) | set(bes))
     statut = {"réalisé": _lab("statut_realise"), "provisoire": _lab("statut_provisoire")}
     lignes = []
@@ -155,5 +178,8 @@ def table():
             _lab("col_statut"): statut.get(c[1], c[1]) if c else None,
             _lab("col_edition"): c[2] if c else None,
             _lab("col_besoin"): round(bes[a], 1) if a in bes else None,
+            _lab("col_css_pib"): round(100 * c[0] / pib[a], 3) if c and a in pib else None,
+            _lab("col_besoin_pib"): round(100 * bes[a] / pib[a], 3)
+            if a in bes and a in pib else None,
         })
     return pd.DataFrame(lignes)

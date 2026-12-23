@@ -804,8 +804,10 @@ print(ot.markdown_avec_legende(
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import augmentations as fa
 import figtools
+_fig = fa.fig_augmentations()
+_fig.denominateur_exempt = "montants fixés par décret ; en dinars constants : fig-augmentations-reel"
 figtools.figure_tabs(
-    fa.fig_augmentations(), fa.table(), "augmentations-fonction-publique",
+    _fig, fa.table(), "augmentations-fonction-publique",
     slug="fig_augmentations",
     caption="الزيادات العامة المتراكمة حسب الصنف الأساسي، 2016-2028",
     note_lecture=(
@@ -1010,8 +1012,9 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import effectifs_fonction_publique as efp
 import figtools
 figtools.figure_tabs(
-    efp.fig_salaire(), efp.salaire_table(),
+    efp.vues_salaire(), efp.salaire_table(),
     "fonction-publique-brut-contributions-2010-2025", "fonction-publique-salaires-2015-2025",
+    "ipc-longue-periode",
     slug="fig_salaire_moyen",
     caption="متوسط الأجر الشهري في الوظيفة العمومية، 2010-2025",
     note_lecture=(
@@ -1047,8 +1050,10 @@ figtools.figure_tabs(
 import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import salaires_categories as sc
 import figtools
+_fig = sc.fig_salaires()
+_fig.denominateur_exempt = "en dinars constants : fig-salaires-categories-reel"
 figtools.figure_tabs(
-    sc.fig_salaires(), sc.salaires_table(),
+    _fig, sc.salaires_table(),
     "ins-salaire-par-categorie-hors-contributions-2018-2025", "ins-salaire-par-categorie",
     slug="fig_salaires_categories",
     caption=("الأجر الشهري الخام بدون مساهمات للموظفين حسب الصنف "

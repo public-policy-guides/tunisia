@@ -1668,7 +1668,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import epargne_capital as fig_ep
 import figtools
 figtools.figure_tabs(
-    fig_ep.fig(), fig_ep.table(), fig_ep.SERIE,
+    fig_ep.vues(), fig_ep.table(), fig_ep.SERIE, "denominateurs-depenses-etat-pib",
+    "budget-recettes-totales",
     slug="fig_irpp_epargne_depenses_fiscales",
     caption="تكلفة التنزيلات المرتبطة بالادخار حسب التقارير حول النفقات الجبائية الملحقة بمشاريع قوانين المالية لسنة 2021 و2024 و2025، سنوات 2017-2023",
     note_lecture=(

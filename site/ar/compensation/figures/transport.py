@@ -298,7 +298,8 @@ def _echelle(mesure: str, annee: int, total: float, parts) -> float:
     if mesure == "part":
         return 100 / total
     ligne = parts[(parts["annee"] == annee) & (parts["poste"] == "total")].iloc[0]
-    return 100 / float(ligne["valeur_MDT"] if mesure == "comp" else ligne["pib_MDT"])
+    col = {"comp": "valeur_MDT", "dep": "depenses_etat_hors_dette_MDT"}.get(mesure, "pib_MDT")
+    return 100 / float(ligne[col])
 
 
 def _habille_pib(ax, parts, annees, poignees):
@@ -450,7 +451,7 @@ def fig_interventions(mesure: str = "md"):
                            edgecolor="white", zorder=2,
                            alpha=1.0 if etat == "réalisations" else 0.55)
             figtools.infobulle(barre[0], f"{a} ({etat}) · {_lab(cle)} : {_nb(v)} MD"
-                               + ("" if mesure == "md" else f", soit {_nb(v * k, 2)} % du PIB"))
+                               + ("" if mesure == "md" else f", soit {_nb(v * k, 2)} %"))
             bas += v * k
         ax.annotate(_nb(bas, dec) + ("" if etat == "réalisations" else "*"), xy=(a, bas),
                     xytext=(0, 2), textcoords="offset points", ha="center", va="bottom",
@@ -459,12 +460,12 @@ def fig_interventions(mesure: str = "md"):
             point, = ax.plot([a], [poste[a][0] * k], marker="o", color=NOIR, ms=5, ls="",
                              zorder=4)
             figtools.infobulle(point, f"{a} · {_lab('poste')} : {_nb(poste[a][0])} MD"
-                               + ("" if mesure == "md" else f", soit {_nb(poste[a][0] * k, 2)} % du PIB"))
+                               + ("" if mesure == "md" else f", soit {_nb(poste[a][0] * k, 2)} %"))
     haut = ax.get_ylim()[1]
     ax.annotate(_ft("apurement"), xy=(2017, haut * 0.955), xytext=(2018.3, haut * 0.93),
                 fontsize=7.5, color=ROUGE, ha="left", va="center",
                 arrowprops=dict(arrowstyle="-", color=ROUGE, lw=0.8))
-    _cadre(ax, "md" if mesure == "md" else "pct_pib")
+    _cadre(ax, {"md": "md", "dep": "pct_dep"}.get(mesure, "pct_pib"))
     ax.set_xticks(annees)
     ax.set_xlim(annees[0] - 0.8, annees[-1] + 0.8)
     ax.set_ylim(top=haut * 1.08)
@@ -494,10 +495,14 @@ def _figure_interventions():
                     for a, v in zip(table["annee"], table["valeur_md"])]
     table["pib_md"] = [float(totaux.loc[a, "pib_MDT"]) for a in table["annee"]]
     table["base"] = [f"{totaux.loc[a, 'base_pib']}" for a in table["annee"]]
+    table["dep"] = [round(100 * v / float(totaux.loc[a, "depenses_etat_hors_dette_MDT"]), 3)
+                    for a, v in zip(table["annee"], table["valeur_md"])]
     table.columns = ["Année", "État du chiffre", "Édition du rapport", "Lecture tracée",
                      "Entité", "Interventions (millions de dinars)", "Page", "En % du PIB",
-                     "PIB (millions de dinars)", "Base du PIB"]
-    vues = [(_lab("vue_md"), fig_interventions("md")), (_lab("vue_pib"), fig_interventions("pib"))]
+                     "PIB (millions de dinars)", "Base du PIB",
+                     "En % des dépenses de l'État hors service de la dette"]
+    vues = [(_lab("vue_md"), fig_interventions("md")), (_lab("vue_pib"), fig_interventions("pib")),
+            (_lab("vue_dep"), fig_interventions("dep"))]
     return (vues, table.reset_index(drop=True),
             {TRANSFERTS: None, PARTS: list(parts["source"])},
             "fig_compensation_transport_interventions")
@@ -1079,6 +1084,12 @@ FIGURES = {
     "abonnements_nombre": _figure_abonnements_nombre,
 }
 NON_MONETAIRES = {"trafic_tunis", "abonnements_nombre"}
+# Exemptées de la règle des dénominateurs (`fig.denominateur_exempt`).
+EXEMPTIONS = {
+    "trafic_tunis": "voyageurs par catégorie (grandeur physique, non monétaire), partagés en part "
+                    "du total ; les transferts rapportés au PIB et aux dépenses de l'État sont "
+                    "dans fig-compensation-transport-interventions",
+}
 
 
 def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
@@ -1086,6 +1097,9 @@ def figure(nom: str, caption: str, note_lecture: str | None = None) -> None:
 
     À appeler dans un chunk Quarto étiqueté `#| label: fig-…`, `#| output: asis`."""
     vues, table, cles, slug = FIGURES[nom]()
+    if nom in EXEMPTIONS:
+        premiere = vues[0][1] if isinstance(vues, list) else vues
+        premiere.denominateur_exempt = EXEMPTIONS[nom]
     for sid, liste in cles.items():
         _declarer(sid, liste)
     figtools.figure_tabs(vues, table, *cles, slug=slug, caption=caption,

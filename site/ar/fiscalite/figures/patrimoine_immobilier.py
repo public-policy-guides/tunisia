@@ -212,6 +212,8 @@ def _tracer(rev, ant, *, ylabel: str, title: str):
     fig.legend(poignees, libelles, loc="lower center", ncol=2, fontsize=8, frameon=False)
     fig.suptitle(ft(title), fontsize=11)
     fig.tight_layout(rect=(0, 0.12, 1, 0.96))
+    # Barème : taux par tranche, en abscisse le revenu ou la part en dinars courants.
+    fig.denominateur_nature = "taux"
     return fig
 
 
@@ -339,12 +341,15 @@ def _panneaux_successions():
 
 def fig_tarif_successions():
     """Quatre cadres, un par parenté : taux marginal en escalier, taux moyen en courbe."""
-    return taux_bareme.fig_taux_moyens_marginaux(
+    fig = taux_bareme.fig_taux_moyens_marginaux(
         _panneaux_successions(), couleurs=COULEURS_ETATS,
         libelles_etats={e: _lab("etat_" + e) for e in ETATS_TARIF},
         assiette_max=PART_MAX, xlabel=_lab("x_part"), ylabel=_lab("y_tarif"),
         titre=_lab("title_tarif"), xticks=(0, 15_000, 45_000, 90_000, PART_MAX), ymax=92,
         sans_moyen=SANS_MOYEN)
+    # Barème : taux par tranche (la part nette en dinars courants n'est que l'abscisse).
+    fig.denominateur_nature = "taux"
+    return fig
 
 
 def table_tarif_successions():
@@ -500,6 +505,8 @@ def fig_abattements_constants():
     ax.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), fontsize=8, frameon=False,
               ncol=2)
     fig.tight_layout()
+    # Barème : taux par tranche, en abscisse le revenu ou la part en dinars courants.
+    fig.denominateur_nature = "taux"
     return fig
 
 

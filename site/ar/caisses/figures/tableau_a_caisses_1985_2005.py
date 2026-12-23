@@ -32,7 +32,7 @@ import figtools  # noqa: E402
 SERIE = "lf-tableau-a-caisses"
 SERIE_PIB = "irpp-ratios"
 RUPTURE = 1995  # détail en trois composantes (1985-1994) → ligne agrégée (1995-2005)
-VUES = ("composantes", "pib")
+VUES = ("composantes", "pib", "recettes")
 
 BLEU, VERT, ORANGE, GRIS = "#08519c", "#1a7f37", "#bc4c00", "#6e7781"
 
@@ -50,6 +50,13 @@ _L = {
                "ar": "جملة المساهمات المقدّرة، % من الناتج المحلي الإجمالي"},
     "vue_composantes": {"fr": "Composantes puis agrégat", "ar": "المكوّنات ثم المجمّع"},
     "vue_pib": {"fr": "Total, % du PIB", "ar": "الجملة، % من الناتج"},
+    "st_recettes": {"fr": "Total des versements prévus, % des recettes de l'État réalisées",
+                    "ar": "جملة المساهمات المقدّرة، % من مداخيل الدولة المنجزة"},
+    "vue_recettes": {"fr": "Total, % des recettes de l'État", "ar": "الجملة، % من مداخيل الدولة"},
+    "ib_recettes": {"fr": "{a} : {v} % des recettes de l'État",
+                    "ar": "{a}: {v} % من مداخيل الدولة"},
+    "col_recettes": {"fr": "Total, % des recettes de l'État",
+                     "ar": "الجملة، % من مداخيل الدولة"},
     "forfait_hospitalier_cnss": {"fr": "Forfait hospitalier CNSS",
                                  "ar": "المساهمة الاستشفائية للصندوق الوطني للضمان الاجتماعي"},
     "forfait_hospitalier_cnrps": {"fr": "Forfait hospitalier CNRPS",
@@ -151,8 +158,8 @@ def fig_vue(vue: str = "composantes"):
                         xytext=(0, 3), textcoords="offset points", ha="center",
                         va="bottom", fontsize=6.5, color="#24292f")
         ax.set_ylabel(ft(_lab("st_composantes")), fontsize=8)
-    elif vue == "pib":
-        pib = _pib()
+    elif vue in ("pib", "recettes"):
+        pib = _pib() if vue == "pib" else figtools.denominateur("recettes_etat")
         xs, ys = [], []
         for a in annees:
             if a not in pib:
@@ -168,8 +175,8 @@ def fig_vue(vue: str = "composantes"):
             ax.plot(sx, sy, "-o", color=BLEU, lw=1.6, ms=4.5)
         for a, y in zip(xs, ys):
             p, = ax.plot([a], [y], "o", color=BLEU, ms=4.5)
-            figtools.infobulle(p, _lab("ib_pib").format(a=a, v=_nombre(y, 3)))
-        ax.set_ylabel(ft(_lab("st_pib")), fontsize=8)
+            figtools.infobulle(p, _lab(f"ib_{vue}").format(a=a, v=_nombre(y, 3)))
+        ax.set_ylabel(ft(_lab(f"st_{vue}")), fontsize=8)
     else:
         raise ValueError(vue)
 
@@ -198,6 +205,7 @@ def table():
     import pandas as pd
     data = _par_annee()
     pib = _pib()
+    rec_etat = figtools.denominateur("recettes_etat")
     lignes = []
     for a in sorted(data):
         rec = data[a]
@@ -216,6 +224,8 @@ def table():
                 round(rec["agregat_caisses"], 1) if "agregat_caisses" in rec else None,
             _lab("col_total"): round(rec["total"], 1),
             _lab("col_pib"): round(100 * rec["total"] / pib[a], 3) if a in pib else None,
+            _lab("col_recettes"): round(100 * rec["total"] / rec_etat[a], 3)
+            if a in rec_etat else None,
             _lab("col_cle"): rec["cle"],
         })
     return pd.DataFrame(lignes)

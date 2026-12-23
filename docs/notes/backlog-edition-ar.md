@@ -5,6 +5,12 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **24/12 — modules ar resynchronisés depuis fr** (décision D4, branche `edition-ar-resync`) : 28 modules de figures
+  recopiés, têtes des blocs de figure portées (détail : backlog-sections-a-completer.md, D4). Règle pour la suite :
+  un module `site/ar/<v>/figures/*.py` identique à fr se recopie ; seuls `marche_travail/figures/fne_budget.py` et
+  `prestations_sociales/figures/logement_previsions.py` portent des chaînes arabes propres (à reporter à la main).
+  Reste : `fiscalite/_patrimoine_immobilier.qmd` (fig_pi_ipim) porte des onglets en dur, à traduire si fr change.
+
 - **19/12 — Reports `report-agregats-constants-ar.md` et `report-controle-source-ar.md` appliqués** (non commité
   au moment d'écrire) :
   - Agrégats sans monnaie constante, 7 pages AR : timbre (module `timbre_enregistrement.py` recopié du FR, trois
