@@ -1,12 +1,13 @@
 {
  "#resultats": {
-  "_comptes.qmd": "f44071568e1397686b22969c6514a42b69483883",
-  "_enquete.qmd": "54f184ac40ac6521e9dd69ec17b4443472142e28",
-  "_prix.qmd": "cd16c856282b9e7df87e3c858a3017a9dd1483e7"
+  "_comptes.qmd": "d0c7c08fa5c21d19d204eb8d15cd44aac8c33d11",
+  "_enquete.qmd": "052b0dd43f80d33cf0a330e97eb5c5213ff54395",
+  "_prix.qmd": "4b5011566e2a2d917574655508e0a5148a096f30"
  },
  "_comptes.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-d63.csv": "97b45eaad8e927eb3e002b4b2f17cd9c7fd95215",
   "data/seriescache/cnat-produits.csv": "e16cb1f6a493ab9850549002cce0ea6af55bd2d9",
@@ -16,7 +17,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/consommation/figdata/fig_conso_familles.csv": "s1:ac65f7674287a5bb01bdfdc3ae79d73c3d2d1c20",
   "site/fr/consommation/figdata/fig_conso_familles.csv.yml": "s1:8e3a1ca3687ecfb27e418266bec95f8379513d1f",
   "site/fr/consommation/figdata/fig_conso_longue.csv": "s1:04dac98bd7c3c7648493abf704ab4f8867eb3a63",
@@ -33,6 +34,7 @@
  "_enquete.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-d63.csv": "97b45eaad8e927eb3e002b4b2f17cd9c7fd95215",
   "data/seriescache/cnat-produits.csv": "e16cb1f6a493ab9850549002cce0ea6af55bd2d9",
@@ -42,7 +44,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/consommation/figdata/fig_conso_deciles.csv": "s1:5b82bbf061f76d863c5afd837662b259c98ff864",
   "site/fr/consommation/figdata/fig_conso_deciles.csv.yml": "s1:c12a0004e1e73cfb33b35bb1b430a693c23c3ea6",
   "site/fr/consommation/figdata/fig_conso_pauvrete.csv": "s1:32fa624f7325429d7f3f67f4feb9a3da0b43c199",
@@ -57,6 +59,7 @@
  "_prix.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/bct-pib-emplois-long.csv": "731cc5cbf93df211a95d39aaba7adb08d256525a",
+  "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnat-d63.csv": "97b45eaad8e927eb3e002b4b2f17cd9c7fd95215",
   "data/seriescache/cnat-produits.csv": "e16cb1f6a493ab9850549002cce0ea6af55bd2d9",
@@ -66,7 +69,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/consommation/figdata/fig_conso_ipc.csv": "s1:6d4a281b6c80ac19932c668a9f38d81e514c1930",
   "site/fr/consommation/figdata/fig_conso_ipc.csv.yml": "s1:2a91830d89494be45aa87cb94a701769957914d2",
   "site/fr/consommation/figures/consommation.py": "bc4e6f76eac0b5c84622509542bea5e37802273e",

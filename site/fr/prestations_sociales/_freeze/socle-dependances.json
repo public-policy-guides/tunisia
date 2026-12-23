@@ -1,8 +1,8 @@
 {
  "#resultats": {
-  "_logement_social.qmd": "777ca09a990fa21502a61e5fbdfb443233927f3d",
-  "_non_contributives.qmd": "87f2a0253d106d1585977f94d979854c7709e66c",
-  "_prestations_familiales.qmd": "7177f2c479f639d92ee01d1d4e31387272f9dd5b",
+  "_logement_social.qmd": "2f7f12925ff49ace5229fbc0733843dc006606cf",
+  "_non_contributives.qmd": "de9fc6bf6ec83c882de98fdb25347d832eb55a5f",
+  "_prestations_familiales.qmd": "6193ac4219d2e747bd5c523d1bab9f558cd0dc4d",
   "_soins.qmd": "377a6ec2ccaf45a1efa21e8caa8f7eb56d438d8b"
  },
  "_logement_social.qmd": {
@@ -15,7 +15,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "site/fr/prestations_sociales/figdata/fig_log_prelevements.csv": "s1:3035c8a220a06b7cdb137eb9cdafe19784863428",
   "site/fr/prestations_sociales/figdata/fig_log_prelevements.csv.yml": "s1:432631ccb9307cc40568c250845cb11f4e242d04",
   "site/fr/prestations_sociales/figdata/fig_log_previsions.csv": "s1:9604aee3a03c1992d5c2121a3e56ce4870042fd7",
@@ -42,7 +42,7 @@
   "data/seriescache/pnafn-montants-etudes.csv": "7375f5ea680cb6b42203189c4045a9ba4cf2eec8",
   "data/seriescache/pnafn-transfert-smig-banque-mondiale.csv": "300f6e94322db8e2e130ab066d372ca4e7b92eee",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/encadres-comptes/assistance-sociale.md": "d7dfac11c8278cccd14572d7c9e109ac462922c4",
   "site/fr/prestations_sociales/figdata/fig_nc_beneficiaires.csv": "s1:698c54b5b8d1cc70bc5600ebb4a91c4fd03f47e1",
@@ -72,7 +72,7 @@
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/prestations-familiales-parametres.csv": "9960bd9bcf4b8c50fa571c96a6ad464bd3d4bccc",
   "scripts/dinars_constants.py": "ebe0633c7bda521a9d9ded7584c41be919fbe201",
-  "scripts/figtools.py": "31175074d3a92f3dcded01780555e5e44c77941b",
+  "scripts/figtools.py": "2afc40e5b453eb9bcac8edbb960aea98165bf425",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/encadres-comptes/prestations-familiales.md": "d7dfac11c8278cccd14572d7c9e109ac462922c4",
   "site/fr/prestations_sociales/figdata/fig_cnss_allocations_familiales.csv": "s1:1b54db47153332de134bdbccf000ecbfad50faed",
