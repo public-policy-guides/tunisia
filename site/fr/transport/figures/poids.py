@@ -203,8 +203,8 @@ def fig_transferts(mesure: str = "md"):
     d = _transferts()
     annees = sorted(int(a) for a in d["annee"].unique())
     denom = _denominateurs(annees)
-    dec = 0 if mesure == "md" else 1
-    unite = " MD" if mesure == "md" else " % des dépenses de l'État"
+    dec = {"md": 0, "dep": 1, "pib": 2}[mesure]
+    unite = {"md": " MD", "dep": " % des dépenses de l'État", "pib": " % du PIB"}[mesure]
     fig, ax = plt.subplots(figsize=(9.5, 5.0))
     for a in annees:
         valeurs = _par_annee(d, a)
@@ -229,7 +229,7 @@ def fig_transferts(mesure: str = "md"):
         ax.annotate(_nb(bas, dec) + ("" if etat == "réalisations" else "*"), xy=(a, bas),
                     xytext=(0, 2), textcoords="offset points", ha="center", va="bottom",
                     fontsize=7)
-    _cadre(ax, "md" if mesure == "md" else "pct_dep")
+    _cadre(ax, MESURES[mesure][0])
     ax.set_xticks(annees)
     ax.set_xlim(annees[0] - 0.8, annees[-1] + 0.8)
     ax.set_ylim(top=ax.get_ylim()[1] * 1.12)
@@ -256,7 +256,7 @@ def _figure_transferts():
         valeurs = _par_annee(d, a)
         etat = str(d[d["annee"] == a]["etat"].iloc[0])
         edition = str(d[d["annee"] == a]["edition"].iloc[0])
-        dep = denom[a][0]
+        dep, pib = denom[a]
         for nature in ("interventions", "investissements", "fonctionnement",
                        "remunerations", "total"):
             if nature not in valeurs:
@@ -266,9 +266,12 @@ def _figure_transferts():
                 "Année": a, "État du chiffre": etat, "Édition de l'annexe 8": edition,
                 "Nature": noms[nature], "Transfert (millions de dinars)": round(v, 3),
                 "En % des dépenses de l'État hors dette": round(100 * v / dep, 1),
-                "Dépenses de l'État hors dette (millions de dinars)": dep})
+                "En % du PIB": round(100 * v / pib, 3),
+                "Dépenses de l'État hors dette (millions de dinars)": dep,
+                "PIB en base 2015 (millions de dinars)": pib})
     table = pd.DataFrame(lignes)
-    vues = [(_lab("vue_md"), fig_transferts("md")), (_lab("vue_dep"), fig_transferts("dep"))]
+    vues = [(_lab("vue_md"), fig_transferts("md")), (_lab("vue_dep"), fig_transferts("dep")),
+            (_lab("vue_pib"), fig_transferts("pib"))]
     return vues, table, (TRANSFERTS, DENOM), "fig_transport_transferts"
 
 

@@ -49,6 +49,29 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   Restent `non_inventoriee` : images fig_ep_* écrites par entreprises_publiques mais affichées en énergie/industrie
   (module partagé grandes_entreprises.py), fig_ep_carte_graphe (image statique) et `_demo_figure_onglets.qmd` (fr et ar, hors
   manifeste) → SUPPRIMÉ le 23/12 (décision c).
+- **23/12 après-midi** : socle #20 (dénominateur de structure — décision b ; monnaie constante en millimes et tournures
+  arabes « بدينار سنة 2025 »), #22 (`--reclasser` garde la nature et l'exigence de part de l'État établies au rendu : la
+  légende n'est pas stockée), #23 (`figtools.vues_rapportees` + `set_denominateurs` : vues « % du PIB / des dépenses de
+  l'État / de la population » en un appel). Reclassement : manquant 287, ok 196. Décision (a) appliquée dans
+  `grandes_entreprises.figure()` (slugs `_fiches/_budget/_va` exemptés « comptes d'entité ») ; rendu des 4 volumes EP lancé.
+- Après rendu EP (23/12 midi) : exempt 88, manquant 199. Socle #24 (xlabel des barh), #26 (séries de dénominateurs
+  ignorées pour juger la nature ; « envois de fonds » non budgétaire). Corrigés (non commités, rendu en cours) : synthese,
+  cadre, consommation, agriculture, transport, sante, environnement. Restent à instruire (fr) : caisses (4), cotisations (3),
+  retraites (9 : pension_minimale et ratio_demographique mal classés — montant individuel / taux), prestations (4),
+  rémunérations (5), finances locales (3), compensation, fiscalite, education, marche_travail ; puis l'édition ar.
+- Piège : `uv run` sans `--all-extras` re-synchronise le venv SANS jupyter (le rendu échoue, nbformat absent). Toujours
+  `uv run --all-extras …` tant qu'un rendu tourne.
+- Lacune : aucune série de population dans le cache (pivot `population-ins-cnat` épinglé sans série) → les 40
+  `manquant:part_population` fr attendent la série (agent data, tunisia-data).
+- **Décisions en attente (utilisateur)** :
+  (D1) `_freeze` : le socle (#18, décision du 23/12) veut un `_freeze` non versionné et un rendu à froid en CI ; la Tunisie
+  versionne 248 fichiers, dont les figures tirées d'openfisca-tunisia (non dépendance du site). Options : déclarer
+  `[publication] freeze = "tracked"` (pas de changement de CI ; avantage : figures openfisca préservées ; inconvénient :
+  exception à la règle) ou dé-versionner (CI doit installer openfisca-tunisia et tout rendre à froid, long). **Reco :
+  `tracked`** ; changerait si la CI pouvait rendre à froid en un temps raisonnable avec openfisca.
+  (D2) soldes et dette (« déficit », « dette » dans les agrégats budgétaires du classeur) : exiger aussi la part de l'État
+  ou se contenter du % du PIB ? **Reco : % du PIB suffit** (usage standard ; « déficit en % des dépenses » n'est pas un
+  repère courant) ; changerait si l'on voulait la dette en % des recettes (soutenabilité).
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 

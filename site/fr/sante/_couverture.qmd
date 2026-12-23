@@ -114,8 +114,8 @@ figtools.figure_tabs(
     slug="fig_sante_budget",
     caption="Dépenses du département Santé, 2018-2023 : gestion et développement en millions de dinars courants, puis en parts du budget et du PIB",
     note_lecture=(
-        "La première vue suit les **montants** ; la seconde, la part dans les "
-        "dépenses comparables de l'État et dans le PIB nominal en **base 2015**, "
+        "La première vue suit les **montants** ; les deux suivantes, la part dans les "
+        "dépenses comparables de l'État, puis dans le PIB nominal en **base 2015**, "
         "sans rétropolation pour ces années. Les années et montants précis "
         "apparaissent au survol ; les dénominateurs et ratios se trouvent dans "
         "l'onglet « Données ». La ligne du ministère ne représente pas la "
@@ -142,14 +142,16 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import depenses_sante as ds
 import figtools
 figtools.figure_tabs(
-    ds.vues_cnam(), ds.table_cnam(), ds.CNAM,
+    ds.vues_cnam(), ds.table_cnam(), ds.CNAM, "denominateurs-depenses-etat-pib",
     slug="fig_sante_cnam_comptes",
-    caption="CNAM : charges techniques et administratives, puis prestations décaissées, tous régimes, 2011-2021",
+    caption="CNAM : charges techniques et administratives, puis prestations décaissées, tous régimes, 2011-2021 (millions de dinars courants ; en % du PIB)",
     note_lecture=(
         "La vue « Compte de résultat » montre les **charges techniques** des "
         "trois régimes et les **charges administratives** sur deux axes séparés. "
         "La vue « Trésorerie » montre les **prestations décaissées** : ce sont "
-        "des sorties de caisse et non un poste à additionner aux charges. "
+        "des sorties de caisse et non un poste à additionner aux charges. La vue "
+        "« En % du PIB » rapporte les charges techniques et les prestations décaissées "
+        "au PIB nominal (base 2015). "
         "Chaque point porte sa valeur au survol ; les états financiers et "
         "les montants en milliers de dinars sont dans les autres onglets. "
         "Ces séries ne ventilent pas les soins par prestataire ou nature. "

@@ -1,26 +1,30 @@
 {
  "#resultats": {
-  "_couverture.qmd": "e25427b75c65e76e105e56dda245a5e71a35f820",
+  "_couverture.qmd": "9510582a1586d8327ba8885ae859a20be1195869",
   "_hopital.qmd": "8f86ac4cd2b6ac91ed847177cdf80ea859ecb457",
-  "_medecine_ville.qmd": "f82ef8775db2656973e36be02a8154227882d7dd"
+  "_medecine_ville.qmd": "c0575f8284e6a96f0fa227a4dfa7e5271231d680"
  },
  "_couverture.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnam-affilies-filieres-2008-2021.csv": "e77251d327a2190d1818085aeab7eb3c4131b822",
   "data/seriescache/cnam-beneficiaires-cres-2008-2013.csv": "45de202216b5e7a5ac3ac32de275254aeeaae9b6",
   "data/seriescache/cnam-comptes-2011-2021.csv": "41dd7cb6ec90d00eaf5ffd8731a05f096b98a14d",
   "data/seriescache/cnam-parts-regimes-cres-2009-2019.csv": "ecce3eaa4bbf498b4185168523759c0c46e078e9",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ins-budget-sante-2018-2023.csv": "24619ddbbe47c8d3edc868f41e644f83c92c503c",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
   "data/seriescache/oms-couverture-services-tunisie-2000-2023.csv": "0b8599b0502b131c949483701ec5a8aadd42fc75",
   "data/seriescache/oms-ghed-financement-sante-tunisie-2000-2023.csv": "52c572b7cdd66012e40b0be4e653d86218ad4294",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
   "site/fr/sante/figdata/fig_couverture_services_essentiels.csv": "s1:58f15bed0d616bf07e89271101014af51ec7a223",
   "site/fr/sante/figdata/fig_couverture_services_essentiels.csv.yml": "s1:5df921db4b1c0228fa16a807488fc7058af30bed",
   "site/fr/sante/figdata/fig_sante_budget.csv": "s1:7130f7dc84f60ccadb19ccca656d95d20da029bc",
   "site/fr/sante/figdata/fig_sante_budget.csv.yml": "s1:85e10ecf7cf09ab976a8c68b890123b5d75431d5",
-  "site/fr/sante/figdata/fig_sante_cnam_comptes.csv": "s1:a0b2ebe383b968e15108d50e1a90834f0ed2fc13",
-  "site/fr/sante/figdata/fig_sante_cnam_comptes.csv.yml": "s1:cdeeb09cb38e05ddcd13708df2d2a24ed8d6004e",
+  "site/fr/sante/figdata/fig_sante_cnam_comptes.csv": "s1:c028837a4b828b2a601fa19c30679b9d9a0ad5dc",
+  "site/fr/sante/figdata/fig_sante_cnam_comptes.csv.yml": "s1:c559749d500fcb72112fa14d1896b06725c2485e",
   "site/fr/sante/figdata/fig_sante_cnam_parts_regimes.csv": "s1:4e76ab95ff9068caccb57cb9e902a2af82d9b8e0",
   "site/fr/sante/figdata/fig_sante_cnam_parts_regimes.csv.yml": "s1:b4feb288972fcd1999f2f49f5960b78d91fc592c",
   "site/fr/sante/figdata/fig_soins_beneficiaires_cnam.csv": "s1:96d20c8ac3fafdc766fac29b9c287014a5f71020",
@@ -28,17 +32,21 @@
   "site/fr/sante/figdata/fig_soins_financement_ghed.csv": "s1:c0b118204c1895dc93f6e546a982da831c8437c9",
   "site/fr/sante/figdata/fig_soins_financement_ghed.csv.yml": "s1:09d7de3be1711f3c175631f66fb2bff1b4b5b2d1",
   "site/fr/sante/figures/couverture_services.py": "2937ebc6e7ff83b4c7f702119fbbacc1a25c1501",
-  "site/fr/sante/figures/depenses_sante.py": "b9ca530a6d83b81970dde41a1fa11df33100cc45"
+  "site/fr/sante/figures/depenses_sante.py": "db9ee51975e701ffc28ac9ebb06bd431204080e8"
  },
  "_hopital.qmd": {
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
   "site/fr/sante/references.json": "79aeee2e844029621b2d0538f6a371e5271ad2fa"
  },
  "_medecine_ville.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
   "data/seriescache/cnam-medecins-conventionnes-2007-2021.csv": "f6af7c771e6d241b8728765bbfcb76feaccb7787",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
   "site/fr/sante/figdata/fig_medecins_conventionnes.csv": "s1:0dab014cecc86e3e9d4acb921ae47a744b69546f",
   "site/fr/sante/figdata/fig_medecins_conventionnes.csv.yml": "s1:cda73bdcfab81bd24f4d55741c5c6065dd4e7b5e",
   "site/fr/sante/figures/medecins_conventionnes.py": "524da7defed66654331e26e1b354f18299cd271a"

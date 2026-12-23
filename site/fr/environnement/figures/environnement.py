@@ -69,6 +69,9 @@ _L = {
         "col_annee": "Année (loi de finances)",
         "col_md": "Prévision\n(millions de dinars)",
         "col_part": "Part de la dépense\nde l'État (%)",
+        "vue_pib": "En % du PIB",
+        "y_pib": "% du PIB",
+        "col_pib": "En % du PIB",
         "vue_transferts": "Transferts (millions de dinars)",
         "t_transferts": ("Transferts de l'État aux établissements sous tutelle du "
                          "ministère chargé de l'environnement"),
@@ -88,6 +91,9 @@ _L = {
         "col_annee": "السنة (قانون المالية)",
         "col_md": "التقدير\n(بملايين الدنانير)",
         "col_part": "نسبة من نفقات\nالدولة (%)",
+        "vue_pib": "% من الناتج المحلي الإجمالي",
+        "y_pib": "% من الناتج المحلي الإجمالي",
+        "col_pib": "% من الناتج المحلي الإجمالي",
         "vue_transferts": "التحويلات (بملايين الدنانير)",
         "t_transferts": "تحويلات الدولة إلى المؤسسات الخاضعة لإشراف الوزارة المكلّفة بالبيئة",
         "y_transferts": "التحويل (بملايين الدنانير الجارية)",
@@ -181,6 +187,17 @@ def _parts(serie: str) -> dict[int, float]:
     return {a: 100 * v / dep[a] for a, v in prev.items() if a in dep}
 
 
+def _pct_pib(points: dict[int, float]) -> dict[int, float]:
+    """Montants (MD) en % du PIB de l'année (`figtools.denominateur`)."""
+    pib = figtools.denominateur("pib")
+    return {a: 100 * v / pib[a] for a, v in points.items() if a in pib}
+
+
+def _pct_dep(points: dict[int, float]) -> dict[int, float]:
+    dep = _depense_etat()
+    return {a: 100 * v / dep[a] for a, v in points.items() if a in dep}
+
+
 def _nombre(v: float, dec: int = 1) -> str:
     return f"{v:.{dec}f}".replace(".", ",")
 
@@ -211,9 +228,11 @@ def _table(serie: str) -> "object":
     import pandas as pd
     prev = _previsions(serie)
     parts = _parts(serie)
+    pib = _pct_pib(prev)
     rows = [{_l("col_annee"): a,
              _l("col_md"): round(prev[a], 1),
-             _l("col_part"): None if a not in parts else round(parts[a], 3)}
+             _l("col_part"): None if a not in parts else round(parts[a], 3),
+             _l("col_pib"): None if a not in pib else round(pib[a], 4)}
             for a in sorted(prev)]
     return pd.DataFrame(rows)
 
@@ -223,31 +242,36 @@ def _transferts() -> "object":
     return figtools.series(SERIE_TRANSFERTS)
 
 
-def _barres_empilees() -> plt.Figure:
+def _barres_empilees(mesure: str = "md") -> plt.Figure:
+    """mesure : "md" (millions de dinars), "dep" (% de la dépense de l'État), "pib" (% du PIB)."""
     figtools.apply_lang_font()
     d = _transferts()
+    echelle = {"md": lambda p: p, "dep": _pct_dep, "pib": _pct_pib}[mesure]
+    dec = {"md": 1, "dep": 2, "pib": 3}[mesure]
     annees = sorted({int(a) for a in d["annee"]})
     x = list(range(len(annees)))
     fig, ax = plt.subplots(figsize=(8.5, 4.8))
     bas = [0.0] * len(annees)
     for cle, lib_fr, lib_ar, couleur in _ETABS:
         sous = d[d["etablissement"] == cle]
-        par_an = {int(r.annee): float(r.montant_MDT) for r in sous.itertuples(index=False)}
+        par_an = echelle({int(r.annee): float(r.montant_MDT)
+                          for r in sous.itertuples(index=False)})
         vals = [par_an.get(a, 0.0) for a in annees]
         lib = lib_ar if figtools.lang() == "ar" else lib_fr
         barres = ax.bar(x, vals, bottom=bas, width=0.66, color=couleur,
                         label=figtools.fig_text(lib))
         for xi, a, b, v in zip(x, annees, barres, vals):
             if v > 0:
-                figtools.infobulle(b, f"{a} · {lib} · {_nombre(v, 1)}")
+                figtools.infobulle(b, f"{a} · {lib} · {_nombre(v, dec)}")
         bas = [b + v for b, v in zip(bas, vals)]
     for xi, a, tot in zip(x, annees, bas):
-        ax.annotate(_nombre(tot, 1), xy=(xi, tot), xytext=(0, 3),
+        ax.annotate(_nombre(tot, dec), xy=(xi, tot), xytext=(0, 3),
                     textcoords="offset points", ha="center", va="bottom",
                     fontsize=7.5, color=GRIS)
     ax.set_title(figtools.fig_text(_l("t_transferts")), fontsize=10.5)
     ax.set_xlabel(figtools.fig_text(_l("x_annee")), fontsize=9)
-    ax.set_ylabel(figtools.fig_text(_l("y_transferts")), fontsize=9)
+    ax.set_ylabel(figtools.fig_text(_l({"md": "y_transferts", "dep": "y_part",
+                                        "pib": "y_pib"}[mesure])), fontsize=9)
     ax.set_xticks(x)
     ax.set_xticklabels([str(a) for a in annees], fontsize=8)
     ax.set_ylim(0, max(bas) * 1.16)
@@ -259,7 +283,9 @@ def _barres_empilees() -> plt.Figure:
 
 
 def vues_transferts():
-    return [(_l("vue_transferts"), _barres_empilees())]
+    return [(_l("vue_transferts"), _barres_empilees()),
+            (_l("vue_part"), _barres_empilees("dep")),
+            (_l("vue_pib"), _barres_empilees("pib"))]
 
 
 def table_transferts():
@@ -287,7 +313,9 @@ def table_transferts():
 
 def vues_fodep():
     return [(_l("vue_md"), _barres(_previsions(SERIE_FODEP), _l("t_fodep"), _l("y_md"), 0)),
-            (_l("vue_part"), _barres(_parts(SERIE_FODEP), _l("t_fodep"), _l("y_part"), 3))]
+            (_l("vue_part"), _barres(_parts(SERIE_FODEP), _l("t_fodep"), _l("y_part"), 3)),
+            (_l("vue_pib"), _barres(_pct_pib(_previsions(SERIE_FODEP)), _l("t_fodep"),
+                                    _l("y_pib"), 4))]
 
 
 def table_fodep():
@@ -298,7 +326,10 @@ def vues_esthetique():
     return [(_l("vue_md"),
              _barres(_previsions(SERIE_ESTHETIQUE), _l("t_esthetique"), _l("y_md"), 0)),
             (_l("vue_part"),
-             _barres(_parts(SERIE_ESTHETIQUE), _l("t_esthetique"), _l("y_part"), 3))]
+             _barres(_parts(SERIE_ESTHETIQUE), _l("t_esthetique"), _l("y_part"), 3)),
+            (_l("vue_pib"),
+             _barres(_pct_pib(_previsions(SERIE_ESTHETIQUE)), _l("t_esthetique"),
+                     _l("y_pib"), 4))]
 
 
 def table_esthetique():

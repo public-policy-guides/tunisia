@@ -1,19 +1,19 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-11-11
-# séries (tunisia_data) : agri-eau-secadenord-tarif
-# sources (citation) : @secadenordTarif2025
-# fiches : 
-# méthode/hypothèses : Le prix de gros n'est pas le tarif facturé à l'agriculteur ; il en donne le plancher de coût. Les années 2014 à 2021 portent le même barème.
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : agri-eau-secadenord-tarif, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @secadenordTarif2025; @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : Le prix de gros n'est pas le tarif facturé à l'agriculteur ; il en donne le plancher de coût. Les années 2014 à 2021 portent le même barème., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
 # note : Prix de vente de l'eau en gros par la SECADENORD aux gestionnaires régionaux, médiane et fourchette sur une vingtaine de points de livraison, 2014-2025
-Année,Médiane (millime/m³),Minimum (millime/m³),Maximum (millime/m³)
-2014,54.4,21.4,110.4
-2015,54.4,21.4,110.4
-2016,54.4,21.4,110.4
-2017,54.4,21.4,110.4
-2018,54.4,21.4,110.4
-2019,54.4,21.4,110.4
-2020,54.4,21.4,110.4
-2021,54.4,21.4,110.4
-2022,69.4,36.4,125.4
-2023,65.3,31.4,120.4
-2024,74.4,41.4,130.4
-2025,79.4,46.4,135.4
+Année,Médiane (millime/m³),Minimum (millime/m³),Maximum (millime/m³),"Médiane (millimes de 2025 par m³, calculée)"
+2014,54.4,21.4,110.4,106.5
+2015,54.4,21.4,110.4,101.7
+2016,54.4,21.4,110.4,98.0
+2017,54.4,21.4,110.4,93.1
+2018,54.4,21.4,110.4,86.6
+2019,54.4,21.4,110.4,81.1
+2020,54.4,21.4,110.4,76.8
+2021,54.4,21.4,110.4,72.6
+2022,69.4,36.4,125.4,85.6
+2023,65.3,31.4,120.4,73.6
+2024,74.4,41.4,130.4,78.4
+2025,79.4,46.4,135.4,79.4

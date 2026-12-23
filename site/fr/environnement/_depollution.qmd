@@ -23,10 +23,10 @@ from figures import environnement as env
 import figtools
 figtools.figure_tabs(
     env.vues_fodep(), env.table_fodep(),
-    "env-fodep-previsions", "budget-vote-realise",
+    "env-fodep-previsions", "budget-vote-realise", "denominateurs-depenses-etat-pib",
     slug="fig_env_fodep",
     caption=("Fonds de dépollution : prévision des lois de finances, en millions de dinars "
-             "courants et en part de la dépense de l'État, 2011-2020"),
+             "courants, en part de la dépense de l'État et en % du PIB, 2011-2020"),
     note_lecture=(
         "Chaque barre est le montant du fonds inscrit au tableau des fonds spéciaux du "
         "Trésor de la loi de finances de l'année : une prévision votée, équilibrée entre "
@@ -73,11 +73,11 @@ from figures import environnement as env
 import figtools
 figtools.figure_tabs(
     env.vues_esthetique(), env.table_esthetique(),
-    "env-esthetique-previsions", "budget-vote-realise",
+    "env-esthetique-previsions", "budget-vote-realise", "denominateurs-depenses-etat-pib",
     slug="fig_env_esthetique",
     caption=("Fonds de la protection et de l'esthétique de l'environnement : prévision des "
-             "lois de finances, en millions de dinars courants et en part de la dépense de "
-             "l'État, 2014-2020"),
+             "lois de finances, en millions de dinars courants, en part de la dépense de "
+             "l'État et en % du PIB, 2014-2020"),
     note_lecture=(
         "Chaque barre est le montant du fonds inscrit au tableau des fonds spéciaux du "
         "Trésor de la loi de finances de l'année : une prévision votée, équilibrée entre "

@@ -43,6 +43,10 @@ _L = {
     "atmp": {"fr": "Accidents du travail et maladies professionnelles", "ar": "حوادث الشغل والأمراض المهنية"},
     "vue_budget_md": {"fr": "Montants (MD)", "ar": "المبالغ (مليون دينار)"},
     "vue_budget_parts": {"fr": "Parts du budget et du PIB", "ar": "الحصص من الميزانية والناتج"},
+    "vue_budget_etat": {"fr": "En % des dépenses de l'État", "ar": "% من نفقات الدولة"},
+    "vue_budget_pib": {"fr": "En % du PIB", "ar": "% من الناتج المحلي الإجمالي"},
+    "y_etat": {"fr": "% des dépenses comparables de l'État", "ar": "% من نفقات الدولة المماثلة"},
+    "y_pib": {"fr": "% du PIB (base 2015)", "ar": "% من الناتج (أساس 2015)"},
     "vue_cnam_resultat": {"fr": "Compte de résultat", "ar": "قائمة النتائج"},
     "vue_cnam_tresorerie": {"fr": "Trésorerie", "ar": "الخزينة"},
     "millions": {"fr": "millions", "ar": "مليون"},
@@ -107,13 +111,19 @@ def vues_budget():
     ax.legend(frameon=False, fontsize=8, ncol=3, loc="upper left")
     fig1.tight_layout()
 
-    fig2, ax = plt.subplots(figsize=(9.3, 4.8))
-    _courbe(ax, annees, d.part_budget_pct, BLEU, "budget", "%", "o", 2)
-    _courbe(ax, annees, d.part_pib_pct, ORANGE, "pib", "%", "s", 2)
-    _habille(ax, annees, _lab("part"))
-    ax.legend(frameon=False, fontsize=8, loc="upper left")
-    fig2.tight_layout()
-    return [(_lab("vue_budget_md"), fig1), (_lab("vue_budget_parts"), fig2)]
+    # Une vue par dénominateur : part des dépenses de l'État, puis part du PIB.
+    vues = [(_lab("vue_budget_md"), fig1)]
+    for col, couleur, cle, marqueur, ylab, vue in (
+        ("part_budget_pct", BLEU, "budget", "o", "y_etat", "vue_budget_etat"),
+        ("part_pib_pct", ORANGE, "pib", "s", "y_pib", "vue_budget_pib"),
+    ):
+        fig, ax = plt.subplots(figsize=(9.3, 4.8))
+        _courbe(ax, annees, d[col], couleur, cle, "%", marqueur, 2)
+        _habille(ax, annees, _lab(ylab))
+        ax.legend(frameon=False, fontsize=8, loc="upper left")
+        fig.tight_layout()
+        vues.append((_lab(vue), fig))
+    return vues
 
 
 def table_budget():
@@ -151,7 +161,21 @@ def vues_cnam():
     _habille(ax, annees, _lab("md"), None)
     ax.legend(frameon=False, fontsize=9, loc="upper left")
     fig2.tight_layout()
-    return [(_lab("vue_cnam_resultat"), fig1), (_lab("vue_cnam_tresorerie"), fig2)]
+
+    # Rapportées au PIB : charges techniques (compte de résultat) et prestations décaissées.
+    pib = figtools.denominateur("pib")
+    fig3, ax = plt.subplots(figsize=(9.3, 4.8))
+    for col, couleur, cle, marqueur in (
+        ("charges_techniques_milliers", BLEU, "techniques", "o"),
+        ("prestations_decaissees_milliers", VERT, "decaissees", "s"),
+    ):
+        _courbe(ax, annees, [v / 1000 / pib[int(a)] * 100 for a, v in zip(annees, d[col])],
+                couleur, cle, "% du PIB", marqueur, 2)
+    _habille(ax, annees, _lab("y_pib"))
+    ax.legend(frameon=False, fontsize=9, loc="upper left")
+    fig3.tight_layout()
+    return [(_lab("vue_cnam_resultat"), fig1), (_lab("vue_cnam_tresorerie"), fig2),
+            (_lab("vue_budget_pib"), fig3)]
 
 
 def _edition_cnam(fichier: str) -> str:
@@ -167,7 +191,13 @@ def _edition_cnam(fichier: str) -> str:
 def table_cnam():
     d = _serie(CNAM, 2011, 2021).copy()
     d["edition"] = d["edition"].map(_edition_cnam)
+    pib = figtools.denominateur("pib")
+    d["pib_md"] = d["annee"].map(lambda a: pib.get(int(a)))
+    for col, nom in (("charges_techniques_milliers", "Charges techniques (% du PIB)"),
+                     ("prestations_decaissees_milliers", "Prestations décaissées (% du PIB)")):
+        d[nom] = (d[col] / 1000 / d["pib_md"] * 100).round(3)
     return d.rename(columns={
+        "pib_md": "PIB (MD, série denominateurs-depenses-etat-pib)",
         "annee": _lab("annee"),
         "charges_techniques_milliers": "Charges techniques (milliers D)",
         "charges_administratives_milliers": "Charges administratives (milliers D)",

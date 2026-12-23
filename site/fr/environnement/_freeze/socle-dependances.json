@@ -1,32 +1,40 @@
 {
  "#resultats": {
-  "_depense.qmd": "9492c04dab2bcf373b1b504fbf5486383e458a22",
-  "_depollution.qmd": "2a6cc5d0dea3d526531bff2b10a0b1ab30633e0d"
+  "_depense.qmd": "90717f4da41af2e9f6d1eb5cedbbb6baef962111",
+  "_depollution.qmd": "9b40d610ca74ec30b6fa622fa592814edf376e61"
  },
  "_depense.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/env-esthetique-previsions.csv": "2f2310701db1c83ea5ac894a7ec2d14844b36d29",
   "data/seriescache/env-fodep-previsions.csv": "47c84a7f9eddb2b73e070b5251d89614289c8105",
   "data/seriescache/env-transferts-etablissements.csv": "a7fd98104dace149e1944241d3607bdeb2373a81",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
   "site/fr/environnement/figdata/fig_env_transferts.csv": "s1:baac84cd730a08ef10162998f46b9cd3993ca4a3",
-  "site/fr/environnement/figdata/fig_env_transferts.csv.yml": "s1:ff705a756c6005eedd3b77a9f617dd73913c20da",
-  "site/fr/environnement/figures/environnement.py": "62bcfdfb7dac3e436382df08a99b0476e3eca2c1"
+  "site/fr/environnement/figdata/fig_env_transferts.csv.yml": "s1:a8c78cee2fe62ff592a7fae7f20aab42cb6ce574",
+  "site/fr/environnement/figures/environnement.py": "633a88bac6a93f3931613565af98bb264cecdb8f"
  },
  "_depollution.qmd": {
+  "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
   "data/seriescache/catalog.snapshot.yml": "1fc3a829c4517cd3d689c276d6501c99d03ef30a",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
   "data/seriescache/env-esthetique-previsions.csv": "2f2310701db1c83ea5ac894a7ec2d14844b36d29",
   "data/seriescache/env-fodep-previsions.csv": "47c84a7f9eddb2b73e070b5251d89614289c8105",
   "data/seriescache/env-transferts-etablissements.csv": "a7fd98104dace149e1944241d3607bdeb2373a81",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "scripts/figtools.py": "96d072cb2ac89a4c22fc2e5483a6c89dfca2a395",
-  "site/fr/environnement/figdata/fig_env_esthetique.csv": "s1:e2c6477eb746a95e60fa693cdd52017b146bd23d",
-  "site/fr/environnement/figdata/fig_env_esthetique.csv.yml": "s1:eec9ac6314cf10ea710c54db9ad61acb9a425d66",
-  "site/fr/environnement/figdata/fig_env_fodep.csv": "s1:5d5ef9ddb17d1527ba523ed2b847db035787fad3",
-  "site/fr/environnement/figdata/fig_env_fodep.csv.yml": "s1:5c602bbbdc5a9709e6cac47a4e27f0491701bfbc",
-  "site/fr/environnement/figures/environnement.py": "62bcfdfb7dac3e436382df08a99b0476e3eca2c1"
+  "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
+  "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
+  "scripts/figtools.py": "1dd882354adf95ee23de15ca0f6d2f4f09e400cf",
+  "site/fr/environnement/figdata/fig_env_esthetique.csv": "s1:c7af8482f58e4fd0208fb83a38ac199d8bb3f9f4",
+  "site/fr/environnement/figdata/fig_env_esthetique.csv.yml": "s1:82f6a698be86bff42fcd247f0cf67713a44bcb42",
+  "site/fr/environnement/figdata/fig_env_fodep.csv": "s1:b295f9ed059e635f54a20f66a3ac840b79ac648a",
+  "site/fr/environnement/figdata/fig_env_fodep.csv.yml": "s1:75e25295bc92056121ae23c917b89c95e1d2e8ff",
+  "site/fr/environnement/figures/environnement.py": "633a88bac6a93f3931613565af98bb264cecdb8f"
  }
 }
