@@ -113,6 +113,181 @@
       "publisher-place": "Tunis",
       "URL": "https://www.ins.tn/sites/default/files-ftp1/files/publication/pdf/RGPH%202014-V3.pdf",
       "note": "citation-key: ins-rgph-2014-vol3\nTableaux 6 et 7 (p. 14-15) : population communale et non communale de 1966 à 2014, en milliers, avec les parts ; p. 19 : définition du milieu communal. Date de publication non relevée. Consulté le 10 octobre 2026."
+    },
+    {
+      "id": "bct-bsf-2026-234",
+      "type": "report",
+      "title": "Statistiques financières, n° 234 (avril 2026)",
+      "title-short": "BCT, Statistiques financières, n° 234",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            4
+          ]
+        ]
+      },
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/bsf234_fr.pdf",
+      "note": "citation-key: bct-bsf-2026-234\nBulletin trimestriel (série « Bulletin des statistiques financières », clé bct-bsf). Tableau IV-1-A, p. 16 : agrégats de monnaie M3 et M2 en fin de période, décembre 2023 à février 2026 ; tableau IV-2-A, p. 18 : situation rétrospective des agrégats de monnaie, 2003-2024 ; tableau IV-2-B, p. 19 : situation rétrospective des contreparties, 2003-2024 (milliers de dinars). Archives : https://www.bct.gov.tn/bct/siteprod/page.jsp?id=77."
+    },
+    {
+      "id": "bct-bsf-2025-229",
+      "type": "report",
+      "title": "Statistiques financières, n° 229 (janvier 2025)",
+      "title-short": "BCT, Statistiques financières, n° 229",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            1
+          ]
+        ]
+      },
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/bsf229_fr.pdf",
+      "note": "citation-key: bct-bsf-2025-229\nBulletin trimestriel (série clé bct-bsf). Tableau IV-2-A, p. 18 : situation rétrospective des agrégats de monnaie et autres ressources, à partir de 2001 (milliers de dinars, fin de période)."
+    },
+    {
+      "id": "bct-bsf-2002-141",
+      "type": "report",
+      "title": "Statistiques financières, n° 141 (décembre 2002)",
+      "title-short": "BCT, Statistiques financières, n° 141",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2002,
+            12
+          ]
+        ]
+      },
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/stat141fr.pdf",
+      "note": "citation-key: bct-bsf-2002-141\nBulletin (série clé bct-bsf). Tableau VII « Ressources du système financier global », p. 28 : agrégat M4, masse monétaire au sens large M3 et au sens strict M2, décembre 2000, décembre 2001 et mois de 2002 (milliers de dinars, fin de période), selon la méthodologie antérieure."
+    },
+    {
+      "id": "bct-notes-methodologiques-monetaires",
+      "type": "report",
+      "title": "Notes méthodologiques d'élaboration des statistiques monétaires",
+      "title-short": "BCT, Notes méthodologiques des statistiques monétaires",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "URL": "https://www.bct.gov.tn/bct/siteprod/documents/202610_NOTE_METHODOLOGIQUE_MONETAIRE_FR.pdf",
+      "note": "citation-key: bct-notes-methodologiques-monetaires\nDocument de 10 pages, fichier daté « 202610 » (date de publication non vérifiée), adopte le Manuel de statistiques monétaires et financières 2016 (MFSMCG-2016). Collecté le 2026-12-08, sha256 3dedb32acfb14f0ff704a1a034b37e6e7e9b6d8feb9fa6101d698688eb1d042d."
+    },
+    {
+      "id": "bct-stat-endettement-total",
+      "type": "dataset",
+      "title": "Statistiques — Économie générale : endettement total (en MDT) et principaux paramètres de financement, 2020-2025",
+      "title-short": "BCT, Endettement total",
+      "author": [
+        {
+          "literal": "Banque centrale de Tunisie"
+        }
+      ],
+      "publisher": "Banque centrale de Tunisie",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "URL": "https://www.bct.gov.tn/bct/siteprod/tableau_n.jsp?params=PL060010,PL060020",
+      "note": "citation-key: bct-stat-endettement-total\nPortail statistique de la BCT, tableaux « Endettement total (en MDT) » et « Principaux paramètres de financement (en %) » : endettement de l'État et des autres agents économiques non financiers, intérieur et extérieur, 2020-2025 ; sources citées par la page : BCT, CMF, CGA, ACM et ministère de l'Économie et de la Planification. Concept des statistiques monétaires, distinct de la dette publique du ministère des Finances. Copie : tunisia-data, data/raw/bct-stat/endettement.html (série dette-etat-interieur-exterieur)."
+    },
+    {
+      "id": "ins-comptes-regionaux-note-methodologique-2021",
+      "type": "report",
+      "title": "Les comptes régionaux. Valeurs ajoutées et PIB par région : concepts, méthodes et sources de données",
+      "title-short": "INS, Les comptes régionaux, note méthodologique",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            6
+          ]
+        ]
+      },
+      "URL": "https://www.ins.tn/sites/default/files-ftp3/files/2021-06/Les%20comptes%20r%C3%A9gionaux%20Tunisiens%20(note%20methodologique).pdf",
+      "note": "citation-key: ins-comptes-regionaux-note-methodologique-2021\n16 pages. Sept grandes régions, méthodes ascendante, descendante et mixte. Copie : tunisia-data, data/raw/ins-comptes-regionaux/, sha256 bf2aa8ad0e68672d4304a05d9aee4ff9ee53a4c5e65403aa81e593755603133d. Page : https://ins.tn/methode/methodologique-de-la-regionalisation-du-pib."
+    },
+    {
+      "id": "ins-pib-grandes-regions-2021",
+      "type": "report",
+      "title": "Estimation du produit intérieur brut au niveau des grandes régions : principaux résultats",
+      "title-short": "INS, PIB des grandes régions, principaux résultats",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2021,
+            6
+          ]
+        ]
+      },
+      "URL": "https://ins.tn/sites/default/files/publication/pdf/PIB-REGIONS-INS.pdf",
+      "note": "citation-key: ins-pib-grandes-regions-2021\n15 pages. PIB régional 2013 et 2016 (tableau 1, p. 3), PIB par habitant 2013 et 2016 et taux de pauvreté 2015 (tableau 8, p. 9). Copie : tunisia-data, data/raw/ins-comptes-regionaux/, sha256 35bd86c7c494917884645c693f8f410b65c4d507d0706bb2ddd2f742383129ce. Page : https://www.ins.tn/publication/estimation-du-produit-interieur-brut-au-niveau-des-grandes-regions."
+    },
+    {
+      "id": "ins-rgph-2024-population-secteur",
+      "type": "dataset",
+      "title": "Recensement général de la population et de l'habitat 2024 : population par secteur, âge et sexe",
+      "title-short": "INS, RGPH 2024, population par secteur, âge et sexe",
+      "author": [
+        {
+          "literal": "Institut national de la statistique"
+        }
+      ],
+      "publisher": "Institut national de la statistique",
+      "publisher-place": "Tunis",
+      "issued": {
+        "date-parts": [
+          [
+            2025,
+            5
+          ]
+        ]
+      },
+      "URL": "https://www.ins.tn/sites/default/files-ftp3/files/2025-05/Population_Secteur_Age_Sexe_Dynamique.xlsx",
+      "note": "citation-key: ins-rgph-2024-population-secteur\nClasseur du portail de l'INS (page : https://www.ins.tn/enquetes/recensement-general-de-la-population-et-de-lhabitat-2024). Feuille « Population », 70 721 lignes, agrégées par gouvernorat dans la série population-rgph2024-gouvernorat-sexe-age de tunisia-data (fiche sources/ins-rgph2024-population-gouvernorat.md)."
     }
   ]
 }

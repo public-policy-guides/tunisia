@@ -1,13 +1,51 @@
 # La comptabilité nationale {#sec-cadre-comptabilite-nationale}
 
-::: {.callout-note}
-Chapitre en **ébauche** : il reprend ce que l'annexe sur le PIB établit déjà ; l'histoire d'avant 1983 reste à documenter.
-:::
+La comptabilité nationale décrit l'économie tunisienne en un cadre comptable unique : la production, la formation et l'emploi des revenus, l'investissement et le financement, pour l'ensemble du pays et pour chaque secteur institutionnel. L'Institut national de la statistique (INS) l'établit et la publie chaque année dans *Les comptes de la nation* [@ins-cnat-2015]. Le guide lui emprunte surtout un chiffre, le **produit intérieur brut** (PIB), qui sert de dénominateur commun à tous les volumes : une recette, une dépense, une dette ou une masse monétaire « en part du PIB ». Il lui emprunte aussi, au chapitre @sec-cadre-lire-comptes, la grille des opérations par laquelle les dispositifs des volumes sont rattachés aux comptes.
 
-Les comptes nationaux tunisiens publiés par l'INS se lisent en trois bases, chacune liée à une version du système de comptabilité nationale des Nations unies : la base 1983 (SCN 1968), la base 1997 (SCN 1993) et la base 2015 (SCN 2008) [@ins-cnat-2015 ; @ins-changement-base-2015]. Chaque changement de base modifie le niveau du PIB, d'un écart qui varie selon l'année : de 9,3 % à 10,9 % entre les bases 1983 et 1997, de 4,9 % à 6,1 % entre les bases 1997 et 2015, mesuré sur les années publiées dans les deux bases (voir [l'annexe sur le PIB](../annexe-pib.html#sec-pib-ecarts)). Chaque base n'est recalculée vers le passé que sur une partie des années : la base 2015 jusqu'en 2010, la base 1997 jusqu'en 1997. Une série qui couvre plusieurs décennies accole donc des bases, et une part du PIB change de valeur à chaque rupture.
+Ce chapitre dit ce qu'il faut savoir pour lire un tel ratio : les trois bases dans lesquelles l'INS a publié ses comptes (@sec-cadre-cn-bases), ce que change un changement de base (@sec-cadre-cn-effet), ce que l'on sait des comptes plus anciens (@sec-cadre-cn-avant-1983) et les publications où se lisent les chiffres (@sec-cadre-cn-publications). Le détail, les tableaux de recouvrement et les figures sont dans deux annexes du site, auxquelles il renvoie : l'[annexe sur le PIB](../annexe-pib.html) et l'[annexe sur les comptes de la nation](../annexe-comptes-nation.html).
 
-L'[annexe sur le PIB](../annexe-pib.html#sec-pib-bases) donne le tableau des bases, les écarts de niveau entre elles et l'étendue de chaque rétropolation ; l'[annexe sur les comptes de la nation](../annexe-comptes-nation.html#sec-cn-sequence) donne la séquence des comptes et les comptes par secteur institutionnel.
+## Trois bases, trois systèmes des Nations unies {#sec-cadre-cn-bases}
 
-<!-- TODO (documentaliste) : comptes d'avant la base 1983 (producteur, système, agrégats aux
-     prix de 1957, 1960, 1966, 1972 et 1980), date d'entrée en service de la base 1983, premiers
-     volumes des Comptes de la nation ; voir docs/notes/annexe-pib.md, § 5. -->
+Une **base** est l'année de référence sur laquelle l'INS recale l'ensemble de ses méthodes, de ses sources et de ses nomenclatures ; elle va de pair avec une version du système de comptabilité nationale (SCN) des Nations unies. Elle ne se confond pas avec l'année des prix d'une série en volume, qui change plus souvent ([annexe sur le PIB](../annexe-pib.html#pib-annee-de-prix)). Les comptes tunisiens publiés par l'INS se lisent en trois bases [@ins-cnat-2015 ; @ins-changement-base-2015] :
+
+| Base | Système | Première publication connue | Années recalculées vers le passé |
+|---|---|---|---|
+| 1983 | SCN 1968 | édition 2001-2005 des *Comptes de la nation*, [décembre 2006]{.insecable} ; entrée en service non datée | non établi |
+| 1997 | SCN 1993 | édition 2005-2009, [décembre 2010]{.insecable} ; adoption « début 2010 » selon le FMI | jusqu'en 1997 |
+| 2015 | SCN 2008 | communiqué de l'INS du [15 août 2021]{.insecable} ; édition 2015-2020 | jusqu'en 2010 |
+
+: Les trois bases des comptes nationaux de l'INS, en résumé {#tbl-cadre-cn-bases}
+
+Sources : [@ins-cnat-2015, éd. 2001-2005, p. 8, et éd. 2005-2009, p. 3 et 11 ; @imf-tunisia-art4-2010, annexe 5, p. 39 ; @ins-changement-base-2015, p. 1]. Le tableau complet, avec les années publiées dans chaque base et leur transmission aux Nations unies, est le [tableau des bases de l'annexe sur le PIB](../annexe-pib.html#sec-pib-bases).
+
+Chaque passage répond à un changement de cadre international. La base 1997 adapte les comptes au SCN de 1993 ; l'INS y écrit avoir entrepris « la révision du système de comptabilité nationale tunisien afin de l'adapter au SCN93 » [@ins-cnat-2015, éd. 2005-2009, p. 11]. La base 2015 adopte le SCN de 2008, mais l'INS en résume la portée autrement : « peu de changements conceptuels, […] quasi maintien des nomenclatures, mais davantage […] un effort particulier pour améliorer les méthodes d'évaluation » [@ins-changement-base-2015, p. 1]. Ses travaux « ont été lancés dès 2017 et se sont étalés sur cinq années » [@ins-cnat-2015, éd. 2015-2020, p. 3]. Les sections de l'annexe consacrées à [la base 1983](../annexe-pib.html#pib-base-1983), [au passage à la base 1997](../annexe-pib.html#pib-base-1997) et [au passage à la base 2015](../annexe-pib.html#pib-base-2015) détaillent les sources nouvelles, l'économie informelle et les activités illégales que chaque base prend en compte.
+
+## Ce que change un changement de base {#sec-cadre-cn-effet}
+
+**Chaque changement de base relève le niveau du PIB, d'un écart qui varie d'une année à l'autre.** Sur les années publiées dans les deux bases, le PIB en base 1997 dépasse celui de la base 1983 de 9,3 % à 10,9 % ; le PIB en base 2015 dépasse celui de la base 1997 de 4,9 % à 6,1 % ([annexe sur le PIB](../annexe-pib.html#sec-pib-ecarts)). Pour l'année 2015, l'INS chiffre la révision à 5 113 millions de dinars, soit 6 % : le PIB passe de 84 689,2 à 89 802,2 millions de dinars [@ins-changement-base-2015, p. 1]. Le FMI estimait l'effet de la base 1997 à « *around 10 percent in nominal GDP figures each year* » [@imf-tunisia-art4-2010, annexe 5, p. 39].
+
+**Une part du PIB change donc de valeur à chaque rupture, sans que la grandeur mesurée ait changé.** L'INS en donne lui-même l'exemple : le déficit budgétaire de 2020 vaut 11,8 % du PIB dans la base 1997 et 11,1 % dans la base 2015 ; la dette publique, 88,6 % et 83,5 % ([annexe sur le PIB](../annexe-pib.html#sec-pib-lire)). Et comme chaque base n'est recalculée vers le passé que sur une partie des années, jusqu'en 2010 pour la base 2015 et jusqu'en 1997 pour la base 1997, une série qui couvre plusieurs décennies accole nécessairement des bases.
+
+Le guide en tire cinq règles, que l'annexe énonce ([comment le guide signale une rupture de série](../annexe-pib.html#sec-pib-ruptures)) : la base est nommée ; les séries sont tracées par segments, jamais raccordées par un coefficient ; le changement de base est marqué d'un trait ; une année publiée dans deux bases porte deux points ; une part qui ne dépend d'aucun PIB, comme la part des dépenses de l'État, est donnée à côté. Les chapitres de ce volume les appliquent : les ratios de la masse monétaire au PIB (@sec-cadre-mc-masse) ne sont calculés que sur 2010-2024, années publiées en base 2015, et le PIB des régions (@sec-cadre-regions-pib) n'existe qu'en base 1997.
+
+## Avant la base 1983 {#sec-cadre-cn-avant-1983}
+
+L'histoire des comptes nationaux tunisiens antérieurs à la base 1983 n'est pas établie ici : ni leur producteur, ni leur système, ni la date d'entrée en service de la base 1983, ni les premiers volumes des *Comptes de la nation*. L'INS parle seulement d'une « instauration dans les années quatre-vingt » du système de comptabilité nationale [@ins-cnat-2015, éd. 2015-2020, p. 11].
+<!-- RECHERCHE rech-cadre-comptes-avant-1983 : comptes nationaux avant la base 1983, producteur, années de prix 1957-1980 (voir docs/notes/sources-volume-cadre.md, § 2.3 ; fiche à créer dans docs/recherches.yml) -->
+
+Deux constats bornent la question. D'une part, les agrégats des années 1960 et 1970 existent sous forme de séries transmises par la Tunisie aux Nations unies, en volume aux prix de 1966, 1972 et 1980 [@undata-sna] ([annexe sur le PIB](../annexe-pib.html#pib-annee-de-prix)). D'autre part, les rapports annuels de la BCT de cette période citent, pour leurs chiffres macroéconomiques, le *Budget économique* préparé chaque année par le ministère du Plan : le rapport de 1970 s'appuie sur « les premières estimations du budget économique de 1971 » pour la part du commerce dans le PIB [@bct-ra-1970] ; celui de 1985 donne pour source de ses tableaux de production et d'investissement « ministère du Plan (Budget économique de 1986) » [@bct-ra-1985]. Que ces budgets économiques aient été la forme d'époque des comptes nationaux n'est pas établi.
+
+<!-- TODO (documentaliste) : producteur et système des comptes d'avant 1983, agrégats aux
+     prix de 1957 et 1960, date d'entrée en service de la base 1983, volumes n° 1 à 10 des
+     Comptes de la nation ; pistes : OCR des rapports annuels de la BCT 1966-1983, bibliothèque
+     de l'INS, ministère du Plan ; Protectorat : Bulletin économique et social de la Tunisie. -->
+
+## Où se lisent les chiffres {#sec-cadre-cn-publications}
+
+Trois sources donnent le PIB et les comptes au lecteur du guide.
+
+- ***Les comptes de la nation* de l'INS** : publication annuelle à édition glissante sur cinq ans, de l'édition 2001-2005 à l'édition 2021-2025 [@ins-cnat-2015]. Chaque édition révise les années précédentes ; un chiffre se cite donc avec son édition. Dans l'édition 2021-2025, en base 2015, le PIB aux prix courants vaut 149 793,6 millions de dinars en 2023, 159 852,7 en 2024 et 171 642,1 en 2025, ce dernier chiffre étant provisoire [@ins-cnat-2015].
+- **Le classeur de l'INS du [15 août 2021]{.insecable}**, joint au communiqué du changement de base, qui donne les années 2010-2020 en base 2015 [@ins-pib-base-2015-2010-2020].
+- **Le portail statistique de la BCT**, qui reprend le PIB et ses emplois en série rétrospective [@bct-stat-comptes-nation], et ses rapports annuels, qui passent à la base 1997 avec le rapport de 2009 et à la base 2015 avec celui de 2021 ([tableau des sources de l'annexe](../annexe-pib.html#tbl-pib-sources-tn)).
+
+Le ministère des Finances, les Nations unies, la Banque mondiale et le FMI publient aussi un PIB, pas toujours dans la même base que l'INS à la même date ; l'annexe les confronte ([quel PIB dans quelle source](../annexe-pib.html#sec-pib-sources)). Les comptes par secteur institutionnel, et en particulier celui des administrations publiques, sont présentés dans l'[annexe sur les comptes de la nation](../annexe-comptes-nation.html#sec-cn-sequence) ; leur ventilation par région, dans le chapitre @sec-cadre-regions.

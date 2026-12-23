@@ -1,0 +1,44 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : cadre-masse-monetaire, cadre-pib-base-2015
+# sources (citation) : @bct-bsf; @bct-bsf-2025-229; @bct-bsf-2026-234; @ins-cnat-2015; @ins-pib-base-2015-2010-2020
+# fiches : 
+# méthode/hypothèses : Deux séries accolées, non raccordées : en décembre 2001, l'ancien tableau donne M2 = 16 150 636 et M3 = 17 500 390, le tableau actuel M2 = 14 283 292 et M3 = 17 453 496. Valeur de 2025 écartée.
+# note : Masse monétaire M2 et M3 en fin d'année, 1988-2024 (milliards de dinars courants ; % de M3 ; % du PIB)
+Année,Segment,M2 (milliers de dinars),M3 (milliers de dinars),M2 en % de M3 (calculé),"M3 en % du PIB, base 2015 (calculé)",source
+1988,1988-2000 (bulletins anciens),,4857278,,,bct-bsf
+1989,1988-2000 (bulletins anciens),5102781,5426103,94.0,,bct-bsf
+1990,1988-2000 (bulletins anciens),5466556,5900833,92.6,,bct-bsf
+1991,1988-2000 (bulletins anciens),5788303,6320721,91.6,,bct-bsf
+1992,1988-2000 (bulletins anciens),5903095,6291388,93.8,,bct-bsf
+1993,1988-2000 (bulletins anciens),6694572,7379029,90.7,,bct-bsf
+1994,1988-2000 (bulletins anciens),7255646,7958551,91.2,,bct-bsf
+1995,1988-2000 (bulletins anciens),7750595,8502732,91.2,,bct-bsf
+1996,1988-2000 (bulletins anciens),8204106,8761937,93.6,,bct-bsf
+1997,1988-2000 (bulletins anciens),10226830,11046089,92.6,,bct-bsf
+1998,1988-2000 (bulletins anciens),10726283,11638846,92.2,,bct-bsf
+1999,1988-2000 (bulletins anciens),12888905,13879486,92.9,,bct-bsf
+2000,1988-2000 (bulletins anciens),14644121,15727533,93.1,,bct-bsf
+2001,2001-2024 (tableau rétrospectif actuel),14283292,17453496,81.8,,bct-bsf-2025-229
+2002,2001-2024 (tableau rétrospectif actuel),14951619,17994662,83.1,,bct-bsf-2025-229
+2003,2001-2024 (tableau rétrospectif actuel),16033769,18846888,85.1,,bct-bsf-2026-234
+2004,2001-2024 (tableau rétrospectif actuel),17638569,20385550,86.5,,bct-bsf-2026-234
+2005,2001-2024 (tableau rétrospectif actuel),19941474,22661093,88.0,,bct-bsf-2026-234
+2006,2001-2024 (tableau rétrospectif actuel),22526325,25326440,88.9,,bct-bsf-2026-234
+2007,2001-2024 (tableau rétrospectif actuel),25801727,28716037,89.9,,bct-bsf-2026-234
+2008,2001-2024 (tableau rétrospectif actuel),29514943,32546150,90.7,,bct-bsf-2026-234
+2009,2001-2024 (tableau rétrospectif actuel),33274175,36732506,90.6,,bct-bsf-2026-234
+2010,2001-2024 (tableau rétrospectif actuel),37050429,41052467,90.3,62.1,bct-bsf-2026-234
+2011,2001-2024 (tableau rétrospectif actuel),40561100,44981607,90.2,66.4,bct-bsf-2026-234
+2012,2001-2024 (tableau rétrospectif actuel),40865258,48612428,84.1,65.8,bct-bsf-2026-234
+2013,2001-2024 (tableau rétrospectif actuel),44167444,51649029,85.5,65.3,bct-bsf-2026-234
+2014,2001-2024 (tableau rétrospectif actuel),49144849,55748964,88.2,65.3,bct-bsf-2026-234
+2015,2001-2024 (tableau rétrospectif actuel),53004269,58761766,90.2,65.4,bct-bsf-2026-234
+2016,2001-2024 (tableau rétrospectif actuel),57984724,63490915,91.3,66.6,bct-bsf-2026-234
+2017,2001-2024 (tableau rétrospectif actuel),65773685,71092451,92.5,69.7,bct-bsf-2026-234
+2018,2001-2024 (tableau rétrospectif actuel),70674399,76136513,92.8,67.4,bct-bsf-2026-234
+2019,2001-2024 (tableau rétrospectif actuel),77890386,84475198,92.2,68.7,bct-bsf-2026-234
+2020,2001-2024 (tableau rétrospectif actuel),86066771,93165872,92.4,78.0,bct-bsf-2026-234
+2021,2001-2024 (tableau rétrospectif actuel),94106685,101268524,92.9,77.0,bct-bsf-2026-234
+2022,2001-2024 (tableau rétrospectif actuel),101794097,110504309,92.1,79.2,bct-bsf-2026-234
+2023,2001-2024 (tableau rétrospectif actuel),111644974,120398355,92.7,80.4,bct-bsf-2026-234
+2024,2001-2024 (tableau rétrospectif actuel),123534436,132939293,92.9,83.2,bct-bsf-2026-234
