@@ -194,6 +194,18 @@ pib-courant-par-base:
       - ["`retropole` : oui pour", "Rétropolation : oui pour"]
       - [" Le classeur de l'INS est hors git. Voir docs/pib-courant-par-base.md.", ""]
 
+pib-courant-enchaine:
+  perimetre:
+    remplacer:
+      - ["cinq variantes (colonne `variante`) : `accolee` (niveaux publiés mis bout à bout, 1961-2025), `ins_base_1983` (1992-2009), `ins_base_1997` (1997-2017) et `ins_base_2015` (2010-2025)", "cinq variantes : la série accolée (niveaux publiés mis bout à bout, 1961-2025), les bases 1983 (1992-2009), 1997 (1997-2017) et 2015 (2010-2025) de l'INS"]
+      - ["et `enchainee` (indice chaîné sur les taux de `pib-croissance-par-base`, 100 en 2015", "et la série enchaînée (indice chaîné sur les taux de croissance de chaque base, 100 en 2015"]
+      - ["; `construction` : publiée, rétropolée par l'INS, enchaînée par nos soins", "; chaque valeur dit si elle est publiée, rétropolée par l'INS ou enchaînée par nos soins"]
+  caveats:
+    remplacer:
+      - ["filtrer `variante`.", "chaque variante se lit à part."]
+      - ["deux taux FAUX (`croissance_fausse`) :", "deux taux FAUX :"]
+      - [" Voir docs/pib-courant-enchaine.md.", ""]
+
 cnat-approche-revenus:
   caveats:
     remplacer:
