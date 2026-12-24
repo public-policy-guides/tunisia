@@ -61,6 +61,9 @@ set_denominateurs({
     # à 1986, que le PIB en base 2015 ne couvre pas. Les changements de base y restent des ruptures.
     # Population au milieu de l'année, en habitants (INS) : `population_habitants` ci-dessous.
     "population": lambda: population_habitants(),
+    # Nombre de ménages : recensements INS, interpolation géométrique entre deux recensements
+    # (`menages_annuels` ci-dessous ; valeurs intercensitaires calculées, à marquer).
+    "menages": lambda: {a: v for a, (v, _) in menages_annuels().items()},
     "pib_long": lambda: {
         int(a): float(v) for a, v, var in series("pib-courant-enchaine")[
             ["annee", "pib_MD", "variante"]].dropna(subset=["pib_MD"]).itertuples(index=False)
@@ -71,6 +74,7 @@ set_denominateurs({
     # Pas `budget-vote-realise` : c'est aussi la donnée des figures du budget.
     "pib-courant-par-base", "pib-courant-enchaine", "echanges-pib-par-base",
     "ipc-longue-periode", "bct-ipc-base2015", "ins-population-estimations",
+    "ins-menages-recensements",
 ))
 
 SERIE_POPULATION = "ins-population-estimations"
@@ -102,6 +106,42 @@ def part_population(annees, effectifs, echelle: float = 100.0) -> list:
     return out
 
 
+SERIE_MENAGES = "ins-menages-recensements"
+
+
+def menages_recensements() -> dict[int, int]:
+    """{année du recensement: ménages} — lecture retenue de chaque recensement (INS)."""
+    s = series(SERIE_MENAGES)
+    return {int(r.recensement): int(r.menages) for r in s.itertuples() if r.retenu == "oui"}
+
+
+def menages_annuels() -> dict[int, tuple[float, bool]]:
+    """{année: (ménages, interpolé)} — nombre de ménages des recensements INS ; entre deux
+    recensements, INTERPOLATION GÉOMÉTRIQUE (taux de croissance annuel constant), calcul du guide
+    et non de l'INS : `interpolé` = True. Rien avant le premier ni après le dernier recensement
+    (aucune extrapolation). Les recensements sont rattachés à leur année civile."""
+    rec = menages_recensements()
+    ans = sorted(rec)
+    out: dict[int, tuple[float, bool]] = {a: (float(rec[a]), False) for a in ans}
+    for a0, a1 in zip(ans, ans[1:]):
+        taux = (rec[a1] / rec[a0]) ** (1 / (a1 - a0))
+        for a in range(a0 + 1, a1):
+            out[a] = (rec[a0] * taux ** (a - a0), True)
+    return dict(sorted(out.items()))
+
+
+def part_menages(annees, effectifs, echelle: float = 100.0) -> list:
+    """Effectifs (en ménages) rapportés au nombre de ménages de l'année × `echelle`.
+    Année hors 1975-dernier recensement ou effectif manquant : None."""
+    den = denominateur("menages")
+    out = []
+    for a, v in zip(annees, effectifs):
+        m = den.get(int(a)) if a is not None else None
+        out.append(None if m is None or v is None or v != v else float(v) / m * echelle)
+    return out
+
+
+LIB_MENAGES = {"fr": "En % des ménages", "ar": "% من الأسر"}
 LIB_POPULATION = {"fr": "En % de la population", "ar": "% من السكان"}
 LIB_POUR_100K = {"fr": "Pour 100 000 habitants", "ar": "لكل 100 ألف ساكن"}
 set_entete_figdata("Figure-data du précis socio-fiscal tunisien — généré le {stamp}",

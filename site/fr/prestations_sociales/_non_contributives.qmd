@@ -999,6 +999,7 @@ figtools.figure_tabs(
 figtools.figure_tabs(
     fig_as.vues_allocataires(), fig_as.table_allocataires(),
     fig_as.SERIE_ALLOCATAIRES, fig_as.SERIE_ALLOCATAIRES_TABLEAU,
+    figtools.SERIE_MENAGES,
     slug="fig_nc_beneficiaires",
     caption=("Allocataires de l'aide monétaire permanente, 2010-2026 : stocks de décembre du "
              "ministère des Affaires sociales et décomptes de ménages de cinq documents de la "
@@ -1019,7 +1020,13 @@ figtools.figure_tabs(
         "vue donne les entrées et les sorties de l'année du ministère ; le rapport imprime "
         "trois totaux pour 2023 : 337 178 dans son texte introductif, 337 199 au tableau des "
         "entrées et des sorties, tracé ici, et 337 200 au tableau par montant versé. Le solde "
-        "des entrées et des sorties égale la variation du nombre de décembre."),
+        "des entrées et des sorties égale la variation du nombre de décembre. La troisième "
+        "vue rapporte les seuls décomptes de ménages de la Banque mondiale au nombre de ménages "
+        "du pays, celui des recensements de l'INS (2 712 976 en 2014, 3 472 188 en 2024) ; "
+        "entre deux recensements, ce nombre est interpolé par le guide à taux de croissance "
+        "annuel constant (marque creuse), et les décomptes postérieurs au recensement de 2024 "
+        "n'ont pas de dénominateur. Les allocataires du ministère, individus ou familles, n'y "
+        "sont pas rapportés."),
     generated="{{< meta date >}}",
     nominal=False,
 )
