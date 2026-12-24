@@ -26,7 +26,7 @@ bypass-selection = true
 # Le cœur est un dépôt privé : on le tire par git (SSH) en temps normal.
 # BASCULE TEMPORAIRE (portage figtools riche) : socle local en path editable. À REBASCULER
 # sur la source git après que l'humain aura relu et poussé le socle.
-ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/public-policy-guides/core.git", branch = "main" }
 # Modèle OpenFisca de la Tunisie (dépôt local) — pour lire le barème de la page IRPP.
 # Le modèle OpenFisca de la Tunisie n'est PAS une dépendance du site : les figures qui en
 # dérivent sont figées dans le cache _freeze (versionné). Pour les rafraîchir en local :
