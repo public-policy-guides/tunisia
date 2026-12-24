@@ -170,11 +170,7 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   recensements, option (ii) tranchée par l'utilisateur le 24/12, marquée « interpolé » ; aucune extrapolation),
   `part_menages()`, troisième vue « En % des ménages » (décomptes de ménages de la Banque mondiale seulement ; les
   allocataires du ministère, individus ou familles, ne sont pas rapportés). Inventaire : ok fr et ar.
-- Reports (ménages) : (i) les décomptes de 2025 et 2026 (après le recensement de nov. 2024) n'ont pas de
-  dénominateur — QUESTION DE FOND à trancher : (α) rien (état actuel, aucune extrapolation) ; (β) prolonger au taux
-  2014-2024 (≈ 2,5 %/an), marqué « extrapolé » ; (γ) rapporter au recensement 2024 tel quel (sous-estime le
-  dénominateur, surestime la part d'environ 2,5 % par an). Reco : (β) marqué, cohérent avec l'interpolation déjà
-  admise ; (α) si l'on refuse toute valeur hors recensements. (ii) 1984 non lu (graphique du Bilan en image ; chercher
+- Reports (ménages) : (i) TRANCHÉ par l'utilisateur le 24/12 : AUCUNE EXTRAPOLATION (« on ne crée pas de données ») ; les décomptes de 2025-2026 restent sans dénominateur, ce qui n'est pas satisfaisant mais assumé ; ne pas rouvrir. (ii) 1984 non lu (graphique du Bilan en image ; chercher
   le volume du RGPH 1984). (iii) légendes des documents de la Banque mondiale en français dans la figure ar (déjà le
   cas des deux premières vues). (iv) ménages des enquêtes budget EBCNV non versés.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
