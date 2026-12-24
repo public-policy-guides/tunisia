@@ -12,7 +12,7 @@ la main si la source française change.
 
 Lancement, depuis la racine du dépôt :
 
-    uv run -q --no-project --with-editable ../../socle-socio-fiscal \
+    uv run -q --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_douane_tables.py
 
 DEUX SOURCES, COMME POUR LE DROIT DE CONSOMMATION. Les montants et les taux viennent des

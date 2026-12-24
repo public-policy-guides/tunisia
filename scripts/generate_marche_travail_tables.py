@@ -8,7 +8,7 @@ liens.ar.yml}`).
 
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins) :
 
-    uv run --no-project --with-editable ../../socle-socio-fiscal \
+    uv run --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_marche_travail_tables.py
 
 Écrit sur `socle.param_tables` (`history_table` par `tables_tn.tableau_evolution_datee`,

@@ -7,7 +7,7 @@ Fichier produit (le build du site n'exécute PAS ce script, il lit le fichier ve
 
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins) :
 
-    uv run -q --no-project --with-editable ../../socle-socio-fiscal \
+    uv run -q --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_circulaire_42_tables.py
 
 Exige openfisca-tunisia >= 0.157 : c'est la version qui verse l'indemnité familiale et

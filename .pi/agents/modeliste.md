@@ -5,7 +5,7 @@ model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
 ---
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu prépares les corrections du modèle OpenFisca qui alimente un dépôt-pays « repères »
 (`openfisca-<pays>`, ex. `openfisca-senegal`).
@@ -29,6 +29,11 @@ texte que personne n'a lu**.
 
 ## Méthode
 
+0. **Alignement modèle ↔ guide** (règle du 23/12/2026) : avant de verser une valeur, et de nouveau après,
+   lance `uv run --project <socle> ppg-align <a.b.c> --parameters <…/parameters> --guide <guide> --words <mots>
+   [--date AAAA-MM-JJ]`. Toute ligne `??` restante (guide ≠ modèle) est tranchée au texte et signalée dans
+   ton compte rendu (« modèle : … / guide : … », côté à corriger). Une valeur versée sans ce constat n'est pas
+   terminée.
 1. **Comprends la formule avant de toucher au paramètre** (beaucoup de constats sont des défauts de
    code déguisés en défauts de valeur).
 2. **Date et source** chaque valeur ; encode les **ruptures** comme de nouvelles dates d'effet

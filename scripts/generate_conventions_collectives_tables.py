@@ -6,7 +6,7 @@ Le build du site n'exécute PAS ce script : il lit les fichiers qu'il produit, v
 
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins) :
 
-    uv run -q --no-project --with-editable ../../socle-socio-fiscal \
+    uv run -q --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia \
         python scripts/generate_conventions_collectives_tables.py
 
