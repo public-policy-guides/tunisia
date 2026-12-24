@@ -163,6 +163,20 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   « de l'État » + « % » (rémunérations) ; (g) table de `depenses_sante` : libellés en dur en français (colonnes
   mixtes en ar) ; (h) acceptance locale : « actifs manquants » des pages générales, artefact d'un `_site` partiel
   (pages générales non rendues dans le worktree).
+- **24/12 (ter) — (b) FAIT, exemption de `fig_nc_beneficiaires` levée** : série `ins-menages-recensements`
+  (tunisia-data #196 : ménages aux RGPH 1975, 1994, 2004, 2014, 2024, toutes lectures, une retenue par recensement ;
+  écart 1994 signalé ; contrôle par les accroissements imprimés du Bilan 2024) ; socle #57 (« % des ménages » = part
+  d'une population de référence) ; tunisia #72 : `figtools.menages_annuels()` (interpolation géométrique entre
+  recensements, option (ii) tranchée par l'utilisateur le 24/12, marquée « interpolé » ; aucune extrapolation),
+  `part_menages()`, troisième vue « En % des ménages » (décomptes de ménages de la Banque mondiale seulement ; les
+  allocataires du ministère, individus ou familles, ne sont pas rapportés). Inventaire : ok fr et ar.
+- Reports (ménages) : (i) les décomptes de 2025 et 2026 (après le recensement de nov. 2024) n'ont pas de
+  dénominateur — QUESTION DE FOND à trancher : (α) rien (état actuel, aucune extrapolation) ; (β) prolonger au taux
+  2014-2024 (≈ 2,5 %/an), marqué « extrapolé » ; (γ) rapporter au recensement 2024 tel quel (sous-estime le
+  dénominateur, surestime la part d'environ 2,5 % par an). Reco : (β) marqué, cohérent avec l'interpolation déjà
+  admise ; (α) si l'on refuse toute valeur hors recensements. (ii) 1984 non lu (graphique du Bilan en image ; chercher
+  le volume du RGPH 1984). (iii) légendes des documents de la Banque mondiale en français dans la figure ar (déjà le
+  cas des deux premières vues). (iv) ménages des enquêtes budget EBCNV non versés.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
 D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
 
