@@ -6,19 +6,35 @@ Sources utilisées : corpus local `~/projets/PDFs-legislation-tunisie` (`jort_ca
 
 ## Synthèse
 
-| Ligne | Statut |
-|---|---|
-| 290 (articulation des minima) | partiellement résolu (12 bis ≠ 44 § II ; articulation non lue) |
-| 455 (NC sur art. 36 LF 2025) | **résolu** : NC n° 3/2025 |
-| 708, 810 (ii), 1806 (origine 60 %) | **résolu** : série 12 bis lue au JORT 1996-1998 ; reste le rattachement de 2017 |
-| 518 (inventaire notes barèmes) | **résolu** : 61 notes inventoriées (tableau) ; URL jibaya non vérifiées |
-| 562 (LF 2026 art. 56, éd. française) | **résolu** : pas d'édition française distincte au corpus |
-| 681 (art. 42) | **résolu** (consolidation DGI) ; JORT non relu |
-| 718 (contribution au budget de l'État) | **résolu par identification** : LFC 2014 art. 28-29 |
-| 1635 (États à régime privilégié) | **résolu** : décret 2014-3833, arrêté du 25 mars 2019 et modificatifs |
-| 1175 (a) (c) | partiellement résolu |
-| 1727 (CSS) | non instruit (budget) |
-| 154, 453, 941, 1144, 1207, 1222, 1254, 1273, 1277, 1285, 1315, 1343, 1421, 1442, 1538, 1591, 1593, 1893, 810 (i) | indécidable ou non instruit : voir blocs |
+| Ligne | Statut lot 1 | Statut lot 2 (24/12/2026) |
+|---|---|---|
+| 290 (articulation des minima) | partiellement résolu | non repris |
+| 455 (NC sur art. 36 LF 2025) | **résolu** : NC n° 3/2025 | — |
+| 708, 810 (ii), 1806 (origine 60 %) | **résolu** (reste 2017) | non repris |
+| 518 (inventaire notes barèmes) | **résolu** | — |
+| 562 (LF 2026 art. 56, éd. française) | **résolu** | — |
+| 681 (art. 42) | **résolu** (consolidation) | — |
+| 718 (contribution au budget de l'État) | **résolu par identification** | — |
+| 1635 (États à régime privilégié) | **résolu** | — |
+| 1315 (déduction sous 10 000 D) | vérifié (seuil) ; procédure indécidable | non repris |
+| 154 (contribution personnelle d'État) | non instruit | non instruit (OCR faisable) |
+| 453 (autres lectures de la réforme) | non instruit | non instruit |
+| 941/935 (annexes III, « chaque équipe ») | non instruit | indécidable (annexes absentes du code 1990 local) |
+| 1144/1135/1138 (produit du forfait) | non instruit | non instruit |
+| 1175/1169 (auto-entrepreneur) | partiel | **partiel** : aucun décret d'application au JORT 2020-2026 (texte intégral) |
+| 1207/1201 (intérêts courus, DL 2020-30) | indécidable | **partiel** : pas de règle transitoire ; lecture « au paiement » probable, non attestée |
+| 1222/1216 (revenus de placement 1969-1987) | non instruit | non instruit |
+| 1254/1273/1285 (rapports BCT) | non instruit | non instruit |
+| 1277/1271 (1re déduction CEA) | non instruit | **partiel** : texte lu ; revenus 1999 en droit (dépôts de fin décembre), 2000 en pratique ; NC 25/2000 absente |
+| 1343/1337 (contexte 2020-2021) | non instruit | non instruit |
+| 1421/1415 (population couverte) | non instruit | non instruit |
+| 1442/1436 (plafond 1 500 D) | indécidable | **partiel** : art. 30 lu (OCR) ; sous-plafond 1 000 D ; revenus 1992 probables |
+| 1538/1532 (plafond 50 000 D) | non instruit | **partiel** : art. 4 lu ; pas de clause d'application ; revenus 2011 probables |
+| 1591/1585 (FCP 2002) | à traiter côté modèle | **résolu** : LF 2002 art. 21 + NC 45/2002 ; ligne de tableau proposée |
+| 1593/1587 (SICAV, loi 2005-59) | partiel | **résolu** : NC 45/2002, loi 88-92 art. 21 ; coquille 2004 confirmée |
+| 1727/1722 (CSS LF 2025 et 2026) | non instruit | **résolu** : rien en LF 2025 ; LF 2026 art. 87 prolonge à 2026 |
+| 810 (i)/804 (art. 16 LF 2019) | non instruit | non instruit |
+| 1893/1888 (clés bibliographiques) | non instruit | **résolu** (existence) ; Zotero non contrôlé |
 
 ---
 
@@ -26,6 +42,10 @@ Sources utilisées : corpus local `~/projets/PDFs-legislation-tunisie` (`jort_ca
 - **Question** : tarifs manquants (avant 1962 ; LF 1967-1979 ; texte éventuel entre 1983 et 1986).
 - **Réponse** : **indécidable** dans le budget. Pistes : `jort_cache.db` filtré sur `titre like '%loi de finances%'` pour 1966-1979 (les fascicules 1960-1985 du corpus n'ont pas de couche texte exploitable → OCR requis, cf. TODO) ; code de la contribution personnelle d'État et des impôts cédulaires de 1959-1960 (non cherché).
 - **Statut** : non instruit (budget). **Proposition** : aucune insertion ; conserver le TODO.
+
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (budget, priorité basse). Faisabilité vérifiée : l'OCR `tesseract -l fra` à 300 dpi rend lisibles les fascicules JORT sans couche texte (essai concluant sur le JORT n° 90/1991, voir L. 1442) ; le dépouillement des LF 1967-1979 est donc possible, mais long (une loi de finances par an, sans index des pages).
+- **Proposition** : conserver le TODO.
 
 ## L. 290 — Articulation de l'art. 12 bis de la loi n° 89-114 et de l'art. 44 § II du code
 - **Réponse** : les deux dispositifs ne sont **pas** deux planchers de même nature. L'art. 12 bis de la loi n° 89-114 (loi de promulgation, hors code) fixe un minimum d'impôt exprimé en fraction de l'impôt théorique pour les contribuables qui utilisent des déductions/avantages (« sous réserve de… »). L'art. 44 § II du code est un minimum assis sur le chiffre d'affaires. Les notes communes rapprochent les deux sans les cumuler : la NC n° 3/2025 énumère « le minimum d'impôt calculé sur la base du chiffre d'affaires réalisé ou le minimum du minimum … ou le minimum d'impôt dû dans le cas de bénéfice d'avantages et d'exonérations fiscales prévu à l'article 12 bis », ce qui les traite comme des cas de minimum distincts. **L'ordre d'appréciation et le cumul ne sont pas établis par un texte lu** : indécidable en l'état.
@@ -37,6 +57,9 @@ Sources utilisées : corpus local `~/projets/PDFs-legislation-tunisie` (`jort_ca
 ## L. 453 — Autres lectures de la réforme du barème (doctrine, organisations internationales, UGTT/UTICA)
 - **Réponse** : non instruit (budget) ; relève du bibliographe (sources secondaires). Aucune affirmation produite.
 - **Statut** : non instruit. **Proposition** : aucune.
+
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (question de doctrine, hors priorité du lot 2). **Proposition** : conserver le TODO.
 
 ## L. 455 — Notes communes DGI sur l'art. 36 de la LF 2025
 - **Réponse** : **Note commune n° 3/2025**, « Commentaire des dispositions de l'article 36 de la loi n° 2024-48 du 09 décembre 2024 portant loi de finances pour l'année 2025, relatives à l'allègement de la charge fiscale des individus et au renforcement de l'équité fiscale » (fichier `Notes_Communes/Note_Commune_N03__…2024-48…`). Contenu lu : nouveau barème à huit tranches (0 % jusqu'à 5 000 D ; 15 % ; 25 % ; 30 % ; 33 % ; 36 % ; 38 % jusqu'à 70 000 D ; 40 % au-delà) en remplacement du barème en cinq tranches (0 / 26 / 28 / 32 / 35 %) ; « s'appliquent aux revenus réalisés à partir du 1er janvier 2025 ». Le résumé donne la justification administrative en une phrase : poursuite de la réforme fiscale, équité, progressivité, pouvoir d'achat des catégories à faible et moyen revenu. Il n'y a **pas** d'exposé détaillé au-delà de ce résumé ; l'exposé des motifs parlementaire reste à chercher (non fait).
@@ -92,6 +115,9 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 - **Proposition (à placer dans la section du plafonnement)** : « Le plafonnement a été posé par l'article 23 de la loi de finances pour 1997, qui soumet les personnes physiques bénéficiaires d'exonérations à un impôt minimum égal à 45 % de l'impôt dû sur le revenu global compte non tenu des exonérations [@loi96-113-lf1997, art. 23] ; l'article 62 de la loi de finances pour 1998 l'a relevé à 60 % à partir du 1er janvier 1999 (20 % pour les sociétés) [@loi97-88-lf1998, art. 62]. Il est redescendu à 45 % en 2017 [@loi-avantages-fiscaux-2017] et s'y trouve toujours en 2025 [@dgi-nc-3-2025]. » (Clés à créer. Préciser la phrase sur 2017 tant que l'art. 23 de la loi n° 2017-8 n'est pas relu.)
 - **Pour L. 810 (i), art. 16 LF 2019** : non instruit ; l'édition française du JORT n° 104/2018 n'est pas disponible (cf. TODO). Piste : lire le fascicule arabe à l'image.
 
+### Lot 2 (24/12/2026)
+- **L. 810 (i), art. 16 LF 2019** : non instruit (budget). L'édition arabe du JORT n° 104/2018 est à lire à l'image.
+
 ## L. 718 — « Contribution au budget de l'État » (barème en jours de salaire) dès 2014
 - **Réponse** : probable identification avec la **contribution conjoncturelle exceptionnelle de 2014**, instituée par l'art. 28 de la loi de finances complémentaire pour 2014 (loi n° 2014-54 du 19 août 2014) et dont l'art. 29 fixe les taux (NC n° 19/2014 : « articles 28 à 31 de la loi n° 2014-54 du 19 août 2014 » ; pour les salariés et pensionnés, un barème distinct, non lu). **Au titre de la seule année 2014** (déjà établi par le chapitre, § encadré « Deux articles de la même loi »). Un paramétrage à partir de 2014 « sans référence » ne correspond donc pas à un dispositif permanent. Détails du barème « en jours de salaire » **non lus** dans la NC n° 19/2014 (non instruit).
 - **Référence** : LFC 2014 = loi n° 2014-54 du 19 août 2014, art. 28-29 ; NC DGI n° 19/2014.
@@ -102,9 +128,16 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 - **Réponse** : non instruit (budget). Pistes : décret d'application du code de 1990 (non identifié), note commune de 1990-1991 (non dans le corpus Notes_Communes ?), Code 1990 `markdown_output/Code_de_lIRPP_et_IS_1990.md` annexe III.
 - **Statut** : non instruit. **Proposition** : aucune.
 
+### Lot 2 (24/12/2026)
+- **Constat** : `markdown_output/Code_de_lIRPP_et_IS_1990.md` ne reproduit pas les annexes III. On y trouve le mot « équipes » une seule fois, à l'article sur l'amortissement (coefficient 1,5 pour le matériel « fonctionnant à deux équipes », 2 à trois équipes ; lignes 303-304 du fichier). Ce sens (équipe = poste de travail) est un indice, **pas une preuve**, pour « chaque équipe » des cafetiers. Le décret d'application et la doctrine de 1990 n'ont pas été cherchés.
+- **Statut** : indécidable avec les sources lues. **Proposition** : conserver le TODO ; ajouter éventuellement « (le code emploie ailleurs “équipe” au sens de poste de travail, art. sur l'amortissement) » seulement après lecture des annexes au JORT de 1989.
+
 ## L. 1144 — Produit de l'impôt forfaitaire après 2013
 - **Réponse** : non instruit (budget). Les fichiers indiqués par le TODO (`tunisia-data/data/raw/minfinances/reforme_fiscale_2013_2014/`) sont à relire à l'image.
 - **Statut** : non instruit.
+
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (budget). Les fichiers de `tunisia-data/data/raw/minfinances/reforme_fiscale_2013_2014/` restent à relire à l'image. **Proposition** : conserver les TODO 1135/1138/1144.
 
 ## L. 1175 — Auto-entrepreneur
 - (a) Décret-loi n° 2020-33 du 10 juin 2020 « relatif au régime du *mubādir dhātī* (auto-entrepreneur) » : **JORT n° 54 du 10 juin 2020, pp. 1417-1420**, vérifié au catalogue (titre arabe : مرسوم من رئيس الحكومة عدد 33 لسنة 2020 المتعلق بنظام المبادر الذاتي). Les décrets gouvernementaux d'application (liste des activités, art. 2 ; plateforme, art. 3) ne sont **pas retrouvés** par recherche au catalogue (titres arabes ; essais : « المبادر الذاتي », « auto-entrepreneur », « initiative personnelle ») ; **indécidable** dans le budget. Attention : le catalogue renvoie aussi un « décret gouvernemental n° 2020-33 du 17 janvier 2020 » (JORT n° 6, pp. 305-306), **sans rapport** — homonymie à ne pas confondre.
@@ -114,21 +147,52 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 - **Statut** : (a) texte fondateur vérifié, décrets d'application indécidables ; (b) (d) non instruits.
 - **Proposition** : conserver la citation du décret-loi avec « JORT n° 54 du 10 juin 2020, pp. 1417-1420, édition arabe ».
 
+### Lot 2 (24/12/2026)
+- **(a) et (b) : recherche en texte intégral.** Dans `jort_texte.db`, tous les fascicules 2020-2026 sont extraits (statut `ok` : 130 à 159 fascicules par an et par langue). On y a cherché « المبادر الذاتي », « المبادرين الذاتيين », « auto-entrepreneur », « الإبداع الرقمي » et « créativité digitale/numérique ». Les seuls textes trouvés sont les suivants :
+  - JORT n° 54/2020 : le décret-loi n° 2020-33 lui-même ;
+  - JORT n° 141/2022 : LF 2023 (décret-loi n° 2022-79), art. 52 à 54, pp. 4071-4073. Le catalogue les décrit comme des modifications du régime de l'auto-entrepreneur ; elles n'ont pas été lues ;
+  - JORT n° 149/2024 : LF 2025, art. 67, p. 6448.
+
+  **Aucun décret d'application n'a été trouvé** : ni la liste des activités (art. 2), ni la plateforme (art. 3), ni la liste des services de la créativité digitale (LF 2025, art. 67 § 2). Ce résultat ne prouve pas l'absence de décret : l'extraction du texte arabe est parfois défectueuse (cf. JORT n° 104/2018).
+- **Statut** : partiel. Le texte fondateur et ses modificatifs sont identifiés. Les décrets d'application sont introuvables au JORT 2020-2026, et leur absence n'est pas établie.
+- **Texte proposé** (remplace les points a et b du TODO) : « Les décrets prévus aux articles 2 et 3 du décret-loi n° 2020-33, et celui que prévoit l'article 67 § 2 de la loi de finances pour 2025, n'ont pas été retrouvés au Journal officiel (recherche en texte intégral des fascicules 2020-2026). » Point (d), les chiffres d'adhésion : non instruit.
+
 ## L. 1207 — Intérêts courus avant le 10 juin 2020 et payés après (décret-loi n° 2020-30)
 - **Réponse** : non résolu. Recherche de « 2020-30 » au catalogue : le décret-loi n° 2020-30 n'est pas retrouvé sous ce numéro (autres textes de 2020 renvoyés, sans rapport) ; aucune NC propre au corpus (déjà constaté par le TODO). **Indécidable** : pas de règle de droit transitoire lue.
 - **Statut** : indécidable. **Proposition** : conserver le TODO ; ne pas écrire de règle.
+
+### Lot 2 (24/12/2026)
+- **Texte** : décret-loi n° 2020-30 du 10 juin 2020, JORT n° 54 du 10 juin 2020. Le catalogue (`jort_cache.db`, recid 144371) lui donne les pp. **1407-1413**. Le chapitre cite pourtant l'art. 17 en p. 1414 : **page à contrôler à l'image**. D'après le chapitre (art. 17), le texte entre en vigueur dès sa publication. Aucune disposition transitoire sur les intérêts courus n'a été lue.
+- **Doctrine** : aucune note commune sur l'art. 12 dans le corpus local (une seule NC de 2020 hors barèmes). Recherche web sur jibaya.tn sans résultat probant.
+- **Indices de rang 3, non opposables** : selon Tustex (« un nouveau décret-loi modifie la fiscalité des intérêts sur les dépôts à terme »), la retenue s'opère « au moment du paiement des intérêts ». Selon Espace Manager (« Présentation, analyse et commentaires des dispositions de l'article 12… »), les dépôts conclus auparavant sont « rétroactivement concernés ».
+- **Lecture probable, non attestée** : la retenue à la source naît au paiement. Les intérêts payés à partir du 10 juin 2020 seraient donc soumis à 35 %, y compris pour la part courue avant cette date. Aucune note commune ne le confirme.
+- **Statut** : partiel (aucune règle transitoire lue ; la lecture repose sur le principe de la retenue au paiement et sur la presse spécialisée).
+- **Texte proposé** : « Le décret-loi ne comporte pas de disposition transitoire et entre en vigueur dès sa publication (art. 17) ; la retenue s'opérant lors du paiement, les intérêts payés à partir du 10 juin 2020 y sont soumis, même pour la part courue auparavant — lecture retenue par la presse spécialisée, qu'aucune note commune de la DGI consultée ne confirme. »
 
 ## L. 1222 — Revenus de placement 1969-1987 et contexte de 1989-1990
 - **Réponse** : non instruit (budget). Pistes : LF 1983 art. 24 (loi n° 82-91), LF 1984 art. 24, loi n° 87-48 ; fascicules JORT 1982-1987 sans couche texte (OCR).
 - **Statut** : non instruit.
 
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (budget). L'OCR est faisable (cf. L. 1442) : LF 1983 (loi n° 82-91), art. 24 ; LF 1984, art. 24 ; loi n° 87-48. **Proposition** : conserver le TODO.
+
 ## L. 1254 / 1273 / 1285 — Pages imprimées des rapports annuels BCT 1992, 2000 ; contexte 2004
 - **Réponse** : non instruit (budget). Fichiers `RA_fr_1992.pdf` (pp. 135 et 137 du fichier) : la page imprimée se lit sur le fichier, non fait. Rapport annuel 2004 de la BCT non récupéré (adresse au catalogue `sources/bct-archives-urls.csv`).
 - **Statut** : non instruit. Tâche mécanique (consultation de fichiers) à confier au documentaliste.
 
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (budget). Tâche mécanique, toujours à confier au documentaliste. **Proposition** : conserver les TODO.
+
 ## L. 1277 — Année de revenus de la première déduction (loi n° 99-92, comptes épargne en actions)
 - **Réponse** : non instruit. Le fascicule LF 1999 (loi n° 98-111) et la loi n° 99-92 sont au corpus (`PDFs/JORT/1999/fr/…`) ; extraction non tentée.
 - **Statut** : non instruit.
+
+### Lot 2 (24/12/2026)
+- **Texte lu** : loi n° 99-92 du 17 août 1999 relative à la relance du marché financier, **art. 4**, JORT n° 67 du 20 août 1999, **p. 1462**. Lecture par `pdftotext` ; la police est chiffrée par un décalage de 29 caractères, décodé. L'art. 4 ajoute à l'art. 39 un § VIII : sont déductibles les sommes déposées en « comptes épargne en actions », « dans la limite de 50 % du montant déposé au cours de l'exercice concerné par la réduction », plafonnées à **5 000 dinars par an**. Conditions : comptabilité pour les commerçants et les professions non commerciales, certificat de dépôt, non-retrait pendant 5 ans à compter du 1er janvier de l'année qui suit le dépôt. Les conditions d'ouverture et de gestion des comptes sont « fixées par décret ».
+- **La loi n'a pas de clause d'application** (art. 1 à 7 lus ; l'avis de note n'indique que l'adoption du 29 juillet 1999). Le décret prévu est le **décret n° 99-2773 du 13 décembre 1999**, JORT n° 102 du 21 décembre 1999, pp. 2667-2668 (catalogue).
+- **Conséquence** : en droit, la déduction vaut pour les dépôts de l'année. Mais aucun compte ne pouvait être ouvert avant le décret, publié le 21 décembre 1999. En 1999, seuls les dépôts des tout derniers jours de décembre étaient donc possibles ; en pratique, la première année pleine est 2000. La NC n° 25/2000, qui commente la loi n° 99-92 (citée par la NC n° 14/2002, l. 15), trancherait la question ; elle est **absente du corpus local**.
+- **Statut** : partiel (texte et décret lus ; doctrine non lue).
+- **Texte proposé** : « La déduction porte sur les sommes déposées au cours de l'année [@loi-99-92-relance-marche-financier, art. 4, p. 1462] ; les comptes n'ont toutefois pu être ouverts qu'après le décret du 13 décembre 1999 qui en fixe les conditions [@decret99-2773-cea], publié le 21 décembre : les revenus de 1999 n'ont pu en bénéficier que pour des dépôts des derniers jours de l'année, et l'année 2000 est la première année pleine. »
 
 ## L. 1315 — Modalités de la déduction/restitution sous 10 000 D (dividendes, 2014)
 - **Réponse** : la NC n° 3/2015 (« loi n° 2014-59 du 26 décembre 2014 portant loi de finances pour 2015 », fichier `Note_Commune_numéro 3 … 2014-59 …`) énonce : retenue à la source de 10 % sur les bénéfices distribués ; pour les personnes physiques résidentes et non résidentes, « la retenue à la source susvisée est déductible de l'impôt sur le revenu annuel ou est restituable, et ce, si leurs revenus distribués ne dépassent pas **10 000 dinars annuellement** » — seuil **annuel**. L'option, la déclaration et la procédure ne sont pas décrites (confirme le TODO). La même note cite, pour les paradis fiscaux, la liste « annexée au décret n° 2014-3833 du 3 octobre 2014 » (25 %).
@@ -138,24 +202,81 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 ## L. 1343 — Contexte 2020-2021 (exposés des motifs, BCT)
 - **Réponse** : non instruit. **Statut** : non instruit.
 
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (question de contexte, hors priorité). **Proposition** : conserver le TODO.
+
 ## L. 1421 — Population couverte (nombre de bénéficiaires)
 - **Réponse** : non instruit (statistiques DGI, CMF, FTUSA, BCT). **Statut** : non instruit ; probablement à classer « donnée non publiée » si rien n'est trouvé.
+
+### Lot 2 (24/12/2026)
+- **Statut** : non instruit (hors priorité). **Proposition** : conserver le TODO.
 
 ## L. 1442 — Année de revenus du premier plafond de 1 500 D (LF 1992, art. 30)
 - **Réponse** : indécidable en l'état. Le fascicule `PDFs/JORT/1991/fr/Jo09091.pdf` (loi n° 91-98 du 31 décembre 1991, JORT n° 90) est sans couche texte (extraction vide) ; OCR non fait. Sans article final de date d'application, la règle générale (loi exécutoire le 2 janvier 1992) laisse ouvert 1991/1992 ; la lecture du code consolidé 1990 ne tranche pas. À instruire par OCR de l'art. 30 et recherche d'une note commune de 1992.
 - **Statut** : indécidable (OCR requis).
 
+### Lot 2 (24/12/2026)
+- **Texte lu (OCR)** : LF 1992 (loi n° 91-98 du 31 décembre 1991), **art. 30**, JORT n° 90 du 31 décembre 1991, **p. 2084** (page 4 du fichier `PDFs/JORT/1991/fr/Jo09091.pdf` ; OCR `tesseract -l fra` à 300 dpi, lisible). L'article remplace le § 7 de l'art. 38 (intérêts de l'épargne-logement) et le § I de l'art. 39 du code. Sont désormais déductibles « les intérêts perçus par le contribuable **au cours de l'année** » :
+  - au titre des comptes spéciaux d'épargne (banques, CENT, Caisse d'épargne nationale de Tunisie) ;
+  - ou au titre des emprunts obligataires « **émis à partir du 1er janvier 1992** » ;
+  - dans la limite d'un montant annuel de **1 500 dinars**, dont **au plus 1 000 dinars** pour les intérêts des comptes spéciaux d'épargne. Ce sous-plafond n'est pas mentionné dans le chapitre.
+- **Clause d'application** : aucune. Les pages 2082-2091 (texte de la loi) ont été passées à l'OCR. On y a cherché « à partir du », « revenus réalisés », « au titre de l'année » et « application » : la seule date d'effet trouvée est celle de l'émission des obligations.
+- **Deux lectures** :
+  1. Revenus de 1991, déclarés en 1992 sous la loi alors exécutoire.
+  2. Revenus de 1992. Cette lecture est plus cohérente avec le texte : intérêts « perçus au cours de l'année », obligations émises à partir du 1er janvier 1992. Elle suit aussi la convention du chapitre, qui rattache une LF de l'année N aux revenus de N.
+
+  Aucune note commune de 1992 n'est au corpus (le corpus Notes_Communes commence vers 2000).
+- **Statut** : partiel. Texte lu. La lecture « revenus 1992 » est probable, non attestée par la doctrine.
+- **Texte proposé** : « La loi de finances pour 1992 plafonne la déduction des intérêts perçus au cours de l'année à 1 500 dinars, dont 1 000 dinars au plus pour les comptes spéciaux d'épargne, les obligations n'étant concernées que si elles sont émises à partir du 1er janvier 1992 [@loi91-98-lf1992, art. 30, p. 2084] ; faute d'article de date d'application, le plafond est rattaché ici aux revenus de 1992, ce qu'aucune note commune retrouvée ne confirme. »
+
 ## L. 1538 — Année de revenus du plafond de 50 000 D (décret-loi n° 2011-28, art. 4)
 - **Réponse** : non instruit en profondeur. Le texte consolidé 2019 de l'art. 39 bis (code) porte « dans la limite de 50 000 dinars par an » (comptes épargne pour l'investissement) ; le TODO vise le plafond du compte épargne en actions. Aucune NC de 2011 n'a été lue.
 - **Statut** : non instruit.
+
+### Lot 2 (24/12/2026)
+- **Texte lu** : décret-loi n° 2011-28 du 18 avril 2011, **art. 4**, JORT n° 27 du 19 avril 2011, **p. 487** (`pdftotext`, édition française). L'article relève à 50 000 dinars le montant de « 20.000 dinars » prévu au § VIII de l'art. 39 (comptes épargne en actions). L'édition française imprime « 50.0000 dinars » : **coquille**, à vérifier sur l'édition arabe.
+- **Clause d'application** : aucune pour l'art. 4. Seuls portent une date l'art. 1 (montants libérés jusqu'au 31/12/2012), les art. 9 et 13, et l'art. 15 (art. 5 et 6 jusqu'au 31/12/2011). L'art. 16 renvoie à la publication au JORT.
+- **Doctrine** : aucune note commune sur le décret-loi n° 2011-28 au corpus (recherche de « 2011-28 » dans Notes_Communes : rien) ; pas d'aide-mémoire 2011 au corpus. Le précédent de la NC n° 16/2004 (`dgi-nc-16-2004` : revenus 2003 pour le plafond de 20 000 D) ne transpose pas : il repose sur une clause expresse (LF 2004, art. 105). Le code consolidé 2019 de la DGI porte « dans la limite de 50.000 dinars par an (Modifié … Art 4 du décret-loi n° 2011-28 du 18/04/2011 …) ».
+- **Deux lectures** :
+  1. Dépôts de toute l'année 2011, c'est-à-dire les revenus 2011 déclarés en 2012. Le plafond est annuel et s'apprécie à la clôture de l'année.
+  2. Seuls les dépôts postérieurs à l'entrée en vigueur (25 avril 2011).
+
+  Aucun texte lu ne tranche.
+- **Statut** : partiel. Texte lu. Année de rattachement indécidable ; la lecture (1), revenus 2011, est probable.
+- **Texte proposé** : « Le décret-loi n° 2011-28 porte le plafond à 50 000 dinars par an [@decret-loi-2011-28, art. 4, p. 487] sans fixer de date d'application ; le plafond étant annuel, il est rattaché ici aux revenus de 2011, ce qu'aucune note commune retrouvée ne précise. »
 
 ## L. 1591 — Extension 2002 aux FCP en valeurs mobilières (LF 2002, art. 21 à 28)
 - **Réponse** : relève du modèle/tableau engendré (ajout d'une ligne), non de la recherche ; la source (loi n° 2001-123, JORT n° 104 du 28 décembre 2001) est au corpus (`PDFs/JORT/2001/fr/Jo1042001.pdf`, texte extractible). Pas de recherche additionnelle utile.
 - **Statut** : à traiter côté modèle ; référence vérifiée au catalogue.
 
+### Lot 2 (24/12/2026)
+- **Texte lu** : LF 2002 (loi n° 2001-123), **art. 21**, JORT n° 104 du 28 décembre 2001, **p. 4252**. L'article ajoute à l'art. 52-II-2 « les revenus de capitaux mobiliers réalisés par le fonds commun de placement en valeurs mobilières prévu par la loi n° 2001-83 » : retenue à la source **définitive**, « le reste sans changement ». Les art. 22 à 28 (pp. 4252-4253) traitent les revenus des parts comme des revenus distribués et règlent le régime des fonds communs de créances. La **NC n° 45/2002** (`dgi-nc-45-2002`) précise que cette retenue est « définitive et libératoire au taux de 20 % » (art. 21).
+- **Régime antérieur** : loi n° 92-107 du 16 novembre 1992, **art. 21 B**, JORT n° 78 du 20 novembre 1992, p. 1513 (OCR). Les sommes attribuées par le fonds ne supportaient aucun impôt. Les revenus de capitaux mobiliers du fonds étaient imposés au nom des copropriétaires, avec imputation de la retenue, et le gérant pouvait opter pour une retenue libératoire de 20 %. Ce régime a été abrogé par la loi n° 2001-83, art. 2 (NC n° 45/2002).
+- **Statut** : résolu (référence et contenu). La date d'effet n'est pas lue : pas d'article d'application relevé dans la LF 2002 pour l'art. 21, et la NC n° 45/2002 n'en donne pas. Retenir provisoirement l'exécution de la LF.
+- **Ligne proposée pour le tableau `irpp_epargne_fonds`** : « 2002 (LF ; date d'effet non relue) | loi n° 2001-123, LF 2002 [@loi2001-123-lf2002, art. 21, p. 4252 ; @dgi-nc-45-2002] | 52-II-2 étendu aux revenus de capitaux mobiliers des fonds communs de placement en valeurs mobilières : retenue définitive et libératoire de 20 % (auparavant : imposition au nom des copropriétaires ou option du gérant pour 20 % libératoire, loi n° 92-107, art. 21 B) | extension ». Le versement dans l'arbre des paramètres reste à faire côté modèle.
+
 ## L. 1593 — Régime antérieur des SICAV ; date d'effet de la loi n° 2005-59
 - **Réponse** : non instruit. La loi n° 2001-83 abroge le titre II de la loi n° 88-92 et le titre premier de la loi n° 92-107 (déjà lu par le chapitre) ; ces deux lois sont au catalogue mais non lues ici. La date du 26 juillet 2005 pour la loi n° 2005-59 reste à confirmer sur l'édition arabe du JORT n° 57 (« 21 juillet 2005 » contre « 21 juillet 2004 » en français : la loi étant du 18 juillet 2005, la date « 2004 » de l'édition française est une coquille évidente — argument tiré de la date de la loi elle-même, à ne retenir qu'après contrôle à l'image).
 - **Statut** : partiel (argument de cohérence), non vérifié.
+
+### Lot 2 (24/12/2026)
+- **Régime antérieur des SICAV : résolu.** La NC n° 45/2002 (`dgi-nc-45-2002`) décrit le « régime en vigueur au 31 décembre 2001 » :
+  - les SICAV sont exonérées de l'IS (art. 46 du code) ;
+  - leurs revenus de capitaux mobiliers supportent une retenue libératoire de 20 % (art. 52) ;
+  - la LF 2002 n'y apporte « aucune modification ».
+
+  La LF 2002, **art. 94** (JORT n° 104/2001, **p. 4260**), remplace dans l'art. 46 § 9 le renvoi « sociétés d'investissement à capital variable prévues par la loi n° 88-92 du 2 août 1988 » par un renvoi à la loi n° 2001-83.
+- **Origine (OCR)** : loi n° 88-92 du 2 août 1988, **titre III « Les avantages fiscaux et financiers », art. 21**, JORT n° 52 du 2 août 1988, p. 1105. Les « sociétés d'investissement » sont exonérées notamment :
+  - des droits sur les actes de constitution et de variation du capital ;
+  - de l'impôt sur les bénéfices des sociétés ;
+  - de l'impôt sur les revenus des valeurs mobilières qu'elles détiennent et de celui dû sur les bénéfices qu'elles distribuent ;
+  - de la taxe sur les établissements, de la contribution de solidarité, de la TFP et de la contribution au FOPROLOS.
+
+  L'art. 22 accorde un dégrèvement pour les souscriptions.
+- **Correction de prémisse** : le titre II de la loi n° 88-92, que la loi n° 2001-83 (art. 2) abroge, est « Les sociétés d'investissement à capital variable » (art. 10 à 20 : organisation). Ce n'est pas le titre fiscal. Le titre III n'est pas visé par l'abrogation rapportée dans le TODO. Sa portée pour les SICAV après 2001 n'est pas établie par un texte lu.
+- **Loi n° 2005-59** : la mention de dépôt de l'édition arabe (dernière page de `Ja0572005.pdf`, OCR `-l ara`) porte « 21 juillet 2005 ». L'édition française (`jort_texte.db`) imprime « 21 juillet 2004 » : coquille confirmée. La date d'effet du 26 juillet 2005 est cohérente avec la règle d'exécution cinq jours après le dépôt (règle non relue ici).
+- **Statut** : résolu.
+- **Texte proposé** (remplace le TODO) : « Jusqu'en 2001, les SICAV sont exonérées de l'impôt sur les sociétés (article 46 § 9 du code, qui renvoyait à la loi n° 88-92) et leurs revenus de capitaux mobiliers supportent une retenue libératoire de 20 % ; la loi de finances pour 2002 n'y change rien et se borne à mettre le renvoi à jour (art. 94) [@dgi-nc-45-2002 ; @loi2001-123-lf2002, art. 94, p. 4260]. L'exonération remonte à l'article 21 de la loi n° 88-92 (titre III), que la loi n° 2001-83 n'abroge pas. » Clé à créer : loi n° 88-92 (et loi n° 92-107 pour L. 1591).
 
 ## L. 1635 — Liste des États à régime fiscal privilégié
 - **Réponse (chaîne de textes, catalogue JORT)** :
@@ -171,6 +292,18 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 - **Réponse** : non instruit (budget). Piste : NC DGI sur la LF 2025 et la LF 2026 (arts relatifs à la contribution sociale de solidarité) ; texte arabe de la loi n° 2025-17 à lire à l'image.
 - **Statut** : non instruit.
 
+### Lot 2 (24/12/2026)
+- **LF 2025 (loi n° 2024-48)** : recherche en texte intégral du JORT n° 149/2024 (édition française). La « contribution sociale de solidarité » n'y figure qu'à l'art. 37 §§ 10-11 (IS, taux de 40 % ou 35 %, pp. du fichier 13-14). **Aucune disposition sur la CSS des personnes physiques**, et la NC n° 3/2025 n'en parle pas. Le « maintien opéré par la LF 2025 » visé par le TODO n'existe donc pas dans le texte lu. Il était inutile : la NC n° 1/2023 confirme que la LF 2023 (art. 22) couvre déjà les revenus dont la déclaration échoit en 2023, 2024 et 2025, et pour les salariés et pensionnés, les sommes payées du 1er janvier 2023 à la fin de 2025.
+- **LF 2026 (loi n° 2025-17)**, **art. 87** « مواصلة تطبيق الأحكام الاستثنائية للمساهمة الاجتماعية التضامنية » (poursuite des dispositions exceptionnelles de la CSS), JORT n° 148 du 12 décembre 2025, **pp. 4253-4254**, édition arabe seule (lue sur la couche texte de `jort_texte.db`).
+  - Le § 1 porte sur l'IS : bénéfices dont la déclaration échoit de 2023 à 2026.
+  - Le § 2 modifie l'alinéa 3 du § 7 de l'art. 53 de la LF 2018. Le régime d'exception (demi-point et dispense) s'applique aux revenus « dont la déclaration échoit au cours des années **2023 à 2026** », par dérogation au premier tiret du § 2 de l'art. 53.
+- **État du droit** :
+  - Revenus 2025, déclarés en 2026 : demi-point.
+  - Revenus 2026, déclarés en 2027 : retour à la majoration d'un point (art. 53 § 2), sauf nouveau texte.
+  - Non établi : le sort des retenues sur les salaires et pensions **payés en 2026**. L'art. 87 ne vise que l'échéance de déclaration, et aucune note commune de 2026 ne le commente au corpus.
+- **Statut** : résolu (texte lu) ; page à confirmer à l'image ; retenues 2026 sur salaires non établies.
+- **Texte proposé** : « La loi de finances pour 2025 ne modifie pas la contribution des personnes physiques ; celle pour 2026 prolonge le demi-point et la dispense aux revenus dont la déclaration échoit en 2026 [@lf-2026, art. 87, pp. 4253-4254, édition arabe]. Pour les revenus de 2026, déclarés en 2027, la majoration d'un point s'applique de nouveau, sauf texte nouveau. »
+
 ## L. 1806 — Tableau des réformes : textes absents
 - **Réponse** : une partie est résolue par le bloc « art. 12 bis » ci-dessus (origine du taux de 60 % : loi n° 97-88, art. 62, effet 1er janvier 1999 ; **le taux initial de 45 % : loi n° 96-113, art. 23**). Les autres lignes (art. 61 et 76 LF 1998 ; art. 71 LF 2002 ; art. 42 LF 2011 ; travailleuses agricoles) : non instruites ; le PDF de la LF 1998 (`PDFs/JORT/1997/fr/Jo10497.pdf`) est extractible et permet de lire les art. 61 et 76 (page 2440 environ pour l'art. 62, donc les art. 61 et 76 voisins).
 - **Statut** : partiel.
@@ -179,7 +312,35 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 - **Réponse** : relève du bibliographe (Zotero). Clés proposées par la présente note : `loi96-113-lf1997` (loi n° 96-113 du 30 décembre 1996, JORT n° 105 du 31 décembre 1996), `loi97-88-lf1998` (loi n° 97-88 du 29 décembre 1997, JORT n° 104 du 30 décembre 1997), `dgi-nc-3-2025`, `dgi-nc-3-2015`, `dgi-nc-2-2018`. Leur existence au fonds commun n'a pas été contrôlée.
 - **Statut** : non instruit.
 
+### Lot 2 (24/12/2026)
+- **Contrôle d'existence** : le livre « fiscalité » déclare comme bibliographies `references.json`, `../references.json` et `../references.bib` (`site/fr/fiscalite/_quarto.yml`, l. 40). Toutes les clés citées hors commentaires dans `_impot_revenu.qmd` se résolvent dans `site/fr/fiscalite/references.json` ∪ `site/fr/references.json` (0 clé manquante ; contrôle par script). Les vingt clés « provisoires » existent donc ; leur présence dans Zotero (groupe 6529669) n'a pas été contrôlée. `docs/notes/biblio-a-rapatrier.md`, cité par le TODO, **est absent du worktree**.
+- **Clés du lot 1 à ne pas créer** : `loi96-113-lf1997` et `loi97-88-lf1998` font double emploi avec `lf-1997` (loi n° 96-113) et `lf-1998` (loi n° 97-88), qui existent déjà.
+- **Clés existantes pour le lot 2** : `loi91-98-lf1992`, `loi-99-92-relance-marche-financier`, `decret99-2773-cea`, `decret-loi-2011-28`, `loi2001-123-lf2002`, `dgi-nc-45-2002`, `loi2005-59-fonds-amorcage`, `decret-loi-2020-30`, `decretloi2020-33`, `lf-2023`, `lf-2025`, `lf-2026`, `dgi-nc-16-2004`.
+- **Clés à créer** : loi n° 88-92 du 2 août 1988 (sociétés d'investissement) ; loi n° 92-107 du 16 novembre 1992 ; NC n° 1/2023.
+- **Statut** : résolu (existence) ; Zotero non contrôlé.
+
 ---
+
+## Reports et lacunes du lot 2 (24/12/2026)
+**Reports** :
+- non repris dans le lot 2 : 154, 453, 1144, 1222, 1254/1273/1285, 1343, 1421, 810 (i) ;
+- NC n° 25/2000 (loi n° 99-92), à chercher sur jibaya.tn ;
+- édition arabe du décret-loi n° 2011-28 (coquille « 50.0000 ») ;
+- page de l'art. 17 du décret-loi n° 2020-30 (catalogue pp. 1407-1413 ; le chapitre cite p. 1414) ;
+- date d'effet de l'art. 21 LF 2002 ;
+- art. 52 à 54 LF 2023 (auto-entrepreneur), non lus ;
+- retenue CSS sur les salaires payés en 2026 ;
+- contrôle à l'image des pp. 4253-4254 du JORT n° 148/2025 ;
+- présence des clés dans Zotero.
+
+**Lacunes** :
+- notes communes antérieures à 2000 absentes du corpus (1992, 1999-2000) ;
+- aucune NC sur le décret-loi n° 2011-28, ni sur l'art. 12 du décret-loi n° 2020-30, ni sur l'art. 87 LF 2026 ;
+- aide-mémoire fiscal 2011 absent ;
+- annexes III du code de 1990 absentes de `Code_de_lIRPP_et_IS_1990.md` ;
+- décrets d'application de l'auto-entrepreneur introuvables ;
+- `docs/notes/biblio-a-rapatrier.md` absent du worktree ;
+- clés à créer : loi n° 88-92, loi n° 92-107, NC n° 1/2023.
 
 ## Reports et lacunes (pour versement au backlog `docs/notes/backlog-irpp.md`)
 **Reports** : OCR de LF 1991 (JORT n° 90/1991) pour l'art. 30 (1 500 D) ; lecture à l'image des pages 2579 (loi 96-113) et 2440 (loi 97-88) ; art. 23 de la loi n° 2017-8 et exercice de rattachement ; art. 16 LF 2019 (arabe, JORT n° 104/2018) ; barème « en jours » de la contribution 2014 (NC n° 19/2014) ; décrets d'application auto-entrepreneur ; décret-loi n° 2020-30 ; art. 61 et 76 LF 1998 (PDF extractible) ; rapports BCT 1992, 2000, 2004 ; NC sur LF 2025-2026 relatives à la CSS.

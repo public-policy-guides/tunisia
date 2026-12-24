@@ -174,7 +174,7 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   le volume du RGPH 1984). (iii) légendes des documents de la Banque mondiale en français dans la figure ar (déjà le
   cas des deux premières vues). (iv) ménages des enquêtes budget EBCNV non versés.
 5. **Rapports et études** — EN ATTENTE des fiches eco-*.md.
-D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; résolution IRPP lot 2 et intégration dans `_impot_revenu.qmd` à faire.
+D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalité », 22/12) ; IRPP lots 1 et 2 résolus et intégrés dans `_impot_revenu.qmd` fr+ar (24/12) ; reports dans `backlog-irpp.md` (« TODO source… lots 1 et 2 »).
 
 ## Reports et lacunes (versés par les sous-agents)
 
@@ -214,7 +214,7 @@ D. **TODO fiscalite** : triage fait ; notes livrées (PR « notes TODO fiscalit�
 
 ### Sources TODO IRPP, lot 1 (2026-12-20) — `docs/notes/resolution-todo-irpp.md`
 - Résolus : L. 455, 518, 562, 681, 708/810/1806 (plafonnement art. 12 bis loi 89-114 : 45 % LF 1997, 60 % dès 1999, 45 % en 2017),
-  718, 1315, 1635. Partiels/indécidables : 154, 290, 1175, 1207, 1442 (OCR), 1593. Lot 2 lancé sur les non instruits.
+  718, 1315, 1635. Partiels/indécidables : 154, 290, 1175, 1207, 1442 (OCR), 1593. Lot 2 fait le 24/12 (même note), intégré ; reports dans `backlog-irpp.md`.
 - **Modèle openfisca-tunisia** : paramètre du plafonnement « 45 % à partir de 2020 » probablement faux (45 % dès 2017),
   à corriger par le modéliste APRÈS vérification de la loi 2017-8 art. 23.
 - À intégrer dans `_impot_revenu.qmd` après la fin de l'agent tableaux-fiscalite (éviter les éditions concurrentes).
