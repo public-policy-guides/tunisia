@@ -10339,3 +10339,64 @@
     للسكان والسكنى لسنة 2024 ولم تُراجَع هنا. قيمة الحسابات القومية للسنوات 2021-2023
     تساوي معدّل تقديرَي غرة جانفي المحيطَين بالسنة. توجد مراجعات بين النشريات (2024:
     11 972,2 ثم 11 958,9 ألف).'
+- id: ins-menages-recensements
+  titre: 'Nombre de ménages aux recensements généraux de la population et de l''habitat
+    (INS) : 1975, 1994, 2004, 2014 et 2024 — toutes lectures'
+  sources:
+  - ins-rgph-2004-vol1
+  - ins-rgph-2014-chiffres
+  - ins-rgph-2014-vol1
+  - ins-rgph-2024-bilan-demographique
+  build: uv run python scripts/build_ins_menages_recensements.py
+  raw:
+  - data/raw/ins-publications/recensements
+  output: data/processed/ins-publications/menages_recensements.csv
+  unite: ménages ; certaines publications impriment des milliers de ménages
+  perimetre: Tunisie entière, nombre total de ménages aux recensements de 1975 (texte
+    du Bilan de 2024, en milliers), 1994 et 2004 (volume 1 de 2004, tableau 1.6),
+    2014 (volume 1 de 2014) et 2024 (Bilan démographique, tableau par gouvernorat),
+    plus les relectures en milliers du « Recensement en chiffres » de 2014 et du texte
+    du Bilan ; pour chaque recensement, la valeur en ménages de la publication la
+    plus proche du recensement fait foi
+  caveats: 'RECENSEMENTS SEULEMENT : AUCUNE ANNÉE INTERCENSITAIRE, AUCUNE INTERPOLATION
+    ; une série annuelle (interpolation géométrique, par exemple) est un calcul de
+    l''utilisateur, à marquer comme tel. 1984 non lu (graphique du Bilan en image).
+    Plusieurs publications par recensement, à ne pas additionner. ÉCART 1994 SIGNALÉ,
+    NON CORRIGÉ : 1 704 185 (volume 1 de 2004) contre 1 704,8 milliers (« Recensement
+    en chiffres » de 2014). Les accroissements imprimés par le Bilan de 2024 (+759
+    214 de 2014 à 2024, +527 135 de 2004 à 2014) supposent 2 712 974 ménages en 2014,
+    contre 2 712 976 au volume 1 (écart de 2). Définition du ménage non reprise ici
+    (voir les publications).'
+  titre_ar: 'عدد الأسر في التعدادات العامة للسكان والسكنى (المعهد الوطني للإحصاء):
+    1975 و1994 و2004 و2014 و2024'
+  unite_ar: 'بالأسرة (القيمة والوحدة المطبوعتان محفوظتان: أسرة أو ألف)'
+  perimetre_ar: كامل البلاد التونسية، العدد الجملي للأسر في تعدادات 1975 و1994 و2004
+    و2014 و2024، سطر لكل تعداد ونشرية وصفحة، مع تحديد قراءة واحدة معتمدة لكل تعداد
+  caveats_ar: سنوات التعداد فقط، دون استكمال للسنوات الفاصلة؛ كل سلسلة سنوية حساب
+    يقوم به المستعمل ويُشار إليه. عدد الأسر لسنة 1984 غير مقروء. قراءات متعددة للتعداد
+    الواحد لا تُجمع. فارق في سنة 1994 بين نشرية 2004 (1 704 185) ونشرية 2014 (1 704,8
+    ألف) دون تصحيح.
+  fiche: sources/ins-menages-recensements.md
+  licences:
+  - 'INS (sources ins-*) : conditions d''utilisation de l''INS, https://ins.tn/en/conditions-utilisation
+    (consultées le 2026-10-27) : réutilisation commerciale et non commerciale, redistribution
+    et transformation autorisées ; citer le producteur et la date de mise à jour,
+    ne pas suggérer une caution officielle ni tromper sur le contenu ; droit tunisien'
+  _amont_unite: 'ménages (colonne `menages`) ; valeur et unité imprimées gardées (`valeur_imprimee`,
+    `unite_imprimee` : ménages ou milliers, `pas_imprime_menages`)'
+  _amont_perimetre: Tunisie entière, nombre total de ménages aux recensements de 1975
+    (texte du Bilan de 2024, en milliers), 1994 et 2004 (volume 1 de 2004, tableau
+    1.6), 2014 (volume 1 de 2014) et 2024 (Bilan démographique, tableau par gouvernorat),
+    plus les relectures en milliers du « Recensement en chiffres » de 2014 et du texte
+    du Bilan ; une ligne par (recensement, publication, page) ; colonne `retenu` =
+    oui pour une lecture par recensement (en ménages, publication la plus proche du
+    recensement)
+  _amont_caveats: 'RECENSEMENTS SEULEMENT : AUCUNE ANNÉE INTERCENSITAIRE, AUCUNE INTERPOLATION
+    ; une série annuelle (interpolation géométrique, par exemple) est un calcul de
+    l''utilisateur, à marquer comme tel. 1984 non lu (graphique du Bilan en image).
+    Filtrer `retenu` (plusieurs lectures par recensement, ne pas sommer). ÉCART 1994
+    SIGNALÉ, NON CORRIGÉ : 1 704 185 (volume 1 de 2004) contre 1 704,8 milliers («
+    Recensement en chiffres » de 2014). Les accroissements imprimés par le Bilan de
+    2024 (+759 214 de 2014 à 2024, +527 135 de 2004 à 2014) supposent 2 712 974 ménages
+    en 2014, contre 2 712 976 au volume 1 (écart de 2). Définition du ménage non reprise
+    ici (voir les publications). Voir sources/ins-menages-recensements.md.'

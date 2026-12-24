@@ -704,6 +704,18 @@ jort-lois-reglement-1954-1985:
       - ["Tableaux annexés non transcrits", "Tableaux annexés non repris"]
       - ["Lecture : 825 montants à l'image, 923 par OCR confirmé par au moins une identité imprimée.", "Saisie : 825 montants à la main, 923 par lecture automatique confirmée par au moins une identité imprimée."]
 
+ins-menages-recensements:
+  unite:
+    remplacer:
+      - ["ménages (colonne `menages`) ; valeur et unité imprimées gardées (`valeur_imprimee`, `unite_imprimee` : ménages ou milliers, `pas_imprime_menages`)", "ménages ; certaines publications impriment des milliers de ménages"]
+  perimetre:
+    remplacer:
+      - [" ; une ligne par (recensement, publication, page) ; colonne `retenu` = oui pour une lecture par recensement (en ménages, publication la plus proche du recensement)", " ; pour chaque recensement, la valeur en ménages de la publication la plus proche du recensement fait foi"]
+  caveats:
+    remplacer:
+      - [" Filtrer `retenu` (plusieurs lectures par recensement, ne pas sommer).", " Plusieurs publications par recensement, à ne pas additionner."]
+      - [" Voir sources/ins-menages-recensements.md.", ""]
+
 ins-population-estimations:
   perimetre:
     remplacer:

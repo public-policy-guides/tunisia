@@ -394,6 +394,14 @@ def table_allocataires():
                      ("solde", "Solde de l'année (ministère)")):
         lignes += [{"Date": str(a), "Grandeur": nom, "Valeur": _fr(d[cle][a]),
                     "Source": "mas-amen-social-2023, tabl. 4 et 13"} for a in sorted(d[cle])]
+    for r in points_part_menages():
+        nature = ("interpolé entre les recensements de l'INS (calcul du guide)" if r["interpole"]
+                  else "recensement de l'INS")
+        lignes.append({"Date": _date_lisible(r["date"], r["precision"]),
+                       "Grandeur": f"Ménages de la Banque mondiale, en % des ménages du pays "
+                                   f"({_fr(r['menages_pays'])} en {r['annee']}, {nature})",
+                       "Valeur": _fr(r["part"], 1),
+                       "Source": f"{r['source']}, {r['emplacement']} ; ins-menages-recensements"})
     return pd.DataFrame(lignes)
 
 
@@ -464,15 +472,80 @@ def _effectifs(vues):
     return vues
 
 
+_L_MENAGES = {
+    "vue": figtools.LIB_MENAGES,
+    "y": {"fr": "Ménages comptés, en % des ménages du pays",
+          "ar": "الأسر المحصاة، % من مجموع أسر البلاد"},
+    "recense": {"fr": "année de recensement (dénominateur imprimé par l'INS)",
+                "ar": "سنة تعداد (القاسم كما نشره المعهد الوطني للإحصاء)"},
+    "interpole": {"fr": "dénominateur interpolé entre deux recensements (calcul du guide)",
+                  "ar": "قاسم مستكمَل بين تعدادين (حساب الدليل)"},
+    "x": {"fr": "Date du décompte", "ar": "تاريخ الإحصاء"},
+}
+
+
+def _lm(cle: str) -> str:
+    return _L_MENAGES[cle][figtools.lang()]
+
+
+def points_part_menages() -> list[dict]:
+    """Décomptes de ménages de la Banque mondiale rapportés au nombre de ménages de leur année
+    (recensements INS ; entre deux recensements, interpolation géométrique, marquée). Les
+    allocataires du ministère (individus ou familles) ne sont pas rapportés : ce ne sont pas des
+    ménages. Décompte postérieur au dernier recensement (2024) : aucun dénominateur, pas de point."""
+    annuel = figtools.menages_annuels()
+    out = []
+    for q in donnees_tableau():
+        if q["grandeur"] != "menages_banque_mondiale":
+            continue
+        an = int(q["date"][:4])
+        if an not in annuel:
+            continue
+        menages, interpole = annuel[an]
+        out.append({**q, "annee": an, "menages_pays": menages, "interpole": interpole,
+                    "part": q["valeur"] / menages * 100})
+    return out
+
+
+def _fig_part_menages():
+    figtools.apply_lang_font()
+    ft = figtools.fig_text
+    pts = points_part_menages()
+    fig, ax = plt.subplots(figsize=(10, 5.4))
+    for cle, (lib, coul, marque) in PIECES_MENAGES.items():
+        for r in (r for r in pts if r["source"] == cle):
+            pt = ax.scatter([r["x"]], [r["part"]], marker=marque, s=70,
+                            facecolors="none" if r["interpole"] else coul, edgecolors=coul,
+                            linewidths=1.7, zorder=6)
+            figtools.infobulle(pt, f"{lib}, {_date_lisible(r['date'], r['precision'])} : "
+                                   f"{_fr(r['valeur'])} ménages sur {_fr(r['menages_pays'])} "
+                                   f"({'interpolé' if r['interpole'] else 'recensement'}), "
+                                   f"{_fr(r['part'], 1)} %")
+            ax.annotate(_fr(r["part"], 1), xy=(r["x"], r["part"]), xytext=(0, 8),
+                        textcoords="offset points", ha="center", fontsize=8, color=coul)
+        if any(r["source"] == cle for r in pts):
+            ax.scatter([], [], marker=marque, s=70, facecolors="none", edgecolors=coul,
+                       linewidths=1.7, label=ft(lib))
+    ax.scatter([], [], marker="o", s=50, color="0.4", label=ft(_lm("recense")))
+    ax.scatter([], [], marker="o", s=50, facecolors="none", edgecolors="0.4",
+               label=ft(_lm("interpole")))
+    ax.set_ylim(0, max(r["part"] for r in pts) * 1.2)
+    ax.set_xlim(2009.3, 2027.2)
+    ax.set_xticks(range(2010, 2027, 2))
+    ax.set_ylabel(ft(_lm("y")))
+    ax.set_xlabel(ft(_lm("x")))
+    ax.grid(True, alpha=0.3)
+    ax.legend(loc="upper left", fontsize=7.8)
+    fig.tight_layout()
+    return fig
+
+
 def vues_allocataires():
-    vues = _effectifs([("Allocataires en décembre", _fig_stock()),
-                       ("Entrées et sorties de l'année", _fig_flux())])
-    # Allocataires « individus ou familles » du ministère et ménages de la Banque mondiale : aucune
-    # ligne ne compte des personnes, la part de la population serait fausse ; le vrai dénominateur
-    # (nombre de ménages, INS) n'est pas au cache (backlog-sections-a-completer, 24/12).
-    vues[0][1].denominateur_exempt = ("allocataires (individus ou familles) et ménages, non des "
-                                      "personnes : nombre de ménages absent du cache")
-    return vues
+    # Seuls les décomptes de ménages (Banque mondiale) sont rapportés au nombre de ménages des
+    # recensements INS : les allocataires du ministère sont des individus ou des familles.
+    return _effectifs([("Allocataires en décembre", _fig_stock()),
+                       ("Entrées et sorties de l'année", _fig_flux()),
+                       (_lm("vue"), _fig_part_menages())])
 
 
 # --- la montée en charge, 2010-2026 -----------------------------------------------------------
