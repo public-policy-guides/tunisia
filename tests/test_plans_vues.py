@@ -9,7 +9,7 @@ RACINE = Path(__file__).resolve().parent.parent
 SCRIPTS = RACINE / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 
-from socle import structure  # noqa: E402
+from ppg_core import structure  # noqa: E402
 
 import vues  # noqa: E402
 

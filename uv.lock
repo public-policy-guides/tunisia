@@ -2159,6 +2159,17 @@ wheels = [
 ]
 
 [[package]]
+name = "ppg-core"
+version = "0.1.0"
+source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#aee4d1e73b1c387e81faa87b5cdfcbbc40cb57d7" }
+dependencies = [
+    { name = "httpx" },
+    { name = "pydantic" },
+    { name = "pypdf" },
+    { name = "pyyaml" },
+]
+
+[[package]]
 name = "prometheus-client"
 version = "0.26.0"
 source = { registry = "https://pypi.org/simple" }
@@ -2723,7 +2734,7 @@ name = "reperes-socio-fiscaux-tunisie"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
-    { name = "socle-socio-fiscal" },
+    { name = "ppg-core" },
 ]
 
 [package.optional-dependencies]
@@ -2749,11 +2760,11 @@ requires-dist = [
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
+    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "python-bidi", marker = "extra == 'site'", specifier = ">=0.4" },
     { name = "pyyaml", marker = "extra == 'site'", specifier = ">=6.0" },
     { name = "ruff", marker = "extra == 'dev'", specifier = ">=0.5" },
-    { name = "socle-socio-fiscal", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
     { name = "tabulate", marker = "extra == 'site'", specifier = ">=0.9" },
 ]
 provides-extras = ["dev", "site"]
@@ -2982,17 +2993,6 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/94/e7/b2c673351809dca68a0e064b6af791aa332cf192da575fd474ed7d6f16a2/six-1.17.0.tar.gz", hash = "sha256:ff70335d468e7eb6ec65b95b99d3a2836546063f63acc5171de367e834932a81", size = 34031, upload-time = "2024-12-04T17:35:28.174Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl", hash = "sha256:4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274", size = 11050, upload-time = "2024-12-04T17:35:26.475Z" },
-]
-
-[[package]]
-name = "socle-socio-fiscal"
-version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#5fa31ea99f029d3a7d12f81a17a12a19a12a0d47" }
-dependencies = [
-    { name = "httpx" },
-    { name = "pydantic" },
-    { name = "pypdf" },
-    { name = "pyyaml" },
 ]
 
 [[package]]

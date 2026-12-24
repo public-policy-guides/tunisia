@@ -74,7 +74,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 import tarifs as releves  # noqa: E402
-from socle import param_tables as pt  # noqa: E402
+from ppg_core import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     LANGUES, SITE, ecrire_tableau, formate_date, histoire, modele_utilisable,
 )

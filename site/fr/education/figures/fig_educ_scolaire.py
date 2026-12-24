@@ -106,7 +106,7 @@ def onglets(vues, slug: str, *, caption: str, note_lecture: str, source: str,
     """Onglets Graphique / Données / Sources, sans réécrire le figdata."""
     from itables import to_html_datatable
 
-    from socle import figures_denominateurs   # inventaire des dénominateurs (comme figure_tabs)
+    from ppg_core import figures_denominateurs   # inventaire des dénominateurs (comme figure_tabs)
     vues = list(vues)
     figures_denominateurs.collecter(slug, vues, caption=caption)
     png = Path("_fig")

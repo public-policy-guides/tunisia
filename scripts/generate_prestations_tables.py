@@ -52,8 +52,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import format as fmt  # noqa: E402
-from socle import tables_specs  # noqa: E402
+from ppg_core import format as fmt  # noqa: E402
+from ppg_core import tables_specs  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, CONVENTIONS, LANGUES, RACINE, VIDE, ParametreDate, ecrire_serie, UNITE_DINAR, histoire,
     modele_utilisable,

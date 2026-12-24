@@ -40,7 +40,7 @@ from collections import defaultdict
 from pathlib import Path
 
 import yaml
-from socle import encadre_comptes
+from ppg_core import encadre_comptes
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import couverture_comptes as cc  # noqa: E402

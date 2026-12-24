@@ -16,8 +16,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from socle.figtools_riche import *  # noqa: F401,F403 — ré-export pour `figtools.<nom>`
-from socle.figtools_riche import (  # noms « privés » utilisés par les chapitres / l'injection
+from ppg_core.figtools_riche import *  # noqa: F401,F403 — ré-export pour `figtools.<nom>`
+from ppg_core.figtools_riche import (  # noms « privés » utilisés par les chapitres / l'injection
     _DECLAREES,  # noqa: F401 — registre des provenances (volumes éducation, etc.)
     _image_vue,  # noqa: F401 — rendu d'une vue en image (volumes éducation, etc.)
     _ref_index,  # noqa: F401

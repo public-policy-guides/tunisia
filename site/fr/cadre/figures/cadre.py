@@ -119,7 +119,7 @@ def table_population():
 # =====================================================================================
 import pandas as pd  # noqa: E402
 
-from socle.quarto import figure_series  # noqa: E402
+from ppg_core.quarto import figure_series  # noqa: E402
 
 RELEVES = Path(__file__).resolve().parents[1] / "releves"
 PIB_CACHE = Path(__file__).resolve().parents[4] / "data" / "seriescache" / "pib-courant-par-base.csv"

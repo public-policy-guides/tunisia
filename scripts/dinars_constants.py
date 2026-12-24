@@ -24,7 +24,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import figtools  # noqa: E402
-from socle import monnaie_constante  # noqa: E402
+from ppg_core import monnaie_constante  # noqa: E402
 
 SERIE_IPC = "ipc-longue-periode"
 SERIE_IPC_RECENT = "bct-ipc-base2015"

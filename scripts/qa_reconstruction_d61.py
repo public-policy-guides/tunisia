@@ -18,7 +18,7 @@ import csv
 from pathlib import Path
 
 from qa_reconstruction_couverture import attendu_par_operation, fr
-from socle.pages_controle import avertissement
+from ppg_core.pages_controle import avertissement
 
 AVERTISSEMENT = avertissement(objet="si les comptes reconstruits retrouvent l'attendu de l'INS")
 

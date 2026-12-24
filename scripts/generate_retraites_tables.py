@@ -102,7 +102,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import param_tables as pt  # noqa: E402
+from ppg_core import param_tables as pt  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, VIDE, Formateurs, Lecture, ParametreDate, annees, bareme_a_la_date,
     compte, ecrire_csv, ecrire_dans_livres, ecrire_serie, formate_date, formate_dinars, formate_taux,

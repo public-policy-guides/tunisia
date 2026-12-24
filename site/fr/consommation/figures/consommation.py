@@ -229,7 +229,7 @@ def table_transferts_nature(annees=range(2015, 2024)) -> str:
 import pandas as pd  # noqa: E402
 
 import dinars_constants as dc  # noqa: E402
-from socle.quarto import figure_series  # noqa: E402
+from ppg_core.quarto import figure_series  # noqa: E402
 
 RELEVES = Path(__file__).resolve().parents[1] / "releves"
 GRIS = "#57606a"

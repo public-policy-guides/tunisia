@@ -61,7 +61,7 @@ from __future__ import annotations
 
 import sys
 
-from socle import param_tables as pt
+from ppg_core import param_tables as pt
 
 from tables_tn import SITE, ecrire_tableau, formate_taux, histoire, modele_utilisable
 

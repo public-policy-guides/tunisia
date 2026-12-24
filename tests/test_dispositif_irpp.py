@@ -14,7 +14,7 @@ RACINE = Path(__file__).resolve().parents[1]
 
 def test_dispositif_irpp_valide():
     """Le dispositif IRPP se charge et se valide par le socle."""
-    from socle import dispositif
+    from ppg_core import dispositif
 
     disp = dispositif.charger(RACINE / "dispositifs" / "irpp.yml")
     assert disp.id == "irpp"

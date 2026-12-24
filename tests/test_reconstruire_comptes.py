@@ -101,7 +101,7 @@ class TestReconstruction(unittest.TestCase):
 
     def test_comparaison_selon_secteur(self):
         import reconstruire_comptes as rc
-        from socle.encadre_comptes import phrase
+        from ppg_core.encadre_comptes import phrase
         cible = {("ressources", "autres_transferts_courants"): {"cible_ins_md": 4041.0}}
         qui = [{"operation": "autres_transferts_courants", "secteur": "reste du monde", "cote": "ressources",
                 "niveau": "secteur", "valeur_md": 556.3}]
