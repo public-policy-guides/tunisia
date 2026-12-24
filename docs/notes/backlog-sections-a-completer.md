@@ -170,6 +170,10 @@ chapitres « Rapports et études » vides (agriculture, energie, industrie, loge
   recensements, option (ii) tranchée par l'utilisateur le 24/12, marquée « interpolé » ; aucune extrapolation),
   `part_menages()`, troisième vue « En % des ménages » (décomptes de ménages de la Banque mondiale seulement ; les
   allocataires du ministère, individus ou familles, ne sont pas rapportés). Inventaire : ok fr et ar.
+- **24/12 (quater) — interpolation RETIRÉE** (décision de l'utilisateur : « on retire l'interpolation des ménages ») :
+  `figtools.menages_annuels()` supprimée, dénominateur « menages » = années de recensement seulement ; vue « En %
+  des ménages » réduite au seul décompte de novembre 2024 (367 550 / 3 472 188 = 10,6 %) ; notes de lecture fr+ar
+  et onglet Données ajustés ; golden recapturé (1 page). Ne pas rouvrir.
 - Reports (ménages) : (i) TRANCHÉ par l'utilisateur le 24/12 : AUCUNE EXTRAPOLATION (« on ne crée pas de données ») ; les décomptes de 2025-2026 restent sans dénominateur, ce qui n'est pas satisfaisant mais assumé ; ne pas rouvrir. (ii) 1984 non lu (graphique du Bilan en image ; chercher
   le volume du RGPH 1984). (iii) légendes des documents de la Banque mondiale en français dans la figure ar (déjà le
   cas des deux premières vues). (iv) ménages des enquêtes budget EBCNV non versés.

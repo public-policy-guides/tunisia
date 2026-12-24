@@ -470,8 +470,6 @@ _L_MENAGES = {
           "ar": "الأسر المحصاة، % من مجموع أسر البلاد"},
     "recense": {"fr": "année de recensement (dénominateur imprimé par l'INS)",
                 "ar": "سنة تعداد (القاسم كما نشره المعهد الوطني للإحصاء)"},
-    "interpole": {"fr": "dénominateur interpolé entre deux recensements (calcul du guide)",
-                  "ar": "قاسم مستكمَل بين تعدادين (حساب الدليل)"},
     "x": {"fr": "Date du décompte", "ar": "تاريخ الإحصاء"},
 }
 
@@ -481,11 +479,11 @@ def _lm(cle: str) -> str:
 
 
 def points_part_menages() -> list[dict]:
-    """Décomptes de ménages de la Banque mondiale rapportés au nombre de ménages de leur année
-    (recensements INS ; entre deux recensements, interpolation géométrique, marquée). Les
-    allocataires du ministère (individus ou familles) ne sont pas rapportés : ce ne sont pas des
-    ménages. Décompte postérieur au dernier recensement (2024) : aucun dénominateur, pas de point."""
-    annuel = figtools.menages_annuels()
+    """Décomptes de ménages de la Banque mondiale rapportés au nombre de ménages de leur année,
+    pour les seules années de recensement INS (aucune interpolation ni extrapolation : le guide ne
+    crée pas de données). Les allocataires du ministère (individus ou familles) ne sont pas
+    rapportés : ce ne sont pas des ménages. Décompte d'une année sans recensement : pas de point."""
+    annuel = figtools.menages_recensements()
     out = []
     for q in donnees_tableau():
         if q["grandeur"] != "menages_banque_mondiale":
@@ -493,8 +491,8 @@ def points_part_menages() -> list[dict]:
         an = int(q["date"][:4])
         if an not in annuel:
             continue
-        menages, interpole = annuel[an]
-        out.append({**q, "annee": an, "menages_pays": menages, "interpole": interpole,
+        menages = annuel[an]
+        out.append({**q, "annee": an, "menages_pays": menages,
                     "part": q["valeur"] / menages * 100})
     return out
 
@@ -507,11 +505,11 @@ def _fig_part_menages():
     for cle, (lib, coul, marque) in PIECES_MENAGES.items():
         for r in (r for r in pts if r["source"] == cle):
             pt = ax.scatter([r["x"]], [r["part"]], marker=marque, s=70,
-                            facecolors="none" if r["interpole"] else coul, edgecolors=coul,
+                            facecolors=coul, edgecolors=coul,
                             linewidths=1.7, zorder=6)
             figtools.infobulle(pt, f"{lib}, {_date_lisible(r['date'], r['precision'])} : "
                                    f"{_fr(r['valeur'])} ménages sur {_fr(r['menages_pays'])} "
-                                   f"({'interpolé' if r['interpole'] else 'recensement'}), "
+                                   f"(recensement), "
                                    f"{_fr(r['part'], 1)} %")
             ax.annotate(_fr(r["part"], 1), xy=(r["x"], r["part"]), xytext=(0, 8),
                         textcoords="offset points", ha="center", fontsize=8, color=coul)
@@ -519,8 +517,6 @@ def _fig_part_menages():
             ax.scatter([], [], marker=marque, s=70, facecolors="none", edgecolors=coul,
                        linewidths=1.7, label=ft(lib))
     ax.scatter([], [], marker="o", s=50, color="0.4", label=ft(_lm("recense")))
-    ax.scatter([], [], marker="o", s=50, facecolors="none", edgecolors="0.4",
-               label=ft(_lm("interpole")))
     ax.set_ylim(0, max(r["part"] for r in pts) * 1.2)
     ax.set_xlim(2009.3, 2027.2)
     ax.set_xticks(range(2010, 2027, 2))
