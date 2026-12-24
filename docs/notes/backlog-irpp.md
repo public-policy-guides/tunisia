@@ -39,3 +39,37 @@ l'infrastructure de figures **propre à la Tunisie** (voir ci-dessous) :
 - [x] Socle a86ce9e poussé, verrou mis à jour ; sorties revérifiées avec le socle verrouillé
   (identiques). La page arabe n'importe pas `baremes_revenu` ; le `_freeze` fr est inchangé, aucun
   re-rendu requis.
+
+## TODO « source » du chapitre : lots 1 et 2 intégrés (2026-12-24)
+Détail et sources : `docs/notes/resolution-todo-irpp.md`. Intégré dans `_impot_revenu.qmd` fr et ar :
+minima 12 bis / 44 § II (nature distincte), NC 3/2025 (justification de la réforme 2025, clé
+`dgi-nc-3-2025` créée fr+ar), inventaire des 61 notes de barèmes agricoles, LF 2026 en arabe seul,
+art. 42 non modifié (consolidation DGI) et art. 61 abrogé, série du 12 bis (45 % LF 1997 art. 23
+p. 2579, 60 % LF 1998 art. 62 dès 1999, 45 % depuis 2017), seuil annuel des 10 000 D, liste des
+États à régime privilégié (décret 2014-3833, arrêtés 2019, 2022, 2026), première année du CEA
+(décret du 21/12/1999), régime antérieur des SICAV, CSS en LF 2025-2026 (LF 2026 art. 87). Les TODO
+partiels sont réécrits avec l'état atteint.
+Corrections du juriste relevées à la vérification : le sous-plafond de 1 000 D de 1992 figure déjà
+au chapitre ; l'art. 4 du DL 2011-28 est en p. 488 (non 487).
+
+Reports :
+- [ ] **Modèle (modéliste, openfisca-tunisia)** : `impot_revenu/minimum_impot/taux` — ajouter le palier
+  45 % de 1997-1998 (LF 1997 art. 23) et dater la baisse à 45 % de 2017 (non 2020 ; relire l'art. 23
+  de la loi 2017-8) ; borner à 2014 la « contribution au budget de l'État » si la NC 19/2014 confirme
+  qu'il s'agit de la contribution conjoncturelle de la LFC 2014 ; ligne FCP 2002 (LF 2002 art. 21)
+  dans le tableau engendré `irpp_epargne_fonds`.
+- [ ] Non instruits (budget du lot 2) : 154 (CPE ; OCR 300 dpi praticable), 453 (autres lectures,
+  bibliographe), 941 (annexes III absentes du code 1990 local : indécidable), 1144 (forfait après
+  2013), 1222 (placements 1969-1987 ; OCR praticable), 1254/1273/1285 (pages BCT), 1343, 1421, 810 (i)
+  (LF 2019 art. 16, arabe).
+- [ ] À l'image : JORT n° 148/2025 pp. 4253-4254 (LF 2026 art. 87) ; DL 2020-30 (pp. 1407-1413 au
+  catalogue, chapitre p. 1414) ; édition arabe du DL 2011-28 (« 50.0000 ») ; pages 2014/2019 des listes
+  d'États ; contenu des listes non extrait.
+- [ ] Doctrine absente du corpus : NC 25/2000 (loi 99-92), NC 19/2014 (barème en jours), NC 1/2014
+  (CA mixte), NC sur DL 2011-28, sur l'art. 12 du DL 2020-30, sur l'art. 87 LF 2026 ; NC antérieures à
+  2000 ; notes de barèmes agricoles manquantes (revenus 2004, 2006, 2007 hors céréales, 2014-2016,
+  2018, 2022).
+- [ ] Bibliographe : clés loi 88-92, loi 92-107, NC 1/2023 ; présence des clés dans Zotero ;
+  `docs/notes/biblio-a-rapatrier.md` absent du dépôt.
+- [ ] À lire : LF 2023 art. 52-54 (auto-entrepreneur) ; retenue CSS sur salaires payés en 2026 ;
+  date d'effet de l'art. 21 LF 2002 ; décrets d'application de l'auto-entrepreneur (introuvables).

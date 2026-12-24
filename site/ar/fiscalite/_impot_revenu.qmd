@@ -287,10 +287,12 @@ $$
 
 وتترك هذه الصيغة أربع قواعد موصوفة في مكان آخر من الفصل: الحد الأدنى للفصل 10 من قانون المالية التكميلي لسنة 2014، المؤسس على أداء عون عمومي له نفس الرتبة [@lfc-2014, art. 10]؛ والنظام الجزافي والنظام الجزافي الاختياري، اللذان يعوضان السلسلة بأداء موظف على رقم المعاملات؛ والخصوم من المورد التحررية، التي تخرج بعض الدخول من $R$ (@sec-irpp-epargne)؛ والمساهمة الاجتماعية التضامنية، المتميزة عن الضريبة. وقد جُمِعت الرموز في الملحق (@sec-irpp-notations).
 
-<!-- TODO (documentaliste) : la formule écrit les minima de l'article 12 bis de la loi n° 89-114 et
-de l'article 44 § II du code comme deux planchers simultanés. Établir sur texte ou note commune
-leur articulation (ordre d'appréciation, cumul éventuel), et la règle applicable au chiffre
-d'affaires d'origine mixte depuis l'article 48 de la loi de finances pour 2014. -->
+ليس الحدّان الأدنيان اللذان تتدخل بهما السلسلة من نفس الطبيعة: فالحد الأدنى للفصل 12 مكرر من القانون رقم 89-114 يحدّ من أسفل أثرَ المزايا الجبائية، بنسبة من الضريبة التي كانت ستُستوجب بدونها؛ أما الحد الأدنى للفقرة II من الفصل 44 من المجلة فهو موظف على رقم المعاملات. وتعدّدهما العقيدة الإدارية باعتبارهما حالتين متميزتين من الضريبة الدنيا [@dgi-nc-3-2025].
+
+<!-- TODO (documentaliste) : l'ordre dans lequel les deux minima s'apprécient lorsqu'ils concourent
+(cumul éventuel) n'est fixé par aucun texte lu (NC 3/2025 : simple énumération), ni la règle
+applicable au chiffre d'affaires d'origine mixte depuis l'article 48 de la loi de finances pour
+2014 (NC 1/2014 à lire en entier). Cf. docs/notes/resolution-todo-irpp.md, L. 290. -->
 
 لكل حلقة من هذه الحلقات تاريخها الخاص، وهذه التواريخ غير متزامنة: فقد عرف الجدول جموداً طويلاً تتخلله إصلاحان حديثان، بينما تم تنقيح التنزيلات، أو الحد الأدنى للضريبة أو الأنظمة الجزافية بصورة أكثر تكراراً. ولذلك تستأنف التطورات الموالية السلسلة حلقة بحلقة، مؤرخة للقيم المتعاقبة لكل معلم والنص الذي ضبطها.
 
@@ -452,7 +454,7 @@ print(": جدول الضريبة على دخل الأشخاص الطبيعيين
 
 <!-- TODO : exposer en regard au moins deux autres lectures attribuées (doctrine fiscale tunisienne — @ayadi1996, @baccouche2008, @yaich ; organisations internationales ; partenaires sociaux UGTT et UTICA sur les réformes 2017 et 2025), conformément à la règle d'attribution du guide. Références à identifier avec le bibliographe ; cf. Q16 de docs/notes/fiscalite-irpp-besoins-documentation.md. -->
 
-<!-- TODO : rechercher les notes communes de la DGI commentant l'article 36 de la loi de finances pour 2025, qui fourniraient la justification officielle détaillée de la réforme (cf. Q15). -->
+وتقدّم المذكرة المشتركة للإدارة العامة للأداءات التي تشرح الفصل 36 تبريره الإداري في جملة واحدة: مواصلة الإصلاح الجبائي، ودعم العدالة الجبائية، وتكريس تصاعدية الضريبة، وتحسين المقدرة الشرائية للفئات ذات الدخل الضعيف والمتوسط [@dgi-nc-3-2025]. ولا تقول أكثر من ذلك؛ ويبقى شرح أسباب مشروع القانون محلّ اطلاع.
 
 ## تطور الوعاء الجبائي والطروحات {#sec-irpp-assiette}
 
@@ -515,13 +517,12 @@ table("bnc_forfait",
 
 في المقابل، يُطبّق امتياز رقمي على الدخل بعد ضبطه. فابتداءً من 1 أفريل 2017، تُطرح مداخيل الفلاحة والصيد البحري بصفة كليّة لمدة عشر سنوات، ثم بنسبة الثلثين [@loi-avantages-fiscaux-2017, art. 1 (articles 65 et 66 nouveaux du code)]. وكان الطرح الكلي لمدة عشر سنوات مدرجاً من قبل ضمن مجلة تشجيع الاستثمارات لسنة 1993 [@loi-93-120-code-incitations, art. 30]؛ ويتم التقريب بين الوضعيتين في فصل أنظمة تشجيع الاستثمار (@tbl-df-1993-2017).
 
-<!-- TODO (documentaliste) : RÉSOLU SUR LE MÉCANISME (10 novembre 2026) — les barèmes de l'article 24
-ne passent ni par décret ni par arrêté (recherches du 9 novembre : corpus iort 32 130 textes et
-jort_cache.db, néant), mais par des NOTES COMMUNES de la DGI, campagne par campagne : trois sont
-dépouillées ci-dessus (n° 15/2020 oléicole, n° 15/2021 céréalière, n° 15/2026 oléicole, édition arabe
-seule). RESTE : inventorier la collection complète des notes de barèmes (autres campagnes et autres
-spéculations — le corpus Notes_Communes en porte peut-être d'autres sous d'autres numéros) et
-vérifier les URL jibaya.tn des trois notes citées. -->
+والمجموعة وافرة: إذ تتوفر إحدى وستون مذكرة جدول على الأقل لمداخيل السنوات من 2001 إلى 2023، صدرت من 2002 إلى 2024 وتغطي أربعة أصناف من الإنتاج (الحبوب والزيتون والكروم والقوارص)، وتخصّ أغلبَ الحملات أربعُ مذكرات متميزة.
+
+<!-- TODO (documentaliste) : inventaire des notes de barèmes agricoles fait sur le corpus local
+(61 notes, tableau dans docs/notes/resolution-todo-irpp.md, L. 518). Manquent au corpus : revenus
+2004, 2006, 2007 (hors céréales), 2014 à 2016, 2018, 2022 ; NC 15/2026 hors corpus Notes_Communes.
+URL jibaya.tn des trois notes citées non vérifiées. -->
 
 ### التأجير، الأجور، المنح، الجرايات والإيرادات العمرية (الصنف الرابع) {#sec-irpp-salaires}
 
@@ -557,9 +558,8 @@ table("abattement_pensions",
       "tbl-abattement-pensions")
 ```
 
-إن العنوان الرسمي للفصل 56 من قانون المالية لسنة 2026 هو «التخفيف التدريجي للعبء الجبائي على جرايات التقاعد»؛ وقد نُص على التواريخ الثلاثة في الفصل ذاته. وقد أُخذ الفصل استناداً إلى النسخة العربية للرائد الرسمي عدد 148 المؤرخ في 12 ديسمبر 2025، نظراً لعدم صدور النسخة الفرنسية حين تحرير هذا العمل.
+إن العنوان الرسمي للفصل 56 من قانون المالية لسنة 2026 هو «التخفيف التدريجي للعبء الجبائي على جرايات التقاعد»؛ وقد نُص على التواريخ الثلاثة في الفصل ذاته. وقد أُخذ الفصل استناداً إلى النسخة العربية للرائد الرسمي عدد 148 المؤرخ في 12 ديسمبر 2025، إذ لم يُنشر قانون المالية لسنة 2026 إلا باللغة العربية حين تحرير هذا العمل، والعدد الموزع تحت التسمية الفرنسية مطابق للنسخة العربية.
 
-<!-- TODO (documentaliste) : article 56 de la LF 2026 lu sur le fascicule arabe du JORT n° 148 du 12 décembre 2025 ; confirmer sur l'édition française dès sa parution. -->
 
 أما **الجرايات والإيرادات العمرية ذات المصدر الأجنبي** فتخضع لقاعدة مغايرة، مدرجة بالفصل 37 — أي ضمن صنف «المداخيل الأخرى» — غير أنها تمثل حقاً قاعدة لوعاء الجرايات.
 
@@ -678,7 +678,10 @@ table("foncier_bati",
 
 يربط الفصل 19 الفقرة 1 من قانون المالية لسنة 2016 بصنف الدخول الأخرى تلك الدخل المحددة وفقاً للمصاريف الشخصية الظاهرة والمعروفة ووفقاً لنمو الثروة (@sec-irpp-autres).
 
-<!-- TODO : les modifications de l'article 42 et de l'annexe I après 1990 ne sont pas relevées ; la note documentaire de l'assiette les dit « jamais modifiées » sans citer de vérification au texte consolidé. Le renvoi de l'article 42 aux articles 43 et 61 (accroissement du patrimoine) n'est pas lu ici. -->
+وفي النسخة المجمعة للمجلة التي تمسكها الإدارة الجبائية، والتي تشير إلى كل تنقيح فصلاً فصلاً، لا يحمل الفصل 42 أي إشارة إلى تنقيح منذ 1990. ويندرج التقدير حسب المصاريف الشخصية أو نمو الثروة ضمن الفصل 43 الذي يليه؛ أما الفصل 61 القديم فقد أُلغي بموجب القانون المتعلق بإصدار مجلة الحقوق والإجراءات الجبائية [@loi-2000-82-cdpf, art. 7].
+
+<!-- TODO : contenu de l'annexe I après 1990 non relu ; absence de modification de l'article 42
+établie sur la consolidation de l'administration (rang 2), non recoupée au JORT. -->
 
 ### ما لا يندرج تحت أي صنف: التكاليف القابلة للطرح والتحديد بسقف {#sec-irpp-deductions}
 
@@ -695,6 +698,8 @@ table("foncier_bati",
 
 لا يعمل هذا التحديد بسقف بالمبلغ على الطروحات، بل **من أسفل الضريبة**. وتعطي المذكرة المشتركة رقم 1/2021 صياغتها الإدارية، بخصوص طرح أقساط التأمين على الحياة: يُمنح الطرح «مع حفظ حق الضريبة الدنيا المنصوص عليها بالفصل 12 مكرر من القانون رقم 89-114 المؤرخ في 30 ديسمبر 1989 [...] **المحددة بـ 45 % من الضريبة المستحقة على الدخل الإجمالي بغض النظر عن هذا الطرح**» [@dgi-nc-1-2021]. ومهما يكن حجم المزايا المستغلة، فلا يمكن للممول إذن تخفيض ضريبته إلى دون نسبة معينة مما كان سيسدده بدونها.
 
+وقد تغيّرت هذه النسبة. فقد أعاد الفصل 23 من قانون المالية لسنة 1997 صياغة الفصل 12 مكرر ليُخضع الأشخاص الطبيعيين المنتفعين بإعفاءات جبائية «لضريبة دنيا تساوي 45 % من الضريبة المستحقة على الدخل الإجمالي دون اعتبار الإعفاءات المذكورة» [@lf-1997, art. 23, p. 2579]؛ ثم رفع الفصل 62 من قانون المالية لسنة 1998 هذه النسبة إلى 60 % «ابتداءً من غرة جانفي 1999»، في الوقت الذي رُفعت فيه نسبة الشركات إلى 20 % [@lf-1998, art. 62]. وعادت نسبة 45 % سنة 2017، ولا تزال سارية على مداخيل سنة 2025 [@dgi-nc-3-2025]. ولا يبدأ الجدول أدناه إلا سنة 1999؛ ولا تظهر فيه مرحلة 45 % لسنتي 1997 و1998.
+
 ```{python}
 #| echo: false
 #| output: asis
@@ -705,19 +710,20 @@ table("minimum_impot_avantages",
 
 يجب أن ترافق هذا الجدول توضيحان. **تاريخ مفعول الانتقال إلى 45 % مُعلن بتعليق تاريخي وليس بسنوات الدخل** — ينص الفصل 23 من القانون رقم 2017-8 على أن أحكامه تطبق «ابتداءً من 1 أفريل 2017»، في منتصف السنة المحاسبية. وهو النص الوحيد في هذا الفرع العائد لهذه الحالة، ولا تُعد سنة الإسناد ثابتة. من جهة أخرى، يجب مراقبة التشابه في الأسماء: فالصل 12 مكرر **من المجلة**، المضاف بالفصل 41 من قانون المالية لسنة 2008، يتعلق بالاستهلاكات ولا علاقة له بالآلية الحالية؛ كما أن الضريبة الدنيا للفصل 44 الفقرة II من المجلة، المؤسسة على رقم المعاملات، تختلف عنها أيضاً ويتم دراستها لاحقاً.
 
-<!-- TODO (documentaliste) : deux points restent ouverts sur l'article 12 bis de la loi n° 89-114 —
-(i) le véhicule d'origine et la date d'entrée en vigueur du taux de 60 %, non identifiés (le
-balayage des lois de finances 2000-2006 est structurellement inopérant, plusieurs PDF du corpus
-employant une police à encodage décalé qui supprime les chiffres à l'extraction : une OCR forcée est
-requise) ; (ii) l'exercice de rattachement du passage à 45 % au 1er avril 2017, à établir sur une
-note commune de 2017 non identifiée. Jalon : les NC 35/2003 et 16/2004 écrivent que le minimum est
-« fixé à 60 % de l'impôt dû sur le revenu global » : le taux de 60 % est en vigueur en 2003
-(docs/notes/fiscalite-epargne-capital.md, § 4.5). Cf. § 9.3 et § 10 de
-docs/notes/fiscalite-irpp-assiette-abattements.md. -->
+<!-- TODO (documentaliste) : points ouverts sur l'article 12 bis de la loi n° 89-114 (le véhicule
+du taux de 60 % est résolu : LF 1998, art. 62, lu au JORT n° 104 du 30 décembre 1997) —
+(i) la rédaction antérieure à 1997 (« modifiées comme suit ») et son taux, non retrouvés ;
+(ii) l'exercice de rattachement du passage à 45 % au 1er avril 2017 : la NC 6/2017 (LF 2017) garde
+60 %, la première note lue à écrire 45 % est la NC 2/2018 ; l'article 23 de la loi n° 2017-8 reste à
+relire. Modéliste : ajouter le palier de 45 % de 1997-1998 au paramètre minimum_impot (le tableau part
+de 1999). Cf. docs/notes/resolution-todo-irpp.md, L. 708. -->
 
-<!-- TODO : documenter également la « contribution au budget de l'État » (barème en jours de
-salaire) paramétrée dans le paramétrage interne à partir de 2014 sans aucune référence : texte
-instituteur, durée d'application, abrogation. Cf. Q13 de la même note. -->
+<!-- TODO : la « contribution au budget de l'État » (barème en jours de salaire) paramétrée à
+partir de 2014 sans référence est vraisemblablement la contribution conjoncturelle exceptionnelle
+de la LFC 2014 (loi n° 2014-54, art. 28 à 31, année 2014 seule ; NC 19/2014), déjà traitée dans
+l'encadré « Deux articles de la même loi » et au chapitre des contributions conjoncturelles.
+Reste à lire le barème des salariés dans la NC 19/2014 pour confirmer ; si confirmé, borner le
+paramètre à 2014 (modéliste) et retirer ce TODO. -->
 
 ## تطور الطروحات لأعباء العائلة {#sec-irpp-famille}
 
@@ -1172,7 +1178,7 @@ CNF de novembre 2013. Fichiers : ~/projets/tunisia-data/data/raw/minfinances/ref
 
 وقد بُسطت اشتراكات الضمان الاجتماعي للمروّج الذاتي وانخراطه في نظام العملة غير الأجراء في مؤلف [«الاشتراكات الاجتماعية»](../cotisations_sociales/_regimes.html#sec-cot-rtns)؛ وحصة الأداء المحلي المتضمنة في مساهمته في [«المالية المحلية»](../finances_locales/_impots_activite.html)؛ وخطوط التمويل التي ترافق النظام في [«سوق الشغل»](../marche_travail/_politiques_emploi.html)؛ وجرايته في [«الجرايات»](../retraites/_secteur_prive.html).
 
-<!-- TODO (documentaliste) : auto-entrepreneur : (a) le décret gouvernemental fixant la liste des activités (art. 2 du décret-loi n° 2020-33) et celui des modalités de la plateforme (art. 3) ne sont pas identifiés ici ; (b) le décret fixant la liste des services de la créativité digitale (LF 2025, art. 67 § 2) non plus ; (c) l'édition française du JORT n° 54 de 2020 n'est pas publiée (pdf_fr vide, 404 sur pist.tn) : le décret-loi est lu dans l'édition arabe, pp. 1417-1420, à l'image ; (d) chiffres d'adhésion au régime (inscrits au registre national) à chercher — rapports du ministère de l'Emploi ou de la plateforme — pour une vue d'évolution. -->
+<!-- TODO (documentaliste) : auto-entrepreneur : (a) le décret gouvernemental fixant la liste des activités (art. 2 du décret-loi n° 2020-33) et celui des modalités de la plateforme (art. 3), (b) le décret fixant la liste des services de la créativité digitale (LF 2025, art. 67 § 2) : introuvables par recherche en texte intégral des fascicules 2020-2026 (jort_texte.db, 24/12/2026), ce qui ne prouve pas leur absence (couche arabe parfois défectueuse) ; modificatifs du régime repérés, non lus : LF 2023 (décret-loi n° 2022-79), art. 52 à 54, JORT n° 141/2022, pp. 4071-4073 ; (c) l'édition française du JORT n° 54 de 2020 n'est pas publiée (pdf_fr vide, 404 sur pist.tn) : le décret-loi est lu dans l'édition arabe, pp. 1417-1420, à l'image ; (d) chiffres d'adhésion au régime (inscrits au registre national) à chercher — rapports du ministère de l'Emploi ou de la plateforme — pour une vue d'évolution. -->
 
 ## مداخيل الادخار والرأس مال {#sec-irpp-epargne .domicile-unique}
 
@@ -1204,7 +1210,12 @@ table("irpp_epargne_cotees",
 
 ملاحظة قراءة: النسبة هي نسبة حدية قانونية. وهي تُحتسب تجاوزاً لسقف الإعفاءات أو الخطايا أو الخصومات، على المردود الاسمي، ودون احتساب الضريبة المدفوعة مسبقاً من طرف الشركة الموزعة أو المساهمة الاجتماعية التضامنية (@sec-irpp-css). ويقصد بـ«الجدول» نسبة الشريحة الأخيرة (@tbl-bareme-irpp-generations). وبالنسبة للمطالب بالضريبة من ذوي الدخول الضعيفة بالجدول، قد يتجاوز الخصم القابل للخصم بنسبة 20 بالمائة الضريبة المستحقة؛ فيُردّ الفائض ([المجلة، الفصل 54](#r-epargne-interets-1990))، باستثناء سنة 2021 التي كان فيها الخصم تحررياً. ومنذ سنة 2015، يُمكن للشخص الطبيعي الذي لا تتجاوز مداخيله الموزعة 10 آلاف دينار سنوياً طرح الخصم المطبق على الأرباح الموزعة من ضريبته السنوية أو استرجاعه ([قانون المالية لسنة 2014، الفصل 19](#r-epargne-distribues-2014)).
 
-<!-- TODO (documentaliste) : sort des intérêts courus avant le 10 juin 2020 et payés après (aucune note commune propre au décret-loi n° 2020-30 au corpus ; note fiscalite-epargne-capital.md, § 14, D3). -->
+<!-- TODO (documentaliste) : sort des intérêts courus avant le 10 juin 2020 et payés après : le
+décret-loi n° 2020-30 n'a pas de disposition transitoire (lot 2, 24/12/2026) ; lecture probable
+« retenue au paiement » (35 % sur tout intérêt payé à partir du 10 juin 2020), soutenue par la seule
+presse spécialisée (rang 3), aucune note commune au corpus. Pages : le catalogue donne pp. 1407-1413
+pour le décret-loi, le chapitre cite l'art. 17 en p. 1414 : à contrôler à l'image.
+Cf. docs/notes/resolution-todo-irpp.md, L. 1207. -->
 
 وتبرز ثلاثة ملامح رئيسية من الجدول.
 
@@ -1274,7 +1285,10 @@ table("irpp_epargne_cotees",
 
 - **قبل ← بعد.** لا يوجد أي طرح مرتبط بالتوظيف في الأسهم ← طرح 50 % من الودائع في حساب الادخار في الأسهم، في حدود 5 000 دينار، مع تجميد لمدة خمس سنوات.
 
-<!-- TODO (documentaliste) : année de revenus de la première déduction (revenus 1999 vraisemblables, non attestés). -->
+لا يحدد القانون تاريخاً للتطبيق: إذ يشمل الطرح المبالغ المودعة خلال السنة المعنية [@loi-99-92-relance-marche-financier, art. 4]. غير أن الحسابات لم يكن ممكناً فتحها إلا بعد نشر الأمر الذي يضبط شروطها، في 21 ديسمبر 1999 [@decret99-2773-cea]: فلم تنتفع بالطرح بعنوان مداخيل تلك السنة إلا ودائع الأيام الأخيرة من سنة 1999، وتكون سنة 2000 أول سنة كاملة.
+
+<!-- TODO (documentaliste) : la NC n° 25/2000 commentant la loi n° 99-92 (citée par la NC 14/2002)
+confirmerait l'année de la première déduction ; absente du corpus local. -->
 
 في الأثناء، سنة 2002، حصلت صناديق الاستثمار المشتركة في القيم المنقولة على نظام خاص وافتح حساب الادخار في الأسهم أمام هياكل الاستثمار الجماعي (@sec-irpp-epargne-fonds, @sec-irpp-epargne-cea)؛ وفي سنة 2003 نشأ حساب الادخار للاستثمار (@sec-irpp-epargne-cei). صنّف البنك المركزي هذين الحسابين ضمن التدابير المتخذة «لتجسيم [...] أهداف المخطط العاشر»، من خلال «النهوض بالادخار الطويل الموجه مباشرة لتمويل الاستثمارات عبر اعتماد أنظمة جبائية تفاضلية لأصحاب حسابات الادخار في الأسهم والادخار للاستثمار» [@bct-ra-2003].
 
@@ -1312,7 +1326,9 @@ table("irpp_epargne_cotees",
 - **الاحتياطيات القديمة.** التوزيعات المسحوبة من الأموال الذاتية المسجلة بميزانية 31 ديسمبر 2013، والمذكورة في الإيضاحات حول القوائم المالية، تبقى خارج نطاق الخصم.
 - **صغار المستفيدين.** بالنسبة لشخص طبيعي لا تتجاوز مداخيله الموزعة 10 000 دينار سنوياً، يكون الخصم قابلاً للطرح من الضريبة السنوية أو قابلاً للترجيع [@dgi-nc-3-2015].
 
-<!-- TODO (documentaliste) : modalités de la déduction ou de la restitution sous 10 000 D (option, déclaration, seuil apprécié par bénéficiaire et par an) : la NC 3/2015 juxtapose le caractère libératoire et cette faculté sans les décrire, la NC 14/2018 n'en parle pas (note, § 14, D4). -->
+<!-- TODO (documentaliste) : seuil de 10 000 D apprécié par an (« annuellement », NC 3/2015, vérifié) ;
+restent indécis la procédure d'option (déclaration, délai) et l'articulation avec le caractère
+libératoire, que la NC 3/2015 juxtapose sans les décrire (NC 14/2018 muette). -->
 
 يخفض نفس القانون نسبة الضريبة على الشركات من 30 % إلى 25 % (@sec-impot-societes, «2014 — التخفيض إلى 25 %، ومضاعفة الحد الأدنى»).
 
@@ -1439,7 +1455,11 @@ table("irpp_epargne_comptes_speciaux",
       "tbl-epargne")
 ```
 
-<!-- TODO (documentaliste) : année de revenus du premier plafond de 1 500 D (LF 1992, art. 30) : la loi n'a pas d'article final de date d'application et devient exécutoire le 2 janvier 1992 ; revenus 1991 ou 1992 (note fiscalite-epargne-capital.md, § 14, D6). -->
+<!-- TODO (documentaliste) : année de revenus du premier plafond de 1 500 D (LF 1992, art. 30, lu
+par OCR le 24/12/2026, p. 2084) : aucune clause d'application dans la loi (pp. 2082-2091 passées à
+l'OCR) ; le texte vise « les intérêts perçus […] au cours de l'année » et les emprunts « émis à
+partir du 1er janvier 1992 », ce qui rend probable les revenus 1992 ; aucune note commune de 1992 au
+corpus. Effet laissé en tiret dans le tableau tant qu'aucune doctrine ne tranche. -->
 
 وفي سنة 1992، ظهر أيضاً حساب الادخار القروض السندية، التي تخضع فوائضه لحجز من المورد بنسبة 15 % إذا بقيت الأموال مجمدة لمدة خمس سنوات، وخصم تكميلي بنسبة 10 % في صورة السحب؛ وقد أنهى قانون المالية لسنة 1997 العمل بهذا النظام. وتتمثل آخر عمليتي ترفيع في هذا المجال تحت عنواني «الترفيع في مبلغ فوائض الحسابات الخاصة للادخار القابلة للتنزيل من أساس الضريبة» ([قانون المالية لسنة 2017](#r-epargne-cs-2017)) و«الترفيع في مبلغ فوائض الحسابات الخاصة للادخار وفوائض القروض السندية القابلة للتنزيل من أساس الضريبة» ([قانون المالية لسنة 2022](#r-epargne-cs-2022)). وقد أقرّ قانون المالية لسنة 2022 نفسه تنزيلاً مستقلاً، في حدود 10 000 دينار في السنة، لفوائض القروض السندية الخضراء وتلك المسؤولة اجتماعياً والمستدامة ([الفصل 29](#r-epargne-cs-2022-verts))؛ ومنذ سنة 2024، أُدرجت أذون الخزانة القابلة للتناظر ضمن التنزيل دون تغيير في السقوف ([قانون المالية لسنة 2024](#r-epargne-cs-2024)).
 
@@ -1535,7 +1555,7 @@ table("irpp_epargne_cea",
 
 ويُقدّم البنك المركزي الترفيع المسجل سنة 2003 في إطار التنسيق: «بغية إزالة الاختلالات التي تثقل كاهل مختلف حسابات الادخار، تمّ توحيد الجباية المتعلقة بحسابات الادخار في الأسهم وحسابات الادخار للاستثمار» [@bct-ra-2003]. أمّا مستوى 100 000 دينار فيعود إلى نفس البند الخاص بالتأمين على الحياة (@sec-irpp-epargne-assurance-vie).
 
-<!-- TODO (documentaliste) : année de revenus du plafond de 50 000 D (décret-loi n° 2011-28, art. 4, JORT n° 27 du 19 avril 2011, exécutoire le 25 avril 2011 ; aucune note commune au corpus n'en rattache l'effet à une année de revenus) ; page imprimée du rapport annuel 2003 de la BCT (p. 107 et 192 relevées sur le fichier). -->
+<!-- TODO (documentaliste) : année de revenus du plafond de 50 000 D (décret-loi n° 2011-28, art. 4, JORT n° 27 du 19 avril 2011, p. 488, exécutoire le 25 avril 2011 ; aucune clause d'application pour l'art. 4, relu le 24/12/2026 ; l'édition française imprime « 50.0000 dinars », coquille à contrôler sur l'édition arabe ; aucune note commune au corpus n'en rattache l'effet à une année de revenus ; lecture probable : dépôts de toute l'année 2011) ; page imprimée du rapport annuel 2003 de la BCT (p. 107 et 192 relevées sur le fichier). -->
 
 :::: {.chronologie-repliable titre="حساب الادخار في الأسهم، 1999-2026: سقوف التنزيل والنصوص التشريعية"}
 
@@ -1588,9 +1608,14 @@ table("irpp_epargne_fonds",
       "tbl-irpp-epargne-fonds")
 ```
 
-<!-- TODO (documentaliste) : le tableau engendré ne porte pas l'extension de 2002 aux fonds communs de placement en valeurs mobilières (LF 2002, art. 21 à 28, lus le 31 octobre 2026) : ligne à ajouter au tableau, et au paramètre qui l'engendre, quand l'arbre des paramètres le portera ; constat dans docs/notes/backlog-modele.md. -->
+<!-- TODO (documentaliste) : le tableau engendré ne porte pas l'extension de 2002 aux fonds communs de placement en valeurs mobilières (LF 2002, art. 21 à 28, lus le 31 octobre 2026) : ligne à ajouter au tableau, et au paramètre qui l'engendre, quand l'arbre des paramètres le portera ; constat dans docs/notes/backlog-modele.md. Ligne proposée (lot 2, 24/12/2026) : LF 2002, art. 21, p. 4252, retenue définitive et libératoire de 20 % (NC 45/2002) ; régime antérieur : loi n° 92-107, art. 21 B (imposition au nom des copropriétaires ou option du gérant pour 20 % libératoire). -->
 
-<!-- TODO (documentaliste) : régime fiscal antérieur des SICAV : la NC 45/2002 renvoie à un régime « en vigueur » que la loi n° 2001-83 (art. 2) abroge avec le titre II de la loi n° 88-92 et le titre premier de la loi n° 92-107, textes à lire ; loi n° 2005-59 : la mention de dépôt de l'édition française du JORT n° 57 imprime « 21 juillet 2004 », celle de l'édition arabe « 21 juillet 2005 » : date d'effet retenue, le 26 juillet 2005. La loi n° 2001-83 et son code (p. 1790-1796) lus à l'image le 1er novembre 2026 : aucune disposition fiscale. -->
+إلى غاية سنة 2001، كانت شركات الاستثمار ذات رأس المال المتغير معفاة من الضريبة على الشركات (الفصل 46 من المجلة، الذي كان يحيل إلى القانون عدد 88-92 المؤرخ في 2 أوت 1988)، وكانت مداخيلها من رؤوس الأموال المنقولة تخضع لخصم من المورد تحرري بنسبة 20 %؛ ولم يغيّر قانون المالية لسنة 2002 شيئاً من ذلك [@dgi-nc-45-2002]، واقتصر على جعل الإحالة إلى القانون عدد 2001-83 [@loi2001-123-lf2002, art. 94, p. 4260]. ويعود الإعفاء إلى الفصل 21 من القانون عدد 88-92، ضمن باب الامتيازات الجبائية والمالية؛ ولا يلغي القانون عدد 2001-83 من هذا القانون إلا الباب الثاني، المخصص لتنظيم شركات الاستثمار ذات رأس المال المتغير.
+
+<!-- TODO (documentaliste) : clés à créer pour la loi n° 88-92 (JORT n° 52 du 2 août 1988, art. 21,
+p. 1105, lu par OCR) et la loi n° 92-107 ; portée du titre III de la loi n° 88-92 pour les SICAV
+après 2001 non établie par un texte lu. Loi n° 2005-59 : « 21 juillet 2005 » confirmé sur l'édition
+arabe (lot 2, 24/12/2026), coquille de l'édition française. -->
 
 :::: {.chronologie-repliable titre="الحجز النهائي للهياكل المعفاة والصناديق، 1992-2026: النصوص التشريعية"}
 
@@ -1632,7 +1657,11 @@ table("irpp_epargne_nr_plus_values",
       "tbl-irpp-epargne-nr-plus-values")
 ```
 
-<!-- TODO (documentaliste) : liste des États à régime fiscal privilégié (décret de 2014 à 2018, arrêté du ministre des finances à partir de 2019) : textes non identifiés, date de la liste non établie ; la liste n'est pas dans les tableaux. -->
+تُضبط قائمة الدول والأقاليم المعنية بالنسبة المرفّعة أولاً بأمر، هو الأمر عدد 2014-3833 المؤرخ في 3 أكتوبر 2014 «المتعلق بضبط قائمة الملاذات الجبائية» (الرائد الرسمي عدد 86 المؤرخ في 24 أكتوبر 2014)، وهي القائمة الواردة بملحق المذكرة المشتركة عدد 3/2015 [@dgi-nc-3-2015]. ومنذ قانون المالية لسنة 2019 (القانون عدد 2018-56، الفصل 35)، تُضبط بقرار من وزير المالية: قرار 25 مارس 2019 (الرائد الرسمي عدد 27 المؤرخ في 2 أفريل 2019)، المنقّح في 26 سبتمبر 2022 (الرائد الرسمي عدد 108 المؤرخ في 30 سبتمبر 2022، ص 2723) وفي 5 جوان 2026 (الرائد الرسمي عدد 57 المؤرخ في 5 جوان 2026، ص 1059). ولا تختلط هذه القائمة بقائمة الدول المرتبطة مع تونس باتفاقية لتبادل المعلومات (قرار 15 جوان 2022).
+
+<!-- TODO (documentaliste) : textes identifiés au catalogue JORT (cf. docs/notes/resolution-todo-irpp.md,
+L. 1635) ; contenu des listes non extrait, pages de 2014 et 2019 non relevées, intitulés exacts à
+contrôler à l'image. -->
 
 :::: {.chronologie-repliable titre="غير المقيمين، 1990-2026: الحجوز المطبقة على الفوائض وتوزيعات الأرباح والقيم الزائدة، والنصوص التشريعية"}
 
@@ -1725,12 +1754,13 @@ figtools.figure_tabs(
 
 [المساهمة الاجتماعية التضامنية](#g-css) هي جباية مستقلة عن الضريبة على دخل الأشخاص الطبيعيين لكنها توظف على نفس الوعاء وتُصفى معه: أُحدثت بمقتضى الفصل 53 من قانون المالية لسنة 2018، وتحسب كالفارق بين الأداء الناتج عن الجدول المُزاد بنقطة واحدة على كل نسبة شريحة والأداء الناتج عن الجدول غير المُزاد [@lf-2018, art. 53]. ويخفض قانون المالية لسنة 2023 الزيادة إلى نصف نقطة بالنسبة للمداخيل التي يحل أجل التصريح بها في سنوات 2023 و2024 و2025، ويعفي منها الأشخاص الذين لا يتقاضون سوى المرتبات والأجور والجرايات والإيرادات العمرية والتي لا يتجاوز دخْلُهم السنوي الصافي، بعد التنزيلات الخاصة بالوضع والأعباء العائلية، 5 000 دينار [@lf-2023, art. 22]. وقد أُبرز تخصيصها للصناديق الاجتماعية في كتاب [«الصناديق الاجتماعية»](../caisses/_etat_caisses.html#sec-caisses-financeur).
 
-<!-- TODO (documentaliste) : l'article 53 de la loi de finances pour 2018 et l'article 22,
-§ 2, de la loi de finances pour 2023 (demi-point pour les revenus déclarés en 2023-2025, lu dans
-l'édition arabe, JORT n° 141/2022, pp. 4061-4062) sont cités. Reste à documenter le maintien
-opéré par la LF 2025 et l'état du droit pour les revenus déclarés à partir de 2026 ; l'histoire du
-taux est tenue dans le livre « Les caisses de sécurité sociale » (_etat_caisses.qmd), à compléter
-là. Les références d'le paramétrage interne pointent vers un dépôt privé et sont à remplacer par des
+ولا يمسّ قانون المالية لسنة 2025 مساهمة الأشخاص الطبيعيين؛ أما قانون المالية لسنة 2026 فيمدّد العمل بنصف النقطة وبالإعفاء إلى المداخيل التي يحلّ أجل التصريح بها سنة 2026 [@lf-2026, art. 87, pp. 4253-4254]. وبالنسبة لمداخيل سنة 2026، المصرّح بها سنة 2027، تنطبق من جديد الزيادة بنقطة واحدة، ما لم يصدر نص جديد.
+
+<!-- TODO (documentaliste) : LF 2026, art. 87 § 2 lu dans l'édition arabe (couche texte, 24/12/2026),
+pages à confirmer à l'image ; sort des retenues sur les salaires et pensions payés en 2026 non
+établi (l'art. 87 ne vise que l'échéance de déclaration ; aucune note commune de 2026 au corpus).
+L'histoire du taux est tenue dans le livre « Les caisses de sécurité sociale » (_etat_caisses.qmd),
+à compléter là. Les références d'le paramétrage interne pointent vers un dépôt privé et sont à remplacer par des
 URL pist.tn. Cf. Q10 de docs/notes/fiscalite-irpp-besoins-documentation.md. -->
 
 ## إصلاحات الضريبة على دخل الأشخاص الطبيعيين، نصاً بنص {#sec-irpp-reformes}
@@ -1894,7 +1924,10 @@ cette annexe au livre est donc sans objet. -->
 <!-- TODO (bibliographe) : les vingt clés citées par la section « L'évolution de
 l'assiette et des abattements » restent PROVISOIRES tant qu'elles ne sont pas versées dans
 Zotero (groupe 6529669), scripts/sync_biblio.py faisant autorité en sens Zotero →
-references.json : la liste à rapatrier est tenue dans docs/notes/biblio-a-rapatrier.md.
+references.json : la liste à rapatrier était tenue dans docs/notes/biblio-a-rapatrier.md, fichier
+absent du dépôt au 24/12/2026. Contrôle du même jour : toutes les clés citées hors commentaires se
+résolvent dans les references.json du livre et du site (0 manquante) ; présence dans Zotero non
+contrôlée.
 
 Les deux textes autrefois cités en prose sans clé en ont une au fonds commun (constat du
 23 novembre 2026) : loi n° 2001-123 (`loi2001-123-lf2002`, désormais citée pour l'art. 71) et
