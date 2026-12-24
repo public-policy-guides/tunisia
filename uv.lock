@@ -2161,7 +2161,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main#aee4d1e73b1c387e81faa87b5cdfcbbc40cb57d7" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#86e5c821bbcfba2dfa9e6a22731a1ef050d086ee" }
 dependencies = [
     { name = "httpx" },
     { name = "pydantic" },
@@ -2760,7 +2760,7 @@ requires-dist = [
     { name = "jupyter", marker = "extra == 'site'", specifier = ">=1.0" },
     { name = "matplotlib", marker = "extra == 'site'", specifier = ">=3.7" },
     { name = "pandas", marker = "extra == 'site'", specifier = ">=2.0" },
-    { name = "ppg-core", git = "ssh://git@github.com/benjello/socle-socio-fiscal.git?branch=main" },
+    { name = "ppg-core", git = "ssh://git@github.com/public-policy-guides/core.git?branch=main" },
     { name = "pytest", marker = "extra == 'dev'", specifier = ">=8.0" },
     { name = "python-bidi", marker = "extra == 'site'", specifier = ">=0.4" },
     { name = "pyyaml", marker = "extra == 'site'", specifier = ">=6.0" },
