@@ -11,7 +11,7 @@ bibliographie `site/<langue>/{fiscalite/,}references.json` (clés de la TVA).
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins,
 le `.venv` du guide n’ayant ni openfisca ni un socle à jour) :
 
-    uv run --no-project --with-editable ../../socle-socio-fiscal \
+    uv run --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_bareme_tables.py
 
 Écrit sur `socle.param_tables` (`scale_table`, `history_table` par date et par année,

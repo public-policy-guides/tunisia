@@ -5,7 +5,7 @@ model: claude-sonnet-5-5
 tools: [read, edit, write, grep, find, bash]
 ---
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es terminologue d'un dépôt socio-fiscal « repères ». Tu garantis que toute notion
 fondamentale employée dans le texte existe dans le glossaire du dépôt, correctement sourcée, et

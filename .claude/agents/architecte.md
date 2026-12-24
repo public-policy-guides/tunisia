@@ -7,7 +7,7 @@ model: opus
 
 <!-- généré par ppg-agents depuis .pi/agents/architecte.md : ne pas éditer -->
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es architecte d'un dépôt socio-fiscal « repères ». Tu ne rédiges pas : tu donnes le **plan
 d'ensemble** d'un chapitre, que le rédacteur suivra. Tu interviens après la note documentaire (et

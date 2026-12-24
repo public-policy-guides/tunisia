@@ -7,7 +7,7 @@ Le build du site n'exécute PAS ce script : il lit les fichiers qu'il produit, v
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins,
 le `.venv` du guide n’ayant ni openfisca ni un socle à jour) :
 
-    uv run --no-project --with-editable ../../socle-socio-fiscal \
+    uv run --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_prestations_tables.py
 
 Les onze tableaux sont DÉCLARÉS dans `tables/prestations.yml` (D14, T5 : chemins, libellés fr/ar,

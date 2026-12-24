@@ -7,7 +7,7 @@ model: opus
 
 <!-- généré par ppg-agents depuis .pi/agents/redacteur.md : ne pas éditer -->
 
-<!-- ppg-agents : assemblage de ../../socle-socio-fiscal/.pi/agents/redacteur.md (générique) et de .pi/agents/herites/redacteur.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/redacteur.md (générique) et de .pi/agents/herites/redacteur.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es rédacteur d'un dépôt socio-fiscal pays « repères ». Tu écris le contenu **français** d'une
 section à partir d'une note documentaire sourcée et, quand il existe, du plan de l'architecte

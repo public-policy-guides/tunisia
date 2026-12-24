@@ -7,7 +7,7 @@ et leurs `*.liens.yml`.
 
 LANCEMENT (depuis la racine du guide ; le modèle et le socle sont pris dans les dépôts voisins) :
 
-    uv run --no-project --with-editable ../../socle-socio-fiscal \
+    uv run --no-project --with-editable ../core \
         --with-editable ../../openfisca-tunisia python scripts/generate_droit_consommation_tables.py
 
 Écrit sur `socle.param_tables` (relevé des liens `read_ledger`/`note`, valeur en vigueur
