@@ -28,7 +28,7 @@ import matplotlib.pyplot as plt
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import figtools  # noqa: E402
-from socle.quarto import figure_series  # noqa: E402
+from ppg_core.quarto import figure_series  # noqa: E402
 
 BLEU, ROSE, OCRE, VERT, VIOLET, GRIS = "#0b4f6c", "#bf3989", "#c0862b", "#2d8c6f", "#8250df", "#57606a"
 

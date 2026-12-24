@@ -13,8 +13,8 @@ from __future__ import annotations
 from fractions import Fraction
 from pathlib import Path
 
-from socle import generateurs as gen
-from socle import param_tables as pt
+from ppg_core import generateurs as gen
+from ppg_core import param_tables as pt
 
 RACINE = Path(__file__).parent.parent
 VIDE = gen.MISSING

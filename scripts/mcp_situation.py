@@ -22,7 +22,7 @@ def foyer(
     """Un foyer fiscal et un ménage : `parent1` (personne de référence, déclarant), `parent2`
     (conjoint, déclarant) et `enfants` (à charge). Chaque dict donne {variable: valeur} ; un scalaire
     est daté de `periode`, un dict {période: valeur} est gardé tel quel."""
-    from socle.mcp_openfisca import saisies
+    from ppg_core.mcp_openfisca import saisies
 
     personnes = [("parent1", parent1 or {}), ("parent2", parent2)] + [
         (f"enfant{i + 1}", e or {}) for i, e in enumerate(enfants or [])

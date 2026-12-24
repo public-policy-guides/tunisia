@@ -19,7 +19,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from qa_reconstruction_couverture import ALIAS_OPERATION, SOUS_LIGNES_OPERATION, RANG1, charger_poste, fr
-from socle.pages_controle import avertissement
+from ppg_core.pages_controle import avertissement
 
 AVERTISSEMENT = avertissement(objet="si les comptes reconstruits retrouvent l'attendu de l'INS")
 

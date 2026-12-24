@@ -7,7 +7,7 @@ requires-python = ">=3.11"
 license = { text = "AGPL-3.0-or-later" }
 authors = [{ name = "Mahdi Ben Jelloul" }]
 dependencies = [
-    "socle-socio-fiscal",
+    "ppg-core",
 ]
 
 [project.optional-dependencies]
@@ -26,7 +26,7 @@ bypass-selection = true
 # Le cœur est un dépôt privé : on le tire par git (SSH) en temps normal.
 # BASCULE TEMPORAIRE (portage figtools riche) : socle local en path editable. À REBASCULER
 # sur la source git après que l'humain aura relu et poussé le socle.
-socle-socio-fiscal = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
+ppg-core = { git = "ssh://git@github.com/benjello/socle-socio-fiscal.git", branch = "main" }
 # Modèle OpenFisca de la Tunisie (dépôt local) — pour lire le barème de la page IRPP.
 # Le modèle OpenFisca de la Tunisie n'est PAS une dépendance du site : les figures qui en
 # dérivent sont figées dans le cache _freeze (versionné). Pour les rafraîchir en local :

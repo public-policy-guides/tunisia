@@ -20,7 +20,7 @@ sys.path.insert(0, str(_SCRIPTS))
 import dinars_constants  # noqa: E402
 import figtools  # noqa: E402
 import taux_bareme  # noqa: E402
-from socle import bareme_reel  # noqa: E402
+from ppg_core import bareme_reel  # noqa: E402
 
 SERIE_CPE = "cpe-bareme"
 SERIE_IRPP = "irpp-bareme"

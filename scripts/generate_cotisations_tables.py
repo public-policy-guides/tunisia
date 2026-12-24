@@ -42,9 +42,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 
-from socle import format as fmt  # noqa: E402
-from socle import param_tables as pt  # noqa: E402
-from socle import openfisca_params as ofp  # noqa: E402
+from ppg_core import format as fmt  # noqa: E402
+from ppg_core import param_tables as pt  # noqa: E402
+from ppg_core import openfisca_params as ofp  # noqa: E402
 from tables_tn import (  # noqa: E402
     CACHE, LANGUES, Lecture, ecrire_dans_livres, formate_date,
     formate_taux, lien, lecture_modele, modele_utilisable, tableau_evolution_datee,

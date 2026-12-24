@@ -14,7 +14,7 @@ pas défini (`None`, jamais 0). Les séries de tranches sont au format de
 from __future__ import annotations
 
 import figtools  # noqa: F401 — règle la langue et la police du socle avant tout tracé
-from socle.bareme_figures import *  # noqa: F403 — ré-export pour `taux_bareme.<nom>`
-from socle.bareme_figures import set_unite
+from ppg_core.bareme_figures import *  # noqa: F403 — ré-export pour `taux_bareme.<nom>`
+from ppg_core.bareme_figures import set_unite
 
 set_unite({"fr": "D", "ar": "د", "en": "D"})

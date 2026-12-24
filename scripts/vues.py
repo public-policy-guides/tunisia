@@ -31,7 +31,7 @@ from pathlib import Path
 
 import yaml
 
-from socle.structure import charger, selecteur_vues
+from ppg_core.structure import charger, selecteur_vues
 from qa_reconstruction_couverture import ALIAS_OPERATION, SOUS_LIGNES_OPERATION, charger_poste
 
 RACINE = Path(__file__).resolve().parent.parent

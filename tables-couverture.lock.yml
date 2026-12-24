@@ -1,5 +1,5 @@
 # Feuilles du modèle montrées nulle part, par branche (socle.inventaire, D14 T3).
-# Réécrit par `ppg-coverage --arbre … --ecrire-cliquet` ; une hausse est un avertissement.
+# Réécrit par `ppg-coverage --tree … --ecrire-cliquet` ; une hausse est un avertissement.
 energie.electricite: 4
 energie.gaz: 5
 fiscalite_indirecte.accises: 35

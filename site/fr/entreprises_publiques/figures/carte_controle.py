@@ -329,7 +329,7 @@ def preparer_graphe(caption: str) -> dict:
     png_dir.mkdir(parents=True, exist_ok=True)
     mfig = fig_graphe()
     mfig.denominateur_exempt = "schéma de réseau (liens de contrôle), aucun montant"
-    from socle import figures_denominateurs   # repli PNG hors figure_tabs : inventaire explicite
+    from ppg_core import figures_denominateurs   # repli PNG hors figure_tabs : inventaire explicite
     figures_denominateurs.collecter(_SLUG_GRAPHE, [(None, mfig)], caption=caption)
     mfig.savefig(png_dir / f"{_SLUG_GRAPHE}.png", dpi=150, bbox_inches="tight")
     plt.close(mfig)
