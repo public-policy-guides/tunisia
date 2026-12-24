@@ -1022,10 +1022,9 @@ figtools.figure_tabs(
         "entrées et des sorties, tracé ici, et 337 200 au tableau par montant versé. Le solde "
         "des entrées et des sorties égale la variation du nombre de décembre. La troisième "
         "vue rapporte les seuls décomptes de ménages de la Banque mondiale au nombre de ménages "
-        "du pays, celui des recensements de l'INS (2 712 976 en 2014, 3 472 188 en 2024) ; "
-        "entre deux recensements, ce nombre est interpolé par le guide à taux de croissance "
-        "annuel constant (marque creuse), et les décomptes postérieurs au recensement de 2024 "
-        "n'ont pas de dénominateur. Les allocataires du ministère, individus ou familles, n'y "
+        "du pays, celui des recensements de l'INS (2 712 976 en 2014, 3 472 188 en 2024). "
+        "Seuls les décomptes d'une année de recensement ont un dénominateur : le guide "
+        "n'estime pas le nombre de ménages entre deux recensements ni après le dernier. Les allocataires du ministère, individus ou familles, n'y "
         "sont pas rapportés."),
     generated="{{< meta date >}}",
     nominal=False,
