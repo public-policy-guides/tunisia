@@ -41,6 +41,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   (`impot_revenu.exoneration.seuil`), minimum d'impôt (`impot_revenu.minimum_impot.taux`, où un écart
   est déjà connu : palier 45 % 1997-1998, baisse 2017 — cf. backlog-irpp.md). Chaque ajout demande des
   étapes datées dans le dispositif (sinon désaccords de date) : à instruire avec le juriste.
+- [ ] **Étapes du dispositif non publiées** (constaté 25/12) : aucune page rendue ne reprend les
+  `etapes` de `dispositifs/irpp.yml` (ni le texte de l'étape 2017 ni celui de 2019) ; la chronologie de
+  la page IRPP n'est pas câblée sur le dispositif. À vérifier avec le socle (`policies` de
+  structure-fr.yml) avant de compter sur le dispositif pour l'affichage.
 - [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
