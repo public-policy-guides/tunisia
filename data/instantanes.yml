@@ -1,4 +1,213 @@
 _metadonnees:
+  cnrps.deces_pensionne:
+    reference:
+      '1974-06-01':
+      - href: https://www.pist.tn/jort/1974/1974F/Jo03674.pdf
+        note: امر عدد 572 لسنة 1974 مؤرخ في22 ماي 1974 بتعلق براس المال عند الوفاة
+        title: Décret n° 74-572 du 22 mai 1974 relatif au capital-décès, article 7
+          (JORT n° 36 du 24 mai 1974, p. 1109)
+      - href: https://www.pist.tn/jort/1974/1974A/Ja03674.pdf
+        title: امر عدد 572 لسنة 1974 مؤرخ في 22 ماي 1974 يتعلق براس المال عند الوفاة
+      '1993-07-01':
+      - href: https://www.pist.tn/jort/1993/1993F/Jo01393.pdf
+        note: 'Les principales dispositions du décret n°93-308 susvisé permettent
+          aux agents publics d''opter pour 1''une des deux branches suivantes :  La
+          branche générale où la cotisation est calculée sur la base de tous les éléments
+          de la rémunération, soumis à retenue pour pension; La branche facultative
+          transitoire où la cotisation est calculée uniquement sur le salaire de base.'
+        title: Décret n° 93-308 du 1er février 1993 relatif au régime du capital-décès,
+          article 2 (taux maintenu) ; entrée en vigueur au 1er juillet 1993 (article
+          15)
+      - href: https://www.pist.tn/jort/1993/1993A/Ja01393.pdf
+        note: 'طبقا لمنشور الوزير الأول عدد 12 بتاريخ 15 فيفري 1993 حول تطبيق الأمر
+          عدد 308 لسنة 1993 : يمكن الأعوان العموميين من اختيار أحد الفرعين التاليين
+          : الفرع العام وهو فرع تحتسب فيه المساهمة على كافة عناصر المرتب الخاضعة للحجز
+          بعنوان جراية التقاعد، الفرع الاختياري الانتقالي وهو فرع تحتسب فيه المساهمة
+          على الأجر الأساسي فحسب'
+        title: أمر عدد 308 لسنة 1993 مؤرخ في 1 فيفري 1993 يتعلق بنظام رأس المال عند
+          الوفاة
+      - href: https://gitlab.com/benjello/tunisia-legislative-references/-/blob/main/lois/1993/circulaire_93_12_ar.pdf
+        note: 'طبقا لمنشور الوزير الأول عدد 12 بتاريخ 15 فيفري 1993 حول تطبيق الأمر
+          عدد 308 لسنة 1993 : يمكن الأعوان العموميين من اختيار أحد الفرعين التاليين
+          : الفرع العام وهو فرع تحتسب فيه المساهمة على كافة عناصر المرتب الخاضعة للحجز
+          بعنوان جراية التقاعد، الفرع الاختياري الانتقالي وهو فرع تحتسب فيه المساهمة
+          على الأجر الأساسي فحسب'
+        title: Circulaire du premier ministre n°12  du 15 février 1993
+  cnrps.deces_salarie:
+    reference:
+      '1974-06-01':
+      - href: https://www.pist.tn/jort/1974/1974F/Jo03674.pdf
+        title: Décret n° 74-572 du 22 mai 1974 relatif au capital-décès, article 7
+          (JORT n° 36 du 24 mai 1974, p. 1109)
+      - href: https://www.pist.tn/jort/1974/1974A/Ja03674.pdf
+        title: الامر عدد 572 لسنة 1974 المؤرخ في 22 ماي 1974 يتعلق براس المال عند
+          الوفاة (الفصل 7)
+      '1993-07-01':
+      - href: https://www.pist.tn/jort/1993/1993F/Jo01393.pdf
+        note: 'Conformément au Circulaire du premier ministre n°12 du 15 février 1993,
+          Les principales dispositions du décret n°93-308 susvisé permettent aux agents
+          publics d''opter pour 1''une des deux branches suivantes : La branche générale
+          où la cotisation est calculée sur la base de tous les éléments de la rémunération,
+          soumis à retenue pour pension; La branche facultative transitoire où la
+          cotisation est calculée uniquement sur le salaire de base.'
+        title: Décret n° 93-308 du 1er février 1993 relatif au régime du capital-décès,
+          article 2 (taux maintenu, assiette élargie) ; entrée en vigueur au 1er juillet
+          1993 (article 15)
+      - href: https://www.pist.tn/jort/1993/1993A/Ja01393.pdf
+        note: 'طبقا لمنشور الوزير الأول عدد 12 بتاريخ 15 فيفري 1993 حول تطبيق الأمر
+          عدد 308 لسنة 1993 : يمكن الأعوان العموميين من اختيار أحد الفرعين التاليين
+          : الفرع العام وهو فرع تحتسب فيه المساهمة على كافة عناصر المرتب الخاضعة للحجز
+          بعنوان جراية التقاعد، الفرع الاختياري الانتقالي وهو فرع تحتسب فيه المساهمة
+          على الأجر الأساسي فحسب'
+        title: أمر عدد 308 لسنة 1993 مؤرخ في 1 فيفري 1993 يتعلق بنطام رأس المال عند
+          الوفاة
+      - href: https://gitlab.com/benjello/tunisia-legislative-references/-/blob/main/lois/1993/circulaire_93_12_ar.pdf
+        title: Circulaire du premier ministre n°12 du 15 février 1993
+  cnrps.maladie_employeur:
+    reference:
+      '1973-04-01':
+      - href: https://www.pist.tn/jort/1973/1973F/Jo01073.pdf
+        note: 'JORT n° 10 des 9, 13 et 16 mars 1973, p. 356. Article 16 : « La contribution
+          de l''Etat aux régimes obligatoires des prestations en nature et de Prévoyance
+          Sociale est fixée à 1 % et assise sur les éléments de la rémunération soumise
+          à retenue pour pension. » L''article 18 fait prendre effet le décret au
+          1er avril 1973. La date de 1959 que portait ce fichier était sans appui
+          textuel. Lu à l''image (édition française scannée). Édition arabe : https://www.pist.tn/jort/1973/1973A/Ja01073.pdf'
+        title: Décret n° 73-91 du 12 mars 1973 portant organisation des régimes de
+          prévoyance sociale, article 16
+      - href: https://www.pist.tn/jort/1973/1973A/Ja01073.pdf
+        title: الأمر عدد 91 لسنة 1973 المؤرخ في 12 مارس 1973 المتعلق بضبط الأنظمة
+          المتعلقة بالحيطة الاجتماعية، الفصل 16
+      '2007-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'JORT n° 49 du 19 juin 2007, p. 2157. Article 4, régime obligatoire
+          de prévoyance des affiliés à la CNRPS en activité : au 1er juillet 2007
+          le taux global passe à 3 %, dont « 2 % au titre des cotisations en application
+          […] prévu par le décret n° 73-91 » (soit 1 % salarié + 1 % employeur) et
+          « 1 % au titre des cotisations supplémentaires à la charge de l''employeur
+          ». La part employeur passe donc de 1 % à 2 %. Édition arabe : https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, article 4
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: أمر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها، الفصل 4
+      '2008-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: Au 1er juillet 2008 le taux global est relevé de 3 % à 4,88 % ; le relèvement
+          de 1,88 % se répartit en 1 % à la charge de l'employeur et 0,88 % à la charge
+          du salarié. La part employeur passe de 2 % à 3 %.
+        title: Décret n° 2007-1406 du 18 juin 2007, article 4, 2)
+      '2009-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: Au 1er juillet 2009 le taux global est relevé de 4,88 % à 6,75 % ; le
+          relèvement de 1,87 % se répartit en 1 % à la charge de l'employeur et 0,87
+          % à la charge du salarié. La part employeur passe de 3 % à 4 %.
+        title: Décret n° 2007-1406 du 18 juin 2007, article 4, 3)
+  cnrps.maladie_pensionne:
+    reference:
+      '1973-04-01':
+      - href: https://www.pist.tn/jort/1973/1973F/Jo01073.pdf
+        note: 'JORT n° 10 des 9, 13 et 16 mars 1973, p. 356. L''article 15, dernier
+          alinéa : « La cotisation due par le retraité et la veuve de retraité titulaire
+          d''une pension directe ou de reversion est fixée à 2 % de leur pension en
+          principal. » L''article 18 fait prendre effet le décret « à compter du 1er
+          avril 1973 ». Aucun texte modifiant ce taux de 2 % avant 2007 n''a été identifié
+          ; le décret du 12 avril 1951 prélevait auparavant 0,50 % sous plafond (non
+          lu). La date de 1959 que portait ce fichier était sans appui textuel. Lu
+          à l''image (édition française scannée). Relecture du 25/12/2026 : l''article
+          15 traite de la cotisation supplémentaire du régime facultatif d''assurance
+          maladie ; les 2 % pourraient viser les seuls retraités de ce régime (le
+          régime obligatoire étant alors probablement à 1 %, ce qui expliquerait l''absence
+          de baisse apparente en 2007), sans texte qui le dise : valeur conservée,
+          à confirmer. Le décret n° 88-186 du 6 février 1988 (JORT n° 14, p. 284-285)
+          n''abroge que les alinéas 3 et 4 de l''article 15. Édition arabe : https://www.pist.tn/jort/1973/1973A/Ja01073.pdf'
+        title: Décret n° 73-91 du 12 mars 1973 portant organisation des régimes de
+          prévoyance sociale, article 15
+      - href: https://www.pist.tn/jort/1973/1973A/Ja01073.pdf
+        title: الأمر عدد 91 لسنة 1973 المؤرخ في 12 مارس 1973 المتعلق بضبط الأنظمة
+          المتعلقة بالحيطة الاجتماعية، الفصل 15
+      '2007-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'JORT n° 49 du 19 juin 2007, Titre III p. 2162. L''article 2 assied
+          la cotisation sur le montant brut de la pension. L''article 13 échelonne
+          le taux dû par les titulaires de pension affiliés à la CNRPS au titre du
+          régime obligatoire de prévoyance sociale : 1 % au 1er juillet 2007, 2 %
+          en 2008, 3 % en 2009, 4 % en 2010 — plafond de 4 % fixé par l''article 12.
+          Ce régime de base d''assurance maladie succède à la prévoyance de 2 % du
+          décret n° 73-91 ; l''articulation des deux prélèvements (succession ou cumul)
+          reste à confirmer. Édition arabe : https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, articles 2, 12 et 13
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: أمر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها، الفصول 2 و12 و13
+      '2008-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        title: Décret n° 2007-1406 du 18 juin 2007, fixant l’assiette de calcul des
+          taux de cotisations dues au titre de régime de base d’assurance maladie
+          et ses étapes d’application.
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: امر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها
+      '2009-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        title: Décret n° 2007-1406 du 18 juin 2007, fixant l’assiette de calcul des
+          taux de cotisations dues au titre de régime de base d’assurance maladie
+          et ses étapes d’application.
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: امر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها
+      '2010-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        title: Décret n° 2007-1406 du 18 juin 2007, fixant l’assiette de calcul des
+          taux de cotisations dues au titre de régime de base d’assurance maladie
+          et ses étapes d’application.
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: امر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها
+  cnrps.maladie_salarie:
+    reference:
+      '1973-04-01':
+      - href: https://www.pist.tn/jort/1973/1973F/Jo01073.pdf
+        note: 'JORT n° 10 des 9, 13 et 16 mars 1973, p. 356. Article 14 : la cotisation
+          de l''assuré en activité ayant opté pour le régime des prestations en nature,
+          institué par le décret du 12 avril 1951, « est fixée à 1 % et assise sur
+          les éléments de la rémunération soumise à retenues pour pensions ». L''article
+          18 fait prendre effet le décret au 1er avril 1973. Lu à l''image (édition
+          française scannée). Édition arabe : https://www.pist.tn/jort/1973/1973A/Ja01073.pdf'
+        title: Décret n° 73-91 du 12 mars 1973 portant organisation des régimes de
+          prévoyance sociale, article 14
+      - href: https://www.pist.tn/jort/1973/1973A/Ja01073.pdf
+        title: الأمر عدد 91 لسنة 1973 المؤرخ في 12 مارس 1973 المتعلق بضبط الأنظمة
+          المتعلقة بالحيطة الاجتماعية، الفصل 14
+      '2008-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'JORT n° 49 du 19 juin 2007, p. 2157. Régime obligatoire de prévoyance
+          des affiliés à la CNRPS en activité : au 1er juillet 2008, le taux global
+          est relevé de 3 % à 4,88 % ; le relèvement de 1,88 % se répartit en 1 %
+          à la charge de l''employeur et 0,88 % à la charge du salarié. La part salariale
+          passe de 1 % à 1,88 %. Édition arabe : https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, article 4, 2)
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: أمر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها، الفصل 4
+      '2009-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: Au 1er juillet 2009, le taux global est relevé de 4,88 % à 6,75 % ;
+          le relèvement de 1,87 % se répartit en 1 % à la charge de l'employeur et
+          0,87 % à la charge du salarié. La part salariale passe de 1,88 % à 2,75
+          %.
+        title: Décret n° 2007-1406 du 18 juin 2007, article 4, 3)
   cnrps.retraite_employeur:
     reference:
       '1959-02-01':
@@ -819,6 +1028,53 @@ _metadonnees:
           arabe : https://www.pist.tn/jort/2017/2017A/Ja1012017.pdf'
         title: Loi n° 2017-66 du 18 décembre 2017, portant loi de finances pour l'année
           2018, articles 43 et 67
+cnrps.deces_pensionne:
+  '1974-06-01':
+  - - 0
+    - 0.005
+cnrps.deces_salarie:
+  '1974-06-01':
+  - - 0
+    - 0.01
+cnrps.maladie_employeur:
+  '1973-04-01':
+  - - 0
+    - 0.01
+  '2007-07-01':
+  - - 0
+    - 0.02
+  '2008-07-01':
+  - - 0
+    - 0.03
+  '2009-07-01':
+  - - 0
+    - 0.04
+cnrps.maladie_pensionne:
+  '1973-04-01':
+  - - 0
+    - 0.02
+  '2007-07-01':
+  - - 0
+    - 0.01
+  '2008-07-01':
+  - - 0
+    - 0.02
+  '2009-07-01':
+  - - 0
+    - 0.03
+  '2010-07-01':
+  - - 0
+    - 0.04
+cnrps.maladie_salarie:
+  '1973-04-01':
+  - - 0
+    - 0.01
+  '2008-07-01':
+  - - 0
+    - 0.0188
+  '2009-07-01':
+  - - 0
+    - 0.0275
 cnrps.retraite_employeur:
   '1959-02-01':
   - - 0

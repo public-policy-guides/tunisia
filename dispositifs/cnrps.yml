@@ -8,7 +8,7 @@
 # indemnités et primes entrant dans le calcul de la pension (1975).
 
 id: cnrps
-titre: Cotisations de retraite du secteur public (CNRPS)
+titre: Cotisations sociales du secteur public (CNRPS)
 traductions:
   ar: {titre: المساهمات في نظام الجرايات المدنية والعسكرية للتقاعد}
 etapes:
@@ -163,6 +163,73 @@ etapes:
       # du JORT), JORT n° 50 du 6 juillet 1993, p. 931 (image, OCR) — citée dans la nature, hors `textes`
       # parce qu'elle ne modifie pas le taux (sinon désaccord de texte avec le modèle).
 
+  - id: cnrps-1973
+    periode: paie 1973
+    nature: >
+      Organisation des régimes de prévoyance sociale du secteur public : cotisation de 1 % de l'affilié
+      (art. 14) et contribution de 1 % de l'employeur (art. 16) au régime obligatoire ; effet « du 1er avril
+      1973 » (art. 18). L'art. 15 traite de la cotisation supplémentaire du régime facultatif ; son dernier
+      alinéa fixe à 2 % de la pension en principal la cotisation « due par le retraité et la veuve de
+      retraité » ; sa portée (régime facultatif seul ou tous les retraités) n'est pas établie : saisie en
+      lecture littérale.
+    date_effet: "1973-04-01"
+    rupture: true
+    statut: verifie        # OCR, p. 356
+    textes:
+      - loi: Décret n° 73-91 du 12 mars 1973 portant organisation des régimes de prévoyance sociale
+        article: art. 14 (affilié), art. 16 (employeur), art. 18 (effet)
+        jo: JORT n° 10 des 9, 13 et 16 mars 1973, p. 356 (image, OCR)
+        url: https://www.pist.tn/jort/1973/1973F/Jo01073.pdf
+
+  - id: cnrps-deces-1974
+    periode: paie 1974
+    nature: >
+      Capital-décès : cotisation de 1 % des émoluments de l'affilié et de 0,50 % du produit brut de la
+      pension (art. 7). Le décret ne fixe aucune date d'effet (art. 8 et 9 : abrogation et publication) ;
+      il est publié le 24 mai 1974. Le 1er juin 1974 est une convention (celle du modèle).
+    date_effet: "1974-06-01"
+    rupture: true
+    statut: verifie        # OCR, p. 1109 ; date non énoncée
+    textes:
+      - loi: Décret n° 74-572 du 22 mai 1974 relatif au capital-décès
+        article: art. 7
+        jo: JORT n° 36 du 24 mai 1974, p. 1109 (image, OCR)
+        url: https://www.pist.tn/jort/1974/1974F/Jo03674.pdf
+
+  - id: cnrps-deces-1993
+    periode: paie 1993
+    nature: >
+      Nouveau régime du capital-décès : taux inchangés (1 % de la rémunération globale soumise à retenue
+      pour pension, 0,50 % du produit brut de la pension, art. 2) mais assiette élargie de l'affilié, avec
+      une option transitoire pour l'assiette du traitement de base (art. 12-13). Entrée en vigueur « à
+      compter du 1er juillet 1993 » (art. 15) ; abrogation du décret 74-572 (art. 14).
+    date_effet: "1993-07-01"
+    rupture: false
+    statut: verifie        # OCR, p. 247
+    textes:
+      - loi: Décret n° 93-308 du 1er février 1993 relatif au régime du capital-décès
+        article: art. 2, 12-15
+        jo: JORT n° 13 du 16 février 1993, p. 246-247 (image, OCR)
+        url: https://www.pist.tn/jort/1993/1993F/Jo01393.pdf
+
+  - id: cnrps-maladie-2007
+    periode: paie 2007-2010
+    nature: >
+      Régime de base d'assurance maladie (loi 2004-71, art. 15 : 6,75 % des salaires, dont 4 % à la charge de
+      l'employeur et 2,75 % à la charge de l'affilié ; 4 % des pensions). Le décret 2007-1406 en fixe les
+      étapes : employeur +1 point aux 1er juillet 2007, 2008 et 2009 (2 %, 3 %, 4 %) ; affilié inchangé en
+      2007, puis +0,88 point en 2008 (1,88 %) et +0,87 point en 2009 (2,75 %) (art. 4) ; titulaires de
+      pension du régime obligatoire : 1 %, 2 %, 3 % puis 4 % du montant brut de la pension aux 1er juillet
+      2007 à 2010 (art. 2, 12, 13). Entrée en vigueur au 1er juillet 2007 (art. 16).
+    date_effet: "2007-07-01"
+    rupture: true
+    statut: verifie        # OCR ; art. 13 aussi lu dans l'édition arabe (mêmes valeurs)
+    textes:
+      - loi: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application
+        article: art. 4 (actifs), art. 13 (pensionnés), art. 16 (entrée en vigueur)
+        jo: JORT n° 49 du 19 juin 2007, p. 2157-2158 (art. 4) et p. 2162 (art. 13) (image, OCR)
+        url: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+
 parametres:
   - id: retraite_salarie
     datation: paie
@@ -214,3 +281,67 @@ parametres:
       "2009-01-01": [[0, 0.115]]   # idem
       "2011-07-01": [[0, 0.125]]   # décret-loi 2011-48, art. 1er, JORT n° 41/2011, p. 844 (incrément 1)
       "2019-06-01": [[0, 0.145]]   # loi 2019-37, art. 4, JORT n° 35/2019, p. 1314 (incrément 2)
+
+  - id: maladie_employeur
+    datation: paie
+    type: bareme
+    libelle: Contribution de l'employeur à la prévoyance sociale puis à l'assurance maladie (CNRPS)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_employeur.maladie
+    etapes: {"1973-04-01": cnrps-1973, "2007-07-01": cnrps-maladie-2007, "2008-07-01": cnrps-maladie-2007,
+             "2009-07-01": cnrps-maladie-2007}
+    valeurs:
+      "1973-04-01": [[0, 0.01]]   # décret 73-91, art. 16 et 18, JORT n° 10/1973, p. 356 (OCR)
+      "2007-07-01": [[0, 0.02]]   # décret 2007-1406, art. 4, JORT n° 49/2007, p. 2157-2158 (OCR)
+      "2008-07-01": [[0, 0.03]]   # idem
+      "2009-07-01": [[0, 0.04]]   # idem ; loi 2004-71, art. 15 (4 %)
+
+  - id: maladie_salarie
+    datation: paie
+    type: bareme
+    libelle: Cotisation de l'affilié à la prévoyance sociale puis à l'assurance maladie (CNRPS)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_salarie.maladie
+    etapes: {"1973-04-01": cnrps-1973, "2008-07-01": cnrps-maladie-2007, "2009-07-01": cnrps-maladie-2007}
+    valeurs:
+      "1973-04-01": [[0, 0.01]]    # décret 73-91, art. 14 et 18, JORT n° 10/1973, p. 356 (OCR)
+      "2008-07-01": [[0, 0.0188]]  # décret 2007-1406, art. 4, JORT n° 49/2007, p. 2157-2158 (OCR)
+      "2009-07-01": [[0, 0.0275]]  # idem ; loi 2004-71, art. 15 (2,75 %)
+
+  - id: maladie_pensionne
+    datation: paie
+    type: bareme
+    libelle: Cotisation des titulaires de pension au régime de base d'assurance maladie (régime obligatoire)
+    champ: pension en principal (1973), montant brut de la pension (2007) ; portée des 2 % de 1973 incertaine (voir cnrps-1973)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.pensionne_cnrps.prevoyance_sociale
+    etapes: {"1973-04-01": cnrps-1973, "2007-07-01": cnrps-maladie-2007, "2008-07-01": cnrps-maladie-2007,
+             "2009-07-01": cnrps-maladie-2007, "2010-07-01": cnrps-maladie-2007}
+    valeurs:
+      "1973-04-01": [[0, 0.02]]   # décret 73-91, art. 15 dernier alinéa et art. 18, JORT n° 10/1973, p. 356 (OCR) ; lecture littérale
+      "2007-07-01": [[0, 0.01]]   # décret 2007-1406, art. 13, JORT n° 49/2007, p. 2162 (OCR)
+      "2008-07-01": [[0, 0.02]]   # idem
+      "2009-07-01": [[0, 0.03]]   # idem
+      "2010-07-01": [[0, 0.04]]   # idem ; loi 2004-71, art. 15 (4 %)
+
+  - id: deces_salarie
+    datation: paie
+    type: bareme
+    libelle: Cotisation de l'affilié au capital-décès (CNRPS)
+    champ: émoluments soumis à retenue (rémunération globale depuis 1993)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_salarie.deces
+    etapes: {"1974-06-01": cnrps-deces-1974}
+    valeurs:
+      "1974-06-01": [[0, 0.01]]   # décret 74-572, art. 7, JORT n° 36/1974, p. 1109 (OCR) ; maintenu par 93-308, art. 2
+
+  - id: deces_pensionne
+    datation: paie
+    type: bareme
+    libelle: Cotisation des titulaires de pension au capital-décès (CNRPS)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.pensionne_cnrps.deces
+    etapes: {"1974-06-01": cnrps-deces-1974}
+    valeurs:
+      "1974-06-01": [[0, 0.005]]  # décret 74-572, art. 7, JORT n° 36/1974, p. 1109 (OCR) ; maintenu par 93-308, art. 2
+
