@@ -53,6 +53,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   `nb_enf` comptait l'enfant de 20 ans (`age <= 20`) alors que le code dit « moins de 20 ans ».
 - Résultat : valeur 28/28, date 28/28, texte 28/28 (100 %) ; planchers réécrits.
 
+## Quatrième mesure (25/12 : minimum d'impôt de l'art. 12 bis ; openfisca-tunisia #584)
+
+- Paramètre `minimum_impot_avantages` (`impot_revenu.minimum_impot.taux`, datation `effet`) et cinq
+  étapes `irpp-minimum-{1993,1994,1997,1999,2017}`. L'écart connu (0 jusqu'en 1998 dans le modèle)
+  est corrigé dans le modèle (30 % 1993-1996, 45 % 1997-1998). Résultat : 34/34 sur les trois
+  composantes ; planchers réécrits.
+- Restent à mesurer : `impot_revenu.tspr.*`, `impot_revenu.exoneration.seuil`.
+
 ## Correction de pagination (25/12, openfisca-tunisia #583)
 
 - L'article 14 de la LF 2017 (barème, abattement des salaires) est en **p. 3832** du JORT n° 105 du
@@ -71,8 +79,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [ ] **Périmètre étroit** : un seul paramètre (le barème). Étendre aux paramètres IRPP dont le chapitre
   donne des valeurs vérifiées : déductions pour charges de famille (`impot_revenu.deductions.famille` : chef de famille, quatre enfants, enfant étudiant, infirme, parent à charge, limites d'âge : FAITS le 25/12),
   abattements des salaires et pensions (`impot_revenu.tspr.*`), seuil d'exonération
-  (`impot_revenu.exoneration.seuil`), minimum d'impôt (`impot_revenu.minimum_impot.taux`, où un écart
-  est déjà connu : palier 45 % 1997-1998, baisse 2017 — cf. backlog-irpp.md). Chaque ajout demande des
+  (`impot_revenu.exoneration.seuil`) ; minimum d'impôt FAIT le 25/12 (4e mesure). Chaque ajout demande des
   étapes datées dans le dispositif (sinon désaccords de date) : à instruire avec le juriste.
 - [ ] **Étapes du dispositif non publiées** (constaté 25/12) : aucune page rendue ne reprend les
   `etapes` de `dispositifs/irpp.yml` (ni le texte de l'étape 2017 ni celui de 2019) ; la chronologie de

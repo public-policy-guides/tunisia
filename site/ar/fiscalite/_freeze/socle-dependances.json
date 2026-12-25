@@ -1,15 +1,15 @@
 {
  "#resultats": {
-  "_depenses_fiscales.qmd": "5ef7f814b276370df362487213f009761f381bb8",
+  "_depenses_fiscales.qmd": "e7aedb946d1d17315d8c885f5b21b71a7c0fd489",
   "_droits_consommation.qmd": "34e58db1171cd7ed3b28a5a441b6c29c6f0ace03",
   "_droits_douane.qmd": "9fc3f98071ed9e31ced4b5f5b7d677cafd6921e6",
-  "_impot_revenu.qmd": "a01f5142181d51181119766b7c9799bdbc47302b",
+  "_impot_revenu.qmd": "83d44140cda1f619f59802402aa5d712c00c16c0",
   "_impot_societes.qmd": "0ccb7b4a6c5e538cd2140953960b8c47d86c4781",
   "_patrimoine_immobilier.qmd": "9cd6434d1e3e4744a5f079663e1ba47eb806e0ab",
   "_regimes_incitation.qmd": "7ceba76c413cfd9ba27b0975f5d2c72e5f1bf0d8",
   "_timbre_enregistrement.qmd": "a242a8e46165cda22a03b5adab015ec54bb3d6bf",
   "_tva.qmd": "f8d17ff4bd7cbb849946db9f6b38267a37ffd918",
-  "index.qmd": "ad04b5b15da34bb6a5c103840b0a45dd810f406a"
+  "index.qmd": "0612acd86db015e45c0d1c87d64802ec11d481ec"
  },
  "_depenses_fiscales.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
@@ -24,7 +24,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
-  "dispositifs/irpp.yml": "0e6f8136b3e02733f17c1b3b09f52ceee8017c3d",
+  "dispositifs/irpp.yml": "33ab7fea980a642916505c01432234c5f08bf2de",
   "docs/notes/relecture-entreprises-publiques/recettes.json": "ba765c84c94ba4309e35fbf357f1cd40dfd26e6d",
   "scripts/figtools.py": "948ff7955cf91fb90204fe8266f239ff684da86c",
   "site/ar/fiscalite/figdata/fig_depenses_fiscales_total.csv": "s1:f127f00094d73085ececb1ac38f4900cbde5d847",
@@ -124,7 +124,7 @@
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/protectorat-recettes-articles.csv": "52d47e4d8311c00441cabc9674f46f1150ee0243",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
-  "dispositifs/irpp.yml": "0e6f8136b3e02733f17c1b3b09f52ceee8017c3d",
+  "dispositifs/irpp.yml": "33ab7fea980a642916505c01432234c5f08bf2de",
   "scripts/dinars_constants.py": "87e5409b5e0d35aa0d197e95b84f5032991f55b1",
   "scripts/figtools.py": "948ff7955cf91fb90204fe8266f239ff684da86c",
   "scripts/openfisca_tables.py": "aed75c49cb4ce74039fe3a0ba23fc812f25dbef6",
@@ -357,7 +357,7 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/recettes-fiscales-composition.csv": "e2dad6e6da8e3ec93fab03e2b2761a0580081304",
-  "dispositifs/irpp.yml": "0e6f8136b3e02733f17c1b3b09f52ceee8017c3d",
+  "dispositifs/irpp.yml": "33ab7fea980a642916505c01432234c5f08bf2de",
   "scripts/figtools.py": "948ff7955cf91fb90204fe8266f239ff684da86c",
   "site/ar/fiscalite/_gen/overview-adjacent.md": "0d5e23722595194ef37149274db3787158294d90",
   "site/ar/fiscalite/_gen/overview-families.md": "39c498968c1a3904d705549b4cb9562315aa006c",

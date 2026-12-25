@@ -57,6 +57,61 @@ etapes:
             article: الفقرة الأولى من الفصل 44
             jo: الرائد الرسمي عدد 1 بتاريخ 2-5 جانفي 1990، ص. 3-21 (الفصل 44 ص. 9)
 
+  - id: irpp-minimum-1993
+    periode: "1993"
+    nature: >
+      Article 12 bis ajouté à la loi n° 89-114 : les entreprises individuelles bénéficiaires
+      d'exonérations fiscales doivent un impôt minimum de 30 % de l'impôt dû sur le revenu global
+      compte non tenu de ces exonérations (personnes physiques totalement exportatrices exclues).
+      La loi n'a pas d'article d'application : en vigueur le 2 janvier 1993 (un jour franc après
+      la publication du 31 décembre 1992) ; 1er janvier 1993 retenu pour l'année d'imposition.
+    date_effet: "1993-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 92-122 du 29 décembre 1992 portant loi de finances pour la gestion 1993
+        article: art. 112
+        jo: JORT n° 88 du 31 décembre 1992, p. 1678
+        url: https://www.pist.tn/jort/1992/1992F/Jo08892.pdf
+
+  - id: irpp-minimum-1994
+    periode: "1994"
+    nature: >
+      Minimum de l'article 12 bis étendu à toutes les personnes physiques bénéficiaires
+      d'exonérations fiscales, au même taux de 30 % ; application au 1er janvier 1994 (art. 77).
+    date_effet: "1994-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 93-125 du 27 décembre 1993 portant loi de finances pour la gestion 1994
+        article: art. 42
+        jo: JORT n° 100 du 31 décembre 1993, p. 2198
+        url: https://www.pist.tn/jort/1993/1993F/Jo10093.pdf
+
+  - id: irpp-minimum-1997
+    periode: "1997"
+    nature: >
+      Minimum de l'article 12 bis porté à 45 % de l'impôt dû compte non tenu des exonérations ;
+      application au 1er janvier 1997 (art. 54).
+    date_effet: "1997-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 96-113 du 30 décembre 1996 portant loi de finances pour la gestion 1997
+        article: art. 23
+        jo: JORT n° 105 du 31 décembre 1996, p. 2580
+        url: https://www.pist.tn/jort/1996/1996F/Jo10596.pdf
+
+  - id: irpp-minimum-1999
+    periode: "1999"
+    nature: >
+      Taux des minima des articles 12 et 12 bis de la loi n° 89-114 relevés « à partir du 1er
+      janvier 1999 » à 20 % (sociétés) et 60 % (personnes physiques).
+    date_effet: "1999-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour l'année 1998
+        article: art. 62
+        jo: JORT n° 104 des 30-31 décembre 1997, p. 2441
+        url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+
   - id: irpp-infirme-2004
     periode: revenus 2004
     nature: >
@@ -132,6 +187,20 @@ etapes:
         article: art. 14-1
         jo: JORT n° 105 du 27 décembre 2016, p. 3832
         url: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
+
+  - id: irpp-minimum-2017
+    periode: 1er avril 2017
+    nature: >
+      Taux de 60 % de l'article 12 bis remplacé par 45 % (refonte des avantages fiscaux), « à
+      partir du 1er avril 2017 » (art. 23, p. 784) : date calendaire, au milieu d'une année de
+      revenus ; l'exercice de rattachement n'est pas établi.
+    date_effet: "2017-04-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux
+        article: art. 2 § 6
+        jo: JORT n° 15 du 21 février 2017, p. 778
+        url: https://www.pist.tn/jort/2017/2017F/Jo0152017.pdf
 
   - id: irpp-parent-2019
     periode: revenus 2019
@@ -326,3 +395,19 @@ parametres:
     chemin: impot_revenu.deductions.famille.age_sup
     valeurs:
       "1990": 25
+  # Minimum d'impôt de l'article 12 bis de la loi n° 89-114 : textes lus à l'image (1992, 1993,
+  # 1996) ou sur la couche texte (1997, 2017), le 25/12/2026. Dates calendaires (datation effet).
+  - id: minimum_impot_avantages
+    datation: effet
+    type: valeur
+    libelle: Minimum d'impôt au titre des avantages fiscaux (art. 12 bis de la loi n° 89-114)
+    champ: fraction de l'impôt dû sur le revenu global compte non tenu des exonérations
+    unite: taux
+    chemin: impot_revenu.minimum_impot.taux
+    valeurs:
+      "1990": 0
+      "1993": 0.30
+      "1994": 0.30
+      "1997": 0.45
+      "1999": 0.60
+      "2017-04-01": 0.45
