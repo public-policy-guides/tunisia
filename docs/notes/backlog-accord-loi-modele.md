@@ -134,7 +134,23 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [ ] **IS, reliquat** : minimum d'impôt 1990-2005 (0,5 % plafonné, réécritures 1991-2005 non lues) ; taux
   10/35/40 %, PME, plus-value ; traductions arabes des textes de is.yml ; `taux_reduit` et
   `montant_minimum_reduit` encore datés 2014 dans le modèle (le § 4 ne vise que le 0,2 % : à trancher).
-- [ ] **Autres dispositifs** : TVA, cotisations sociales à créer.
+- [x] **Dispositif TVA** (25/12 soir) : `dispositifs/tva.yml`, taux normal, réduit, intermédiaire, majoré
+  1988-2018 lus au JORT ; accord 66/66 après openfisca-tunisia #589 (0.201.5 : entrée 2002 du taux
+  intermédiaire, simple codification par la loi 2001-123, passée en note). Reliquat : fascicule 2001 (couche
+  texte chiffrée) non relu ; absence d'autre modification de taux 1988-2017 supposée, non cherchée en FTS ;
+  taux nuls et tableaux A/B/B bis/C non saisis ; nuance d'effet 2018 (art. 67 § 2-3) absente du modèle.
+- [x] **Régimes spéciaux 2019-2020** (openfisca-tunisia #589) : loi 2019-37 art. 4 (JORT 35/2019 p. 1313, lu
+  par moi) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
+  du nœud gouvernement/députés/gouverneurs. LF 2002 art. 85 (JORT 104/2001 p. 4260), 83-31 art. 3 (supplément
+  5 % par semestre au-delà de 2 ans, p. 808) et 85-16 art. 3 d'origine (30/60/90 %, p. 376) vérifiés.
+- [ ] **Dispositif cotisations (RSNA, pensions)** — EN ATTENTE DE DÉCISION : brouillon
+  `docs/notes/brouillon-dispositif-cotisations.yml` (1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
+  d'interprétation avec le modèle sur la quote-part (art. 5 b du décret 74-499) : le modèle la lit en points de
+  salaire (partage 5/18 – 13/18), le texte en fraction × taux global ; écarts dès 1997 (employeur 7,0139 % contre
+  6,5625 % ; 2003 : 7,7639 % contre 7,2125 %, salarié 4,7361 % contre 4,5625 %). Reliquat : date d'effet de
+  1997 (loi 97-4, décret 97-555) indécidable ; art. 64 du décret 74-499 non relu ; lois modifiant l'art. 41 de
+  la loi 60-30 avant 1997 non relues ; décrets 2001-779, 97-1927, 90-1455 non lus.
+- [ ] **Autres dispositifs** : cotisations maladie/famille/AT, CNRPS régime général.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.
