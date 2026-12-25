@@ -53,11 +53,15 @@ Corrections du juriste relevées à la vérification : le sous-plafond de 1 000 
 au chapitre ; l'art. 4 du DL 2011-28 est en p. 488 (non 487).
 
 Reports :
-- [ ] **Modèle (modéliste, openfisca-tunisia)** : `impot_revenu/minimum_impot/taux` — ajouter le palier
-  45 % de 1997-1998 (LF 1997 art. 23) et dater la baisse à 45 % de 2017 (non 2020 ; relire l'art. 23
-  de la loi 2017-8) ; borner à 2014 la « contribution au budget de l'État » si la NC 19/2014 confirme
-  qu'il s'agit de la contribution conjoncturelle de la LFC 2014 ; ligne FCP 2002 (LF 2002 art. 21)
-  dans le tableau engendré `irpp_epargne_fonds`.
+- [x] (25/12/2026, openfisca-tunisia #584, 0.201.0) `impot_revenu/minimum_impot/taux` : art. 12 bis
+  ajouté par la LF 1993 (art. 112, JORT n° 88/1992 p. 1678 : 30 %, entreprises individuelles),
+  généralisé par la LF 1994 (art. 42, n° 100/1993 p. 2198 : 30 %), 45 % au 1er janvier 1997 (LF 1997
+  art. 23, n° 105/1996 **p. 2580**, et non 2579), lus à l'image ; 2017 : art. 2 § 6 et art. 23
+  (p. 784) de la loi 2017-8 relus, « à partir du 1er avril 2017 ». Chapitre fr+ar, tableau engendré,
+  dispositif (5 étapes, accord 34/34). Reste : exercice de rattachement du 1er avril 2017.
+- [ ] **Modèle (modéliste)** : borner à 2014 la « contribution au budget de l'État » si la NC 19/2014
+  confirme qu'il s'agit de la contribution conjoncturelle de la LFC 2014 ; ligne FCP 2002 (LF 2002
+  art. 21) dans le tableau engendré `irpp_epargne_fonds`.
 - [x] Lot 3 (25/12/2026) : 154 (partiel), 1226 (partiel), 809 (i), 1258, 1277 résolus et intégrés fr+ar ; 1143 indécidable localement. Détail : docs/notes/resolution-todo-irpp.md, « Lot 3 ».
 - [ ] Reports du lot 3 (cf. note, « Reports et lacunes du lot 3 ») : CPE avant 1955, arrêtés de barème 1956 et 1958, cellules 1958 à l'image, année de revenus du barème 1977, cotes du décret n° 84-1265 ; tableau et figure CPE à étendre (1955, 1957, 1977) ; produit du forfait après 2013 ; terminologue (avoir fiscal, tantièmes, « محاضر جلسات » → « منح الحضور »).
 - [ ] Non instruits (bas de priorité) : 453 (autres lectures, bibliographe), 941 (annexes III absentes du code 1990 local : indécidable), 1292 (contexte 2004, rapport BCT 2004), 1343, 1421.

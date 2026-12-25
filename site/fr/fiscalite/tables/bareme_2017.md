@@ -1,5 +1,5 @@
 <!-- Généré par scripts/generate_bareme_tables.py — ne pas éditer à la main.
-     Source : Article 14 § 1 de la loi n° 2016-78 du 17 décembre 2016, JORT n° 105 du 27 décembre 2016, p. 3831. -->
+     Source : Article 14 § 1 de la loi n° 2016-78 du 17 décembre 2016, JORT n° 105 du 27 décembre 2016, p. 3832. -->
 
 | Tranche de revenu annuel net (dinars) | Taux de la tranche |
 |---|---:|

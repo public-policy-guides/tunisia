@@ -9,7 +9,7 @@ _metadonnees:
       '2017-01-01':
       - href: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
         title: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de
-          finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+          finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
       '2025-01-01':
       - href: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
         title: Article 36 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances
@@ -149,6 +149,33 @@ _metadonnees:
         title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
           sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
           40 § IV (JORT n° 1 des 2-5 janvier 1990, p. 8)
+  irpp.minimum_impot_avantages:
+    reference:
+      '1990-01-01':
+      - title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP
+          et de l'IS (JORT n° 88 du 31 décembre 1989, art. 12 p. 2143) — sans article
+          12 bis ; seul l'article 12 fixe un impôt minimum, pour les sociétés
+      '1993-01-01':
+      - title: Article 112 de la loi n° 92-122 du 29 décembre 1992 portant loi de
+          finances pour la gestion 1993, JORT n° 88 du 31 décembre 1992, p. 1678 (ajout
+          de l'article 12 bis, entreprises individuelles)
+      '1994-01-01':
+      - title: Article 42 de la loi n° 93-125 du 27 décembre 1993 portant loi de finances
+          pour la gestion 1994, JORT n° 100 du 31 décembre 1993, p. 2198 (généralisation
+          à toutes les personnes physiques) ; application au 1er janvier 1994 (article
+          77)
+      '1997-01-01':
+      - title: Article 23 de la loi n° 96-113 du 30 décembre 1996 portant loi de finances
+          pour la gestion 1997, JORT n° 105 du 31 décembre 1996, p. 2580 ; application
+          au 1er janvier 1997 (article 54)
+      '1999-01-01':
+      - title: Article 62 de la loi n° 97-88 du 29 décembre 1997 portant loi de finances
+          pour l'année 1998, JORT n° 104 des 30-31 décembre 1997, p. 2441
+      '2017-04-01':
+      - title: Article 2 § 6 de la loi n° 2017-8 du 14 février 2017 portant refonte
+          du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778
+          ; l'article 23 (p. 784) fixe l'application « à partir du 1er avril 2017
+          »
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0
@@ -228,3 +255,10 @@ irpp.deduction_famille_parent_plaf:
   '2019-01-01': 2
 irpp.deduction_famille_parent_taux:
   '1990-01-01': 0.05
+irpp.minimum_impot_avantages:
+  '1990-01-01': 0
+  '1993-01-01': 0.3
+  '1994-01-01': 0.3
+  '1997-01-01': 0.45
+  '1999-01-01': 0.6
+  '2017-04-01': 0.45
