@@ -426,6 +426,21 @@ p. 960, LF 2019 (édition arabe, JORT n° 104/2018) pp. 5441-5442 (couche texte)
     82-91 art. 9, JORT 84/1982 p. 2877) — cotes par tranches de 20 D, sans taux nouveau (contrôles à
     6 000 D et 25 000 D exacts). Bornes des tranches 1983 < 3 500 D non lues (réocériser p. 2877).
   - Restent : tarifs CPE avant 1955 (JOT 1932-1955), fin de la table de 1956.
+- **Passe du 25/12 nuit (documentaliste, OCR ; /tmp seulement)** :
+  - *Avoir fiscal* : **vérifié** — « **مكتسب جبائي** » (loi 87-48, art. 1, éd. arabe, JORT n° 56/1987,
+    `1987/ar/Ja05687.pdf` p. 4, OCR puis image : « أحدث مكتسب جبائي بنسبة 45٪ من المرابيع الموزعة… »).
+    Corrigé dans `site/ar/fiscalite/_impot_revenu.qmd` (l. 1230, 1393). Le même article nomme le crédit
+    d'impôt de l'art. 27 de la loi 82-91 « **الاعتماد الجبائي** », alors que le chapitre écrit partout
+    « رصيد ضريبي » (l. 83, 1230, 1369, 1392, 1394) : laissé en l'état, à trancher par le terminologue
+    (lire l'art. 27 de la LF 1983 éd. arabe, `1982/ar/Ja08482.pdf`, scan).
+  - *Bornes du barème 1983 < 3 500 D* (loi 82-91 art. 9, JORT n° 84/1982 p. 2877, OCR 300 dpi contrôlé à
+    l'image) : 0-900 : 0 % ; 900,001-1 300 : 5 % (1,53 % à la limite) ; 1 300,001-1 500 : 10 % (2,66 %) ;
+    1 500,001-2 000 : 15 % (5,75 %) ; 2 000,001-2 500 : 20 % (8,6 %) ; 2 500,001-3 000 : 25 % (11,33 %) ;
+    3 000,001-3 500 : 30 % (14 %, OCR seul). À reporter dans le tableau CPE si le barème 1983 y entre.
+  - *Barème 1977* : **indécidable** confirmé — loi 76-115 lue jusqu'à l'art. 84 (p. 3171) : aucune clause
+    d'application générale ni propre aux art. 25-26 (clauses voisines : art. 15, 18, 20, 28, au 1er janvier
+    1977, pour d'autres objets). Piste : circulaire d'application de 1977.
+  - Restent : tarifs CPE avant 1955, fin de la table de 1956.
 - Recherche FTS de l'édition arabe : les espaces parasites (« ال رائد ») font échouer les requêtes ;
   chercher par numéros (« الفصل16 », « 13,5 »).
 - Non instruits (bas de priorité) : 453, 941, 1292 (contexte 2004), 1343, 1421.

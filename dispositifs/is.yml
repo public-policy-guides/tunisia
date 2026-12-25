@@ -28,10 +28,16 @@ etapes:
         article: art. 2 (date d'effet, bénéfices réalisés à partir du 1er janvier 1990)
         jo: JORT n° 88 des 29-31 décembre 1989, p. 2142 (image)
         url: https://www.pist.tn/jort/1989/1989F/Jo08889.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 114 لسنة 1989 مؤرخ في 30 ديسمبر 1989 يتعلق بالمصادقة على مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات   # sommaire de l'édition arabe (documentaliste, 25/12)
       - loi: Code de l'IRPP et de l'IS annexé à la loi n° 89-114
         article: art. 49 § I (taux) et § II (minimum)
         jo: JORT n° 1 des 2-5 janvier 1990, p. 10 (image)
         url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        traductions:
+          ar:
+            titre: مجلة الضريبة على دخل الأشخاص الطبيعيين والضريبة على الشركات الملحقة بالقانون عدد 114 لسنة 1989
 
   - id: is-2007
     periode: bénéfices 2007
@@ -47,6 +53,9 @@ etapes:
         article: art. 1er § 1 (taux) ; art. 19 (application à compter du 1er janvier 2007)
         jo: JORT n° 101 du 19 décembre 2006, p. 4300 (art. 1er) et p. 4303 (art. 19)
         url: https://www.pist.tn/jort/2006/2006F/Jo1012006.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 80 لسنة 2006 مؤرخ في 18 ديسمبر 2006 يتعلق بتخفيض نسب الأداء وتخفيف الضغط الجبائي على المؤسسات   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-2014
     periode: bénéfices 2014
@@ -61,6 +70,9 @@ etapes:
         article: art. 18 § 1
         jo: JORT n° 105 du 31 décembre 2013, p. 3670
         url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 54 لسنة 2013 مؤرخ في 30 ديسمبر 2013 يتعلق بقانون المالية لسنة 2014   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-2021
     periode: bénéfices 2021
@@ -76,6 +88,9 @@ etapes:
         article: art. 14 § 1 (taux de 15 %), § 2 (suppression du taux de 20 %) et § 28 (date d'effet)
         jo: JORT n° 128 du 25 décembre 2020, p. 3127 (§ 1) et p. 3128 (§ 28)
         url: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 46 لسنة 2020 مؤرخ في 23 ديسمبر 2020 يتعلق بقانون المالية لسنة 2021   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-2024
     periode: bénéfices 2024
@@ -93,6 +108,9 @@ etapes:
         article: art. 37 § 1 (taux de 20 %), § 2 (taux de 40 %) et § 16 (date d'effet)
         jo: JORT n° 149 du 10 décembre 2024, p. 3430-3431 (§ 1), p. 3431 (§ 2) et p. 3432 (§ 16), édition française
         url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf   # édition arabe ; l'édition française n'est pas en ligne sur pist.tn (404)
+        traductions:
+          ar:
+            titre: قانون عدد 48 لسنة 2024 مؤرخ في 9 ديسمبر 2024 يتعلق بقانون المالية لسنة 2025   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-minimum-1998
     periode: bénéfices 1998
@@ -111,6 +129,9 @@ etapes:
         article: art. 46 (minimum, art. 49 § II du code) ; art. 90 (application)
         jo: JORT n° 104 des 30-31 décembre 1997, p. 2439 (art. 46) et p. 2443 (art. 90)
         url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 88 لسنة 1997 مؤرخ في 29 ديسمبر 1997 يتعلق بقانون المالية لسنة 1998   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-minimum-2006
     periode: bénéfices 2006
@@ -126,6 +147,9 @@ etapes:
         article: art. 43 § 1 (minimum) ; art. 62 (application)
         jo: JORT n° 101 du 20 décembre 2005, p. 3601 (art. 43) et p. 3604 (art. 62)
         url: https://www.pist.tn/jort/2005/2005F/Jo1012005.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 106 لسنة 2005 مؤرخ في 19 ديسمبر 2005 يتعلق بقانون المالية لسنة 2006   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-minimum-2013
     periode: bénéfices 2013
@@ -142,6 +166,9 @@ etapes:
         article: art. 48 § 2 (minimum, art. 49 § II du code) et § 4 (application au chiffre d'affaires de 2013)
         jo: JORT n° 105 du 31 décembre 2013, p. 3680
         url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 54 لسنة 2013 مؤرخ في 30 ديسمبر 2013 يتعلق بقانون المالية لسنة 2014   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-minimum-2011
     periode: bénéfices 2011
@@ -156,6 +183,9 @@ etapes:
         article: art. 38 § 1 et § 2 ; art. 50 (application)
         jo: JORT n° 102 du 21 décembre 2010, p. 3474 (art. 38) et p. 3477 (art. 50)
         url: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 58 لسنة 2010 مؤرخ في 17 ديسمبر 2010 يتعلق بقانون المالية لسنة 2011   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-minimum-reduit-2014
     periode: bénéfices 2014
@@ -171,6 +201,9 @@ etapes:
         article: art. 48 § 2 (plancher de 300 dinars) ; art. 95 (application)
         jo: JORT n° 105 du 31 décembre 2013, p. 3680 (art. 48) et p. 3699 (art. 95)
         url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 54 لسنة 2013 مؤرخ في 30 ديسمبر 2013 يتعلق بقانون المالية لسنة 2014   # sommaire de l'édition arabe (documentaliste, 25/12)
 
   - id: is-pme-2018
     periode: bénéfices 2018
@@ -184,6 +217,9 @@ etapes:
         article: art. 15 (taux de 20 %) ; art. 67 § 1 (application)
         jo: JORT n° 101 du 19 décembre 2017, p. 4271 (art. 15) et p. 4292 (art. 67)
         url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 66 لسنة 2017 مؤرخ في 18 ديسمبر 2017 يتعلق بقانون المالية لسنة 2018   # sommaire de l'édition arabe (documentaliste, 25/12)
 
 parametres:
   - id: taux_droit_commun
