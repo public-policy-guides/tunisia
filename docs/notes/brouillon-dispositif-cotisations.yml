@@ -1,0 +1,173 @@
+# BROUILLON (25/12, juriste) — hors de dispositifs/ tant que la lecture de la quote-part (art. 5 b du décret 74-499) n'est pas tranchée : voir backlog-accord-loi-modele.md, « Décisions ».
+# Dispositif « cotisations sociales » : branche pensions (vieillesse, invalidité, survivants) du régime
+# des salariés non agricoles de la CNSS (RSNA). BROUILLON (ppg-agreement), valeurs saisies d'après le JORT.
+# datation: paie = salaires dus à compter de la date. Convention du fascicule : voir chaque ligne
+# (couche texte ou image/OCR, page lue). Les cotisations de la branche se composent de deux ressources
+# (décret 74-499) : cotisation propre (art. 9) + quote-part (art. 5 b) en vingtièmes de la masse des
+# cotisations patronales et ouvrières de la loi 60-30 (taux global art. 41). Les taux « totaux »
+# ci-dessous sont CALCULÉS d'après ces textes en LECTURE LITTÉRALE de la quote-part (fraction × taux
+# global en vigueur), aucun texte retrouvé n'ayant converti la fraction après 1997.
+# Recherches négatives : la loi 2007-43 (JORT n° 51, p. 2198) et la loi 2019-37 (JORT n° 35, 2019) ne
+# modifient AUCUN taux du RSNA (secteur public, CNRPS) ; le décret 2007-2148 (JORT n° 69, p. 3070) non plus.
+
+id: cotisations
+titre: Cotisations sociales (RSNA, pensions)
+traductions:
+  ar: {titre: المساهمات الاجتماعية}
+etapes:
+  - id: cot-1974
+    periode: paie 1974
+    nature: >
+      Régime de pensions de vieillesse, d'invalidité et de survivants du secteur non agricole : cotisation
+      propre de 3,75 % des salaires, dont 2,5 % à la charge des employeurs et 1,25 % à la charge des
+      travailleurs (art. 9), plus une quote-part de 1,25/20e de la masse des cotisations patronales et
+      ouvrières de la loi 60-30 (art. 5 b), dont le taux global est de 15 % (employeurs) et 5 % (travailleurs).
+    date_effet: "1974-01-01"   # art. 64 du décret (effet au 1er janvier 1974) : NON relu au JORT, repris du modèle
+    rupture: true
+    statut: verifie        # art. 5 b et 9 lus sur image (p. 916) ; date d'effet non relue
+    textes:
+      - loi: Décret n° 74-499 du 27 avril 1974 relatif au régime de pension de vieillesse, d'invalidité et de survivants dans le secteur non agricole
+        article: art. 5 b) et art. 9
+        jo: JORT n° 30 des 30 avril - 3-4 mai 1974, p. 916 (image, lu à l'écran ; en-tête en haut de page)
+        url: https://www.pist.tn/jort/1974/1974F/Jo03074.pdf
+      - loi: Loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale
+        article: art. 41 (taux globaux 15 % employeurs, 5 % travailleurs)
+        jo: JORT n° 57 des 13-16 décembre 1960, p. 1605 (image, OCR ; numéro de page déduit, non lu)
+        url: https://www.pist.tn/jort/1960/1960F/Jo05760.pdf
+
+  - id: cot-1988
+    periode: paie 1988
+    nature: >
+      La quote-part passe de 1,25/20e à 4,25/20e de la masse des cotisations (art. 5 b nouveau) ; la
+      cotisation propre est inchangée.
+    date_effet: "1988-01-01"
+    rupture: true
+    statut: verifie        # image, OCR
+    textes:
+      - loi: Décret n° 88-1137 du 11 juin 1988 amendant le décret n° 74-499
+        article: art. 1er (art. 5 b nouveau) ; art. 2 (effet au 1er janvier 1988)
+        jo: JORT n° 43 du 24 juin 1988, p. 942 (image, OCR ; p. 942 lue en pied de page)
+        url: https://www.pist.tn/jort/1988/1988F/Jo04388.pdf
+
+  - id: cot-1994
+    periode: paie 1994
+    nature: >
+      Quote-part portée à 6,25/20e (art. 5 b nouveau), effet au 1er janvier 1994 (art. 2). Cotisation propre
+      fixée à 5,75 % (art. 9 nouveau) : 2,5 % employeurs ; 3,25 % travailleurs, exigible par paliers :
+      1,75 % au 1er juillet 1994, 2,25 % au 1er juillet 1995, 2,75 % au 1er juillet 1996, 3,25 % au
+      1er juillet 1997.
+    date_effet: "1994-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Décret n° 94-1429 du 30 juin 1994 portant amendement du décret n° 74-499
+        article: art. 1er (art. 5 b et 9 nouveaux) ; art. 2 (effet de l'art. 5 b au 1er janvier 1994)
+        jo: JORT n° 52 du 5 juillet 1994, p. 1141 (art. 1er) et p. 1142 (art. 2) (couche texte)
+        url: https://www.pist.tn/jort/1994/1994F/Jo05294.pdf
+
+  - id: cot-1997
+    periode: paie 1997
+    nature: >
+      La loi 97-4 remplace l'art. 41 de la loi 60-30 : taux globaux de 13 % (employeurs) et 5 %
+      (travailleurs) ; elle n'énonce pas de date d'effet pour ce taux (seule la réduction conventionnelle de
+      deux points vaut du 1er octobre 1996, art. 2). Le décret 97-555 récrit l'art. 9 : cotisation propre de
+      5,25 %, dont 2,5 % employeurs et 2,75 % travailleurs (palier de 3,25 % supprimé) ; pas de date d'effet.
+    date_effet: "1997-02-04"   # publication ; exécutoire 5 jours après dépôt (loi 93-64), date de dépôt inconnue
+    rupture: true
+    statut: annonce        # valeurs lues ; date d'effet exacte indécidable
+    textes:
+      - loi: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
+        article: art. 1er (art. 41 nouveau) ; art. 2
+        jo: JORT n° 10 du 4 février 1997, p. 155 (couche texte)
+        url: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
+      - loi: Décret n° 97-555 du 31 mars 1997 modifiant le décret n° 74-499
+        article: art. 9 (nouveau)
+        jo: JORT n° 27 du 4 avril 1997, p. 553 (couche texte)
+        url: https://www.pist.tn/jort/1997/1997F/Jo02797.pdf
+
+  - id: cot-2003
+    periode: paie 2003
+    nature: >
+      Quote-part portée à 7,25/20e de la masse des cotisations (art. 5 b nouveau), avec effet au
+      1er janvier 2003 (art. 2). Aucun texte ultérieur trouvé ne modifie les taux du RSNA pensions.
+    date_effet: "2003-01-01"
+    rupture: true
+    statut: verifie        # fascicule dont la couche texte est corrompue : image, OCR
+    textes:
+      - loi: Décret n° 2003-1212 du 2 juin 2003 modifiant le décret n° 74-499
+        article: art. 1er (art. 5 b nouveau) ; art. 2 (effet au 1er janvier 2003)
+        jo: JORT n° 46 du 10 juin 2003, p. 1834 (visa) et p. 1835 (art. 1-2 ; numéro de page non lu, déduit de la suite) (image, OCR)
+        url: https://www.pist.tn/jort/2003/2003F/Jo0462003.pdf
+
+parametres:
+  - id: pensions_cotisation_propre_salarie
+    datation: paie
+    type: valeur
+    libelle: Cotisation propre du travailleur au régime de pensions (art. 9 du décret n° 74-499)
+    champ: salaires, rémunérations et gains de l'art. 42 de la loi 60-30
+    unite: "%"
+    valeurs:
+      "1974-01-01": 0.0125    # décret 74-499, art. 9, JORT n° 30 de 1974, p. 916 (image)
+      "1994-07-01": 0.0175    # décret 94-1429, art. 9 nouveau, JORT n° 52 de 1994, p. 1141 (texte)
+      "1995-07-01": 0.0225    # idem (palier)
+      "1996-07-01": 0.0275    # idem (palier) ; confirmé par décret 97-555 art. 9, JORT n° 27 de 1997, p. 553
+  - id: pensions_cotisation_propre_employeur
+    datation: paie
+    type: valeur
+    libelle: Cotisation propre de l'employeur au régime de pensions (art. 9 du décret n° 74-499)
+    unite: "%"
+    valeurs:
+      "1974-01-01": 0.025     # décret 74-499, art. 9, p. 916 ; inchangé par 94-1429 (p. 1141) et 97-555 (p. 553)
+  - id: pensions_quote_part
+    datation: paie
+    type: valeur
+    libelle: Quote-part de la masse des cotisations de la loi 60-30 affectée aux pensions (art. 5 b)
+    champ: fraction de la masse des cotisations patronales et ouvrières (en vingtièmes)
+    unite: fraction
+    valeurs:
+      "1974-01-01": 0.0625    # 1,25/20e ; décret 74-499, art. 5 b, p. 916
+      "1988-01-01": 0.2125    # 4,25/20e ; décret 88-1137, JORT n° 43 de 1988, p. 942 (OCR)
+      "1994-01-01": 0.3125    # 6,25/20e ; décret 94-1429, p. 1141-1142
+      "2003-01-01": 0.3625    # 7,25/20e ; décret 2003-1212, JORT n° 46 de 2003, p. 1834-1835 (OCR)
+  - id: taux_global_employeur
+    datation: paie
+    type: valeur
+    libelle: Taux global de cotisation à la charge de l'employeur, régimes de la loi 60-30 (art. 41)
+    unite: "%"
+    valeurs:
+      "1960-12-14": 0.15      # loi 60-30, art. 41, JORT n° 57 de 1960 (image, OCR) ; date d'effet non lue
+      "1997-02-04": 0.13      # loi 97-4, art. 1er, JORT n° 10 de 1997, p. 155 (texte) ; date : publication
+  - id: taux_global_salarie
+    datation: paie
+    type: valeur
+    libelle: Taux global de cotisation à la charge du travailleur, régimes de la loi 60-30 (art. 41)
+    unite: "%"
+    valeurs:
+      "1960-12-14": 0.05      # loi 60-30, art. 41 (OCR) ; inchangé par loi 97-4 (p. 155)
+  # Totaux CALCULÉS (cotisation propre + quote-part × taux global), lecture littérale. Au 1988 : 0,0125 + 0,2125×0,05.
+  - id: pensions_total_salarie
+    datation: paie
+    type: bareme
+    libelle: Cotisation totale du salarié à la branche pensions (calcul, lecture littérale de la quote-part)
+    unite: "%"
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.retraite
+    valeurs:
+      "1974-01-01": [[0, 0.015625]]   # 1,25 + 1,25/20×5
+      "1988-01-01": [[0, 0.023125]]   # 1,25 + 4,25/20×5
+      "1994-01-01": [[0, 0.028125]]   # 1,25 + 6,25/20×5
+      "1994-07-01": [[0, 0.033125]]   # 1,75 + 1,5625
+      "1995-07-01": [[0, 0.038125]]   # 2,25 + 1,5625
+      "1996-07-01": [[0, 0.043125]]   # 2,75 + 1,5625 ; inchangé en 1997 (quote-part × 5 %)
+      "2003-01-01": [[0, 0.045625]]   # 2,75 + 7,25/20×5 = 4,5625 (le modèle : 4,7361)
+  - id: pensions_total_employeur
+    datation: paie
+    type: bareme
+    libelle: Cotisation totale de l'employeur à la branche pensions (calcul, lecture littérale de la quote-part)
+    unite: "%"
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.retraite
+    valeurs:
+      "1974-01-01": [[0, 0.034375]]   # 2,5 + 1,25/20×15
+      "1988-01-01": [[0, 0.056875]]   # 2,5 + 4,25/20×15
+      "1994-01-01": [[0, 0.071875]]   # 2,5 + 6,25/20×15
+      "1997-02-04": [[0, 0.065625]]   # 2,5 + 6,25/20×13 (le modèle : 7,0139) ; date : publication de la loi 97-4
+      "2003-01-01": [[0, 0.072125]]   # 2,5 + 7,25/20×13 = 7,2125 (le modèle : 7,7639)

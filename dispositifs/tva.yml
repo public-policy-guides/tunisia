@@ -1,0 +1,146 @@
+# Dispositif « taxe sur la valeur ajoutée » (TVA) de la Tunisie — BROUILLON (juriste, 25/12/2026).
+# Dates = date d'effet des opérations (datation `effet` : opérations réalisées à compter de…).
+# Valeurs saisies d'après les fascicules du JORT ; pages lues en pied de page (« Page NNNN ») :
+# le passage précède la ligne qui porte le numéro de sa page. Mode de lecture dit pour chaque texte.
+# Non traité : 2002 (loi 2001-123, tableau « B bis » : pas de changement de taux), exceptions de
+# date d'effet (marchés publics 2018), taux de 0 % et taux spécifiques, autres lois intermédiaires.
+
+id: tva
+titre: Taxe sur la valeur ajoutée
+traductions:
+  ar: {titre: الأداء على القيمة المضافة}
+etapes:
+  - id: tva-1988
+    periode: opérations 1988
+    nature: >
+      Institution de la TVA par le code de la TVA annexé à la loi n° 88-61 : taux normal de 17 %
+      (art. 7, premier paragraphe) ; taux réduit de 6 % (tableau « B » annexé) ; taux majoré de 29 %
+      (tableau « C » annexé). L'article 6 de la loi renvoie l'application à un calendrier fixé par
+      décret : le décret n° 88-1109 applique le code à compter du 1er juillet 1988 (sauf art. 1er II-3
+      et art. 16 et 17 I et II-1°).
+    date_effet: "1988-07-01"
+    rupture: true
+    statut: verifie        # fascicules 1988 : images sans couche texte, lus par OCR (p. 829) ; contrôle de la pagination
+    textes:
+      - loi: Loi n° 88-61 du 2 juin 1988 portant promulgation du code de la taxe sur la valeur ajoutée
+        article: art. 7 du code (taux de 17 %, 6 %, 29 %)
+        jo: JORT n° 39 du 10 juin 1988, p. 829 (image)
+        url: https://www.pist.tn/jort/1988/1988F/Jo03988.pdf
+      - loi: Décret n° 88-1109 du 11 juin 1988 fixant le calendrier d'application de la TVA et du droit de consommation
+        article: art. 1er (application à compter du 1er juillet 1988)
+        jo: JORT n° 42 du 21 juin 1988, p. 923 (image ; page déduite de la suite des pieds de page 919, 921, 922)
+        url: https://www.pist.tn/jort/1988/1988F/Jo04288.pdf
+
+  - id: tva-1995
+    periode: opérations 1995
+    nature: >
+      Création d'un taux intermédiaire de 10 %, posé par la loi de finances elle-même (art. 56) pour
+      les machines de traitement de l'information et services informatiques, les récepteurs de
+      télévision et le transport de marchandises (hors produits agricoles et de pêche). L'article 7
+      du code n'est pas modifié. Application à compter du 1er janvier 1995 (art. 100).
+    date_effet: "1995-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 94-127 du 26 décembre 1994 portant loi de finances pour la gestion 1995
+        article: art. 56 (taux de 10 %) ; art. 100 (application)
+        jo: JORT n° 103 des 30-31 décembre 1994, p. 2047 (art. 56) et p. 2051 (art. 100)
+        url: https://www.pist.tn/jort/1994/1994F/Jo10394.pdf
+
+  - id: tva-1998
+    periode: opérations 1998
+    nature: >
+      Le taux normal de l'article 7 (premier paragraphe) passe de 17 % à 18 %. Application à compter
+      du 1er janvier 1998, sans préjudice des articles 62 et 65 de la même loi.
+    date_effet: "1998-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour la gestion 1998
+        article: art. 25 (taux de 18 %) ; art. 90 (application)
+        jo: JORT n° 104 des 30-31 décembre 1997, p. 2437 (art. 25) et p. 2443 (art. 90)
+        url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+
+  - id: tva-2007
+    periode: opérations 2007
+    nature: >
+      Le taux intermédiaire de 10 % est remplacé par 12 % partout où il est prévu (art. 17), et le
+      taux majoré de 29 % est supprimé (art. 13 : suppression du numéro 2 du deuxième paragraphe de
+      l'article 7 ; certains produits passent au droit de consommation, art. 14). Application à
+      compter du 1er janvier 2007 (art. 19).
+    date_effet: "2007-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2006-80 du 18 décembre 2006 relative à la réduction des taux de l'impôt et à l'allègement de la pression fiscale sur les entreprises
+        article: art. 13 (suppression du taux de 29 %) ; art. 17 (12 %) ; art. 19 (application)
+        jo: JORT n° 101 du 19 décembre 2006, p. 4302 (art. 13) et p. 4303 (art. 17 et 19)
+        url: https://www.pist.tn/jort/2006/2006F/Jo1012006.pdf
+
+  - id: tva-2018
+    periode: opérations 2018
+    nature: >
+      Relèvement des taux : normal de 18 % à 19 % (art. 7 premier paragraphe), réduit de 6 % à 7 % et
+      intermédiaire de 12 % à 13 %, partout où ils sont prévus. Application à compter du 1er janvier
+      2018 (art. 67 § 1), mais non aux montants payés jusqu'au 31 décembre 2018 au titre des marchés
+      conclus avant le 1er janvier 2018 avec l'État, les collectivités locales et les entreprises
+      publiques (§ 3), ni à certaines importations expédiées avant l'entrée en vigueur (§ 2).
+    date_effet: "2018-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018
+        article: art. 43 § 1 à 3 (taux) ; art. 67 § 1 à 3 (application et exceptions)
+        jo: JORT n° 101 du 19 décembre 2017, p. 4281 (art. 43) et p. 4292 (art. 67)
+        url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+
+parametres:
+  - id: taux_normal
+    datation: effet
+    type: valeur
+    libelle: Taux normal de la TVA (art. 7, premier paragraphe, du code de la TVA)
+    champ: opérations portant sur les biens et services non soumis à un autre taux
+    unite: taux
+    chemin: fiscalite_indirecte.tva.taux_normal.taux
+    etapes: {"1988-07-01": tva-1988, "1998-01-01": tva-1998, "2018-01-01": tva-2018}
+    valeurs:
+      "1988-07-01": 0.17   # loi 88-61, art. 7, JORT n° 39 du 10-06-1988, p. 829 (image) ; décret 88-1109, art. 1er, JORT n° 42, p. 923 (image)
+      "1998-01-01": 0.18   # loi 97-88, art. 25 et 90, JORT n° 104 des 30-31-12-1997, p. 2437 et 2443 (couche texte)
+      "2018-01-01": 0.19   # loi 2017-66, art. 43 § 1 et 67 § 1, JORT n° 101 du 19-12-2017, p. 4281 et 4292 (couche texte)
+
+  - id: taux_reduit
+    datation: effet
+    type: valeur
+    libelle: Taux réduit de la TVA (art. 7 du code, tableau « B » annexé)
+    champ: biens et services repris au tableau « B »
+    unite: taux
+    chemin: fiscalite_indirecte.tva.taux_reduit.taux
+    etapes: {"1988-07-01": tva-1988, "2018-01-01": tva-2018}
+    valeurs:
+      "1988-07-01": 0.06   # loi 88-61, art. 7 § 2-1°, JORT n° 39, p. 829 (image)
+      "2018-01-01": 0.07   # loi 2017-66, art. 43 § 2 et 67, JORT n° 101, p. 4281 et 4292 (couche texte)
+
+  - id: taux_intermediaire
+    datation: effet
+    type: valeur
+    libelle: Taux intermédiaire de la TVA (10 % puis 12 % puis 13 %)
+    champ: produits et activités visés par la loi 94-127 art. 56, puis par le tableau « B bis » du code
+    unite: taux
+    chemin: fiscalite_indirecte.tva.taux_intermediaire.taux
+    etapes: {"1995-01-01": tva-1995, "2007-01-01": tva-2007, "2018-01-01": tva-2018}
+    valeurs:
+      "1995-01-01": 0.10   # loi 94-127, art. 56 et 100, JORT n° 103 des 30-31-12-1994, p. 2047 et 2051 (couche texte)
+      "2007-01-01": 0.12   # loi 2006-80, art. 17 et 19, JORT n° 101 du 19-12-2006, p. 4303 (couche texte)
+      "2018-01-01": 0.13   # loi 2017-66, art. 43 § 3 et 67, JORT n° 101, p. 4281 et 4292 (couche texte)
+
+  - id: taux_majore
+    datation: effet
+    type: valeur
+    libelle: Taux majoré de la TVA (art. 7 § 2-2° du code, tableau « C » annexé) ; supprimé au 1er janvier 2007
+    champ: biens repris au tableau « C »
+    unite: taux
+    chemin: fiscalite_indirecte.tva.taux_majore.taux
+    etapes: {"1988-07-01": tva-1988, "2007-01-01": tva-2007}
+    valeurs:
+      "1988-07-01": 0.29   # loi 88-61, art. 7 § 2-2°, JORT n° 39, p. 829 (image)
+      "2007-01-01": null   # loi 2006-80, art. 13 et 19, JORT n° 101, p. 4302 et 4303 (couche texte) : numéro 2 supprimé
