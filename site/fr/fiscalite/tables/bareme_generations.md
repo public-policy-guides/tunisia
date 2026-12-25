@@ -8,4 +8,4 @@
 | Taux marginal supérieur | 68 % | 35 % | 35 % | 40 % |
 | Seuil du taux marginal supérieur | 80 000 D | 50 000 D | 50 000 D | 70 000 D |
 | Texte | [@loi85-109-lf1986, art. 8] | [@code-irpp-is-1990, art. 44 § I] | [@lf-2017, art. 14 § 1] | [@lf-2025, art. 36 § 1] |
-| JORT | n° 91 du 31 déc. 1985, p. 1731 | n° 1 des 2-5 janv. 1990, p. 9 | n° 105 du 27 déc. 2016, p. 3831 | n° 149 du 10 déc. 2024, p. 3429-3430 (éd. fr.) |
+| JORT | n° 91 du 31 déc. 1985, p. 1731 | n° 1 des 2-5 janv. 1990, p. 9 | n° 105 du 27 déc. 2016, p. 3832 | n° 149 du 10 déc. 2024, p. 3429-3430 (éd. fr.) |

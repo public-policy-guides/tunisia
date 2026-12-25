@@ -130,7 +130,7 @@ etapes:
     textes:
       - loi: Loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017
         article: art. 14-1
-        jo: JORT n° 105 du 27 décembre 2016, p. 3831
+        jo: JORT n° 105 du 27 décembre 2016, p. 3832
         url: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
 
   - id: irpp-parent-2019
@@ -189,7 +189,7 @@ parametres:
       # 1990 : code de 1989, art. 44 § I, JORT n° 1 de 1990, p. 9 ; barème « en vigueur jusqu'au
       # 31 décembre 2016 » reproduit à l'identique par la note commune DGI n° 3/2017 (vérifié 25/12).
       "1990": [[0, 0.0], [1500, 0.15], [5000, 0.20], [10000, 0.25], [20000, 0.30], [50000, 0.35]]
-      # 2017 : loi 2016-78, art. 14-1, JORT n° 105 du 27-12-2016, p. 3831 (couche texte, vérifié 25/12).
+      # 2017 : loi 2016-78, art. 14-1, JORT n° 105 du 27-12-2016, p. 3832 (couche texte, vérifié 25/12).
       "2017": [[0, 0.0], [5000, 0.26], [20000, 0.28], [30000, 0.32], [50000, 0.35]]
       # 2025 : loi 2024-48, art. 36-1, JORT n° 149 du 10-12-2024, p. 6429 (couche texte, vérifié 25/12).
       "2025": [[0, 0.0], [5000, 0.15], [10000, 0.25], [20000, 0.30], [30000, 0.33],

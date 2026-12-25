@@ -15,7 +15,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 
 - `dispositifs/irpp.yml` n'avait aucune section `parametres` : ajout de `bareme_irpp`
   (`chemin: impot_revenu.bareme`), valeurs 1990, 2017, 2025 saisies d'après le JORT (2017 : JORT
-  n° 105/2016 p. 3831 ; 2025 : JORT n° 149/2024 p. 6429, couche texte de jort_texte.db ; 1990 : note
+  n° 105/2016 p. 3832 — et non 3831, page de l'article 13 : corrigé le 25/12, voir ci-dessous ; 2025 : JORT n° 149/2024 p. 6429, couche texte de jort_texte.db ; 1990 : note
   commune DGI n° 3/2017, qui reproduit le barème en vigueur jusqu'au 31/12/2016) et non d'après les
   tableaux du chapitre, générés depuis le modèle.
 - Résultat : valeur 3/3, date 3/3, texte 3/3 (100 %) ; **aucun désaccord**. Planchers écrits.
@@ -52,6 +52,19 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   page des relèvements ; paragraphe de `enf_sup` corrigé (§ 1 et non § 2) ; **correction** :
   `nb_enf` comptait l'enfant de 20 ans (`age <= 20`) alors que le code dit « moins de 20 ans ».
 - Résultat : valeur 28/28, date 28/28, texte 28/28 (100 %) ; planchers réécrits.
+
+## Correction de pagination (25/12, openfisca-tunisia #583)
+
+- L'article 14 de la LF 2017 (barème, abattement des salaires) est en **p. 3832** du JORT n° 105 du
+  27-12-2016 (en-tête de page de la couche texte, `pdftotext`, et image du fascicule) ; la page 3831
+  porte les articles 10 à 13. Erreur reprise partout (modèle, dispositif, chapitre fr/ar, générateur
+  des tableaux, notice `lf-2017` des references.json) : corrigée partout, tableaux régénérés, pages
+  IRPP rendues (golden : deux pages, texte de cellule seul).
+- L'article 73 de la LF 2014 (exonération des 5 000 dinars, abrogation de l'abattement SMIG) est en
+  **p. 3692** du JORT n° 105 du 31-12-2013, et non 3691 (modèle seul).
+- Écart de texte noté, non tranché : la LF 2014 art. 73 § 1 ajoute à l'article 38 du code un
+  « numéro 22 » ; la LF 2017 art. 14 § 5 abroge le « point 23 … tel que ajouté par le paragraphe 1
+  de l'article 73 » de la LF 2014. Numérotation à vérifier dans l'édition arabe (texte qui fait foi).
 
 ## Reports
 
