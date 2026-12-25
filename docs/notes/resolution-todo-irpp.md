@@ -345,3 +345,55 @@ Lacunes de la collection locale : revenus 2004, 2006, 2007 (hors céréalière),
 ## Reports et lacunes (pour versement au backlog `docs/notes/backlog-irpp.md`)
 **Reports** : OCR de LF 1991 (JORT n° 90/1991) pour l'art. 30 (1 500 D) ; lecture à l'image des pages 2579 (loi 96-113) et 2440 (loi 97-88) ; art. 23 de la loi n° 2017-8 et exercice de rattachement ; art. 16 LF 2019 (arabe, JORT n° 104/2018) ; barème « en jours » de la contribution 2014 (NC n° 19/2014) ; décrets d'application auto-entrepreneur ; décret-loi n° 2020-30 ; art. 61 et 76 LF 1998 (PDF extractible) ; rapports BCT 1992, 2000, 2004 ; NC sur LF 2025-2026 relatives à la CSS.
 **Lacunes** : édition française du JORT n° 148/2025 (inexistante ; le fichier « fr » est l'arabe) ; notes communes de barèmes agricoles pour les revenus 2004, 2006, 2007 (hors céréales), 2014-2016, 2018, 2022, et NC n° 15/2026 ; origine précise de l'art. 12 bis avant 1996 ; paramètre « 45 % à partir de 2020 » du modèle à corriger (la baisse à 45 % date de 2017) ; URL jibaya.tn des notes (non vérifiées).
+
+## Lot 3 (25/12/2026)
+
+Juriste (lecture seule, OCR page par page), puis contrôle à l'image par la session principale de chaque
+page citée : LF 1977 pp. 3165-3166, LF 1983 p. 2881, LF 1984 p. 3374, LF 1988 p. 1630, loi n° 87-48
+p. 960, LF 2019 (édition arabe, JORT n° 104/2018) pp. 5441-5442 (couche texte), rapports BCT 1992
+(folios 138 et 139) et 2000 (folio 225). Aucune erreur relevée dans le compte rendu du juriste.
+
+- **L. 154 (tarifs CPE)** : résolu en partie. Décret du 30 juin 1956, art. 9, JORT n° 52 des 29-30 juin
+  1956, p. 886 (revenus 1955 : 20 lignes, néant jusqu'à 180 000 F, 1 % à 30 % au-dessus de 6 000 000 F ;
+  plafond 25 %). Loi n° 58-45, art. 8, JORT n° 25 des 28-31 mars 1958, p. 322 (revenus 1957 : 27 lignes,
+  jusqu'à 50 % au-dessus de 8 600 000 F ; plafond 35 % ; deux cellules OCR, 24 % et 30 %, à contrôler à
+  l'image). LF 1977 (loi n° 76-115), art. 25, p. 3165 : 25 tranches, 1,15 % à 83,50 % (7 800,001-8 200 D),
+  taux du revenu global à la limite (42,90 % à 8 200 D), pas de ligne au-delà ; art. 26, p. 3166 :
+  plafond 55 %. Aucune année de revenus lue. Autres LF 1967-1979 lues (73-82 art. 10, 75-83 art. 8,
+  77-81 art. 7, 78-59 art. 8, 70-66 art. 7-8) : exemptions et déductions seulement. Décret n° 84-1265
+  du 16 octobre 1984 (JORT n° 64 du 2 novembre 1984, pp. 2472-2477) : table de cotes du barème de 1983.
+  Intégré : prose fr+ar (§ tarifs successifs, note du tableau des plafonds) ; TODO réduit.
+- **L. 1226 (placements 1969-1987)** : partiel. LF 1983 art. 27 et 29, p. 2881 (IRVM crédit d'impôt sur la
+  CPE, ≤ 25 % du revenu imposable, ni reportable ni restituable ; taux « fixé » à 25 % sur dividendes,
+  tantièmes et jetons) ; l'art. 24 cité par le TODO ne vise que la quote-part de frais (patente). LF 1984
+  art. 24, p. 3374 (exonération de l'impôt sur les revenus des créances : dépôts en devises et dinars
+  convertibles). Loi n° 87-48, art. 1-3 et 5, p. 960 (avoir fiscal 45 % ; exonération de la contribution
+  de solidarité ; 20 % nominatives / 30 % porteur ; option libératoire 30 % ; effet 1/1/1988). Intégré :
+  prose fr+ar et trois lignes de registres (`r-epargne-interets-1984`, `r-epargne-distribues-1983`,
+  `r-epargne-distribues-1988-titres`) ; clé créée `loi-87-48-titres-participation`.
+- **L. 809, point 1 (LF 2019 art. 16)** : résolu. Points 1-2 touchent l'art. 44 § II (suppression de
+  « المحلي » au 1er tiret ; ajout « أو نصفها » au 2e tiret) sans taux ; 13,5 % aux seuls art. 49 § II,
+  51 bis et 52 ; art. 18 : bénéfices réalisés à partir du 1er janvier 2021. Intégré fr+ar.
+- **L. 1143 (produit du forfait après 2013)** : indécidable localement. TODO récrit avec les chiffres
+  repérés (fichier et page) ; les diapositives 2009-2011 sont déjà exploitées.
+- **L. 1258, 1277 (BCT)** : résolu. RA 1992 : fichier p. 135 = p. 138 imprimée (« distorsions », « a
+  aligné ») ; fichier p. 136 = p. 139 (« l'encouragement des autorités monétaires ») ; RA 2000 : fichier
+  p. 231 = p. 225. Citations complétées fr+ar ; TODO 1992 retiré, TODO 2000 réduit à la loi n° 99-92.
+
+### Reports et lacunes du lot 3
+
+- Tarifs CPE antérieurs aux revenus de 1955 ; arrêtés de barème du 30 juin 1956 (p. 911) et du 28 avril
+  1958 (p. 518) ; cellules 1958 à l'image ; année de revenus du barème de 1977 ; cotes du décret
+  n° 84-1265 contre le barème de 1983 ; ajouter 1955, 1957 et 1977 au tableau et à la figure CPE
+  (générateur `figures/baremes_revenu`).
+- Taux de l'impôt sur les revenus des créances 1969-1982 : aucun modificatif lu hors exonérations.
+- Produit du forfait après 2013 : gbo.tn, Bulletin du RNE ; libellés des diapositives 7-8 et année des
+  394 976 forfaitaires (2013-06_ar_waqi.pdf).
+- Contexte 2004 (rapport BCT 2004) ; exposé des motifs de la loi n° 99-92 ; contexte de la réforme
+  1989-1990 propre aux revenus de placement.
+- Terminologue (édition arabe) : « avoir fiscal » rendu par « امتياز جبائي (avoir fiscal) » et
+  « tantièmes » par « منابات الأرباح (tantièmes) », à valider ; dans les registres existants, « jetons
+  de présence » est rendu par « محاضر جلسات » (procès-verbaux), à corriger en « منح الحضور ».
+- Recherche FTS de l'édition arabe : les espaces parasites (« ال رائد ») font échouer les requêtes ;
+  chercher par numéros (« الفصل16 », « 13,5 »).
+- Non instruits (bas de priorité) : 453, 941, 1292 (contexte 2004), 1343, 1421.

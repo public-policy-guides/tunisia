@@ -90,15 +90,17 @@ Les impôts cédulaires eux-mêmes procédaient de textes échelonnés sur plusi
 
 ### Les tarifs successifs de la contribution personnelle d'État
 
-Le plus ancien tarif connu ici est celui de l'article 2 de la loi n° 62-73 du 31 décembre 1962, qui abroge et remplace l'article 8 du décret du 31 mars 1932 pour l'imposition « au titre de l'année 1963 (Revenus de l'année 1962) et des années postérieures » [@loi-62-73-cpe, art. 2].
+Deux tarifs antérieurs sont relevés ici. Le décret du 30 juin 1956, qui fixe le budget ordinaire de l'exercice 1956-1957, remplace le tarif de l'article 8 du décret de 1932 pour la contribution « due au titre de l'année 1956 (revenus de l'année 1955) » : vingt lignes, de l'exemption jusqu'à 180 000 francs à 30 % au-dessus de 6 000 000 de francs, la cotisation étant plafonnée à 25 % du revenu global [@decret-1956-06-30-budget, art. 9, p. 886]. L'article 8 de la loi n° 58-45 du 31 mars 1958, portant loi de finances pour la gestion 1958, le refond pour la contribution due au titre de 1958 (revenus de 1957) : le taux atteint 50 % au-dessus de 8 600 000 francs et le plafond passe à 35 % [@loi58-45-lf1958, art. 8, p. 322]. Les tarifs antérieurs aux revenus de 1955 ne sont pas relevés ici.
+
+Le tarif suivant est celui de l'article 2 de la loi n° 62-73 du 31 décembre 1962, qui abroge et remplace l'article 8 du décret du 31 mars 1932 pour l'imposition « au titre de l'année 1963 (Revenus de l'année 1962) et des années postérieures » [@loi-62-73-cpe, art. 2].
 
 L'article 10 de la loi n° 65-46 du 31 décembre 1965, portant loi de finances pour la gestion 1966, remplace à nouveau cet article 8 pour l'imposition « au titre de l'année 1966 (revenus de l'année 1965) et des années postérieures », par un tarif fixé « compte-tenu du décime prévu par la loi de Finances n° 64-59 du 31 décembre 1964 », et exempte les contribuables dont les revenus nets imposables ne dépassent pas 100 dinars [@loi65-46-lf1966, art. 10].
 
-Les tarifs qui auraient pu être fixés pour les revenus de 1966 à 1979 ne sont pas connus ici ; le suivant qui le soit est celui de l'article 8 de la loi n° 79-66 du 31 décembre 1979, portant loi de finances pour la gestion 1980, qui abroge et remplace à son tour l'article 8 du décret de 1932 [@loi79-66-lf1980, art. 8].
+Entre ce tarif et celui de 1980, la seule refonte relevée ici est celle de la loi n° 76-115 du 31 décembre 1976, portant loi de finances pour la gestion 1977. Son article 25 remplace le barème de l'article 8 du décret de 1932 par vingt-cinq tranches, de 1,15 % jusqu'à 180 dinars à 83,50 % de 7 800,001 à 8 200 dinars ; le texte publie, en regard de chaque tranche, le taux d'imposition du revenu global à sa limite supérieure — 42,90 % à 8 200 dinars — et ne porte aucune ligne au-delà [@lf-1977, art. 25, p. 3165]. Son article 26 porte la cotisation maximale à 55 % du revenu global imposable [@lf-1977, art. 26, p. 3166]. Ni l'un ni l'autre article ne précise l'année de revenus visée. Les autres lois de finances de la période ne touchent, sur ce point, qu'aux exemptions et aux déductions. Le tarif suivant est celui de l'article 8 de la loi n° 79-66 du 31 décembre 1979, portant loi de finances pour la gestion 1980, qui abroge et remplace à son tour l'article 8 du décret de 1932 [@loi79-66-lf1980, art. 8].
 
 L'article 9 de la loi n° 82-91 du 31 décembre 1982, portant loi de finances pour la gestion 1983, remplace l'article 8 du décret de 1932 « tel que modifié par l'article 8 de la loi de finances pour la gestion 1980 », pour les revenus à réaliser à partir du 1^er^ janvier 1983 [@lf-1983, art. 9].
 
-Le dernier barème de la contribution personnelle d'État avant la réforme résulte de l'article 8 de la loi n° 85-109 du 31 décembre 1985 portant loi de finances pour la gestion 1986, qui abroge et remplace l'article 8 du décret du 31 mars 1932 [@loi85-109-lf1986, art. 8]. Il comportait **dix-huit tranches** et un [taux marginal](#g-taux-marginal) supérieur de **68 % au-delà de 80 000 dinars**. Le texte légal publiait, à côté du taux de chaque tranche, le taux d'imposition du revenu global atteint à la limite supérieure de celle-ci — une présentation rare, qui permet de lire directement la charge effective.
+Le dernier barème de la contribution personnelle d'État avant la réforme résulte de l'article 8 de la loi n° 85-109 du 31 décembre 1985 portant loi de finances pour la gestion 1986, qui abroge et remplace l'article 8 du décret du 31 mars 1932 [@loi85-109-lf1986, art. 8]. Il comportait **dix-huit tranches** et un [taux marginal](#g-taux-marginal) supérieur de **68 % au-delà de 80 000 dinars**. Le texte légal publiait, à côté du taux de chaque tranche, le taux d'imposition du revenu global atteint à la limite supérieure de celle-ci — une présentation déjà adoptée par la loi de finances pour 1977, qui permet de lire directement la charge effective.
 
 ```{python}
 #| echo: false
@@ -151,16 +153,17 @@ figtools.figure_tabs(
 )
 ```
 
-<!-- TODO (documentaliste) : la série des tarifs de la contribution personnelle d'État compte
-désormais cinq tarifs lus au Journal officiel — revenus de 1962 (loi n° 62-73, art. 2), 1965
-(loi n° 65-46, art. 10), 1980 (loi n° 79-66, art. 8), 1983 (loi n° 82-91, art. 9) et 1986
-(loi n° 85-109, art. 8). Restent inconnus : les tarifs antérieurs aux revenus de 1962, depuis
-l'article 8 du décret du 31 mars 1932 ; ceux qu'auraient fixés les lois de finances pour 1967
-à 1979, non dépouillées ; et un éventuel texte modifiant le tarif de 1983 avant celui de 1986.
-Pour chaque tarif retrouvé : texte modificatif, article, référence JORT (n°, date, page) et
-tableau tranches/taux. Sources : corpus JORT local ~/projets/PDFs-legislation-tunisie
-(fascicules sans couche texte → OCR requis) et pist.tn ; cf. Q18 de
-docs/notes/fiscalite-irpp-besoins-documentation.md. -->
+<!-- TODO (documentaliste) : tarifs de la contribution personnelle d'État relevés au Journal
+officiel : revenus de 1955 (décret du 30 juin 1956, art. 9, p. 886), 1957 (loi n° 58-45, art. 8, p. 322),
+1962, 1965, 1977 (loi n° 76-115, art. 25-26, pp. 3165-3166, lus à l'image le 25/12/2026), 1980, 1983 et
+1986 ; cf. docs/notes/resolution-todo-irpp.md, lot 3. Restent : (a) les tarifs antérieurs aux revenus de
+1955 (arrêté du 12 octobre 1953, décret du 31 mars 1955 art. 65, et antérieurs) ; (b) l'année de revenus
+du barème de 1977 (aucune clause lue) ; (c) les arrêtés de barème du 30 juin 1956 (p. 911) et du
+28 avril 1958 (p. 518) ; (d) deux cellules du tarif de 1958 lues à l'OCR (24 % et 30 %), à contrôler à
+l'image ; (e) le décret n° 84-1265 du 16 octobre 1984 (JORT n° 64 du 2 novembre 1984, pp. 2472-2477),
+« portant modification du tarif », publie le barème de 1983 en table de cotes : cotes non comparées au
+barème ; (f) ajouter les tarifs de 1955, 1957 et 1977 au tableau @tbl-bareme-cpe et à la figure
+(générateur à étendre). -->
 
 ### Le plafonnement de la cotisation effective
 
@@ -174,7 +177,7 @@ table("plafond_cpe",
       "tbl-plafond-cpe")
 ```
 
-Source : @loi-62-73-cpe, art. 2 (JORT n° 64 des 28-31 décembre 1962, p. 1647) ; @loi65-46-lf1966, art. 10 (JORT n° 66 du 31 décembre 1965, p. 1716) ; @loi79-66-lf1980, art. 8 (JORT n° 76 des 28-31 décembre 1979, p. 3540). Le tarif de 1983 ne fixe pas de plafond [@lf-1983, art. 9] (JORT n° 84 du 31 décembre 1982, p. 2877-2878) ; celui de 60 % est rétabli pour les revenus de 1986 [@loi85-109-lf1986, art. 8] (JORT n° 91 du 31 décembre 1985, p. 1731). Les plafonds qu'auraient pu fixer d'éventuels tarifs intermédiaires, entre 1966 et 1979, ne sont pas connus ici.
+Source : @loi-62-73-cpe, art. 2 (JORT n° 64 des 28-31 décembre 1962, p. 1647) ; @loi65-46-lf1966, art. 10 (JORT n° 66 du 31 décembre 1965, p. 1716) ; @loi79-66-lf1980, art. 8 (JORT n° 76 des 28-31 décembre 1979, p. 3540). Le tarif de 1983 ne fixe pas de plafond [@lf-1983, art. 9] (JORT n° 84 du 31 décembre 1982, p. 2877-2878) ; celui de 60 % est rétabli pour les revenus de 1986 [@loi85-109-lf1986, art. 8] (JORT n° 91 du 31 décembre 1985, p. 1731). Le plafond de 55 % date de la loi de finances pour 1977 [@lf-1977, art. 26, p. 3166] ; avant 1962, il était de 25 % pour les revenus de 1955 et de 35 % pour ceux de 1957 [@decret-1956-06-30-budget, art. 9, p. 886; @loi58-45-lf1958, art. 8, p. 322].
 
 
 ### La suppression de 1990 {#sec-irpp-suppression-1990}
@@ -806,19 +809,11 @@ L'article 10 de la loi de finances complémentaire pour 2014 ajoute enfin un **p
 La loi de finances complémentaire pour 2014 porte aussi une **contribution conjoncturelle exceptionnelle au profit du budget de l'État**, instituée par son article 28 au titre de la seule année 2014. Son article 29 en fixe les taux et prend notamment pour assiette 50 % du minimum d'impôt des personnes physiques (article 44 § II) et 50 % de celui des sociétés (article 49 § II) [@lfc-2014, art. 28 et 29, p. 2103]. Ce n'est pas un modificatif du minimum : celui-ci y sert d'assiette à un prélèvement temporaire. Un relevé qui rangerait les deux articles sur la même ligne ferait croire à une modification du minimum en 2014 alors qu'il n'en est rien. La contribution de 2017 prend de même 50 % du minimum pour assiette, sans le modifier [@lf-2017, art. 49, pp. 3843-3844]. Ces contributions ont leur chapitre (@sec-ccj-reforme-2014).
 :::
 
-<!-- TODO (documentaliste) : deux points restent ouverts sur cette section.
+L'article 16 de la loi de finances pour 2019 touche aussi le paragraphe II de l'article 44, mais sans taux nouveau : il y supprime le mot « local » au premier tiret, celui du minimum de 0,2 %, et ajoute au second, celui du minimum de 0,1 %, les revenus qui bénéficient de la déduction de la moitié à ceux qui bénéficient de la déduction des deux tiers. Le taux de 13,5 % qu'il propage n'entre que dans le minimum d'impôt des sociétés (article 49 § II) et dans les retenues à la source ; l'ensemble s'applique aux bénéfices réalisés à partir du 1^er^ janvier 2021 [@loi2018-56-lf2019, art. 16 et 18, édition arabe, pp. 5441-5442].
 
-1. L'article 16 de la loi de finances pour 2019 appartient à la chaîne — il propage le taux de
-13,5 % dans le minimum d'impôt et dans les retenues à la source [@loi2018-56-lf2019, art. 16].
-Reste à établir s'il touche le paragraphe II de l'article 44 ou seulement celui de l'article 49.
-Le fait est sans portée pratique, ce palier de 13,5 % ayant été abrogé avant d'avoir régi un
-exercice, mais la chaîne doit être exacte. OBSTACLE : l'édition FRANÇAISE du JORT n° 104 de 2018
-n'existe ni au corpus local ni sur pist.tn, qui rend un 404 (vérifié le 20 septembre 2026, 289
-octets de page d'erreur). L'édition ARABE est au corpus et porte une couche texte de 1,3 Mo, mais
-son extraction ne rend pas les formes Unicode standard : « الحد الأدنى » n'y est pas trouvable
-par recherche. Lire à l'image, ou attendre la mise en ligne de l'édition française.
+<!-- TODO (documentaliste) : un point reste ouvert sur cette section.
 
-2. Le plafonnement des déductions et avantages fiscaux — 60 % à partir de 2014, 45 % à partir de
+Le plafonnement des déductions et avantages fiscaux — 60 % à partir de 2014, 45 % à partir de
 2020 selon les paramètres du modèle, sans référence. L'article qui le porte EST identifié : c'est
 l'article 12 bis de la loi n° 89-114, ce que le chapitre de l'impôt sur les sociétés établit de
 son côté. Restent à établir la série datée de ses taux et la référence JORT de chaque
@@ -1142,12 +1137,15 @@ les rapports sur les dépenses fiscales (gbo.tn) et le Bulletin du RNE sont les 
 
 <!-- TODO (documentaliste) : série 2010-2020 désormais prolongée par l'étude PNUD-OIT 2022 (ci-dessus,
 9 novembre 2026) ; reste le produit de l'impôt forfaitaire année par année après 2013 (seul 2020 est
-connu, 35 MD) et tout après 2020. Autres chiffres disponibles dans la même collection, à relire à l'image
-avant usage (fiche tunisia-data sources/minfinances-reforme-fiscale-2013-2014.md) : déclarations et
-contribution par tranche de chiffre d'affaires 2009-2011 (diapositives 7-8), répartition par
-secteur en 2010 (diapositives 6 et 33), comparaison avec le réel (diapositive 16), 394 976
-forfaitaires et 23,4 MD dans « إدارة الجباية : الواقع والآفاق » (juin 2013, p. 11-12), synthèse
-CNF de novembre 2013. Fichiers : ~/projets/tunisia-data/data/raw/minfinances/reforme_fiscale_2013_2014/. -->
+connu, 35 MD) et tout après 2020 : aucune source locale (lot 3, 25/12/2026 ; pistes : rapports sur les
+dépenses fiscales, gbo.tn, Bulletin du RNE). Les diapositives 2009-2011 du diaporama de 2013 sont déjà
+exploitées (@tbl-forfait-effectifs). Autres chiffres repérés, à relire à l'image avant usage
+(~/projets/tunisia-data/data/raw/minfinances/reforme_fiscale_2013_2014/) :
+2013-08_cnf_presentation_revision_regime_forfaitaire.pdf, p. 16 (contribution moyenne de 98 D pour
+36 activités couvrant 80 % des forfaitaires, contre 522 D au réel) et pp. 7-8 (déclarations et
+contribution par tranche de chiffre d'affaires ; libellés à lire à l'image) ; 2013-06_ar_waqi.pdf,
+pp. 11-12 (394 976 forfaitaires, année non indiquée ; 23,4 MD, 0,2 % des recettes fiscales) ;
+2014-11_anf_projet_reforme_fiscale_FR.pdf, p. 10. -->
 
 ## Le régime de l'auto-entrepreneur {#sec-irpp-auto-entrepreneur}
 
@@ -1220,10 +1218,10 @@ Trois traits ressortent du tableau.
 
 À partir des revenus de 1990, les intérêts entrent dans le revenu global et subissent le barème, avec une retenue imputable de 10 ou 15 % ; les bons de caisse anonymes paient 35 % libératoires ; les dividendes sont exonérés.
 
-Avant 1990, les revenus de placement supportent deux impôts cédulaires, la taxe sur le revenu des valeurs mobilières (décret organique du 23 décembre 1918) et l'impôt sur le revenu des créances (décret organique du 20 décembre 1919), que la loi n° 89-114 supprime (@sec-irpp-suppression-1990). Depuis [la loi de finances pour 1968](#r-epargne-interets-1968), la première taxe frappe les revenus de valeurs mobilières et de créances, « dividendes, coupons, arrérages, intérêts », au taux global de 16,90 % ou de 14,50 % ; les créances, dépôts, cautionnements et comptes courants supportent 10 % à partir du 1^er^ janvier 1968. Les intérêts des bons de caisse dont l'émetteur ne déclare pas les bénéficiaires supportent en outre une taxe additionnelle de 24 %, qui « remplace forfaitairement la part de la Contribution Personnelle d'État » : le code de 1990 en reprend le principe avec son taux de 35 % sur les bons anonymes. [La loi de finances pour 1988](#r-epargne-interets-1988), sous la rubrique « Unification des taux de l'impôt sur les revenus des valeurs mobilières et de l'impôt sur les revenus de capitaux mobiliers », soumet à un taux unique de 20 % les revenus des valeurs mobilières autres que ceux que vise la loi n° 87-48 du 2 août 1987, les jetons de présence et les revenus des capitaux mobiliers ; un crédit d'impôt de 20 % de ces revenus s'impute sur la contribution personnelle d'État des personnes physiques. Le code de 1990 garde la retenue opérée par le payeur et son imputation, ainsi qu'un taux plus élevé pour les titres dont le porteur n'est pas révélé ; il exonère les dividendes, que la loi de finances pour 1988 taxait à 20 %, et ramène à 15 % le taux des intérêts.
+Avant 1990, les revenus de placement supportent deux impôts cédulaires, la taxe sur le revenu des valeurs mobilières (décret organique du 23 décembre 1918) et l'impôt sur le revenu des créances (décret organique du 20 décembre 1919), que la loi n° 89-114 supprime (@sec-irpp-suppression-1990). Depuis [la loi de finances pour 1968](#r-epargne-interets-1968), la première taxe frappe les revenus de valeurs mobilières et de créances, « dividendes, coupons, arrérages, intérêts », au taux global de 16,90 % ou de 14,50 % ; les créances, dépôts, cautionnements et comptes courants supportent 10 % à partir du 1^er^ janvier 1968. Les intérêts des bons de caisse dont l'émetteur ne déclare pas les bénéficiaires supportent en outre une taxe additionnelle de 24 %, qui « remplace forfaitairement la part de la Contribution Personnelle d'État » : le code de 1990 en reprend le principe avec son taux de 35 % sur les bons anonymes. [La loi de finances pour 1983](#r-epargne-distribues-1983) fait de l'impôt sur le revenu des valeurs mobilières un crédit d'impôt : il est considéré comme un supplément de revenu pour l'établissement de la contribution personnelle d'État, sur laquelle il s'impute dans la limite de 25 % du revenu imposable, et le crédit non imputé n'est « ni reportable, ni restituable » ; son taux est fixé à 25 % pour les dividendes, tantièmes et jetons de présence [@lf-1983, art. 27 et 29, p. 2881]. [La loi de finances pour 1984](#r-epargne-interets-1984) exonère de l'impôt sur les revenus des créances les dépôts en devises convertibles et en dinars convertibles auprès des banques et les placements des fonds d'origine devises des banques de développement [@lf-1984, art. 24, p. 3374]. [La loi n° 87-48 du 2 août 1987](#r-epargne-distribues-1988-titres) institue, à compter du 1^er^ janvier 1988, un avoir fiscal de 45 % des bénéfices distribués, imputable sur la contribution personnelle d'État en plus du crédit d'impôt de 1983 ; elle exonère ces revenus de la contribution de solidarité, ramène l'impôt à 20 % pour les distributions aux détenteurs d'actions nominatives et le fixe à 30 % pour celles aux détenteurs d'actions au porteur, et ouvre aux premiers l'option d'un régime libératoire à 30 %, exclusif du crédit d'impôt et de l'avoir fiscal [@loi-87-48-titres-participation, art. 1 à 3 et 5, p. 960]. [La loi de finances pour 1988](#r-epargne-interets-1988), sous la rubrique « Unification des taux de l'impôt sur les revenus des valeurs mobilières et de l'impôt sur les revenus de capitaux mobiliers », soumet à un taux unique de 20 % les revenus des valeurs mobilières autres que ceux que vise la loi n° 87-48 du 2 août 1987, les jetons de présence et les revenus des capitaux mobiliers ; un crédit d'impôt de 20 % de ces revenus s'impute sur la contribution personnelle d'État des personnes physiques. Le code de 1990 garde la retenue opérée par le payeur et son imputation, ainsi qu'un taux plus élevé pour les titres dont le porteur n'est pas révélé ; il exonère les dividendes, que la loi de finances pour 1988 taxait à 20 %, et ramène à 15 % le taux des intérêts.
 
 
-<!-- TODO (documentaliste) : régime des revenus de placement de 1969 à 1987 (LF 1983, art. 24 ; LF 1984, art. 24 ; loi n° 87-48), et contexte de la réforme de 1989-1990 propre à ces revenus. -->
+<!-- TODO (documentaliste) : régime des revenus de placement de 1969 à 1982 : aucun modificatif des taux de l'impôt sur les revenus des créances relevé hors exonérations (lot 3, 25/12/2026) ; contexte de la réforme de 1989-1990 propre à ces revenus. -->
 
 - **Les intérêts.** Le code retient 10 % sur les intérêts des comptes spéciaux d'épargne des banques et 15 % sur les autres revenus de capitaux mobiliers ; ces retenues s'imputent sur l'impôt ([code, art. 52 et 54](#r-epargne-interets-1990)). Les bons de caisse au porteur dont le bénéficiaire n'est pas révélé supportent 35 %, libératoires.
 - **Les dividendes.** Les revenus de valeurs mobilières des articles 29 à 31 sont exonérés, sans retenue ([code, art. 38, point 10](#r-epargne-distribues-1990)).
@@ -1253,16 +1251,14 @@ Cinq réformes changent le traitement des revenus de placement : l'harmonisation
 
 Au 2 janvier 1992, les intérêts de toutes les formes d'épargne supportent la même retenue, 15 %. [La loi de finances pour 1992](#r-epargne-interets-1992) range ses mesures sous le titre « Dispositions portant harmonisation du régime fiscal applicable aux différentes formes d'épargne », avec deux rubriques : « Déduction des intérêts de l'épargne » et « Dispositions relatives à la retenue à la source ».
 
-Dans son rapport pour 1992, la Banque centrale de Tunisie présente la mesure « dans le cadre de la suppression des distorsions fiscales qui existent entre les diverses formes de placements » : la loi « a aligné les taux d'imposition qui grèvent les intérêts de l'épargne bancaire d'un côté et de l'épargne postale de l'autre » [@bct-ra-1992].
-
-<!-- TODO (documentaliste) : page imprimée du rapport annuel 1992 de la BCT pour les deux citations (fichier RA_fr_1992.pdf, p. 135 et 137 du fichier). -->
+Dans son rapport pour 1992, la Banque centrale de Tunisie présente la mesure « dans le cadre de la suppression des distorsions fiscales qui existent entre les diverses formes de placements » : la loi « a aligné les taux d'imposition qui grèvent les intérêts de l'épargne bancaire d'un côté et de l'épargne postale de l'autre » [@bct-ra-1992, p. 138].
 
 - **Les intérêts.** 10 % sur les comptes spéciaux des banques et 15 % sur les autres revenus → 15 % sur tous les dépôts, livrets de la CENT compris, sur les obligations et sur les autres revenus de capitaux mobiliers, imputables.
 - **Les titres anonymes.** 35 % sur les bons de caisse → 25 % sur les obligations au porteur et 35 % sur les autres titres au porteur, libératoires.
 - **Les organismes exonérés.** Les revenus de capitaux mobiliers des personnes morales qui ne sont pas soumises à l'impôt sur les sociétés, ou qui en sont totalement exonérées, supportent une retenue de 20 %, définitive et non restituable (@sec-irpp-epargne-fonds).
 - **Les livrets de la CENT.** L'exonération devient une déduction plafonnée : le plafond global passe à 1 500 D, dont 1 000 D au titre des comptes spéciaux ([art. 30](#r-epargne-cs-1992)).
 
-La même loi crée le compte d'épargne-emprunts obligataires, dont les intérêts supportent 15 % libératoires si les sommes restent bloquées cinq ans ([art. 33](#r-epargne-cs-1992-ceo) ; @sec-irpp-epargne-comptes-speciaux). La Banque centrale rattache ce compte et les fonds communs de placement, créés la même année, à « l'encouragement des autorités monétaires à la mobilisation de l'épargne et afin de contribuer à la réalisation de la privatisation de certaines entreprises publiques » [@bct-ra-1992].
+La même loi crée le compte d'épargne-emprunts obligataires, dont les intérêts supportent 15 % libératoires si les sommes restent bloquées cinq ans ([art. 33](#r-epargne-cs-1992-ceo) ; @sec-irpp-epargne-comptes-speciaux). La Banque centrale rattache ce compte et les fonds communs de placement, créés la même année, à « l'encouragement des autorités monétaires à la mobilisation de l'épargne et afin de contribuer à la réalisation de la privatisation de certaines entreprises publiques » [@bct-ra-1992, p. 139].
 
 **1997 : un taux unique.** Au 1^er^ janvier 1997, [la loi de finances pour 1997](#r-epargne-interets-1997), sous la rubrique « Unification des taux de la retenue à la source sur les revenus de capitaux mobiliers », porte la retenue de 15 % à 20 % et supprime les taux libératoires des titres anonymes et du compte d'épargne-emprunts obligataires : ces revenus rejoignent le barème. La Banque centrale relève que le taux « a été unifié à 20 % », parmi les mesures de « renforcement des structures de fonctionnement du marché financier », à côté de la création du Conseil du marché financier et de la cotation électronique à la Bourse [@bct-ra-1996].
 
@@ -1272,9 +1268,9 @@ Entre-temps, en 1995, les jetons de présence quittent l'exonération des divide
 
 Le 26 août 1999, [la loi n° 99-92](#r-epargne-cea-1999) « relative à la relance du marché financier » crée le [compte épargne en actions](#g-compte-epargne-actions) (CEA) : son titulaire déduit de son revenu la moitié des sommes déposées, dans la limite de 5 000 D, s'il les laisse cinq ans placées en actions cotées et en bons du Trésor assimilables. La même loi soumet à l'impôt sur les sociétés au taux de 20 %, pendant cinq ans, les sociétés qui admettent au moins 30 % de leur capital à la cote ; ce régime relève de l'impôt sur les sociétés (@sec-impot-societes).
 
-Dans son rapport pour 2000, la Banque centrale écrit qu'« aucune nouvelle admission à la cote de la Bourse n'a été enregistrée, au cours de l'année 2000, et ce, en dépit des incitations fiscales additionnelles décidées par la loi n° 99-92 du 17 août 1999 pour encourager de nouvelles sociétés à s'introduire en Bourse » [@bct-ra-2000].
+Dans son rapport pour 2000, la Banque centrale écrit qu'« aucune nouvelle admission à la cote de la Bourse n'a été enregistrée, au cours de l'année 2000, et ce, en dépit des incitations fiscales additionnelles décidées par la loi n° 99-92 du 17 août 1999 pour encourager de nouvelles sociétés à s'introduire en Bourse » [@bct-ra-2000, p. 225].
 
-<!-- TODO (documentaliste) : page imprimée du rapport annuel 2000 de la BCT (fichier p. 231) ; exposé des motifs ou débats de la loi n° 99-92. -->
+<!-- TODO (documentaliste) : exposé des motifs ou débats de la loi n° 99-92. -->
 
 - **Avant → après.** Aucune déduction liée au placement en actions → déduction de 50 % des dépôts sur un CEA, dans la limite de 5 000 D, sous blocage de cinq ans.
 
@@ -1360,6 +1356,7 @@ Trois registres donnent, pour chacun des trois revenus — intérêts, revenus d
 | Effet | Texte et articles | Avant → après | Caractère de la retenue | Portée |
 |---|---|---|---|---|
 | []{#r-epargne-interets-1968}[1^er^ janvier 1968]{.insecable} | loi n° 67-57, loi de finances pour 1968 [@loi67-57-lf1968, art. 13 et 14, p. 1649] | article premier du décret organique du 23 décembre 1918 récrit : taux global de 16,90 % (général) ou de 14,50 % (réduit) sur les revenus de valeurs mobilières et de créances ; 10 % sur les revenus des créances, dépôts, cautionnements et comptes courants ; 12,10 % et 9,10 % maintenus pour les obligations émises depuis le 1^er^ juillet 1956 pour cinq ans au moins ; bons de caisse : impôt sur les revenus des créances, plus 24 % si l'émetteur ne déclare pas les bénéficiaires (art. 14) | taxe additionnelle de 24 % à la place de la contribution personnelle d'État (bons de caisse anonymes) | antécédent |
+| []{#r-epargne-interets-1984}— | loi n° 83-113, loi de finances pour 1984 [@lf-1984, art. 24, p. 3374] | dépôts en devises convertibles et en dinars convertibles auprès des banques de dépôt, des banques de développement et des organismes financiers et bancaires travaillant essentiellement avec des non-résidents, et placements en devises convertibles des banques de développement auprès de la Banque centrale : exonérés de l'impôt sur les revenus des créances | — | ajustement |
 | []{#r-epargne-interets-1988}— | loi n° 87-83, loi de finances pour 1988 [@loi-87-83-lf-1988, art. 29 et 30, p. 1630] | « Unification des taux… » : 20 % sur les revenus des valeurs mobilières autres que ceux de la loi n° 87-48, sur les jetons de présence et sur les revenus des capitaux mobiliers ; crédit d'impôt de 20 % de ces revenus sur la contribution personnelle d'État ; contribution de solidarité supprimée sur ces revenus (art. 30) | crédit d'impôt | antécédent |
 | []{#r-epargne-interets-1990}revenus 1990 | code de l'impôt sur le revenu [@code-irpp-is-1990, art. 52 et 54, p. 11] | 10 % sur les intérêts des comptes spéciaux d'épargne des banques (52-I-b) ; 15 % sur les autres revenus de capitaux mobiliers (52-I-c, premier tiret ; le second tiret vise les sommes servies aux non-résidents au titre des revenus de l'article 3, point 6, qui ne sont pas des revenus de placement) ; 35 % sur les bons de caisse au porteur dont le bénéficiaire n'est pas révélé (52-I-d) | imputable (art. 54) ; libératoire pour les bons de caisse anonymes et les non-résidents (52-II) | mise en place |
 | []{#r-epargne-interets-1992}[2 janvier 1992]{.insecable} | loi n° 91-98, loi de finances pour 1992 [@loi91-98-lf1992, art. 31, p. 2084-2085] | 52-I et II remplacés : 15 % sur les dépôts à la CENT et en comptes spéciaux (10 % → 15 %), sur les obligations et les autres revenus de capitaux mobiliers ; 25 % sur les obligations au porteur anonymes ; 35 % sur les autres titres au porteur anonymes ; nouveau 52-II-2 : 20 % pour les personnes morales non soumises à l'impôt sur les sociétés ou totalement exonérées ; exécutoire un jour franc après la publication du 31 décembre 1991 | imputable ; libératoire (titres anonymes, non-résidents) ; définitive et non restituable (organismes exonérés) | **rupture** (1992) |
@@ -1379,10 +1376,12 @@ Les intérêts des bons du Trésor sont des revenus de capitaux mobiliers (« ef
 
 ::::
 
-:::: {.chronologie-repliable titre="Revenus distribués (dividendes, parts de fonds, jetons de présence), 1988-2026 : exonération, retenue, textes"}
+:::: {.chronologie-repliable titre="Revenus distribués (dividendes, parts de fonds, jetons de présence), 1983-2026 : exonération, retenue, textes"}
 
 | Effet | Texte et articles | Avant → après | Caractère de la retenue | Portée |
 |---|---|---|---|---|
+| []{#r-epargne-distribues-1983}— | loi n° 82-91, loi de finances pour 1983 [@lf-1983, art. 27 et 29, p. 2881] | impôt sur le revenu des valeurs mobilières : crédit d'impôt sur la contribution personnelle d'État, dans la limite de 25 % du revenu imposable, ni reportable ni restituable ; taux fixé à 25 % pour les dividendes, tantièmes et jetons de présence | crédit d'impôt | antécédent |
+| []{#r-epargne-distribues-1988-titres}[1^er^ janvier 1988]{.insecable} | loi n° 87-48 du 2 août 1987 [@loi-87-48-titres-participation, art. 1 à 3 et 5, p. 960] | avoir fiscal de 45 % des bénéfices distribués, imputable sur la contribution personnelle d'État ; exonération de la contribution de solidarité ; 20 % (actions nominatives) ou 30 % (actions au porteur) ; option libératoire à 30 % pour les détenteurs d'actions nominatives | crédit d'impôt et avoir fiscal ; option libératoire | antécédent |
 | []{#r-epargne-distribues-1988}— | loi n° 87-83, loi de finances pour 1988 [@loi-87-83-lf-1988, art. 29, p. 1630] | revenus des valeurs mobilières autres que ceux de la loi n° 87-48, et jetons de présence : 20 %, avec crédit d'impôt de 20 % sur la contribution personnelle d'État | crédit d'impôt | antécédent |
 | []{#r-epargne-distribues-1990}revenus 1990 | code de l'impôt sur le revenu [@code-irpp-is-1990, art. 38, p. 8] | revenus de valeurs mobilières des articles 29 à 31 exonérés (art. 38, point 10) ; aucune retenue | — | mise en place |
 | []{#r-epargne-distribues-1995}[1^er^ janvier 1995]{.insecable} | loi n° 94-127, loi de finances pour 1995 [@lf-1995, art. 50 à 53, p. 2046] | « Imposition des jetons de présence » : exclus de l'exonération ; retenue de 15 % (52-I-b) ; déductibles de l'impôt sur les sociétés | imputable | ajustement |
@@ -1392,7 +1391,7 @@ Les intérêts des bons du Trésor sont des revenus de capitaux mobiliers (« ef
 | []{#r-epargne-distribues-2017}montants payés à partir du [1^er^ janvier 2017]{.insecable} | loi n° 2016-78, loi de finances pour 2017 [@lf-2017, art. 30, p. 3837] | « jetons de présence » → rémunérations et primes des membres des conseils, des directoires et des comités des sociétés anonymes et en commandite par actions (art. 30, 48 et 52) | imputable | ajustement |
 | []{#r-epargne-distribues-2018}distributions à partir du [1^er^ janvier 2018]{.insecable} | loi n° 2017-66, loi de finances pour 2018 [@lf-2018, art. 46, p. 4286] ; [@dgi-nc-14-2018] | « Relèvement du taux… » : 5 % → 10 %, même sur des bénéfices antérieurs ; restent hors retenue les bénéfices distribués aux personnes morales résidentes et les fonds propres au 31 décembre 2013 | libératoire | étape (réforme de 2014) |
 
-: Revenus distribués : textes, 1988-2026 {#tbl-irpp-epargne-registre-distribues}
+: Revenus distribués : textes, 1983-2026 {#tbl-irpp-epargne-registre-distribues}
 
 ::::
 
