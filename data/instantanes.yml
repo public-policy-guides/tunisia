@@ -14,6 +14,66 @@ _metadonnees:
       - href: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
         title: Article 36 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances
           pour l'année 2025, JORT n° 149 du 10 décembre 2024, p. 6429
+  irpp.deduction_famille_chef_de_famille:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+      '2019-01-01':
+      - title: Article 54 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
+          infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
+          4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
+  irpp.deduction_famille_enf1:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+      '2019-01-01':
+      - title: Article 54 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
+          infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
+          4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
+  irpp.deduction_famille_enf2:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+      '2019-01-01':
+      - title: Article 54 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
+          infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
+          4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
+  irpp.deduction_famille_enf3:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+      '2019-01-01':
+      - title: Article 54 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
+          infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
+          4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
+  irpp.deduction_famille_enf4:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+      '2019-01-01':
+      - title: Article 54 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
+          infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
+          4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0
@@ -56,3 +116,18 @@ irpp.bareme_irpp:
     - 0.38
   - - 70000
     - 0.4
+irpp.deduction_famille_chef_de_famille:
+  '1990-01-01': 150
+  '2019-01-01': 300
+irpp.deduction_famille_enf1:
+  '1990-01-01': 90
+  '2019-01-01': 100
+irpp.deduction_famille_enf2:
+  '1990-01-01': 75
+  '2019-01-01': 100
+irpp.deduction_famille_enf3:
+  '1990-01-01': 60
+  '2019-01-01': 100
+irpp.deduction_famille_enf4:
+  '1990-01-01': 45
+  '2019-01-01': 100
