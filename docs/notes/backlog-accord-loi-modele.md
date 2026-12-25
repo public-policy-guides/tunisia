@@ -118,11 +118,23 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   83-31) et les gouverneurs (loi 88-16). Options : A garder ; B restreindre/renommer
   `gouvernement_gouverneurs` (recommandé, après sourçage JORT des taux) ; C supprimer. Les notes
   « non chargé (#473) » du backlog d'audit du modèle sont périmées.
-- [ ] **Reports MOD-17** : lire l'art. 3 nouveau de la loi 85-16 (LF 2026 art. 102, JORT n° 148 p. 4257, éd.
-  arabe : taux d'annuité des députés) ; relire lois 88-16 (gouverneurs), 2005-54, 2015-39, DL 2011-48,
-  2007-43 (références existantes non vérifiées) ; date d'effet de la loi 83-31 ; états 1983/1988 absents
-  des séries ; `cotisations_salarie` mélange 88-16 et 85-16 sous une même clé.
-- [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
+- [x] **Reports MOD-17** (25/12 soir, juriste ; openfisca-tunisia #588 = 0.201.4) : LF 2026 art. 102 lu
+  (JORT 148/2025 p. 4257 ar : pension 30/60/90 % de tous les éléments de la منحة النيابية ; art. 5 nouveau
+  13,25 %/20,5 % ; effet 13/03/2023, art. 103) ; 83-31 (JORT 23/1983 p. 808), 88-16 (JORT 20/1988 p. 427),
+  2007-43 (p. 2198 : employeur au 1er janvier 2007-2009, et non juillet), DL 2011-48 (p. 844, hors 85-16),
+  2005-54 et 2015-39 (extensions de champ, sans taux) vérifiés. Série salarié commune aux trois lois :
+  clé unique gardée (départ 27/03/1983), pas de scission.
+- [ ] **Reports MOD-17, reliquat** : LF 2002 art. 85 (p. 4260), valeurs 0,137/0,142 et +2 points employeur
+  de 2019 (loi 2019-37 : atteint-elle les régimes spéciaux ?) ; supplément semestriel de 83-31 art. 3 (OCR
+  « $ % ») à relire à l'image ; loi 85-16 d'origine (art. 3) non relue ; date de publication de 88-16
+  (22 ou 25/03/1988) ; art. 3 nouveau non porté en paramètre dans `deputes/`.
+- [x] **Dispositif IS** (25/12 soir) : `dispositifs/is.yml`, taux de droit commun 1990-2024 et minimum
+  d'impôt régime normal 2006, 2013 (lus au JORT). Désaccord trouvé : minimum 0,2 % daté 2014 dans le modèle,
+  2013 par la loi (LF 2014 art. 48 § 4, p. 3680) → corrigé par openfisca-tunisia #588.
+- [ ] **IS, reliquat** : minimum d'impôt 1990-2005 (0,5 % plafonné, réécritures 1991-2005 non lues) ; taux
+  10/35/40 %, PME, plus-value ; traductions arabes des textes de is.yml ; `taux_reduit` et
+  `montant_minimum_reduit` encore datés 2014 dans le modèle (le § 4 ne vise que le 0,2 % : à trancher).
+- [ ] **Autres dispositifs** : TVA, cotisations sociales à créer.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.

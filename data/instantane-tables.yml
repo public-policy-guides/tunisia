@@ -2911,14 +2911,14 @@ impot_revenu.valeurs_mobilieres.revenus_distribues.taux_retenue_source:
 impot_societes.minimum_impot.montant_minimum_normal:
   '2006-01-01': 250.0
   '2011-01-01': 350.0
-  '2014-01-01': 500.0
+  '2013-01-01': 500.0
 impot_societes.minimum_impot.montant_minimum_reduit:
   '2006-01-01': 100.0
   '2011-01-01': 200.0
   '2014-01-01': 300.0
 impot_societes.minimum_impot.taux_normal:
   '2006-01-01': 0.001
-  '2014-01-01': 0.002
+  '2013-01-01': 0.002
 impot_societes.minimum_impot.taux_reduit:
   '2006-01-01': 0.001
 impot_societes.taux.banques_assurances:
@@ -94864,8 +94864,8 @@ _metadonnees:
       '2011-01-01':
       - title: Article 38 § 2 de la loi n° 2010-58 du 17 décembre 2010 portant loi de finances pour l'année 2011, JORT n° 102 du 21 décembre 2010, p. 3474 — « Le montant de 250 dinars prévu au deuxième tiret du premier alinéa du paragraphe II de l'article 49 … est relevé à 350 dinars »
         href: ''
-      '2014-01-01':
-      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3679 — « avec un minimum égal à 500 dinars »
+      '2013-01-01':
+      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3680 — « avec un minimum égal à 500 dinars » ; date d'effet fixée par le § 4 du même article, p. 3680, qui le fait s'appliquer « au chiffre d'affaires réalisé au titre de l'année 2013 », taux et minimum exigible compris
         href: ''
   impot_societes.minimum_impot.montant_minimum_reduit:
     reference:
@@ -94883,8 +94883,8 @@ _metadonnees:
       '2006-01-01':
       - title: Article 43 § 1 de la loi n° 2005-106 du 19 décembre 2005 portant loi de finances pour l'année 2006, JORT n° 101 du 20 décembre 2005, p. 3601-3602 — « 0,1 % du chiffre d'affaires brut autre que celui provenant de l'exportation »
         href: ''
-      '2014-01-01':
-      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3679 — « 0,2 % du chiffre d'affaires local brut »
+      '2013-01-01':
+      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3680 — « 0,2 % du chiffre d'affaires local brut » ; date d'effet fixée par le § 4 du même article, p. 3680, qui le fait s'appliquer « au chiffre d'affaires réalisé au titre de l'année 2013 », taux et minimum exigible compris
         href: ''
   impot_societes.minimum_impot.taux_reduit:
     reference:
@@ -102191,9 +102191,9 @@ _metadonnees:
       - $ref: rfb8a5193a7
 _capture:
   distribution: openfisca-tunisia
-  version: 0.201.3
-  commit: 60e75a49ddf28e3e543c47be1b380f3bd7a0696f
-  modifie: false
+  version: 0.201.4
+  commit: null
+  modifie: null
 _references:
   r0008179e6c:
     title: Décret n° 94-816 du 11 avril 1994, fixant les taux du droit de consommation sur les hydrocarbures, JORT n° 30 du 19 avril 1994, p. 628 ; article premier, colonne « à compter du 9 octobre 1993 au 31 décembre 1993 »

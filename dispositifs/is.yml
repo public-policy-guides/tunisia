@@ -1,0 +1,161 @@
+# Dispositif « impôt sur les sociétés » (IS) de la Tunisie.
+# Validé par socle.dispositif ; alimente la chronologie ET la base législative de la page IS.
+# Dates = années de BÉNÉFICES (convention du législateur : « bénéfices réalisés à compter du
+# 1er janvier … »). `datation: revenus` est la valeur du schéma qui s'en approche (« 1er janvier N
+# pour N, impôt décalé ») ; le schéma n'a pas de `benefices`. statut : verifie | annonce | a_reconstituer.
+# Valeurs saisies d'après les fascicules du JORT (couche texte ou image, dit pour chacune) ; pages
+# lues en pied de page (« Page NNNN ») : le passage précède la ligne qui porte le numéro de sa page.
+
+id: is
+titre: Impôt sur les sociétés
+traductions:
+  ar: {titre: الضريبة على الشركات}
+etapes:
+  - id: is-1990
+    periode: bénéfices 1990
+    nature: >
+      Institution de l'impôt sur les sociétés par le code de l'IRPP et de l'IS : taux unique de 35 %
+      appliqué au bénéfice imposable arrondi au dinar inférieur (art. 49 § I). La loi supprime
+      l'impôt sur les bénéfices des sociétés pour les bénéfices réalisés à partir du 1er janvier 1990
+      (art. 2). Le code est annexé à la loi, publiée au JORT n° 88 de 1989 ; le texte du code est
+      reproduit au JORT n° 1 de 1990. Même fascicule : minimum d'impôt de 0,5 % du chiffre d'affaires,
+      plafonné à 500 dinars (taux de 10 %) ou 1 000 dinars (taux de 35 %) (art. 49 § II).
+    date_effet: "1990-01-01"
+    rupture: true
+    statut: verifie        # fascicule 1990 : image sans couche texte, lu par OCR + contrôle de la page
+    textes:
+      - loi: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS
+        article: art. 2 (date d'effet, bénéfices réalisés à partir du 1er janvier 1990)
+        jo: JORT n° 88 des 29-31 décembre 1989, p. 2142 (image)
+        url: https://www.pist.tn/jort/1989/1989F/Jo08889.pdf
+      - loi: Code de l'IRPP et de l'IS annexé à la loi n° 89-114
+        article: art. 49 § I (taux) et § II (minimum)
+        jo: JORT n° 1 des 2-5 janvier 1990, p. 10 (image)
+        url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+
+  - id: is-2007
+    periode: bénéfices 2007
+    nature: >
+      Le taux de 35 % de l'article 49 § I est remplacé par 30 %. Il est maintenu à 35 % pour des
+      secteurs énumérés par le même article (établissements de crédit, assurances, télécommunications,
+      hydrocarbures, etc.) : la baisse n'est donc pas générale.
+    date_effet: "2007-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2006-80 du 18 décembre 2006 relative à la réduction des taux de l'impôt et à l'allègement de la pression fiscale sur les entreprises
+        article: art. 1er § 1 (taux) ; art. 19 (application à compter du 1er janvier 2007)
+        jo: JORT n° 101 du 19 décembre 2006, p. 4300 (art. 1er) et p. 4303 (art. 19)
+        url: https://www.pist.tn/jort/2006/2006F/Jo1012006.pdf
+
+  - id: is-2014
+    periode: bénéfices 2014
+    nature: >
+      Le taux de l'IS fixé à 30 % « là où il se trouve dans le code » est réduit à 25 %, pour les
+      bénéfices (et plus-values des art. 45 II et III) réalisés à compter du 1er janvier 2014.
+    date_effet: "2014-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+        article: art. 18 § 1
+        jo: JORT n° 105 du 31 décembre 2013, p. 3670
+        url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+
+  - id: is-2021
+    periode: bénéfices 2021
+    nature: >
+      Le taux de 25 % est réduit à 15 % « là où il se trouve dans les textes en vigueur ». Applicable aux
+      bénéfices réalisés à partir du 1er janvier 2021, à déclarer en 2022 et après (art. 14 § 28).
+    date_effet: "2021-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2020-46 du 23 décembre 2020 portant loi de finances pour l'année 2021
+        article: art. 14 § 1 (taux) et § 28 (date d'effet)
+        jo: JORT n° 128 du 25 décembre 2020, p. 3127 (§ 1) et p. 3128 (§ 28)
+        url: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
+
+  - id: is-2024
+    periode: bénéfices 2024
+    nature: >
+      Taux progressifs : « Le taux de l'impôt sur les sociétés, appliqué au bénéfice imposable arrondi
+      au dinar inférieur, est fixé à 20 % » (cas général) ; 40 % pour les banques et assurances ;
+      10 % pour d'autres activités. Applicable aux bénéfices réalisés à partir du 1er janvier 2024
+      (art. 37 § 16) : la loi de finances de décembre 2024 est donc rétroactive d'un an.
+    date_effet: "2024-01-01"
+    rupture: true
+    statut: verifie        # couche texte, édition française (copie locale du fascicule)
+    textes:
+      - loi: Loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025
+        article: art. 37 § 1 (taux de 20 %) et § 16 (date d'effet)
+        jo: JORT n° 149 du 10 décembre 2024, p. 3430 (§ 1) et p. 3432 (§ 16), édition française
+        url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf   # édition arabe ; l'édition française n'est pas en ligne sur pist.tn (404)
+
+  - id: is-minimum-2006
+    periode: bénéfices 2006
+    nature: >
+      Minimum d'impôt (art. 49 § II) : 0,1 % du chiffre d'affaires brut autre que celui provenant de
+      l'exportation, avec un plancher de 100 dinars (taux de 10 %) ou 250 dinars (taux de 35 %).
+      La loi de finances 2006 s'applique « à compter du 1er janvier 2006 » (art. 62) ; l'article 43 n'a
+      pas de clause propre.
+    date_effet: "2006-01-01"
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2005-106 du 19 décembre 2005 portant loi de finances pour l'année 2006
+        article: art. 43 § 1 (minimum) ; art. 62 (application)
+        jo: JORT n° 101 du 20 décembre 2005, p. 3601 (art. 43) et p. 3604 (art. 62)
+        url: https://www.pist.tn/jort/2005/2005F/Jo1012005.pdf
+
+  - id: is-minimum-2013
+    periode: bénéfices 2013
+    nature: >
+      Minimum d'impôt porté à 0,2 % du chiffre d'affaires local brut (plancher de 500 dinars) pour les
+      sociétés non soumises au taux de 10 % ; 0,1 % maintenu pour les sociétés à 10 %. Le § 4 précise
+      que le taux de 0,2 % s'applique au chiffre d'affaires réalisé au titre de l'année 2013 : l'effet
+      est donc l'exercice 2013, avant la publication du 31 décembre 2013.
+    date_effet: "2013-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+        article: art. 48 § 2 (minimum, art. 49 § II du code) et § 4 (application au chiffre d'affaires de 2013)
+        jo: JORT n° 105 du 31 décembre 2013, p. 3680
+        url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+
+parametres:
+  - id: taux_droit_commun
+    datation: revenus      # dates = années de bénéfices (le schéma n'a pas `benefices`)
+    type: valeur
+    libelle: Taux de droit commun de l'IS (art. 49 § I du code de l'IRPP et de l'IS)
+    champ: bénéfice imposable arrondi au dinar inférieur, hors taux propres à certaines activités
+    unite: "%"
+    chemin: impot_societes.taux.droit_commun
+    valeurs:
+      # 1990 : code annexé à la loi 89-114, art. 49 § I, JORT n° 1 de 1990, p. 10 (image, OCR) ;
+      #   date : loi 89-114, art. 2, JORT n° 88 de 1989, p. 2142 (image).
+      "1990": 0.35
+      # 2007 : loi 2006-80, art. 1er § 1, JORT n° 101 du 19-12-2006, p. 4300 ; art. 19, p. 4303 (couche texte).
+      "2007": 0.30
+      # 2014 : loi 2013-54, art. 18 § 1, JORT n° 105 du 31-12-2013, p. 3670 (couche texte).
+      "2014": 0.25
+      # 2021 : loi 2020-46, art. 14 § 1 et § 28, JORT n° 128 du 25-12-2020, p. 3127-3128 (couche texte).
+      "2021": 0.15
+      # 2024 : loi 2024-48, art. 37 § 1 et § 16, JORT n° 149 du 10-12-2024, p. 3430 et 3432 (couche texte, éd. fr.).
+      "2024": 0.20
+
+  - id: minimum_impot_taux_normal
+    datation: revenus      # dates = exercices (chiffre d'affaires de l'année)
+    type: valeur
+    libelle: Taux du minimum d'impôt, régime normal (art. 49 § II du code de l'IRPP et de l'IS)
+    champ: chiffre d'affaires brut (autre qu'à l'exportation en 2006 ; local en 2013)
+    unite: "%"
+    chemin: impot_societes.minimum_impot.taux_normal
+    valeurs:
+      # 1990-2005 : régime différent (0,5 % plafonné à 500/1 000 dinars, art. 49 § II, JORT n° 1 de
+      #   1990, p. 10) puis réécritures non lues : NON saisi ici, voir les lacunes.
+      # 2006 : loi 2005-106, art. 43 § 1, JORT n° 101 du 20-12-2005, p. 3601 ; art. 62, p. 3604 (couche texte).
+      "2006": 0.001
+      # 2013 : loi 2013-54, art. 48 § 2 et § 4, JORT n° 105 du 31-12-2013, p. 3680 (couche texte).
+      #   Le § 4 applique le taux de 0,2 % au chiffre d'affaires de l'année 2013 (le modèle date 2014).
+      "2013": 0.002

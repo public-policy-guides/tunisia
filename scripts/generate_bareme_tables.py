@@ -1184,7 +1184,7 @@ LIB_RETENUES = {
     "nr_plaf_pp": {"fr": "Plafond de la retenue en part du prix, personnes physiques non résidentes",
                    "ar": "سقف الخصم بنسبة من الثمن، الأشخاص الطبيعيون غير المقيمين"},
     "jetons": {"fr": "Retenue sur les jetons de présence",
-               "ar": "الخصم على منح الحضور"},
+               "ar": "الخصم على مكافآت الحضور"},
 }
 
 MOTS_RETENUES = {

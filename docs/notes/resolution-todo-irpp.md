@@ -407,6 +407,25 @@ p. 960, LF 2019 (édition arabe, JORT n° 104/2018) pp. 5441-5442 (couche texte)
   Aucun fichier de glossaire modifié (aucune entrée de ces notions dans `glossaire.yml`).
   25/12 : titre l. 1388 aligné sur le corps (« منح الحضور »), par cohérence interne seulement ; le
   terme reste à attester au JORT (candidat concurrent : « مكافآت الحضور »).
+- **Passe du 25/12 soir (documentaliste, OCR des scans ; fichiers /tmp seulement)** :
+  - *Termes arabes* : **vérifié** — loi 89-114, JORT 1990 n° 1, p. 8, art. 30-3 (éd. arabe, OCR) :
+    « مكافآت الحضور الممنوحة لأعضاء مجلس الإدارة أو مجلس المراقبة بصفتهم تلك ومكافآت أعضاء مجلس
+    الإدارة » = « jetons de présence et tantièmes ». Jetons = **مكافآت الحضور** ; tantièmes =
+    **مكافآت أعضاء مجلس الإدارة** (« منابات » n'y désigne que des parts sociales, art. 29-II et 31).
+    Corrigé dans `site/ar/fiscalite/_impot_revenu.qmd` (l. 1230, 1388, 1392) et le libellé de
+    `irpp_epargne_jetons` (générateur + liens.yml). *Avoir fiscal* : **indécidable** (absent des
+    art. 29-35) ; « امتياز جبائي (avoir fiscal) » laissé avec la glose française ; pistes : JORT 84/1982
+    (LF 1983, ar) et loi 87-48 (ar).
+  - *CPE, arrêté du 30 juin 1956* (JORT n° 52, pp. 911-913) : table de cotisations par tranches de
+    20 000 F (et non barème à taux), de 180 001 F (300 F) à 5,6 M F au moins (lecture arrêtée là) ;
+    *arrêté du 28 avril 1958* (JORT n° 37 des 9-13 mai 1958, pp. 518-521, art. 8 loi 58-45) : même table,
+    prolongée jusqu'à 7,78 M F. OCR bruité : cotes non relues une à une à l'image.
+  - *Barème 1977* : loi 76-115, art. 25-26, JORT n° 83 du 31/12/1976, pp. 3165-3166 (26 tranches, plafond
+    55 %) ; **année de revenus indécidable** (aucune clause d'application aux pp. lues).
+  - *Décret 84-1265* (JORT n° 64 du 2/11/1984, pp. 2472-2477) : **cohérent** avec le barème 1983 (loi
+    82-91 art. 9, JORT 84/1982 p. 2877) — cotes par tranches de 20 D, sans taux nouveau (contrôles à
+    6 000 D et 25 000 D exacts). Bornes des tranches 1983 < 3 500 D non lues (réocériser p. 2877).
+  - Restent : tarifs CPE avant 1955 (JOT 1932-1955), fin de la table de 1956.
 - Recherche FTS de l'édition arabe : les espaces parasites (« ال رائد ») font échouer les requêtes ;
   chercher par numéros (« الفصل16 », « 13,5 »).
 - Non instruits (bas de priorité) : 453, 941, 1292 (contexte 2004), 1343, 1421.
