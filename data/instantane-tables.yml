@@ -81,17 +81,29 @@ fiscalite_indirecte.accises.produits_petroliers.essence_avion:
 fiscalite_indirecte.accises.produits_petroliers.essence_normale:
   '1988-07-01': 14.63
   '1991-02-05': 16.4888
+  '1993-10-09': 19.6759
+  '1994-01-01': 19.5794
   '1999-04-22': 21.8013
+  '2016-01-01': 21.801
 fiscalite_indirecte.accises.produits_petroliers.essence_super:
   '1988-07-01': 15.228
   '1991-02-05': 18.9456
+  '1993-10-09': 22.1327
+  '1994-01-01': 22.0242
   '1999-04-22': 23.6325
+  '2016-01-01': 23.632
 fiscalite_indirecte.accises.produits_petroliers.essence_super_sans_plomb:
+  '1993-10-09': 22.5141
+  '1994-01-01': 22.4037
   '1999-04-22': 19.9615
+  '2016-01-01': 41.382
 fiscalite_indirecte.accises.produits_petroliers.fuel_oil_domestique:
   '1988-07-01': 4.972
   '1991-02-05': 7.137
+  '1993-10-09': 6.7905
+  '1994-01-01': 6.7573
   '1999-04-22': 8.1904
+  '2016-01-01': 8.19
 fiscalite_indirecte.accises.produits_petroliers.fuel_oil_leger:
   '1988-07-01': 3.9
   '1991-02-05': 3.9
@@ -99,11 +111,17 @@ fiscalite_indirecte.accises.produits_petroliers.fuel_oil_leger:
 fiscalite_indirecte.accises.produits_petroliers.fuel_oil_lourd:
   '1988-07-01': 1.719
   '1991-02-05': 2.1836
+  '1993-10-09': 2.0851
+  '1994-01-01': 2.0749
   '1999-04-22': 2.0749
+  '2016-01-01': 2.074
 fiscalite_indirecte.accises.produits_petroliers.gaz_oil:
   '1988-07-01': 2.887
   '1991-02-05': 4.7456
+  '1993-10-09': 4.2149
+  '1994-01-01': 4.1942
   '1999-04-22': 5.8309
+  '2016-01-01': 12.116
 fiscalite_indirecte.accises.produits_petroliers.huiles_brutes:
   '1988-07-01': 0.4
   '1991-02-05': 0.4
@@ -119,10 +137,15 @@ fiscalite_indirecte.accises.produits_petroliers.huiles_vaseline_paraffine:
 fiscalite_indirecte.accises.produits_petroliers.petrole_lampant:
   '1988-07-01': 1.125
   '1991-02-05': 2.9839
+  '1993-10-09': 2.4532
+  '1994-01-01': 2.4412
   '1999-04-22': 3.5404
+  '2016-01-01': 3.54
 fiscalite_indirecte.accises.produits_petroliers.propane_butane:
   '1988-07-01': 6.235
   '1991-02-05': 27.386
+  '1993-10-09': 27.386
+  '1994-01-01': 27.252
 fiscalite_indirecte.accises.produits_petroliers.propane_butane_bouteilles_13kg_ou_moins:
   '1999-04-22': 8.256
 fiscalite_indirecte.accises.produits_petroliers.propane_butane_vrac_ou_bouteilles_plus_13kg:
@@ -1168,7 +1191,7 @@ impot_revenu.bareme@metadonnees:
       - title: Article 44 § I du code de l'IRPP et de l'IS, annexé à la loi n° 89-114 du 30 décembre 1989, JORT n° 1 du 2-5 janvier 1990, p. 3-21 (article 44 p. 9)
         href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
       '2017-01-01':
-      - title: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+      - title: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
         href: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
       '2025-01-01':
       - title: Article 36 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, p. 6429
@@ -1194,7 +1217,7 @@ impot_revenu.bareme@metadonnees:
     date_effet: '2017-01-01'
     seuil: 5000.0
     taux: 0.26
-    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
     lien: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
   - bareme: irpp
     tranche: 2
@@ -1215,7 +1238,7 @@ impot_revenu.bareme@metadonnees:
     date_effet: '2017-01-01'
     seuil: 20000.0
     taux: 0.28
-    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
     lien: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
   - bareme: irpp
     tranche: 3
@@ -1236,7 +1259,7 @@ impot_revenu.bareme@metadonnees:
     date_effet: '2017-01-01'
     seuil: 30000.0
     taux: 0.32
-    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
     lien: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
   - bareme: irpp
     tranche: 4
@@ -1257,7 +1280,7 @@ impot_revenu.bareme@metadonnees:
     date_effet: '2017-01-01'
     seuil: 50000.0
     taux: 0.35
-    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
     lien: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
   - bareme: irpp
     tranche: 5
@@ -1278,7 +1301,7 @@ impot_revenu.bareme@metadonnees:
     date_effet: '2017-01-01'
     seuil: null
     taux: null
-    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+    texte: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
     lien: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
   - bareme: irpp
     tranche: 6
@@ -2825,6 +2848,9 @@ impot_revenu.foncier.bati.deduction_frais:
   '2024-01-01': 0.25
 impot_revenu.minimum_impot.taux:
   '1990-01-01': 0.0
+  '1993-01-01': 0.3
+  '1994-01-01': 0.3
+  '1997-01-01': 0.45
   '1999-01-01': 0.6
   '2017-04-01': 0.45
 impot_revenu.tspr.abat_pen:
@@ -88529,7 +88555,7 @@ prestations.non_contributives.pnafn.allocation:
   '2012-04-01': 100.0
   '2013-07-01': 110.0
   '2014-07-01': 120.0
-  '2015-01-01': 150.0
+  '2015-04-01': 150.0
   '2018-04-01': 180.0
 produits_subventionnes.caisse_generale_compensation.taxes_affectees.agrumes_fruits_exportes:
   '1971-07-06': 0.002
@@ -93721,28 +93747,52 @@ _metadonnees:
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.essence_super:
     reference:
       '1988-07-01':
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.essence_super_sans_plomb:
     reference:
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.fuel_oil_domestique:
     reference:
       '1988-07-01':
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.fuel_oil_leger:
     reference:
       '1988-07-01':
@@ -93757,16 +93807,28 @@ _metadonnees:
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.gaz_oil:
     reference:
       '1988-07-01':
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.huiles_brutes:
     reference:
       '1988-07-01':
@@ -93797,14 +93859,24 @@ _metadonnees:
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
       '1999-04-22':
       - $ref: r4e0a92e069
+      '2016-01-01':
+      - $ref: rd6c68d7f62
   fiscalite_indirecte.accises.produits_petroliers.propane_butane:
     reference:
       '1988-07-01':
       - $ref: rb4a10f481d
       '1991-02-05':
       - $ref: rf042066964
+      '1993-10-09':
+      - $ref: r0008179e6c
+      '1994-01-01':
+      - $ref: rf624f7c28d
   fiscalite_indirecte.accises.produits_petroliers.propane_butane_bouteilles_13kg_ou_moins:
     reference:
       '1999-04-22':
@@ -94545,22 +94617,32 @@ _metadonnees:
       - $ref: r59ab46bec9
   impot_revenu.deductions.famille.chef_de_famille:
     reference:
+      '1990-01-01':
+      - $ref: re75b2d3c3c
       '2019-01-01':
       - $ref: r02f831c422
   impot_revenu.deductions.famille.enf1:
     reference:
+      '1990-01-01':
+      - $ref: re75b2d3c3c
       '2019-01-01':
       - $ref: r02f831c422
   impot_revenu.deductions.famille.enf2:
     reference:
+      '1990-01-01':
+      - $ref: re75b2d3c3c
       '2019-01-01':
       - $ref: r02f831c422
   impot_revenu.deductions.famille.enf3:
     reference:
+      '1990-01-01':
+      - $ref: re75b2d3c3c
       '2019-01-01':
       - $ref: r02f831c422
   impot_revenu.deductions.famille.enf4:
     reference:
+      '1990-01-01':
+      - $ref: re75b2d3c3c
       '2019-01-01':
       - $ref: r02f831c422
   impot_revenu.deductions.famille.infirme:
@@ -94569,30 +94651,30 @@ _metadonnees:
       - title: Article 40 § III du code de l'IRPP et de l'IS annexé à la loi n° 89-114 du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 8
         href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
       '2004-01-01':
-      - title: Article 50 de la loi n° 2004-90 du 31 décembre 2004 (loi de finances 2005) ; note commune n° 33/2005 rattachant la mesure aux revenus de l'année 2004
+      - title: Article 50 de la loi n° 2004-90 du 31 décembre 2004 portant loi de finances pour l'année 2005, JORT n° 105 du 31 décembre 2004, p. 3440 ; note commune n° 33/2005 rattachant la mesure aux revenus de l'année 2004
         href: ''
       '2009-01-01':
-      - title: Article 40 § 2 de la loi n° 2009-71 du 21 décembre 2009 (loi de finances 2010)
+      - title: Article 40 § 2 de la loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010, JORT n° 102 du 22 décembre 2009, p. 3919
         href: ''
       '2013-01-01':
-      - title: Article 94 § 2 de la loi n° 2013-54 du 30 décembre 2013 (loi de finances 2014)
+      - title: Article 94 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3699
         href: ''
       '2017-01-01':
-      - title: Article 55 de la loi n° 2017-66 du 18 décembre 2017 (loi de finances 2018) ; note commune n° 7/2018 rattachant la mesure aux revenus réalisés à partir du 1er janvier 2017
+      - title: Article 55 de la loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018, JORT n° 101 du 19 décembre 2017, p. 4290 ; note commune n° 7/2018 rattachant la mesure aux revenus réalisés à partir du 1er janvier 2017
         href: ''
   impot_revenu.deductions.famille.parent_max:
     reference:
       '1990-01-01':
       - $ref: r221f7b5e8f
       '2019-01-01':
-      - title: Article 41 de la loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020, JORT n° 104 du 27 décembre 2019, p. 4435 ; note commune n° 3/2020 rattachant la mesure aux revenus réalisés à partir du 1er janvier 2019
+      - title: Article 41 § 1 de la loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020, JORT n° 104 du 27 décembre 2019, p. 4435 ; note commune n° 3/2020 rattachant la mesure aux revenus réalisés à partir du 1er janvier 2019
         href: ''
   impot_revenu.deductions.famille.parent_plaf:
     reference:
       '1990-01-01':
       - $ref: r221f7b5e8f
       '2019-01-01':
-      - title: Article 41 de la loi n° 2019-78 du 23 décembre 2019 (loi de finances 2020) ; note commune n° 3/2020
+      - title: Article 41 § 2 de la loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020, JORT n° 104 du 27 décembre 2019, p. 4435 ; note commune n° 3/2020
         href: ''
   impot_revenu.deductions.interets_comptes_epargne_investissement.plaf:
     reference:
@@ -94633,11 +94715,23 @@ _metadonnees:
         href: ''
   impot_revenu.minimum_impot.taux:
     reference:
+      '1990-01-01':
+      - title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS (JORT n° 88 du 31 décembre 1989, art. 12 p. 2143) — sans article 12 bis ; seul l'article 12 fixe un impôt minimum, pour les sociétés
+        href: ''
+      '1993-01-01':
+      - title: Article 112 de la loi n° 92-122 du 29 décembre 1992 portant loi de finances pour la gestion 1993, JORT n° 88 du 31 décembre 1992, p. 1678 (ajout de l'article 12 bis, entreprises individuelles)
+        href: ''
+      '1994-01-01':
+      - title: Article 42 de la loi n° 93-125 du 27 décembre 1993 portant loi de finances pour la gestion 1994, JORT n° 100 du 31 décembre 1993, p. 2198 (généralisation à toutes les personnes physiques) ; application au 1er janvier 1994 (article 77)
+        href: ''
+      '1997-01-01':
+      - title: Article 23 de la loi n° 96-113 du 30 décembre 1996 portant loi de finances pour la gestion 1997, JORT n° 105 du 31 décembre 1996, p. 2580 ; application au 1er janvier 1997 (article 54)
+        href: ''
       '1999-01-01':
       - title: Article 62 de la loi n° 97-88 du 29 décembre 1997 portant loi de finances pour l'année 1998, JORT n° 104 des 30-31 décembre 1997, p. 2441
         href: ''
       '2017-04-01':
-      - title: Article 2 § 6 de la loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778 ; l'article 23 fixe l'application « à partir du 1er avril 2017 »
+      - title: Article 2 § 6 de la loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778 ; l'article 23 (p. 784) fixe l'application « à partir du 1er avril 2017 »
         href: ''
   impot_revenu.tspr.abat_pen:
     reference:
@@ -94653,7 +94747,7 @@ _metadonnees:
       - title: Article 39 § 2 de la loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010, JORT n° 102 du 22 décembre 2009, p. 3919
         href: ''
       '2014-01-01':
-      - title: Abrogation par l'article 73 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3691
+      - title: Abrogation par l'article 73 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3692
         href: ''
   impot_revenu.tspr.max_abat_sal:
     reference:
@@ -94661,7 +94755,7 @@ _metadonnees:
       - title: Article 26 § I du code de l'IRPP et de l'IS annexé à la loi n° 89-114 du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 6
         href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
       '2017-01-01':
-      - title: Article 14 § 2 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+      - title: Article 14 § 2 de la loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
         href: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
   impot_revenu.valeurs_mobilieres.jetons_presence.taux_retenue_source:
     reference:
@@ -96717,6 +96811,9 @@ _metadonnees:
       - $ref: r03d6f5141f
   prestations.non_contributives.pnafn.allocation:
     reference:
+      '2015-04-01':
+      - title: L'Économiste maghrébin, 24 mars 2015, programme des cent premiers jours du gouvernement Essid
+        href: https://www.leconomistemaghrebin.com/2015/03/24/tunis-gouvernement-essid-priorites-cent-premiers-jours/
       '2018-04-01':
       - title: Montant constaté à 180 dinars par l'arrêté conjoint du ministre des affaires sociales et de la ministre des finances du 10 juillet 2024
         href: ''
@@ -102088,10 +102185,13 @@ _metadonnees:
       - $ref: rfb8a5193a7
 _capture:
   distribution: openfisca-tunisia
-  version: 0.182.3
-  commit: null
-  modifie: null
+  version: 0.201.0
+  commit: 6ecfdc3619380f93aae3348a11395783300ad2ca
+  modifie: false
 _references:
+  r0008179e6c:
+    title: Décret n° 94-816 du 11 avril 1994, fixant les taux du droit de consommation sur les hydrocarbures, JORT n° 30 du 19 avril 1994, p. 628 ; article premier, colonne « à compter du 9 octobre 1993 au 31 décembre 1993 »
+    href: https://www.pist.tn/jort/1994/1994F/Jo03094.pdf
   r008d9f4584:
     title: Avenant n° 5 à la convention collective nationale du textile, agréé par arrêté du 22 septembre 1994
     href: https://www.pist.tn/jort/1994/1994F/Jo07894.pdf
@@ -102992,6 +103092,9 @@ _references:
   rd69b0c44cd:
     title: Loi n° 2019-37 du 30 avril 2019, modifiant et complétant la loi n° 85-12 du 5 mars 1985, relative au régime des pensions civiles et militaires de retraite et des survivants dans le secteur public, articles premier (article 61, paragraphe premier nouveau) et 5
     href: https://www.pist.tn/jort/2019/2019F/Jo0352019.pdf
+  rd6c68d7f62:
+    title: Loi n° 2015-53 du 25 décembre 2015, portant loi de finances pour l'année 2016, article 44 (tableau annexé à la loi n° 88-62, position Ex 27-10) et article 92
+    href: https://www.pist.tn/jort/2015/2015A/Ja1042015.pdf
   rd8017d48db:
     title: Décret gouvernemental n° 2020-1069 du 30 décembre 2020 fixant le salaire minimum interprofessionnel garanti dans les secteurs non agricoles régis par le code du travail.
     href: https://www.pist.tn/jort/2021/2021F/Jo0012021.pdf
@@ -103043,6 +103146,9 @@ _references:
   re6b24d9aea:
     title: Avenant n° 12 à la convention collective sectorielle du textile, agréé par arrêté du 19 février 2013
     href: https://www.pist.tn/jort/2013/2013A/Ja0162013.pdf
+  re75b2d3c3c:
+    title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés, article 40 (JORT n° 1 des 2-5 janvier 1990, p. 8)
+    href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
   re7c70802fd:
     title: Avenant n° 6 à la convention collective nationale des assurances, agréé par arrêté du 25 novembre 2002
     href: https://www.pist.tn/jort/2002/2002A/Ja0982002.pdf
@@ -103124,6 +103230,9 @@ _references:
   rf6050fedff:
     title: Article 49 § I du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés, annexé à la loi n° 89-114 du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990
     href: ''
+  rf624f7c28d:
+    title: Décret n° 94-816 du 11 avril 1994, fixant les taux du droit de consommation sur les hydrocarbures, JORT n° 30 du 19 avril 1994, p. 628 ; article premier, colonne « à compter du 1er janvier 1994 »
+    href: https://www.pist.tn/jort/1994/1994F/Jo03094.pdf
   rf67b42fb86:
     title: Loi n° 81-70 du 1er août 1981, modifiant la loi de finances pour la gestion 1981, article 4 (article 22, § II nouveau de la loi n° 59-18)
     href: https://www.pist.tn/jort/1981/1981F/Jo05181.pdf
