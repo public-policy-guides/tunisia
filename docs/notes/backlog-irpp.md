@@ -59,11 +59,11 @@ Reports :
   art. 23, n° 105/1996 **p. 2580**, et non 2579), lus à l'image ; 2017 : art. 2 § 6 et art. 23
   (p. 784) de la loi 2017-8 relus, « à partir du 1er avril 2017 ». Chapitre fr+ar, tableau engendré,
   dispositif (5 étapes, accord 34/34). Reste : exercice de rattachement du 1er avril 2017.
-- [ ] **Modèle (modéliste)** : borner à 2014 la « contribution au budget de l'État » si la NC 19/2014
+- [x] (25/12, openfisca-tunisia #587 = 0.201.3 : barème borné au 1er janvier 2015, LFC 2014 art. 28-29 p. 2102, NC 19/2014 ; FCP 2002 déjà au modèle (#508), page 4252 ; TODO du chapitre retiré, instantané recapturé) **Modèle (modéliste)** : borner à 2014 la « contribution au budget de l'État » si la NC 19/2014
   confirme qu'il s'agit de la contribution conjoncturelle de la LFC 2014 ; ligne FCP 2002 (LF 2002
   art. 21) dans le tableau engendré `irpp_epargne_fonds`.
 - [x] Lot 3 (25/12/2026) : 154 (partiel), 1226 (partiel), 809 (i), 1258, 1277 résolus et intégrés fr+ar ; 1143 indécidable localement. Détail : docs/notes/resolution-todo-irpp.md, « Lot 3 ».
-- [ ] Reports du lot 3 (cf. note, « Reports et lacunes du lot 3 ») : CPE avant 1955, arrêtés de barème 1956 et 1958, cellules 1958 à l'image, année de revenus du barème 1977, cotes du décret n° 84-1265 ; tableau et figure CPE à étendre (1955, 1957, 1977) ; produit du forfait après 2013 ; terminologue (avoir fiscal, tantièmes, « محاضر جلسات » → « منح الحضور »).
+- [ ] Reports du lot 3 (cf. note, « Reports et lacunes du lot 3 ») : CPE avant 1955, arrêtés de barème 1956 et 1958, cellules 1958 à l'image, année de revenus du barème 1977, cotes du décret n° 84-1265 ; tableau et figure CPE à étendre (1955, 1957, 1977) ; produit du forfait après 2013 ; terminologue : indécidable sans OCR de l'art. 29-33 de la loi 89-114 (AR) et du JORT 84/1982 (cf. note) — avoir fiscal, tantièmes, « محاضر جلسات » (titre l. 1388) → « منح الحضور » ?.
 - [ ] Non instruits (bas de priorité) : 453 (autres lectures, bibliographe), 941 (annexes III absentes du code 1990 local : indécidable), 1292 (contexte 2004, rapport BCT 2004), 1343, 1421.
 - [ ] À l'image : JORT n° 148/2025 pp. 4253-4254 (LF 2026 art. 87) ; DL 2020-30 (pp. 1407-1413 au
   catalogue, chapitre p. 1414) ; édition arabe du DL 2011-28 (« 50.0000 ») ; pages 2014/2019 des listes
