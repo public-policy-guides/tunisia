@@ -14,6 +14,20 @@ _metadonnees:
       - href: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
         title: Article 36 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances
           pour l'année 2025, JORT n° 149 du 10 décembre 2024, p. 6429
+  irpp.deduction_famille_age:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 § II (JORT n° 1 des 2-5 janvier 1990, p. 8)
+  irpp.deduction_famille_age_sup:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 § III (JORT n° 1 des 2-5 janvier 1990, p. 8)
   irpp.deduction_famille_chef_de_famille:
     reference:
       '1990-01-01':
@@ -74,6 +88,67 @@ _metadonnees:
           finances 2018 (l'article 55 vise le paragraphe III, enfant étudiant et enfant
           infirme). Effet aux revenus 2019 par la clause propre de l'article 67 §
           4. Note commune 7/2018 http://www.impots.finances.gov.tn/images/Note_commune_N07.pdf
+  irpp.deduction_famille_enf_sup:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 40 § III du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 8
+      '2009-01-01':
+      - title: Article 40 § 1 de la loi n° 2009-71 du 21 décembre 2009 portant loi
+          de finances pour l'année 2010, JORT n° 102 du 22 décembre 2009, p. 3919
+      '2013-01-01':
+      - title: Article 94 § 1 de la loi n° 2013-54 du 30 décembre 2013 portant loi
+          de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3699
+  irpp.deduction_famille_infirme:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 40 § III du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 8
+      '2004-01-01':
+      - title: Article 50 de la loi n° 2004-90 du 31 décembre 2004 portant loi de
+          finances pour l'année 2005, JORT n° 105 du 31 décembre 2004, p. 3440 ; note
+          commune n° 33/2005 rattachant la mesure aux revenus de l'année 2004
+      '2009-01-01':
+      - title: Article 40 § 2 de la loi n° 2009-71 du 21 décembre 2009 portant loi
+          de finances pour l'année 2010, JORT n° 102 du 22 décembre 2009, p. 3919
+      '2013-01-01':
+      - title: Article 94 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi
+          de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3699
+      '2017-01-01':
+      - title: Article 55 de la loi n° 2017-66 du 18 décembre 2017 portant loi de
+          finances pour l'année 2018, JORT n° 101 du 19 décembre 2017, p. 4290 ; note
+          commune n° 7/2018 rattachant la mesure aux revenus réalisés à partir du
+          1er janvier 2017
+  irpp.deduction_famille_parent_max:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 40 § IV du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 8
+      '2019-01-01':
+      - title: Article 41 § 1 de la loi n° 2019-78 du 23 décembre 2019 portant loi
+          de finances pour l'année 2020, JORT n° 104 du 27 décembre 2019, p. 4435
+          ; note commune n° 3/2020 rattachant la mesure aux revenus réalisés à partir
+          du 1er janvier 2019
+  irpp.deduction_famille_parent_plaf:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 40 § IV du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 8
+      '2019-01-01':
+      - title: Article 41 § 2 de la loi n° 2019-78 du 23 décembre 2019 portant loi
+          de finances pour l'année 2020, JORT n° 104 du 27 décembre 2019, p. 4435
+          ; note commune n° 3/2020
+  irpp.deduction_famille_parent_taux:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
+          sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
+          40 § IV (JORT n° 1 des 2-5 janvier 1990, p. 8)
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0
@@ -116,6 +191,10 @@ irpp.bareme_irpp:
     - 0.38
   - - 70000
     - 0.4
+irpp.deduction_famille_age:
+  '1990-01-01': 20
+irpp.deduction_famille_age_sup:
+  '1990-01-01': 25
 irpp.deduction_famille_chef_de_famille:
   '1990-01-01': 150
   '2019-01-01': 300
@@ -131,3 +210,21 @@ irpp.deduction_famille_enf3:
 irpp.deduction_famille_enf4:
   '1990-01-01': 45
   '2019-01-01': 100
+irpp.deduction_famille_enf_sup:
+  '1990-01-01': 300
+  '2009-01-01': 600
+  '2013-01-01': 1000
+irpp.deduction_famille_infirme:
+  '1990-01-01': 500
+  '2004-01-01': 750
+  '2009-01-01': 1000
+  '2013-01-01': 1200
+  '2017-01-01': 2000
+irpp.deduction_famille_parent_max:
+  '1990-01-01': 150
+  '2019-01-01': 450
+irpp.deduction_famille_parent_plaf:
+  '1990-01-01': 1
+  '2019-01-01': 2
+irpp.deduction_famille_parent_taux:
+  '1990-01-01': 0.05

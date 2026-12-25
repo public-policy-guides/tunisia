@@ -57,6 +57,69 @@ etapes:
             article: الفقرة الأولى من الفصل 44
             jo: الرائد الرسمي عدد 1 بتاريخ 2-5 جانفي 1990، ص. 3-21 (الفصل 44 ص. 9)
 
+  - id: irpp-infirme-2004
+    periode: revenus 2004
+    nature: >
+      Déduction pour enfant infirme (article 40 § III, deuxième tiret, du code) portée de 500 à
+      750 dinars. La loi de finances pour 2005 ne date pas la mesure (application générale « à
+      compter du 1er janvier 2005 », art. 89) ; la note commune n° 33/2005 (citée par le modèle,
+      non relue ici) la rattache aux revenus de 2004.
+    date_effet: "2004-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2004-90 du 31 décembre 2004 portant loi de finances pour l'année 2005
+        article: art. 50
+        jo: JORT n° 105 du 31 décembre 2004, p. 3440
+        url: https://www.pist.tn/jort/2004/2004F/Jo1052004.pdf
+
+  - id: irpp-famille-2009
+    periode: revenus 2009
+    nature: >
+      Déductions de l'article 40 § III du code portées de 300 à 600 dinars pour l'enfant poursuivant
+      des études supérieures sans bourse et de 750 à 1 000 dinars pour l'enfant infirme. Sans clause
+      propre (application générale « à compter du premier janvier 2010 », art. 56) ; année de revenus
+      2009 par la lecture administrative qui rattache aux revenus de l'année précédente les mesures
+      d'une loi de finances muette sur leur date d'effet, lecture attestée par note commune pour
+      les relèvements de 2004, 2017 et 2019 (aucune note relue pour celui-ci).
+    date_effet: "2009-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010
+        article: art. 40
+        jo: JORT n° 102 du 22 décembre 2009, p. 3919
+        url: https://www.pist.tn/jort/2009/2009F/Jo1022009.pdf
+
+  - id: irpp-famille-2013
+    periode: revenus 2013
+    nature: >
+      Déductions de l'article 40 § III du code portées à 1 000 dinars (enfant étudiant non boursier)
+      et à 1 200 dinars (enfant infirme). Sans clause propre (art. 95 : « à compter du 1er janvier
+      2014 ») ; année de revenus 2013 par la même lecture administrative, alors que l'article 73 de
+      la même loi vise expressément « les revenus réalisés à compter du 1er janvier 2014 » : deux
+      mesures d'une même loi peuvent ne pas viser la même année de revenus.
+    date_effet: "2013-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+        article: art. 94
+        jo: JORT n° 105 du 31 décembre 2013, p. 3699
+        url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+
+  - id: irpp-infirme-2017
+    periode: revenus 2017
+    nature: >
+      Déduction pour enfant infirme portée de 1 200 à 2 000 dinars. L'article 67 § 4 de la loi ne
+      reporte aux revenus de 2019 que ses articles 29 et 54 ; la note commune n° 7/2018 (citée par
+      le modèle, non relue ici) rattache l'article 55 aux revenus réalisés à partir du 1er janvier
+      2017.
+    date_effet: "2017-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018
+        article: art. 55
+        jo: JORT n° 101 du 19 décembre 2017, p. 4290
+        url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+
   - periode: revenus 2017
     nature: >
       Refonte du barème : 5 tranches, relèvement du seuil d'entrée dans l'impôt à 5 000 dinars
@@ -69,6 +132,22 @@ etapes:
         article: art. 14-1
         jo: JORT n° 105 du 27 décembre 2016, p. 3831
         url: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
+
+  - id: irpp-parent-2019
+    periode: revenus 2019
+    nature: >
+      Parent à charge (article 40 § IV du code) : plafond de la déduction de 5 % porté de 150 à
+      450 dinars par parent, et condition de ressources relevée du SMIG au double du SMIG. Sans
+      clause propre (art. 58 : « à compter du 1er janvier 2020 ») ; la note commune n° 3/2020 (citée
+      par le modèle, non relue ici) rattache la mesure aux revenus réalisés à partir du 1er janvier
+      2019.
+    date_effet: "2019-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020
+        article: art. 41
+        jo: JORT n° 104 du 27 décembre 2019, p. 4435
+        url: https://www.pist.tn/jort/2019/2019F/Jo1042019.pdf
 
   - id: irpp-famille-2019
     periode: revenus 2019
@@ -168,3 +247,82 @@ parametres:
     valeurs:
       "1990": 45
       "2019": 100
+  # Enfant étudiant, enfant infirme, parent à charge, limites d'âge : 1990 : code de 1989, art. 40
+  # § II-IV, JORT n° 1 de 1990, p. 8 (lu à l'image le 25/12/2026) ; relèvements : couche texte du
+  # JORT (25/12/2026), une étape par loi, rattachement explicite (plusieurs étapes au même jour).
+  - id: deduction_famille_enf_sup
+    datation: revenus
+    type: valeur
+    libelle: Déduction pour enfant poursuivant des études supérieures sans bourse (art. 40 § III du code)
+    champ: montant annuel déduit du revenu net (dinars)
+    unite: dinars
+    chemin: impot_revenu.deductions.famille.enf_sup
+    etapes: {"2009": irpp-famille-2009, "2013": irpp-famille-2013}
+    valeurs:
+      "1990": 300
+      "2009": 600
+      "2013": 1000
+  - id: deduction_famille_infirme
+    datation: revenus
+    type: valeur
+    libelle: Déduction pour enfant infirme (art. 40 § III du code)
+    champ: montant annuel déduit du revenu net (dinars)
+    unite: dinars
+    chemin: impot_revenu.deductions.famille.infirme
+    etapes: {"2004": irpp-infirme-2004, "2009": irpp-famille-2009, "2013": irpp-famille-2013,
+             "2017": irpp-infirme-2017}
+    valeurs:
+      "1990": 500
+      "2004": 750
+      "2009": 1000
+      "2013": 1200
+      "2017": 2000
+  - id: deduction_famille_parent_taux
+    datation: revenus
+    type: valeur
+    libelle: Déduction pour parent à charge, en part du revenu net (art. 40 § IV du code)
+    champ: part du revenu net non soumis à l'impôt
+    unite: taux
+    chemin: impot_revenu.deductions.famille.parent_taux
+    valeurs:
+      "1990": 0.05
+  - id: deduction_famille_parent_max
+    datation: revenus
+    type: valeur
+    libelle: Plafond de la déduction par parent à charge (art. 40 § IV du code)
+    champ: montant annuel maximal par parent (dinars)
+    unite: dinars
+    chemin: impot_revenu.deductions.famille.parent_max
+    etapes: {"2019": irpp-parent-2019}
+    valeurs:
+      "1990": 150
+      "2019": 450
+  - id: deduction_famille_parent_plaf
+    datation: revenus
+    type: valeur
+    libelle: Condition de ressources du parent à charge, en multiple du SMIG (art. 40 § IV du code)
+    champ: revenu du parent augmenté de la déduction, en multiple du SMIG
+    unite: multiple du SMIG
+    chemin: impot_revenu.deductions.famille.parent_plaf
+    etapes: {"2019": irpp-parent-2019}
+    valeurs:
+      "1990": 1
+      "2019": 2
+  - id: deduction_famille_age
+    datation: revenus
+    type: valeur
+    libelle: Âge limite (exclu) de l'enfant à charge (art. 40 § II du code)
+    champ: âge au 1er janvier de l'année d'imposition (ans)
+    unite: ans
+    chemin: impot_revenu.deductions.famille.age
+    valeurs:
+      "1990": 20
+  - id: deduction_famille_age_sup
+    datation: revenus
+    type: valeur
+    libelle: Âge limite (exclu) de l'enfant étudiant (art. 40 § III du code)
+    champ: âge au 1er janvier de l'année d'imposition (ans)
+    unite: ans
+    chemin: impot_revenu.deductions.famille.age_sup
+    valeurs:
+      "1990": 25

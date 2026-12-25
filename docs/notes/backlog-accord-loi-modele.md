@@ -33,10 +33,30 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   désaccords de texte à 2019). Report « Pour le core » ci-dessous : **fait**.
 - Résultat : valeur 13/13, date 13/13, texte 13/13 (100 %) ; planchers réécrits.
 
+## Troisième mesure (25/12 : enfant étudiant, enfant infirme, parent à charge, limites d'âge ; openfisca-tunisia #581)
+
+- `dispositifs/irpp.yml` : cinq étapes, une par loi, chacune lue sur la couche texte du JORT :
+  `irpp-infirme-2004` (LF 2005 art. 50, JORT n° 105/2004 p. 3440), `irpp-famille-2009` (LF 2010
+  art. 40, n° 102/2009 p. 3919), `irpp-famille-2013` (LF 2014 art. 94, n° 105/2013 p. 3699),
+  `irpp-infirme-2017` (LF 2018 art. 55, n° 101/2017 p. 4290), `irpp-parent-2019` (LF 2020 art. 41,
+  n° 104/2019 p. 4435) ; sept paramètres `deduction_famille_{enf_sup,infirme,parent_taux,parent_max,
+  parent_plaf,age,age_sup}`, valeurs 1990 lues à l'image (JORT n° 1/1990 p. 8, art. 40 § II-IV).
+  Rattachement explicite (`etapes:`) : plusieurs étapes commencent le même jour (2017, 2019), et
+  l'ordre de la liste garde aux paramètres déjà mesurés leur étape par défaut.
+- Dates (années de revenus) : aucune de ces lois n'a de clause propre pour ces articles (clauses
+  générales « à compter du 1er janvier N+1 » relues : LF 2005 art. 89, LF 2010 art. 56, LF 2014
+  art. 95, LF 2020 art. 58 ; LF 2018 art. 67 § 4 ne vise que les art. 29 et 54). Année N retenue
+  comme le modèle : notes communes 33/2005, 7/2018, 3/2020 **citées par le modèle, non relues** ;
+  2009 et 2013 dérivés de la même lecture, sans note.
+- openfisca-tunisia #581 (0.200.3) : références 1990 de `age`, `age_sup`, `parent_taux` ; journal et
+  page des relèvements ; paragraphe de `enf_sup` corrigé (§ 1 et non § 2) ; **correction** :
+  `nb_enf` comptait l'enfant de 20 ans (`age <= 20`) alors que le code dit « moins de 20 ans ».
+- Résultat : valeur 28/28, date 28/28, texte 28/28 (100 %) ; planchers réécrits.
+
 ## Reports
 
 - [ ] **Périmètre étroit** : un seul paramètre (le barème). Étendre aux paramètres IRPP dont le chapitre
-  donne des valeurs vérifiées : déductions pour charges de famille (`impot_revenu.deductions.famille` : chef de famille et quatre enfants FAITS le 25/12 ; restent parent à charge, enfant étudiant, infirme),
+  donne des valeurs vérifiées : déductions pour charges de famille (`impot_revenu.deductions.famille` : chef de famille, quatre enfants, enfant étudiant, infirme, parent à charge, limites d'âge : FAITS le 25/12),
   abattements des salaires et pensions (`impot_revenu.tspr.*`), seuil d'exonération
   (`impot_revenu.exoneration.seuil`), minimum d'impôt (`impot_revenu.minimum_impot.taux`, où un écart
   est déjà connu : palier 45 % 1997-1998, baisse 2017 — cf. backlog-irpp.md). Chaque ajout demande des
@@ -45,6 +65,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   `etapes` de `dispositifs/irpp.yml` (ni le texte de l'étape 2017 ni celui de 2019) ; la chronologie de
   la page IRPP n'est pas câblée sur le dispositif. À vérifier avec le socle (`policies` de
   structure-fr.yml) avant de compter sur le dispositif pour l'affichage.
+- [ ] **Notes communes non relues** : 33/2005, 7/2018, 3/2020 (rattachement des relèvements de
+  l'art. 40 à l'année de revenus N-1) ; aucune note pour les relèvements de 2009 et 2013. À trouver
+  (site de la DGI ; `tunisia-data/data/raw/minfinances/notes_communes` n'en a que trois autres) et
+  lire pour passer ces dates de « lecture du modèle » à « attestée ».
+- [ ] **Âge de l'enfant** : la loi dit « au 1er janvier de l'année d'imposition » ; le modèle lit
+  l'âge au premier mois de la période (année de revenus). Si l'année d'imposition est celle de la
+  déclaration (N+1), l'écart est d'un an : à instruire avec le juriste.
 - [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
