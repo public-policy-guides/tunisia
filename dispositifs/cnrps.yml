@@ -1,0 +1,207 @@
+# Dispositif « cotisations de retraite du secteur public » (CNRPS, régime général des pensions civiles
+# et militaires). Validé par socle.dispositif ; mesuré par ppg-agreement contre le modèle.
+# datation: paie = rémunérations dues à compter de la date. Valeurs lues au JORT par le juriste
+# (session du 25/12 soir) ; mode de lecture dit pour chaque ligne (couche texte, image, OCR). Pages lues
+# selon la convention du fascicule (la ligne « Page N » termine sa page). Éditions françaises
+# (« traduction pour information » après 1993) : éditions arabes, seules faisant foi, NON relues.
+# Base de la retenue : traitement de base soumis à retenue (1959), puis émoluments globaux indiciaires,
+# indemnités et primes entrant dans le calcul de la pension (1975).
+
+id: cnrps
+titre: Cotisations de retraite du secteur public (CNRPS)
+traductions:
+  ar: {titre: المساهمات في نظام الجرايات المدنية والعسكرية للتقاعد}
+etapes:
+  - id: cnrps-1959
+    periode: paie 1959
+    nature: >
+      Régime des pensions civiles et militaires de retraite : retenue de 7 % sur le traitement de base
+      soumis à retenue pour pension (art. 5-I) et subvention de l'employeur « au taux uniforme de dix pour
+      cent par an » des traitements soumis à retenue (art. 8). Les articles ne portent pas de date
+      d'effet ; la loi est publiée au JORT des 3-6 février 1959 et son art. 52 vise les droits à pension
+      ouverts à compter du 1er avril 1959. Le 1er février 1959 est une convention (celle du modèle).
+    date_effet: "1959-02-01"
+    rupture: true
+    statut: verifie        # OCR (tesseract) de la p. 93 ; « 7 % » relu sur découpe à 250 dpi ; date non énoncée
+    textes:
+      - loi: Loi n° 59-18 du 5 février 1959 fixant le régime des pensions civiles et militaires de retraite
+        article: art. 5-I (retenue) et art. 8 (subvention de l'employeur)
+        jo: JORT n° 8 des 3-6 février 1959, p. 93-94 (image, OCR)
+        url: https://www.pist.tn/jort/1959/1959F/Jo00859.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 18 لسنة 1959 مؤرخ في 5 فيفري 1959 يتعلق بضبط نظام جرايات التقاعد المدني والعسكري   # source : modèle, non relu au fascicule arabe
+
+  - id: cnrps-1975
+    periode: paie 1975
+    nature: >
+      La loi de finances pour la gestion 1975 remplace l'art. 5 de la loi 59-18 : retenue de 5 % sur les
+      émoluments globaux indiciaires et sur les indemnités et primes entrant dans le calcul de la pension
+      (art. 38) ; la subvention de l'employeur est fixée au taux uniforme de 7 % par an sur les mêmes
+      éléments (art. 39). Aucune date propre : le 1er janvier 1975 se déduit de la gestion 1975.
+    date_effet: "1975-01-01"
+    rupture: true
+    statut: verifie        # lu à l'image (105 dpi) ; « 7 % » de l'art. 39 à reconfirmer à 200 dpi
+    textes:
+      - loi: Loi n° 74-101 du 25 décembre 1974 portant loi de finances pour la gestion 1975
+        article: art. 38 (retenue) et art. 39 (subvention de l'employeur)
+        jo: JORT n° 80 du 31 décembre 1974, p. 2917 (art. 38) et p. 2918 (art. 39) (image)
+        url: https://www.pist.tn/jort/1974/1974F/Jo08074.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 101 لسنة 1974 مؤرخ في 25 ديسمبر 1974 يتعلق بقانون المالية لسنة 1975   # source : modèle
+
+  - id: cnrps-1985
+    periode: paie 1985
+    nature: >
+      Refonte du régime par la loi n° 85-12 : la retenue de l'affilié reste de 5 % (art. 9) et la
+      contribution de l'employeur de 7 % (art. 13). La loi entre en vigueur « à l'expiration d'un délai de
+      six (6) mois à compter de la date de sa publication » (art. 75), publiée le 12 mars 1985 : le 12 ou
+      le 13 septembre 1985 (indécidable à un jour près ; le modèle retient le 12). Taux inchangés.
+    date_effet: "1985-09-12"
+    rupture: false
+    statut: verifie        # OCR (tesseract) des p. 359-360 et de l'art. 75
+    textes:
+      - loi: Loi n° 85-12 du 5 mars 1985 portant régime des pensions civiles et militaires de retraite et des survivants dans le secteur public
+        article: art. 9 (retenue), art. 13 (contribution de l'employeur), art. 75 (entrée en vigueur)
+        jo: JORT n° 20 du 12 mars 1985, p. 359 (art. 9) et p. 360 (art. 13) (image, OCR)
+        url: https://www.pist.tn/jort/1985/1985F/Jo02085.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 12 لسنة 1985 مؤرخ في 5 مارس 1985 يتعلق بنظام الجرايات المدنية والعسكرية للتقاعد وللباقين على قيد الحياة في القطاع العمومي   # source : modèle
+
+  - id: cnrps-1994
+    periode: paie 1994-1995
+    nature: >
+      Relèvement des contributions : +1 point pour l'affilié « à partir du premier juillet 1994 » (5 % à
+      6 %), +1,2 point pour l'employeur « à partir du premier juillet 1995 » (7 % à 8,2 %).
+    date_effet: "1994-07-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 94-71 du 27 juin 1994 relative à la révision des taux de la contribution aux régimes de retraite dans le secteur public
+        article: article unique
+        jo: JORT n° 50 du 28 juin 1994, p. 1086
+        url: https://www.pist.tn/jort/1994/1994F/Jo05094.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 71 لسنة 1994 مؤرخ في 27 جوان 1994 يتعلق بتعديل نسب المساهمات في أنظمة التقاعد في القطاع العمومي   # source : modèle
+
+  - id: cnrps-2002
+    periode: paie 2002-2006
+    nature: >
+      La loi de finances pour 2002 relève les contributions par incréments : affilié +1 point (0,50 au
+      1er juillet 2002, 0,25 aux 1er juillet 2003 et 2004), soit 6,5 %, 6,75 % et 7 % ; employeur
+      +1,5 point (0,50 au 1er juillet 2002, 0,25 aux 1er juillet 2003, 2004, 2005 et 2006), soit 8,7 %,
+      8,95 %, 9,2 %, 9,45 % et 9,7 %. Les niveaux sont calculés à partir des incréments du texte.
+    date_effet: "2002-07-01"
+    rupture: true
+    statut: verifie        # couche texte chiffrée (décalage de 29) décodée ; traduction française
+    textes:
+      - loi: Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002
+        article: art. 85
+        jo: JORT n° 104 du 28 décembre 2001, p. 4260
+        url: https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
+        traductions:
+          ar:
+            titre: قانون عدد 123 لسنة 2001 مؤرخ في 28 ديسمبر 2001 يتعلق بقانون المالية لسنة 2002   # source : modèle
+
+  - id: cnrps-2007
+    periode: paie 2007-2009
+    nature: >
+      Affilié : +0,40 point aux 1er juillet 2007, 2008 et 2009 (7,4 %, 7,8 %, 8,2 %). Employeur : +0,60
+      point aux 1er janvier 2007, 2008 et 2009 (10,3 %, 10,9 %, 11,5 %) ; le palier de janvier 2007 est
+      antérieur à la loi (25 juin 2007), qui est donc rétroactive pour l'employeur.
+    date_effet: "2007-01-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2007-43 du 25 juin 2007 modifiant et complétant les lois régissant les pensions servies au titre des régimes de retraite, d'invalidité et de survivants dans les secteurs public et privé
+        article: art. 1er
+        jo: JORT n° 51 du 26 juin 2007, p. 2198
+        url: https://www.pist.tn/jort/2007/2007F/Jo0512007.pdf
+
+  - id: cnrps-2011
+    periode: paie 2011
+    nature: >
+      Contribution de l'employeur (art. 13 de la loi 85-12) relevée d'un point « à partir du 1er juillet
+      2011 » (11,5 % à 12,5 %). L'affilié n'est pas concerné.
+    date_effet: "2011-07-01"
+    rupture: true
+    statut: verifie        # couche texte
+    textes:
+      - loi: Décret-loi n° 2011-48 du 4 juin 2011 modifiant les lois régissant les pensions civiles et militaires de retraite et des survivants dans le secteur public
+        article: art. 1er
+        jo: JORT n° 41 du 7 juin 2011, p. 844
+        url: https://www.pist.tn/jort/2011/2011F/Jo0412011.pdf
+
+  - id: cnrps-2019
+    periode: paie 2019-2020
+    nature: >
+      Modification des art. 9 et 13 de la loi 85-12 : employeur +2 points « à partir du premier jour du
+      mois qui suit la date d'entrée en vigueur » de la loi (12,5 % à 14,5 %) ; affilié +1 point « à
+      partir du premier janvier 2020 » (8,2 % à 9,2 %). Publiée le 30 avril 2019, la loi est exécutoire
+      cinq jours après le dépôt du JORT (loi 93-64, art. 2) : le mois qui suit est juin 2019.
+    date_effet: "2019-06-01"
+    rupture: true
+    statut: verifie        # couche texte (traduction française) ; loi 93-64 lue par OCR
+    textes:
+      - loi: Loi n° 2019-37 du 30 avril 2019 modifiant et complétant la loi n° 85-12 du 5 mars 1985 relative au régime des pensions civiles et militaires de retraite et des survivants dans le secteur public
+        article: art. 4
+        jo: JORT n° 35 du 30 avril 2019, p. 1314
+        url: https://www.pist.tn/jort/2019/2019F/Jo0352019.pdf
+      # Date de l'employeur : loi n° 93-64 du 5 juillet 1993, art. 2 (exécution cinq jours après le dépôt
+      # du JORT), JORT n° 50 du 6 juillet 1993, p. 931 (image, OCR) — citée dans la nature, hors `textes`
+      # parce qu'elle ne modifie pas le taux (sinon désaccord de texte avec le modèle).
+
+parametres:
+  - id: retraite_salarie
+    datation: paie
+    type: bareme
+    libelle: Retenue pour pension de l'affilié (art. 5 de la loi 59-18, puis art. 9 de la loi 85-12)
+    champ: émoluments soumis à retenue ; un seul taux (seuil 0)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_salarie.retraite
+    etapes: {"1959-02-01": cnrps-1959, "1975-01-01": cnrps-1975, "1985-09-12": cnrps-1985,
+             "1994-07-01": cnrps-1994, "2002-07-01": cnrps-2002, "2003-07-01": cnrps-2002,
+             "2004-07-01": cnrps-2002, "2007-07-01": cnrps-2007, "2008-07-01": cnrps-2007,
+             "2009-07-01": cnrps-2007, "2020-01-01": cnrps-2019}
+    valeurs:
+      "1959-02-01": [[0, 0.07]]    # loi 59-18, art. 5-I, JORT n° 8/1959, p. 93 (OCR)
+      "1975-01-01": [[0, 0.05]]    # loi 74-101, art. 38, JORT n° 80/1974, p. 2917 (image)
+      "1985-09-12": [[0, 0.05]]    # loi 85-12, art. 9 et 75, JORT n° 20/1985, p. 359 (OCR)
+      "1994-07-01": [[0, 0.06]]    # loi 94-71, article unique, JORT n° 50/1994, p. 1086 (couche texte)
+      "2002-07-01": [[0, 0.065]]   # loi 2001-123, art. 85, JORT n° 104/2001, p. 4260 (incrément 0,50)
+      "2003-07-01": [[0, 0.0675]]  # idem (incrément 0,25)
+      "2004-07-01": [[0, 0.07]]    # idem (incrément 0,25)
+      "2007-07-01": [[0, 0.074]]   # loi 2007-43, art. 1er, JORT n° 51/2007, p. 2198 (incrément 0,40)
+      "2008-07-01": [[0, 0.078]]   # idem
+      "2009-07-01": [[0, 0.082]]   # idem
+      "2020-01-01": [[0, 0.092]]   # loi 2019-37, art. 4, JORT n° 35/2019, p. 1314 (incrément 1)
+
+  - id: retraite_employeur
+    datation: paie
+    type: bareme
+    libelle: Contribution de l'employeur au régime des pensions (art. 8 de la loi 59-18, puis art. 13 de la loi 85-12)
+    champ: émoluments soumis à retenue ; un seul taux (seuil 0)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_employeur.retraite
+    etapes: {"1959-02-01": cnrps-1959, "1975-01-01": cnrps-1975, "1995-07-01": cnrps-1994,
+             "2002-07-01": cnrps-2002, "2003-07-01": cnrps-2002, "2004-07-01": cnrps-2002,
+             "2005-07-01": cnrps-2002, "2006-07-01": cnrps-2002, "2007-01-01": cnrps-2007,
+             "2008-01-01": cnrps-2007, "2009-01-01": cnrps-2007, "2011-07-01": cnrps-2011,
+             "2019-06-01": cnrps-2019}
+    valeurs:
+      "1959-02-01": [[0, 0.10]]    # loi 59-18, art. 8, JORT n° 8/1959, p. 93-94 (OCR)
+      "1975-01-01": [[0, 0.07]]    # loi 74-101, art. 39, JORT n° 80/1974, p. 2918 (image)
+      "1995-07-01": [[0, 0.082]]   # loi 94-71, article unique, JORT n° 50/1994, p. 1086 (incrément 1,2)
+      "2002-07-01": [[0, 0.087]]   # loi 2001-123, art. 85, JORT n° 104/2001, p. 4260 (incrément 0,50)
+      "2003-07-01": [[0, 0.0895]]  # idem (0,25)
+      "2004-07-01": [[0, 0.092]]   # idem (0,25)
+      "2005-07-01": [[0, 0.0945]]  # idem (0,25)
+      "2006-07-01": [[0, 0.097]]   # idem (0,25)
+      "2007-01-01": [[0, 0.103]]   # loi 2007-43, art. 1er, JORT n° 51/2007, p. 2198 (incrément 0,60)
+      "2008-01-01": [[0, 0.109]]   # idem
+      "2009-01-01": [[0, 0.115]]   # idem
+      "2011-07-01": [[0, 0.125]]   # décret-loi 2011-48, art. 1er, JORT n° 41/2011, p. 844 (incrément 1)
+      "2019-06-01": [[0, 0.145]]   # loi 2019-37, art. 4, JORT n° 35/2019, p. 1314 (incrément 2)
