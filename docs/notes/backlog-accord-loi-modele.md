@@ -158,7 +158,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   par le juriste le 25/12 nuit) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
   du nœud gouvernement/députés/gouverneurs. LF 2002 art. 85 (JORT 104/2001 p. 4260), 83-31 art. 3 (supplément
   5 % par semestre au-delà de 2 ans, p. 808) et 85-16 art. 3 d'origine (30/60/90 %, p. 376) vérifiés.
-- [ ] **Dispositif cotisations (RSNA, pensions)** — EN ATTENTE DE DÉCISION : brouillon
+- [ ] **Décisions tranchées par l'utilisateur (25/12 soir, « je suis tes recos »)** :
+  (1) RSNA quote-part → **B**, lecture littérale (fraction × taux global), après relecture des décrets
+  97-555 et de 2003 ; puis corriger le modèle et sortir le brouillon vers `dispositifs/` ;
+  (2) crédit d'impôt en arabe → **B**, aligner le chapitre sur « الاعتماد الجبائي » (loi 87-48), après
+  lecture de l'art. 27 de la LF 1983, éd. arabe ; (3) pensionnés CNRPS 1973 → **A**, garder 2 %.
+  → (2) FAIT le 26/12 (LF 1983 art. 27-28, LF 1988 art. 29, LF 1989 art. 60 lus en arabe à l'OCR ; voir
+  resolution-todo-irpp.md) ; (3) appliqué (rien à changer) ; (1) reste à faire.
+- [ ] **Dispositif cotisations (RSNA, pensions)** — décision B prise (voir ci-dessus) : brouillon
   `docs/notes/brouillon-dispositif-cotisations.yml` (1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
   d'interprétation avec le modèle sur la quote-part (art. 5 b du décret 74-499) : le modèle la lit en points de
   salaire (partage 5/18 – 13/18), le texte en fraction × taux global ; écarts dès 1997 (employeur 7,0139 % contre
@@ -179,7 +186,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2007), pensionnés (art. 13 : 1/2/3/4 % 2007-2010), capital-décès (74-572 art. 7 : 1 % et 0,5 % ; 93-308 :
   taux inchangés, assiette élargie, effet 1/7/1993 — et non 1/1/1993 dans le modèle, corrigé). Accord 116/116.
 - [ ] **CNRPS hors retraite, reports** : pensionnés 2 % en 1973 (art. 15 du décret 73-91) saisis en lecture
-  littérale, portée incertaine (régime facultatif ?) — indécidable sans texte ; capital-décès 1974 : aucune date
+  littérale, portée incertaine (régime facultatif ?) — **gardés (décision A du 25/12)** ; capital-décès 1974 : aucune date
   d'effet (1/6/1974 = convention) ; non lus : circulaire PM n° 12/1993, décrets 2007-1366 et 2007-1367, loi
   2017-47, décret gouvernemental 2021-318, décret du 12/04/1951 ; régime facultatif (art. 5 et 14 du décret
   2007-1406 : actifs 4 → 2,75 %, pensionnés 3 → 4 %) non modélisé ; aucun palier après 2010 trouvé (recherche

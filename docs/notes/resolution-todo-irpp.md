@@ -431,8 +431,12 @@ p. 960, LF 2019 (édition arabe, JORT n° 104/2018) pp. 5441-5442 (couche texte)
     `1987/ar/Ja05687.pdf` p. 4, OCR puis image : « أحدث مكتسب جبائي بنسبة 45٪ من المرابيع الموزعة… »).
     Corrigé dans `site/ar/fiscalite/_impot_revenu.qmd` (l. 1230, 1393). Le même article nomme le crédit
     d'impôt de l'art. 27 de la loi 82-91 « **الاعتماد الجبائي** », alors que le chapitre écrit partout
-    « رصيد ضريبي » (l. 83, 1230, 1369, 1392, 1394) : laissé en l'état, à trancher par le terminologue
-    (lire l'art. 27 de la LF 1983 éd. arabe, `1982/ar/Ja08482.pdf`, scan).
+    « رصيد ضريبي » (l. 83, 1230, 1369, 1392, 1394). **Tranché (décision B, 26/12)** : aligné sur
+    « اعتماد جبائي » après OCR des éditions arabes : LF 1983 art. 27-28 (`1982/ar/Ja08482.pdf`, p. 7 du
+    fascicule : « إحداث اعتماد جبائي », « لا يؤجل ولا يرجع الاعتماد الجبائي الذي لم يقع طرحه ») ; LF 1988
+    art. 29 (`1987/ar/Ja09187.pdf`, p. 6 : « يحدث اعتماد جبائي بنسبة 20 % ») ; LF 1989 art. 60
+    (`1988/ar/Ja08788.pdf`, p. 14 : « يعتبر الأداء الذي دفع ... لسنة 1987 اعتمادا جبائيا »). « ائتمان ضريبي »
+    (LF 1988, l. 1230) aligné aussi. OCR seul, non relu à l'image (chiffres non en cause).
   - *Bornes du barème 1983 < 3 500 D* (loi 82-91 art. 9, JORT n° 84/1982 p. 2877, OCR 300 dpi contrôlé à
     l'image) : 0-900 : 0 % ; 900,001-1 300 : 5 % (1,53 % à la limite) ; 1 300,001-1 500 : 10 % (2,66 %) ;
     1 500,001-2 000 : 15 % (5,75 %) ; 2 000,001-2 500 : 20 % (8,6 %) ; 2 500,001-3 000 : 25 % (11,33 %) ;
