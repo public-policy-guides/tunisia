@@ -109,8 +109,9 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   « openfisca » même dans un commentaire HTML d'un chapitre). Toujours attendre les contrôles.
 - [x] (25/12, core #116) `ppg-tables --capturer` échouait à capturer l'arbre du modèle (`from socle.inventaire`,
   reliquat du renommage en ppg_core ; aussi dans les squelettes de ppg-scaffold) : corrigé.
-- [ ] **Pivot `population-ins-cnat` périmé** (ppg-verify-all, 25/12) : ins-population-estimations.csv 2021 et
-  2024 en retard sur le millésime amont en vigueur ; à rafraîchir par la chaîne des séries.
+- [x] **Pivot `population-ins-cnat` périmé** (ppg-verify-all, 25/12) : faux positif — les valeurs 2021 et 2024
+  signalées sont les lignes des éditions antérieures (`retenu = non`), la ligne retenue porte déjà l'édition
+  2021-2025. Série déclarée et ignorée dans `pivots.lock.yml` (comme `cnat-pib-nominal`) ; `ppg-pivots --etat` : tout à jour.
 - [x] **MOD-17 (tranché 25/12 ~13 h : option A ; openfisca-tunisia #586 = 0.201.2, séries datées 17/03/1985)** : `regimes_speciaux/deputes` daté du 17/03/1985
   confirmé (loi 85-16, JORT n° 21 du 15/03/1985 pp. 375-377 : pas de clause d'effet, droit commun).
   `gouvernement_deputes_gouverneurs` n'est lu par aucune formule mais porte seul le gouvernement (loi

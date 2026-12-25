@@ -27,10 +27,11 @@ pivots:
     series: [bct-pib-emplois-long]
   population-ins-cnat:
     # Comptes de la nation 2021-2025 (« Edition 2026 » ; jour : création du PDF, 31-08-2026), ligne « Population »
-    # du tableau « Taux et ratios par habitant ». Aucune série du cache ne la porte encore : épinglée pour
-    # que --etat cherche les valeurs révisées (2021 : 11 783,7 → 11 789,7 ; 2024 : 11 972,2 → 11 958,9).
+    # du tableau « Taux et ratios par habitant ». Révisions : 2021 : 11 783,7 → 11 789,7 ; 2024 : 11 972,2 → 11 958,9.
     millesime: "2026-08-31"
-    series: []
+    series: [ins-population-estimations]
+    ignorer:
+      - ins-population-estimations  # garde toutes les éditions (colonne « edition ») ; « retenu » = la plus récente
   depenses-etat-minfin:
     # Classeur « répartition des dépenses » LF2026 (dernier enregistrement 31-07-2026, pas de date imprimée),
     # ligne « Total » (hors service de la dette), réalisations 1986-2025. La chaîne lit encore le classeur
