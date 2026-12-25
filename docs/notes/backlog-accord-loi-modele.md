@@ -131,16 +131,32 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [x] **Dispositif IS** (25/12 soir) : `dispositifs/is.yml`, taux de droit commun 1990-2024 et minimum
   d'impôt régime normal 2006, 2013 (lus au JORT). Désaccord trouvé : minimum 0,2 % daté 2014 dans le modèle,
   2013 par la loi (LF 2014 art. 48 § 4, p. 3680) → corrigé par openfisca-tunisia #588.
-- [ ] **IS, reliquat** : minimum d'impôt 1990-2005 (0,5 % plafonné, réécritures 1991-2005 non lues) ; taux
-  10/35/40 %, PME, plus-value ; traductions arabes des textes de is.yml ; `taux_reduit` et
-  `montant_minimum_reduit` encore datés 2014 dans le modèle (le § 4 ne vise que le 0,2 % : à trancher).
+- [x] **IS, reliquat** (25/12 nuit, juriste ; openfisca-tunisia #590) : minimum 1990-2005 = une seule
+  réécriture, loi 97-88 art. 46 (JORT 104/1997 p. 2439 : 0,5 % plafonné à 1 000/2 000 D, 100 D sans CA ;
+  effet 1/1/1998, art. 90) — étape `is-minimum-1998`, chronologie seulement (régime de plafond absent du
+  modèle) ; planchers 2011 (loi 2010-58 art. 38, p. 3474 ; art. 50, p. 3477) ; plancher réduit 300 D 2014
+  (art. 48 § 2, p. 3680 ; le § 4 ne vise que le 0,2 % ; art. 95 p. 3699) → **décision « minimum réduit
+  2014 » levée : 2014 confirmé** ; taux 10 % (1990), 35 % (1990), PME 20 % (2018, supprimé 2021), 40 %
+  (2024) saisis. Accord 102/102 (IS + TVA + IRPP + CNRPS). Pages corrigées dans le modèle (3680, 4271,
+  3430-3431, 3431).
+- [ ] **IS, reports** : intitulés arabes de is.yml (fascicules arabes 2005-2017 sans couche texte ou non
+  lus : OCR arabe ; chemins dans le compte rendu du juriste, Ja1012005, Ja1022010, Ja1052013, Ja1042015,
+  Ja1012017, Ja1042018, Ja1282020) ; LF 2001-2005 relues seulement par filiation du code et catalogue
+  (couche texte chiffrée) ; origine des tirets du 10 % ajoutés 1990-2016 et texte supprimant le tiret
+  « exportation » (loi 2006-80 art. 5) ; pages LF 2019 art. 14/18 (4529/4531) non vues à l'image ; modèle :
+  minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée ; note
+  droit_commun.yaml « pages 3429-3431 » à revoir.
 - [x] **Dispositif TVA** (25/12 soir) : `dispositifs/tva.yml`, taux normal, réduit, intermédiaire, majoré
   1988-2018 lus au JORT ; accord 66/66 après openfisca-tunisia #589 (0.201.5 : entrée 2002 du taux
   intermédiaire, simple codification par la loi 2001-123, passée en note). Reliquat : fascicule 2001 (couche
-  texte chiffrée) non relu ; absence d'autre modification de taux 1988-2017 supposée, non cherchée en FTS ;
+  texte chiffrée) décodé (juriste, 25/12 nuit) : aucun article ne modifie l'art. 7 (art. 40 : internet à
+  10 %, chiffre lu au catalogue, p. 3178 à voir à l'image) ; FTS des titres du catalogue 1988-2017 : aucune
+  autre modification des taux généraux (seulement des déplacements de produits entre tableaux et des taux
+  par produit) ; preuve partielle : OCR non fait de 88-145 art. 23-26, 89-115 art. 28-29, 92-122 art. 83-84
+  et 109, 93-125 art. 51, 94-127 art. 86, 95-109 art. 36-40, décret 93-2090 ; recherche sur titres seulement ;
   taux nuls et tableaux A/B/B bis/C non saisis ; nuance d'effet 2018 (art. 67 § 2-3) absente du modèle.
-- [x] **Régimes spéciaux 2019-2020** (openfisca-tunisia #589) : loi 2019-37 art. 4 (JORT 35/2019 p. 1313, lu
-  par moi) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
+- [x] **Régimes spéciaux 2019-2020** (openfisca-tunisia #589) : loi 2019-37 art. 4 (JORT 35/2019 p. 1314 — et non 1313, relu
+  par le juriste le 25/12 nuit) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
   du nœud gouvernement/députés/gouverneurs. LF 2002 art. 85 (JORT 104/2001 p. 4260), 83-31 art. 3 (supplément
   5 % par semestre au-delà de 2 ans, p. 808) et 85-16 art. 3 d'origine (30/60/90 %, p. 376) vérifiés.
 - [ ] **Dispositif cotisations (RSNA, pensions)** — EN ATTENTE DE DÉCISION : brouillon
@@ -150,7 +166,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   6,5625 % ; 2003 : 7,7639 % contre 7,2125 %, salarié 4,7361 % contre 4,5625 %). Reliquat : date d'effet de
   1997 (loi 97-4, décret 97-555) indécidable ; art. 64 du décret 74-499 non relu ; lois modifiant l'art. 41 de
   la loi 60-30 avant 1997 non relues ; décrets 2001-779, 97-1927, 90-1455 non lus.
-- [ ] **Autres dispositifs** : cotisations maladie/famille/AT, CNRPS régime général.
+- [x] **Dispositif CNRPS régime général** (25/12 nuit, juriste ; openfisca-tunisia #590) : `dispositifs/cnrps.yml`,
+  retenue de l'affilié et contribution de l'employeur 1959-2020, tous paliers relus au JORT (59-18, 74-101,
+  85-12, 94-71, 2001-123 art. 85, 2007-43 : salarié juillet / employeur janvier, DL 2011-48, 2019-37 art. 4
+  p. **1314** et non 1313). Accord 100 % (valeurs, dates, textes après normalisation des références
+  employeur du modèle). Reports : éditions arabes non lues (intitulés arabes repris du modèle, marqués) ;
+  « 7 % » de 74-101 art. 39 à relire à 200 dpi ; dates 1959/1975 conventionnelles ; 85-12 : 12 ou 13/09/1985
+  (décret de 1883 sur l'entrée en vigueur non lu) ; chapitre ou page non branché sur ce dispositif.
+- [ ] **Autres dispositifs** : cotisations maladie/famille/AT (CNRPS et CNSS).
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.

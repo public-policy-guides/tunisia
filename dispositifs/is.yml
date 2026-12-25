@@ -65,14 +65,15 @@ etapes:
   - id: is-2021
     periode: bénéfices 2021
     nature: >
-      Le taux de 25 % est réduit à 15 % « là où il se trouve dans les textes en vigueur ». Applicable aux
-      bénéfices réalisés à partir du 1er janvier 2021, à déclarer en 2022 et après (art. 14 § 28).
+      Le taux de 25 % est réduit à 15 % « là où il se trouve dans les textes en vigueur » (§ 1) ; le taux
+      de 20 % des petites et moyennes sociétés est supprimé (§ 2), comme le taux de 13,5 % (§ 3 et 16).
+      Applicable aux bénéfices réalisés à partir du 1er janvier 2021, à déclarer en 2022 et après (§ 28).
     date_effet: "2021-01-01"
     rupture: true
     statut: verifie        # couche texte
     textes:
       - loi: Loi n° 2020-46 du 23 décembre 2020 portant loi de finances pour l'année 2021
-        article: art. 14 § 1 (taux) et § 28 (date d'effet)
+        article: art. 14 § 1 (taux de 15 %), § 2 (suppression du taux de 20 %) et § 28 (date d'effet)
         jo: JORT n° 128 du 25 décembre 2020, p. 3127 (§ 1) et p. 3128 (§ 28)
         url: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
 
@@ -80,17 +81,36 @@ etapes:
     periode: bénéfices 2024
     nature: >
       Taux progressifs : « Le taux de l'impôt sur les sociétés, appliqué au bénéfice imposable arrondi
-      au dinar inférieur, est fixé à 20 % » (cas général) ; 40 % pour les banques et assurances ;
-      10 % pour d'autres activités. Applicable aux bénéfices réalisés à partir du 1er janvier 2024
+      au dinar inférieur, est fixé à 20 % » (cas général, § 1) ; 40 % pour les banques, établissements
+      financiers (hors établissements de paiement) et entreprises d'assurance et de réassurance (§ 2) ;
+      35 % maintenu pour d'autres activités (§ 3-4) ; 10 % pour les activités du taux réduit. Applicable aux bénéfices réalisés à partir du 1er janvier 2024
       (art. 37 § 16) : la loi de finances de décembre 2024 est donc rétroactive d'un an.
     date_effet: "2024-01-01"
     rupture: true
     statut: verifie        # couche texte, édition française (copie locale du fascicule)
     textes:
       - loi: Loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025
-        article: art. 37 § 1 (taux de 20 %) et § 16 (date d'effet)
-        jo: JORT n° 149 du 10 décembre 2024, p. 3430 (§ 1) et p. 3432 (§ 16), édition française
+        article: art. 37 § 1 (taux de 20 %), § 2 (taux de 40 %) et § 16 (date d'effet)
+        jo: JORT n° 149 du 10 décembre 2024, p. 3430-3431 (§ 1), p. 3431 (§ 2) et p. 3432 (§ 16), édition française
         url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf   # édition arabe ; l'édition française n'est pas en ligne sur pist.tn (404)
+
+  - id: is-minimum-1998
+    periode: bénéfices 1998
+    nature: >
+      Minimum d'impôt (art. 49 § II) : 0,5 % du chiffre d'affaires, plafonné à 1 000 dinars (taux de
+      10 %) ou 2 000 dinars (taux de 35 %), au lieu de 500 et 1 000 dinars depuis 1990 ; montant de
+      100 dinars pour les entreprises sans chiffre d'affaires ou en cessation d'activité (hors entreprises
+      nouvelles). Application « à compter du 1er janvier 1998 » (art. 90). Seule réécriture de l'art. 49
+      § II entre 1990 et 2005 d'après la filiation du code consolidé et le catalogue du JORT. Régime de
+      plafond, non représenté par le modèle (qui commence en 2006) : chronologie seulement.
+    date_effet: "1998-01-01"
+    rupture: true
+    statut: verifie        # OCR de la p. 2439 ; art. 90 en couche texte
+    textes:
+      - loi: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour la gestion 1998
+        article: art. 46 (minimum, art. 49 § II du code) ; art. 90 (application)
+        jo: JORT n° 104 des 30-31 décembre 1997, p. 2439 (art. 46) et p. 2443 (art. 90)
+        url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
 
   - id: is-minimum-2006
     periode: bénéfices 2006
@@ -123,6 +143,48 @@ etapes:
         jo: JORT n° 105 du 31 décembre 2013, p. 3680
         url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
 
+  - id: is-minimum-2011
+    periode: bénéfices 2011
+    nature: >
+      Planchers du minimum d'impôt relevés : 100 dinars portés à 200 dinars (sociétés au taux de 10 %,
+      art. 49 § II, 1er tiret, et art. 44 § II pour l'IRPP) et 250 dinars portés à 350 dinars (autres
+      sociétés, 2e tiret). Application « à compter du 1er janvier 2011 » (art. 50).
+    date_effet: "2011-01-01"
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2010-58 du 17 décembre 2010 portant loi de finances pour l'année 2011
+        article: art. 38 § 1 et § 2 ; art. 50 (application)
+        jo: JORT n° 102 du 21 décembre 2010, p. 3474 (art. 38) et p. 3477 (art. 50)
+        url: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+
+  - id: is-minimum-reduit-2014
+    periode: bénéfices 2014
+    nature: >
+      Sociétés au taux de 10 % : minimum d'impôt de 0,1 % maintenu, plancher porté de 200 à 300 dinars
+      (même article que le 0,2 % de 2013). Le § 4, qui avance au chiffre d'affaires de 2013 « le taux du
+      minimum d'impôt fixé à 0.2 % … y compris le minimum exigible à ce titre », ne vise pas ce tiret : il
+      relève de la clause générale de l'art. 95 (« à compter du 1er janvier 2014 »).
+    date_effet: "2014-01-01"
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+        article: art. 48 § 2 (plancher de 300 dinars) ; art. 95 (application)
+        jo: JORT n° 105 du 31 décembre 2013, p. 3680 (art. 48) et p. 3699 (art. 95)
+        url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+
+  - id: is-pme-2018
+    periode: bénéfices 2018
+    nature: >
+      Taux de 20 % ajouté au premier paragraphe de l'art. 49 § I pour les petites et moyennes sociétés
+      sous seuils de chiffre d'affaires. Application à compter du 1er janvier 2018 (art. 67 § 1).
+    date_effet: "2018-01-01"
+    statut: verifie        # couche texte
+    textes:
+      - loi: Loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018
+        article: art. 15 (taux de 20 %) ; art. 67 § 1 (application)
+        jo: JORT n° 101 du 19 décembre 2017, p. 4271 (art. 15) et p. 4292 (art. 67)
+        url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+
 parametres:
   - id: taux_droit_commun
     datation: revenus      # dates = années de bénéfices (le schéma n'a pas `benefices`)
@@ -153,9 +215,89 @@ parametres:
     chemin: impot_societes.minimum_impot.taux_normal
     valeurs:
       # 1990-2005 : régime différent (0,5 % plafonné à 500/1 000 dinars, art. 49 § II, JORT n° 1 de
-      #   1990, p. 10) puis réécritures non lues : NON saisi ici, voir les lacunes.
+      #   1990, p. 10), puis 0,5 % plafonné à 1 000/2 000 dinars (loi 97-88, art. 46, JORT n° 104/1997,
+      #   p. 2439 ; étape is-minimum-1998) : régime de plafond que le modèle ne représente pas (il commence
+      #   en 2006) ; NON saisi ici.
       # 2006 : loi 2005-106, art. 43 § 1, JORT n° 101 du 20-12-2005, p. 3601 ; art. 62, p. 3604 (couche texte).
       "2006": 0.001
       # 2013 : loi 2013-54, art. 48 § 2 et § 4, JORT n° 105 du 31-12-2013, p. 3680 (couche texte).
       #   Le § 4 applique le taux de 0,2 % au chiffre d'affaires de l'année 2013 (le modèle date 2014).
       "2013": 0.002
+
+  - id: minimum_impot_taux_reduit
+    datation: revenus
+    type: valeur
+    libelle: Taux du minimum d'impôt des sociétés soumises au taux de 10 % (art. 49 § II, 1er tiret)
+    unite: "%"
+    chemin: impot_societes.minimum_impot.taux_reduit
+    etapes: {"2006": is-minimum-2006}
+    valeurs:
+      # 2006 : loi 2005-106, art. 43 § 1, JORT n° 101/2005, p. 3601 ; maintenu par loi 2013-54, art. 48 § 2, p. 3680.
+      "2006": 0.001
+
+  - id: minimum_impot_montant_normal
+    datation: revenus
+    type: valeur
+    libelle: Plancher du minimum d'impôt, régime normal (art. 49 § II, 2e tiret)
+    unite: dinars
+    chemin: impot_societes.minimum_impot.montant_minimum_normal
+    etapes: {"2006": is-minimum-2006, "2011": is-minimum-2011, "2013": is-minimum-2013}
+    valeurs:
+      "2006": 250   # loi 2005-106, art. 43 § 1, JORT n° 101/2005, p. 3601-3602 (couche texte)
+      "2011": 350   # loi 2010-58, art. 38 § 2 et art. 50, JORT n° 102/2010, p. 3474 et 3477 (couche texte)
+      "2013": 500   # loi 2013-54, art. 48 § 2 et § 4, JORT n° 105/2013, p. 3680 (couche texte)
+
+  - id: minimum_impot_montant_reduit
+    datation: revenus
+    type: valeur
+    libelle: Plancher du minimum d'impôt des sociétés soumises au taux de 10 % (art. 49 § II, 1er tiret)
+    unite: dinars
+    chemin: impot_societes.minimum_impot.montant_minimum_reduit
+    etapes: {"2006": is-minimum-2006, "2011": is-minimum-2011, "2014": is-minimum-reduit-2014}
+    valeurs:
+      "2006": 100   # loi 2005-106, art. 43 § 1, JORT n° 101/2005, p. 3601-3602 (couche texte)
+      "2011": 200   # loi 2010-58, art. 38 § 1 et art. 50, JORT n° 102/2010, p. 3474 et 3477 (couche texte)
+      "2014": 300   # loi 2013-54, art. 48 § 2 et art. 95, JORT n° 105/2013, p. 3680 et 3699 (couche texte)
+
+  - id: taux_reduit
+    datation: revenus
+    type: valeur
+    libelle: "Taux réduit de l'IS (art. 49 § I : artisanat, agriculture, pêche, coopératives…)"
+    champ: activités énumérées ; champ modifié en 2008 (exportation, loi 2006-80 art. 5), 2016 (loi 2015-53 art. 23), 2021 (loi 2018-56 art. 14) sans changement de taux
+    unite: "%"
+    chemin: impot_societes.taux.reduit
+    etapes: {"1990": is-1990}
+    valeurs:
+      "1990": 0.10  # code annexé à la loi 89-114, art. 49 § I, JORT n° 1/1990, p. 10 (image, OCR)
+
+  - id: taux_secteurs_35
+    datation: revenus
+    type: valeur
+    libelle: Taux de 35 % maintenu pour des secteurs énumérés (art. 49 § I)
+    champ: taux général jusqu'en 2006, secteurs énumérés à partir de 2007 (loi 2006-80 art. 1er § 2), liste remaniée en 2021 (loi 2018-56 art. 14) et 2024 (loi 2024-48 art. 37 § 3-4)
+    unite: "%"
+    chemin: impot_societes.taux.secteurs_35
+    etapes: {"1990": is-1990}
+    valeurs:
+      "1990": 0.35  # code annexé à la loi 89-114, art. 49 § I, JORT n° 1/1990, p. 10 ; inchangé en 2007, 2021 et 2024
+
+  - id: taux_pme
+    datation: revenus
+    type: valeur
+    libelle: Taux de 20 % des petites et moyennes sociétés sous seuils de chiffre d'affaires (art. 49 § I)
+    unite: "%"
+    chemin: impot_societes.taux.pme
+    etapes: {"2018": is-pme-2018, "2021": is-2021}
+    valeurs:
+      "2018": 0.20  # loi 2017-66, art. 15 et 67 § 1, JORT n° 101/2017, p. 4271 et 4292 (couche texte)
+      "2021": null  # loi 2020-46, art. 14 § 2 et § 28, JORT n° 128/2020, p. 3127-3128 (couche texte)
+
+  - id: taux_banques_assurances
+    datation: revenus
+    type: valeur
+    libelle: Taux de 40 % des banques, établissements financiers et assurances (art. 49 § I)
+    unite: "%"
+    chemin: impot_societes.taux.banques_assurances
+    etapes: {"2024": is-2024}
+    valeurs:
+      "2024": 0.40  # loi 2024-48, art. 37 § 2 et § 16, JORT n° 149/2024, p. 3431-3432 (couche texte, éd. fr.)
