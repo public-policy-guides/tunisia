@@ -139,9 +139,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2014 » levée : 2014 confirmé** ; taux 10 % (1990), 35 % (1990), PME 20 % (2018, supprimé 2021), 40 %
   (2024) saisis. Accord 102/102 (IS + TVA + IRPP + CNRPS). Pages corrigées dans le modèle (3680, 4271,
   3430-3431, 3431).
-- [ ] **IS, reports** : intitulés arabes de is.yml (fascicules arabes 2005-2017 sans couche texte ou non
-  lus : OCR arabe ; chemins dans le compte rendu du juriste, Ja1012005, Ja1022010, Ja1052013, Ja1042015,
-  Ja1012017, Ja1042018, Ja1282020) ; LF 2001-2005 relues seulement par filiation du code et catalogue
+- [ ] **IS, reports** : intitulés arabes de is.yml FAITS le 25/12 nuit (sommaires des éditions arabes, documentaliste ;
+  2024-48 lu par le juriste ; « code annexé » traduit, non imprimé tel quel) ; LF 2001-2005 relues seulement par filiation du code et catalogue
   (couche texte chiffrée) ; origine des tirets du 10 % ajoutés 1990-2016 et texte supprimant le tiret
   « exportation » (loi 2006-80 art. 5) ; pages LF 2019 art. 14/18 (4529/4531) non vues à l'image ; modèle :
   minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée ; note
@@ -170,7 +169,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   retenue de l'affilié et contribution de l'employeur 1959-2020, tous paliers relus au JORT (59-18, 74-101,
   85-12, 94-71, 2001-123 art. 85, 2007-43 : salarié juillet / employeur janvier, DL 2011-48, 2019-37 art. 4
   p. **1314** et non 1313). Accord 100 % (valeurs, dates, textes après normalisation des références
-  employeur du modèle). Reports : éditions arabes non lues (intitulés arabes repris du modèle, marqués) ;
+  employeur du modèle). Reports : éditions arabes non lues ; intitulés arabes lus au sommaire pour 2007-43,
+  DL 2011-48, 2019-37, repris du modèle (marqués) pour 59-18, 74-101, 85-12, 94-71, 2001-123 ;
   « 7 % » de 74-101 art. 39 à relire à 200 dpi ; dates 1959/1975 conventionnelles ; 85-12 : 12 ou 13/09/1985
   (décret de 1883 sur l'entrée en vigueur non lu) ; chapitre ou page non branché sur ce dispositif.
 - [ ] **Autres dispositifs** : cotisations maladie/famille/AT (CNRPS et CNSS).
