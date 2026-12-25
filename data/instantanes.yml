@@ -239,6 +239,47 @@ _metadonnees:
       - href: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
         title: Article 14 § 2 de la loi n° 2016-78 du 17 décembre 2016 portant loi
           de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
+  is.minimum_impot_taux_normal:
+    reference:
+      '2006-01-01':
+      - title: Article 43 § 1 de la loi n° 2005-106 du 19 décembre 2005 portant loi
+          de finances pour l'année 2006, JORT n° 101 du 20 décembre 2005, p. 3601-3602
+          — « 0,1 % du chiffre d'affaires brut autre que celui provenant de l'exportation
+          »
+      '2013-01-01':
+      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi
+          de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3680
+          — « 0,2 % du chiffre d'affaires local brut » ; date d'effet fixée par le
+          § 4 du même article, p. 3680, qui le fait s'appliquer « au chiffre d'affaires
+          réalisé au titre de l'année 2013 », taux et minimum exigible compris
+  is.taux_droit_commun:
+    reference:
+      '1990-01-01':
+      - title: Article 49 § I du code de l'impôt sur le revenu des personnes physiques
+          et de l'impôt sur les sociétés, annexé à la loi n° 89-114 du 30 décembre
+          1989, JORT n° 1 des 2-5 janvier 1990
+      '2007-01-01':
+      - title: Article premier § 1 de la loi n° 2006-80 du 18 décembre 2006, relative
+          à la réduction des taux de l'impôt et à l'allègement de la pression fiscale
+          sur les entreprises, JORT n° 101 du 19 décembre 2006, p. 4300 ; date d'application
+          fixée au 1er janvier 2007 par son article 19
+      '2014-01-01':
+      - title: Article 18 § 1 de la loi n° 2013-54 du 30 décembre 2013 portant loi
+          de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013 ; applicable
+          aux bénéfices réalisés à compter du 1er janvier 2014
+      '2021-01-01':
+      - title: Article 14 § 1 de la loi n° 2020-46 du 23 décembre 2020 portant loi
+          de finances pour l'année 2021, JORT n° 128 du 25 décembre 2020 — « Le taux
+          de l'impôt sur les sociétés fixé à 25 % est réduit à 15 % là où il se trouve
+          dans les textes en vigueur » ; date d'effet fixée par son article 14 § 28
+          aux bénéfices réalisés à partir du 1er janvier 2021
+      '2024-01-01':
+      - title: Article 37 § 1 de la loi n° 2024-48 du 9 décembre 2024 portant loi
+          de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, édition
+          française, p. 3429-3430 — « Le taux de l'impôt sur les sociétés, appliqué
+          au bénéfice imposable arrondi au dinar inférieur, est fixé à 20 % » ; date
+          d'effet fixée par le § 16 du même article aux bénéfices réalisés à compter
+          du 1er janvier 2024
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0
@@ -346,3 +387,12 @@ irpp.tspr_deduction_smig:
 irpp.tspr_max_abat_sal:
   '1990-01-01': .inf
   '2017-01-01': 2000
+is.minimum_impot_taux_normal:
+  '2006-01-01': 0.001
+  '2013-01-01': 0.002
+is.taux_droit_commun:
+  '1990-01-01': 0.35
+  '2007-01-01': 0.3
+  '2014-01-01': 0.25
+  '2021-01-01': 0.15
+  '2024-01-01': 0.2
