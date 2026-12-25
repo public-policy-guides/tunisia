@@ -111,12 +111,16 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   reliquat du renommage en ppg_core ; aussi dans les squelettes de ppg-scaffold) : corrigé.
 - [ ] **Pivot `population-ins-cnat` périmé** (ppg-verify-all, 25/12) : ins-population-estimations.csv 2021 et
   2024 en retard sur le millésime amont en vigueur ; à rafraîchir par la chaîne des séries.
-- [ ] **MOD-17 (tranché 25/12 ~13 h : option A, garder le nœud ; sourçage JORT du régime des députés en cours)** : `regimes_speciaux/deputes` daté du 17/03/1985
+- [x] **MOD-17 (tranché 25/12 ~13 h : option A ; openfisca-tunisia #586 = 0.201.2, séries datées 17/03/1985)** : `regimes_speciaux/deputes` daté du 17/03/1985
   confirmé (loi 85-16, JORT n° 21 du 15/03/1985 pp. 375-377 : pas de clause d'effet, droit commun).
   `gouvernement_deputes_gouverneurs` n'est lu par aucune formule mais porte seul le gouvernement (loi
   83-31) et les gouverneurs (loi 88-16). Options : A garder ; B restreindre/renommer
   `gouvernement_gouverneurs` (recommandé, après sourçage JORT des taux) ; C supprimer. Les notes
   « non chargé (#473) » du backlog d'audit du modèle sont périmées.
+- [ ] **Reports MOD-17** : lire l'art. 3 nouveau de la loi 85-16 (LF 2026 art. 102, JORT n° 148 p. 4257, éd.
+  arabe : taux d'annuité des députés) ; relire lois 88-16 (gouverneurs), 2005-54, 2015-39, DL 2011-48,
+  2007-43 (références existantes non vérifiées) ; date d'effet de la loi 83-31 ; états 1983/1988 absents
+  des séries ; `cotisations_salarie` mélange 88-16 et 85-16 sous une même clé.
 - [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
