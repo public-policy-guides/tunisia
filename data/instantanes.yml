@@ -1,0 +1,58 @@
+_metadonnees:
+  irpp.bareme_irpp:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 44 § I du code de l'IRPP et de l'IS, annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 du 2-5 janvier 1990, p. 3-21 (article 44
+          p. 9)
+      '2017-01-01':
+      - href: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
+        title: Article 14-1 de la loi n° 2016-78 du 17 décembre 2016 portant loi de
+          finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3831
+      '2025-01-01':
+      - href: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
+        title: Article 36 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances
+          pour l'année 2025, JORT n° 149 du 10 décembre 2024, p. 6429
+irpp.bareme_irpp:
+  '1990-01-01':
+  - - 0
+    - 0
+  - - 1500
+    - 0.15
+  - - 5000
+    - 0.2
+  - - 10000
+    - 0.25
+  - - 20000
+    - 0.3
+  - - 50000
+    - 0.35
+  '2017-01-01':
+  - - 0
+    - 0
+  - - 5000
+    - 0.26
+  - - 20000
+    - 0.28
+  - - 30000
+    - 0.32
+  - - 50000
+    - 0.35
+  '2025-01-01':
+  - - 0
+    - 0
+  - - 5000
+    - 0.15
+  - - 10000
+    - 0.25
+  - - 20000
+    - 0.3
+  - - 30000
+    - 0.33
+  - - 40000
+    - 0.36
+  - - 50000
+    - 0.38
+  - - 70000
+    - 0.4
