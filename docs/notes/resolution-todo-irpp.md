@@ -391,9 +391,22 @@ p. 960, LF 2019 (édition arabe, JORT n° 104/2018) pp. 5441-5442 (couche texte)
   394 976 forfaitaires (2013-06_ar_waqi.pdf).
 - Contexte 2004 (rapport BCT 2004) ; exposé des motifs de la loi n° 99-92 ; contexte de la réforme
   1989-1990 propre aux revenus de placement.
-- Terminologue (édition arabe) : « avoir fiscal » rendu par « امتياز جبائي (avoir fiscal) » et
-  « tantièmes » par « منابات الأرباح (tantièmes) », à valider ; dans les registres existants, « jetons
-  de présence » est rendu par « محاضر جلسات » (procès-verbaux), à corriger en « منح الحضور ».
+- Terminologue (édition arabe), passe du 2026 (terminologie-jetons) : **indécidable** pour les trois
+  termes, texte laissé en l'état. Cherché : JORT 2018 n° 104 (LF 2019, AR, couche texte : « امتياز
+  جبائي » n'y désigne qu'un avantage fiscal général, p. 5459 sqq. ; ni « منح الحضور » ni
+  « منابات الأرباح ») ; JORT 2025 n° 148 (LF 2026, AR) : « امتياز جبائي » = avantage fiscal général
+  (art. 33 nouveau, 55), pas l'avoir fiscal ; JORT 1990 n° 1 (loi 89-114, AR, scan sans couche
+  texte, OCR partiel pp. 13-17 seulement : art. 27 à 45 hors art. 29-33, non lus) ; code IRPP-IS
+  du corpus local : français seul ; LF 1983 AR (JORT 84/1982, scan non océrisé). Indice isolé : le
+  JORT 104/2018 intitule un compte « مكافآت الحضور وأقساط الأرباح الراجعة للدولة » (jetons de
+  présence = **مكافآت الحضور**, non « منح الحضور ») : pas un texte de l'IRPP, ne tranche pas.
+  Constat interne : « محاضر جلسات » n'apparaît qu'une fois (titre de la chronologie,
+  `site/ar/fiscalite/_impot_revenu.qmd` l. 1388) ; le corps (l. 1230, 1392) écrit déjà « منح
+  الحضور », « منابات الأرباح » et « امتياز جبائي (avoir fiscal) ». Piste : OCR de l'art. 29 à 33
+  de la loi 89-114 (JORT 1990 n° 1 ou 1989 n° 88, AR) et du JORT 84/1982 pp. 3070 sqq.
+  Aucun fichier de glossaire modifié (aucune entrée de ces notions dans `glossaire.yml`).
+  25/12 : titre l. 1388 aligné sur le corps (« منح الحضور »), par cohérence interne seulement ; le
+  terme reste à attester au JORT (candidat concurrent : « مكافآت الحضور »).
 - Recherche FTS de l'édition arabe : les espaces parasites (« ال رائد ») font échouer les requêtes ;
   chercher par numéros (« الفصل16 », « 13,5 »).
 - Non instruits (bas de priorité) : 453, 941, 1292 (contexte 2004), 1343, 1421.

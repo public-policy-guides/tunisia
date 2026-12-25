@@ -1602,7 +1602,6 @@ table("irpp_epargne_fonds",
       "tbl-irpp-epargne-fonds")
 ```
 
-<!-- TODO (documentaliste) : le tableau engendré ne porte pas l'extension de 2002 aux fonds communs de placement en valeurs mobilières (LF 2002, art. 21 à 28, lus le 31 octobre 2026) : ligne à ajouter au tableau, et au paramètre qui l'engendre, quand l'arbre des paramètres le portera ; constat dans docs/notes/backlog-modele.md. Ligne proposée (lot 2, 24/12/2026) : LF 2002, art. 21, p. 4252, retenue définitive et libératoire de 20 % (NC 45/2002) ; régime antérieur : loi n° 92-107, art. 21 B (imposition au nom des copropriétaires ou option du gérant pour 20 % libératoire). -->
 
 Jusqu'en 2001, les SICAV sont exonérées de l'impôt sur les sociétés (article 46 du code, qui renvoyait à la loi n° 88-92 du 2 août 1988) et leurs revenus de capitaux mobiliers supportent une retenue libératoire de 20 % ; la loi de finances pour 2002 n'y change rien [@dgi-nc-45-2002] et se borne à renvoyer désormais à la loi n° 2001-83 [@loi2001-123-lf2002, art. 94, p. 4260]. L'exonération remonte à l'article 21 de la loi n° 88-92, au titre des avantages fiscaux et financiers ; la loi n° 2001-83 n'abroge que le titre II de cette loi, consacré à l'organisation des SICAV.
 
