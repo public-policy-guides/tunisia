@@ -1,10 +1,10 @@
 # Engendré par `ppg-tables` (socle.tables_modele) ; ne pas modifier à la main.
 modele:
   distribution: openfisca-tunisia
-  version: 0.201.0
-  commit: 6ecfdc3619380f93aae3348a11395783300ad2ca
+  version: 0.201.1
+  commit: 04c90c77325a4914c816559680aeb6978e3a4921
   modifie: false
-  arbre: null
+  arbre: 3f0b257278ba5694
 generateurs:
   prestations:
     script: scripts/generate_prestations_tables.py
@@ -518,7 +518,7 @@ generateurs:
     historiques:
       source: modele
       nombre: 77
-      empreinte: af208da6c4ef99b2
+      empreinte: 328e258a3627f7ba
   finances_locales:
     script: scripts/generate_finances_locales_tables.py
     empreinte_script: 7da06945b85bb0c1

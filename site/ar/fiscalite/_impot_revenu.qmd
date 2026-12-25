@@ -568,11 +568,13 @@ table("abattement_pensions",
 
 | سنوات المداخيل | الطرح | النص |
 |---|---|---|
-| 1990 → 1997 ? | لا توجد قاعدة خاصة: فرض الأداء على «المبالغ المقبوضة فعلياً من الخارج» | الفصل 37 من المجلة [@code-irpp-is-1990, art. 37] |
-| 1997 ou 1998 ? → 2005 | 25 %، بالاحالة إلى الفصل 26 | الفصل 61 من قانون المالية لسنة 1998 (**سنة الانتقال بين هذين السطرين غير محددة**: نص الفصل 61 من القانون عدد 97-88 المؤرخ في 29 ديسمبر 1997 غير مُثبت هنا) |
+| 1990 → 1996 | لا توجد قاعدة خاصة: فرض الأداء على «المبالغ المقبوضة فعلياً من الخارج» | الفصل 37 من المجلة [@code-irpp-is-1990, art. 37] |
+| 1997\* → 2005 | 25 %، بالاحالة إلى الفصل 26 | الفصل 61 من قانون المالية لسنة 1998 [@lf-1998, art. 61, p. 2441]: «يحدد الدخل الصافي للمرتبات والأجور والجرايات والإيرادات العمرية طبقا لأحكام الفصل 26 من هذه المجلة» |
 | 2006 → | 80 % من المبلغ الخام، بشروط | الفصل 35 من قانون المالية لسنة 2007 [@lf-2007, art. 35]؛ تاريخ النفاذ موثق بـ [@dgi-nc-18-2007] |
 
 : معالجة الجرايات والإيرادات العمرية ذات المصدر الأجنبي (الفصل 37 من المجلة) {#tbl-pensions-etrangeres}
+
+\* سنة مستنتجة من الفصل الختامي لقانون المالية لسنة 1998: لا ينص الفصل 61 على تاريخ نفاذ خاص به، خلافاً للفصل 62 من القانون نفسه الذي يحدد نفاذ إجرائه بداية من 1 جانفي 1999؛ ولم تُراجع أي مذكرة عامة تخص الفصل 61.
 
 يُخضع الفصل 35 من قانون المالية لسنة 2007، المعنون بـ «إقرار نظام جبائي تفاضلي للجرايات والإيرادات العمرية الآتية من الخارج»، هذا الطرح لشرطين متلازمين: تحويل الجرايات إلى حساب بنكي أو بريدي في تونس أو التصريح بتوريدها، والإدلاء بالوثائق المثبتة لدعم التصريح السنوي. وتُبين المذكرة المشتركة عدد 18/2007 أن طرح نسبة 80 % «يُطبق على الجرايات والإيرادات المقبوضة في سنة 2006 والمُصرح بها في سنة 2007» [@dgi-nc-18-2007].
 
@@ -1834,8 +1836,7 @@ URL pist.tn. Cf. Q10 de docs/notes/fiscalite-irpp-besoins-documentation.md. -->
 المصادر: مصادر كل سطر. المبالغ بالدينار.
 
 <!-- TODO (rédacteur) : le tableau ne retient que les textes cités avec leur référence dans le
-chapitre. En sont absents, faute de référence : les art. 61 et 76 de la loi de finances pour 1998 (pensions de source étrangère,
-bénéfices agricoles), l'art. 71 de la loi de finances pour 2002 (irréversibilité du réel des
+chapitre. En sont absents, faute de référence : l'art. 76 de la loi de finances pour 1998 (bénéfices agricoles ; l'art. 61, pensions de source étrangère, est cité par sa clé `lf-1998` depuis le 25/12/2026, à porter au tableau), l'art. 71 de la loi de finances pour 2002 (irréversibilité du réel des
 bénéfices non commerciaux ; cité par sa clé `loi2001-123-lf2002` depuis le 23 novembre 2026, à porter au tableau), l'art. 42 de la loi de finances pour 2011 (gérants de SARL), et
 l'origine du taux de 60 % de l'art. 12 bis de la loi n° 89-114. Les revenus des travailleuses
 agricoles, exonérés en 2025, n'y figurent pas non plus : « La longue période » les rattache à

@@ -149,6 +149,16 @@ _metadonnees:
         title: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt
           sur le revenu des personnes physiques et de l'impôt sur les sociétés, article
           40 § IV (JORT n° 1 des 2-5 janvier 1990, p. 8)
+  irpp.exoneration_seuil:
+    reference:
+      '2014-01-01':
+      - title: Article 73-1 de la loi n° 2013-54 du 30 décembre 2013 portant loi de
+          finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3692
+      '2017-01-01':
+      - href: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
+        title: Abrogation par l'article 14 § 5 de la loi n° 2016-78 du 17 décembre
+          2016 portant loi de finances pour l'année 2017, JORT n° 105 du 27 décembre
+          2016, p. 3832
   irpp.minimum_impot_avantages:
     reference:
       '1990-01-01':
@@ -176,6 +186,59 @@ _metadonnees:
           du dispositif des avantages fiscaux, JORT n° 15 du 21 février 2017, p. 778
           ; l'article 23 (p. 784) fixe l'application « à partir du 1er avril 2017
           »
+  irpp.tspr_abat_pen:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 26 § II du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 6
+      '2027-01-01':
+      - title: Article 56 de la loi n° 2025-17 du 12 décembre 2025 portant loi de
+          finances pour l'année 2026 (modifiant l'article 26-II du code de l'IRPP
+          et de l'IS), JORT n° 148 du 12 décembre 2025, p. 4244 (édition arabe)
+  irpp.tspr_abat_pen_etr:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 37 du code de l'IRPP et de l'IS annexé à la loi n° 89-114 du
+          30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 7
+      '1997-01-01':
+      - title: Article 61 de la loi n° 97-88 du 29 décembre 1997 portant loi de finances
+          pour l'année 1998, JORT n° 104 des 30-31 décembre 1997, p. 2441
+      '2006-01-01':
+      - title: Article 35 de la loi n° 2006-85 du 25 décembre 2006 portant loi de
+          finances pour l'année 2007, JORT n° 103 du 26 décembre 2006, p. 4387, intitulé
+          « Instauration d'un régime fiscal de faveur pour les pensions et les rentes
+          viagères provenant de l'étranger » ; note commune n° 18/2007 rattachant
+          la mesure aux pensions perçues en 2006
+  irpp.tspr_abat_sal:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 26 § I du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 6
+  irpp.tspr_deduction_smig:
+    reference:
+      '2004-01-01':
+      - title: Article 49 de la loi n° 2004-90 du 31 décembre 2004 portant loi de
+          finances pour l'année 2005, JORT n° 105 du 31 décembre 2004, p. 3440
+      '2009-01-01':
+      - title: Article 39 § 2 de la loi n° 2009-71 du 21 décembre 2009 portant loi
+          de finances pour l'année 2010, JORT n° 102 du 22 décembre 2009, p. 3919
+      '2014-01-01':
+      - title: Abrogation par l'article 73 § 2 de la loi n° 2013-54 du 30 décembre
+          2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre
+          2013, p. 3692
+  irpp.tspr_max_abat_sal:
+    reference:
+      '1990-01-01':
+      - href: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        title: Article 26 § I du code de l'IRPP et de l'IS annexé à la loi n° 89-114
+          du 30 décembre 1989, JORT n° 1 des 2-5 janvier 1990, p. 6
+      '2017-01-01':
+      - href: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
+        title: Article 14 § 2 de la loi n° 2016-78 du 17 décembre 2016 portant loi
+          de finances pour l'année 2017, JORT n° 105 du 27 décembre 2016, p. 3832
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0
@@ -255,6 +318,9 @@ irpp.deduction_famille_parent_plaf:
   '2019-01-01': 2
 irpp.deduction_famille_parent_taux:
   '1990-01-01': 0.05
+irpp.exoneration_seuil:
+  '2014-01-01': 5000
+  '2017-01-01': null
 irpp.minimum_impot_avantages:
   '1990-01-01': 0
   '1993-01-01': 0.3
@@ -262,3 +328,21 @@ irpp.minimum_impot_avantages:
   '1997-01-01': 0.45
   '1999-01-01': 0.6
   '2017-04-01': 0.45
+irpp.tspr_abat_pen:
+  '1990-01-01': 0.25
+  '2027-01-01': 0.3
+  '2028-01-01': 0.4
+  '2029-01-01': 0.5
+irpp.tspr_abat_pen_etr:
+  '1990-01-01': 0
+  '1997-01-01': 0.25
+  '2006-01-01': 0.8
+irpp.tspr_abat_sal:
+  '1990-01-01': 0.1
+irpp.tspr_deduction_smig:
+  '2004-01-01': 500
+  '2009-01-01': 1000
+  '2014-01-01': 0
+irpp.tspr_max_abat_sal:
+  '1990-01-01': .inf
+  '2017-01-01': 2000
