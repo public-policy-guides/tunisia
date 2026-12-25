@@ -82,3 +82,21 @@ etapes:
         article: art. 36
         jo: JORT n° 149 du 10 décembre 2024, p. 6429
         url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
+
+parametres:
+  - id: bareme_irpp
+    datation: revenus      # dates = années de revenus (convention du législateur, cf. en-tête)
+    type: bareme
+    libelle: Barème progressif de l'IRPP (art. 44 § I du code de l'IRPP et de l'IS)
+    champ: revenu net imposable annuel ; seuil = début de la tranche (dinars)
+    unite: dinars
+    chemin: impot_revenu.bareme
+    valeurs:
+      # 1990 : code de 1989, art. 44 § I, JORT n° 1 de 1990, p. 9 ; barème « en vigueur jusqu'au
+      # 31 décembre 2016 » reproduit à l'identique par la note commune DGI n° 3/2017 (vérifié 25/12).
+      "1990": [[0, 0.0], [1500, 0.15], [5000, 0.20], [10000, 0.25], [20000, 0.30], [50000, 0.35]]
+      # 2017 : loi 2016-78, art. 14-1, JORT n° 105 du 27-12-2016, p. 3831 (couche texte, vérifié 25/12).
+      "2017": [[0, 0.0], [5000, 0.26], [20000, 0.28], [30000, 0.32], [50000, 0.35]]
+      # 2025 : loi 2024-48, art. 36-1, JORT n° 149 du 10-12-2024, p. 6429 (couche texte, vérifié 25/12).
+      "2025": [[0, 0.0], [5000, 0.15], [10000, 0.25], [20000, 0.30], [30000, 0.33],
+               [40000, 0.36], [50000, 0.38], [70000, 0.40]]
