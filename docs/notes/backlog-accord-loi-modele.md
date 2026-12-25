@@ -173,7 +173,18 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   DL 2011-48, 2019-37, repris du modèle (marqués) pour 59-18, 74-101, 85-12, 94-71, 2001-123 ;
   « 7 % » de 74-101 art. 39 à relire à 200 dpi ; dates 1959/1975 conventionnelles ; 85-12 : 12 ou 13/09/1985
   (décret de 1883 sur l'entrée en vigueur non lu) ; chapitre ou page non branché sur ce dispositif.
-- [ ] **Autres dispositifs** : cotisations maladie/famille/AT (CNRPS et CNSS).
+- [x] **CNRPS hors retraite** (25/12 nuit, juriste ; openfisca-tunisia #592 = 0.201.7, références seulement) :
+  `cnrps.yml` étendu — prévoyance/maladie employeur et affilié (décret 73-91 art. 14, 16, 18, effet 1/4/1973 ;
+  décret 2007-1406 art. 4 : employeur 2/3/4 % juillet 2007-2009, affilié 1,88/2,75 % 2008-2009, pas de palier
+  2007), pensionnés (art. 13 : 1/2/3/4 % 2007-2010), capital-décès (74-572 art. 7 : 1 % et 0,5 % ; 93-308 :
+  taux inchangés, assiette élargie, effet 1/7/1993 — et non 1/1/1993 dans le modèle, corrigé). Accord 116/116.
+- [ ] **CNRPS hors retraite, reports** : pensionnés 2 % en 1973 (art. 15 du décret 73-91) saisis en lecture
+  littérale, portée incertaine (régime facultatif ?) — indécidable sans texte ; capital-décès 1974 : aucune date
+  d'effet (1/6/1974 = convention) ; non lus : circulaire PM n° 12/1993, décrets 2007-1366 et 2007-1367, loi
+  2017-47, décret gouvernemental 2021-318, décret du 12/04/1951 ; régime facultatif (art. 5 et 14 du décret
+  2007-1406 : actifs 4 → 2,75 %, pensionnés 3 → 4 %) non modélisé ; aucun palier après 2010 trouvé (recherche
+  catalogue seulement) ; sommaires arabes de 1973, 1974, 1993 non lus.
+- [ ] **Autres dispositifs** : cotisations CNSS maladie/famille/AT.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.
