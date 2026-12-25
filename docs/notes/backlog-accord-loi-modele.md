@@ -21,16 +21,28 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - Résultat : valeur 3/3, date 3/3, texte 3/3 (100 %) ; **aucun désaccord**. Planchers écrits.
 - `uv.lock` : ppg-core monté à f850cd7 (seule dépendance changée) pour disposer de `ppg-agreement`.
 
+## Deuxième mesure (25/12 : déductions pour charges de famille ; openfisca-tunisia #580, core #80)
+
+- `dispositifs/irpp.yml` : étape `irpp-famille-2019` (loi 2017-66, art. 54, JORT n° 101 du 19-12-2017,
+  p. 4289, couche texte ; effet aux revenus 2019 par l'art. 67 § 4) et cinq paramètres
+  `deduction_famille_{chef_de_famille,enf1..enf4}` (`impot_revenu.deductions.famille.*`), valeurs
+  1990 (code de 1989, art. 40, JORT n° 1 de 1990, p. 8, lu à l'image) et 2019.
+- openfisca-tunisia #580 (0.200.2) : référence JORT de la valeur de 1990 des cinq paramètres (le modèle
+  n'en avait pas, ou une entrée non datée sans acte) ; instantané capturé sur cette branche.
+- core #80 : `act_ids` ne franchit plus une mention de journal (le faux acte « loi 101 » créait 5
+  désaccords de texte à 2019). Report « Pour le core » ci-dessous : **fait**.
+- Résultat : valeur 13/13, date 13/13, texte 13/13 (100 %) ; planchers réécrits.
+
 ## Reports
 
 - [ ] **Périmètre étroit** : un seul paramètre (le barème). Étendre aux paramètres IRPP dont le chapitre
-  donne des valeurs vérifiées : déductions pour charges de famille (`impot_revenu.deductions.famille`),
+  donne des valeurs vérifiées : déductions pour charges de famille (`impot_revenu.deductions.famille` : chef de famille et quatre enfants FAITS le 25/12 ; restent parent à charge, enfant étudiant, infirme),
   abattements des salaires et pensions (`impot_revenu.tspr.*`), seuil d'exonération
   (`impot_revenu.exoneration.seuil`), minimum d'impôt (`impot_revenu.minimum_impot.taux`, où un écart
   est déjà connu : palier 45 % 1997-1998, baisse 2017 — cf. backlog-irpp.md). Chaque ajout demande des
   étapes datées dans le dispositif (sinon désaccords de date) : à instruire avec le juriste.
 - [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
-- [ ] **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
+- [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.
 - [ ] **Arbre principal de tunisia** (constaté 25/12) : fichiers modifiés non commités, d'une autre
