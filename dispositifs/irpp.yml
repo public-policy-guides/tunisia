@@ -86,6 +86,23 @@ etapes:
         jo: JORT n° 100 du 31 décembre 1993, p. 2198
         url: https://www.pist.tn/jort/1993/1993F/Jo10093.pdf
 
+  - id: irpp-pensions-etrangeres-1997
+    periode: revenus 1997
+    nature: >
+      Pensions et rentes viagères de source étrangère : l'article 37 du code, qui fixait leur revenu
+      net aux « sommes effectivement perçues de l'étranger » (sans abattement en 1990), renvoie
+      désormais à l'article 26, ce qui leur étend l'abattement de 25 % des pensions. Sans clause
+      propre (l'article 62 de la même loi, lui, date sa mesure du 1er janvier 1999) ; année de
+      revenus 1997 retenue par le modèle selon la lecture administrative des lois de finances
+      muettes, non attestée ici par une note commune.
+    date_effet: "1997-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour l'année 1998
+        article: art. 61
+        jo: JORT n° 104 des 30-31 décembre 1997, p. 2441
+        url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+
   - id: irpp-minimum-1997
     periode: "1997"
     nature: >
@@ -127,6 +144,37 @@ etapes:
         jo: JORT n° 105 du 31 décembre 2004, p. 3440
         url: https://www.pist.tn/jort/2004/2004F/Jo1052004.pdf
 
+  - id: irpp-smig-2004
+    periode: revenus 2004
+    nature: >
+      Déduction supplémentaire de 500 dinars du revenu annuel net des salariés payés au salaire
+      minimum interprofessionnel garanti (paragraphe V ajouté à l'article 40 du code). Même loi et
+      même rattachement aux revenus de 2004 que le relèvement de la déduction pour enfant infirme
+      (note commune n° 33/2005, citée par le modèle, non relue ici).
+    date_effet: "2004-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2004-90 du 31 décembre 2004 portant loi de finances pour l'année 2005
+        article: art. 49
+        jo: JORT n° 105 du 31 décembre 2004, p. 3440
+        url: https://www.pist.tn/jort/2004/2004F/Jo1052004.pdf
+
+  - id: irpp-pensions-etrangeres-2006
+    periode: revenus 2006
+    nature: >
+      Régime de faveur des pensions et rentes viagères de source étrangère : revenu net déterminé
+      après une déduction de 80 % du montant brut, en cas de transfert sur un compte bancaire ou
+      postal en Tunisie (ou de déclaration de leur importation) et sur justificatifs joints à la
+      déclaration annuelle. Rattachement aux pensions perçues en 2006 par la note commune
+      n° 18/2007 (citée par le modèle, non relue ici).
+    date_effet: "2006-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2006-85 du 25 décembre 2006 portant loi de finances pour l'année 2007
+        article: art. 35
+        jo: JORT n° 103 du 26 décembre 2006, p. 4387
+        url: https://www.pist.tn/jort/2006/2006F/Jo1032006.pdf
+
   - id: irpp-famille-2009
     periode: revenus 2009
     nature: >
@@ -141,6 +189,20 @@ etapes:
     textes:
       - loi: Loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010
         article: art. 40
+        jo: JORT n° 102 du 22 décembre 2009, p. 3919
+        url: https://www.pist.tn/jort/2009/2009F/Jo1022009.pdf
+
+  - id: irpp-smig-2009
+    periode: revenus 2009
+    nature: >
+      Déduction supplémentaire des salariés payés au salaire minimum (article 40 § V du code)
+      relevée de 500 à 1 000 dinars. Même loi, même absence de clause propre et même rattachement
+      aux revenus de 2009 que le relèvement des déductions de l'article 40 § III.
+    date_effet: "2009-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010
+        article: art. 39 § 2
         jo: JORT n° 102 du 22 décembre 2009, p. 3919
         url: https://www.pist.tn/jort/2009/2009F/Jo1022009.pdf
 
@@ -160,6 +222,22 @@ etapes:
         jo: JORT n° 105 du 31 décembre 2013, p. 3699
         url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
 
+  - id: irpp-faible-revenu-2014
+    periode: revenus 2014
+    nature: >
+      Exonération du revenu annuel net n'excédant pas 5 000 dinars après les déductions pour
+      situation et charges de famille, pour les personnes qui réalisent exclusivement des
+      traitements, salaires, pensions et rentes viagères (numéro 22 ajouté à l'article 38 du code)
+      ; abrogation de la déduction supplémentaire des salariés payés au salaire minimum (article 40
+      § V). Clause propre : « revenus réalisés à compter du 1er janvier 2014 » (§ 3).
+    date_effet: "2014-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+        article: art. 73
+        jo: JORT n° 105 du 31 décembre 2013, p. 3692
+        url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+
   - id: irpp-infirme-2017
     periode: revenus 2017
     nature: >
@@ -175,6 +253,23 @@ etapes:
         jo: JORT n° 101 du 19 décembre 2017, p. 4290
         url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
 
+  - id: irpp-tspr-2017
+    periode: revenus 2017
+    nature: >
+      Déduction forfaitaire de 10 % pour frais professionnels plafonnée à 2 000 dinars par an
+      (ajout au deuxième tiret de l'article 26 § I du code) ; abrogation de l'exonération des
+      revenus nets n'excédant pas 5 000 dinars, que remplace la tranche à 0 % du nouveau barème
+      (le § 5 vise le « point 23 » de l'article 38 « tel que ajouté » par la loi de finances pour
+      2014, qui l'avait numéroté 22). Clause propre : « revenus réalisés à partir du 1er janvier
+      2017 » (§ 4).
+    date_effet: "2017-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017
+        article: art. 14 § 2 et § 5
+        jo: JORT n° 105 du 27 décembre 2016, p. 3832
+        url: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
+
   - periode: revenus 2017
     nature: >
       Refonte du barème : 5 tranches, relèvement du seuil d'entrée dans l'impôt à 5 000 dinars
@@ -186,7 +281,7 @@ etapes:
       - loi: Loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017
         article: art. 14-1
         jo: JORT n° 105 du 27 décembre 2016, p. 3832
-        url: https://www.pist.tn/jort/2016/2016F/Jo10516.pdf
+        url: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
 
   - id: irpp-minimum-2017
     periode: 1er avril 2017
@@ -245,6 +340,20 @@ etapes:
         article: art. 36
         jo: JORT n° 149 du 10 décembre 2024, p. 6429
         url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
+
+  - id: irpp-pensions-2027
+    periode: revenus 2027 à 2029
+    nature: >
+      Abattement sur les pensions et rentes viagères (article 26 § II du code) maintenu à 25 %,
+      puis porté à 30 % à partir du 1er janvier 2027, 40 % à partir du 1er janvier 2028 et 50 % à
+      partir du 1er janvier 2029. Texte lu dans l'édition arabe du Journal officiel.
+    date_effet: "2027-01-01"
+    statut: verifie
+    textes:
+      - loi: Loi n° 2025-17 du 12 décembre 2025 portant loi de finances pour l'année 2026
+        article: art. 56
+        jo: JORT n° 148 du 12 décembre 2025, p. 4244 (édition arabe)
+        url: https://www.pist.tn/jort/2025/2025A/Ja1482025.pdf
 
 parametres:
   - id: bareme_irpp
@@ -404,6 +513,7 @@ parametres:
     champ: fraction de l'impôt dû sur le revenu global compte non tenu des exonérations
     unite: taux
     chemin: impot_revenu.minimum_impot.taux
+    etapes: {"1997": irpp-minimum-1997}
     valeurs:
       "1990": 0
       "1993": 0.30
@@ -411,3 +521,74 @@ parametres:
       "1997": 0.45
       "1999": 0.60
       "2017-04-01": 0.45
+  # Traitements, salaires, pensions et rentes viagères (art. 26 et 37 du code) : 1990 : JORT n° 1 de
+  # 1990, p. 6-7 (lu à l'image le 25/12/2026) ; modifications : couche texte du JORT (25/12/2026 ;
+  # 2025 : édition arabe).
+  - id: tspr_abat_sal
+    datation: revenus
+    type: valeur
+    libelle: Déduction forfaitaire pour frais professionnels sur les traitements et salaires (art. 26 § I du code)
+    champ: part du revenu brut après retenues sociales obligatoires
+    unite: taux
+    chemin: impot_revenu.tspr.abat_sal
+    valeurs:
+      "1990": 0.10
+  - id: tspr_max_abat_sal
+    datation: revenus
+    type: valeur
+    libelle: Plafond de la déduction pour frais professionnels (art. 26 § I du code)
+    champ: "montant annuel maximal (dinars) ; aucun plafond avant 2017"
+    unite: dinars
+    chemin: impot_revenu.tspr.max_abat_sal
+    etapes: {"2017": irpp-tspr-2017}
+    valeurs:
+      "1990": .inf
+      "2017": 2000
+  - id: tspr_abat_pen
+    datation: revenus
+    type: valeur
+    libelle: Abattement sur les pensions et rentes viagères (art. 26 § II du code)
+    champ: part du montant brut
+    unite: taux
+    chemin: impot_revenu.tspr.abat_pen
+    etapes: {"2027": irpp-pensions-2027, "2028": irpp-pensions-2027, "2029": irpp-pensions-2027}
+    valeurs:
+      "1990": 0.25
+      "2027": 0.30
+      "2028": 0.40
+      "2029": 0.50
+  - id: tspr_abat_pen_etr
+    datation: revenus
+    type: valeur
+    libelle: Abattement sur les pensions et rentes viagères de source étrangère (art. 37 du code)
+    champ: "part du montant brut (2006 : sous condition de transfert en Tunisie)"
+    unite: taux
+    chemin: impot_revenu.tspr.abat_pen_etr
+    etapes: {"1997": irpp-pensions-etrangeres-1997, "2006": irpp-pensions-etrangeres-2006}
+    valeurs:
+      "1990": 0
+      "1997": 0.25
+      "2006": 0.80
+  - id: tspr_deduction_smig
+    datation: revenus
+    type: valeur
+    libelle: Déduction supplémentaire des salariés payés au SMIG (art. 40 § V du code)
+    champ: "montant annuel déduit du revenu net (dinars) ; 0 après l'abrogation de 2014"
+    unite: dinars
+    chemin: impot_revenu.tspr.abattement_pour_salaire_minimum
+    etapes: {"2004": irpp-smig-2004, "2009": irpp-smig-2009, "2014": irpp-faible-revenu-2014}
+    valeurs:
+      "2004": 500
+      "2009": 1000
+      "2014": 0
+  - id: exoneration_seuil
+    datation: revenus
+    type: valeur
+    libelle: Seuil d'exonération des revenus nets des salariés et pensionnés (art. 38 du code, numéro 22)
+    champ: revenu annuel net après déductions pour charges de famille (dinars)
+    unite: dinars
+    chemin: impot_revenu.exoneration.seuil
+    etapes: {"2014": irpp-faible-revenu-2014, "2017": irpp-tspr-2017}
+    valeurs:
+      "2014": 5000
+      "2017": null

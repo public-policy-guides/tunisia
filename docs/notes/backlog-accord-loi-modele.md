@@ -92,7 +92,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [ ] **Âge de l'enfant** : la loi dit « au 1er janvier de l'année d'imposition » ; le modèle lit
   l'âge au premier mois de la période (année de revenus). Si l'année d'imposition est celle de la
   déclaration (N+1), l'écart est d'un an : à instruire avec le juriste.
-- [ ] **Prochaine mesure : `impot_revenu.tspr.*`** (abat_sal 10 % 1990 ; max_abat_sal ∞ puis 2 000 D
+- [x] (25/12, openfisca-tunisia #585 = 0.201.1, tunisia PR accord-tspr-mesure : accord 49/49, planchers relevés) **Prochaine mesure : `impot_revenu.tspr.*`** (abat_sal 10 % 1990 ; max_abat_sal ∞ puis 2 000 D
   en 2017, LF 2017 art. 14 § 2 p. 3832 ; abat_pen 25 % puis 30/40/50 % 2027-2029 ; abat_pen_etr 0,
   25 % 1997, 80 % 2006 ; abattement_pour_salaire_minimum 500 D 2004, 1 000 D 2009, abrogé 2014 :
   LF 2005 art. 49 p. 3440, LF 2010 art. 39 § 2 p. 3919, LF 2014 art. 73 § 2 p. 3692 ; smig_ext) et
@@ -107,6 +107,20 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   main en échec jusqu'à #84 (dérive de `data/instantane-tables.yml` : après tout changement du modèle
   lu par un tableau, lancer `ppg-tables --capturer` puis `ppg-tables` ; et la recette refuse le mot
   « openfisca » même dans un commentaire HTML d'un chapitre). Toujours attendre les contrôles.
+- [x] (25/12, core #116) `ppg-tables --capturer` échouait à capturer l'arbre du modèle (`from socle.inventaire`,
+  reliquat du renommage en ppg_core ; aussi dans les squelettes de ppg-scaffold) : corrigé.
+- [ ] **Pivot `population-ins-cnat` périmé** (ppg-verify-all, 25/12) : ins-population-estimations.csv 2021 et
+  2024 en retard sur le millésime amont en vigueur ; à rafraîchir par la chaîne des séries.
+- [x] **MOD-17 (tranché 25/12 ~13 h : option A ; openfisca-tunisia #586 = 0.201.2, séries datées 17/03/1985)** : `regimes_speciaux/deputes` daté du 17/03/1985
+  confirmé (loi 85-16, JORT n° 21 du 15/03/1985 pp. 375-377 : pas de clause d'effet, droit commun).
+  `gouvernement_deputes_gouverneurs` n'est lu par aucune formule mais porte seul le gouvernement (loi
+  83-31) et les gouverneurs (loi 88-16). Options : A garder ; B restreindre/renommer
+  `gouvernement_gouverneurs` (recommandé, après sourçage JORT des taux) ; C supprimer. Les notes
+  « non chargé (#473) » du backlog d'audit du modèle sont périmées.
+- [ ] **Reports MOD-17** : lire l'art. 3 nouveau de la loi 85-16 (LF 2026 art. 102, JORT n° 148 p. 4257, éd.
+  arabe : taux d'annuité des députés) ; relire lois 88-16 (gouverneurs), 2005-54, 2015-39, DL 2011-48,
+  2007-43 (références existantes non vérifiées) ; date d'effet de la loi 83-31 ; états 1983/1988 absents
+  des séries ; `cotisations_salarie` mélange 88-16 et 85-16 sous une même clé.
 - [ ] **Autres dispositifs** : seul `irpp.yml` existe ; IS, TVA, cotisations sociales à créer.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit

@@ -561,11 +561,13 @@ Les **pensions et rentes viagères de source étrangère** obéissent à une rè
 
 | Années de revenus | Déduction | Texte |
 |---|---|---|
-| 1990 → 1997 ? | aucune règle propre : imposition des « sommes effectivement perçues de l'étranger » | article 37 du code [@code-irpp-is-1990, art. 37] |
-| 1997 ou 1998 ? → 2005 | 25 %, par renvoi à l'article 26 | article 61 de la loi de finances pour 1998 (**l'année de bascule entre ces deux lignes n'est pas établie** : le texte de l'article 61 de la loi n° 97-88 du 29 décembre 1997 n'est pas établi ici) |
+| 1990 → 1996 | aucune règle propre : imposition des « sommes effectivement perçues de l'étranger » | article 37 du code [@code-irpp-is-1990, art. 37] |
+| 1997\* → 2005 | 25 %, par renvoi à l'article 26 | article 61 de la loi de finances pour 1998 [@lf-1998, art. 61, p. 2441] : « Le revenu net des traitements, salaires, pensions et rentes viagères est déterminé conformément aux dispositions de l'article 26 du présent code » |
 | 2006 → | 80 % du montant brut, sous conditions | article 35 de la loi de finances pour 2007 [@lf-2007, art. 35] ; date d'effet attestée par [@dgi-nc-18-2007] |
 
 : Traitement des pensions et rentes viagères de source étrangère (article 37 du code) {#tbl-pensions-etrangeres}
+
+\* Année dérivée de l'article final de la loi de finances pour 1998 : l'article 61 n'énonce pas de date d'effet propre, à la différence de l'article 62 de la même loi, qui date sa mesure du 1^er^ janvier 1999 ; aucune note commune portant sur l'article 61 n'a été relue.
 
 L'article 35 de la loi de finances pour 2007, intitulé « Instauration d'un régime fiscal de faveur pour les pensions et les rentes viagères provenant de l'étranger », subordonne la déduction à deux conditions cumulatives : le transfert des pensions à un compte bancaire ou postal en Tunisie ou la déclaration de leur importation, et la production des justificatifs à l'appui de la déclaration annuelle. La note commune n° 18/2007 précise que l'abattement de 80 % « s'applique aux pensions et rentes perçues en 2006 et déclarées en 2007 » [@dgi-nc-18-2007].
 
@@ -1827,8 +1829,7 @@ Les sections qui précèdent suivent chacune un élément de l'impôt. Le tablea
 Sources : celles de chaque ligne. Les montants sont en dinars.
 
 <!-- TODO (rédacteur) : le tableau ne retient que les textes cités avec leur référence dans le
-chapitre. En sont absents, faute de référence : les art. 61 et 76 de la loi de finances pour 1998 (pensions de source étrangère,
-bénéfices agricoles), l'art. 71 de la loi de finances pour 2002 (irréversibilité du réel des
+chapitre. En sont absents, faute de référence : l'art. 76 de la loi de finances pour 1998 (bénéfices agricoles ; l'art. 61, pensions de source étrangère, est cité par sa clé `lf-1998` depuis le 25/12/2026, à porter au tableau), l'art. 71 de la loi de finances pour 2002 (irréversibilité du réel des
 bénéfices non commerciaux ; cité par sa clé `loi2001-123-lf2002` depuis le 23 novembre 2026, à porter au tableau), l'art. 42 de la loi de finances pour 2011 (gérants de SARL), et
 l'origine du taux de 60 % de l'art. 12 bis de la loi n° 89-114. Les revenus des travailleuses
 agricoles, exonérés en 2025, n'y figurent pas non plus : « La longue période » les rattache à
