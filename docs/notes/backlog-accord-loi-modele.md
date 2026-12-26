@@ -402,3 +402,17 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - Info (INF-09) : la copie ~/data/policy-guides-sources/tunisia/legislation-pdfs reste sur la branche
   catalogue-provenance jusqu'à la fusion par l'auteur (PR tricoteuses tunisian-tax-pdfs-data#1) : ne pas la
   repasser sur main avant (sinon Jo07178.pdf redevient un fichier de zéros).
+
+## Manques de métadonnées du modèle par degré de confiance (roadmap et core, 26/12 ; core #225, #228, #229)
+
+- [x] Audit (core 0fb2aec) : A 0, B 6 122, C 8 003 ; `fix --tier B` propose 677 écritures (417 au nœud,
+  260 à la racine). Sondage de 136 cas (≥ 20 %, ≥ 30 par type ; juriste, 26/12) :
+  - « référence du dossier à la racine » : 48 faux sur 52. Les grilles `fonction_publique/**/indemnite_specifique_mensuelle`
+    reçoivent les décrets-cadres 97-1832 et 2007-268, qui ne fixent pas ces indemnités. Le type n'est PAS appliqué ;
+    règles proposées à core (clés de date = dates du fichier ; pas d'héritage entre fichiers de nature différente) ;
+  - « référence du fichier au nœud » : 1 faux sur 55 décidés, 29 indécidables. Appliqué le seul groupe textile
+    (avenant n° 8, JORT 2002 ; 54 justes sur 54), notes propres à une case retirées : openfisca-tunisia #599.
+- [ ] Reste B au nœud : bâtiment (avenant n° 5, JORT 86 de 1996, pp. 2150-2152) et assurances (JORT 1983, 1989,
+  1990) : scans sans couche texte, à relire à l'image (lots bornés) avant d'appliquer ; décret 2014-61 : 1 faux
+  (date sans valeur). Relancer `ppg-explorer fix --tier B --dry-run` quand core aura resserré la règle.
+- [ ] C (8 003) : par domaine, en commençant par les paramètres cités par le guide (juriste, lots bornés).
