@@ -1,64 +1,67 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
 name: Signaler une erreur
 description: Un taux, une date, une référence ou une formulation à corriger — يمكنكم الكتابة بالعربية
-title: "Erreur : "
-labels: ["retour-lecteur", "erratum"]
+title: 'Erreur : '
+labels:
+- retour-lecteur
+- erratum
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Merci de prendre ce temps. Quelques lignes suffisent ; écrivez en français ou en arabe.
-  - type: dropdown
-    id: volume
-    attributes:
-      label: Volume concerné
-      options:
-        - Le cadre
-        - La synthèse
-        - Fiscalité
-        - Cotisations sociales
-        - Prestations sociales
-        - Retraites
-        - Les caisses de sécurité sociale
-        - Les rémunérations dans le secteur public
-        - Les finances locales
-        - La compensation
-        - Le marché du travail
-        - L'informel
-        - La consommation et les niveaux de vie
-        - La santé
-        - L'éducation et la formation
-        - Le logement et la construction
-        - L'agriculture
-        - L'industrie et les mines
-        - L'énergie
-        - Le transport
-        - L'investissement
-        - Les entreprises publiques
-        - Les échanges extérieurs
-        - L'environnement
-        - Plusieurs volumes, ou je ne sais pas
-    validations:
-      required: true
-  - type: input
-    id: endroit
-    attributes:
-      label: Où se trouve l'erreur ?
-      description: Le titre de la section, le numéro du tableau ou de la figure, ou l'adresse de la page.
-    validations:
-      required: true
-  - type: textarea
-    id: constat
-    attributes:
-      label: Ce qui est écrit, et ce qui devrait l'être
-    validations:
-      required: true
-  - type: textarea
-    id: source
-    attributes:
-      label: D'où le tenez-vous ?
-      description: Un texte, un document, une publication — ou votre expérience du terrain. Les repères ne retiennent aucune valeur sans source vérifiée ; une simple piste nous aide déjà.
-  - type: input
-    id: citation
-    attributes:
-      label: Souhaitez-vous être cité dans les remerciements ?
-      description: Si oui, indiquez sous quel nom. Nul n'est cité sans son accord.
+- type: markdown
+  attributes:
+    value: Merci de prendre ce temps. Quelques lignes suffisent.
+- type: dropdown
+  id: volume
+  attributes:
+    label: Volume concerné
+    options:
+    - Le cadre
+    - L'agriculture
+    - Le transport
+    - L'environnement
+    - L'industrie et les mines
+    - L'énergie
+    - Le logement et la construction
+    - Le marché du travail
+    - Les rémunérations dans le secteur public
+    - 'L''informel : définitions et mesures'
+    - La compensation
+    - Fiscalité
+    - Les finances locales
+    - Cotisations sociales
+    - Les caisses de sécurité sociale
+    - Retraites
+    - Prestations sociales
+    - La santé
+    - L'éducation et la formation
+    - La consommation et les niveaux de vie
+    - Les entreprises publiques
+    - L'investissement
+    - Les échanges extérieurs
+    - La synthèse
+    - Plusieurs volumes, ou je ne sais pas
+  validations:
+    required: true
+- type: input
+  id: endroit
+  attributes:
+    label: Où se trouve l'erreur ?
+    description: Le titre de la section, le numéro du tableau ou de la figure, ou l'adresse de la page.
+  validations:
+    required: true
+- type: textarea
+  id: constat
+  attributes:
+    label: Ce qui est écrit, et ce qui devrait l'être
+  validations:
+    required: true
+- type: textarea
+  id: source
+  attributes:
+    label: D'où le tenez-vous ?
+    description: Un texte, un document, une publication — ou votre expérience du terrain. Le guide ne
+      retient aucune valeur sans source vérifiée ; une simple piste aide déjà.
+- type: input
+  id: citation
+  attributes:
+    label: Souhaitez-vous être cité dans les remerciements ?
+    description: Si oui, indiquez sous quel nom. Nul n'est cité sans son accord.

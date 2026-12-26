@@ -1,0 +1,89 @@
+# Déposé par le socle (ppg-issue-templates) : à modifier dans le socle, pas ici.
+name: Relire une traduction
+description: Un passage mal traduit, un terme impropre, une tournure à reprendre — يمكنكم الكتابة بالعربية
+title: 'Traduction : '
+labels:
+- retour-lecteur
+- traduction
+body:
+- type: markdown
+  attributes:
+    value: Merci de relire le guide dans votre langue. Un seul passage par ticket suffit.
+- type: dropdown
+  id: volume
+  attributes:
+    label: Volume concerné
+    options:
+    - Le cadre
+    - L'agriculture
+    - Le transport
+    - L'environnement
+    - L'industrie et les mines
+    - L'énergie
+    - Le logement et la construction
+    - Le marché du travail
+    - Les rémunérations dans le secteur public
+    - 'L''informel : définitions et mesures'
+    - La compensation
+    - Fiscalité
+    - Les finances locales
+    - Cotisations sociales
+    - Les caisses de sécurité sociale
+    - Retraites
+    - Prestations sociales
+    - La santé
+    - L'éducation et la formation
+    - La consommation et les niveaux de vie
+    - Les entreprises publiques
+    - L'investissement
+    - Les échanges extérieurs
+    - La synthèse
+    - Plusieurs volumes, ou je ne sais pas
+  validations:
+    required: true
+- type: input
+  id: endroit
+  attributes:
+    label: Chapitre ou section
+    description: Le titre de la section, le numéro du tableau ou de la figure, ou l'adresse de la page.
+  validations:
+    required: true
+- type: dropdown
+  id: langue_source
+  attributes:
+    label: Langue d'origine
+    options:
+    - Français
+    - Arabe
+- type: dropdown
+  id: langue_cible
+  attributes:
+    label: Langue de la traduction relue
+    options:
+    - Français
+    - Arabe
+  validations:
+    required: true
+- type: textarea
+  id: passage
+  attributes:
+    label: Le passage traduit, tel qu'il est écrit
+  validations:
+    required: true
+- type: textarea
+  id: proposition
+  attributes:
+    label: Votre proposition
+  validations:
+    required: true
+- type: textarea
+  id: justification
+  attributes:
+    label: Pourquoi ?
+    description: Le terme employé par la loi ou l'administration dans cette langue, un usage établi, un
+      contresens. Une source aide à trancher.
+- type: input
+  id: citation
+  attributes:
+    label: Souhaitez-vous être cité dans les remerciements ?
+    description: Si oui, indiquez sous quel nom. Nul n'est cité sans son accord.
