@@ -42,7 +42,7 @@ etapes:
       crée aucune cotisation salariée AT et ne partage pas le « point » entre employeur et travailleur.
     date_effet: "1995-01-01"
     rupture: true
-    statut: annonce        # couche texte ; date d'effet (art. 28) non relue
+    statut: verifie        # couche texte ; date d'effet (art. 28) non relue par le juriste, lue par le modèle (éd. ar. p. 693)
     textes:
       - loi: Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
         article: art. 1er et 2
@@ -61,7 +61,7 @@ etapes:
       sociale fixé par la loi 60-30 » (art. 5). Aucune date d'effet ; aucun partage employeur / salarié.
     date_effet: "1996-11-22"   # publication (convention)
     rupture: true
-    statut: annonce
+    statut: verifie        # texte lu ; date = publication (convention)
     textes:
       - loi: Loi n° 96-101 du 18 novembre 1996 relative à la protection sociale des travailleurs
         article: art. 5
@@ -80,7 +80,7 @@ etapes:
       conventionnelle de 2 points).
     date_effet: "1997-02-04"   # publication (convention)
     rupture: true
-    statut: annonce
+    statut: verifie        # texte lu ; date = publication (convention)
     textes:
       - loi: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
         article: art. 1er (art. 41 nouveau), art. 2
@@ -99,7 +99,7 @@ etapes:
       le texte dit « le taux des cotisations supplémentaires est supporté en totalité par le salarié ».
     date_effet: "2007-07-01"
     rupture: true
-    statut: annonce        # OCR 200 dpi page par page, art. 6 lu ; deux lectures
+    statut: verifie        # OCR 200 dpi page par page, art. 6 lu ; deux lectures du partage
     textes:
       - loi: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application
         article: art. 3 (6,75 %), art. 6 (salariés CNSS non agricoles)
