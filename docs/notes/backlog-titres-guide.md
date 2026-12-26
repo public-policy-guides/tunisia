@@ -11,7 +11,7 @@ Migration du 15/12/2026 (option B′, décision du 13-14/12 : titre « Guide des
   « recueil de données », résumé d'une étude, « المؤلِّف » au sens d'auteur, repères historiques).
 - Vues : « Le guide par les comptes / par thème », « الدليل حسب الحسابات / حسب المواضيع ».
 - Titre d'ouvrage « *L'économie publique de la Tunisie. Population, production, revenus et action de l'État* »
-  (À propos fr l. 11 et notices « Pour citer » fr/ar) remplacé par le titre du guide — à confirmer.
+  (page À propos fr et notices « Pour citer » fr/ar) remplacé par le titre du guide — à confirmer.
 - Liens de `comment-constitue.qmd` vers le dépôt archivé du précis → `public-policy-guides/tunisia`.
 - Titres arabes des § 1989 et 1995 de `retraites/_secteur_prive.qmd` (étaient en français).
 - Outils et décisions ligne à ligne : `~/rendus-brouillons/titres-tn/` (`precis-decide.csv`, `recueil-final.csv`,

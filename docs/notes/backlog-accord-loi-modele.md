@@ -325,10 +325,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   Wayback ; liens morts : latunisiemedicale (benabdelaziz2018-financement), OCDE 1963116.pdf (ocde-2002-noe-handbook),
   4 captures Wayback 404 (steg-grille-2008-09-01, minfin-resultats-provisoires-2017-01, minfin-budget-transport-2014,
   minfin-rapport-budget-2014). Recherche de remplacement = collecte, ralentie : à faire en période balisée.
-- [ ] SHA256SUMS (règle Q83 a) : ~/data/ceq-tunisie/documentation-enbcv-2021/SHA256SUMS, à supprimer après
-  `ppg-catalog from-sha256sums` et `ppg-catalog check` propre. 26/12 : même le --dry-run a été REFUSÉ par l'auteur à
-  l'invite de data-guard ; dossier copié par la session roadmap (PROVENANCE.md) : ne pas reprendre sans sa demande.
-- [ ] Monter ppg-core (core #197, #199, #200), puis `ppg-sanity --repo . --no-network` (contrôles 1-9).
+- [x] SHA256SUMS de ~/data/ceq-tunisie : exempté de la règle Q83 (Q85 c, 26/12) ; gardés, rien à faire.
+- [x] ppg-core monté (#104) ; `ppg-sanity --no-network` du 26/12 : catalog-caches-plan = faux positif (pas de
+  catalog.yml à la racine ; transmis à core) ; 603 renvois « l. N » dans les backlogs hérités : laissés (roadmap,
+  priorité basse) ; 0 « annonce », 1 « a_reconstituer » (IRPP avant 1956).
 - [ ] backlog-edition-ar.md renvoie par numéros de ligne (contrôle 7) : à signaler au chantier de l'édition arabe.
 - [ ] Contrôles de cote-divoire (consignes-controles.md), suite : bibliographie (22 pages sans clé @, surtout pages
   de service), liens des registres, statuts « annonce », intégrité ~/data. ppg-verify-all du 26/12 : seul échec

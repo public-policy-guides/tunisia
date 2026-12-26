@@ -88,7 +88,7 @@ l'environnement du socle : ce n'est pas une panne du dépôt.
 
 - [ ] À reverser. Réécriture proposée par A4 : « 12 divergences (8 clés ar, 4 champs fr d'une clé) mesurées
   le 20/12 par `ppg-check-references --root tunisia` (et non 18), puis `[verifier] editorial_bloquant = true` dans
-  `socle.toml` (absent au 20/12) ». **À rapprocher** de l'entrée cochée du guide (l. 8 : « `references_coherentes` :
+  `socle.toml` (absent au 20/12) ». **À rapprocher** de l'entrée cochée du guide (« `references_coherentes` :
   18 → 0 », par `references_tolerances.yml`) : la commande autonome compte encore 12 divergences ; vérifier si
   elle lit les tolérances avant de rouvrir.
 
