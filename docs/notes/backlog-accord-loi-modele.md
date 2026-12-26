@@ -412,7 +412,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     règles proposées à core (clés de date = dates du fichier ; pas d'héritage entre fichiers de nature différente) ;
   - « référence du fichier au nœud » : 1 faux sur 55 décidés, 29 indécidables. Appliqué le seul groupe textile
     (avenant n° 8, JORT 2002 ; 54 justes sur 54), notes propres à une case retirées : openfisca-tunisia #599.
-- [ ] Reste B au nœud : bâtiment (avenant n° 5, JORT 86 de 1996, pp. 2150-2152) et assurances (JORT 1983, 1989,
-  1990) : scans sans couche texte, à relire à l'image (lots bornés) avant d'appliquer ; décret 2014-61 : 1 faux
-  (date sans valeur). Relancer `ppg-explorer fix --tier B --dry-run` quand core aura resserré la règle.
-- [ ] C (8 003) : par domaine, en commençant par les paramètres cités par le guide (juriste, lots bornés).
+- [x] Reste B (core #240, f9317ae : B 157, 156 insertions au nœud) : sondage À L'IMAGE de 36 cas (bâtiment JORT 86/1996,
+  assurances JORT 1983, 1989, 1990) : 36 justes sur 36, valeurs du modèle retrouvées. Appliqué : openfisca-tunisia #600
+  (0.201.15), notes réduites au fascicule et aux mentions de la grille (le modèle exige une note « JORT n° » ; script
+  /tmp/notes_b.py, suggestion d'intersection des notes remontée à core). 0.201.14 (#599, textile) publiée.
+- [ ] C (20 533 après #240, qui a reclassé en C les B douteux) : par domaine, en commençant par les paramètres cités par le guide (juriste, lots bornés).
