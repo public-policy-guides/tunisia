@@ -71,12 +71,12 @@ etapes:
     periode: paie 1997
     nature: >
       La loi 97-4 remplace l'art. 41 de la loi 60-30 : taux globaux de 13 % (employeurs) et 5 %
-      (travailleurs) ; elle n'énonce pas de date d'effet pour ce taux (seule la réduction conventionnelle de
-      deux points vaut du 1er octobre 1996, art. 2). Le décret 97-555 récrit l'art. 9 : cotisation propre de
+      (travailleurs) ; elle n'énonce pas de date d'effet explicite pour ce taux, mais son art. 2 applique au
+      1er octobre 1996 la réduction conventionnelle de deux points de ce même taux, ce qui le suppose en vigueur. Le décret 97-555 récrit l'art. 9 : cotisation propre de
       5,25 %, dont 2,5 % employeurs et 2,75 % travailleurs (palier de 3,25 % supprimé) ; pas de date d'effet.
-    date_effet: "1997-02-04"   # publication ; exécutoire 5 jours après dépôt (loi 93-64), date de dépôt inconnue
+    date_effet: "1996-10-01"   # date inférée de l'art. 2 (réduction de 2 points du taux de l'art. 41 nouveau au 1er octobre 1996, qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette date) ; décision du 26/12/2026
     rupture: true
-    statut: annonce        # valeurs lues ; date d'effet exacte indécidable
+    statut: verifie        # valeurs lues ; date inférée (décision du 26/12/2026)
     textes:
       - loi: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
         article: art. 1er (art. 41 nouveau) ; art. 2
@@ -138,7 +138,7 @@ parametres:
     unite: "%"
     valeurs:
       "1960-12-14": 0.15      # loi 60-30, art. 41, JORT n° 57 de 1960 (image, OCR) ; date d'effet non lue
-      "1997-02-04": 0.13      # loi 97-4, art. 1er, JORT n° 10 de 1997, p. 155 (texte) ; date : publication
+      "1996-10-01": 0.13      # loi 97-4, art. 1er, JORT n° 10 de 1997, p. 155 (texte) ; date inférée de l'art. 2 (décision du 26/12/2026)
   - id: taux_global_salarie
     datation: paie
     type: valeur
@@ -160,7 +160,7 @@ parametres:
       "1994-07-01": [[0, 0.033125]]   # 1,75 + 1,5625
       "1995-07-01": [[0, 0.038125]]   # 2,25 + 1,5625
       "1996-07-01": [[0, 0.043125]]   # 2,75 + 1,5625
-      "1997-02-04": [[0, 0.044861]]   # en points : 2,75 + 6,25×5/18 = 4,4861 ; date : publication de la loi 97-4
+      "1996-10-01": [[0, 0.044861]]   # en points : 2,75 + 6,25×5/18 = 4,4861 ; date inférée de l'art. 2 de la loi 97-4
       "2003-01-01": [[0, 0.047361]]   # en points : 2,75 + 7,25×5/18 = 4,7639, moins 0,0278 déplacé vers la famille (convention du modèle, sans texte) = 4,7361
   - id: pensions_total_employeur
     datation: paie
@@ -172,5 +172,5 @@ parametres:
       "1974-01-01": [[0, 0.034375]]   # 2,5 + 1,25/20×15
       "1988-01-01": [[0, 0.056875]]   # 2,5 + 4,25/20×15
       "1994-01-01": [[0, 0.071875]]   # 2,5 + 6,25/20×15
-      "1997-02-04": [[0, 0.070139]]   # en points : 2,5 + 6,25×13/18 = 7,0139 ; date : publication de la loi 97-4
+      "1996-10-01": [[0, 0.070139]]   # en points : 2,5 + 6,25×13/18 = 7,0139 ; date inférée de l'art. 2 de la loi 97-4
       "2003-01-01": [[0, 0.077639]]   # en points : 2,5 + 7,25×13/18 = 7,7361, plus 0,0278 venu de la famille (convention du modèle, sans texte) = 7,7639

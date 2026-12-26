@@ -516,14 +516,18 @@ _metadonnees:
           1975, articles 57 et 58
   cnss.maladie_employeur:
     reference:
-      '1997-02-04':
+      '1996-10-01':
       - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
         note: 'JORT n° 10, p. 155. L''article 41 (nouveau) porte le taux global des
           régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l''employeur
           et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
           pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
           la réduction conventionnelle de deux points du paragraphe 2. La date retenue
-          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          ici est le 1er octobre 1996, date inférée : l''article 2 de la loi applique
+          à cette date la réduction de deux points du taux prévu à l''article 41 (nouveau),
+          ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette
+          date (Rétrospective financière 1990-2004, p. 8). Décision du 26/12/2026.
+          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -548,14 +552,18 @@ _metadonnees:
           تطبيقها، الفصل 6
   cnss.maladie_salarie:
     reference:
-      '1997-02-04':
+      '1996-10-01':
       - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
         note: 'JORT n° 10, p. 155. L''article 41 (nouveau) porte le taux global des
           régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l''employeur
           et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
           pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
           la réduction conventionnelle de deux points du paragraphe 2. La date retenue
-          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          ici est le 1er octobre 1996, date inférée : l''article 2 de la loi applique
+          à cette date la réduction de deux points du taux prévu à l''article 41 (nouveau),
+          ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette
+          date (Rétrospective financière 1990-2004, p. 8). Décision du 26/12/2026.
+          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -973,10 +981,10 @@ _metadonnees:
           le droit commun passant à 30 %
       '2021-01-01':
       - title: Article 14 de la loi n° 2018-56 du 27 décembre 2018 portant loi de
-          finances pour l'année 2019, JORT n° 104 du 28 décembre 2018 — abroge et
-          remplace l'article 49 § I, où le niveau 3 reprend le taux de 35 % ; date
-          d'effet fixée par son article 18 aux bénéfices réalisés à partir du 1er
-          janvier 2021
+          finances pour l'année 2019, JORT n° 104 du 28 décembre 2018, p. 4528-4529
+          (article 14) et p. 4531 (article 18) — abroge et remplace l'article 49 §
+          I, où le niveau 3 reprend le taux de 35 % ; date d'effet fixée par son article
+          18 aux bénéfices réalisés à partir du 1er janvier 2021
   rsna-pensions.pensions_total_employeur:
     reference:
       '1974-01-01':
@@ -1022,18 +1030,18 @@ _metadonnees:
           74-499 du 27 avril 1974 relatif au régime de pensions de vieillesse, d'invalidité
           et de survivants dans le secteur non agricole, articles 1er (articles 5
           b) et 9 nouveaux) et 2
-      '1997-02-04':
+      '1996-10-01':
       - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
         note: 'JORT n° 10, p. 155. Le taux global passe à 18 %, dont 13 % à la charge
           de l''employeur et 5 % à la charge du travailleur. La quote-part de 6,25/20e
           est lue « en points » (6,25 points de salaire), comme au 1er janvier 2003,
           et répartie selon la clé 13/18 du nouveau taux global : 6,25 × 13/18 = 4,5139
-          points. Valeur : 2,5 + 4,5139 = 7,0139 %. La date est celle que portent
-          les autres branches du taux global dans cet arbre, soit la publication du
-          4 février 1997 ; ce n''est pas la date où la loi devient exécutoire selon
-          l''article 2 de la loi n° 93-64, cinq jours après le dépôt du Journal officiel
-          au siège du gouvernorat de Tunis, dépôt dont la date n''est pas connue.
-          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          points. Valeur : 2,5 + 4,5139 = 7,0139 %. La loi n''énonce pas de date d''effet
+          pour ce taux. La date retenue ici est le 1er octobre 1996, date inférée
+          : l''article 2 de la loi applique à cette date la réduction de deux points
+          du taux prévu à l''article 41 (nouveau), ce qui suppose ce taux en vigueur
+          ; la CNSS applique tout le barème à cette date (Rétrospective financière
+          1990-2004, p. 8). Décision du 26/12/2026. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -1070,7 +1078,11 @@ _metadonnees:
           et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
           pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
           la réduction conventionnelle de deux points du paragraphe 2. La date retenue
-          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          ici est le 1er octobre 1996, date inférée : l''article 2 de la loi applique
+          à cette date la réduction de deux points du taux prévu à l''article 41 (nouveau),
+          ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette
+          date (Rétrospective financière 1990-2004, p. 8). Décision du 26/12/2026.
+          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -1140,18 +1152,18 @@ _metadonnees:
           Valeur : 2,75 + 1,5625 = 4,3125 %.'
         title: Décret n° 94-1429 du 30 juin 1994, article 1er (article 9 nouveau),
           troisième palier
-      '1997-02-04':
+      '1996-10-01':
       - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
         note: 'JORT n° 10, p. 155. Le taux global passe à 18 %, dont 13 % à la charge
           de l''employeur et 5 % à la charge du travailleur. La quote-part de 6,25/20e
           est lue « en points » (6,25 points de salaire), comme au 1er janvier 2003,
           et répartie selon la clé 5/18 du nouveau taux global : 6,25 × 5/18 = 1,7361
-          point. Valeur : 2,75 + 1,7361 = 4,4861 %. La date est celle que portent
-          les autres branches du taux global dans cet arbre, soit la publication du
-          4 février 1997 ; ce n''est pas la date où la loi devient exécutoire selon
-          l''article 2 de la loi n° 93-64, cinq jours après le dépôt du Journal officiel
-          au siège du gouvernorat de Tunis, dépôt dont la date n''est pas connue.
-          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          point. Valeur : 2,75 + 1,7361 = 4,4861 %. La loi n''énonce pas de date d''effet
+          pour ce taux. La date retenue ici est le 1er octobre 1996, date inférée
+          : l''article 2 de la loi applique à cette date la réduction de deux points
+          du taux prévu à l''article 41 (nouveau), ce qui suppose ce taux en vigueur
+          ; la CNSS applique tout le barème à cette date (Rétrospective financière
+          1990-2004, p. 8). Décision du 26/12/2026. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -1191,7 +1203,11 @@ _metadonnees:
           et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
           pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
           la réduction conventionnelle de deux points du paragraphe 2. La date retenue
-          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+          ici est le 1er octobre 1996, date inférée : l''article 2 de la loi applique
+          à cette date la réduction de deux points du taux prévu à l''article 41 (nouveau),
+          ce qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette
+          date (Rétrospective financière 1990-2004, p. 8). Décision du 26/12/2026.
+          Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
         title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
           1960 relative à l'organisation des régimes de sécurité sociale, article
           41 (nouveau)
@@ -1470,14 +1486,14 @@ cnss.fonds_special_employeur:
   - - 0
     - 0.005
 cnss.maladie_employeur:
-  '1997-02-04':
+  '1996-10-01':
   - - 0
     - 0.034306
   '2007-07-01':
   - - 0
     - 0.040006
 cnss.maladie_salarie:
-  '1997-02-04':
+  '1996-10-01':
   - - 0
     - 0.013194
   '2008-07-01':
@@ -1639,7 +1655,7 @@ rsna-pensions.pensions_total_employeur:
   '1994-01-01':
   - - 0
     - 0.071875
-  '1997-02-04':
+  '1996-10-01':
   - - 0
     - 0.070139
   '2003-01-01':
@@ -1664,7 +1680,7 @@ rsna-pensions.pensions_total_salarie:
   '1996-07-01':
   - - 0
     - 0.043125
-  '1997-02-04':
+  '1996-10-01':
   - - 0
     - 0.044861
   '2003-01-01':
