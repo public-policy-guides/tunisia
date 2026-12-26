@@ -5,7 +5,7 @@ pilote du parcours « Contribuer » (juriste + relecture de traduction fr → ar
 
 ## Fait (26/12)
 - Socle monté à 5a32036 (contient core#172, 2ad2012) ; `ppg-issue-templates --force` avec URL, dépôt et JO
-  explicites (sans eux, l'URL est déduite du nom du dossier : à corriger dans le socle ?) ; nouveau modèle
+  explicites (sans eux, l'URL était déduite du nom du dossier ; vérifié le 26/12 : core 309713d le corrige déjà — `contribute.repo_name` lit le remote `origin`, repris par `ppg-issue-templates` (`tickets.py`) — rien à signaler) ; nouveau modèle
   `traduction.yml` (PR #96). Les modèles du pays (config, erratum, document, forme) sont remplacés par
   ceux du socle ; `question-comptable.yml` reste propre au pays. Perte mineure : « en français et en
   arabe » dans le lien de config.yml.

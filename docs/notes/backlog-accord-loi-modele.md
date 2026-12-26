@@ -143,8 +143,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2024-48 lu par le juriste ; « code annexé » traduit, non imprimé tel quel) ; LF 2001-2005 relues seulement par filiation du code et catalogue
   (couche texte chiffrée) ; origine des tirets du 10 % ajoutés 1990-2016 et texte supprimant le tiret
   « exportation » (loi 2006-80 art. 5) ; pages LF 2019 art. 14/18 (4529/4531) non vues à l'image ; modèle :
-  minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée ; note
-  droit_commun.yaml « pages 3429-3431 » à revoir.
+  minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée .
+  **Lot du 26/12 (juriste, lecture à l'image)** : LF 2019 (loi 2018-56) art. 14 = p. 4528-4529 (et non 4529
+  seule), art. 18 = p. 4531 (effet 1/1/2021), art. 16 § 3 p. 4530 (minimum 0,2 %/0,1 %) ; LF 2025 (loi 2024-48)
+  art. 37 = p. 3430-3432 (§ 1 p. 3430-3431, § 2 40 % p. 3431, § 16 effet p. 3432) → notes du modèle corrigées
+  (openfisca-tunisia #596) et `is.yml` complété ; loi 2006-80 art. 5 § 1 (p. 4301) AJOUTE le tiret
+  « exportation » au 10 % (bénéfices dès 2008). Reports : texte qui RETIRE ce tiret (LF 2009-2018, art. 49 § I)
+  non trouvé ; éditions arabes des LF 2019 et 2025 non relues ; `jort_cache.db` sans pages pour 2018-56.
 - [x] **Dispositif TVA** (25/12 soir) : `dispositifs/tva.yml`, taux normal, réduit, intermédiaire, majoré
   1988-2018 lus au JORT ; accord 66/66 après openfisca-tunisia #589 (0.201.5 : entrée 2002 du taux
   intermédiaire, simple codification par la loi 2001-123, passée en note). Reliquat : fascicule 2001 (couche
@@ -158,14 +163,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   par le juriste le 25/12 nuit) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
   du nœud gouvernement/députés/gouverneurs. LF 2002 art. 85 (JORT 104/2001 p. 4260), 83-31 art. 3 (supplément
   5 % par semestre au-delà de 2 ans, p. 808) et 85-16 art. 3 d'origine (30/60/90 %, p. 376) vérifiés.
-- [ ] **Décisions tranchées par l'utilisateur (25/12 soir, « je suis tes recos »)** :
+- [x] **Décisions tranchées par l'utilisateur (25/12 soir, « je suis tes recos »)** — (1) remplacée par la décision 1A du 26/12 (lecture en points) ; (2) et (3) faits :
   (1) RSNA quote-part → **B**, lecture littérale (fraction × taux global), après relecture des décrets
   97-555 et de 2003 ; puis corriger le modèle et sortir le brouillon vers `dispositifs/` ;
   (2) crédit d'impôt en arabe → **B**, aligner le chapitre sur « الاعتماد الجبائي » (loi 87-48), après
   lecture de l'art. 27 de la LF 1983, éd. arabe ; (3) pensionnés CNRPS 1973 → **A**, garder 2 %.
   → (2) FAIT le 26/12 (LF 1983 art. 27-28, LF 1988 art. 29, LF 1989 art. 60 lus en arabe à l'OCR ; voir
   resolution-todo-irpp.md) ; (3) appliqué (rien à changer) ; (1) reste à faire.
-- [ ] **Dispositif cotisations (RSNA, pensions)** — décision 1 finalement A (26/12, après relecture) : le brouillon peut passer dans `dispositifs/` avec la lecture en points (valeurs du modèle), la lettre de l'art. 5 b exposée en note ; brouillon
+- [x] **Dispositif cotisations (RSNA, pensions)** (FAIT : tunisia #99, `dispositifs/rsna-pensions.yml`) — décision 1 finalement A (26/12, après relecture) : le brouillon peut passer dans `dispositifs/` avec la lecture en points (valeurs du modèle), la lettre de l'art. 5 b exposée en note ; brouillon
   `dispositifs/rsna-pensions.yml` (ex-brouillon, 26/12 ; 1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
   d'interprétation avec le modèle sur la quote-part (art. 5 b du décret 74-499) : le modèle la lit en points de
   salaire (partage 5/18 – 13/18), le texte en fraction × taux global ; écarts dès 1997 (employeur 7,0139 % contre
@@ -213,8 +218,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   loi 97-4 au **01/10/1996** (le modèle et le guide : 04/02/1997, publication) — l'art. 2 de la loi ne date que la
   réduction conventionnelle ; à trancher (texte d'abord ; la CNSS comme indice) ; (3) FAMILLE 1996-2002 : 4,10
   (2,9611/1,1389) imprimé par la CNSS, absent du modèle (qui ne commence qu'en 2003) ; (4) maladie 2003-2006 et
-  2007-2009 : tableaux non retrouvés (annuaires 2006-2009 à chercher ; annuaire 2006 : OCR infructueux) ;
-  ventilation de l'AS avant 2003 non imprimée.
+  2007-2009 : tableaux non retrouvés ; ventilation de l'AS avant 2003 non imprimée.
+  **26/12 : annuaire 2006 (fr, scan local `annuaire2006fr_scan.pdf`, PDF p. 162 = p. imprimée 123, page pivotée
+  de 90°, lue à l'image)** « Taux de cotisations patronales & ouvrières » 2006, régime général : PF 2,2111/0,8889,
+  AS 4,5139/1,7361 (6,25, non ventilées), pensions 7,7639/4,7361, ATMP 0,7222/0,2778, PST 0,2889/0,1111, FSE 0,5 ;
+  total 16/7,75 → taux de 2003 inchangés en 2006, conformes au modèle ; maladie/maternité/décès toujours non
+  ventilés. Annuaires 2007-2009 : introuvables en ligne (CDX Wayback de cnss.tn : seuls 2010, 2013, 2017) →
+  exemplaire papier à demander (comme la Rétrospective). Repère : l'OCR échoue si la page n'est pas redressée
+  (pages pivotées de 90° ou 180° dans ce scan).
 - [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
@@ -249,8 +260,15 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   inférence (aucun texte ne date le § 1) ; la protection sociale (loi 96-101) garde sa propre date (22/11/1996) ;
   (C) reporter aussi la réduction au 04/02/1997 — contraire à la lettre de l'art. 2 : écartée. **Recommandation :
   B** (modèle et guide, note « date inférée de l'art. 2 et de la pratique de la CNSS »). Ce qui ferait changer :
-  un texte d'application (décret 97-1645 sur les conditions de la réduction, circulaire) datant autrement le § 1,
-  ou la lecture des art. 39-42 de la loi 88-145 montrant un taux 13/5 déjà en vigueur avant 1996.
+  un texte d'application (décret 97-1645 sur les conditions de la réduction, circulaire) datant autrement le § 1.
+  Art. 39-42 de la loi 88-145 (LF 1989, JORT n° 87/1988 p. 1797-1798, OCR 250 dpi, lus le 26/12) : ils ne
+  touchent pas le taux global ; art. 39 « abattement des cotisations patronales de sécurité sociale égal à 2 % des
+  salaires déclarés » pour les employeurs des **industries manufacturières** assurant un régime contractuel
+  d'assurance maladie, effet au premier jour du trimestre suivant la demande ; art. 40 : leurs salariés perdent
+  les soins de la loi 60-30 ; art. 41 : prestations au moins égales ; art. 42 : décret d'application. La loi 97-4
+  (art. 3 les abroge) généralise donc à tous les secteurs un abattement qui existait depuis 1989. REPORT modèle :
+  `reduction_conventionnelle` ne commence qu'au 01/10/1996 ; l'abattement 1989-1996 (industries
+  manufacturières, sur option) n'est pas modélisé (variable de secteur absente ?).
 - [x] **CNSS citée dans le modèle ; AT 1995-1997 ; famille 1997-2002** (26/12, openfisca-tunisia #595 = 0.201.10) :
   les références du secteur privé ne pointent que vers le JORT (test `test_toutes_les_references_du_secteur_prive_
   pointent_vers_le_jort`) → Rétrospective et annuaires 2010/2013 cités dans la `documentation` (rang 2, confirmation)

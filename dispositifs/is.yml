@@ -299,7 +299,7 @@ parametres:
     datation: revenus
     type: valeur
     libelle: "Taux réduit de l'IS (art. 49 § I : artisanat, agriculture, pêche, coopératives…)"
-    champ: activités énumérées ; champ modifié en 2008 (exportation, loi 2006-80 art. 5), 2016 (loi 2015-53 art. 23), 2021 (loi 2018-56 art. 14) sans changement de taux
+    champ: activités énumérées ; champ modifié en 2008 (exportation — loi 2006-80 art. 5 § 1, ajout d'un tiret, JORT n° 101/2006 p. 4301, bénéfices dès le 1/1/2008), 2016 (loi 2015-53 art. 23), 2021 (loi 2018-56 art. 14, JORT n° 104/2018 p. 4528-4529, effet art. 18 p. 4531 ; grille écrasée par la loi 2020-46 avant d'entrer en vigueur) sans changement de taux
     unite: "%"
     chemin: impot_societes.taux.reduit
     etapes: {"1990": is-1990}
@@ -310,7 +310,7 @@ parametres:
     datation: revenus
     type: valeur
     libelle: Taux de 35 % maintenu pour des secteurs énumérés (art. 49 § I)
-    champ: taux général jusqu'en 2006, secteurs énumérés à partir de 2007 (loi 2006-80 art. 1er § 2), liste remaniée en 2021 (loi 2018-56 art. 14) et 2024 (loi 2024-48 art. 37 § 3-4)
+    champ: taux général jusqu'en 2006, secteurs énumérés à partir de 2007 (loi 2006-80 art. 1er § 2), liste remaniée en 2021 (loi 2018-56 art. 14, p. 4529, banques 1er tiret, assurances 4e ; dernière liste avant 2024) et 2024 (loi 2024-48 art. 37 § 3-4)
     unite: "%"
     chemin: impot_societes.taux.secteurs_35
     etapes: {"1990": is-1990}
