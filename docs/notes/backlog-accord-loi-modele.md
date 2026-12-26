@@ -248,7 +248,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   « taux » (intérêt : allocations familiales, 3 enfants, plafond 122 D, 1/1/1989). Décret 90-548 : pêcheurs
   (loi 81-6), 7,5/4,5/3 % par branche, hors RSNA (précédent de ventilation réglementaire seulement).
   Restent : OCR arabe de 94-28 (art. 15, 16, 91), 2004-71, 88-38, 90-548 ; loi 81-6 art. 30 ; décret 2007-1366.
-- [ ] **DÉCISION 5 TRANCHÉE le 26/12 : B** (tous les paliers de la loi 97-4 au 01/10/1996, modèle et guide ; À APPLIQUER : openfisca-tunisia rsna/* clés 1997-02-04 → 1996-10-01, notes « date inférée de l'art. 2 et de la pratique de la CNSS », tests ; guide : cnss.yml et rsna-pensions.yml, puis snapshots et accord) — (ancien libellé) date des taux de la loi 97-4** (RSNA : pensions, maladie, maternité,
+- [x] **DÉCISION 5 TRANCHÉE le 26/12 : B, APPLIQUÉE le 26/12** (tous les paliers de la loi 97-4 au 01/10/1996 : openfisca-tunisia #597 = 0.201.12, clés rsna/* 1997-02-04 → 1996-10-01, `official_journal_date` gardée, notes « date inférée », tests ; guide #103 : cnss.yml (cnss-1997) et rsna-pensions.yml (cot-1997, statut annonce → verifie), instantanés et tables avec 0.201.13 ; accord inchangé 135/137, 136/136, 129/131 ; besoin contributif « paie 1997 » levé) — (ancien libellé) date des taux de la loi 97-4** (RSNA : pensions, maladie, maternité,
   décès, famille, AT ; modèle et guide : 04/02/1997, publication ; CNSS : 01/10/1996). Faits : loi 97-4 art. 2, lu
   en français (JORT n° 10/1997 p. 155) et en arabe (Ja01097 p. 155, OCR 300 dpi, concordant : « تنطبق أحكام الفقرة
   الثانية من الفصل 41 … والخاصة بالتخفيض بنقطتين من نسبة الاشتراك المحمولة على كاهل المؤجر ابتداء من غرة أكتوبر
@@ -277,8 +277,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   pointent_vers_le_jort`) → Rétrospective et annuaires 2010/2013 cités dans la `documentation` (rang 2, confirmation)
   des branches famille, maternité, décès, AT, PST, pensions. AT : du 01/01/1995 à la loi 97-4, le point est partagé
   à la clé du taux global d'alors (15/20 : 0,75 / 0,25, imprimé par la CNSS), non à la clé 13/18 (application de la
-  décision 4A ; valeur changée). Famille : palier 1997-2002 ajouté (2,9611 / 1,1389), daté 04/02/1997 en attendant
-  la décision 5. Reports : famille et assurances sociales AVANT 1997 (la CNSS imprime PF 1974-1996 et le total AS
+  décision 4A ; valeur changée). Famille : palier 1997-2002 ajouté (2,9611 / 1,1389), daté 01/10/1996 depuis
+  la décision 5 (#597). Reports : famille et assurances sociales AVANT 1997 (la CNSS imprime PF 1974-1996 et le total AS
   4,6875 / 1,5625, que le modèle ne sait pas répartir en maladie/maternité/décès) ; art. 39-42 de la loi 88-145.
 - [x] **DÉCISION 1 TRANCHÉE le 26/12 : A** (lecture en points gardée ; motivation versée au modèle, openfisca-tunisia #594) — (ancien libellé : DÉCISION À REPRENDRE, RSNA quote-part) — fait nouveau du 26/12 : relecture faite (97-555 : seulement
   l'art. 9 ; 2003-1212 fr et ar : « 7,25/20e de la masse » / « 7,25 من 20 من جملة مساهمات ») → indécidable par les
@@ -304,3 +304,17 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   fiscalite/figdata/fig_commerce_exterieur_regime.*, fig_tva_rendement.csv,
   prestations_sociales/figdata/fig_pnafn_allocation.*, non suivis : site/fr/education/tn,
   fiscalite/figdata/fig_depenses_fiscales.*. Non touchés ; à rattacher à leur session ou à décider.
+
+## Transversal (26/12, priorités de l'auteur via roadmap)
+
+- [x] openfisca-tunisia #598 (0.201.13) : `tests/test_years.py` (gabarit du socle, conventions/tests-modeles.md :
+  1997, 2010, 2015, 2021, 2024, 2026 × 11 régimes). Le balayage 1990-2026 a trouvé et corrigé 3 plantages : IRPP
+  pour toute année < 2004 (`abattement_pour_salaire_minimum` absent avant la loi 2004-90), frais de crèche 1990-1994,
+  Amen social janvier-mai 2020. Import `AbstractSurveyScenario` → openfisca_policy.
+- [x] Branches fusionnées supprimées (47 distantes, 30 locales ; restent 23 locales non fusionnées, à l'accord).
+- [ ] ceq-tunisie : dossier de configuration ~/.config/openfisca-data-manager, ancien en repli (config.py l. 10 + doc), PR
+  sans urgence (openfisca-data-manager 7.8.0).
+- [ ] Contrôles de cote-divoire (consignes-controles.md), suite : bibliographie (22 pages sans clé @, surtout pages
+  de service), liens des registres, statuts « annonce », intégrité ~/data. ppg-verify-all du 26/12 : seul échec
+  « contribute » (corrigé dans #103) et pytest absent du venv du worktree (non pertinent).
+- Gelés (ralentissement des collectes) : lots juriste CNRPS, TVA, lot 3 IRPP, IS.
