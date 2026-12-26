@@ -460,3 +460,15 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     sous un index daté (alignement demandé à core, 27/12) ; fonction_publique 5 450 « no reference » (36 corps, aucun
     index référencé : douanes 538, affaires étrangères 320, ouvriers de l'État 250, corps administratif commun
     193…) et 3 034 dates (enseignants du primaire, surveillants généraux…) : lots du juriste par corps, à venir.
+    Les 3 034 dates se ramènent à 35 couples (corps, date) : lot 2 du juriste lancé le 27/12
+    (`docs/notes/tier-c/` à son retour).
+- [ ] DÉCISION (auteur ou modeliste, 27/12) — indemnités spécifiques à 0 « nominal » : 220 fichiers
+  `fonction_publique/**/indemnite_specifique_mensuelle.yaml` portent des 0 dont la documentation dit « aucune
+  indemnité spécifique n'est définie dans le régime indiciaire de ce corps […] les indemnités relèvent de décrets
+  séparés » ; ce sont l'essentiel des 5 450 « no reference ». Options : (A) les marquer D (indécidable/sans objet)
+  par une note dans le modèle, sans référence inventée ; + rapide, honnête, sort ces cas de C ; − un 0 reste dans le
+  modèle là où le droit verse peut-être une indemnité (décrets propres au corps) ; (B) chercher pour chaque corps
+  le décret de l'indemnité spécifique et remplacer les 0 par les vraies valeurs ; + exact ; − ~65 corps, des
+  semaines de juriste et des valeurs à saisir ; (C) retirer ces paramètres et laisser la variable sans indemnité ;
+  − change le modèle et ses formules. Recommandation : A maintenant, puis B corps par corps pour ceux que cite le
+  volume « rémunérations publiques » ; changerait si le volume affiche déjà ces indemnités comme nulles.
