@@ -455,3 +455,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (textile agents au mois : avenants 5 à 18, 1994-2026, JORT et page) ; l'audit ne compte pas cet héritage, d'où
     ~13 200 C. Proposé à core (intercom, 27/12) : couvrir une date par l'index ancêtre de même date, ou type B
     explicite. Attendre core avant de lancer un juriste sur ces grilles.
+    FAIT : core #243 (option 1, couverture par l'index ancêtre de même date) ; ppg-core monté ici. Décompte sur
+    openfisca-tunisia master (avec #601) : C 22 691 → 9 491. Restent : 951 « no reference » de marche_travail, tous
+    sous un index daté (alignement demandé à core, 27/12) ; fonction_publique 5 450 « no reference » (36 corps, aucun
+    index référencé : douanes 538, affaires étrangères 320, ouvriers de l'État 250, corps administratif commun
+    193…) et 3 034 dates (enseignants du primaire, surveillants généraux…) : lots du juriste par corps, à venir.
