@@ -377,6 +377,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Info (roadmap, 26/12) : règle commune des modèles — REVENUS = entrées de l'injecteur d'enquête ; IMPÔTS
     INDIRECTS = cadre CEQ (exemple openfisca-cote-d-ivoire 2.4.0, #123) ; à appliquer quand on touche à
     test_years ou aux revenus d'openfisca-tunisia, sans urgence.
+  - [ ] (27/12) Nettoyage des légendes mortes REPORTÉ au prochain rendu de ces volumes : toucher les modules purge
+    le gel de cinq volumes (dont fiscalité) pour du code qui ne s'affiche jamais.
+  - [ ] (27/12) Avant l'exception documentaire de S.1314 ci-dessous, arbitrer (comptable national) le libellé de base
+    de la série `ins-comptes-organismes-securite-sociale` : « base 1983 » pour les éditions 2001-2005 à 2013-2017,
+    alors que `pib-courant-par-base` met les mêmes éditions des comptes de la nation en base 1997 (1997-2017) et
+    n'a de PIB en base 1983 que jusqu'en 2009 : soit le tableau S1314 de ces éditions est resté en base 1983 (le
+    dire, et le PIB de même base manque pour 2010-2014), soit le libellé est faux dans tunisia-data.
   - [ ] Figure S.1314 des caisses (`s1314_organismes_2001_2025.py`, vue « solde_pib ») : le solde des comptes
     de l'INS est en base 1983 pour 2001-2014, le PIB retenu en base 1997 puis 2015 ; la légende le dit
     désormais. Mieux : appliquer l'exception documentaire (PIB de la même édition et de la même base que le
@@ -417,3 +424,24 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   (0.201.15), notes réduites au fascicule et aux mentions de la grille (le modèle exige une note « JORT n° » ; script
   /tmp/notes_b.py, suggestion d'intersection des notes remontée à core). 0.201.14 (#599, textile) publiée.
 - [ ] C (20 533 après #240, qui a reclassé en C les B douteux) : par domaine, en commençant par les paramètres cités par le guide (juriste, lots bornés).
+  - [x] Lot 1 (27/12) : les 65 paramètres en C hors grilles (énergie, accises, IRPP, CSS, cotisations maladie,
+    plafond SS, PNAFN, prix subventionnés, retraite ; 114 manques). Juriste en deux lots, résultats rejouables dans
+    `docs/notes/tier-c/` (CSV + script d'application). 42 références lues (sondage refait à l'image : décret
+    2007-1406 art. 10, JORT 49/2007 p. 2161 ; arrêtés du 19 mai 2020, JORT 45 p. 1097) et 16 dates conventionnelles
+    des prix subventionnés (tableau du ministère du Commerce déjà cité) appliquées : openfisca-tunisia #601
+    (0.201.16) ; C 22 749 → 22 691 (décompte de core main au 27/12 ; les 20 533 de f9317ae comptaient autrement).
+  - [ ] Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
+    alors qu'ils visent les déclarations de 2023, donc les revenus 2022, comme les taux de l'article 22 du DL 2022-79
+    (datés 2022-01-01) ; (b) CSS au taux de 35 % en 2019 : 3 points pour certaines entreprises (LF 2020 art. 39),
+    le modèle n'a que les 2 points des « autres sociétés » ; (c) PNAFN, allocation : paliers de juillet 2010 et
+    juillet 2011 dans le modèle, janvier et avril 2011 dans la série de la Banque mondiale (source secondaire) ; lire
+    les circulaires conjointes n° 12 et n° 3 du 27 mai 2011 ; (d) RSA, période de remplacement de 10 ans : l'art. 50
+    de la loi 81-6 dirait 3 ou 5 ans (OCR non concluant, à relire à l'image).
+  - [ ] Restes du lot 1 (indécidables et probables, détail dans les CSV) : FTE électricité et gaz, accises de la LF
+    2024, tarif STEG 2014, forfaits BIC, plafond SS de 6 SMIG (loi 60-30 non lue), plafond logement 200 000 D en
+    2016, abattement pensions (loi 2025-17 art. 56 : JORT 2025 absent du corpus local), `smig_ext`, RSA pension
+    minimale, mères de 3 enfants avant 1989, prix du pain 1980-1983 (null conventionnel), farine 0,0 en 2025
+    (marqueur de donnée manquante ?), dates réelles des hausses sucre/lait/semoule 2020-2022.
+  - [ ] Lots suivants : grilles `marche_travail` (14 151, conventions collectives) et `fonction_publique` (8 484),
+    par sous-dossier ; le plus souvent des dates de valeur sans entrée datée dans une référence déjà citée : faire
+    d'abord trancher par core si une règle « même avenant, toutes les dates qu'il fixe » peut passer en B.
