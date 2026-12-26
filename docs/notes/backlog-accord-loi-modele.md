@@ -234,6 +234,31 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   « taux » (intérêt : allocations familiales, 3 enfants, plafond 122 D, 1/1/1989). Décret 90-548 : pêcheurs
   (loi 81-6), 7,5/4,5/3 % par branche, hors RSNA (précédent de ventilation réglementaire seulement).
   Restent : OCR arabe de 94-28 (art. 15, 16, 91), 2004-71, 88-38, 90-548 ; loi 81-6 art. 30 ; décret 2007-1366.
+- [ ] **DÉCISION 5 À PRENDRE (26/12) — date des taux de la loi 97-4** (RSNA : pensions, maladie, maternité,
+  décès, famille, AT ; modèle et guide : 04/02/1997, publication ; CNSS : 01/10/1996). Faits : loi 97-4 art. 2, lu
+  en français (JORT n° 10/1997 p. 155) et en arabe (Ja01097 p. 155, OCR 300 dpi, concordant : « تنطبق أحكام الفقرة
+  الثانية من الفصل 41 … والخاصة بالتخفيض بنقطتين من نسبة الاشتراك المحمولة على كاهل المؤجر ابتداء من غرة أكتوبر
+  1996 ») : seule la réduction conventionnelle de deux points (§ 2) est datée, au 01/10/1996 ; aucune date pour
+  les 13/5 du § 1. Art. 3 : abroge les art. 39 à 42 de la loi 88-145 (LF 1989 ; non lus). La CNSS (Rétrospective
+  p. 8) applique tout le barème « à partir du 01.10.96 ». Le modèle date déjà la réduction au 01/10/1996
+  (`reduction_conventionnelle.yaml`) : d'octobre 1996 à février 1997 il retranche donc deux points d'un taux de
+  13 % qu'il n'applique pas encore (test `reduction_conventionnelle.yaml`, période 1996-10). Options : (A) garder
+  le 04/02/1997 — date certaine, aucune inférence ; incohérence interne d'oct. 1996 à fév. 1997 ; (B) tous les
+  paliers de la loi 97-4 au 01/10/1996 — la réduction « du taux de cotisation prévu au présent article »
+  présuppose ce taux à la date où elle joue, concorde avec la CNSS et supprime l'incohérence ; mais c'est une
+  inférence (aucun texte ne date le § 1) ; la protection sociale (loi 96-101) garde sa propre date (22/11/1996) ;
+  (C) reporter aussi la réduction au 04/02/1997 — contraire à la lettre de l'art. 2 : écartée. **Recommandation :
+  B** (modèle et guide, note « date inférée de l'art. 2 et de la pratique de la CNSS »). Ce qui ferait changer :
+  un texte d'application (décret 97-1645 sur les conditions de la réduction, circulaire) datant autrement le § 1,
+  ou la lecture des art. 39-42 de la loi 88-145 montrant un taux 13/5 déjà en vigueur avant 1996.
+- [x] **CNSS citée dans le modèle ; AT 1995-1997 ; famille 1997-2002** (26/12, openfisca-tunisia #595 = 0.201.10) :
+  les références du secteur privé ne pointent que vers le JORT (test `test_toutes_les_references_du_secteur_prive_
+  pointent_vers_le_jort`) → Rétrospective et annuaires 2010/2013 cités dans la `documentation` (rang 2, confirmation)
+  des branches famille, maternité, décès, AT, PST, pensions. AT : du 01/01/1995 à la loi 97-4, le point est partagé
+  à la clé du taux global d'alors (15/20 : 0,75 / 0,25, imprimé par la CNSS), non à la clé 13/18 (application de la
+  décision 4A ; valeur changée). Famille : palier 1997-2002 ajouté (2,9611 / 1,1389), daté 04/02/1997 en attendant
+  la décision 5. Reports : famille et assurances sociales AVANT 1997 (la CNSS imprime PF 1974-1996 et le total AS
+  4,6875 / 1,5625, que le modèle ne sait pas répartir en maladie/maternité/décès) ; art. 39-42 de la loi 88-145.
 - [x] **DÉCISION 1 TRANCHÉE le 26/12 : A** (lecture en points gardée ; motivation versée au modèle, openfisca-tunisia #594) — (ancien libellé : DÉCISION À REPRENDRE, RSNA quote-part) — fait nouveau du 26/12 : relecture faite (97-555 : seulement
   l'art. 9 ; 2003-1212 fr et ar : « 7,25/20e de la masse » / « 7,25 من 20 من جملة مساهمات ») → indécidable par les
   textes, lecture littérale seule appuyée sur un texte. MAIS les autres branches sont fixées EN POINTS de salaire
