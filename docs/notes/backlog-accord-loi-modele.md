@@ -377,6 +377,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Info (roadmap, 26/12) : règle commune des modèles — REVENUS = entrées de l'injecteur d'enquête ; IMPÔTS
     INDIRECTS = cadre CEQ (exemple openfisca-cote-d-ivoire 2.4.0, #123) ; à appliquer quand on touche à
     test_years ou aux revenus d'openfisca-tunisia, sans urgence.
+  - [ ] (27/12) Nettoyage des légendes mortes REPORTÉ au prochain rendu de ces volumes : toucher les modules purge
+    le gel de cinq volumes (dont fiscalité) pour du code qui ne s'affiche jamais.
+  - [ ] (27/12) Avant l'exception documentaire de S.1314 ci-dessous, arbitrer (comptable national) le libellé de base
+    de la série `ins-comptes-organismes-securite-sociale` : « base 1983 » pour les éditions 2001-2005 à 2013-2017,
+    alors que `pib-courant-par-base` met les mêmes éditions des comptes de la nation en base 1997 (1997-2017) et
+    n'a de PIB en base 1983 que jusqu'en 2009 : soit le tableau S1314 de ces éditions est resté en base 1983 (le
+    dire, et le PIB de même base manque pour 2010-2014), soit le libellé est faux dans tunisia-data.
   - [ ] Figure S.1314 des caisses (`s1314_organismes_2001_2025.py`, vue « solde_pib ») : le solde des comptes
     de l'INS est en base 1983 pour 2001-2014, le PIB retenu en base 1997 puis 2015 ; la légende le dit
     désormais. Mieux : appliquer l'exception documentaire (PIB de la même édition et de la même base que le
@@ -387,6 +394,12 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (à faire relire par le terminologue). Reste : d'autres caveats du catalogue portent des noms de colonnes entre
     accents graves (compensation-prevu-realise, energie-*, etc.) : la recette les refusera dès qu'une page les
     affichera ; règle à tenir dans tunisia-data : un caveat est lu par le public.
+    Lot 2 FAIT (27/12, tunisia-data #202) : 65 séries réécrites (contrôle : aucun chiffre perdu, un seul rétabli à
+    la main ; renvois docs/… retirés quand la série a une fiche ; accents graves retirés aussi de perimetre et
+    unite). RESTENT 57 séries : conventions collectives (grilles), CNSS (pyramides, rétrospective, résultat,
+    produits-charges), BCT (balance des paiements 1964-1996, résumé budgétaire), finances locales (CPSCL, BM,
+    interieur-article), entreprises publiques et STEG, commerce extérieur par régime, protectorat, smig-smag,
+    smig-48h, gbo-avantages, dette-exterieure-echeancier-creanciers, education-boursiers, finances-publiques-indicateurs.
   - [ ] tunisia-data : `irpp_sur_pib_pct` reste sur le PIB du ministère (aucun lecteur dans les repères).
   - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
     avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
@@ -417,3 +430,56 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   (0.201.15), notes réduites au fascicule et aux mentions de la grille (le modèle exige une note « JORT n° » ; script
   /tmp/notes_b.py, suggestion d'intersection des notes remontée à core). 0.201.14 (#599, textile) publiée.
 - [ ] C (20 533 après #240, qui a reclassé en C les B douteux) : par domaine, en commençant par les paramètres cités par le guide (juriste, lots bornés).
+  - [x] Lot 1 (27/12) : les 65 paramètres en C hors grilles (énergie, accises, IRPP, CSS, cotisations maladie,
+    plafond SS, PNAFN, prix subventionnés, retraite ; 114 manques). Juriste en deux lots, résultats rejouables dans
+    `docs/notes/tier-c/` (CSV + script d'application). 42 références lues (sondage refait à l'image : décret
+    2007-1406 art. 10, JORT 49/2007 p. 2161 ; arrêtés du 19 mai 2020, JORT 45 p. 1097) et 16 dates conventionnelles
+    des prix subventionnés (tableau du ministère du Commerce déjà cité) appliquées : openfisca-tunisia #601
+    (0.201.16) ; C 22 749 → 22 691 (décompte de core main au 27/12 ; les 20 533 de f9317ae comptaient autrement).
+  - [ ] Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
+    alors qu'ils visent les déclarations de 2023, donc les revenus 2022, comme les taux de l'article 22 du DL 2022-79
+    (datés 2022-01-01) ; (b) CSS au taux de 35 % en 2019 : 3 points pour certaines entreprises (LF 2020 art. 39),
+    le modèle n'a que les 2 points des « autres sociétés » ; (c) PNAFN, allocation : paliers de juillet 2010 et
+    juillet 2011 dans le modèle, janvier et avril 2011 dans la série de la Banque mondiale (source secondaire) ; lire
+    les circulaires conjointes n° 12 et n° 3 du 27 mai 2011 ; (d) RSA, période de remplacement de 10 ans : l'art. 50
+    de la loi 81-6 dirait 3 ou 5 ans (OCR non concluant, à relire à l'image).
+  - [ ] Restes du lot 1 (indécidables et probables, détail dans les CSV) : FTE électricité et gaz, accises de la LF
+    2024, tarif STEG 2014, forfaits BIC, plafond SS de 6 SMIG (loi 60-30 non lue), plafond logement 200 000 D en
+    2016, abattement pensions (loi 2025-17 art. 56 : JORT 2025 absent du corpus local), `smig_ext`, RSA pension
+    minimale, mères de 3 enfants avant 1989, prix du pain 1980-1983 (null conventionnel), farine 0,0 en 2025
+    (marqueur de donnée manquante ?), dates réelles des hausses sucre/lait/semoule 2020-2022.
+  - [ ] Lots suivants : grilles `marche_travail` (14 151, conventions collectives) et `fonction_publique` (8 484),
+    par sous-dossier ; le plus souvent des dates de valeur sans entrée datée dans une référence déjà citée : faire
+    d'abord trancher par core si une règle « même avenant, toutes les dates qu'il fixe » peut passer en B.
+    Constat (27/12) : chaque grille porte dans son `index.yaml` une référence DATÉE à chacune de ses dates
+    (textile agents au mois : avenants 5 à 18, 1994-2026, JORT et page) ; l'audit ne compte pas cet héritage, d'où
+    ~13 200 C. Proposé à core (intercom, 27/12) : couvrir une date par l'index ancêtre de même date, ou type B
+    explicite. Attendre core avant de lancer un juriste sur ces grilles.
+    FAIT : core #243 (option 1, couverture par l'index ancêtre de même date) ; ppg-core monté ici. Décompte sur
+    openfisca-tunisia master (avec #601) : C 22 691 → 9 491. Restent : 951 « no reference » de marche_travail, tous
+    sous un index daté (alignement demandé à core, 27/12) ; fonction_publique 5 450 « no reference » (36 corps, aucun
+    index référencé : douanes 538, affaires étrangères 320, ouvriers de l'État 250, corps administratif commun
+    193…) et 3 034 dates (enseignants du primaire, surveillants généraux…) : lots du juriste par corps, à venir.
+    Les 3 034 dates se ramènent à 35 couples (corps, date) : lot 2 du juriste lancé le 27/12
+    (`docs/notes/tier-c/` à son retour).
+    RENDU (27/12, `docs/notes/tier-c/lot2-resultats.csv`) : 30 probables, 3 écarts, 2 indécidables, 0 vérifié.
+    27 des 30 probables sont des ISM à 0 en début de série, datées par un décret de CONCORDANCE qui ne fixe aucune
+    indemnité : les citer comme référence du 0 serait faux ; leur sort suit la DÉCISION « 0 nominal » ci-dessous
+    (ne pas relancer de juriste pour « lire les valeurs » de ces 27). Les 3 écarts contredisent le 0 par des valeurs
+    lues : affaires culturelles (2019-433, JORT 41/2019 p. 1518 : 708,375 → 795 en 4 tranches 2019-2022),
+    animateurs culturels (2012-3084, JORT 98/2012 p. 3215-3217 : 424,5 à 682), surveillants généraux (2013-2524,
+    JORT 51/2013 p. 1982-1983 : 573 à 717) → correction du modèle (modeliste, 0.201.17). Restent à lire : 3
+    `traitement_de_base` (grille de niveaux du décret 2007-268, JORT 14/2007 p. 500-503) et 2 indécidables
+    (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
+    Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
+    faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
+- [ ] DÉCISION (auteur ou modeliste, 27/12) — indemnités spécifiques à 0 « nominal » : 220 fichiers
+  `fonction_publique/**/indemnite_specifique_mensuelle.yaml` portent des 0 dont la documentation dit « aucune
+  indemnité spécifique n'est définie dans le régime indiciaire de ce corps […] les indemnités relèvent de décrets
+  séparés » ; ce sont l'essentiel des 5 450 « no reference ». Options : (A) les marquer D (indécidable/sans objet)
+  par une note dans le modèle, sans référence inventée ; + rapide, honnête, sort ces cas de C ; − un 0 reste dans le
+  modèle là où le droit verse peut-être une indemnité (décrets propres au corps) ; (B) chercher pour chaque corps
+  le décret de l'indemnité spécifique et remplacer les 0 par les vraies valeurs ; + exact ; − ~65 corps, des
+  semaines de juriste et des valeurs à saisir ; (C) retirer ces paramètres et laisser la variable sans indemnité ;
+  − change le modèle et ses formules. Recommandation : A maintenant, puis B corps par corps pour ceux que cite le
+  volume « rémunérations publiques » ; changerait si le volume affiche déjà ces indemnités comme nulles.
