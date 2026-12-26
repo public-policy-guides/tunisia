@@ -520,7 +520,11 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   minimale).
   Lot 3 du juriste (27/12, `docs/notes/tier-c/lot3-resultats.csv`, 9 corps, partiel) : 3 vérifiés, 5 écarts,
   4 probables, 3 indécidables. Application des vérifiés (bibliothèques 2019-436 en 4 paliers, sport 2009-2972,
-  géologues 2000-1440, administrateur général de classe supérieure 2021-59) : modeliste, 0.201.21. Restent : les 0
+  géologues 2000-1440, administrateur général de classe supérieure 2021-59) : openfisca-tunisia #606 (0.201.21,
+  30 fichiers). Relecture à l'image : géologue général 586 (et non 386, erreur d'OCR du juriste ; le modèle était
+  juste) ; divisionnaire 398 (art. 7, p. 1631) référencé. Reports : AGCS, modèle au 28/02/2020, texte « à partir du
+  25 février 2020 » (date à arbitrer) ; sport et géologues, clauses d'effet non lues (dates du modèle = dates des
+  décrets). Restent : les 0
   sont FAUX pour corps administratif commun (indemnité de gestion et d'exécution, décret 82-505, depuis 1982 ; IGE A1
   au 01/08/2006 : 689,5 / 650 / 611), surveillance socio-éducative (ISP depuis le décret 85-707 ; textes 2002-329,
   2003-2233, 2016-44 non lus ; le modèle cite à tort 2013-2527), primaire (ISP depuis 82-1687, 84-26 ; 2003-2431 non
