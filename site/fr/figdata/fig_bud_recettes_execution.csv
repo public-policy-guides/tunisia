@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
 # séries (tunisia_data) : budget-recettes-vote-realise, denominateurs-depenses-etat-pib
 # sources (citation) : @minfin-recettes-fiscales; @minfin-recettes-non-fiscales-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
 # fiches : sources/jort-lois-de-finances-fonds-credits.md
-# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
 # note : Les recettes de l'État, votées et réalisées : en % du PIB, puis l'écart du réalisé au voté, totales, fiscales et non fiscales, 2014-2025
 annee,etat,recettes_fiscales_MDT,recettes_non_fiscales_MDT,recettes_totales_MDT,pib_MDT,base_pib,recettes_totales_pct_pib
 2012,realise,14864.6,3623.8,18488.4,,,
@@ -39,6 +39,6 @@ annee,etat,recettes_fiscales_MDT,recettes_non_fiscales_MDT,recettes_totales_MDT,
 2023,realise,38037.2,5458.4,43495.6,149793.6,base 2015,29.04
 2024,LF,44050.0,5310.0,49360.0,159852.7,base 2015,30.88
 2024,realise,41723.9,5590.1,47314.0,159852.7,base 2015,29.6
-2025,LF,45249.0,4979.0,50228.0,172614.0,non rattachée (valeur propre au ministère),29.1
-2025,realise,44749.8,5158.3,49908.1,172614.0,non rattachée (valeur propre au ministère),28.91
+2025,LF,45249.0,4979.0,50228.0,171642.1,base 2015,29.26
+2025,realise,44749.8,5158.3,49908.1,171642.1,base 2015,29.08
 2026,LF,47773.0,4987.0,52760.0,,,

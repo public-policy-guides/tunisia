@@ -53,31 +53,38 @@
   unite_ar: '% من الناتج المحلي الإجمالي / % من النفقات (قيم جارية)'
   perimetre_ar: كتلة الأجور = ميزانية الدولة (الأجور العمومية)، باستثناء المنشآت العمومية
   base_pib: 1983 / 1997 / 2015 (colonne base_pib)
-  caveats: 'LE PIB N''EST PAS D''UNE SEULE BASE SUR 1990-2025. De 2010 à 2024 : PIB
-    de l''INS en base 2015 (rétropolé par l''INS pour 2010-2014), une seule base.
-    Avant 2010 et en 2025 : PIB du ministère des Finances, dont la base change — base
-    1983 jusqu''en 1996 (présumée avant 1992), base 1997 en 1997-2001 et 2005-2009,
-    valeurs propres au ministère en 2002-2004 et 2025. RUPTURES DE SÉRIE, marquées
-    par la colonne `rupture` : 1997 (base 1983 → base 1997, niveau + 9,8 %), 2002
-    et 2005 (valeurs non rattachées, puis retour à la base 1997), 2010 (base 1997
-    → base 2015, niveau + 4,9 %), 2025. Tracer la part du PIB par segments (`segment_pib`),
-    jamais d''un trait continu ; ne pas comparer les niveaux de part et d''autre d''une
-    rupture. Bases ni chaînées ni raccordées. VALEURS CHANGÉES EN OCTOBRE 2026 : 2012-2014
-    (le fichier portait la base 1997) : 12,30 → 11,71 % ; 12,79 → 12,15 % ; 13,03
-    → 12,35 % ; 2023-2024 (dernière édition des Comptes de la nation) : 14,49 → 14,48
-    % ; 13,94 → 13,93 %. LA PART DANS LES DÉPENSES DE L''ÉTAT NE DÉPEND D''AUCUNE
-    BASE : c''est la mesure homogène sur 1990-2025. Voir docs/hypotheses-series-masse-salariale.md.'
-  caveats_ar: 'الناتج المحلي الإجمالي المعتمد ليس على أساس واحد على 1990-2025. من
-    2010 إلى 2024: ناتج المعهد الوطني للإحصاء على أساس 2015 (معاد الاحتساب من المعهد
-    لسنوات 2010-2014)، أساس واحد. قبل 2010 وفي 2025: ناتج وزارة المالية الذي يتغيّر
-    أساسه — أساس 1983 إلى غاية 1996 (مفترض قبل 1992)، أساس 1997 في 1997-2001 و2005-2009،
-    قيم خاصة بالوزارة في 2002-2004 و2025. انقطاعات في السلسلة يبيّنها العمود rupture:
-    1997 (من أساس 1983 إلى أساس 1997، المستوى + 9,8 %)، 2002 و2005، 2010 (من أساس
-    1997 إلى أساس 2015، المستوى + 4,9 %)، 2025. تُرسم النسبة إلى الناتج مقطعًا مقطعًا
-    لا بخط متصل، ولا تُقارن المستويات على جانبي انقطاع. الأسس غير موصولة. قيم تغيّرت
-    في أكتوبر 2026: 2012-2014: 12,30 ← 11,71 % ؛ 12,79 ← 12,15 % ؛ 13,03 ← 12,35 %
-    ؛ 2023-2024: 14,49 ← 14,48 % ؛ 13,94 ← 13,93 %. أما الحصة من نفقات الدولة فلا
-    تتعلق بأي أساس: هي القياس المتجانس على 1990-2025.'
+  caveats: 'LE PIB N''EST PAS D''UNE SEULE BASE SUR 1990-2025 : chaque année prend
+    la base de l''INS la plus récente qui la couvre, rétropolation comprise (Q87 a,
+    décision de l''auteur du 26/12/2026) — base 2015 de 2010 à 2025 (rétropolée par
+    l''INS pour 2010-2014), base 1997 de 1997 à 2009 (rétropolée pour 1997-2004),
+    base 1983 de 1992 à 1996 ; 1990-1991 : PIB du ministère des Finances, base 1983
+    présumée. RUPTURES DE SÉRIE, marquées dans les données : 1997 (base 1983 → base
+    1997, niveau + 9,8 %), 2010 (base 1997 → base 2015, niveau + 4,9 %) ; changement
+    de source sans changement de base connu en 1992. Tracer la part du PIB par segments
+    (années consécutives d''une même base), jamais d''un trait continu ; ne pas comparer
+    les niveaux de part et d''autre d''une rupture. Bases ni chaînées ni raccordées,
+    aucun coefficient. VALEURS CHANGÉES EN DÉCEMBRE 2026 (Q87 a : PIB de l''INS au
+    lieu du PIB du ministère) : 2002-2004 (valeurs propres au ministère remplacées
+    par la base 1997) : 11,47 → 11,20 % ; 11,46 → 11,22 % ; 11,31 → 10,95 % ; 2009
+    : 10,70 → 10,73 % ; 2025 : 13,48 → 13,56 %. VALEURS CHANGÉES EN OCTOBRE 2026 :
+    2012-2014 (le fichier portait la base 1997) : 12,30 → 11,71 % ; 12,79 → 12,15
+    % ; 13,03 → 12,35 % ; 2023-2024 (dernière édition des Comptes de la nation) :
+    14,49 → 14,48 % ; 13,94 → 13,93 %. LA PART DANS LES DÉPENSES DE L''ÉTAT NE DÉPEND
+    D''AUCUNE BASE : c''est la mesure homogène sur 1990-2025.'
+  caveats_ar: 'الناتج المحلي الإجمالي ليس على أساس واحد على 1990-2025: تأخذ كل سنة
+    أحدث أساس للمعهد الوطني للإحصاء يغطّيها، بما في ذلك إعادة الاحتساب (Q87 a، قرار
+    المؤلف بتاريخ 26/12/2026) — أساس 2015 من 2010 إلى 2025 (معاد الاحتساب من المعهد
+    لسنوات 2010-2014)، أساس 1997 من 1997 إلى 2009 (معاد الاحتساب لسنوات 1997-2004)،
+    أساس 1983 من 1992 إلى 1996؛ 1990-1991: ناتج وزارة المالية، أساس 1983 مفترض. انقطاعات
+    في السلسلة مبيّنة في البيانات: 1997 (من أساس 1983 إلى أساس 1997، المستوى + 9,8
+    %)، 2010 (من أساس 1997 إلى أساس 2015، المستوى + 4,9 %)؛ تغيّر المصدر في 1992 دون
+    تغيّر معروف للأساس. تُرسم النسبة إلى الناتج مقطعًا مقطعًا لا بخط متصل، ولا تُقارن
+    المستويات على جانبي انقطاع. الأسس غير موصولة. قيم تغيّرت في ديسمبر 2026 (ناتج
+    المعهد بدل ناتج الوزارة): 2002-2004: 11,47 ← 11,20 % ؛ 11,46 ← 11,22 % ؛ 11,31
+    ← 10,95 % ؛ 2009: 10,70 ← 10,73 % ؛ 2025: 13,48 ← 13,56 %. قيم تغيّرت في أكتوبر
+    2026: 2012-2014: 12,30 ← 11,71 % ؛ 12,79 ← 12,15 % ؛ 13,03 ← 12,35 % ؛ 2023-2024:
+    14,49 ← 14,48 % ؛ 13,94 ← 13,93 %. أما الحصة من نفقات الدولة فلا تتعلق بأي أساس:
+    هي القياس المتجانس على 1990-2025.'
   fiche: sources/minfinances-indicateurs.md
 - id: masse-salariale-reconciliation
   titre: 'Réconciliation masse salariale/PIB : base 2015 vs base 2010 (FMI/BM)'
@@ -166,7 +173,19 @@
   unite_ar: بملايين الدنانير (أسعار جارية) ونسب مئوية
   perimetre_ar: المداخيل الجبائية للدولة؛ الناتج المحلي الإجمالي مستنتج من عجز الميزانية
     المنشور بالدينار وبنقاط من الناتج
-  caveats: sources/minfinances-recettes-fiscales.md
+  caveats: 'LE PIB DU MINISTÈRE DES FINANCES N''EST PAS D''UNE SEULE BASE : base 1983
+    jusqu''en 1996 (présumée avant 1992), base 1997 en 1997-2001 et 2005-2009, valeurs
+    propres au ministère en 2002-2004 et 2025, base 2015 de l''INS de 2010 à 2024
+    (rétropolée par l''INS pour 2010-2014). RUPTURES DE SÉRIE, marquées dans les données
+    : 1997 (niveau + 9,8 %), 2002, 2005, 2010 (niveau + 4,9 %), 2025. Tracer toute
+    part du PIB par segments (années consécutives d''une même base), jamais d''un
+    trait continu. Le second PIB de la série, dit « des Comptes de la nation », est
+    celui de la série de la masse salariale : il n''est celui des Comptes de la nation
+    que pour 2010-2024, et ses valeurs ont changé en octobre 2026 : 2012-2014 (base
+    1997 → base 2015 rétropolée : 70 354,4 → 73 895,4 ; 75 144,1 → 79 096,6 ; 80 865,5
+    → 85 345,7) et 2023-2024 (dernière édition des Comptes de la nation : 149 733,8
+    → 149 793,6 ; 159 760,6 → 159 852,7) ; il est égal au PIB du ministère de 1990
+    à 2025, sauf 2023-2024 où le ministère garde l''édition 2020-2024.'
   fiche: sources/minfinances-recettes-fiscales.md
 - id: recettes-fiscales-composition
   titre: Composition des recettes fiscales de l'État, 1986-2025
@@ -2229,25 +2248,27 @@
     et dans les dépenses de fonctionnement (familles budgétaires de l''État, 1986-2025),
     dans le PIB (PIB du ministère des Finances 1986-2025, Banque mondiale avant 1986)
     ; chaque ligne dit la base de son PIB et les changements de champ à marquer'
-  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : la part du PIB se trace par
-    segments (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025), jamais d''un trait
-    continu ni en regroupant les années d''une même base ; de 2010 à 2024 le PIB est
-    celui de l''INS en base 2015 (rétropolé pour 2010-2014), avant 2010 et en 2025
-    celui du ministère des Finances, avant 1986 celui de la Banque mondiale ; les
-    ruptures portent les mêmes libellés que pour la masse salariale publique ; les
-    bases se comparent entre elles sur les ratios de la compensation. Les familles
-    de sources ne se raccordent pas, et le budgétaire reste séparé des rapports extérieurs.
-    Dépenses de l''État hors service de la dette. Carburants : périmètre élargi en
-    2015, la baisse de 2015 tenant au prix du baril. 2025 et 2026 sont des lois de
-    finances.'
+  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : tracer la part du PIB par
+    segments (ruptures en 1986, 1992, 1997 et 2010), jamais d''un trait continu ni
+    en regroupant les années d''une même base ; chaque année prend la base de l''INS
+    la plus récente qui la couvre (Q87 a, 26/12/2026 : base 2015 en 2010-2025, rétropolée
+    pour 2010-2014 ; base 1997 en 1997-2009 ; base 1983 en 1992-1996), le PIB du ministère
+    des Finances en 1986-1991 (base 1983 présumée), celui de la Banque mondiale avant
+    1986 ; les ruptures portent les mêmes libellés que la série de la masse salariale
+    ; pour comparer les bases entre elles, voir la série des parts de la compensation
+    calculées dans chaque base. Les familles de sources ne se raccordent pas, et la
+    nature de la source sépare le budgétaire des rapports extérieurs. Dépenses de
+    l''État hors service de la dette. Carburants : périmètre élargi en 2015 (rupture
+    marquée), la baisse de 2015 tenant au prix du baril. 2025 et 2026 sont des lois
+    de finances.'
   titre_ar: 'نفقات الدعم حسب الباب: المبلغ والحصة من نفقات الدولة ومن الناتج المحلي
     الإجمالي، 1971-2026'
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
   perimetre_ar: 'القيم المعتمدة من سلسلة compensation-depense، سطر لكلّ سنة وصنف وباب،
     مع المصدر والصفحة والحالة، وثلاث حصص محسوبة: من نفقات الدولة دون خدمة الدين، من
     نفقات التصرّف، ومن الناتج المحلي الإجمالي'
-  caveats_ar: 'ناتج واحد لكلّ سنة يتغيّر أساسه: تُرسم الحصة بمقاطع حسب سنة الأساس
-    (انقطاعات في 1997 و2010 و2015). لا تُربط الأصناف فيما بينها. سنتا 2025 و2026 قانونا
+  caveats_ar: 'ناتج واحد لكلّ سنة يتغيّر أساسه: تُرسم الحصة مقطعًا مقطعًا (انقطاعات
+    في 1986 و1992 و1997 و2010). لا تُربط الأصناف فيما بينها. سنتا 2025 و2026 قانونا
     مالية.'
   fiche: docs/compensation-depense-par-poste.md
   _amont_titre: 'Dépense de compensation par poste : niveau, part des dépenses de
@@ -2402,10 +2423,10 @@
     du compte de la Caisse selon le ministère des Finances (2009-2011), en regard
     de la dépense budgétaire totale ; taux de couverture, part des dépenses de l'État
     hors service de la dette (depuis 1986) et part du PIB, calculés
-  caveats: 'Deux familles et deux dépenses en regard (colonnes `famille`, `famille_depense`)
-    : ne pas les relier. Trous en 1987-1990, 1997 et 2000-2008. PIB retenu, par segments
-    de `segment_pib` ; Banque mondiale en 1984-1985. Valeurs 2009-2011 : libellé arabe
-    non vérifié sur la page imprimée. Voir docs/compensation-depense-par-poste.md.'
+  caveats: 'Deux familles de sources et deux dépenses en regard : ne pas les relier.
+    Trous en 1987-1990, 1997 et 2000-2008. PIB retenu, tracé par segments (années
+    consécutives d''une même base) ; Banque mondiale en 1984-1985. Valeurs 2009-2011
+    : libellé arabe non relu à l''image.'
   titre_ar: الموارد الذاتية للصندوق العام للتعويض مقابل النفقات، 1984-2011
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
   perimetre_ar: الموارد الذاتية للصندوق حسب البنك المركزي (1984-1986، 1991-1996، 1998-1999)
@@ -4078,13 +4099,15 @@
     du classeur du ministère des Finances, 1986-2025 ; vide avant) ; PIB retenu avec
     sa source, sa base, son segment, sa rétropolation et la rupture à signaler — les
     mêmes dénominateurs que compensation-parts, repris de build_compensation.py'
-  caveats: 'LE PIB N''EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997,
-    2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 :
-    PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du
-    ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre
-    au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l''INS.
-    Les dépenses de l''État sont des RÉALISATIONS : rapportée à elles, une prévision
-    de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE
+  caveats: 'LE PIB N''EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992,
+    1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque
+    mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances,
+    base 1983 PRÉSUMÉE ; ensuite, base de l''INS la plus récente qui couvre l''année
+    (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée
+    pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu''au
+    26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les
+    dépenses de l''État sont des RÉALISATIONS : rapportée à elles, une prévision de
+    loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE
     DE L''ÉTAT AVANT 1986.'
   titre_ar: 'المقامات: نفقات الدولة دون خدمة الدين (إنجازات) والناتج المحلي الإجمالي
     المعتمد، سنة بسنة، 1984-2025'
@@ -4092,8 +4115,7 @@
   perimetre_ar: 'سطر لكلّ سنة: نفقات الدولة دون خدمة الدين (إنجازات جدول وزارة المالية،
     1986-2025) والناتج المحلي الإجمالي المعتمد مع مصدره وسنة أساسه ومقطعه'
   caveats_ar: 'لا يُربط الناتج المحلي الإجمالي بين الأسس: يتغيّر المقطع في 1986 و1992
-    و1997 و2002 و2005 و2010 و2025. نفقات الدولة إنجازات لا تقديرات. لا نفقات للدولة
-    قبل 1986.'
+    و1997 و2010. نفقات الدولة إنجازات لا تقديرات. لا نفقات للدولة قبل 1986.'
   fiche: sources/jort-lois-de-finances-fonds-credits.md
 - id: jort-lf-caisse-transports-routiers
   titre: 'Caisse de compensation et de soutien des transports routiers aux tableaux

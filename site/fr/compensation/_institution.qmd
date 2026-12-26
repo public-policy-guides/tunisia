@@ -220,11 +220,12 @@ cm.figure(
         "c'est la mesure homogène ; son dénominateur exclut le service de la dette.\n\n"
         "La part du PIB est tracée par segments. Le PIB employé est, segment par segment : "
         "jusqu'en 1985, celui de la Banque mondiale, qui accole les bases sans les raccorder "
-        "— base non précisée par la source ; ensuite celui du ministère des Finances, en base "
-        "1983 présumée pour 1986-1991, en base 1983 pour 1992-1996, en base 1997, rétropolée "
-        "par l'INS, pour 1997-2001, en base 1997 pour 2005-2009 ; ses valeurs de 2002-2004 et "
-        "de 2025 lui sont propres et ne se rattachent à aucune base (« n. r. ») ; de 2010 à "
-        "2024, celui de l'INS en base 2015, rétropolée par l'INS pour 2010-2014. Chaque "
+        "— base non précisée par la source ; de 1986 à 1991, faute de série de l'INS, celui du "
+        "ministère des Finances, en base 1983 présumée ; ensuite celui que retient le guide, la "
+        "base de l'INS la plus récente qui couvre l'année ([annexe sur le "
+        "PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 pour 1992-1996, base 1997 pour "
+        "1997-2009, rétropolée par l'INS pour 1997-2004, base 2015 de 2010 à 2025, rétropolée "
+        "par l'INS pour 2010-2014. Chaque "
         "changement de segment est une rupture de série qui tient au seul dénominateur (voir "
         "l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures))."))
 ```
@@ -281,12 +282,13 @@ cm.figure(
         "segment est une rupture de série qui tient au seul dénominateur "
         "(voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Le PIB employé "
         "est, segment par segment : jusqu'en 1985, celui de la Banque mondiale, qui accole "
-        "les bases sans les raccorder — base non précisée par la source ; ensuite celui du "
-        "ministère des Finances, en base 1983 présumée pour 1986-1991, en base 1983 pour "
-        "1992-1996, en base 1997, rétropolée par l'INS, pour 1997-2001, en base 1997 pour "
-        "2005-2009 ; en 2010 et 2011, celui de l'INS en [base "
-        "2015](../annexe-pib.html#pib-base-2015), rétropolée par l'INS, d'un niveau supérieur "
-        "de 4,9 %. Avant 1997, la série ne précise pas si la valeur est rétropolée."))
+        "les bases sans les raccorder — base non précisée par la source ; de 1986 à 1991, "
+        "faute de série de l'INS, celui du ministère des Finances, en base 1983 présumée ; "
+        "ensuite celui que retient le guide, la base de l'INS la plus récente qui couvre "
+        "l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 pour "
+        "1992-1996, base 1997 pour 1997-2009, rétropolée par l'INS pour 1997-2004 ; en 2010 et "
+        "2011, [base 2015](../annexe-pib.html#pib-base-2015), rétropolée par l'INS, d'un "
+        "niveau supérieur de 4,9 %. Avant 1997, la série ne précise pas si la valeur est rétropolée."))
 ```
 
 ```{python}
@@ -299,7 +301,7 @@ cm.tableau_recettes_affectees(
              "part des dépenses de l'État hors service de la dette et part du PIB. Source des "
              "montants : ministère des Finances [@minfin-finances-publiques-2011]. Les deux "
              "parts placées sous un montant le rapportent aux dépenses de l'État et au PIB : "
-             "PIB du ministère des Finances en base 1997 pour 2009 ; PIB de l'INS en base 2015, "
+             "PIB de l'INS en base 1997 pour 2009 ; PIB de l'INS en base 2015, "
              "rétropolée par l'INS, pour 2010 et 2011, d'un niveau supérieur de 4,9 % "
              "(voir l'[annexe sur le PIB](../annexe-pib.html#pib-base-2015))."))
 ```

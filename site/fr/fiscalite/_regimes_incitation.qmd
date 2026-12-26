@@ -826,7 +826,7 @@ fig_ci.figure(
         "dépense réalisée : la part est un ordre de grandeur.\n\n"
         "Troisième vue : les mêmes grandeurs en part du PIB. Le trait s'interrompt à chaque "
         "changement de source ou de base du PIB, et la base de chaque segment est écrite "
-        "au-dessus du cadre : base 1997 de 1999 à 2001, valeurs rétropolées ; valeur propre au ministère des Finances, rattachée à aucune base, de 2002 à 2004 et en 2025, sans que la source dise si elle est rétropolée ; base 1997 de 2005 à 2009, valeurs d'origine ; base 2015 de l'INS de 2010 à 2024, rétropolée pour 2010-2014, d'origine ensuite (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). "
+        "au-dessus du cadre. Le PIB est celui que retient le guide, la base de l'INS la plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : base 1997 de 1999 à 2009, rétropolée par l'INS jusqu'en 2004 ; base 2015 de 2010 à 2025, rétropolée pour 2010-2014 (voir aussi l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). "
         "Aucun segment n'est raccordé au suivant."))
 ```
 
@@ -911,7 +911,7 @@ fig_ci.figure(
         "dépense réalisée.\n\n"
         "Troisième vue : les mêmes grandeurs en part du PIB. Le trait s'interrompt à chaque "
         "changement de source ou de base du PIB, et la base de chaque segment est écrite "
-        "au-dessus du cadre : base 1983 en 1995 et 1996, sans que la source dise si la valeur est rétropolée ; base 1997 de 1997 à 2001, valeurs rétropolées ; valeur propre au ministère des Finances, rattachée à aucune base, de 2002 à 2004, sans que la source dise si elle est rétropolée ; base 1997 de 2005 à 2009, valeurs d'origine ; base 2015 de l'INS de 2010 à 2019, rétropolée pour 2010-2014, d'origine ensuite (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). "
+        "au-dessus du cadre. Le PIB est celui que retient le guide, la base de l'INS la plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 en 1995 et 1996, sans que la source dise si la valeur est rétropolée ; base 1997 de 1997 à 2009, rétropolée par l'INS jusqu'en 2004 ; base 2015 de 2010 à 2019, rétropolée pour 2010-2014 (voir aussi l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). "
         "Aucun segment n'est raccordé au suivant."))
 ```
 

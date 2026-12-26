@@ -81,7 +81,7 @@ from figures import cotisations_branches_1990_2004 as cb
 import figtools
 figtools.figure_tabs(
     cb.vues(), cb.table(), "cnss-retrospective-ressources-emplois", "cnss-cotisations",
-    "irpp-ratios",
+    "denominateurs-depenses-etat-pib",
     slug="fig_cotisations_branches_1990_2004",
     caption=("Cotisations de la CNSS par branche, comptes de bilan, en dinars courants et "
              "rapportées au PIB et aux ressources de la caisse, 1990-2004"),
@@ -108,8 +108,8 @@ figtools.figure_tabs(
         "masquée par la reliure de l'exemplaire consulté : la barre hachurée de cette année "
         "comprend des estimations, dont l'onglet Données donne le détail. "
         "Trois vues se partagent le graphique : en millions de dinars courants ; en "
-        "pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] ; en pourcentage du total des ressources de la CNSS, "
+        "pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; en pourcentage du total des ressources de la CNSS, "
         "toutes branches et tous régimes, tel que le donnent ses comptes de bilan. Sur la "
         "vue au PIB, la ligne pointillée marque le passage, en 1997, de la base 1983 à la "
         "base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus "

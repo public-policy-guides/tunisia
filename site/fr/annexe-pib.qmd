@@ -395,6 +395,12 @@ Les métadonnées que la Banque mondiale attache à la Tunisie déclarent 2015 p
 
 <!-- TODO (documentaliste) : mention de la base du PIB dans la revue des dépenses publiques de la Banque mondiale de 2020 — docs/notes/annexe-pib.md, § 5, lacune L6. -->
 
+## Le PIB retenu par le guide {#sec-pib-retenu}
+
+Quand le guide rapporte lui-même une grandeur au PIB, il prend pour chaque année la base des comptes nationaux de l'INS la plus récente qui couvre cette année : la base 2015 de 2010 à 2025, recalculée par l'INS pour 2010-2014 [@ins-cnat-2015; @ins-pib-base-2015-2010-2020] ; la base 1997 de 1997 à 2009, recalculée pour 1997-2004 ; la base 1983 de 1992 à 1996, d'après la série que l'INS a transmise aux Nations unies [@undata-sna]. Aucune série de l'INS antérieure à 1992 ne figure dans les sources du guide : de 1986 à 1991, il prend le PIB du ministère des Finances [@minfin-indicateurs-fp], dont la base n'est pas dite et que l'on présume être la base 1983, et avant 1986 celui de la Banque mondiale [@wb-wdi]. Le PIB retenu change donc de base en 1997 et en 2010, et ces deux ruptures ne sont pas corrigées. Il ne s'écarte de celui du ministère des Finances qu'en 2002-2004 (de 2,1 à 3,2 % au-dessus), en 2007-2009 (moins de 0,4 %) et en 2025 (0,6 % au-dessous).
+
+Une exception : quand le guide relève un ratio tout fait dans un document, il garde le PIB de ce document, et la légende le dit.
+
 ## Comment le guide signale une rupture de série {#sec-pib-ruptures}
 
 Quand une figure ou un tableau rapporte une grandeur au PIB, le guide suit cinq règles :

@@ -1,6 +1,6 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
 # séries (tunisia_data) : entreprises-publiques-dividendes-etat, entreprises-publiques-denominateurs
-# sources (citation) : @minfin-ep; @minfin-ep-2022; @minfin-ep-2023; @minfin-ep-2024; @minfin-ep-2025; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015
+# sources (citation) : @minfin-ep; @minfin-ep-2022; @minfin-ep-2023; @minfin-ep-2024; @minfin-ep-2025; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @undata-sna
 # fiches : sources/entreprises-publiques.md
 # méthode/hypothèses : CHAQUE EXERCICE EST RÉVISÉ PAR L'ÉDITION SUIVANTE, À LA HAUSSE : 2019, 230 puis 263,8 ; 2020, 67,1 puis 98,3 ; 2021, 140,1 puis 145,4 — toutes les éditions sont gardées. Le dernier exercice de chaque édition est marqué partiel, le rapport le disant non définitif (25 pour 2020, 37,2 pour 2021, 99,3 pour 2022, 195,6 pour 2023) : NE PAS LE TRACER COMME UN EXERCICE ARRÊTÉ. Chiffres de PROSE, pas de tableau. Le nombre d'entreprises distributrices de 2018 est 7 (LF 2021) puis 8 (LF 2022). Ce n'est pas le total des versements des entreprises au budget., Mêmes dénominateurs que le volume « La compensation ». Les bases du PIB ne sont pas raccordées : la part du PIB se lit par segment, chaque changement de base est une rupture du seul dénominateur. Dépenses de l'État non disponibles de 1988 à 1990. Un encours rapporté aux dépenses ou au PIB de l'année rapporte un stock à un flux.
 # note : Part de l'État dans les bénéfices et excédents des entreprises publiques à participation directe, par exercice, en dinars courants, en % des dépenses de l'État hors service de la dette et en % du PIB, 2017-2023

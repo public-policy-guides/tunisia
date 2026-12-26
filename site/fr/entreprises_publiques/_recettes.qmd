@@ -97,7 +97,7 @@ L'édition LF 2025 ne donne plus ces flux : elle les remplace par les encours cr
 
 ## Les versements au budget depuis 2003 {#sec-ep-versements}
 
-Les gestions 2010 à 2024 sont détaillées à la section sur la clôture (@sec-ep-versements-cloture) ; cette section remonte à 2003, et la section @sec-ep-versements-bct, de 1983 à 2016, d'après les rapports de la Banque centrale. Chaque année, le budget de l'État inscrit une recette « transferts des entreprises publiques et profits du Trésor » : la part du budget dans les profits de la Banque centrale, les excédents des entreprises publiques, les bénéfices des sociétés et d'autres profits du Trésor. De 2003 à 2009, elle va de 353,4 MD (2005) à 1 005,5 MD (2008), soit de 0,84 % à 1,82 % du PIB (PIB du ministère des Finances en base 1997 pour ces deux années) ; la part de la Banque centrale en fait 0 % en 2005 et en 2009, et 62,8 % en 2006.
+Les gestions 2010 à 2024 sont détaillées à la section sur la clôture (@sec-ep-versements-cloture) ; cette section remonte à 2003, et la section @sec-ep-versements-bct, de 1983 à 2016, d'après les rapports de la Banque centrale. Chaque année, le budget de l'État inscrit une recette « transferts des entreprises publiques et profits du Trésor » : la part du budget dans les profits de la Banque centrale, les excédents des entreprises publiques, les bénéfices des sociétés et d'autres profits du Trésor. De 2003 à 2009, elle va de 353,4 MD (2005) à 1 005,5 MD (2008), soit de 0,84 % à 1,82 % du PIB (PIB de l'INS en base 1997 pour ces deux années, celui que retient le guide) ; la part de la Banque centrale en fait 0 % en 2005 et en 2009, et 62,8 % en 2006.
 
 ```{python}
 #| label: fig-ep-versements
@@ -113,7 +113,7 @@ ep.figure(
     note_lecture=(
         "Chaque barre est la recette « transferts des entreprises publiques et profits du Trésor » d'une gestion, telle que le budget l'inscrit, d'après les rapports de la Cour des comptes sur la clôture du budget. Les gestions 2003 à 2009 viennent des rapports sur les gestions 2005, 2006, 2007 et 2009, qui donnent chacun la gestion et les deux précédentes ; 2008 vient du rapport 2009. Les gestions 2010 à 2024 viennent des rapports 2011 à 2024 (@sec-ep-versements-cloture). C'est le même tableau, sous les mêmes lignes, jusqu'à 2019 ; depuis 2020, la Cour n'imprime plus de total et la hauteur des barres est la somme des lignes imprimées, ce que marque le trait pointillé. "
         "La part de la Banque centrale est absente en 2005, 2009 et 2010 et réunit plusieurs exercices en 2006 et en 2011 : le budget inscrit la part d'un exercice l'année suivante, parfois plus tard (tableau replié). "
-        "Le PIB est celui du ministère des Finances pour 2003 et 2004, sans base indiquée, puis en base 1997 de 2005 à 2009, et celui de l'Institut national de la statistique en base 2015 depuis 2010, rétropolé par l'INS pour 2010 à 2014 : chaque changement de source ou de base est une rupture du dénominateur, marquée au-dessus du cadre (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). "),
+        "Le PIB est celui que retient le guide, la base de l'Institut national de la statistique la plus récente qui couvre l'année : base 1997 jusqu'en 2009, rétropolée par l'INS pour 2003 et 2004, puis base 2015 depuis 2010, rétropolée pour 2010 à 2014 ; le changement de base de 2010 est une rupture du dénominateur, marquée au-dessus du cadre (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)). "),
 )
 ```
 
@@ -143,7 +143,8 @@ ep.tableau_versements_anciens(
              "non pétrolières, pour une même somme des deux lignes [@minfin-finances-publiques-2010, "
              "p. 86, articles 30-013 et 30-015]. Sources : Cour des comptes [@cdc-cloture-2005, p. 51 ; "
              "@cdc-cloture-2006, p. 44 ; @cdc-cloture-2007, p. 21 ; @cdc-cloture-2009, p. 23]. "
-             "PIB : ministère des Finances [@minfin-indicateurs-fp], base dite à chaque ligne ; "
+             "PIB : celui que retient le guide, la base de l'INS la plus récente qui couvre l'année "
+             "[@ins-cnat-2015; @undata-sna], base dite à chaque ligne ; "
              "dépenses de l'État hors service de la dette [@minfin-remunerations]"))
 ```
 
@@ -203,7 +204,7 @@ ep.figure(
         "Chaque point est la réalisation de l'année telle que l'imprime le rapport le plus récent qui la donne ; la figure n'a pas de point pour 1986 ni pour 1989 à 1992. "
         "Deux périmètres, non raccordés (trait vertical en 1992-1993) : jusqu'en 1988, la ligne réunit les bénéfices de trésorerie et les revenus pétroliers ; depuis 1993, les revenus pétroliers sont sur une ligne à part. Le libellé « revenus des participations et des EPIC » des rapports 1995 à 2000 devient « revenus des participations » en 2001 sans qu'aucune valeur change. "
         "Les barres grises sont le versement de la Banque centrale quand le chapitre des finances publiques du rapport l'isole, dans un tableau ou dans le texte ; une année sans barre n'est pas un versement nul (voir, par exercice, le tableau replié de la section précédente, @tbl-ep-bct-parts) ; la barre de 2011 réunit les exercices 2008 à 2010. "
-        "Le PIB est celui de la Banque mondiale pour 1983-1985 (bases accolées), puis celui du ministère des Finances (base 1983 présumée, base 1983, base 1997 rétropolée, sans base pour 2002-2004, base 1997) et celui de l'Institut national de la statistique en base 2015 depuis 2010, rétropolé pour 2010-2014 ; pour 1983-1996 et 2002-2004, la source ne dit pas si le PIB est rétropolé : chaque changement est une rupture du dénominateur, marquée au-dessus du cadre (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Les dépenses de l'État manquent pour 1983-1985 et 1988. "),
+        "Le PIB est celui de la Banque mondiale pour 1983-1985 (bases accolées), puis, faute de série de l'INS, celui du ministère des Finances pour 1986-1991 (base 1983 présumée), et ensuite celui que retient le guide, la base de l'Institut national de la statistique la plus récente qui couvre l'année : base 1983 de 1992 à 1996, base 1997 de 1997 à 2009 (rétropolée pour 1997-2004), base 2015 depuis 2010 (rétropolée pour 2010-2014) ; pour 1983-1996, la source ne dit pas si le PIB est rétropolé : chaque changement est une rupture du dénominateur, marquée au-dessus du cadre (voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)). Les dépenses de l'État manquent pour 1983-1985 et 1988. "),
 )
 ```
 

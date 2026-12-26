@@ -31,9 +31,10 @@ HERE = Path(__file__).resolve().parent
 RELEVES = HERE.parent / "tva"
 NOM = "recettes-tva-par-regime"
 SERIE = "tva-recettes-par-regime"
-SERIE_RATIOS = "irpp-ratios"  # PIB du ministère des Finances et dépenses totales de l'État
-SERIES = (SERIE, SERIE_RATIOS)
-RUPTURE_PIB = 2010  # base 1997 → base 2015 du PIB du ministère des Finances
+SERIE_RATIOS = "irpp-ratios"  # dépenses totales de l'État
+SERIE_PIB = "denominateurs-depenses-etat-pib"  # PIB de normalisation (Q87 a)
+SERIES = (SERIE, SERIE_RATIOS, SERIE_PIB)
+RUPTURE_PIB = 2010  # base 1997 → base 2015 du PIB de normalisation
 
 COULEURS = {"importation": "#0969da", "interieur": "#1a7f37"}
 ROUGE = "#d1242f"
@@ -102,13 +103,14 @@ def lire() -> pd.DataFrame:
 
 MESURES = {
     "md": ("y_courants", None),
-    "pib": ("y_pib", "pib_minfin_MDT"),
-    "dep": ("y_dep", "depenses_totales_MDT"),
+    "pib": ("y_pib", (SERIE_PIB, "pib_MDT")),
+    "dep": ("y_dep", (SERIE_RATIOS, "depenses_totales_MDT")),
 }
 
 
-def _denominateur(colonne: str) -> pd.Series:
-    d = figtools.series(SERIE_RATIOS).set_index("annee")[colonne]
+def _denominateur(cible: tuple[str, str]) -> pd.Series:
+    serie, colonne = cible
+    d = figtools.series(serie).set_index("annee")[colonne]
     return d.dropna()
 
 
@@ -183,7 +185,7 @@ def table() -> pd.DataFrame:
     df = lire()
     part = _large()["part"]
     df["part"] = [round(part[a], 1) for a in df["annee"]]
-    pib, dep = _denominateur("pib_minfin_MDT"), _denominateur("depenses_totales_MDT")
+    pib, dep = _denominateur(MESURES["pib"][1]), _denominateur(MESURES["dep"][1])
     df["pct_pib"] = [round(100 * v / pib[a], 3) if a in pib.index else None
                      for v, a in zip(df["valeur_md"], df["annee"])]
     df["pct_dep"] = [round(100 * v / dep[a], 3) if a in dep.index else None

@@ -964,32 +964,32 @@ L 273.172245 10.2
    <g id="ib-0">
     <path d="M 116.176627 273.981204 
 L 150.81623 273.981204 
-L 150.81623 254.43992 
-L 116.176627 254.43992 
+L 150.81623 254.433375 
+L 116.176627 254.433375 
 z
 " clip-path="url(#p5c992e1ba1)" style="fill: url(#h403fa86cbc); stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="ib-1">
-    <path d="M 116.176627 254.43992 
-L 150.81623 254.43992 
-L 150.81623 189.172031 
-L 116.176627 189.172031 
+    <path d="M 116.176627 254.433375 
+L 150.81623 254.433375 
+L 150.81623 189.143624 
+L 116.176627 189.143624 
 z
 " clip-path="url(#p5c992e1ba1)" style="fill: #d1600f; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="ib-2">
     <path d="M 172.046954 273.981204 
 L 206.686556 273.981204 
-L 206.686556 248.96499 
-L 172.046954 248.96499 
+L 206.686556 248.951954 
+L 172.046954 248.951954 
 z
 " clip-path="url(#p5c992e1ba1)" style="fill: url(#h403fa86cbc); stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="ib-3">
-    <path d="M 172.046954 248.96499 
-L 206.686556 248.96499 
-L 206.686556 133.844918 
-L 172.046954 133.844918 
+    <path d="M 172.046954 248.951954 
+L 206.686556 248.951954 
+L 206.686556 133.771893 
+L 172.046954 133.771893 
 z
 " clip-path="url(#p5c992e1ba1)" style="fill: #d1600f; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
@@ -1004,8 +1004,8 @@ z
    <g id="ib-5">
     <path d="M 227.91728 273.981204 
 L 262.556883 273.981204 
-L 262.556883 214.150265 
-L 227.91728 214.150265 
+L 262.556883 213.940112 
+L 227.91728 213.940112 
 z
 " clip-path="url(#p5c992e1ba1)" style="fill: #d1600f; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
@@ -1095,9 +1095,9 @@ L 669.851562 10.2
    </g>
    <g id="line2d_32">
     <path d="M 77.626102 192.943182 
-L 133.496429 189.171653 
-L 189.366755 133.843667 
-L 245.237081 214.150265 
+L 133.496429 189.143246 
+L 189.366755 133.770642 
+L 245.237081 213.940112 
 L 301.107408 168.617915 
 L 356.977734 118.90556 
 L 412.848061 41.373232 
@@ -1118,7 +1118,7 @@ L 636.329367 273.981204
    </g>
    <g id="text_24">
     <!-- 1,35 -->
-    <g transform="translate(125.70346 182.171653) scale(0.07 -0.07)">
+    <g transform="translate(125.70346 182.143246) scale(0.07 -0.07)">
      <use xlink:href="#DejaVuSans-14"/>
      <use xlink:href="#DejaVuSans-f" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-16" transform="translate(95.40625 0)"/>
@@ -1127,7 +1127,7 @@ L 636.329367 273.981204
    </g>
    <g id="text_25">
     <!-- 2,23 -->
-    <g transform="translate(181.573786 126.843667) scale(0.07 -0.07)">
+    <g transform="translate(181.573786 126.770642) scale(0.07 -0.07)">
      <use xlink:href="#DejaVuSans-15"/>
      <use xlink:href="#DejaVuSans-f" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-15" transform="translate(95.40625 0)"/>
@@ -1136,7 +1136,7 @@ L 636.329367 273.981204
    </g>
    <g id="text_26">
     <!-- 0,95 -->
-    <g transform="translate(237.444113 207.150265) scale(0.07 -0.07)">
+    <g transform="translate(237.444113 206.940112) scale(0.07 -0.07)">
      <use xlink:href="#DejaVuSans-13"/>
      <use xlink:href="#DejaVuSans-f" transform="translate(63.625 0)"/>
      <use xlink:href="#DejaVuSans-1c" transform="translate(95.40625 0)"/>
@@ -1226,17 +1226,17 @@ z
    </g>
    <g id="ib-15">
     <g clip-path="url(#p5c992e1ba1)">
-     <use xlink:href="#m1da270995f" x="133.496429" y="189.171653" style="fill: #24292f; stroke: #24292f"/>
+     <use xlink:href="#m1da270995f" x="133.496429" y="189.143246" style="fill: #24292f; stroke: #24292f"/>
     </g>
    </g>
    <g id="ib-16">
     <g clip-path="url(#p5c992e1ba1)">
-     <use xlink:href="#m1da270995f" x="189.366755" y="133.843667" style="fill: #24292f; stroke: #24292f"/>
+     <use xlink:href="#m1da270995f" x="189.366755" y="133.770642" style="fill: #24292f; stroke: #24292f"/>
     </g>
    </g>
    <g id="ib-17">
     <g clip-path="url(#p5c992e1ba1)">
-     <use xlink:href="#m1da270995f" x="245.237081" y="214.150265" style="fill: #24292f; stroke: #24292f"/>
+     <use xlink:href="#m1da270995f" x="245.237081" y="213.940112" style="fill: #24292f; stroke: #24292f"/>
     </g>
    </g>
    <g id="ib-18">

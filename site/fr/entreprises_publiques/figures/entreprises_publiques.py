@@ -77,14 +77,15 @@ figtools.register_provenance(
     DENOMINATEURS,
     titre=("Dénominateurs des parts : dépenses de l'État hors service de la dette et PIB aux "
            "prix courants, par segment de base"),
-    sources=["minfin-remunerations", "minfin-indicateurs-fp", "ins-cnat-2015"],
+    sources=["minfin-remunerations", "minfin-indicateurs-fp", "ins-cnat-2015", "undata-sna"],
     unite="millions de dinars courants",
     perimetre=("dépenses du budget de l'État hors service de la dette (ministère des Finances, "
                "répartition économique des dépenses), 1986-1987 et depuis 1991 ; PIB aux prix "
-               "courants : ministère des Finances de 1986 à 2009 (base 1983 jusqu'en 1996, "
-               "présumée avant 1992 ; base 1997 de 1997 à 2001 et de 2005 à 2009 ; valeur propre "
-               "au ministère, rattachée à aucune base, de 2002 à 2004), Institut national de la "
-               "statistique en base 2015 de 2010 à 2024 (rétropolé par l'INS pour 2010-2014)"),
+               "courants : celui que retient le guide, la base de l'Institut national de la "
+               "statistique la plus récente qui couvre l'année — base 1983 de 1992 à 1996, base "
+               "1997 de 1997 à 2009 (rétropolée par l'INS pour 1997-2004), base 2015 de 2010 à "
+               "2025 (rétropolée pour 2010-2014) — et, faute de série de l'INS, celui du "
+               "ministère des Finances de 1986 à 1991, en base 1983 présumée"),
     caveats=("Mêmes dénominateurs que le volume « La compensation ». Les bases du PIB ne sont "
              "pas raccordées : la part du PIB se lit par segment, chaque changement de base est "
              "une rupture du seul dénominateur. Dépenses de l'État non disponibles de 1988 à "

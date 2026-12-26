@@ -12,7 +12,7 @@ Les dépenses d'équipement sont les **réalisations** publiées par le ministè
 De 1986 à 2025, les dépenses d'équipement réalisées de l'État passent de 989,8 à 9 704,4 MD ; leur poids dans les dépenses de l'État hors dette baisse de près d'un tiers à moins d'un cinquième [@minfin-repartition-depenses-xls].
 
 - **Un poids budgétaire divisé par plus de 1,7 depuis le début des années 2000.** L'équipement fait 32,6 % des dépenses de l'État hors dette en 2001, encore 30,2 % en 2010, puis 20,0 % en 2013 et 18,5 % en 2025 (@sec-invest-etat-longue).
-- **Rapporté au PIB, il se tient entre 5,0 et 7,4 % depuis 1997** : 6,4 % en 1997, 5,0 % en 2019, 6,6 % en 2021, 5,6 % en 2025, avec un PIB dont la base change en cours de période.
+- **Rapporté au PIB, il se tient entre 5,0 et 7,4 % depuis 1997** : 6,4 % en 1997, 5,0 % en 2019, 6,6 % en 2021, 5,7 % en 2025, avec un PIB dont la base change en cours de période.
 - **Moins de la moitié de l'équipement est de la FBCF de l'État.** En 2023, la FBCF de l'administration centrale vaut 4 899,2 MD pour 9 147,0 MD de dépenses d'équipement ; le rapport, de 0,87 en 2015, tombe à 0,54 en 2023 [@ins-cnat-2015; @minfin-repartition-depenses-xls] (@sec-invest-etat-calcul).
 - **Les transferts en capital de l'administration centrale sont multipliés par 2,6** de 2015 à 2023, de 1 237,6 à 3 267,4 MD [@ins-cnat-2015] (@sec-invest-transferts-capital).
 
@@ -49,9 +49,10 @@ figtools.figure_tabs(
     note_lecture=(
         "Numérateur : dépenses d'équipement réalisées (ministère des Finances). Premier dénominateur : "
         "dépenses de l'État réalisées hors service de la dette, même classeur. Second dénominateur : PIB "
-        "aux prix courants retenu pour l'année ; base 1983 présumée de 1986 à 1991, base 1983 de 1992 à "
-        "1996, base 1997 de 1997 à 2009 (sauf 2002-2004, PIB propre au ministère, non rattaché à une base), "
-        "base 2015 de 2010 à 2024, PIB du ministère en 2025 ; traits pointillés gris aux changements de "
+        "aux prix courants retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : PIB du ministère des Finances, base "
+        "1983 présumée, de 1986 à 1991, base 1983 de 1992 à 1996, base 1997 de 1997 à 2009, base 2015 de "
+        "2010 à 2025 ; traits pointillés gris aux changements de "
         "base (1992, 1997, 2010). Le trait rose marque le passage au budget par missions (2020). "
         "Chiffre de 2025 provisoire."))
 ```

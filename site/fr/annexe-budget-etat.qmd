@@ -114,8 +114,9 @@ figtools.figure_tabs(
         "Chaque couleur est une base des comptes nationaux ; les traits ne se prolongent pas "
         "d'une base à l'autre, car un changement de base relève le niveau du PIB et abaisse "
         "mécaniquement le ratio (voir l'[annexe sur le PIB](annexe-pib.html#sec-pib-ruptures)). "
-        "Les points gris isolés sont des années dont le PIB, propre au ministère des Finances, "
-        "n'est rattaché à aucune base."),
+        "Le PIB est celui que retient le guide, la base de l'INS la plus récente qui couvre "
+        "l'année ([annexe sur le PIB](annexe-pib.html#sec-pib-retenu)) ; de 1986 à 1991, faute "
+        "de série de l'INS, celui du ministère des Finances, en base 1983 présumée."),
 )
 ```
 
@@ -487,8 +488,8 @@ figtools.figure_tabs(
              "réalisé au voté, totales, fiscales et non fiscales, 2014-2025"),
     note_lecture=(
         "Première vue : les recettes totales de la loi de finances initiale, de la loi de "
-        "finances complémentaire et réalisées, rapportées au PIB publié de l'année (base 2015 ; "
-        "point creux en 2025, PIB propre au ministère non rattaché à une base) : un montant voté "
+        "finances complémentaire et réalisées, rapportées au PIB de l'année que retient le "
+        "guide (base 2015 de l'INS ; [annexe sur le PIB](annexe-pib.html#sec-pib-retenu)) : un montant voté "
         "rapporté à un PIB constaté situe la prévision, sans être une prévision de pression "
         "fiscale. Deuxième vue : les recettes réalisées moins les recettes de la loi de finances "
         "initiale, en % de celles-ci — vert quand l'État encaisse plus que prévu, rouge "

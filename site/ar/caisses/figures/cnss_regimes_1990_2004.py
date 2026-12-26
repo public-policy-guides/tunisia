@@ -26,8 +26,8 @@ dinars et dont les ratios varient d'autant plus.
   - Vue « taux de couverture » : ressources ÷ emplois, en %, avec la ligne de 100 % où les
     ressources de l'année couvrent exactement ses emplois.
   - Vues du résultat : le résultat de gestion du tableau en millions de dinars, en % du PIB
-    (série `irpp-ratios`, rupture de base des comptes nationaux en 1997, marquée et non
-    corrigée) et en % du « Total des ressources » de la CNSS, toutes branches et tous
+    (PIB de normalisation, série `denominateurs-depenses-etat-pib` ; changements de segment en 1992 et 1997, marqués et non
+    corrigés) et en % du « Total des ressources » de la CNSS, toutes branches et tous
     régimes (page 78) — dénominateurs documentés dans l'en-tête de
     `retraites/figures/rsna_resultat_1990_2004.py`.
 Une année où le régime n'a ni ressources ni emplois n'est pas tracée : le régime n'existe
@@ -58,7 +58,7 @@ import figtools  # noqa: E402
 SERIE = "cnss-retrospective-ressources-emplois"
 PAGE = 79  # ensemble des régimes, par régime : ressources, emplois, résultat
 PAGE_CAISSE = 78  # ensemble des régimes, toutes branches, avec CTF et RC
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE_PIB = 1997  # base 1983 → base 1997 des comptes nationaux
 MESURES = ("couverture", "md", "pib", "ressources")
 
@@ -118,8 +118,8 @@ _L = {
     "col_resultat_ressources": {"fr": "Résultat (% des ressources de la CNSS)",
                                 "ar": "النتيجة (% من موارد الصندوق)"},
     "col_estimations": {"fr": "Estimations provisoires", "ar": "تقديرات مؤقّتة"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "col_caisse": {"fr": "Total des ressources de la CNSS (MD)",
                    "ar": "مجموع موارد الصندوق الوطني للضمان الاجتماعي (م.د)"},
 }
@@ -164,10 +164,11 @@ def _ressources_caisse() -> dict[int, tuple[float, bool]]:
 
 
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} retenu par le ministère des Finances."""
+    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
+    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _donnees() -> dict[str, dict[int, dict[str, tuple[float, bool]]]]:

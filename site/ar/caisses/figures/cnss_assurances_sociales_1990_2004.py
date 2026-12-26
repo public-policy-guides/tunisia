@@ -28,8 +28,8 @@ CE QUI EST TRACÉ.
 La table de données donne chaque ligne du tableau séparément.
 
 LES DÉNOMINATEURS DES VUES EN POURCENTAGE : ceux de `retraites/figures/
-rsna_resultat_1990_2004.py`, dont l'en-tête les documente — PIB du ministère des Finances
-(série `irpp-ratios`, rupture de base des comptes nationaux en 1997, marquée et non
+rsna_resultat_1990_2004.py`, dont l'en-tête les documente — PIB de normalisation du guide
+(série `denominateurs-depenses-etat-pib`, rupture de base des comptes nationaux en 1997, marquée et non
 corrigée) ; « Total des ressources » de la CNSS, toutes branches et tous régimes (page 78).
 
 LES COLONNES MASQUÉES. Une cellule que la reliure masque porte une estimation provisoire
@@ -56,7 +56,7 @@ import figtools  # noqa: E402
 SERIE = "cnss-retrospective-ressources-emplois"
 PAGE = 13  # régime des salariés non agricoles, branche des assurances sociales
 PAGE_CAISSE = 78  # ensemble des régimes, toutes branches, avec CTF et RC
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE_PIB = 1997  # base 1983 → base 1997 des comptes nationaux
 MESURES = ("md", "pib", "ressources")
 
@@ -135,8 +135,8 @@ _L = {
     "estime": {"fr": "estimé", "ar": "مقدّر"},
     "col_annee": {"fr": "Année", "ar": "السنة"},
     "col_estimations": {"fr": "Estimations provisoires (MD)", "ar": "تقديرات مؤقّتة (م.د)"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "col_caisse": {"fr": "Total des ressources de la CNSS (MD)",
                    "ar": "مجموع موارد الصندوق الوطني للضمان الاجتماعي (م.د)"},
     "suffixe_pib": {"fr": "% du PIB", "ar": "% من الناتج"},
@@ -213,10 +213,11 @@ def _ressources_caisse() -> dict[int, tuple[float, bool]]:
 
 
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} retenu par le ministère des Finances."""
+    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
+    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _ratios(g: dict, mesure: str) -> dict:

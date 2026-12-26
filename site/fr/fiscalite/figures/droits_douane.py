@@ -28,11 +28,11 @@ LA NOMENCLATURE DU TABLEAU A CHANGE EN 2020 ET LA SÉRIE SE RACCORDE (17-01 = 21
 17-02 = 21-02 + 21-03). Contrairement au droit de timbre, aucune courbe n'est coupée : un trait
 vertical marque la nouvelle nomenclature sur une courbe continue.
 
-PIB PAR SEGMENTS, JAMAIS CHAÎNÉS (`fig_pib`). Un segment par base : 1986-1991 (base 1983
-présumée), 1992-1996 (base 1983), 1997-2001 (base 1997, rétropolée), 2002-2004 (valeur propre
-au ministère, rattachée à aucune base), 2005-2009 (base 1997), 2010-2024 (base 2015),
-2025 (valeur propre au ministère, rattachée à aucune base). Aucun trait n'unit deux segments ;
-le changement de base est une rupture (annexe sur le PIB).
+PIB PAR SEGMENTS, JAMAIS CHAÎNÉS (`fig_pib`). Le PIB retenu par le guide : la base de l'INS
+la plus récente qui couvre l'année. Un segment par base : 1986-1991 (PIB du ministère, base
+1983 présumée), 1992-1996 (base 1983), 1997-2009 (base 1997, rétropolée pour 1997-2004),
+2010-2025 (base 2015, rétropolée pour 2010-2014). Aucun trait n'unit deux segments ; le
+changement de base est une rupture (annexe sur le PIB).
 
 LE TAUX DE PERCEPTION EST CALCULÉ, NON PUBLIÉ : rubrique du ministère / importations CAF. Les
 importations de 1988-1997 sont celles de la Banque centrale, celles de 1998-2023 de l'INS : la
@@ -80,7 +80,7 @@ SERIES_PERC = (SERIE_PERC, SERIE_COMPOSITION, SERIE_INS)
 BASE = dinars_constants.ANNEE_BASE
 ANNEE_NOMENCLATURE = 2020  # tableau A : 17-01 et 17-02 remplacent 21-01 à 21-03
 # Années de rupture du PIB : changement de base ou de source, au sens de l'annexe sur le PIB.
-RUPTURES_PIB = (1997, 2002, 2005, 2010, 2025)
+RUPTURES_PIB = (1997, 2010)
 # Première année de la série de l'INS imprimée dans une édition postérieure à la révision du
 # régime off shore.
 ANNEE_RUPTURE_INS = 2004
@@ -121,8 +121,8 @@ _L = {
     "retro": {"fr": "rétropolée {a}-{b}", "ar": "مُرجَعة {a}-{b}"},
     "nr": {"fr": "n. r.", "ar": "غ. م."},
     "cadre_pib": {
-        "fr": "au-dessus du cadre : base du PIB de chaque segment ; « n. r. » : valeur propre au ministère des Finances, rattachée à aucune base",
-        "ar": "فوق الإطار: أساس الناتج المحلي الإجمالي لكل مقطع؛ «غ. م.»: قيمة خاصة بوزارة المالية غير مرتبطة بأي أساس"},
+        "fr": "au-dessus du cadre : base du PIB de chaque segment",
+        "ar": "فوق الإطار: أساس الناتج المحلي الإجمالي لكل مقطع"},
     "rup_pib": {"fr": "PIB : base {b}", "ar": "الناتج المحلي الإجمالي: أساس {b}"},
     # fig_rendement
     "lg_droits": {"fr": "Droits de douane à l'importation", "ar": "المعاليم الديوانية عند التوريد"},
@@ -261,11 +261,11 @@ figtools.register_provenance(
     unite="millions de dinars courants ; pourcentage du PIB",
     perimetre=("réalisations de la rubrique « droits de douane », qui comprend les "
                "redevances de prestations douanières ; PIB de l'année, par segment de base"),
-    caveats=("Le PIB n'est pas chaîné : base 1983 présumée de 1986 à 1991, base 1983 de 1992 "
-             "à 1996, base 1997 de 1997 à 2001 (rétropolée) et de 2005 à 2009, valeur propre "
-             "au ministère des Finances, rattachée à aucune base, de 2002 à 2004 et en 2025, "
-             "base 2015 de l'INS de 2010 à 2024 (rétropolée pour 2010-2014). Chaque "
-             "changement de base est une rupture."),
+    caveats=("Le PIB est celui que retient le guide, la base de l'INS la plus récente qui "
+             "couvre l'année, et n'est pas chaîné : PIB du ministère des Finances, base 1983 "
+             "présumée, de 1986 à 1991 ; base 1983 de 1992 à 1996 ; base 1997 de 1997 à 2009 "
+             "(rétropolée pour 1997-2004) ; base 2015 de 2010 à 2025 (rétropolée pour "
+             "2010-2014). Chaque changement de base est une rupture."),
 )
 
 figtools.register_provenance(
@@ -457,9 +457,10 @@ def fig_pib():
                label=figtools.fig_text(_l("lg_base"))),
         Line2D([], [], color=ROUGE, ls=(0, (5, 2)), marker="o", lw=1.5, ms=4,
                label=figtools.fig_text(_l("lg_presumee"))),
-        Line2D([], [], color=GRIS, ls=(0, (1, 2)), marker="o", mfc="white", lw=1.5, ms=4,
-               label=figtools.fig_text(_l("lg_non_rattachee"))),
         Line2D([], [], color="none", label=figtools.fig_text(_l("cadre_pib")))]
+    if any(_statut_segment(sg) == "non_rattachee" for _, _, sg in segs):
+        poignees.insert(-1, Line2D([], [], color=GRIS, ls=(0, (1, 2)), marker="o", mfc="white",
+                                   lw=1.5, ms=4, label=figtools.fig_text(_l("lg_non_rattachee"))))
     ax.legend(handles=poignees, loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=1,
               fontsize=7.5, frameon=False)
     fig.tight_layout()

@@ -1,14 +1,14 @@
 {
  "#resultats": {
-  "_promotion_immobiliere.qmd": "84a23e96adfc0ea1987bd07cdc8c4a003e2c0fef",
-  "_renovation_travaux.qmd": "cc0e7cda074a5e358dd785e17790a3a1d9c94c4b",
-  "index.qmd": "6ee793ed256be82f994b51767c4ea20a8eff5e43"
+  "_promotion_immobiliere.qmd": "33cf1cd97e21583ecf34f4d8f9569b4b40f2abf1",
+  "_renovation_travaux.qmd": "7c63d345780ff5b5818bbf698755f3c24f6114ed",
+  "index.qmd": "2d963d62e6b9ab935caf4ee1f8af67fd9a40693b"
  },
  "_promotion_immobiliere.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -23,6 +23,8 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/steg-etats-financiers.csv": "919458151002cbf81ea40f91eeb5ca5923c76ac5",
+  "dispositifs/cnrps.yml": "7021d6ee4f4f501fb9f675e5e5660548f5e7a951",
+  "dispositifs/cnss.yml": "049c9a5a90d98f262547dcac43f04c2d3f114bbd",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
@@ -260,8 +262,8 @@
  "_renovation_travaux.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/entreprises-publiques-comptes-primaires.csv": "0fe8087d63fcc933d7e3842938a9a73acfa06e1f",
   "data/seriescache/entreprises-publiques-ecart-individuel-groupe.csv": "ec9ca627ccd88057c652acca14c13698382be947",
   "data/seriescache/entreprises-publiques-effectifs-par-entreprise.csv": "177ea16393b722660db114ce428efd9a4916a457",
@@ -276,6 +278,8 @@
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
   "data/seriescache/steg-etats-financiers.csv": "919458151002cbf81ea40f91eeb5ca5923c76ac5",
+  "dispositifs/cnrps.yml": "7021d6ee4f4f501fb9f675e5e5660548f5e7a951",
+  "dispositifs/cnss.yml": "049c9a5a90d98f262547dcac43f04c2d3f114bbd",
   "docs/notes/relecture-entreprises-publiques/garanties.json": "3a8ff53bc95e01d3585dd89b0890bd27c1074c31",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "docs/notes/relecture-entreprises-publiques/transferts.json": "a7e0b01e4e7cfb479073edebd2778c09f91589f7",
@@ -513,8 +517,8 @@
  "index.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ins-va-branche-base2015.csv": "c80037d6a0c6880cffc077f5ec767b0a499898de",

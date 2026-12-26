@@ -10,7 +10,7 @@ Deux réserves valent pour toute la série budgétaire. Elle est tenue en [base 
 Les parts données dans ce volume sont calculées ici, sur des dénominateurs sourcés, et non reprises des rapports qui en publient.
 
 - **La part des dépenses de l'État** rapporte la compensation aux dépenses de l'État hors service de la dette, connues depuis 1986 ; ce que recouvre ce dénominateur, et la place de la compensation parmi les autres postes du budget, se lisent à l'[annexe sur le budget de l'État](../annexe-budget-etat.html#fig-bud-dispositifs). Elle ne dépend d'aucune base des comptes nationaux : c'est la mesure homogène sur toute la période. Elle est donnée chaque fois à côté de la part du [PIB](#g-pib).
-- **La part du PIB** dépend de la base des comptes nationaux, qui a changé en 1983, 1997 et 2015 ; le niveau du PIB n'est pas comparable d'une base à l'autre, et rien n'est chaîné ici. Chaque figure trace cette part par segments et dit, segment par segment, la base employée et si elle est rétropolée ; quand la source du PIB ne le précise pas, la note de la figure le dit. Dans le texte, toute part du PIB est suivie de sa base. Voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures), notamment sur [la rétropolation](../annexe-pib.html#sec-pib-retropolation). Les parts du PIB citées dans le texte emploient le PIB du ministère des Finances : en base 1983 pour 1992-1996, en base 1997 pour 1997-2001 et 2005-2009, en base 2015 pour 2015-2024. Pour aucun de ces segments la série ne dit si la valeur est celle de la publication d'origine ou une valeur rétropolée.
+- **La part du PIB** dépend de la base des comptes nationaux, qui a changé en 1983, 1997 et 2015 ; le niveau du PIB n'est pas comparable d'une base à l'autre, et rien n'est chaîné ici. Chaque figure trace cette part par segments et dit, segment par segment, la base employée et si elle est rétropolée ; quand la source du PIB ne le précise pas, la note de la figure le dit. Dans le texte, toute part du PIB est suivie de sa base. Voir l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures), notamment sur [la rétropolation](../annexe-pib.html#sec-pib-retropolation). Les parts du PIB citées dans le texte emploient le PIB que retient le guide, la base de l'INS la plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 pour 1992-1996, base 1997 pour 1997-2009, rétropolée par l'INS pour 1997-2004, base 2015 pour 2010-2025, rétropolée pour 2010-2014.
 
 Les parts que publient les rapports se retrouvent, pour la plupart, à quelques centièmes de point près une fois la dépense rapportée au PIB de la base en vigueur à la date du rapport.
 :::
@@ -53,12 +53,12 @@ cm.figure(
         "La part du PIB est tracée par segments, jamais reliés entre eux, et chaque "
         "changement de segment est une rupture de série qui tient au seul dénominateur (voir "
         "l'[annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)). Le PIB employé est, "
-        "segment par segment : jusqu'en 1985, celui de la Banque mondiale, qui accole les "
-        "bases sans les raccorder — base non précisée par la source ; ensuite celui du "
-        "ministère des Finances, en base 1983 présumée pour 1986-1991, en base 1983 pour "
-        "1992-1996, en base 1997, rétropolée par l'INS, pour 1997-2001, en base 1997 pour "
-        "2005-2009 ; ses valeurs de 2002-2004 et de 2025 lui sont propres et ne se rattachent "
-        "à aucune base (« n. r. ») ; de 2010 à 2024, celui de l'INS en base 2015, rétropolée "
+        "segment par segment : jusqu'en 1985, celui de la Banque mondiale, qui accole les bases sans les raccorder "
+        "— base non précisée par la source ; de 1986 à 1991, faute de série de l'INS, celui du "
+        "ministère des Finances, en base 1983 présumée ; ensuite celui que retient le guide, la "
+        "base de l'INS la plus récente qui couvre l'année ([annexe sur le "
+        "PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 pour 1992-1996, base 1997 pour "
+        "1997-2009, rétropolée par l'INS pour 1997-2004, base 2015 de 2010 à 2025, rétropolée "
         "par l'INS pour 2010-2014. Avant 1997, la série ne précise pas si la valeur est "
         "rétropolée. Le passage à la [base 1997](../annexe-pib.html#pib-base-1997) relève le "
         "niveau du PIB de 9,8 % en 1997, celui à la [base "
@@ -133,11 +133,11 @@ cm.figure(
         "mesure homogène sur la période ; son dénominateur exclut le service de la dette. "
         "La part du PIB change de dénominateur d'un segment à l'autre, et chacun de ces "
         "changements est une rupture de série (voir l'[annexe sur le "
-        "PIB](../annexe-pib.html#sec-pib-ruptures)). Le PIB est, en 2003-2004 et en 2025, une "
-        "valeur propre au ministère des Finances, rattachée à aucune base (« n. r. ») ; en "
-        "2005-2009, celui du ministère en base 1997 ; de 2010 à 2024, celui de l'INS en [base "
-        "2015](../annexe-pib.html#pib-base-2015), rétropolée par l'INS pour 2010-2014 : son "
-        "niveau est relevé de 4,9 % en 2010."))
+        "PIB](../annexe-pib.html#sec-pib-ruptures)). Le PIB est celui que retient le guide, la base de "
+        "l'INS la plus récente qui couvre l'année ([annexe sur le "
+        "PIB](../annexe-pib.html#sec-pib-retenu)) : la base 1997 en 2003-2009, rétropolée par "
+        "l'INS pour 2003-2004 ; la [base 2015](../annexe-pib.html#pib-base-2015) de 2010 à "
+        "2025, rétropolée par l'INS pour 2010-2014 : son niveau est relevé de 4,9 % en 2010."))
 ```
 
 Cinq constats.
@@ -287,7 +287,7 @@ Les lois qui approuvent un plan tiennent en un ou deux articles : elles approuve
 | XI^e^ Plan, 2007-2011 | dépense budgétaire, trois postes | 4 597 MD sur cinq ans (928 ; 929 ; 919 ; 912 ; 909) | 9 116,2 MD (1 281 ; 2 036 ; 1 430,0 ; 1 500,0 ; 2 869,2) | ministère des Finances [@minfin-finances-publiques-2008, annexe 23] |
 | Plan 2016-2020 | dépense budgétaire, trois postes | 11 553 MD sur cinq ans | 19 877 MD (2 210,7 ; 3 492,2 ; 4 900,0 ; 4 788 ; 4 486) | plan, volume I [@plan-2016-2020-vol1, p. 81] |
 
-: La compensation prévue par les plans de développement et la dépense réalisée. Le réalisé est le cumul des valeurs retenues dans ce volume (@tbl-compensation-compte-caisse, @tbl-compensation-2003-2011 et @tbl-compensation-2012-2025) ; pour le XI^e^ Plan, l'année 2007 y vaut 1 281 MD, et 1 282,4 MD dans l'annexe du ministère, qui donne alors un cumul de 9 117,6 MD. Les parts du PIB du IX^e^ Plan sont calculées sur le PIB du ministère des Finances en base 1997, dont la série ne dit pas s'il est rétropolé ; la Banque centrale, qui emploie le PIB de la base alors en vigueur, publie 1,8 % et 0,9 %. Le plan 2016-2020 traduit sa prévision en 2,1 % du PIB, sans préciser la base. {#tbl-compensation-plans}
+: La compensation prévue par les plans de développement et la dépense réalisée. Le réalisé est le cumul des valeurs retenues dans ce volume (@tbl-compensation-compte-caisse, @tbl-compensation-2003-2011 et @tbl-compensation-2012-2025) ; pour le XI^e^ Plan, l'année 2007 y vaut 1 281 MD, et 1 282,4 MD dans l'annexe du ministère, qui donne alors un cumul de 9 117,6 MD. Les parts du PIB du IX^e^ Plan sont calculées sur le PIB que retient le guide, celui de l'INS en base 1997, rétropolé par l'INS pour 1997-2004 ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; la Banque centrale, qui emploie le PIB de la base alors en vigueur, publie 1,8 % et 0,9 %. Le plan 2016-2020 traduit sa prévision en 2,1 % du PIB, sans préciser la base. {#tbl-compensation-plans}
 
 Les trois plans donnent trois résultats. L'objectif du IX^e^ Plan est tenu dès 1999, deux ans avant l'échéance, quelle que soit la base du PIB retenue ; la Banque centrale l'attribue à la baisse des prix à l'importation [@bct-ra-1999]. Le XI^e^ Plan prévoyait une dépense stable, proche de 900 MD par an : le réalisé est le double du prévu, et l'écart croît chaque année, de 38 % en 2007 à 216 % en 2011. Le plan 2016-2020 prévoyait de ramener la dépense de 19 025 MD sur 2011-2015 à 11 553 MD : elle atteint 1,7 fois le prévu.
 

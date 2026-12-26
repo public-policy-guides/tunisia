@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
 # séries (tunisia_data) : recettes-fiscales-composition, denominateurs-depenses-etat-pib, budget-recettes-totales
 # sources (citation) : @minfin-recettes-fiscales; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi; @minfin-recettes-non-fiscales-xls
 # fiches : sources/minfinances-recettes-fiscales.md, sources/jort-lois-de-finances-fonds-credits.md
-# méthode/hypothèses : sources/minfinances-recettes-fiscales.md, LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# méthode/hypothèses : sources/minfinances-recettes-fiscales.md, LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
 # note : Les recettes fiscales de l'État : composition en dinars, pression fiscale et composition en % du PIB et des recettes de l'État, 1986-2025
 annee,irpp_MDT,is_MDT,tva_MDT,consommation_MDT,douanes_MDT,autres_indirects_MDT,total_MDT,pression_fiscale_pct_pib,irpp_pct_pib,is_pct_pib,tva_pct_pib,consommation_pct_pib,douanes_pct_pib,autres_indirects_pct_pib,irpp_pct_rec,is_pct_rec,tva_pct_rec,consommation_pct_rec,douanes_pct_rec,autres_indirects_pct_rec
 1986,219.1,158.4,433.4,103.6,277.8,439.7,1632.0,22.8,3.1,2.2,6.1,1.4,3.9,6.1,9.7,7.0,19.1,4.6,12.2,19.4
@@ -21,14 +21,14 @@ annee,irpp_MDT,is_MDT,tva_MDT,consommation_MDT,douanes_MDT,autres_indirects_MDT,
 1999,892.7,492.3,1625.2,857.8,687.1,652.9,5208.0,19.1,3.3,1.8,6.0,3.2,2.5,2.4,14.6,8.0,26.5,14.0,11.2,10.6
 2000,1021.823,574.985,1792.328,916.276,641.591,731.405,5678.408,19.3,3.5,2.0,6.1,3.1,2.2,2.5,15.6,8.8,27.4,14.0,9.8,11.2
 2001,1152.8,674.9,1930.0,1019.8,655.2,788.8,6221.5,19.6,3.6,2.1,6.1,3.2,2.1,2.5,16.2,9.5,27.2,14.4,9.2,11.1
-2002,1213.9,810.7,1895.1,1044.9,594.8,869.8,6429.2,20.0,3.8,2.5,5.9,3.3,1.9,2.7,15.8,10.6,24.7,13.6,7.7,11.3
-2003,1309.0,867.8,2006.3,1073.1,553.6,820.9,6630.7,19.1,3.8,2.5,5.8,3.1,1.6,2.4,16.7,11.1,25.7,13.7,7.1,10.5
-2004,1436.8,948.4,2257.8,1150.4,556.7,901.85,7251.95,19.3,3.8,2.5,6.0,3.1,1.5,2.4,16.5,10.9,25.9,13.2,6.4,10.3
+2002,1213.9,810.7,1895.1,1044.9,594.8,869.8,6429.2,19.5,3.7,2.5,5.8,3.2,1.8,2.6,15.8,10.6,24.7,13.6,7.7,11.3
+2003,1309.0,867.8,2006.3,1073.1,553.6,820.9,6630.7,18.7,3.7,2.5,5.7,3.0,1.6,2.3,16.7,11.1,25.7,13.7,7.1,10.5
+2004,1436.8,948.4,2257.8,1150.4,556.7,901.85,7251.95,18.7,3.7,2.4,5.8,3.0,1.4,2.3,16.5,10.9,25.9,13.2,6.4,10.3
 2005,1524.2,1361.94,2301.14,1211.64,505.94,999.4,7904.26,18.9,3.6,3.3,5.5,2.9,1.2,2.4,16.4,14.7,24.8,13.1,5.5,10.8
 2006,1717.0,1389.8,2465.45,1254.9,489.85,1152.65,8469.65,18.5,3.8,3.0,5.4,2.7,1.1,2.5,16.3,13.2,23.4,11.9,4.6,10.9
 2007,1948.8,1748.8,2660.45,1361.55,514.3,1274.1,9508.0,19.1,3.9,3.5,5.3,2.7,1.0,2.6,17.0,15.3,23.2,11.9,4.5,11.1
-2008,2145.3,2415.5,3309.0,1464.8,584.74,1411.6,11330.94,20.5,3.9,4.4,6.0,2.6,1.1,2.6,15.6,17.6,24.1,10.7,4.3,10.3
-2009,2379.4,2266.0,3399.7,1596.2,520.2,1523.7,11685.2,19.8,4.0,3.8,5.8,2.7,0.9,2.6,17.3,16.5,24.7,11.6,3.8,11.1
+2008,2145.3,2415.5,3309.0,1464.8,584.74,1411.6,11330.94,20.5,3.9,4.4,6.0,2.7,1.1,2.6,15.6,17.6,24.1,10.7,4.3,10.3
+2009,2379.4,2266.0,3399.7,1596.2,520.2,1523.7,11685.2,19.9,4.1,3.9,5.8,2.7,0.9,2.6,17.3,16.5,24.7,11.6,3.8,11.1
 2010,2600.1,2432.6,3749.8,1563.3,563.9,1789.0,12698.7,19.2,3.9,3.7,5.7,2.4,0.9,2.7,17.5,16.4,25.3,10.5,3.8,12.1
 2011,2873.0,3041.3,3848.4,1468.7,561.2,1837.3,13629.9,20.1,4.2,4.5,5.7,2.2,0.8,2.7,17.1,18.2,23.0,8.8,3.3,11.0
 2012,3187.9,2901.3,4375.8,1597.6,715.5,2086.5,14864.6,20.1,4.3,3.9,5.9,2.2,1.0,2.8,17.2,15.7,23.7,8.6,3.9,11.3
@@ -44,4 +44,4 @@ annee,irpp_MDT,is_MDT,tva_MDT,consommation_MDT,douanes_MDT,autres_indirects_MDT,
 2022,10075.3,4314.68,10174.0,3604.0,1784.2,5497.2,35449.38,25.4,7.2,3.1,7.3,2.6,1.3,3.9,24.4,10.5,24.7,8.7,4.3,13.3
 2023,11373.6,4657.2,10464.0,3809.4,1849.0,5884.0,38037.2,25.4,7.6,3.1,7.0,2.5,1.2,3.9,26.1,10.7,24.1,8.8,4.3,13.5
 2024,12376.2,5425.8,11253.2,3983.8,2071.3,6613.6,41723.9,26.1,7.7,3.4,7.0,2.5,1.3,4.1,26.2,11.5,23.8,8.4,4.4,14.0
-2025,12913.3,6511.0,11724.5,4237.5,2278.9,7084.6,44749.8,25.9,7.5,3.8,6.8,2.5,1.3,4.1,25.9,13.0,23.5,8.5,4.6,14.2
+2025,12913.3,6511.0,11724.5,4237.5,2278.9,7084.6,44749.8,26.1,7.5,3.8,6.8,2.5,1.3,4.1,25.9,13.0,23.5,8.5,4.6,14.2

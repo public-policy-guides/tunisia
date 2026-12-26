@@ -11,8 +11,8 @@ D'OÙ VIENNENT LES DONNÉES. Deux séries snapshotées dans `precis/_seriescache
 `cnss-produits-charges-techniques` (produits techniques R et charges techniques D, tous régimes
 gérés par la CNSS, MD courants, 2000-2020, prolongée 2021 pour les produits) et
 `cnss-resultat-exercice` (résultat de l'exercice de la caisse, lacunaire, 2009-2023 ; une ligne
-par (année, source), valeur retenue = colonne `retenu`). Le PIB au dénominateur est celui que
-retient le ministère des Finances (série `irpp-ratios`).
+par (année, source), valeur retenue = colonne `retenu`). Le PIB au dénominateur est le PIB de
+normalisation du guide (Q87 a ; série `denominateurs-depenses-etat-pib`).
 
 LE SOLDE TECHNIQUE N'EST PAS LE RÉSULTAT. R − D est le solde technique : il ignore les frais de
 gestion, les provisions et les placements. Le résultat de l'exercice, lui, en tient compte, et
@@ -44,7 +44,7 @@ import figtools  # noqa: E402
 
 SERIE_PC = "cnss-produits-charges-techniques"
 SERIE_RES = "cnss-resultat-exercice"
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE = 2006  # champ CNAM : branches maladie et AT-MP transférées
 VUES = ("flux", "solde", "solde_pib")
 
@@ -88,8 +88,8 @@ _L = {
                      "ar": "نتيجة السنة المحاسبية (م.د)"},
     "col_statut": {"fr": "Statut du résultat", "ar": "حالة النتيجة"},
     "col_resultat_pib": {"fr": "Résultat (% du PIB)", "ar": "النتيجة (% من الناتج)"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "statut_realise": {"fr": "réalisé", "ar": "منجَز"},
     "statut_budget": {"fr": "budget (fragile)", "ar": "موازنة (هشّ)"},
     "statut_provisoire": {"fr": "provisoire", "ar": "وقتي"},
@@ -138,8 +138,8 @@ def _resultat() -> dict[int, tuple[float, str]]:
 
 def _pib() -> dict[int, float]:
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _segments(annees: list[int]) -> list[list[int]]:
@@ -236,7 +236,7 @@ def fig_vue(vue: str = "flux"):
 def vues() -> list[tuple[str, object]]:
     """Les trois vues de la figure, pour `figtools.figure_tabs`."""
     out = [(_lab(f"vue_{v}"), fig_vue(v)) for v in VUES]
-    # `irpp-ratios` n'est cité que pour son PIB : le titre de la série (« ratios au budget »)
+    # `denominateurs-depenses-etat-pib` n'est cité que pour son PIB : le titre de la série (« dépenses de l'État »)
     # ne rend pas budgétaires les comptes d'une caisse de sécurité sociale.
     out[-1][1].denominateur_series = (SERIE_PIB,)
     return out
