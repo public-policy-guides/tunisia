@@ -505,6 +505,107 @@ _metadonnees:
         title: قانون عدد 37 لسنة 2019 مؤرخ في 30 أفريل 2019 يتعلق بتنقيح وإتمام القانون
           عدد 12 لسنة 1985 المؤرخ في 5 مارس 1985 المتعلق بنظام الجرايات المدنية والعسكرية
           للتقاعد وللباقين على قيد الحياة في القطاع العمومي، الفصل 4
+  cnss.fonds_special_employeur:
+    reference:
+      '1975-01-01':
+      - href: https://www.pist.tn/jort/1974/1974F/Jo08074.pdf
+        note: 'JORT n° 80, p. 2919. Majore de 0,5 % la cotisation patronale de l''article
+          41 de la loi n° 60-30 « à compter du 1er janvier 1975 » ; l''article 58
+          en affecte le produit au fonds spécial. Édition arabe : https://www.pist.tn/jort/1974/1974A/Ja08074.pdf'
+        title: Loi n° 74-101 du 25 décembre 1974 portant loi de finances pour la gestion
+          1975, articles 57 et 58
+  cnss.maladie_employeur:
+    reference:
+      '1997-02-04':
+      - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
+        note: 'JORT n° 10, p. 155. L''article 41 (nouveau) porte le taux global des
+          régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l''employeur
+          et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
+          pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
+          la réduction conventionnelle de deux points du paragraphe 2. La date retenue
+          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+        title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
+          1960 relative à l'organisation des régimes de sécurité sociale, article
+          41 (nouveau)
+      '2007-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'JORT n° 49 du 19 juin 2007, p. 2158-2159 (lu à l''OCR). Article 6,
+          salariés du régime des salariés non agricoles de la CNSS : cotisation d''assurance
+          maladie de 5,32 % au 1er juillet 2007, soit « 4,75 % prélevé sur le taux
+          global » de la loi n° 60-30 et 0,57 % de cotisations supplémentaires à la
+          charge de l''employeur ; 6,04 % au 1er juillet 2008 et 6,75 % au 1er juillet
+          2009, le supplément étant « supporté en totalité par le salarié ». Le partage
+          des 4,75 points entre employeur et salarié (clé 13/18 du taux global) n''est
+          écrit dans aucun texte lu : c''est un calcul. Édition arabe non relue :
+          https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf Valeur : 4,75 × 13/18
+          + 0,57 = 4,0006 %.'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, article 6
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: أمر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها، الفصل 6
+  cnss.maladie_salarie:
+    reference:
+      '1997-02-04':
+      - href: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
+        note: 'JORT n° 10, p. 155. L''article 41 (nouveau) porte le taux global des
+          régimes de la loi n° 60-30 à 18 %, réparti 13 % à la charge de l''employeur
+          et 5 % à la charge du travailleur. La loi n''énonce pas de date d''effet
+          pour ce taux : la seule date qu''elle fixe, le 1er octobre 1996, porte sur
+          la réduction conventionnelle de deux points du paragraphe 2. La date retenue
+          ici est celle de la publication. Édition arabe : https://www.pist.tn/jort/1997/1997A/Ja01097.pdf'
+        title: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre
+          1960 relative à l'organisation des régimes de sécurité sociale, article
+          41 (nouveau)
+      '2008-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'JORT n° 49 du 19 juin 2007, p. 2158-2159 (lu à l''OCR). Article 6,
+          salariés du régime des salariés non agricoles de la CNSS : cotisation d''assurance
+          maladie de 5,32 % au 1er juillet 2007, soit « 4,75 % prélevé sur le taux
+          global » de la loi n° 60-30 et 0,57 % de cotisations supplémentaires à la
+          charge de l''employeur ; 6,04 % au 1er juillet 2008 et 6,75 % au 1er juillet
+          2009, le supplément étant « supporté en totalité par le salarié ». Le partage
+          des 4,75 points entre employeur et salarié (clé 13/18 du taux global) n''est
+          écrit dans aucun texte lu : c''est un calcul. Édition arabe non relue :
+          https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf Valeur : 4,75 × 5/18 +
+          0,72 (6,04 − 5,32) = 2,0394 %.'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, article 6
+      - href: https://www.pist.tn/jort/2007/2007A/Ja0492007.pdf
+        title: أمر عدد 1406 لسنة 2007 مؤرخ في 18 جوان 2007 يتعلق بضبط قاعدة احتساب
+          نسب الاشتراكات المستوجبة بعنوان النظام القاعدي للتأمين على المرض ومرحلية
+          تطبيقها، الفصل 6
+      '2009-07-01':
+      - href: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+        note: 'Décret n° 2007-1406, article 6, troisième étape : taux total 6,75 %
+          au 1er juillet 2009 ; hausse de 0,71 point (6,75 − 6,04) à la charge du
+          salarié. Valeur : 2,0394 + 0,71 = 2,7494 %.'
+        title: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des
+          taux de cotisations dues au titre du régime de base d'assurance maladie
+          et ses étapes d'application, article 6
+  cnss.pst_employeur:
+    reference:
+      '1996-11-22':
+      - href: https://www.pist.tn/jort/1996/1996F/Jo09496.pdf
+        note: 'JORT n° 94, p. 2319-2320. Institue « une cotisation complémentaire
+          de 0,4 % des salaires à prélever sur le taux global des cotisations de sécurité
+          sociale fixé par la loi n° 60-30 ». La loi n''énonce pas de date d''effet
+          ; la date retenue est celle de la publication. Édition arabe : https://www.pist.tn/jort/1996/1996A/Ja09496.pdf'
+        title: Loi n° 96-101 du 18 novembre 1996 relative à la protection sociale
+          des travailleurs, article 5
+  cnss.pst_salarie:
+    reference:
+      '1996-11-22':
+      - href: https://www.pist.tn/jort/1996/1996F/Jo09496.pdf
+        note: 'JORT n° 94, p. 2319-2320. Institue « une cotisation complémentaire
+          de 0,4 % des salaires à prélever sur le taux global des cotisations de sécurité
+          sociale fixé par la loi n° 60-30 ». La loi n''énonce pas de date d''effet
+          ; la date retenue est celle de la publication. Édition arabe : https://www.pist.tn/jort/1996/1996A/Ja09496.pdf'
+        title: Loi n° 96-101 du 18 novembre 1996 relative à la protection sociale
+          des travailleurs, article 5
   irpp.bareme_irpp:
     reference:
       '1990-01-01':
@@ -1146,6 +1247,35 @@ cnrps.retraite_salarie:
   '2020-01-01':
   - - 0
     - 0.092
+cnss.fonds_special_employeur:
+  '1975-01-01':
+  - - 0
+    - 0.005
+cnss.maladie_employeur:
+  '1997-02-04':
+  - - 0
+    - 0.034306
+  '2007-07-01':
+  - - 0
+    - 0.040006
+cnss.maladie_salarie:
+  '1997-02-04':
+  - - 0
+    - 0.013194
+  '2008-07-01':
+  - - 0
+    - 0.020394
+  '2009-07-01':
+  - - 0
+    - 0.027494
+cnss.pst_employeur:
+  '1996-11-22':
+  - - 0
+    - 0.002889
+cnss.pst_salarie:
+  '1996-11-22':
+  - - 0
+    - 0.001111
 irpp.bareme_irpp:
   '1990-01-01':
   - - 0

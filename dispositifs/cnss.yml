@@ -1,0 +1,156 @@
+# Dispositif « cotisations CNSS du RSNA hors pensions » (juriste, 26/12). Mesuré par ppg-agreement.
+# datation: paie = salaires dus à compter de la date. Pages selon la convention du fascicule : la ligne
+# « N° X … Page N » TERMINE sa page (vérifiée sur JORT n° 49/2007 : OCR page par page, art. 3 sous « Page 2156 »).
+# Mode de lecture dit pour chaque ligne. Éditions françaises seules relues ; éditions arabes NON relues.
+# CONCLUSION DE FOND : aucun texte lu ne fixe la part de la famille, des indemnités maladie-maternité, du
+# décès ni de l'AT en vingtièmes de la masse. Seuls textes lus : taux global 13 %/5 % (loi 97-4) ; part
+# assurance maladie « 4,75 % prélevé sur le taux global » (décret 2007-1406, en % de salaire, pas en vingtièmes) ;
+# « un point » transféré à l'AT (décret 95-538, en point) ; 0,4 % protection sociale (loi 96-101, en % de salaire).
+# Le partage employeur / salarié (13/18 et 5/18) d'une part prélevée sur le taux global n'est écrit dans AUCUN
+# texte lu : toutes les valeurs ci-dessous marquées CALCULÉ en dépendent.
+
+id: cnss
+titre: Cotisations de sécurité sociale du régime des salariés non agricoles (CNSS), hors pensions
+traductions:
+  ar: {titre: مساهمات الصندوق الوطني للضمان الاجتماعي (غير الجرايات)}
+etapes:
+  - id: cnss-1975
+    periode: paie 1975
+    nature: >
+      Loi de finances pour 1975, art. 57 : « le taux de la cotisation patronale due au titre des régimes de
+      sécurité sociale et visée à l'article 41 de la loi n° 60-30 est majoré, à compter du 1er janvier 1975,
+      de 0,5 % de l'ensemble des salaires » (exclusion des employeurs bénéficiant de la loi 72-38, industries
+      exportatrices). Art. 58 : le produit est affecté « notamment à la promotion des actions et interventions
+      dans les domaines économiques » et réparti par arrêté du Premier ministre ; l'expression « fonds spécial
+      de l'État » ne figure pas à l'art. 58 tel que lu (OCR) : à contrôler. Majoration patronale seule.
+    date_effet: "1975-01-01"
+    rupture: true
+    statut: verifie        # image 90 dpi lue à l'écran + OCR 200 dpi partiel ; page 2919 (en-tête en haut de page)
+    textes:
+      - loi: Loi n° 74-101 du 25 décembre 1974 portant loi de finances pour la gestion 1975
+        article: art. 57 et 58
+        jo: JORT n° 80 du 31 décembre 1974, p. 2919 (image ; numéro de page lu dans l'en-tête, pdf p. 11)
+        url: https://www.pist.tn/jort/1974/1974F/Jo08074.pdf
+
+  - id: cnss-1995
+    periode: paie 1995
+    nature: >
+      Décret 95-538 : art. 1er fixe le tarif AT par 18 secteurs (de 0,60 % à 7,20 %) ; art. 2 « il est procédé
+      au transfert d'un point des cotisations au régime général (loi 60-30) au profit du régime AT (loi 94-28) »
+      et fixe les taux des employeurs affiliés à la CNSS (de 0,50 % à 5 %). Art. 28 non relu (effet au
+      1er janvier 1995 d'après la note du modèle). La cotisation AT est celle des employeurs : le texte ne
+      crée aucune cotisation salariée AT et ne partage pas le « point » entre employeur et travailleur.
+    date_effet: "1995-01-01"
+    rupture: true
+    statut: annonce        # couche texte ; date d'effet (art. 28) non relue
+    textes:
+      - loi: Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
+        article: art. 1er et 2
+        jo: JORT n° 30 du 14 avril 1995, p. 690 (art. 1er, début) et p. 691 (art. 1er fin, art. 2) (couche texte)
+        url: https://www.pist.tn/jort/1995/1995F/Jo03095.pdf
+      - loi: Loi n° 94-28 du 21 février 1994 portant régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
+        article: non relue
+        jo: JORT n° 15 de 1994, p. 308-318 (catalogue)
+        url: https://www.pist.tn/jort/1994/1994F/Jo01594.pdf
+
+  - id: cnss-1996
+    periode: paie 1996
+    nature: >
+      Loi 96-101 : financement de la protection sociale des travailleurs licenciés notamment par « une
+      cotisation complémentaire de 0,4 % des salaires à prélever sur le taux global des cotisations de sécurité
+      sociale fixé par la loi 60-30 » (art. 5). Aucune date d'effet ; aucun partage employeur / salarié.
+    date_effet: "1996-11-22"   # publication (convention)
+    rupture: true
+    statut: annonce
+    textes:
+      - loi: Loi n° 96-101 du 18 novembre 1996 relative à la protection sociale des travailleurs
+        article: art. 5
+        jo: JORT n° 94 du 22 novembre 1996, p. 2320 (couche texte ; art. 2-5 sous la ligne « Page 2319 », donc p. 2320)
+        url: https://www.pist.tn/jort/1996/1996F/Jo09496.pdf
+      - loi: Loi n° 2002-24 du 27 février 2002 modifiant la loi 96-101
+        article: art. 2 (réécrit les art. 1, 2, 6, 7 ; supprime l'art. 8) — l'art. 5 n'est pas cité, donc maintenu
+        jo: JORT n° 18 de 2002, p. 515 (image, OCR p. 515 partiel)
+        url: https://www.pist.tn/jort/2002/2002F/Jo0182002.pdf
+
+  - id: cnss-1997
+    periode: paie 1997
+    nature: >
+      Art. 41 (nouveau) de la loi 60-30 : taux globaux de 13 % (employeurs) et 5 % (travailleurs) des salaires.
+      Aucune ventilation par branche. Pas de date d'effet (art. 2 : 1er octobre 1996 pour la seule réduction
+      conventionnelle de 2 points).
+    date_effet: "1997-02-04"   # publication (convention)
+    rupture: true
+    statut: annonce
+    textes:
+      - loi: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
+        article: art. 1er (art. 41 nouveau), art. 2
+        jo: JORT n° 10 du 4 février 1997, p. 155 (couche texte)
+        url: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
+
+  - id: cnss-2007
+    periode: paie 2007-2009
+    nature: >
+      Décret 2007-1406, art. 6 : cotisation d'assurance maladie (régime de base, loi 2004-71) des salariés
+      CNSS non agricoles = 5,32 % de l'assiette au 1er juillet 2007 (« 4,75 % prélevé sur le taux global » de
+      la loi 60-30 + 0,57 % de cotisations supplémentaires à la charge de l'employeur), puis 6,04 % au
+      1er juillet 2008 et 6,75 % au 1er juillet 2009, le supplément étant « supporté en totalité par le salarié ».
+      Lecture du modèle (employeur 0,57 maintenu ; hausses de 0,72 puis 0,71 au salarié) compatible avec les
+      totaux ; lecture contraire possible (supplément total 1,29 puis 2,00 au salarié, employeur ramené à 0) :
+      le texte dit « le taux des cotisations supplémentaires est supporté en totalité par le salarié ».
+    date_effet: "2007-07-01"
+    rupture: true
+    statut: annonce        # OCR 200 dpi page par page, art. 6 lu ; deux lectures
+    textes:
+      - loi: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application
+        article: art. 3 (6,75 %), art. 6 (salariés CNSS non agricoles)
+        jo: JORT n° 49 du 19 juin 2007, p. 2156 (art. 3), p. 2158-2159 (art. 6) (image, OCR)
+        url: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+
+parametres:
+  # --- Les valeurs ci-dessous sont des VENTILATIONS CALCULÉES (clé 13/18 et 5/18 : aucun texte lu) ---
+  - id: pst_employeur
+    datation: paie
+    type: bareme
+    libelle: Protection sociale des travailleurs, part de l'employeur (0,4 % × 13/18, CALCULÉ)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.protection_sociale_travailleurs
+    etapes: {"1996-11-22": cnss-1996}
+    valeurs:
+      "1996-11-22": [[0, 0.002889]]   # CALCULÉ : loi 96-101 art. 5 lit 0,4 % au total, sans partage
+  - id: pst_salarie
+    datation: paie
+    type: bareme
+    libelle: Protection sociale des travailleurs, part du salarié (0,4 % × 5/18, CALCULÉ)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.protection_sociale_travailleurs
+    etapes: {"1996-11-22": cnss-1996}
+    valeurs:
+      "1996-11-22": [[0, 0.001111]]   # CALCULÉ (idem)
+  - id: maladie_employeur
+    datation: paie
+    type: bareme
+    libelle: Assurance maladie, part de l'employeur (décret 2007-1406 art. 6, lecture du modèle)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.maladie
+    etapes: {"2007-07-01": cnss-2007}
+    valeurs:
+      "2007-07-01": [[0, 0.040006]]   # 4,75×13/18 (CALCULÉ) + 0,57 (lu, art. 6-1). Avant 2007 : INDÉCIDABLE (aucun texte lu pour 3,4306 en 1997)
+  - id: maladie_salarie
+    datation: paie
+    type: bareme
+    libelle: Assurance maladie, part du salarié (décret 2007-1406 art. 6, lecture du modèle)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.maladie
+    etapes: {"2008-07-01": cnss-2007, "2009-07-01": cnss-2007}
+    valeurs:
+      "2008-07-01": [[0, 0.020394]]   # + 0,72 (6,04 − 5,32, lu art. 6-2)
+      "2009-07-01": [[0, 0.027494]]   # + 0,71 (6,75 − 6,04, lu art. 6-3)
+  - id: fonds_special_employeur
+    datation: paie
+    type: bareme
+    libelle: Majoration de la cotisation patronale (loi 74-101, art. 57)
+    unite: taux
+    chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.fonds_special_etat
+    etapes: {"1975-01-01": cnss-1975}
+    valeurs:
+      "1975-01-01": [[0, 0.005]]   # LU : loi 74-101 art. 57, JORT n° 80/1974, p. 2919 (image)

@@ -191,7 +191,35 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2017-47, décret gouvernemental 2021-318, décret du 12/04/1951 ; régime facultatif (art. 5 et 14 du décret
   2007-1406 : actifs 4 → 2,75 %, pensionnés 3 → 4 %) non modélisé ; aucun palier après 2010 trouvé (recherche
   catalogue seulement) ; sommaires arabes de 1973, 1974, 1993 non lus.
-- [ ] **Autres dispositifs** : cotisations CNSS maladie/famille/AT.
+- [x] **Dispositif CNSS hors pensions** (26/12, juriste ; openfisca-tunisia #593 = 0.201.8, références seulement) :
+  `dispositifs/cnss.yml` — majoration patronale 0,5 % (loi 74-101 art. 57, JORT n° 80/1974 p. 2919, image : accord),
+  AT (décret 95-538 art. 1-2, p. 690-691), protection sociale 0,4 % (loi 96-101 art. 5, p. 2320 ; maintenu par
+  2002-24), taux global 13/5 (loi 97-4), assurance maladie 5,32/6,04/6,75 % (décret 2007-1406 art. 6, JORT n° 49/2007
+  p. 2158-2159, OCR). Accord : valeur 122/124, date 123/123, texte 119/121 (planchers réécrits). Écarts restants :
+  maladie 1997 (3,4306/1,3194 : aucun texte, indécidable) ; citation de la protection sociale (2002-24 contre 60-30).
+- [ ] **CNSS hors pensions, reports** : aucun texte ne partage entre employeur et salarié les parts prélevées sur
+  le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
+  (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
+  aucune cotisation salariée, alors que le modèle porte 0,2778 % salarié (à trancher, voir décision 4) ; art. 28 du
+  décret 95-538 (date d'effet), loi 94-28, décret 2007-1366, loi 2004-71 art. 15, loi 88-38, décret 90-548
+  (pêcheurs, « répartition du taux entre les régimes ») non lus ; éditions arabes non relues ; décret 2007-1406
+  art. 6 : seconde lecture possible (supplément total 1,29 puis 2,00 au salarié, employeur ramené à 0).
+- [ ] **DÉCISION À REPRENDRE (1, RSNA quote-part)** — fait nouveau du 26/12 : relecture faite (97-555 : seulement
+  l'art. 9 ; 2003-1212 fr et ar : « 7,25/20e de la masse » / « 7,25 من 20 من جملة مساهمات ») → indécidable par les
+  textes, lecture littérale seule appuyée sur un texte. MAIS les autres branches sont fixées EN POINTS de salaire
+  (maladie « 4,75 % prélevé sur le taux global », AT « un point », protection sociale « 0,4 % à prélever sur le
+  taux global »), et les points du modèle totalisent 18 = taux global. B appliqué aux seules pensions ferait
+  tomber le total sous les 18 % de la loi 97-4 et sous les taux publiés par la CNSS. Options : (A) garder la
+  lecture en points (modèle inchangé ; guide note la lettre du décret) ; (B1) littérale pour les pensions seules
+  (total < 18 %, contraire à la loi 97-4) ; (B2) littérale pour les pensions et l'écart (0,725 point en 2003)
+  reporté sur la branche famille, résiduelle et sans texte (totaux préservés). Recommandation : **A pour le
+  modèle** (cohérence avec les branches fixées en points et avec le taux global), le guide exposant la lettre de
+  l'art. 5 b et les deux lectures ; B2 si l'on tient à la lettre jusque dans la ventilation. Rien n'a été
+  modifié dans le modèle en attendant.
+- [ ] **DÉCISION 4 (nouvelle) : cotisation AT salariée du modèle** (0,2778 % depuis 1995, 0,7222 % employeur) :
+  le décret 95-538 transfère « un point » du régime général sans le partager. (A) garder (clé 13/18 appliquée
+  au point, comme les autres branches) ; (B) tout mettre à l'employeur. Reco A tant qu'aucun texte ne tranche
+  (le point vient d'un taux global payé par les deux parties) ; à noter comme convention dans le modèle.
 - [x] (25/12, core #80) **Pour le core (session roadmap / socle)** : `act_ids` lit un faux acte « loi 105 » dans « loi de
   finances pour l'année 2017, JORT n° 105 » (fenêtre de 60 caractères après « loi » qui franchit
   « JORT n° »). Sans effet ici (symétrique), mais peut créer des désaccords de texte ailleurs.
