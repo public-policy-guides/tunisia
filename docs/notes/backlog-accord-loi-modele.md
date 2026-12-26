@@ -158,14 +158,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   par le juriste le 25/12 nuit) limitée aux art. 9 et 13 de la loi 85-12 → paliers 13,7/14,2 % salarié et 22,5 % employeur retirés
   du nœud gouvernement/députés/gouverneurs. LF 2002 art. 85 (JORT 104/2001 p. 4260), 83-31 art. 3 (supplément
   5 % par semestre au-delà de 2 ans, p. 808) et 85-16 art. 3 d'origine (30/60/90 %, p. 376) vérifiés.
-- [ ] **Décisions tranchées par l'utilisateur (25/12 soir, « je suis tes recos »)** :
+- [x] **Décisions tranchées par l'utilisateur (25/12 soir, « je suis tes recos »)** — (1) remplacée par la décision 1A du 26/12 (lecture en points) ; (2) et (3) faits :
   (1) RSNA quote-part → **B**, lecture littérale (fraction × taux global), après relecture des décrets
   97-555 et de 2003 ; puis corriger le modèle et sortir le brouillon vers `dispositifs/` ;
   (2) crédit d'impôt en arabe → **B**, aligner le chapitre sur « الاعتماد الجبائي » (loi 87-48), après
   lecture de l'art. 27 de la LF 1983, éd. arabe ; (3) pensionnés CNRPS 1973 → **A**, garder 2 %.
   → (2) FAIT le 26/12 (LF 1983 art. 27-28, LF 1988 art. 29, LF 1989 art. 60 lus en arabe à l'OCR ; voir
   resolution-todo-irpp.md) ; (3) appliqué (rien à changer) ; (1) reste à faire.
-- [ ] **Dispositif cotisations (RSNA, pensions)** — décision 1 finalement A (26/12, après relecture) : le brouillon peut passer dans `dispositifs/` avec la lecture en points (valeurs du modèle), la lettre de l'art. 5 b exposée en note ; brouillon
+- [x] **Dispositif cotisations (RSNA, pensions)** (FAIT : tunisia #99, `dispositifs/rsna-pensions.yml`) — décision 1 finalement A (26/12, après relecture) : le brouillon peut passer dans `dispositifs/` avec la lecture en points (valeurs du modèle), la lettre de l'art. 5 b exposée en note ; brouillon
   `dispositifs/rsna-pensions.yml` (ex-brouillon, 26/12 ; 1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
   d'interprétation avec le modèle sur la quote-part (art. 5 b du décret 74-499) : le modèle la lit en points de
   salaire (partage 5/18 – 13/18), le texte en fraction × taux global ; écarts dès 1997 (employeur 7,0139 % contre
@@ -249,8 +249,15 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   inférence (aucun texte ne date le § 1) ; la protection sociale (loi 96-101) garde sa propre date (22/11/1996) ;
   (C) reporter aussi la réduction au 04/02/1997 — contraire à la lettre de l'art. 2 : écartée. **Recommandation :
   B** (modèle et guide, note « date inférée de l'art. 2 et de la pratique de la CNSS »). Ce qui ferait changer :
-  un texte d'application (décret 97-1645 sur les conditions de la réduction, circulaire) datant autrement le § 1,
-  ou la lecture des art. 39-42 de la loi 88-145 montrant un taux 13/5 déjà en vigueur avant 1996.
+  un texte d'application (décret 97-1645 sur les conditions de la réduction, circulaire) datant autrement le § 1.
+  Art. 39-42 de la loi 88-145 (LF 1989, JORT n° 87/1988 p. 1797-1798, OCR 250 dpi, lus le 26/12) : ils ne
+  touchent pas le taux global ; art. 39 « abattement des cotisations patronales de sécurité sociale égal à 2 % des
+  salaires déclarés » pour les employeurs des **industries manufacturières** assurant un régime contractuel
+  d'assurance maladie, effet au premier jour du trimestre suivant la demande ; art. 40 : leurs salariés perdent
+  les soins de la loi 60-30 ; art. 41 : prestations au moins égales ; art. 42 : décret d'application. La loi 97-4
+  (art. 3 les abroge) généralise donc à tous les secteurs un abattement qui existait depuis 1989. REPORT modèle :
+  `reduction_conventionnelle` ne commence qu'au 01/10/1996 ; l'abattement 1989-1996 (industries
+  manufacturières, sur option) n'est pas modélisé (variable de secteur absente ?).
 - [x] **CNSS citée dans le modèle ; AT 1995-1997 ; famille 1997-2002** (26/12, openfisca-tunisia #595 = 0.201.10) :
   les références du secteur privé ne pointent que vers le JORT (test `test_toutes_les_references_du_secteur_prive_
   pointent_vers_le_jort`) → Rétrospective et annuaires 2010/2013 cités dans la `documentation` (rang 2, confirmation)
