@@ -379,6 +379,11 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     test_years ou aux revenus d'openfisca-tunisia, sans urgence.
   - [ ] (27/12) Nettoyage des légendes mortes REPORTÉ au prochain rendu de ces volumes : toucher les modules purge
     le gel de cinq volumes (dont fiscalité) pour du code qui ne s'affiche jamais.
+  - [x] (27/12) S1314 CORRIGÉ : tunisia-data #204 (bases par édition, valeurs inchangées, 3 segments 2001-2004 /
+    2005-2014 / 2015-2025), #205 (caveats_ar) ; figure du guide : tunisia #114 (trois segments, solde au PIB de même
+    base et même édition ; 2004 : 0,40 → 0,44 %). Reports tunisia-data : la note dit 37 lignes reconstituées, le script
+    33 ; aucune concordance 1983/1997 (2005-2008) ; note INS du 15/08/2021 sur le changement de base à lire pour la
+    quasi-identité 1997/2015 (« non établie »).
   - [x] (27/12) ARBITRÉ (comptable national, vérifié à la page) : le libellé « base 1983 » est FAUX pour 9 éditions
     sur 13. Éditions 2001-2005 à 2004-2008 en base 1983 (couverture, en-têtes ; S1314 de 2004-2008 p. 68) ;
     2005-2009 à 2013-2017 en base 1997 (couverture ; préface de 2005-2009 p. 3, SCN93). Cause :
@@ -460,7 +465,18 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (DL 2022-79 art. 22, JORT 141/2022 p. 3559) ; barème à trois points `taux_is_35_pc/bareme_trois_points` (LF 2020
     art. 39 §2, p. 4435), avec test. Reports : ces paramètres de la CSS des entreprises ne sont lus par aucune
     formule ; dates 2018 (LF 2018, LF 2019 art. 87-88) non relues ; note arabe de `taux_is_10_pc` non relue.
-  - [ ] Écarts (c) et (d) du lot 1 restent (texte ci-dessous). Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
+  - [x] Écarts (c) et (d) du lot 1 (juriste puis modeliste, 27/12 ; openfisca-tunisia #605, 0.201.20, métadonnées) :
+    (c) PNAFN INDÉCIDABLE : circulaire n° 12 du 27 mai 2011 lue (OCR arabe) sans montant mensuel ; circulaire n° 3
+    absente du corpus ; rien au JORT 2009-2012 ; notes « Indécidable (D) » aux 2010-07-01 et 2011-07-01 (Banque
+    mondiale : 56,7 en 2010). Reports : relire à l'image le seuil 555 ou 585 D de la circulaire n° 12 ; retrouver la
+    circulaire n° 3 (social.gov.tn). (d) RSA : art. 50 de la loi 81-6 vérifié à l'image (JORT n° 9 du 13/02/1981,
+    p. 270) : « trois ou cinq dernières années », la plus avantageuse ; le modèle a 10 ans. Note datée ajoutée, valeur
+    inchangée : la formule du salaire de référence RSA est inachevée (`n` non défini), `regimes/rsa.py` n'est branché
+    nulle part, et `periode_remplacement_base` sert de seuil d'annuités dans `pension_generique`.
+  - [ ] REFONTE RSA (modeliste, chantier) : réécrire le salaire de référence annuel (SMAG × 300 jours × coefficient
+    moyen des 3 ou 5 dernières années, la plus avantageuse), séparer le seuil d'annuités en paramètre propre,
+    brancher `regimes/rsa.py` ; test du choix 3/5 ans ; vérifier l'art. 50 après 1997.
+  - [ ] (texte d'origine) Écarts (c) et (d) du lot 1 restent (texte ci-dessous). Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
     alors qu'ils visent les déclarations de 2023, donc les revenus 2022, comme les taux de l'article 22 du DL 2022-79
     (datés 2022-01-01) ; (b) CSS au taux de 35 % en 2019 : 3 points pour certaines entreprises (LF 2020 art. 39),
     le modèle n'a que les 2 points des « autres sociétés » ; (c) PNAFN, allocation : paliers de juillet 2010 et
@@ -497,6 +513,26 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
+- [ ] Tier C, décompte (core main d5f72e4+, openfisca-tunisia master b71b7e11, 27/12) : A 0, B 1, C 3 134, D 5 065
+  (palier D de core #252). C restants : ISM de fonction_publique (27 couples du lot 2 et 3 corps sans référence,
+  385 « no reference »), plus ~60 hors grilles (accises sans référence, forfaits BIC, cotisations maladie RSA/RSAA
+  2007-2011, PNAFN 1987-2014, smig_ext, plafond SS, farine, pain 1980, bonification militaire CNRPS, RSA pension
+  minimale).
+  Lot 3 du juriste (27/12, `docs/notes/tier-c/lot3-resultats.csv`, 9 corps, partiel) : 3 vérifiés, 5 écarts,
+  4 probables, 3 indécidables. Application des vérifiés (bibliothèques 2019-436 en 4 paliers, sport 2009-2972,
+  géologues 2000-1440, administrateur général de classe supérieure 2021-59) : openfisca-tunisia #606 (0.201.21,
+  30 fichiers). Relecture à l'image : géologue général 586 (et non 386, erreur d'OCR du juriste ; le modèle était
+  juste) ; divisionnaire 398 (art. 7, p. 1631) référencé. Reports : AGCS, modèle au 28/02/2020, texte « à partir du
+  25 février 2020 » (date à arbitrer) ; sport et géologues, clauses d'effet non lues (dates du modèle = dates des
+  décrets). Restent : les 0
+  sont FAUX pour corps administratif commun (indemnité de gestion et d'exécution, décret 82-505, depuis 1982 ; IGE A1
+  au 01/08/2006 : 689,5 / 650 / 611), surveillance socio-éducative (ISP depuis le décret 85-707 ; textes 2002-329,
+  2003-2233, 2016-44 non lus ; le modèle cite à tort 2013-2527), primaire (ISP depuis 82-1687, 84-26 ; 2003-2431 non
+  lu), sport avant 2009-10-05 (et grades « manager » à 0 alors que l'art. 9 leur donne l'IGE ; aucun palier entre
+  2011 (410) et 2025 (950) : 2011-4836, 2022-797 non lus) ; indécidables : médecins dentistes (indemnité de
+  plein-temps 99-2139, 2001-320), cadres techniques (99-823), formation santé (81-1531, taux non trouvé).
+  Lacune : JORT 2001-2003, couche texte décalée et sans chiffres (OCR : /tmp/tierc/ocr.sh, à verser au socle ?).
+  Corps restants non traités : 21 couples du lot 2.
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
   (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
   passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
