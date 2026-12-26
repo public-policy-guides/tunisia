@@ -312,8 +312,11 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   pour toute année < 2004 (`abattement_pour_salaire_minimum` absent avant la loi 2004-90), frais de crèche 1990-1994,
   Amen social janvier-mai 2020. Import `AbstractSurveyScenario` → openfisca_policy.
 - [x] Branches fusionnées supprimées (47 distantes, 30 locales ; restent 23 locales non fusionnées, à l'accord).
-- [ ] ceq-tunisie : dossier de configuration ~/.config/openfisca-data-manager, ancien en repli (config.py l. 10 + doc), PR
-  sans urgence (openfisca-data-manager 7.8.0).
+- [x] ceq-tunisie #83 : dossier de configuration ~/.config/openfisca-data-manager (ou
+  $OPENFISCA_DATA_MANAGER_CONFIG_DIR), ancien openfisca-survey-manager lu en repli ; 4 tests ; docs et page générée.
+- [ ] Avant la prochaine version d'openfisca-tunisia : comparateur de cas types d'openfisca-policy-app v0.16.1
+  (`python -m openfisca_policy_app.comparer snapshot` avant/après dans l'environnement du lab tunisia, puis `compare`).
+- [ ] backlog-edition-ar.md renvoie par numéros de ligne (contrôle 7) : à signaler au chantier de l'édition arabe.
 - [ ] Contrôles de cote-divoire (consignes-controles.md), suite : bibliographie (22 pages sans clé @, surtout pages
   de service), liens des registres, statuts « annonce », intégrité ~/data. ppg-verify-all du 26/12 : seul échec
   « contribute » (corrigé dans #103) et pytest absent du venv du worktree (non pertinent).
