@@ -451,3 +451,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Lots suivants : grilles `marche_travail` (14 151, conventions collectives) et `fonction_publique` (8 484),
     par sous-dossier ; le plus souvent des dates de valeur sans entrée datée dans une référence déjà citée : faire
     d'abord trancher par core si une règle « même avenant, toutes les dates qu'il fixe » peut passer en B.
+    Constat (27/12) : chaque grille porte dans son `index.yaml` une référence DATÉE à chacune de ses dates
+    (textile agents au mois : avenants 5 à 18, 1994-2026, JORT et page) ; l'audit ne compte pas cet héritage, d'où
+    ~13 200 C. Proposé à core (intercom, 27/12) : couvrir une date par l'index ancêtre de même date, ou type B
+    explicite. Attendre core avant de lancer un juriste sur ces grilles.
