@@ -225,18 +225,6 @@ ins-annuaire-ipc:
     remplacer:
       - ["يبيّن العمود `retenu` القيمة المعتمدة", "تُبيَّن القيمة المعتمدة"]
 
-ins-comptes-organismes-securite-sociale:
-  # `caveats` (fr) : texte amont déjà lisible depuis tunisia-data#204 (trois segments), aucune règle.
-  caveats_ar:
-    remplacer:
-      - [" (العمود segment)", ""]
-      # L'amont arabe n'a pas suivi tunisia-data#204 (deux segments, base 1997 dès 2001) :
-      # rétablir les trois segments du texte français tant que l'amont n'est pas corrigé.
-      - ["مقطعان لا يوصلان أبداً: أساس 1997 (سنوات 2001-2014) وأساس 2015 (سنوات 2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017 تتطابق", "ثلاثة مقاطع لا توصل أبداً: أساس 1983 (سنوات 2001-2004) وأساس 1997 (سنوات 2005-2014) وأساس 2015 (سنوات 2015-2025). بين أساس 1997 وأساس 2015، على 2015-2017، تتطابق"]
-      - [" (العمود statut)", ""]
-      - ["لكن العمود sous_ligne غير دقيق.", "لكن تفصيل البنود الفرعية غير دقيق."]
-      - [" التفاصيل: docs/cnat-s1314-comptes-organismes-securite-sociale.md.", ""]
-
 cnss-produits-charges-techniques:
   caveats:
     remplacer:
