@@ -1,17 +1,19 @@
-# BROUILLON (25/12, juriste) — hors de dispositifs/ tant que la lecture de la quote-part (art. 5 b du décret 74-499) n'est pas tranchée : voir backlog-accord-loi-modele.md, « Décisions ».
 # Dispositif « cotisations sociales » : branche pensions (vieillesse, invalidité, survivants) du régime
-# des salariés non agricoles de la CNSS (RSNA). BROUILLON (ppg-agreement), valeurs saisies d'après le JORT.
+# des salariés non agricoles de la CNSS (RSNA). Mesuré par ppg-agreement ; valeurs saisies d'après le JORT.
 # datation: paie = salaires dus à compter de la date. Convention du fascicule : voir chaque ligne
 # (couche texte ou image/OCR, page lue). Les cotisations de la branche se composent de deux ressources
 # (décret 74-499) : cotisation propre (art. 9) + quote-part (art. 5 b) en vingtièmes de la masse des
 # cotisations patronales et ouvrières de la loi 60-30 (taux global art. 41). Les taux « totaux »
-# ci-dessous sont CALCULÉS d'après ces textes en LECTURE LITTÉRALE de la quote-part (fraction × taux
-# global en vigueur), aucun texte retrouvé n'ayant converti la fraction après 1997.
+# ci-dessous sont CALCULÉS d'après ces textes ; jusqu'en 1996 les deux lectures de la quote-part
+# coïncident (taux global de 20). Depuis la loi 97-4 (taux global 18), LECTURE « EN POINTS » retenue
+# (décision du 26/12/2026) : X/20e = X points de salaire, partagés selon la clé 13/18 – 5/18, comme le
+# modèle ; les autres branches prélevées sur le taux global sont fixées en points par leurs textes (décrets
+# 2007-1406 et 95-538, loi 96-101). Lecture littérale (fraction × 18), non retenue : branche 11,775 % en 2003.
 # Recherches négatives : la loi 2007-43 (JORT n° 51, p. 2198) et la loi 2019-37 (JORT n° 35, 2019) ne
 # modifient AUCUN taux du RSNA (secteur public, CNRPS) ; le décret 2007-2148 (JORT n° 69, p. 3070) non plus.
 
-id: cotisations
-titre: Cotisations sociales (RSNA, pensions)
+id: rsna-pensions
+titre: Cotisations de pension du régime des salariés non agricoles (CNSS)
 traductions:
   ar: {titre: المساهمات الاجتماعية}
 etapes:
@@ -144,11 +146,11 @@ parametres:
     unite: "%"
     valeurs:
       "1960-12-14": 0.05      # loi 60-30, art. 41 (OCR) ; inchangé par loi 97-4 (p. 155)
-  # Totaux CALCULÉS (cotisation propre + quote-part × taux global), lecture littérale. Au 1988 : 0,0125 + 0,2125×0,05.
+  # Totaux CALCULÉS (cotisation propre + quote-part), lecture en points depuis 1997. Au 1988 : 0,0125 + 0,2125×0,05.
   - id: pensions_total_salarie
     datation: paie
     type: bareme
-    libelle: Cotisation totale du salarié à la branche pensions (calcul, lecture littérale de la quote-part)
+    libelle: Cotisation totale du salarié à la branche pensions (calcul, lecture en points de la quote-part)
     unite: "%"
     chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.retraite
     valeurs:
@@ -157,17 +159,18 @@ parametres:
       "1994-01-01": [[0, 0.028125]]   # 1,25 + 6,25/20×5
       "1994-07-01": [[0, 0.033125]]   # 1,75 + 1,5625
       "1995-07-01": [[0, 0.038125]]   # 2,25 + 1,5625
-      "1996-07-01": [[0, 0.043125]]   # 2,75 + 1,5625 ; inchangé en 1997 (quote-part × 5 %)
-      "2003-01-01": [[0, 0.045625]]   # 2,75 + 7,25/20×5 = 4,5625 (le modèle : 4,7361)
+      "1996-07-01": [[0, 0.043125]]   # 2,75 + 1,5625
+      "1997-02-04": [[0, 0.044861]]   # en points : 2,75 + 6,25×5/18 = 4,4861 ; date : publication de la loi 97-4
+      "2003-01-01": [[0, 0.047361]]   # en points : 2,75 + 7,25×5/18 = 4,7639, moins 0,0278 déplacé vers la famille (convention du modèle, sans texte) = 4,7361
   - id: pensions_total_employeur
     datation: paie
     type: bareme
-    libelle: Cotisation totale de l'employeur à la branche pensions (calcul, lecture littérale de la quote-part)
+    libelle: Cotisation totale de l'employeur à la branche pensions (calcul, lecture en points de la quote-part)
     unite: "%"
     chemin: prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.retraite
     valeurs:
       "1974-01-01": [[0, 0.034375]]   # 2,5 + 1,25/20×15
       "1988-01-01": [[0, 0.056875]]   # 2,5 + 4,25/20×15
       "1994-01-01": [[0, 0.071875]]   # 2,5 + 6,25/20×15
-      "1997-02-04": [[0, 0.065625]]   # 2,5 + 6,25/20×13 (le modèle : 7,0139) ; date : publication de la loi 97-4
-      "2003-01-01": [[0, 0.072125]]   # 2,5 + 7,25/20×13 = 7,2125 (le modèle : 7,7639)
+      "1997-02-04": [[0, 0.070139]]   # en points : 2,5 + 6,25×13/18 = 7,0139 ; date : publication de la loi 97-4
+      "2003-01-01": [[0, 0.077639]]   # en points : 2,5 + 7,25×13/18 = 7,7361, plus 0,0278 venu de la famille (convention du modèle, sans texte) = 7,7639
