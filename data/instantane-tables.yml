@@ -87690,33 +87690,41 @@ prelevements_sociaux.cotisations_sociales.secteur_prive.rsaa.cotisations_salarie
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.accident_du_travail@single_rate_history:
   valeur:
   - - '1995-01-01'
-    - 0.007222
+    - 0.0075
     - Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles, article 2
     - https://www.pist.tn/jort/1995/1995F/Jo03095.pdf
+  - - '1996-10-01'
+    - 0.007222
+    - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
+    - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.deces@single_rate_history:
   valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.004694
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 ? prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.maladie@single_rate_history
 : valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.034306
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
   - - '2007-07-01'
     - 0.040006
-    - ''
-    - ''
+    - Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application, article 6
+    - https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
 ? prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.assurances_sociales.maternite@single_rate_history
 : valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.006139
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employeur.famille@single_rate_history:
   valeur:
+  - - '1996-10-01'
+    - 0.029611
+    - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
+    - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
   - - '2003-01-01'
     - 0.022111
     - Décret n° 2003-1212 du 2 juin 2003 modifiant le décret n° 74-499 du 27 avril 1974 relatif au régime de pension de vieillesse, d'invalidité et de survivants dans le secteur non agricole, article 5 b) nouveau
@@ -87753,7 +87761,7 @@ prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employe
     - 0.071875
     - Décret n° 94-1429 du 30 juin 1994, portant amendement du décret n° 74-499 du 27 avril 1974 relatif au régime de pensions de vieillesse, d'invalidité et de survivants dans le secteur non agricole, articles 1er (articles 5 b) et 9 nouveaux) et 2
     - https://www.pist.tn/jort/1994/1994F/Jo05294.pdf
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.070139
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
@@ -87819,37 +87827,45 @@ prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_employe
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.accident_du_travail@single_rate_history:
   valeur:
   - - '1995-01-01'
-    - 0.002778
+    - 0.0025
     - Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles, article 2
     - https://www.pist.tn/jort/1995/1995F/Jo03095.pdf
+  - - '1996-10-01'
+    - 0.002778
+    - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
+    - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.deces@single_rate_history:
   valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.001806
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.maladie@single_rate_history:
   valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.013194
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
   - - '2008-07-01'
     - 0.020394
-    - ''
-    - ''
+    - Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application, article 6
+    - https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
   - - '2009-07-01'
     - 0.027494
-    - ''
-    - ''
+    - Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations dues au titre du régime de base d'assurance maladie et ses étapes d'application, article 6
+    - https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
 ? prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.assurances_sociales.maternite@single_rate_history
 : valeur:
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.002361
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
 prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie.famille@single_rate_history:
   valeur:
+  - - '1996-10-01'
+    - 0.011389
+    - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
+    - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
   - - '2003-01-01'
     - 0.008889
     - Décret n° 2003-1212 du 2 juin 2003 modifiant le décret n° 74-499 du 27 avril 1974 relatif au régime de pension de vieillesse, d'invalidité et de survivants dans le secteur non agricole, article 5 b) nouveau
@@ -87895,7 +87911,7 @@ prelevements_sociaux.cotisations_sociales.secteur_prive.rsna.cotisations_salarie
     - 0.043125
     - Décret n° 94-1429 du 30 juin 1994, article 1er (article 9 nouveau), troisième palier
     - https://www.pist.tn/jort/1994/1994F/Jo05294.pdf
-  - - '1997-02-04'
+  - - '1996-10-01'
     - 0.044861
     - Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale, article 41 (nouveau)
     - https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
@@ -88363,31 +88379,31 @@ prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisatio
     - https://www.pist.tn/jort/1974/1974F/Jo08074.pdf
   - - '1995-07-01'
     - 0.082
-    - Loi 94-71 du 27 juin 1994 relative à la révision des taux de la contribution aux régimes de retraite dans le secteur public
+    - Loi n° 94-71 du 27 juin 1994 relative à la révision des taux de la contribution aux régimes de retraite dans le secteur public
     - https://www.pist.tn/jort/1994/1994F/Jo05094.pdf
   - - '2002-07-01'
     - 0.087
-    - loi 2001-123 du 28 décembre 2001 portant loi de finances 2002 (article 85)
+    - Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002, article 85
     - https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
   - - '2003-07-01'
     - 0.0895
-    - loi 2001-123 du 28 décembre 2001 portant loi de finances 2002 (article 85)
+    - Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002, article 85
     - https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
   - - '2004-07-01'
     - 0.092
-    - loi 2001-123 du 28 décembre 2001 portant loi de finances 2002 (article 85)
+    - Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002, article 85
     - https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
   - - '2005-07-01'
     - 0.0945
-    - loi 2001-123 du 28 décembre 2001 portant loi de finances 2002 (article 85)
+    - Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002, article 85
     - https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
   - - '2006-07-01'
     - 0.097
-    - loi 2001-123 du 28 décembre 2001 portant loi de finances 2002 (article 85)
+    - Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002, article 85
     - https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
   - - '2007-01-01'
     - 0.103
-    - Loi 2007-43 du 25 juin 2007, modifiant et complétant les lois régissant les pensions servies au titre des régimes de retraite, d’invalidité et de survivants dans les secteurs public et privé et des régimes spéciaux
+    - Loi n° 2007-43 du 25 juin 2007, modifiant et complétant les lois régissant les pensions servies au titre des régimes de retraite, d’invalidité et de survivants dans les secteurs public et privé et des régimes spéciaux
     - https://www.pist.tn/jort/2007/2007F/Jo0512007.pdf
   - - '2008-01-01'
     - 0.109
@@ -88403,7 +88419,7 @@ prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisatio
     - https://www.pist.tn/jort/2011/2011F/Jo0412011.pdf
   - - '2019-06-01'
     - 0.145
-    - Loi 2019-37 du 30 avril 2019, modifiant et complétant la loi n°85-12 du 5 mars 1985, relative au régime des pensions civiles et militaires de retraite et des survivants dans le secteur public.(article 4)
+    - Loi n° 2019-37 du 30 avril 2019, modifiant et complétant la loi n° 85-12 du 5 mars 1985, relative au régime des pensions civiles et militaires de retraite et des survivants dans le secteur public.(article 4)
     - https://www.pist.tn/jort/2019/2019F/Jo0352019.pdf
 prelevements_sociaux.cotisations_sociales.secteur_public.salarie_cnrps.cotisations_salarie.maladie@single_rate_history:
   valeur:
@@ -94872,7 +94888,7 @@ _metadonnees:
       - title: Article 38 § 1 de la loi n° 2010-58 du 17 décembre 2010 portant loi de finances pour l'année 2011, JORT n° 102 du 21 décembre 2010, p. 3474 — « Le montant de 100 dinars prévu au paragraphe II de l'article 44 et au premier tiret de l'alinéa premier du paragraphe II de l'article 49 … est relevé à 200 dinars »
         href: ''
       '2014-01-01':
-      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3679 — « avec un minimum égal à 300 dinars »
+      - title: Article 48 § 2 de la loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014, JORT n° 105 du 31 décembre 2013, p. 3680 — « avec un minimum égal à 300 dinars »
         href: ''
   impot_societes.minimum_impot.taux_normal:
     reference:
@@ -94890,7 +94906,7 @@ _metadonnees:
   impot_societes.taux.banques_assurances:
     reference:
       '2024-01-01':
-      - title: Article 37 § 2 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, édition française, p. 3430. Il ajoute au troisième paragraphe de l'article 49 § I du code un paragraphe 4 ainsi libellé — « 4- 40 %, et ce, pour les banques et les établissements financiers y compris ceux non-résidents prévus par la loi n° 2016-48 du 11 juillet 2016, à l'exception des établissements de paiement ; les entreprises d'assurance et de réassurance, y compris les assurances mutuelles, les entreprises d'assurance et de réassurance takaful ainsi que pour le fonds des adhérents ». Date d'effet fixée par le § 16 du même article aux bénéfices réalisés à compter du 1er janvier 2024.
+      - title: Article 37 § 2 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, édition française, p. 3431. Il ajoute au troisième paragraphe de l'article 49 § I du code un paragraphe 4 ainsi libellé — « 4- 40 %, et ce, pour les banques et les établissements financiers y compris ceux non-résidents prévus par la loi n° 2016-48 du 11 juillet 2016, à l'exception des établissements de paiement ; les entreprises d'assurance et de réassurance, y compris les assurances mutuelles, les entreprises d'assurance et de réassurance takaful ainsi que pour le fonds des adhérents ». Date d'effet fixée par le § 16 du même article aux bénéfices réalisés à compter du 1er janvier 2024.
         href: ''
   impot_societes.taux.droit_commun:
     reference:
@@ -94906,12 +94922,12 @@ _metadonnees:
       - title: Article 14 § 1 de la loi n° 2020-46 du 23 décembre 2020 portant loi de finances pour l'année 2021, JORT n° 128 du 25 décembre 2020 — « Le taux de l'impôt sur les sociétés fixé à 25 % est réduit à 15 % là où il se trouve dans les textes en vigueur » ; date d'effet fixée par son article 14 § 28 aux bénéfices réalisés à partir du 1er janvier 2021
         href: ''
       '2024-01-01':
-      - title: Article 37 § 1 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, édition française, p. 3429-3430 — « Le taux de l'impôt sur les sociétés, appliqué au bénéfice imposable arrondi au dinar inférieur, est fixé à 20 % » ; date d'effet fixée par le § 16 du même article aux bénéfices réalisés à compter du 1er janvier 2024
+      - title: Article 37 § 1 de la loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025, JORT n° 149 du 10 décembre 2024, édition française, p. 3430-3431 — « Le taux de l'impôt sur les sociétés, appliqué au bénéfice imposable arrondi au dinar inférieur, est fixé à 20 % » ; date d'effet fixée par le § 16 du même article aux bénéfices réalisés à compter du 1er janvier 2024
         href: ''
   impot_societes.taux.pme:
     reference:
       '2018-01-01':
-      - title: Article 15 de la loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018, JORT n° 101 du 19 décembre 2017, p. 4270 — ajoute au premier paragraphe de l'article 49 § I du code le taux de 20 % ; applicable à compter du 1er janvier 2018 par l'article 67 § 1 de la même loi
+      - title: Article 15 de la loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018, JORT n° 101 du 19 décembre 2017, p. 4271 — ajoute au premier paragraphe de l'article 49 § I du code le taux de 20 % ; applicable à compter du 1er janvier 2018 par l'article 67 § 1 de la même loi
         href: ''
       '2021-01-01':
       - title: Article 14 § 2 de la loi n° 2020-46 du 23 décembre 2020 portant loi de finances pour l'année 2021, JORT n° 128 du 25 décembre 2020 — abroge le deuxième paragraphe de l'article 49 § I ; effet aux bénéfices réalisés à partir du 1er janvier 2021 par son article 14 § 28
@@ -102187,7 +102203,7 @@ _metadonnees:
       - $ref: rfb8a5193a7
 _capture:
   distribution: openfisca-tunisia
-  version: 0.201.5
+  version: 0.201.13
   commit: null
   modifie: null
 _references:

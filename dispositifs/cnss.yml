@@ -79,11 +79,11 @@ etapes:
     periode: paie 1997
     nature: >
       Art. 41 (nouveau) de la loi 60-30 : taux globaux de 13 % (employeurs) et 5 % (travailleurs) des salaires.
-      Aucune ventilation par branche. Pas de date d'effet (art. 2 : 1er octobre 1996 pour la seule réduction
-      conventionnelle de 2 points).
-    date_effet: "1997-02-04"   # publication (convention)
+      Aucune ventilation par branche. Pas de date d'effet explicite pour ce taux ; l'art. 2 applique au
+      1er octobre 1996 la réduction conventionnelle de 2 points de ce même taux, ce qui le suppose en vigueur.
+    date_effet: "1996-10-01"   # date inférée de l'art. 2 (réduction de 2 points du taux de l'art. 41 nouveau au 1er octobre 1996, qui suppose ce taux en vigueur ; la CNSS applique tout le barème à cette date) ; décision du 26/12/2026
     rupture: true
-    statut: verifie        # texte lu ; date = publication (convention)
+    statut: verifie        # texte lu ; date inférée (décision du 26/12/2026)
     textes:
       - loi: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
         article: art. 1er (art. 41 nouveau), art. 2
