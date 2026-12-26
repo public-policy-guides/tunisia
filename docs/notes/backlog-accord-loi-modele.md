@@ -326,7 +326,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   4 captures Wayback 404 (steg-grille-2008-09-01, minfin-resultats-provisoires-2017-01, minfin-budget-transport-2014,
   minfin-rapport-budget-2014). Recherche de remplacement = collecte, ralentie : à faire en période balisée.
 - [ ] SHA256SUMS (règle Q83 a) : ~/data/ceq-tunisie/documentation-enbcv-2021/SHA256SUMS, à supprimer après
-  `ppg-catalog from-sha256sums` et `ppg-catalog check` propre (accord de l'auteur demandé par data-guard).
+  `ppg-catalog from-sha256sums` et `ppg-catalog check` propre. 26/12 : même le --dry-run a été REFUSÉ par l'auteur à
+  l'invite de data-guard ; dossier copié par la session roadmap (PROVENANCE.md) : ne pas reprendre sans sa demande.
 - [ ] Monter ppg-core (core #197, #199, #200), puis `ppg-sanity --repo . --no-network` (contrôles 1-9).
 - [ ] backlog-edition-ar.md renvoie par numéros de ligne (contrôle 7) : à signaler au chantier de l'édition arabe.
 - [ ] Contrôles de cote-divoire (consignes-controles.md), suite : bibliographie (22 pages sans clé @, surtout pages
