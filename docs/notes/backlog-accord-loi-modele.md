@@ -462,6 +462,17 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     193…) et 3 034 dates (enseignants du primaire, surveillants généraux…) : lots du juriste par corps, à venir.
     Les 3 034 dates se ramènent à 35 couples (corps, date) : lot 2 du juriste lancé le 27/12
     (`docs/notes/tier-c/` à son retour).
+    RENDU (27/12, `docs/notes/tier-c/lot2-resultats.csv`) : 30 probables, 3 écarts, 2 indécidables, 0 vérifié.
+    27 des 30 probables sont des ISM à 0 en début de série, datées par un décret de CONCORDANCE qui ne fixe aucune
+    indemnité : les citer comme référence du 0 serait faux ; leur sort suit la DÉCISION « 0 nominal » ci-dessous
+    (ne pas relancer de juriste pour « lire les valeurs » de ces 27). Les 3 écarts contredisent le 0 par des valeurs
+    lues : affaires culturelles (2019-433, JORT 41/2019 p. 1518 : 708,375 → 795 en 4 tranches 2019-2022),
+    animateurs culturels (2012-3084, JORT 98/2012 p. 3215-3217 : 424,5 à 682), surveillants généraux (2013-2524,
+    JORT 51/2013 p. 1982-1983 : 573 à 717) → correction du modèle (modeliste, 0.201.17). Restent à lire : 3
+    `traitement_de_base` (grille de niveaux du décret 2007-268, JORT 14/2007 p. 500-503) et 2 indécidables
+    (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
+    Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
+    faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
 - [ ] DÉCISION (auteur ou modeliste, 27/12) — indemnités spécifiques à 0 « nominal » : 220 fichiers
   `fonction_publique/**/indemnite_specifique_mensuelle.yaml` portent des 0 dont la documentation dit « aucune
   indemnité spécifique n'est définie dans le régime indiciaire de ce corps […] les indemnités relèvent de décrets
