@@ -263,7 +263,8 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import s1314_organismes_2001_2025 as og
 import figtools
 figtools.figure_tabs(
-    og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "denominateurs-depenses-etat-pib",
+    og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "pib-courant-par-base",
+    "denominateurs-depenses-etat-pib",
     slug="fig_caisses_s1314_organismes",
     caption=("Comptes consolidés de l'ensemble des organismes de sécurité sociale "
              "(secteur S1314) : cotisations reçues, prestations versées, transferts entre "
@@ -276,19 +277,19 @@ figtools.figure_tabs(
         "par branche** : la source ne la donne pas. Les montants sont en millions de dinars "
         "**courants**. Cinq vues se partagent le graphique : cotisations reçues et "
         "prestations versées ; capacité (+) ou besoin (−) de financement en millions de "
-        "dinars ; le même solde en pourcentage du PIB retenu par le guide, la base de l'INS la "
-        "plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) "
-        "— base 1997 jusqu'en 2009, base 2015 ensuite : avant 2015, le solde et le PIB qui "
-        "le divise ne sont donc pas de la même base ; transferts courants reçus et versés entre "
+        "dinars ; le même solde en pourcentage du PIB de l'INS **de la même base** que le "
+        "compte de l'année, tiré de la même édition des comptes de la nation — par exception "
+        "au PIB retenu ailleurs par le guide ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)), "
+        "pour que le solde et le PIB qui le divise soient toujours de la même base ; transferts "
+        "courants reçus et versés entre "
         "administrations publiques — la ligne où s'inscrivent les concours de l'État — en "
         "millions de dinars, puis en pourcentage des dépenses de l'État hors service de la "
         "dette, pour en donner l'ordre de grandeur au regard du budget. Chaque "
-        "grandeur est tracée en **deux tronçons séparés, jamais raccordés** : la base 1983 "
-        "des comptes nationaux pour les années 2001-2014, la base 2015 pour les années "
-        "2015-2025 ; la ligne pointillée en marque le passage. Sur les années 2015 à 2017, "
-        "présentes dans les deux bases, les cotisations, les prestations en espèces et la "
-        "capacité de financement sont quasi identiques d'une base à l'autre ; la rupture "
-        "n'est pas corrigée pour autant. Les prestations versées sont les « prestations "
+        "grandeur est tracée en **trois tronçons séparés, jamais raccordés**, chaque année "
+        "étant prise dans la base des comptes nationaux la plus récente qui la couvre : la "
+        "base 1983 pour les années 2001-2004, la base 1997 pour les années 2005-2014, la "
+        "base 2015 pour les années 2015-2025 ; les lignes pointillées en marquent les "
+        "passages, et aucune rupture n'est corrigée. Les prestations versées sont les « prestations "
         "sociales » des comptes jusqu'en 2004, les « prestations sociales en espèces » "
         "ensuite. Les transferts courants entre administrations publiques ne sont isolés "
         "qu'à partir de 2005 pour les versés et de 2006 pour les reçus : les éditions "
