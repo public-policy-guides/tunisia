@@ -2248,19 +2248,17 @@
     et dans les dépenses de fonctionnement (familles budgétaires de l''État, 1986-2025),
     dans le PIB (PIB du ministère des Finances 1986-2025, Banque mondiale avant 1986)
     ; chaque ligne dit la base de son PIB et les changements de champ à marquer'
-  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : tracer la part du PIB par
-    segments (ruptures en 1986, 1992, 1997 et 2010), jamais d''un trait continu ni
-    en regroupant les années d''une même base ; chaque année prend la base de l''INS
-    la plus récente qui la couvre (Q87 a, 26/12/2026 : base 2015 en 2010-2025, rétropolée
-    pour 2010-2014 ; base 1997 en 1997-2009 ; base 1983 en 1992-1996), le PIB du ministère
-    des Finances en 1986-1991 (base 1983 présumée), celui de la Banque mondiale avant
-    1986 ; les ruptures portent les mêmes libellés que la série de la masse salariale
-    ; pour comparer les bases entre elles, voir la série des parts de la compensation
-    calculées dans chaque base. Les familles de sources ne se raccordent pas, et la
-    nature de la source sépare le budgétaire des rapports extérieurs. Dépenses de
-    l''État hors service de la dette. Carburants : périmètre élargi en 2015 (rupture
-    marquée), la baisse de 2015 tenant au prix du baril. 2025 et 2026 sont des lois
-    de finances.'
+  caveats: 'UN SEUL PIB PAR ANNÉE, QUI CHANGE DE BASE : la part du PIB se trace par
+    segments (ruptures en 1986, 1997, 2002, 2005, 2010 et 2025), jamais d''un trait
+    continu ni en regroupant les années d''une même base ; de 2010 à 2024 le PIB est
+    celui de l''INS en base 2015 (rétropolé pour 2010-2014), avant 2010 et en 2025
+    celui du ministère des Finances, avant 1986 celui de la Banque mondiale ; les
+    ruptures portent les mêmes libellés que pour la masse salariale publique ; les
+    bases se comparent entre elles sur les ratios de la compensation. Les familles
+    de sources ne se raccordent pas, et le budgétaire reste séparé des rapports extérieurs.
+    Dépenses de l''État hors service de la dette. Carburants : périmètre élargi en
+    2015, la baisse de 2015 tenant au prix du baril. 2025 et 2026 sont des lois de
+    finances.'
   titre_ar: 'نفقات الدعم حسب الباب: المبلغ والحصة من نفقات الدولة ومن الناتج المحلي
     الإجمالي، 1971-2026'
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
@@ -2423,10 +2421,10 @@
     du compte de la Caisse selon le ministère des Finances (2009-2011), en regard
     de la dépense budgétaire totale ; taux de couverture, part des dépenses de l'État
     hors service de la dette (depuis 1986) et part du PIB, calculés
-  caveats: 'Deux familles de sources et deux dépenses en regard : ne pas les relier.
-    Trous en 1987-1990, 1997 et 2000-2008. PIB retenu, tracé par segments (années
-    consécutives d''une même base) ; Banque mondiale en 1984-1985. Valeurs 2009-2011
-    : libellé arabe non relu à l''image.'
+  caveats: 'Deux familles et deux dépenses en regard (colonnes `famille`, `famille_depense`)
+    : ne pas les relier. Trous en 1987-1990, 1997 et 2000-2008. PIB retenu, par segments
+    de `segment_pib` ; Banque mondiale en 1984-1985. Valeurs 2009-2011 : libellé arabe
+    non vérifié sur la page imprimée. Voir docs/compensation-depense-par-poste.md.'
   titre_ar: الموارد الذاتية للصندوق العام للتعويض مقابل النفقات، 1984-2011
   unite_ar: بملايين الدنانير الجارية وبالنسبة المئوية
   perimetre_ar: الموارد الذاتية للصندوق حسب البنك المركزي (1984-1986، 1991-1996، 1998-1999)
@@ -8420,45 +8418,41 @@
   unite: millions de dinars courants
   perimetre: sous-secteur consolidé S1314 (administrations de sécurité sociale) ;
     compte complet (production à financier), consolidé, SANS ventilation par caisse
-    ; édition la plus récente par année dans sa base
-  caveats: 'DEUX SEGMENTS, JAMAIS RACCORDÉS : base 1983 (années 2001-2014) et base
-    2015 (années 2015-2025). La rupture de base est quasi nulle pour ce compte — sur
-    2015-2017, cotisations, prestations en espèce, capacité de financement, rémunération
-    et transferts sont IDENTIQUES entre bases ; seule la consommation intermédiaire
-    (et, du même montant, la consommation finale et le revenu disponible brut) diffère
-    de ~18-25 MD. 2024 semi-définitif, 2025 provisoire. Le compte financier ne se
-    réconcilie ni entre bases ni poste à poste (ligne de bouclage) : hors analyse
-    des caisses. Édition 2003-2007 à police décalée : valeurs validées par croisement
-    avec 2002-2006, mais le détail des sous-lignes est imparfait.'
+    ; pour chaque année, la base de l'INS la plus récente qui la couvre, puis l'édition
+    la plus récente de cette base
+  caveats: 'TROIS SEGMENTS, JAMAIS RACCORDÉS : base 1983 (années 2001-2004), base
+    1997 (années 2005-2014) et base 2015 (années 2015-2025) ; chaque année prend la
+    base la plus récente qui la couvre. Tracer par segments, jamais d''un trait continu.
+    Les années 2005-2008 sont aussi publiées en base 1983 et les années 2015-2017
+    en base 1997 : la série retenue ne les emploie pas. Entre base 1997 et base 2015,
+    sur 2015-2017, cotisations, prestations en espèce, capacité de financement, rémunération
+    et transferts sont IDENTIQUES ; seule la consommation intermédiaire (et, du même
+    montant, la consommation finale et le revenu disponible brut) diffère de 18 à
+    25 MD. Aucune comparaison n''a été faite entre base 1983 et base 1997. Un rapport
+    au PIB se calcule avec le PIB de la même base. 2024 semi-définitif, 2025 provisoire,
+    comme l''indiquent les données. Le compte financier ne se réconcilie ni entre
+    bases ni poste à poste (ligne de bouclage) : hors analyse des caisses. Édition
+    2003-2007 à police décalée : valeurs validées par croisement avec l''édition 2002-2006,
+    mais repérage des sous-lignes imparfait.'
   titre_ar: حسابات صناديق الضمان الاجتماعي (القطاع S1314)، المعهد الوطني للإحصاء،
     السلسلة المعتمدة 2001-2025
   unite_ar: بملايين الدنانير الجارية
   perimetre_ar: القطاع الفرعي المجمّع S1314 (إدارات الضمان الاجتماعي)؛ حساب كامل (من
     الإنتاج إلى المالي)، مجمّع، دون توزيع حسب الصندوق؛ أحدث إصدار لكل سنة ضمن أساسها
-  caveats_ar: 'مقطعان لا يوصلان أبداً: أساس 1983 (سنوات 2001-2014) وأساس 2015 (سنوات
-    2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017 تتطابق المساهمات
-    والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛ يختلف فقط الاستهلاك
-    الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو 18-25 م.د. 2024 شبه
-    نهائي و2025 وقتي. الحساب المالي لا يُطابَق لا بين الأساسين ولا بنداً ببند. إصدار
-    2003-2007 بخط مُزاح: القيم موثّقة بالمقارنة مع 2002-2006 لكن تفصيل البنود الفرعية
-    غير دقيق.'
+  caveats_ar: 'ثلاثة مقاطع لا توصل أبداً: أساس 1983 (سنوات 2001-2004) وأساس 1997 (سنوات
+    2005-2014) وأساس 2015 (سنوات 2015-2025). بين أساس 1997 وأساس 2015، على 2015-2017،
+    تتطابق المساهمات والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛
+    يختلف فقط الاستهلاك الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو
+    18-25 م.د. 2024 شبه نهائي و2025 وقتي. الحساب المالي لا يُطابَق لا بين الأساسين
+    ولا بنداً ببند. إصدار 2003-2007 بخط مُزاح: القيم موثّقة بالمقارنة مع 2002-2006
+    لكن تفصيل البنود الفرعية غير دقيق.'
   fiche: sources/ins-comptes-nationaux-publications.md
   licences:
   - 'INS (sources ins-*) : conditions d''utilisation de l''INS, https://ins.tn/en/conditions-utilisation
     (consultées le 2026-10-27) : réutilisation commerciale et non commerciale, redistribution
     et transformation autorisées ; citer le producteur et la date de mise à jour,
     ne pas suggérer une caution officielle ni tromper sur le contenu ; droit tunisien'
-  _amont_caveats: 'DEUX SEGMENTS, JAMAIS RACCORDÉS (colonne `segment`) : base 1983
-    (années 2001-2014) et base 2015 (années 2015-2025). La rupture de base est quasi
-    nulle pour ce compte — sur 2015-2017, cotisations, prestations en espèce, capacité
-    de financement, rémunération et transferts sont IDENTIQUES entre bases ; seule
-    la consommation intermédiaire (et, du même montant, la consommation finale et
-    le revenu disponible brut) diffère de ~18-25 MD. 2024 semi-définitif, 2025 provisoire
-    (colonne `statut`). Le compte financier ne se réconcilie ni entre bases ni poste
-    à poste (ligne de bouclage) : hors analyse des caisses. Édition 2003-2007 à police
-    décalée : valeurs validées par croisement avec 2002-2006, mais colonne `sous_ligne`
-    imparfaite. Détail, concordance et invariants : docs/cnat-s1314-comptes-organismes-securite-sociale.md.'
-  _amont_caveats_ar: 'مقطعان لا يوصلان أبداً (العمود segment): أساس 1983 (سنوات 2001-2014)
+  _amont_caveats_ar: 'مقطعان لا يوصلان أبداً (العمود segment): أساس 1997 (سنوات 2001-2014)
     وأساس 2015 (سنوات 2015-2025). انقطاع الأساس شبه معدوم لهذا الحساب — على 2015-2017
     تتطابق المساهمات والمنافع النقدية وقدرة التمويل والأجور والتحويلات بين الأساسين؛
     يختلف فقط الاستهلاك الوسيط (وبنفس المقدار الاستهلاك النهائي والدخل المتاح) بنحو

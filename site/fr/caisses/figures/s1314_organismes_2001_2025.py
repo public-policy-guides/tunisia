@@ -19,14 +19,19 @@ courants : cotisations sociales reçues (ressources), prestations sociales vers�
 transferts courants entre administrations publiques reçus (ressources) et versés (emplois),
 capacité (+) ou besoin (−) de financement (emplois).
 
-DEUX SEGMENTS, JAMAIS RACCORDÉS. Base 1983 (années 2001-2014) et base 2015 (années 2015-2025) :
-chaque segment est tracé séparément, sans trait de jonction entre 2014 et 2015, et la rupture de
-base est marquée. Sur 2015-2017, la note de concordance de la série montre que cotisations,
-prestations en espèce et capacité de financement sont quasi identiques d'une base à l'autre ; la
-rupture n'est pas corrigée pour autant. Les transferts courants entre APU ne sont isolés qu'à
-partir de 2005 (versés) et 2006 (reçus) : avant, les éditions base 1983 les fondent dans « autres
-transferts courants ». Le PIB au dénominateur est le PIB de normalisation du guide
-(Q87 a ; série `denominateurs-depenses-etat-pib`). 2024 est semi-définitif, 2025 provisoire.
+TROIS SEGMENTS, JAMAIS RACCORDÉS. Chaque année prend la base de l'INS la plus récente qui la
+couvre, lue dans la colonne `base` de la série (tunisia-data#204) : aujourd'hui base 1983
+(2001-2004), base 1997 (2005-2014), base 2015 (2015-2025). Chaque segment est tracé séparément,
+sans trait de jonction, et chaque changement de base est marqué ; aucune rupture n'est corrigée.
+Les transferts courants entre APU ne sont isolés qu'à partir de 2005 (versés) et 2006 (reçus) :
+avant, les éditions les fondent dans « autres transferts courants ». 2024 est semi-définitif,
+2025 provisoire.
+
+PIB AU DÉNOMINATEUR : EXCEPTION DOCUMENTAIRE au PIB de normalisation du guide. Le solde de chaque
+année est divisé par le PIB de la MÊME BASE de l'INS (série `pib-courant-par-base`, une ligne
+par année et par base), qui vient de la même édition des comptes de la nation que le compte
+S1314 de l'année (vérifié le 27/12/2026 pour 2001-2025). Jamais un PIB d'une autre base, ni un
+PIB rétropolé dans une base postérieure (2001-2004 ne sont pas divisés par la base 1997).
 """
 from __future__ import annotations
 
@@ -42,14 +47,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import figtools  # noqa: E402
 
 SERIE = "ins-comptes-organismes-securite-sociale"
-SERIE_PIB = "denominateurs-depenses-etat-pib"
-RUPTURE = 2015  # base 1983 (2001-2014) → base 2015 (2015-2025)
+# PIB de même base que le compte de l'année (exception documentaire au PIB de normalisation).
+SERIE_PIB = "pib-courant-par-base"
 VUES = ("flux", "solde", "solde_pib", "transferts", "transferts_dep")
 
 BLEU, ORANGE, VERT, GRIS = "#08519c", "#bc4c00", "#1a7f37", "#6e7781"
 
-# Intitulés de l'opération à retenir, d'une édition à l'autre (la nomenclature change au sein
-# même de la base 1983, à partir de l'édition 2005-2009).
+# Intitulés de l'opération à retenir, d'une édition à l'autre (la nomenclature change avec
+# l'édition 2005-2009, première en base 1997).
 OPS = {
     "cotisations": ("ressources", ("Cotisations sociales",)),
     "prestations": ("emplois", ("Prestations sociales", "Prestations sociales en espece")),
@@ -67,8 +72,9 @@ _L = {
                 "ar": "المساهمات المقبوضة والمنافع المصروفة، بملايين الدنانير الجارية"},
     "st_solde": {"fr": "Capacité (+) ou besoin (−) de financement, millions de dinars courants",
                  "ar": "القدرة (+) أو الحاجة (−) للتمويل، بملايين الدنانير الجارية"},
-    "st_solde_pib": {"fr": "Capacité (+) ou besoin (−) de financement, % du PIB",
-                     "ar": "القدرة (+) أو الحاجة (−) للتمويل، % من الناتج المحلي الإجمالي"},
+    "st_solde_pib": {"fr": "Capacité (+) ou besoin (−) de financement, % du PIB de même base",
+                     "ar": "القدرة (+) أو الحاجة (−) للتمويل، % من الناتج المحلي الإجمالي "
+                           "من نفس الأساس"},
     "st_transferts": {"fr": "Transferts courants entre administrations publiques, "
                             "millions de dinars courants",
                       "ar": "التحويلات الجارية بين الإدارات العمومية، بملايين الدنانير الجارية"},
@@ -114,9 +120,10 @@ _L = {
                          "ar": "التحويلات بين الإدارات العمومية المقبوضة (م.د)"},
     "col_transf_verses": {"fr": "Transferts entre APU versés (MD)",
                           "ar": "التحويلات بين الإدارات العمومية المصروفة (م.د)"},
-    "col_pib": {"fr": "PIB retenu (MD)",
-                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
+    "col_pib": {"fr": "PIB de même base, INS (MD)",
+                "ar": "الناتج المحلي الإجمالي من نفس الأساس، المعهد الوطني للإحصاء (م.د)"},
     "base_1983": {"fr": "base 1983", "ar": "أساس 1983"},
+    "base_1997": {"fr": "base 1997", "ar": "أساس 1997"},
     "base_2015": {"fr": "base 2015", "ar": "أساس 2015"},
     "statut_definitif": {"fr": "définitif", "ar": "نهائي"},
     "statut_semi_definitif": {"fr": "semi-définitif", "ar": "شبه نهائي"},
@@ -152,19 +159,38 @@ def _grandeur(key: str) -> dict[int, tuple[float, int, str]]:
     return out
 
 
+def _bases() -> dict[int, int]:
+    """{année: base} du compte S1314 retenu (colonne `base` de la série)."""
+    return {a: b for a, (_, b, _) in _grandeur("solde").items()}
+
+
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
-    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
+    """{année: PIB nominal en MD} dans la MÊME BASE que le compte S1314 de l'année (exception
+    documentaire : série `pib-courant-par-base`, une ligne par année et base). Une année dont la
+    base n'a pas de PIB est absente (jamais de repli sur une autre base)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
+    d = figtools.series(SERIE_PIB)
+    par_base = {(int(r.annee), str(r.base)): float(r.pib_MD)
+                for r in d.itertuples() if not pd.isna(r.pib_MD)}
+    return {a: par_base[(a, f"base {b}")] for a, b in _bases().items()
+            if (a, f"base {b}") in par_base}
 
 
 def _segments(annees: list[int]) -> list[list[int]]:
-    """Découpe les années présentes en deux tronçons, base 1983 puis base 2015."""
-    av = [a for a in annees if a < RUPTURE]
-    ap = [a for a in annees if a >= RUPTURE]
-    return [s for s in (sorted(av), sorted(ap)) if s]
+    """Découpe les années présentes en segments de même base (années consécutives d'une base)."""
+    bases = _bases()
+    segs: list[list[int]] = []
+    for a in sorted(annees):
+        if segs and bases[a] == bases[segs[-1][-1]]:
+            segs[-1].append(a)
+        else:
+            segs.append([a])
+    return segs
+
+
+def _ruptures() -> list[int]:
+    """Premières années de chaque nouvelle base (2005 et 2015 aujourd'hui)."""
+    return [s[0] for s in _segments(list(_bases()))[1:]]
 
 
 def _statut_suffixe(statut: str) -> str:
@@ -236,7 +262,8 @@ def fig_vue(vue: str = "flux"):
     ax.tick_params(axis="x", labelsize=8, rotation=45)
     ax.tick_params(axis="y", labelsize=8)
     ax.grid(True, axis="y", alpha=0.3)
-    figtools.marque_rupture(ax, RUPTURE, texte=_lab("rupture"))
+    for an in _ruptures():
+        figtools.marque_rupture(ax, an, texte=_lab("rupture"))
 
     poignees = ax.get_legend_handles_labels()[0]
     poignees.append(Line2D([], [], color=GRIS, marker="o", lw=0, mfc="white",
