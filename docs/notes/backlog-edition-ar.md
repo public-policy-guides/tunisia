@@ -5,7 +5,12 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
-- **26/12 — citations introuvables au rendu (FR et AR, antérieur à Q87 a)** : `ins-estimation-population-2022/2023/2024`,
+- [x] **26/12 — citations introuvables au rendu (FR et AR, antérieur à Q87 a)** — FAIT (27/12) : les sept clés citées par
+  les figdata (`ins-estimation-population-2022/2023/2024`, entrées écrites d'après la fiche tunisia-data
+  `sources/ins-population-estimations.md` et la couverture des PDF ; `ins-rgph-2004-vol1`, `-2014-vol1`, `-2014-chiffres`,
+  `-2024-bilan-demographique`, recopiées du volume cadre / finances_locales) sont au fonds commun
+  `site/{fr,ar}/references.json` ; contrôle : toute clé `sources:` des sidecars figdata a une entrée. Reste le thème
+  rtl.scss / legendes.scss ci-dessous. Énoncé d'origine : : `ins-estimation-population-2022/2023/2024`,
   `ins-rgph-2024-bilan-demographique`, `ins-rgph-2014-vol1` (« Citeproc: citation … not found ») ; elles viennent des
   lignes « # sources » des figdata (séries tunisia-data de population : remunerations_publiques fig_ministeres et
   fig_categories_statutaires, marche_travail, prestations_sociales _non_contributives) et manquent à la
