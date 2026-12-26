@@ -785,20 +785,20 @@ figtools.figure_tabs(
     caption=("Part des droits de douane, redevance de prestations douanières comprise, dans "
              "le PIB, par segment de base du PIB, 1986-2025, en %"),
     note_lecture=(
-        "Un segment par base du PIB, jamais relié au suivant : 1986-1991, base 1983 "
-        "présumée ; 1992-1996, base 1983 ; 1997-2001, base 1997, valeurs rétropolées ; "
-        "2005-2009, base 1997, valeurs d'origine ; 2010-2024, base 2015, rétropolée pour "
-        "2010-2014. Les années 2002 à 2004 et 2025 portent une valeur du PIB propre au "
-        "ministère des Finances, rattachée à aucune base : elles sont tracées à part. "
-        "Chaque changement de base est une rupture de série (voir l'[annexe sur le "
-        "PIB](../annexe-pib.html#sec-pib-ruptures)). Le numérateur comprend la redevance."
+        "Le PIB est celui que retient le guide, la base de l'INS la plus récente qui "
+        "couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)). Un "
+        "segment par source et par base, jamais relié au suivant : 1986-1991, PIB du "
+        "ministère des Finances, base 1983 présumée ; 1992-1996, base 1983 ; 1997-2009, "
+        "base 1997, rétropolée pour 1997-2004 ; 2010-2025, base 2015, rétropolée pour "
+        "2010-2014. Chaque changement de base est une rupture de série (voir l'[annexe sur "
+        "le PIB](../annexe-pib.html#sec-pib-ruptures)). Le numérateur comprend la redevance."
     ),
     nominal=False,
     generated="{{< meta date >}}",
 )
 ```
 
-En part du PIB, les droits valent 3,9 % en 1986 et 4,8 % en 1992 (base 1983), 3,1 % en 1997 et 2,1 % en 2001 (base 1997, rétropolée), 1,2 % en 2005 et 0,9 % en 2009 (base 1997), 0,85 % en 2010, 0,67 % en 2016 et 1,30 % en 2024 (base 2015). Les années 2002 à 2004 et 2025 sont tracées à part, faute de base établie pour le PIB qui les mesure (@fig-dd-pib). Le passage de 1996 à 1997 (3,9 % → 3,1 %) mêle la baisse de la recette et le changement de base du PIB ; les deux ne se séparent pas sur cette figure.
+En part du PIB, les droits valent 3,9 % en 1986 et 4,8 % en 1992 (base 1983), 3,1 % en 1997, 2,1 % en 2001 et 1,4 % en 2004 (base 1997, rétropolée), 1,2 % en 2005 et 0,9 % en 2009 (base 1997), 0,85 % en 2010, 0,67 % en 2016, 1,30 % en 2024 et 1,33 % en 2025 (base 2015 ; @fig-dd-pib). Le passage de 1996 à 1997 (3,9 % → 3,1 %) mêle la baisse de la recette et le changement de base du PIB ; les deux ne se séparent pas sur cette figure.
 
 ```{python}
 #| label: fig-dd-rendement

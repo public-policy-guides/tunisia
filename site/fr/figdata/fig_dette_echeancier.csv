@@ -1,8 +1,8 @@
-# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
 # séries (tunisia_data) : dette-exterieure-echeancier, denominateurs-depenses-etat-pib, change-dinar
 # sources (citation) : @wb-ids; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
 # fiches : docs/dette-exterieure-echeancier.md, sources/jort-lois-de-finances-fonds-credits.md, docs/finances-publiques-indicateurs.md
-# méthode/hypothèses : ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE. Les années projetées (au-delà de la dernière année d'encours renseigné) donnent le service du stock EXISTANT, qui décroît mécaniquement car il n'inclut aucun emprunt futur : ce n'est pas une prévision du service total à venir. PÉRIMÈTRE PPG EXTÉRIEUR SEUL : ni la dette privée non garantie, ni la dette intérieure en dinars (bons du Trésor). EN DOLLARS COURANTS : un encours extérieur en devises se réévalue en dinars avec la dépréciation, sans emprunt nouveau ; aucune conversion en dinars n'est faite ici. Source Debtor Reporting System de la Banque mondiale (déclarations du pays), niveau créancier au plus fin — jamais l'emprunt individuel. Une nouvelle extraction peut changer les valeurs., LE PIB N'EST JAMAIS CHAÎNÉ : segment_pib change en 1986, 1992, 1997, 2002, 2005, 2010 et 2025 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; 2002-2004 et 2025 : valeur propre au ministère, rattachée à aucune base ; 2010-2014 : base 2015 rétropolée par l'INS. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986., VALEUR EXTERNE DU DINAR : une hausse = dépréciation (il faut plus de dinars pour un dollar). Cours officiel suivi par la BCT, republié par la Banque mondiale (FMI, IFS). Moyenne annuelle (non fin de période). Un nouveau téléchargement peut réviser des valeurs.
+# méthode/hypothèses : ÉCHÉANCIER = DETTE DÉJÀ CONTRACTÉE. Les années projetées (au-delà de la dernière année d'encours renseigné) donnent le service du stock EXISTANT, qui décroît mécaniquement car il n'inclut aucun emprunt futur : ce n'est pas une prévision du service total à venir. PÉRIMÈTRE PPG EXTÉRIEUR SEUL : ni la dette privée non garantie, ni la dette intérieure en dinars (bons du Trésor). EN DOLLARS COURANTS : un encours extérieur en devises se réévalue en dinars avec la dépréciation, sans emprunt nouveau ; aucune conversion en dinars n'est faite ici. Source Debtor Reporting System de la Banque mondiale (déclarations du pays), niveau créancier au plus fin — jamais l'emprunt individuel. Une nouvelle extraction peut changer les valeurs., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986., VALEUR EXTERNE DU DINAR : une hausse = dépréciation (il faut plus de dinars pour un dollar). Cours officiel suivi par la BCT, republié par la Banque mondiale (FMI, IFS). Moyenne annuelle (non fin de période). Un nouveau téléchargement peut réviser des valeurs.
 # note : La dette extérieure publique et garantie : service à rembourser chaque année (principal et intérêts) et encours de fin d'année, en millions de dollars courants et en % du PIB
 annee,encours_MUSD,principal_MUSD,interets_MUSD,service_MUSD,statut,pib_MUSD,encours_pct_pib,service_pct_pib
 1970,545.9,47.0,18.4,65.4,réalisé,,,
@@ -27,24 +27,24 @@ annee,encours_MUSD,principal_MUSD,interets_MUSD,service_MUSD,statut,pib_MUSD,enc
 1989,6103.8,633.1,367.3,1000.4,réalisé,10102.0,60.4,9.9
 1990,6661.6,835.6,384.4,1220.0,réalisé,12314.4,54.1,9.9
 1991,7110.5,758.9,371.2,1130.1,réalisé,13009.7,54.7,8.7
-1992,7201.9,823.1,390.2,1213.3,réalisé,15497.4,46.5,7.8
-1993,7417.0,809.4,411.6,1221.0,réalisé,14608.8,50.8,8.4
-1994,8007.1,893.0,454.4,1347.5,réalisé,15632.5,51.2,8.6
-1995,9023.5,888.7,477.9,1366.6,réalisé,18030.9,50.0,7.6
-1996,9377.8,825.7,499.2,1324.9,réalisé,19587.2,47.9,6.8
+1992,7201.9,823.1,390.2,1213.3,réalisé,15497.5,46.5,7.8
+1993,7417.0,809.4,411.6,1221.0,réalisé,14608.9,50.8,8.4
+1994,8007.1,893.0,454.4,1347.5,réalisé,15632.7,51.2,8.6
+1995,9023.5,888.7,477.9,1366.6,réalisé,18031.1,50.0,7.6
+1996,9377.8,825.7,499.2,1324.9,réalisé,19587.0,47.9,6.8
 1997,9334.0,790.1,469.3,1259.4,réalisé,20746.8,45.0,6.1
 1998,9495.1,786.0,487.6,1273.6,réalisé,21803.5,43.6,5.8
 1999,9479.7,877.7,492.3,1370.0,réalisé,22943.8,41.3,6.0
-2000,8888.3,1264.1,479.1,1743.2,réalisé,21473.3,41.4,8.1
-2001,9112.7,824.5,418.7,1243.1,réalisé,22066.0,41.3,5.6
-2002,10978.9,903.0,468.6,1371.6,réalisé,22587.0,48.6,6.1
-2003,13240.1,979.4,527.7,1507.1,réalisé,26876.2,49.3,5.6
-2004,14599.6,1359.0,556.0,1915.0,réalisé,30189.6,48.4,6.3
+2000,8888.3,1264.1,479.1,1743.2,réalisé,21473.2,41.4,8.1
+2001,9112.7,824.5,418.7,1243.1,réalisé,22066.1,41.3,5.6
+2002,10978.9,903.0,468.6,1371.6,réalisé,23142.3,47.4,5.9
+2003,13240.1,979.4,527.7,1507.1,réalisé,27453.1,48.2,5.5
+2004,14599.6,1359.0,556.0,1915.0,réalisé,31183.1,46.8,6.1
 2005,13101.9,1136.4,583.9,1720.3,réalisé,32273.0,40.6,5.3
 2006,13585.4,1588.6,601.1,2189.8,réalisé,34377.3,39.5,6.4
-2007,14700.3,1506.3,621.5,2127.9,réalisé,38921.6,37.8,5.5
-2008,14634.9,1071.9,632.5,1704.4,réalisé,44880.0,32.6,3.8
-2009,15034.8,1246.8,600.4,1847.2,réalisé,43607.6,34.5,4.2
+2007,14700.3,1506.3,621.5,2127.9,réalisé,38908.6,37.8,5.5
+2008,14634.9,1071.9,632.5,1704.4,réalisé,44856.6,32.6,3.8
+2009,15034.8,1246.8,600.4,1847.2,réalisé,43454.9,34.6,4.2
 2010,14858.5,1410.9,547.8,1958.7,réalisé,46206.3,32.2,4.2
 2011,15105.5,1773.7,560.4,2334.1,réalisé,48122.8,31.4,4.8
 2012,16673.6,1630.1,502.6,2132.8,réalisé,47311.2,35.2,4.5
@@ -60,7 +60,7 @@ annee,encours_MUSD,principal_MUSD,interets_MUSD,service_MUSD,statut,pib_MUSD,enc
 2022,21654.5,2264.4,530.3,2794.7,réalisé,44929.9,48.2,6.2
 2023,22091.4,2122.6,553.5,2676.1,réalisé,48224.1,45.8,5.6
 2024,20842.6,2746.8,649.2,3396.0,réalisé,51440.9,40.5,6.6
-2025,21007.3,2785.8,602.8,3388.6,réalisé,57587.9,36.5,5.9
+2025,21007.3,2785.8,602.8,3388.6,réalisé,57263.7,36.7,5.9
 2026,,3220.2,518.3,3738.5,projeté,,,
 2027,,2671.6,453.8,3125.5,projeté,,,
 2028,,2071.6,406.5,2478.1,projeté,,,

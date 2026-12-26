@@ -1,17 +1,17 @@
 {
  "#resultats": {
-  "_aides.qmd": "ea6557025ea552cf6008d8e6d2f2432278a16d1e",
-  "_depense.qmd": "64463a4dd974ad433077a5d65654b94d92b31da7",
-  "_histoire.qmd": "d3125844cac9aca4b5fee98c7e30acef6214ae4a",
-  "_scolaire.qmd": "6765c497903aee58e56a81a547ba0546ff1d0453",
-  "_superieur.qmd": "cc1acd2e22e13606453a36ac5aa42ba1123fafa0"
+  "_aides.qmd": "d472e1b92fd037a0df045fd22586821db58caf8e",
+  "_depense.qmd": "3451e4ad953cfea89d56c920938916da2a53f257",
+  "_histoire.qmd": "bb665f3d3c383bc64b28440170aff5246c6444ad",
+  "_scolaire.qmd": "3a8ff68146e831b576df5430ce4e042259e4a1c3",
+  "_superieur.qmd": "87633d62320ac7fdd86f9b8d0f96befab563325a"
  },
  "_aides.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
   "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
   "data/seriescache/education-depense-ministeres.csv": "463128fad7b183991dc37006f0b5d47438ed3d32",
@@ -62,8 +62,8 @@
  "_depense.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -88,8 +88,8 @@
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
   "data/seriescache/budget-vote-realise.csv": "94e10fb0d5c25e319a6d63c3bfd0d9c7a11ad38a",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/education-boursiers-bourse-nationale.csv": "8090bfd3c1b5c25545b0de2254500110fdd199d0",
   "data/seriescache/education-depense-menages.csv": "31f8274dd0b8d366fbfcc657bf2cfe552b1a80fa",
   "data/seriescache/education-depense-ministeres.csv": "463128fad7b183991dc37006f0b5d47438ed3d32",
@@ -130,8 +130,8 @@
  "_scolaire.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -147,8 +147,8 @@
  "_superieur.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/education-superieur-diplomes.csv": "2695518f4320a5d7ba9b4b232ff773f5444291cf",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",

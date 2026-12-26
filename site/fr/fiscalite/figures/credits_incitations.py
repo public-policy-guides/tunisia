@@ -83,10 +83,10 @@ PROVENANCE = {
     DENOMINATEURS: dict(
         perimetre=("dépenses de l'État hors service de la dette, réalisées, d'après le "
                    "ministère des Finances ; PIB de l'année, par segments de source et de base"),
-        caveats=("Le PIB n'est pas chaîné : base 1983 jusqu'en 1996, base 1997 de 1997 à 2001 "
-                 "et de 2005 à 2009, valeur propre au ministère des Finances, rattachée à "
-                 "aucune base, de 2002 à 2004 et en 2025, base 2015 de l'INS de 2010 à 2024, "
-                 "rétropolée pour 2010-2014.")),
+        caveats=("PIB retenu par le guide, la base de l'INS la plus récente qui couvre "
+                 "l'année, non chaîné : base 1983 jusqu'en 1996, base 1997 de 1997 à 2009, "
+                 "rétropolée pour 1997-2004, base 2015 de 2010 à 2025, rétropolée pour "
+                 "2010-2014.")),
 }
 
 
@@ -214,8 +214,7 @@ def _habille(ax, fig, mesure: str, poignees, x0: int, x1: int, ncol: int = 1) ->
     if mesure == "pib":
         _bases_du_pib(ax, x0, x1)
         poignees = poignees + [Line2D([], [], color="none", label=figtools.fig_text(
-            "au-dessus du cadre : base du PIB de chaque segment ; « n. r. » : valeur propre "
-            "au ministère des Finances, rattachée à aucune base"))]
+            "au-dessus du cadre : base du PIB de chaque segment"))]
     ax.legend(handles=poignees, loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=ncol,
               fontsize=7.5, frameon=False)
     fig.tight_layout()

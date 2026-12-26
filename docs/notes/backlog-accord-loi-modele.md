@@ -353,7 +353,11 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     `test_scan_tables.py::test_pilote_page_13`, qui échoue aussi sur main) : `masse_salariale.pib_retenu` = base INS
     la plus récente (2015 > 1997 > 1983), ministère seulement en 1990-1991 ; propagé (masse salariale, irpp-ratios
     `pib_cnat_MDT`, compensation, dénominateurs, LF) ; catalogue FR, fiches, tests.
-  - [ ] Branche `pib-normalisation-q87` de tunisia (worktree `../tunisia-q87`, poussée, sans PR) : caches
+  - [x] Branche `pib-normalisation-q87` de tunisia (FAITE le 26/12 : prose FR/AR, rendu fr+ar, figdata contrôlés —
+    hors 1985, 2002-2004, 2007-2009, 2025 aucun écart > 0,5 % ; TVA 2023-2024 : 0,05 %, passage du PIB du ministère
+    au PIB de l'INS —, appels `figure_tabs` des 9 figures CNSS repointés de `irpp-ratios` vers
+    `denominateurs-depenses-etat-pib`, `figures-denominateurs.csv` sans « manquant », golden recapturé, verify-all
+    vert). Historique : caches
     rafraîchis (10 séries + 4 caveats du catalog.snapshot) ; 20 modules de figures fr/ar passés de
     `irpp-ratios.pib_minfin_MDT` à `denominateurs-depenses-etat-pib.pib_MDT` (caisses, cotisations, allocations
     familiales, RSNA, tva_regimes ; libellé « PIB retenu (MD) » / « الناتج المحلي الإجمالي المعتمد (م.د) »).
@@ -365,8 +369,25 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     passages en AR (terminologue) ; (b) rendre les volumes touchés un par un (plafond mémoire), comparer les figdata
     (seules les années 2002-2004, 2007-2009, 2025 doivent bouger), régénérer `figures-denominateurs.csv`,
     golden si besoin ; (c) PR, CI, fusion.
-  - [ ] tunisia-data : `caveats_ar` de `masse-salariale-ratios` (catalog.yml l. 26) décrit encore l'ancienne règle
-    (terminologue) ; `irpp_sur_pib_pct` reste sur le PIB du ministère (aucun lecteur dans les repères).
+  - [ ] Entrées de légende devenues mortes (s'affichent seulement si un segment « non rattaché » existe, ce
+    qui n'arrive plus dans les séries de normalisation) : `lg_non_rattachee` de fiscalite/figures/droits_douane.py,
+    branches `non rattach` d'agriculture.py, compensation.py, credits_incitations.py, entreprises_publiques.py,
+    masse_salariale.py (`v_nr`, `r_propre`) ; à retirer lors d'un nettoyage (garder celles des figures multi-bases :
+    tva.py, rendement_bases.py, timbre_enregistrement.py, logement.py, annexe_budget.py pour le déficit publié).
+  - [ ] Info (roadmap, 26/12) : règle commune des modèles — REVENUS = entrées de l'injecteur d'enquête ; IMPÔTS
+    INDIRECTS = cadre CEQ (exemple openfisca-cote-d-ivoire 2.4.0, #123) ; à appliquer quand on touche à
+    test_years ou aux revenus d'openfisca-tunisia, sans urgence.
+  - [ ] Figure S.1314 des caisses (`s1314_organismes_2001_2025.py`, vue « solde_pib ») : le solde des comptes
+    de l'INS est en base 1983 pour 2001-2014, le PIB retenu en base 1997 puis 2015 ; la légende le dit
+    désormais. Mieux : appliquer l'exception documentaire (PIB de la même édition et de la même base que le
+    solde, série `pib-courant-par-base`) ; la figure ne marque pas non plus la rupture de 2010 du PIB.
+  - [x] tunisia-data #201 (fusionnée, 26/12) : caveats publiés sans noms de colonnes ni chemins (la recette
+    refusait `segment_pib`, `etat_norme`, « Voir docs/… » dans l'onglet Sources) ; `caveats_ar` de
+    masse-salariale-ratios, denominateurs-depenses-etat-pib et compensation-parts alignés sur la règle Q87 a
+    (à faire relire par le terminologue). Reste : d'autres caveats du catalogue portent des noms de colonnes entre
+    accents graves (compensation-prevu-realise, energie-*, etc.) : la recette les refusera dès qu'une page les
+    affichera ; règle à tenir dans tunisia-data : un caveat est lu par le public.
+  - [ ] tunisia-data : `irpp_sur_pib_pct` reste sur le PIB du ministère (aucun lecteur dans les repères).
   - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
     avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
     lecteur core-uemoa) — recherche de données, ralentie.

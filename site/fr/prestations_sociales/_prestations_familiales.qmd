@@ -92,7 +92,7 @@ figtools.figure_tabs(
 - **Combien.** Un taux par rang — 18 %, 16 % et 14 % — appliqué au salaire trimestriel plafonné. Le plafond est fixé en dinars par la loi, et non en multiple du salaire minimum : il vaut 1,11 fois le salaire minimum d'un trimestre en 1961 et 0,07 fois en 2026 (@fig-pf-plafond-smig).
 - **Deux prestations adjointes, fixées en dinars.** La majoration pour salaire unique — 9,375 D, 18,750 D ou 23,475 D par trimestre selon le nombre d'enfants — et la contribution aux frais de crèche — 15 D par enfant et par mois —, aux montants de 1980 et de 1994 (@tbl-salaire-unique, @tbl-creche, @fig-pf-msu-creche-reel).
 - **Financé par qui.** Par les cotisations de sécurité sociale assises sur les salaires, dont une part du taux global revient à la branche ([volume « Cotisations sociales »](../cotisations_sociales/_autres_branches.html#sec-cot-famille)) ; l'indemnité du secteur public, elle, est à la charge de l'employeur.
-- **Ce que la caisse verse.** 67,4 millions de dinars en 1990 et 70,1 millions en 2004, en dinars courants ; soit 0,62 % puis 0,19 % du PIB (@sec-pf-lp-depense).
+- **Ce que la caisse verse.** 67,4 millions de dinars en 1990 et 70,1 millions en 2004, en dinars courants ; soit 0,62 % puis 0,18 % du PIB (@sec-pf-lp-depense).
 
 ## La mise en place, 1944-1961 {#sec-pf-loi-1960}
 
@@ -509,7 +509,7 @@ figtools.figure_tabs(
 Les comptes de bilan de la caisse donnent, de 1990 à 2004, ce qu'elle verse au titre de ces prestations [@cnss-retrospective-1990-2004]. Sur toute cette période, les taux par rang et le plafond de l'assiette sont ceux de 1989 (@tbl-af-evolution) : à barème constant, la dépense varie avec le nombre d'enfants servis et avec la part des salaires inférieurs au plafond.
 
 - **En dinars courants**, le total passe de 67,4 millions de dinars en 1990 à 70,1 millions en 2004, avec un sommet de 77,9 millions en 1997.
-- **En proportion du PIB**, de 0,62 % à 0,19 % ; le PIB est celui que retient le ministère des Finances [@minfin-indicateurs-fp], en base 1983 jusqu'en 1996 et en base 1997 ensuite, sans rétropolation : la rupture, qui abaisse les ratios d'environ un dixième à partir de 1997, n'est pas corrigée ([annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)).
+- **En proportion du PIB**, de 0,62 % à 0,18 % ; le PIB est celui que retient le guide, la base de l'INS la plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) : base 1983 jusqu'en 1996, base 1997 ensuite. La rupture, qui abaisse les ratios d'environ un dixième à partir de 1997, n'est pas corrigée ([annexe sur le PIB](../annexe-pib.html#sec-pib-ruptures)).
 - **En proportion des ressources de la caisse**, toutes branches et tous régimes, de 17,6 % à 5,0 %.
 
 Ces comptes ne comptent ni les allocataires ni les enfants : la baisse est celle de la dépense, non du montant servi par enfant (@fig-cnss-allocations-familiales).
@@ -524,7 +524,7 @@ from figures import cnss_allocations_familiales as caf
 import figtools
 figtools.figure_tabs(
     caf.vues(), caf.table(),
-    "cnss-retrospective-ressources-emplois", "irpp-ratios",
+    "cnss-retrospective-ressources-emplois", "denominateurs-depenses-etat-pib",
     slug="fig_cnss_allocations_familiales",
     caption=("Allocations familiales et majoration pour salaire unique versées par la "
              "CNSS, rapportées au PIB et aux ressources de la caisse, et en dinars "
@@ -533,11 +533,11 @@ figtools.figure_tabs(
     note_lecture=(
         "Les barres empilent ce que la caisse verse, par régime et par prestation ; trois "
         "vues en changent l'unité : pourcentage du PIB, pourcentage du total des ressources "
-        "de la caisse, millions de dinars courants. Le total passe de 0,62 % à 0,19 % du PIB "
+        "de la caisse, millions de dinars courants. Le total passe de 0,62 % à 0,18 % du PIB "
         "de 1990 à 2004 (67,4 puis 70,1 millions de dinars courants). La barre hachurée de 1999 comprend des "
         "estimations : la reliure de l'exemplaire consulté masque une partie de la colonne. "
-        "Sur la vue au PIB, celui que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp], le trait pointillé marque le passage, en 1997, de la base "
+        "Sur la vue au PIB, celui que retient le guide, la base de l'INS la plus récente qui "
+        "couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)), le trait pointillé marque le passage, en 1997, de la base "
         "1983 à la base 1997 des comptes nationaux, non corrigé [@ins-cnat-2015]. Ces "
         "comptes ne comptent ni les allocataires ni les enfants : la baisse est celle de la "
         "dépense, non du montant servi par enfant."),
@@ -549,7 +549,7 @@ figtools.figure_tabs(
 - **Les composantes.** Les barres empilent, en millions de dinars, les allocations familiales du régime des salariés non agricoles ; celles du régime des salariés de certaines entreprises agricoles, que les comptes de la caisse nomment « régime agricole amélioré », et du régime des étudiants ; la majoration pour salaire unique ; les allocations familiales et de salaire unique des pensionnés du régime non agricole ; les allocations familiales servies au titre de la convention tuniso-française. Les congés de naissance, de 0,1 million de dinars par an au plus, ne sont pas tracés.
 - **Les pensionnés.** Leurs allocations sont imputées sur la branche des pensions jusqu'en 1994. La ligne est nulle à partir de 1995, l'année où les allocations familiales de la branche des prestations familiales augmentent d'environ 3 millions de dinars ; les tableaux de la caisse ne disent pas si les deux mouvements sont liés.
 - **La colonne 1999.** Elle est en partie masquée par la reliure de l'exemplaire consulté : la barre hachurée de cette année comprend des estimations, dont l'onglet « Données » donne le détail ; les ratios de 1999 sont hachurés de même.
-- **Le PIB.** Celui que retient le ministère des Finances [@minfin-indicateurs-fp]. Il passe en 1997 de la base 1983 à la base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus élevés [@ins-cnat-2015] : à montant égal, les ratios en sont abaissés d'environ un dixième à partir de 1997, et la rupture n'est pas corrigée.
+- **Le PIB.** Celui que retient le guide, la base de l'INS la plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; avant 1992, faute de série de l'INS, celui du ministère des Finances [@minfin-indicateurs-fp]. Il passe en 1997 de la base 1983 à la base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus élevés [@ins-cnat-2015] : à montant égal, les ratios en sont abaissés d'environ un dixième à partir de 1997, et la rupture n'est pas corrigée.
 - **Les ressources de la caisse.** Le total, toutes branches et tous régimes, tel que le donnent ses comptes de bilan, comprend les accidents du travail et les maladies professionnelles à partir de 1995, la protection sociale des travailleurs à partir de 1997 : le dénominateur s'élargit d'autant à ces dates. Les vues en pourcentage se passent de déflateur, numérateur et dénominateur étant des dinars de la même année.
 
 ::::

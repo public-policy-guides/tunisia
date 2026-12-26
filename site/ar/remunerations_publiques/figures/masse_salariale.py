@@ -209,31 +209,29 @@ def _vide(v) -> bool:
 PROVENANCE_LECTEUR = {
     SERIE: dict(
         sources=["minfin-remunerations", "minfin-indicateurs-fp", "ins-cnat-2015",
-                 "ins-pib-base-2015-2010-2020"],
+                 "ins-pib-base-2015-2010-2020", "undata-sna"],
         base_pib="1983 / 1997 / 2015",
         perimetre=("masse salariale = budget de l'État (« Rémunérations publiques »), hors "
-                   "entreprises publiques ; PIB aux prix courants : celui de l'INS de 2010 à "
-                   "2024, celui du ministère des Finances avant 2010 et en 2025 (déduit du "
-                   "déficit publié en dinars et en points de PIB)"),
-        caveats=("Le PIB n'est pas d'une seule base : base 1983 jusqu'en 1996 (présumée pour "
-                 "1990-1991) ; base 1997 rétropolée par l'INS en 1997-2001 ; valeurs propres au "
-                 "ministère des Finances en 2002-2004 et en 2025, dont la source ne précise pas "
-                 "la base ; base 1997 en 2005-2009 ; base 2015 de l'INS de 2010 à 2024, "
-                 "rétropolée par l'INS pour 2010-2014. Ruptures de série en 1997, 2002, 2005, "
-                 "2010 et 2025 : la part du PIB se lit à l'intérieur d'un segment, les bases "
-                 "n'étant ni chaînées ni raccordées. La part dans les dépenses de l'État ne "
-                 "dépend d'aucune base."),
+                   "entreprises publiques ; PIB aux prix courants : celui que retient le guide, "
+                   "la base de l'INS la plus récente qui couvre l'année, et celui du ministère "
+                   "des Finances en 1990-1991, faute de série de l'INS (déduit du déficit publié "
+                   "en dinars et en points de PIB)"),
+        caveats=("Le PIB n'est pas d'une seule base : base 1983 présumée en 1990-1991 (ministère "
+                 "des Finances), base 1983 de l'INS en 1992-1996 ; base 1997 en 1997-2009, "
+                 "rétropolée par l'INS pour 1997-2004 ; base 2015 de 2010 à 2025, rétropolée par "
+                 "l'INS pour 2010-2014. Ruptures de série en 1997 et en 2010 : la part du PIB se "
+                 "lit à l'intérieur d'un segment, les bases n'étant ni chaînées ni raccordées. "
+                 "La part dans les dépenses de l'État ne dépend d'aucune base."),
         perimetre_ar=("كتلة الأجور = ميزانية الدولة («الأجور العمومية»)، باستثناء المنشآت "
-                      "العمومية؛ الناتج بالأسعار الجارية: ناتج المعهد الوطني للإحصاء من 2010 "
-                      "إلى 2024، وناتج وزارة المالية قبل 2010 وفي 2025 (مستخرج من العجز "
-                      "المنشور بالدينار وبنقاط الناتج)"),
-        caveats_ar=("الناتج المحلي الإجمالي المعتمد ليس على أساس واحد: أساس 1983 إلى غاية 1996 "
-                    "(مفترض لسنتي 1990-1991)؛ أساس 1997 أعاد المعهد الوطني للإحصاء احتسابه في "
-                    "1997-2001؛ قيم خاصّة بوزارة المالية في 2002-2004 وفي 2025، لا يحدّد "
-                    "المصدر سنة أساسها؛ أساس 1997 في 2005-2009؛ أساس 2015 للمعهد من 2010 إلى "
-                    "2024، أعاد المعهد احتسابه لسنوات 2010-2014. انقطاعات في السلسلة في 1997 "
-                    "و2002 و2005 و2010 و2025: تُقرأ النسبة إلى الناتج داخل المقطع الواحد، "
-                    "والأسس غير موصولة. أمّا الحصّة من نفقات الدولة فلا تتعلّق بأيّ أساس.")),
+                      "العمومية؛ الناتج بالأسعار الجارية: الناتج المعتمد في الدليل، أي أحدث أساس "
+                      "للمعهد الوطني للإحصاء يغطّي السنة، وناتج وزارة المالية في 1990-1991 لغياب "
+                      "سلسلة للمعهد (مستخرج من العجز المنشور بالدينار وبنقاط الناتج)"),
+        caveats_ar=("الناتج المحلي الإجمالي المعتمد ليس على أساس واحد: أساس 1983 مفترض في "
+                    "1990-1991 (وزارة المالية)، وأساس 1983 للمعهد الوطني للإحصاء في 1992-1996؛ "
+                    "أساس 1997 في 1997-2009، أعاد المعهد احتسابه لسنوات 1997-2004؛ أساس 2015 من "
+                    "2010 إلى 2025، أعاد المعهد احتسابه لسنوات 2010-2014. انقطاعات في السلسلة في "
+                    "1997 و2010: تُقرأ النسبة إلى الناتج داخل المقطع الواحد، والأسس غير موصولة. "
+                    "أمّا الحصّة من نفقات الدولة فلا تتعلّق بأيّ أساس.")),
     SERIE_RECOUVREMENTS: dict(
         sources=["ins-cnat-2015", "ins-pib-base-2015-2010-2020"],
         base_pib="1997 / 2015",

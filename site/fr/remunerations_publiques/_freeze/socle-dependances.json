@@ -1,17 +1,17 @@
 {
  "#resultats": {
-  "_fonctions_politiques.qmd": "fc7efae5dff9a8b74a7774d60f9df07d014b54c9",
-  "_regime_conventionnel.qmd": "40902960aa71513636b8b5770735a22b99de9750",
-  "_regime_indiciaire.qmd": "378e8dc7b158f20214c140fe326d0e9385a569da",
-  "_regime_marche_controle.qmd": "e6530ee3c2ac7bea27ecd639744032615313bb58",
-  "_regime_statutaire_autonome.qmd": "e5aa923ba0bdd877e158722d02d9cec6f5b6546e",
-  "index.qmd": "06adba1da933ed6de491e6436807196e664ffce4"
+  "_fonctions_politiques.qmd": "88d76d5d20061eb72bbb5cbb00a2fc5eedd2c482",
+  "_regime_conventionnel.qmd": "d776837a8908eb785c6c4991f1412d131a575593",
+  "_regime_indiciaire.qmd": "b9fde37e351b660dc3854ffdc8ff42390a5d45d5",
+  "_regime_marche_controle.qmd": "dc1e85d7e7b462735078cb00cc9f3162f4c04410",
+  "_regime_statutaire_autonome.qmd": "09e8529627e196b33ce93548034c78242a4891bb",
+  "index.qmd": "6bc2ae379500d711deaaf70149ef3298d6e624a2"
  },
  "_fonctions_politiques.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -25,8 +25,8 @@
  "_regime_conventionnel.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -41,8 +41,8 @@
   "data/seriescache/bct-emploi-occupe.csv": "8bf5ca14dba74d09a6003b8c6f0b37896edf725e",
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/fonction-publique-brut-contributions-2010-2025.csv": "bb8bb1991657fcf1258878aa404735d77944505b",
   "data/seriescache/fonction-publique-categories-2018-2025.csv": "e82b8ddaef29a93e49da8ae3c0f144c9ef843494",
   "data/seriescache/fonction-publique-categories.csv": "bb76f8f6fa4216f80db9ae7c4a2617238a488992",
@@ -101,8 +101,8 @@
  "_regime_marche_controle.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -116,8 +116,8 @@
  "_regime_statutaire_autonome.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
@@ -131,8 +131,8 @@
  "index.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/fonction-publique-brut-contributions-2010-2025.csv": "bb8bb1991657fcf1258878aa404735d77944505b",
   "data/seriescache/fonction-publique-effectifs-2018-2025.csv": "a0d9082760790f9ad6aa7f068f17ac70f03ca8c0",
   "data/seriescache/fonction-publique-effectifs.csv": "ebb6ef22affcae0fca2c17bc040a1ee5f73ca9ae",
@@ -140,7 +140,7 @@
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
   "data/seriescache/ipc-longue-periode.csv": "0d68669e1006b56ae8fb46a3b150fa6f8dc36d72",
-  "data/seriescache/masse-salariale-ratios.csv": "b7a2eb99f51fee70b8b200e943cc8f2b7f376708",
+  "data/seriescache/masse-salariale-ratios.csv": "c7cf5cf390691d4aab900446b67ac8807d898488",
   "data/seriescache/masse-salariale-reconciliation.csv": "710f5c1a32003d5ba4fb9ee6ab25754226d1056d",
   "data/seriescache/pib-courant-enchaine.csv": "3f4a6a3c8529a8327c5925138533a07adde310e5",
   "data/seriescache/pib-courant-par-base.csv": "543ca87a844300eb2ce3e80cc6a9dc9d5674d807",
@@ -152,11 +152,11 @@
   "site/fr/remunerations_publiques/_gen/overview-policies.md": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
   "site/fr/remunerations_publiques/figdata/fig_effectifs_fonction_publique.csv": "s1:ca0508b564ad6f4b0d88b4aa8a2946a4e7fdcc02",
   "site/fr/remunerations_publiques/figdata/fig_effectifs_fonction_publique.csv.yml": "s1:fdbe840dfa7e678ed19b45e2bec4cd771436b808",
-  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_ratios.csv": "s1:ff09ee7c6c4394b6ff8e90c157bbb21b94362b52",
-  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_ratios.csv.yml": "s1:06862eeef84ce0ce24efea7373d1ca8d452cb681",
+  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_ratios.csv": "s1:789237bbe9dee62a943d1b8c61b3d1f763645487",
+  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_ratios.csv.yml": "s1:0ea0c73691f5c4bba05f47ba4c2f12368534df67",
   "site/fr/remunerations_publiques/figdata/fig_masse_salariale_reconciliation.csv": "s1:3a234247de8a7f4dd17195e76664ad36cfbafc6b",
-  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_reconciliation.csv.yml": "s1:f8141694f583e5b15573a6962ada7c88c14db9ed",
+  "site/fr/remunerations_publiques/figdata/fig_masse_salariale_reconciliation.csv.yml": "s1:018fcd1b8c99c5e551eed6facd0d04c19feaef4c",
   "site/fr/remunerations_publiques/figures/effectifs_fonction_publique.py": "42f0e99b9ccb4186465aa3631c6c1754e2a4ad5f",
-  "site/fr/remunerations_publiques/figures/masse_salariale.py": "452a4eaf9ff0e76a3c51ff4ef17a7cdce633a80b"
+  "site/fr/remunerations_publiques/figures/masse_salariale.py": "4e665204b91d760c3b318825ee7a249b8b33e93a"
  }
 }

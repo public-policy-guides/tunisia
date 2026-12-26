@@ -782,7 +782,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import rsna_resultat_1990_2004 as rr
 import figtools
 figtools.figure_tabs(
-    rr.vues(), rr.table(), "cnss-retrospective-ressources-emplois", "irpp-ratios",
+    rr.vues(), rr.table(), "cnss-retrospective-ressources-emplois", "denominateurs-depenses-etat-pib",
     slug="fig_rsna_resultat_1990_2004",
     caption=("Branche des pensions du régime des salariés non agricoles : ressources, "
              "pensions servies et résultat de gestion, en dinars courants et rapportés au "
@@ -825,8 +825,8 @@ figtools.figure_tabs(
         "taux global ; selon les notes du document, ces points sont pris sur la part des "
         "prestations familiales [@cnss-retrospective-1990-2004, p. 14 et 60]. "
         "Trois vues se partagent le graphique : en millions de dinars courants ; en "
-        "pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] ; en pourcentage du total des ressources de la CNSS, "
+        "pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; en pourcentage du total des ressources de la CNSS, "
         "toutes branches et tous régimes, tel que le donnent ses comptes de bilan. Sur la "
         "vue au PIB, la ligne pointillée marque le passage, en 1997, de la base 1983 à la "
         "base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus "

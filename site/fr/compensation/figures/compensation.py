@@ -78,7 +78,8 @@ SERIE_EVENEMENTS = "prix-carburants-evenements"
 
 # Clés de citation des dénominateurs, d'après le catalogue de l'entrepôt.
 CLE_DEPENSES = "minfin-remunerations"      # classeur « répartition économique des dépenses »
-CLE_PIB = {"pib-minfin": "minfin-indicateurs-fp", "wdi-tunisie": "wb-wdi"}
+CLE_PIB = {"pib-minfin": "minfin-indicateurs-fp", "wdi-tunisie": "wb-wdi",
+           "pib-courant-par-base (UNdata": "undata-sna", "pib-courant-par-base (INS": "ins-cnat-2015"}
 
 BLEU, ORANGE, VERT, VIOLET, ROUGE, GRIS, BRUN, NOIR = (
     "#0969da", "#d1600f", "#1a7f37", "#8250df", "#cf222e", "#57606a", "#9a6700", "#24292f")
@@ -488,10 +489,11 @@ PROVENANCE_LECTEUR = {
         perimetre=("une valeur par année, par série et par poste, avec sa source et son état, "
                    "et trois parts calculées : dans les dépenses de l'État hors service de la "
                    "dette et dans les dépenses de fonctionnement (séries budgétaires de l'État, "
-                   "1986-2025), dans le PIB (PIB du ministère des Finances 1986-2025, Banque "
-                   "mondiale avant 1986)"),
+                   "1986-2025), dans le PIB (PIB retenu par le guide : base de l'INS la plus "
+                   "récente qui couvre l'année depuis 1992, ministère des Finances 1986-1991, "
+                   "Banque mondiale avant 1986)"),
         caveats=("Les séries ne se raccordent pas. La part du PIB se lit par segments : le PIB "
-                 "change de source ou de base en 1986, 1997, 2002, 2005, 2010 et 2025. "
+                 "change de source ou de base en 1986, 1992, 1997 et 2010. "
                  "Les dépenses de l'État sont hors service de la dette. Carburants : périmètre "
                  "élargi en 2015. 2025 et 2026 sont des lois de finances.")),
     SERIE_PREVU: dict(
@@ -535,8 +537,9 @@ PROVENANCE_LECTEUR = {
                  "l'annuaire en 2006. Prix inchangés depuis le 24 novembre 2022.")),
     SERIE_RECETTES: dict(
         caveats=("Deux séries de recettes et deux dépenses en regard, qui ne se raccordent "
-                 "pas. Aucune valeur pour 1987-1990, 1997 et 2000-2008. PIB : celui du "
-                 "ministère des Finances, par segments ; Banque mondiale en 1984-1985.")),
+                 "pas. Aucune valeur pour 1987-1990, 1997 et 2000-2008. PIB : celui que retient "
+                 "le guide, la base de l'INS la plus récente qui couvre l'année, par segments ; "
+                 "ministère des Finances en 1986-1991 ; Banque mondiale en 1984-1985.")),
 }
 
 

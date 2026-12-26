@@ -1,15 +1,15 @@
 {
  "#resultats": {
-  "_balance_paiements.qmd": "11e7718fbfaef9d796f1cc7d591a33a48368825b",
-  "_commerce.qmd": "8e10481002171f06dbede33d22e3c38adf4f6bf4",
+  "_balance_paiements.qmd": "b9ae48699e3ff5cc8c28f9fc2bdbb2fce3ef79db",
+  "_commerce.qmd": "3f474cc8a1e94ec4dcebd785b515138a71ba1626",
   "_reste_du_monde.qmd": "9da6ac0990b022cd6de87f6d9df1a8c245b223c6"
  },
  "_balance_paiements.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
   "data/seriescache/change-dinar.csv": "af6c66cb300a0037120e54edde22ffbefc6da1c1",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/echanges-rapprochement.csv": "655d4482681bd2bb6b91166977c71ad5627f47e2",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
@@ -33,8 +33,8 @@
  "_commerce.qmd": {
   "data/seriescache/bct-ipc-base2015.csv": "c207a3102ffc52b9fc5c38632c0a31ae0d6a2a6d",
   "data/seriescache/budget-recettes-totales.csv": "60a3b06eae643c3a785216bec7575a55a06d24ec",
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
-  "data/seriescache/denominateurs-depenses-etat-pib.csv": "7938b8d2cace31954280364e7d3ad1787b2ba035",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
+  "data/seriescache/denominateurs-depenses-etat-pib.csv": "08c3701749ccf58aa9892b152f4f4dcec8ff96fd",
   "data/seriescache/echanges-rapprochement.csv": "655d4482681bd2bb6b91166977c71ad5627f47e2",
   "data/seriescache/ins-menages-recensements.csv": "f23327fa7e8b4b012ed5191a29329ee412f60d5e",
   "data/seriescache/ins-population-estimations.csv": "8f09847c41cd2a52be242c8380de71fea14dcc3f",
@@ -54,14 +54,15 @@
   "site/fr/echanges/releves/commerce-regime-1998-2023.csv": "e7a021a879241b5d48cbdd3475be3fea85ef7842"
  },
  "_reste_du_monde.qmd": {
-  "data/seriescache/catalog.snapshot.yml": "5e1f187eda15a6d0c19b5082e25c5345667a9197",
+  "data/seriescache/catalog.snapshot.yml": "87ff7aa4af5ac9661fb377bae2999c2aa0c642ab",
   "data/seriescache/cnat-secteurs-base1983-controles-scn68.csv": "1ca38793dff47dd080f46c5d3183b5afd39f86ca",
   "data/seriescache/cnat-secteurs-base1983.csv": "2011d25c9400f77c0e8965159b976987a1e40711",
   "data/seriescache/cnat-secteurs-base1997-controles.csv": "6de1f1252cc1d96978796564e074c8e585325580",
   "data/seriescache/cnat-secteurs-base1997.csv": "e4390986d1092fc187314328ac198e20afe8a883",
   "data/seriescache/cnat-secteurs.csv": "ea65e90d55f9283a0835fc6242c0b76fc9c57680",
-  "data/seriescache/compensation-parts.csv": "d4f17375512688e5f49271e765891ae75114c617",
+  "data/seriescache/compensation-parts.csv": "c99b6831964d3cdc23231254eb01a67d90eac180",
   "data/seriescache/raccord-scn-1968-1993-2008.csv": "e9fabca2f85ac7323b132dc81042495701620125",
+  "dispositifs/tva.yml": "bed64a5af50c29847731c1eb28d2f75b028ec590",
   "docs/notes/relecture-entreprises-publiques/statut.json": "fe79a7e251ccba2088518324514fb7c2b9709f82",
   "scripts/couverture_comptes.py": "d8913c419ef28d880e29c7d9a55d3a84fba4dede",
   "scripts/libelles_comptes.py": "f8d257551fdbdd864115602ba76c66d792f974bc",

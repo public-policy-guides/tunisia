@@ -26,8 +26,8 @@ dinars et dont les ratios varient d'autant plus.
   - Vue « taux de couverture » : ressources ÷ emplois, en %, avec la ligne de 100 % où les
     ressources de l'année couvrent exactement ses emplois.
   - Vues du résultat : le résultat de gestion du tableau en millions de dinars, en % du PIB
-    (série `irpp-ratios`, rupture de base des comptes nationaux en 1997, marquée et non
-    corrigée) et en % du « Total des ressources » de la CNSS, toutes branches et tous
+    (PIB de normalisation, série `denominateurs-depenses-etat-pib` ; changements de segment en 1992 et 1997, marqués et non
+    corrigés) et en % du « Total des ressources » de la CNSS, toutes branches et tous
     régimes (page 78) — dénominateurs documentés dans l'en-tête de
     `retraites/figures/rsna_resultat_1990_2004.py`.
 Une année où le régime n'a ni ressources ni emplois n'est pas tracée : le régime n'existe

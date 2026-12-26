@@ -5,6 +5,13 @@ Git laissé prêt, non committé.
 
 ## Reports / lacunes
 
+- **26/12 — citations introuvables au rendu (FR et AR, antérieur à Q87 a)** : `ins-estimation-population-2022/2023/2024`,
+  `ins-rgph-2024-bilan-demographique`, `ins-rgph-2014-vol1` (« Citeproc: citation … not found ») ; elles viennent des
+  lignes « # sources » des figdata (séries tunisia-data de population : remunerations_publiques fig_ministeres et
+  fig_categories_statutaires, marche_travail, prestations_sociales _non_contributives) et manquent à la
+  bibliographie du site. Ajouter les entrées (bibliographie partagée de core #203) ou les retirer du catalogue.
+  Aussi : « Theme file not found: rtl.scss / legendes.scss » (5 volumes AR), à purger avec le point 3 ci-dessous.
+
 - **24/12 — modules ar resynchronisés depuis fr** (décision D4, branche `edition-ar-resync`) : 28 modules de figures
   recopiés, têtes des blocs de figure portées (détail : backlog-sections-a-completer.md, D4). Règle pour la suite :
   un module `site/ar/<v>/figures/*.py` identique à fr se recopie ; seuls `marche_travail/figures/fne_budget.py` et

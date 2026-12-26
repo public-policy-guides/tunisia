@@ -21,7 +21,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import cnss_regimes_1990_2004 as rg
 import figtools
 figtools.figure_tabs(
-    rg.vues(), rg.table(), "cnss-retrospective-ressources-emplois", "irpp-ratios",
+    rg.vues(), rg.table(), "cnss-retrospective-ressources-emplois", "denominateurs-depenses-etat-pib",
     slug="fig_cnss_regimes",
     caption=("Ressources et emplois des régimes de la CNSS, toutes branches confondues : "
              "taux de couverture des emplois par les ressources et résultat de gestion, en "
@@ -36,8 +36,8 @@ figtools.figure_tabs(
         "de ses emplois : au-dessus de la ligne de 100 %, en bleu, les ressources couvrent "
         "les emplois ; au-dessous, en orange, elles ne les couvrent pas. Les trois autres "
         "vues donnent le résultat de gestion, ressources moins emplois, en millions de "
-        "dinars, en pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] et en pourcentage du total des ressources de la CNSS, "
+        "dinars, en pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)), et en pourcentage du total des ressources de la CNSS, "
         "toutes branches et tous régimes. **Chaque panneau a sa propre échelle** : le "
         "régime général pèse plus de cent fois les petits régimes, dont les montants se "
         "comptent en milliers de dinars — ceux des Tunisiens à l'étranger, des travailleurs "
@@ -75,7 +75,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import cnss_assurances_sociales_1990_2004 as asr
 import figtools
 figtools.figure_tabs(
-    asr.vues(), asr.table(), "cnss-retrospective-ressources-emplois", "irpp-ratios",
+    asr.vues(), asr.table(), "cnss-retrospective-ressources-emplois", "denominateurs-depenses-etat-pib",
     slug="fig_cnss_assurances_sociales",
     caption=("Branche des assurances sociales du régime des salariés non agricoles : "
              "emplois détaillés, ressources et résultat de gestion, en dinars courants et "
@@ -105,8 +105,8 @@ figtools.figure_tabs(
         "estimations à part. L'onglet Données donne aussi chaque ligne du tableau "
         "séparément. "
         "Trois vues se partagent le graphique : en millions de dinars courants ; en "
-        "pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] ; en pourcentage du total des ressources de la CNSS, "
+        "pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; en pourcentage du total des ressources de la CNSS, "
         "toutes branches et tous régimes, tel que le donnent ses comptes de bilan. Sur la "
         "vue au PIB, la ligne pointillée marque le passage, en 1997, de la base 1983 à la "
         "base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus "
@@ -137,7 +137,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import cnss_atmp_pst_1995_2004 as ap
 import figtools
 figtools.figure_tabs(
-    ap.vues(), ap.table(), "cnss-retrospective-ressources-emplois", "irpp-ratios",
+    ap.vues(), ap.table(), "cnss-retrospective-ressources-emplois", "denominateurs-depenses-etat-pib",
     slug="fig_cnss_atmp_pst",
     caption=("Accidents du travail et maladies professionnelles, 1995-2004, et protection "
              "sociale des travailleurs, 1997-2004 : ressources, emplois et résultat de "
@@ -162,8 +162,8 @@ figtools.figure_tabs(
         "cette année en tiennent compte, et l'onglet Données donne les estimations à "
         "part. Le tableau de la protection sociale des travailleurs est lu en entier. "
         "Trois vues se partagent le graphique : en millions de dinars courants ; en "
-        "pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] ; en pourcentage du total des ressources de la CNSS, "
+        "pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) ; en pourcentage du total des ressources de la CNSS, "
         "toutes branches et tous régimes, tel que le donnent ses comptes de bilan. Sur la "
         "vue au PIB, la ligne pointillée marque le passage, en 1997, de la base 1983 à la "
         "base 1997 des comptes nationaux, dont les niveaux sont d'environ 10 % plus "
@@ -200,7 +200,7 @@ from figures import cnss_comptes_post_2004 as cp
 import figtools
 figtools.figure_tabs(
     cp.vues(), cp.table(), "cnss-produits-charges-techniques", "cnss-resultat-exercice",
-    "irpp-ratios",
+    "denominateurs-depenses-etat-pib",
     slug="fig_cnss_comptes_post_2004",
     caption=("Comptes de la CNSS après 2004, tous régimes confondus : produits et charges "
              "techniques (2000-2021), solde technique et résultat de l'exercice (lacunaire, "
@@ -215,8 +215,9 @@ figtools.figure_tabs(
         "différentes**, jamais substituées l'une à l'autre — le résultat tient compte des "
         "frais de gestion, des provisions et des placements que le solde technique ignore, "
         "et s'en écarte de plusieurs dizaines à plusieurs centaines de millions de dinars. "
-        "La troisième rapporte le résultat de l'exercice au PIB que retient le ministère "
-        "des Finances [@minfin-indicateurs-fp]. Le résultat de l'exercice n'est **pas "
+        "La troisième rapporte le résultat de l'exercice au PIB retenu par le guide, la base "
+        "de l'INS la plus récente qui couvre l'année "
+        "([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)). Le résultat de l'exercice n'est **pas "
         "publié en continu** : les années 2005 à 2008, 2011 et 2014 ne sont renseignées "
         "par aucune source identifiée ici et ne sont pas tracées ; les charges techniques "
         "manquent aux mêmes années et pour 2000-2008. Un **point évidé** marque un solde "
@@ -262,8 +263,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import s1314_organismes_2001_2025 as og
 import figtools
 figtools.figure_tabs(
-    og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "irpp-ratios",
-    "denominateurs-depenses-etat-pib",
+    og.vues(), og.table(), "ins-comptes-organismes-securite-sociale", "denominateurs-depenses-etat-pib",
     slug="fig_caisses_s1314_organismes",
     caption=("Comptes consolidés de l'ensemble des organismes de sécurité sociale "
              "(secteur S1314) : cotisations reçues, prestations versées, transferts entre "
@@ -276,8 +276,10 @@ figtools.figure_tabs(
         "par branche** : la source ne la donne pas. Les montants sont en millions de dinars "
         "**courants**. Cinq vues se partagent le graphique : cotisations reçues et "
         "prestations versées ; capacité (+) ou besoin (−) de financement en millions de "
-        "dinars ; le même solde en pourcentage du PIB que retient le ministère des Finances "
-        "[@minfin-indicateurs-fp] ; transferts courants reçus et versés entre "
+        "dinars ; le même solde en pourcentage du PIB retenu par le guide, la base de l'INS la "
+        "plus récente qui couvre l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) "
+        "— base 1997 jusqu'en 2009, base 2015 ensuite : avant 2015, le solde et le PIB qui "
+        "le divise ne sont donc pas de la même base ; transferts courants reçus et versés entre "
         "administrations publiques — la ligne où s'inscrivent les concours de l'État — en "
         "millions de dinars, puis en pourcentage des dépenses de l'État hors service de la "
         "dette, pour en donner l'ordre de grandeur au regard du budget. Chaque "
@@ -321,7 +323,7 @@ import sys; sys.path.insert(0, "."); sys.path.insert(0, "../../../scripts")
 from figures import tableau_a_caisses_1985_2005 as ta
 import figtools
 figtools.figure_tabs(
-    ta.vues(), ta.table(), "lf-tableau-a-caisses", "irpp-ratios",
+    ta.vues(), ta.table(), "lf-tableau-a-caisses", "denominateurs-depenses-etat-pib",
     "budget-recettes-totales",
     slug="fig_caisses_versements_budget",
     caption=("Versements des caisses au budget de l'État inscrits au tableau A (recettes du "
@@ -342,9 +344,10 @@ figtools.figure_tabs(
         "total détaillé de 1994 (37,0 MD) et l'agrégat de 1995 (57,0 MD) se suivent sans "
         "trait de jonction, et la ligne pointillée marque le changement : la source ne "
         "permet pas de décomposer le saut. La seconde vue donne le total des versements en "
-        "pourcentage du PIB que retient le ministère des Finances [@minfin-indicateurs-fp], "
-        "en deux tronçons séparés à la même date ; la gestion 1985, sans PIB disponible "
-        "dans cette source, n'y est pas tracée. La troisième vue rapporte le même total aux "
+        "pourcentage du PIB retenu par le guide, la base de l'INS la plus récente qui couvre "
+        "l'année ([annexe sur le PIB](../annexe-pib.html#sec-pib-retenu)) — à défaut, avant 1992, "
+        "le PIB du ministère des Finances [@minfin-indicateurs-fp], et pour 1985 celui de la "
+        "Banque mondiale [@wb-wdi] —, en deux tronçons séparés à la même date. La troisième vue rapporte le même total aux "
         "recettes totales **réalisées** du budget de l'État, faute de réalisation connue "
         "de la ligne elle-même : c'est un ordre de grandeur, pas une part exacte ; elle "
         "commence en 1986, première année de la série des recettes. L'onglet Données donne chaque ligne du "
