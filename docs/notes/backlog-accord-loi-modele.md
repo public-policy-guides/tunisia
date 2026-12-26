@@ -316,6 +316,18 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   $OPENFISCA_DATA_MANAGER_CONFIG_DIR), ancien openfisca-survey-manager lu en repli ; 4 tests ; docs et page générée.
 - [ ] Avant la prochaine version d'openfisca-tunisia : comparateur de cas types d'openfisca-policy-app v0.16.1
   (`python -m openfisca_policy_app.comparer snapshot` avant/après dans l'environnement du lab tunisia, puis `compare`).
+- [x] Liens (ppg-check-links, 26/12, après core#196) : 3 951 ok, 28 limités (403), 14 absents, 37 certificats, 20
+  injoignables. Corrigé : décret 93-2090 (alcools), JORT n° 80/1993 → `Jo08093.pdf` / `Ja08093.pdf` (forme à 2 chiffres
+  d'année avant 2000).
+- [ ] Liens absents restants (404) : pist.tn ne sert pas les fascicules JORT 71/2017, 74/2018, 63/2019, 99/2019,
+  142/2022, 108/2023 (le catalogue local les a ; clés decret2017-985, decret2018-747, decret2019-654,
+  decret-gouv-2019-1130-rentes-atmp, decret-loi2022-78, decret2023-592) : relancer plus tard, sinon une copie
+  Wayback ; liens morts : latunisiemedicale (benabdelaziz2018-financement), OCDE 1963116.pdf (ocde-2002-noe-handbook),
+  4 captures Wayback 404 (steg-grille-2008-09-01, minfin-resultats-provisoires-2017-01, minfin-budget-transport-2014,
+  minfin-rapport-budget-2014). Recherche de remplacement = collecte, ralentie : à faire en période balisée.
+- [ ] SHA256SUMS (règle Q83 a) : ~/data/ceq-tunisie/documentation-enbcv-2021/SHA256SUMS, à supprimer après
+  `ppg-catalog from-sha256sums` et `ppg-catalog check` propre (accord de l'auteur demandé par data-guard).
+- [ ] Monter ppg-core (core #197, #199, #200), puis `ppg-sanity --repo . --no-network` (contrôles 1-9).
 - [ ] backlog-edition-ar.md renvoie par numéros de ligne (contrôle 7) : à signaler au chantier de l'édition arabe.
 - [ ] Contrôles de cote-divoire (consignes-controles.md), suite : bibliographie (22 pages sans clé @, surtout pages
   de service), liens des registres, statuts « annonce », intégrité ~/data. ppg-verify-all du 26/12 : seul échec
