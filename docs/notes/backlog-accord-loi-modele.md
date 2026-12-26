@@ -197,6 +197,24 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2002-24), taux global 13/5 (loi 97-4), assurance maladie 5,32/6,04/6,75 % (décret 2007-1406 art. 6, JORT n° 49/2007
   p. 2158-2159, OCR). Accord : valeur 122/124, date 123/123, texte 119/121 (planchers réécrits). Écarts restants :
   maladie 1997 (3,4306/1,3194 : aucun texte, indécidable) ; citation de la protection sociale (2002-24 contre 60-30).
+- [ ] **Taux par branche imprimés par la CNSS** (documentaliste, 26/12 ; piste de l'utilisateur) — sources
+  secondaires (rang 2), lues en couche texte, images non revues :
+  (a) CNSS, *Rétrospective financière (Ressources – Emplois) 1990-2004*, p. 5-8
+  (`tunisia-data/data/raw/caisses/cnss/retrospective/cnss_retrospective_financiere_1990-2004.pdf`, fiche
+  `sources/cnss-retrospective-financiere-1990-2004.md`) : 01/10/1996-31/12/2002 (loi 97-4) PF 2,9611/1,1389 (4,10),
+  AS 4,5139/1,7361 (6,25), pensions 7,0139/4,4861 (11,50), AT 0,7222/0,2778, PST 0,2889/0,1111, FSE 0,5 ; dès le
+  01/01/2003 PF 2,2111/0,8889 (3,10), pensions 7,7639/4,7361 (12,50), le reste inchangé ;
+  (b) CNSS, *Annuaire statistique 2013* (fr), p. imprimée 303 (PDF p. 340), et *Annuaire 2010* (ar), p. 205
+  (« بداية من غرة جويلية 2010 ») : maternité 0,6139/0,2361, décès 0,4694/0,1806, soins 4,0006/2,7494 (6,75),
+  total 16,57/9,18/25,75.
+  → CONFIRME toutes les valeurs du modèle (y compris le déplacement de 0,0278 famille → pensions de 2003, désormais
+  sourcé par la CNSS) et la lecture en points (décision 1A). À FAIRE : (1) citer ces publications dans les
+  références du modèle (famille, maternité, décès, AT, PST, pensions) ; (2) DATE : la CNSS applique les taux de la
+  loi 97-4 au **01/10/1996** (le modèle et le guide : 04/02/1997, publication) — l'art. 2 de la loi ne date que la
+  réduction conventionnelle ; à trancher (texte d'abord ; la CNSS comme indice) ; (3) FAMILLE 1996-2002 : 4,10
+  (2,9611/1,1389) imprimé par la CNSS, absent du modèle (qui ne commence qu'en 2003) ; (4) maladie 2003-2006 et
+  2007-2009 : tableaux non retrouvés (annuaires 2006-2009 à chercher ; annuaire 2006 : OCR infructueux) ;
+  ventilation de l'AS avant 2003 non imprimée.
 - [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
