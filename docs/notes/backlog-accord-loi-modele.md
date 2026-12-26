@@ -218,8 +218,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   loi 97-4 au **01/10/1996** (le modèle et le guide : 04/02/1997, publication) — l'art. 2 de la loi ne date que la
   réduction conventionnelle ; à trancher (texte d'abord ; la CNSS comme indice) ; (3) FAMILLE 1996-2002 : 4,10
   (2,9611/1,1389) imprimé par la CNSS, absent du modèle (qui ne commence qu'en 2003) ; (4) maladie 2003-2006 et
-  2007-2009 : tableaux non retrouvés (annuaires 2006-2009 à chercher ; annuaire 2006 : OCR infructueux) ;
-  ventilation de l'AS avant 2003 non imprimée.
+  2007-2009 : tableaux non retrouvés ; ventilation de l'AS avant 2003 non imprimée.
+  **26/12 : annuaire 2006 (fr, scan local `annuaire2006fr_scan.pdf`, PDF p. 162 = p. imprimée 123, page pivotée
+  de 90°, lue à l'image)** « Taux de cotisations patronales & ouvrières » 2006, régime général : PF 2,2111/0,8889,
+  AS 4,5139/1,7361 (6,25, non ventilées), pensions 7,7639/4,7361, ATMP 0,7222/0,2778, PST 0,2889/0,1111, FSE 0,5 ;
+  total 16/7,75 → taux de 2003 inchangés en 2006, conformes au modèle ; maladie/maternité/décès toujours non
+  ventilés. Annuaires 2007-2009 : introuvables en ligne (CDX Wayback de cnss.tn : seuls 2010, 2013, 2017) →
+  exemplaire papier à demander (comme la Rétrospective). Repère : l'OCR échoue si la page n'est pas redressée
+  (pages pivotées de 90° ou 180° dans ce scan).
 - [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
