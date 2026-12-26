@@ -379,7 +379,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     test_years ou aux revenus d'openfisca-tunisia, sans urgence.
   - [ ] (27/12) Nettoyage des légendes mortes REPORTÉ au prochain rendu de ces volumes : toucher les modules purge
     le gel de cinq volumes (dont fiscalité) pour du code qui ne s'affiche jamais.
-  - [ ] (27/12) Avant l'exception documentaire de S.1314 ci-dessous, arbitrer (comptable national) le libellé de base
+  - [x] (27/12) ARBITRÉ (comptable national, vérifié à la page) : le libellé « base 1983 » est FAUX pour 9 éditions
+    sur 13. Éditions 2001-2005 à 2004-2008 en base 1983 (couverture, en-têtes ; S1314 de 2004-2008 p. 68) ;
+    2005-2009 à 2013-2017 en base 1997 (couverture ; préface de 2005-2009 p. 3, SCN93). Cause :
+    `base_edition` de tunisia-data `scripts/extract_cnat_s1314.py` (1983 pour toute édition avant 2015). Correction
+    lancée dans tunisia-data (agent, 27/12) ; ensuite, pour la figure : PIB de même base disponible pour chaque
+    segment (1983 jusqu'à 2008, 1997 de 2005 à 2017), rien ne manque pour 2010-2014.
+  - [x] (question d'origine) Avant l'exception documentaire de S.1314 ci-dessous, arbitrer (comptable national) le libellé de base
     de la série `ins-comptes-organismes-securite-sociale` : « base 1983 » pour les éditions 2001-2005 à 2013-2017,
     alors que `pib-courant-par-base` met les mêmes éditions des comptes de la nation en base 1997 (1997-2017) et
     n'a de PIB en base 1983 que jusqu'en 2009 : soit le tableau S1314 de ces éditions est resté en base 1983 (le
@@ -396,7 +402,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     affichera ; règle à tenir dans tunisia-data : un caveat est lu par le public.
     Lot 2 FAIT (27/12, tunisia-data #202) : 65 séries réécrites (contrôle : aucun chiffre perdu, un seul rétabli à
     la main ; renvois docs/… retirés quand la série a une fiche ; accents graves retirés aussi de perimetre et
-    unite). RESTENT 57 séries : conventions collectives (grilles), CNSS (pyramides, rétrospective, résultat,
+    unite). Lot 3 FAIT (27/12, tunisia-data #203) : 108 séries, plus aucun accent grave ni « docs/ » dans caveats,
+    perimetre, unite. Restes : noms de colonnes sans accent grave (« colonne segment / statut / sous_ligne »,
+    « colonne mesure », familles de protectorat-recettes-articles, codes Banque mondiale GC.XPN…, NY.GDP…) et chemins
+    « sources/ » sans accent grave : balayage plus large (mots contenant « _ ») ; caveats_ar à faire reprendre par le
+    terminologue (renvois docs/ : ins-comptes-organismes-securite-sociale et -editions, croissances-revenus-prix) ;
+    deux reformulations à relire (ins-menages-recensements, cnss-pyramide-dinars-reperes, déduite des noms de
+    colonnes). (Historique : RESTAIENT 57 séries : conventions collectives (grilles), CNSS (pyramides, rétrospective, résultat,
     produits-charges), BCT (balance des paiements 1964-1996, résumé budgétaire), finances locales (CPSCL, BM,
     interieur-article), entreprises publiques et STEG, commerce extérieur par régime, protectorat, smig-smag,
     smig-48h, gbo-avantages, dette-exterieure-echeancier-creanciers, education-boursiers, finances-publiques-indicateurs.
@@ -436,7 +448,19 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     2007-1406 art. 10, JORT 49/2007 p. 2161 ; arrêtés du 19 mai 2020, JORT 45 p. 1097) et 16 dates conventionnelles
     des prix subventionnés (tableau du ministère du Commerce déjà cité) appliquées : openfisca-tunisia #601
     (0.201.16) ; C 22 749 → 22 691 (décompte de core main au 27/12 ; les 20 533 de f9317ae comptaient autrement).
-  - [ ] Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
+  - [x] Lot 2, écarts : openfisca-tunisia #602 (0.201.17, fusionnée) : affaires culturelles (2019-433, 3 tranches
+    2019-2021), animateurs culturels (2012-3084, p. 3216), surveillants généraux (2013-2524, p. 1983). Reports du
+    modeliste : surveillants, valeurs du modèle au 06/05/2014 supérieures de 50 à 60 DT au texte de 2013 (principal
+    673 c. 623, principal hors classe 693 c. 633, général 623 c. 573), décret 2014-1463 non relu ; pas de texte pour
+    « en chef principal » (807) ni les éméritus ; affaires culturelles, majoration de l'art. 5 (décret 2019-209)
+    absente des valeurs 2019-2022 ; références nouvelles en liste mêlées aux anciennes en titre seul.
+    Les 27 ISM « probables » du lot 2 (0 en début de série puis valeurs réelles) restent en C : le décret de
+    concordance ne fixe pas le 0 ; 3 cas sur 3 lus le contredisent : lire les régimes de rémunération de ces corps.
+  - [x] Écarts (a) et (b) du lot 1 : openfisca-tunisia #603 (0.201.18, fusionnée) : minimums de la CSS au 2022-01-01
+    (DL 2022-79 art. 22, JORT 141/2022 p. 3559) ; barème à trois points `taux_is_35_pc/bareme_trois_points` (LF 2020
+    art. 39 §2, p. 4435), avec test. Reports : ces paramètres de la CSS des entreprises ne sont lus par aucune
+    formule ; dates 2018 (LF 2018, LF 2019 art. 87-88) non relues ; note arabe de `taux_is_10_pc` non relue.
+  - [ ] Écarts (c) et (d) du lot 1 restent (texte ci-dessous). Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
     alors qu'ils visent les déclarations de 2023, donc les revenus 2022, comme les taux de l'article 22 du DL 2022-79
     (datés 2022-01-01) ; (b) CSS au taux de 35 % en 2019 : 3 points pour certaines entreprises (LF 2020 art. 39),
     le modèle n'a que les 2 points des « autres sociétés » ; (c) PNAFN, allocation : paliers de juillet 2010 et
@@ -473,7 +497,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
-- [ ] DÉCISION (auteur ou modeliste, 27/12) — indemnités spécifiques à 0 « nominal » : 220 fichiers
+- [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
+  (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
+  passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
+- [x] DÉCISION (auteur ou modeliste, 27/12) — indemnités spécifiques à 0 « nominal » : 220 fichiers
   `fonction_publique/**/indemnite_specifique_mensuelle.yaml` portent des 0 dont la documentation dit « aucune
   indemnité spécifique n'est définie dans le régime indiciaire de ce corps […] les indemnités relèvent de décrets
   séparés » ; ce sont l'essentiel des 5 450 « no reference ». Options : (A) les marquer D (indécidable/sans objet)
