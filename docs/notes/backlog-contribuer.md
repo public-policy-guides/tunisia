@@ -29,5 +29,6 @@ pilote du parcours « Contribuer » (juriste + relecture de traduction fr → ar
 
 ## Reports
 - [ ] Après la reprise de la traduction automatique : relancer l'inventaire (recompter manquants et retards).
-- [ ] Socle : `ppg-issue-templates` déduit l'URL du site du nom du dossier (faux dans un worktree) : à
-  signaler à core.
+- [ ] Socle : `ppg-issue-templates` (et `ppg-contributing`) déduisent l'URL du site du nom du dossier (faux
+  dans un worktree : « tax-benefit.org/wt-tn ») : à signaler à core. URL retenue : https://tax-benefit.org/tunisia/
+  (config.yml corrigé le 26/12, PR #98 ; github.io répond aussi). `--repo` attend le nom seul (« tunisia »).
