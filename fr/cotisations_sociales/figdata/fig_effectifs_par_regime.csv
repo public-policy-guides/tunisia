@@ -1,0 +1,16 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-09-23
+# séries (tunisia_data) : cnss-effectifs-par-regime
+# sources (citation) : @cnss-chiffres
+# fiches : sources/cnss-donnees-statistiques.md
+# méthode/hypothèses : DEUX DATES DANS CETTE SÉRIE : le millésime 2020 ne publie la ventilation par régime qu'aux deux extrémités de la période. Le millésime 2019 en publie les effectifs de 2019, lisibles à l'image dans les légendes (série cnss-pensions-par-regime), et pas seulement les pourcentages. L'attribution d'une légende à son année se fait par l'ABSCISSE, jamais par la valeur — un régime peut décroître (salariés agricoles : 8 235 en 2000, 7 484 en 2020). Les libellés diffèrent d'une planche à l'autre dans la source (« travailleurs à faible revenu » côté actifs, « faibles revenus » côté pensionnés) et sont canonisés. ÉCART DE 2000 EXPLIQUÉ : les six légendes totalisent 1 012 220 quand le total publié est 1 013 483 ; l'écart, 1 263, est exactement le nombre de non-assujettis de 2000 (annuaire statistique 2013, tableau 1), que la planche de 2000 ne légende pas, alors que celle de 2020 les porte (845). La part de 0,32 % qu'on croyait sans légende est celle des salariés agricoles EN 2020 (7 484 / 2 353 743), étiquetée sur le camembert de 2020. Le bouclage de 2020 est exact.
+# note : CNSS : part de chaque régime dans les assurés sociaux actifs, 2000 et 2020
+Régime (sigle),Actifs 2000,Actifs 2020,Part 2000 (%),Part 2020 (%)
+RSNA,771898.0,1266818,76.26,53.82
+TNSN.A,117270.0,431316,11.59,18.32
+RTFR,,313152,,13.3
+RSAA,67451.0,192881,6.66,8.19
+TNS.A,46617.0,139229,4.61,5.92
+RSA,8235.0,7484,0.81,0.32
+TTE,749.0,1632,0.07,0.07
+Non assujettis,,845,,0.04
+RACI,,386,,0.02

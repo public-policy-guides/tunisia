@@ -1,0 +1,90 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : compensation-prix-administres, compensation-prix-produits-base, ipc-longue-periode, bct-ipc-base2015
+# المصادر (للاستشهاد) : @decret75-352; @decret79-413; @arrete-1983-12-28-prix-pates; @arrete-1984-02-17-prix-pates; @arrete-1984-07-10-prix-pates; @arrete-1989-11-11-prix-pates; @loi91-64; @arrete-1983-12-28-prix-farines; @arrete-1984-02-17-prix-farines; @arrete-1989-11-11-prix-farines; @arrete-1983-12-28-prix-semoules; @arrete-1984-02-17-prix-semoules; @arrete-1984-07-10-prix-semoules; @arrete-1991-08-15-prix-semoules; @bct-ra; @ins-annuaire
+# البطاقات : sources/bct-archives.md
+# المنهجية/الفرضيات : Dinars de 2025 : valeurs calculées, non observées. Le coefficient d'une année est l'indice des prix à la consommation de 2025 divisé par celui de l'année (moyennes annuelles) ; la valeur d'une année est la moyenne des prix en vigueur au premier jour de chacun des douze mois, ramenée par l'indice annuel moyen de cette année ; une année dont un mois n'a pas de prix établi n'a pas de point. L'indice est la série longue base 100 en 1970 : jusqu'en 1975, l'indice du coût de la vie que publie la Banque centrale (base 1962, raccordée en 1970), d'un périmètre différent de celui de l'INS ; de 1976 à 2023, l'indice des prix à la consommation familiale de l'INS ; prolongé en 2024 et 2025 par la variation de l'indice en base 2015 que relaie la Banque centrale (indice de 2025 : 2 092,7 en base 1970, par ce raccord). Aucune valeur n'est ramenée au-delà de 2025., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# ملاحظة : سعر البيع للعموم للفرينة المعدّة للصنع، والفرينة PS-7، والسميد، والعجائن، والكسكسي، 1975-1991: بالمليم الجاري للكيلوغرام وبمليمات سنة 2025 (محسوبة)
+Série,Ligne,Date d'effet,Année,Règle de date,Valeur courante,Unité,Poids (g),Prix de la pièce (millimes),Coefficient de 2025 (calculé),Valeur de 2025 (calculée),Texte,Statut,Remarque
+Farine panifiable,valeur du texte,1975-05-31,1975,énoncée,73.5,millimes le kilo,,,,,"décret n° 75-352 du 3 juin 1975, art. 1er (JORT n° 38 de 1975, p. 1192)",autre stade,"farine PS-2 : 7,350 D le quintal net, nu, rendu au chef-lieu de la délégation ; ce n'est pas un prix au public"
+Farine panifiable,valeur du texte,1979-05-03,1979,énoncée,86.5,millimes le kilo,,,,,"décret n° 79-413 du 7 mai 1979, art. 1er (JORT n° 32 de 1979, p. 1381)",autre stade,"farine PS-2 : 8,650 D le quintal net, nu, rendu au chef-lieu de la délégation ; ce n'est pas un prix au public"
+Farine panifiable,valeur du texte,1983-12-28,1983,,195.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 28 décembre 1983, fixant les prix des farines",texte,farine_ps_quintal
+Farine panifiable,valeur du texte,1984-03-01,1984,,115.0,millimes le kilo,,,,,Arrêté du 17 février 1984 fixant le prix des farines,texte,farine_ps_vrac
+Farine panifiable,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,farine_ps_quintal
+Farine panifiable,moyenne annuelle (calculée),,1984,,128.333,millimes le kilo,,,7.8086,1002.1,,,
+Farine panifiable,moyenne annuelle (calculée),,1985,,115.0,millimes le kilo,,,7.2664,835.6,,,
+Farine panifiable,moyenne annuelle (calculée),,1986,,115.0,millimes le kilo,,,6.8389,786.5,,,
+Farine panifiable,moyenne annuelle (calculée),,1987,,115.0,millimes le kilo,,,6.3243,727.3,,,
+Farine panifiable,moyenne annuelle (calculée),,1988,,115.0,millimes le kilo,,,5.8983,678.3,,,
+Farine panifiable,moyenne annuelle (calculée),,1989,,115.0,millimes le kilo,,,5.4755,629.7,,,
+Farine panifiable,moyenne annuelle (calculée),,1990,,115.0,millimes le kilo,,,5.1368,590.7,,,
+Farine panifiable,moyenne annuelle (calculée),,1991,,115.0,millimes le kilo,,,4.767,548.2,,,
+Farine PS-7,valeur du texte,1989-08-12,1989,,245.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 11 novembre 1989 portant fixation du prix de vente de la farine extraite à PS-7,texte,farine_ps7_vrac
+Farine PS-7,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,farine_ps7_vrac
+Farine PS-7,moyenne annuelle (calculée),,1990,,245.0,millimes le kilo,,,5.1368,1258.5,,,
+Farine PS-7,moyenne annuelle (calculée),,1991,,245.0,millimes le kilo,,,4.767,1167.9,,,
+Semoule,valeur du texte,1975-05-31,1975,énoncée,81.0,millimes le kilo,,,,,"décret n° 75-352 du 3 juin 1975, art. 1er (JORT n° 38 de 1975, p. 1192)",autre stade,"semoule PS : 8,100 D le quintal, prix rendu fabrique ou magasin ; ce n'est pas un prix au public"
+Semoule,valeur du texte,1979-05-03,1979,énoncée,91.5,millimes le kilo,,,,,"décret n° 79-413 du 7 mai 1979, art. 1er (JORT n° 32 de 1979, p. 1381)",autre stade,"9,150 D le quintal, prix rendu ; ce n'est pas un prix au public"
+Semoule,valeur du texte,1983-12-28,1983,,270.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 28 décembre 1983, fixant les prix des semoules",texte,semoule_ps10_quintal
+Semoule,valeur du texte,1984-03-01,1984,,145.0,millimes le kilo,,,,,Arrêté du 17 février 1984 fixant les prix des semoules,texte,semoule_ps10_vrac
+Semoule,valeur du texte,1984-07-10,1984,,155.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 10 juillet 1984 fixant les prix des semoules,texte,semoule_ps10_quintal
+Semoule,valeur du texte,1989-08-12,1989,,175.0,millimes le kilo,,,,,Arrêté du 11 novembre 1989 fixant les prix des semoules,texte,semoule_ps10_quintal
+Semoule,valeur du texte,1991-08-17,1991,,205.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 15 août 1991 portant fixation des prix de vente de la semoule PS-10,texte,semoule_ps10_vrac
+Semoule,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,semoule_ps10_quintal
+Semoule,moyenne annuelle (calculée),,1984,,170.0,millimes le kilo,,,7.8086,1327.5,,,
+Semoule,moyenne annuelle (calculée),,1985,,155.0,millimes le kilo,,,7.2664,1126.3,,,
+Semoule,moyenne annuelle (calculée),,1986,,155.0,millimes le kilo,,,6.8389,1060.0,,,
+Semoule,moyenne annuelle (calculée),,1987,,155.0,millimes le kilo,,,6.3243,980.3,,,
+Semoule,moyenne annuelle (calculée),,1988,,155.0,millimes le kilo,,,5.8983,914.2,,,
+Semoule,moyenne annuelle (calculée),,1989,,161.667,millimes le kilo,,,5.4755,885.2,,,
+Semoule,moyenne annuelle (calculée),,1990,,175.0,millimes le kilo,,,5.1368,898.9,,,
+Semoule,moyenne annuelle (calculée),,1991,,185.0,millimes le kilo,,,4.767,881.9,,,
+Pâtes alimentaires,valeur du texte,1975-05-31,1975,,113.0,millimes le kilo,,,,,"Décret n° 75-352 du 3 juin 1975, fixant le prix des farines et semoules, du pain, des pâtes alimentaires et du couscous rapide",texte,pates_vrac_1975_1979
+Pâtes alimentaires,valeur du texte,1979-05-03,1979,,125.0,millimes le kilo,,,,,"Décret n° 79-413 du 7 mai 1979, fixant le prix des farines et semoules, du pain, des pâtes alimentaires et du couscous",texte,pates_vrac_1975_1979
+Pâtes alimentaires,valeur du texte,1983-12-28,1983,,350.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 28 décembre 1983, fixant les prix de vente maxima des pâtes et couscous rapide",texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1984-03-01,1984,,190.0,millimes le kilo,,,,,Arrêté du 17 février 1984 fixant les prix de vente maximum des pâtes et couscous rapide,texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1984-07-10,1984,,200.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 10 juillet 1984 fixant les prix de vente des pâtes et couscous rapide,texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1986-08-30,1986,,240.0,millimes le kilo,,,,,Arrêté du 29 août 1986 fixant les prix des pâtes alimentaires et du couscous,texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1989-08-12,1989,,260.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 11 novembre 1989 portant fixation du prix de vente des pâtes alimentaires et couscous rapide,texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1991-08-17,1991,,300.0,millimes le kilo,,,,,Arrêté du 15 août 1991 fixant les prix des pâtes alimentaires et du couscous,texte,pates_ps10_vrac
+Pâtes alimentaires,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,pates_vrac_1975_1979
+Pâtes alimentaires,moyenne annuelle (calculée),,1976,,113.0,millimes le kilo,,,15.4103,1741.4,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1977,,113.0,millimes le kilo,,,14.4425,1632.0,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1978,,113.0,millimes le kilo,,,13.6779,1545.6,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1979,,120.0,millimes le kilo,,,12.6143,1513.7,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1980,,125.0,millimes le kilo,,,11.5812,1447.6,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1981,,125.0,millimes le kilo,,,10.596,1324.5,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1982,,125.0,millimes le kilo,,,9.2886,1161.1,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1983,,125.0,millimes le kilo,,,8.4794,1059.9,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1984,,220.833,millimes le kilo,,,7.8086,1724.4,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1985,,200.0,millimes le kilo,,,7.2664,1453.3,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1986,,213.333,millimes le kilo,,,6.8389,1459.0,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1987,,240.0,millimes le kilo,,,6.3243,1517.8,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1988,,240.0,millimes le kilo,,,5.8983,1415.6,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1989,,246.667,millimes le kilo,,,5.4755,1350.6,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1990,,260.0,millimes le kilo,,,5.1368,1335.6,,,
+Pâtes alimentaires,moyenne annuelle (calculée),,1991,,273.333,millimes le kilo,,,4.767,1303.0,,,
+Couscous,valeur du texte,1975-05-31,1975,,120.0,millimes le kilo,,,,,"Décret n° 75-352 du 3 juin 1975, fixant le prix des farines et semoules, du pain, des pâtes alimentaires et du couscous rapide",texte,couscous_vrac_1975_1979
+Couscous,valeur du texte,1979-05-03,1979,,135.0,millimes le kilo,,,,,"Décret n° 79-413 du 7 mai 1979, fixant le prix des farines et semoules, du pain, des pâtes alimentaires et du couscous",texte,couscous_vrac_1975_1979
+Couscous,valeur du texte,1983-12-28,1983,,360.0,millimes le kilo,,,,,"Arrêté du ministre de l'économie nationale du 28 décembre 1983, fixant les prix de vente maxima des pâtes et couscous rapide",texte,couscous_ps10_vrac
+Couscous,valeur du texte,1984-03-01,1984,,198.0,millimes le kilo,,,,,Arrêté du 17 février 1984 fixant les prix de vente maximum des pâtes et couscous rapide,texte,couscous_ps10_vrac
+Couscous,valeur du texte,1984-07-10,1984,,208.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 10 juillet 1984 fixant les prix de vente des pâtes et couscous rapide,texte,couscous_ps10_vrac
+Couscous,valeur du texte,1986-08-30,1986,,250.0,millimes le kilo,,,,,Arrêté du 29 août 1986 fixant les prix des pâtes alimentaires et du couscous,texte,couscous_ps10_vrac
+Couscous,valeur du texte,1989-08-12,1989,,300.0,millimes le kilo,,,,,Arrêté du ministre de l'économie nationale du 11 novembre 1989 portant fixation du prix de vente des pâtes alimentaires et couscous rapide,texte,couscous_ps10_vrac
+Couscous,valeur du texte,1991-08-17,1991,,340.0,millimes le kilo,,,,,Arrêté du 15 août 1991 fixant les prix des pâtes alimentaires et du couscous,texte,couscous_ps10_vrac
+Couscous,valeur du texte,1992-01-01,1992,,,millimes le kilo,,,,,Loi n° 91-64 du 29 juillet 1991 relative à la concurrence et aux prix,fin,couscous_vrac_1975_1979
+Couscous,moyenne annuelle (calculée),,1976,,120.0,millimes le kilo,,,15.4103,1849.2,,,
+Couscous,moyenne annuelle (calculée),,1977,,120.0,millimes le kilo,,,14.4425,1733.1,,,
+Couscous,moyenne annuelle (calculée),,1978,,120.0,millimes le kilo,,,13.6779,1641.3,,,
+Couscous,moyenne annuelle (calculée),,1979,,128.75,millimes le kilo,,,12.6143,1624.1,,,
+Couscous,moyenne annuelle (calculée),,1980,,135.0,millimes le kilo,,,11.5812,1563.5,,,
+Couscous,moyenne annuelle (calculée),,1981,,135.0,millimes le kilo,,,10.596,1430.5,,,
+Couscous,moyenne annuelle (calculée),,1982,,135.0,millimes le kilo,,,9.2886,1254.0,,,
+Couscous,moyenne annuelle (calculée),,1983,,135.0,millimes le kilo,,,8.4794,1144.7,,,
+Couscous,moyenne annuelle (calculée),,1984,,229.167,millimes le kilo,,,7.8086,1789.5,,,
+Couscous,moyenne annuelle (calculée),,1985,,208.0,millimes le kilo,,,7.2664,1511.4,,,
+Couscous,moyenne annuelle (calculée),,1986,,222.0,millimes le kilo,,,6.8389,1518.2,,,
+Couscous,moyenne annuelle (calculée),,1987,,250.0,millimes le kilo,,,6.3243,1581.1,,,
+Couscous,moyenne annuelle (calculée),,1988,,250.0,millimes le kilo,,,5.8983,1474.6,,,
+Couscous,moyenne annuelle (calculée),,1989,,266.667,millimes le kilo,,,5.4755,1460.1,,,
+Couscous,moyenne annuelle (calculée),,1990,,300.0,millimes le kilo,,,5.1368,1541.0,,,
+Couscous,moyenne annuelle (calculée),,1991,,313.333,millimes le kilo,,,4.767,1493.7,,,

@@ -1,0 +1,18 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : prime-developpement-regional-bareme
+# sources (citation) : @decret-94-539-primes-developpement-regional; @decret-99-486-primes-developpement-regional; @decret-2008-389-primes-developpement-regional; @decret-2011-528-primes-developpement-regional; @decret-gouv-2017-389-incitations-financieres
+# fiches : 
+# méthode/hypothèses : Dates d'effet des barèmes de 1994 et de 1999 non établies : points isolés. L'assiette change de nom d'un barème à l'autre ; les taux ne portent pas nécessairement sur la même base. Plafonds en dinars courants.
+# note : La prime de développement régional, 1994-2026 : taux et plafond selon la catégorie de zones (industries manufacturières et services éligibles)
+Année,Date d'effet,Rang,Catégorie de zones,Prime (% du coût),Plafond (millions de dinars courants),Texte,Article
+1994,non établie,moins aidée,une seule catégorie de zones,8,,decret-94-539-primes-developpement-regional,art. 3
+1999,non établie,moins aidée,« zones »,15,,decret-99-486-primes-developpement-regional,art. 1er
+1999,non établie,plus aidée,« zones prioritaires »,25,,decret-99-486-primes-developpement-regional,art. 1er
+2008,2008-02-25,moins aidée,premier groupe,8,0.32,decret-2008-389-primes-developpement-regional,art. 1er
+2008,2008-02-25,intermédiaire,deuxième groupe,15,0.6,decret-2008-389-primes-developpement-regional,art. 1er
+2008,2008-02-25,plus aidée,zones prioritaires,25,1.0,decret-2008-389-primes-developpement-regional,art. 1er
+2011,2011-05-19,moins aidée,premier groupe,8,0.5,decret-2011-528-primes-developpement-regional,art. 1er
+2011,2011-05-19,intermédiaire,deuxième groupe,15,1.0,decret-2011-528-primes-developpement-regional,art. 1er
+2011,2011-05-19,plus aidée,zones prioritaires,25,1.5,decret-2011-528-primes-developpement-regional,art. 1er
+2017,2017-01-01,moins aidée,premier groupe,15,1.5,decret-gouv-2017-389-incitations-financieres,art. 3 § 2
+2017,2017-01-01,plus aidée,deuxième groupe,30,3.0,decret-gouv-2017-389-incitations-financieres,art. 3 § 2

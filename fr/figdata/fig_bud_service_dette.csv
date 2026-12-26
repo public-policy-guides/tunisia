@@ -1,0 +1,47 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : budget-service-dette, budget-desagregation-nature, denominateurs-depenses-etat-pib
+# sources (citation) : @minfin-service-dette-xls; @minfin-repartition-depenses-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Le service de la dette publique : principal remboursé et intérêts, en millions de dinars et en % du PIB, 1986-2025
+annee,service_MDT,principal_MDT,interets_MDT,total_hors_dette_MDT,interets_pct_depenses_hors_dette
+1986,620.9,396.0,224.9,2394.9999999999995,9.4
+1987,728.6,469.2,259.4,2316.6,11.2
+1988,811.8,517.7,294.1,2603.2999999999997,11.3
+1989,940.9,615.7,325.2,2969.8,11.0
+1990,1049.9,677.0,372.9,3181.7999999999997,11.7
+1991,1136.6,721.5,415.1,3514.0000000000005,11.8
+1992,1171.4,717.5,453.9,3656.3999999999996,12.4
+1993,1554.8,1024.4,530.4,4014.2000000000003,13.2
+1994,2037.6,1480.1,557.5,4276.6,13.0
+1995,2030.5,1387.0,643.5,4584.2,14.0
+1996,2635.5,1879.7,755.8,4858.3,15.6
+1997,2850.4,2061.7,788.7,5292.7,14.9
+1998,3077.8,2307.8,770.0,5607.9,13.7
+1999,3157.1,2317.5,839.6,6165.299999999999,13.6
+2000,3966.9,3079.4,887.5,6638.0,13.4
+2001,3498.6,2613.6,885.0,7205.200000000001,12.3
+2002,3907.0,2991.9,915.1,7515.8,12.2
+2003,3118.8,2214.5,904.3,7931.5,11.4
+2004,4475.6,3486.6,989.0,8527.800000000001,11.6
+2005,3833.5,2771.4,1062.1,9191.359,11.6
+2006,3914.4,2784.6,1129.8,9973.895,11.3
+2007,3921.4,2739.5,1181.9,11166.1,10.6
+2008,3276.6,2134.1,1142.5,12791.837,8.9
+2009,3242.3,2062.3,1180.0,14174.5,8.3
+2010,3616.1,2464.1,1152.0,14267.4,8.1
+2011,3608.2,2418.6,1189.6,17143.3,6.9
+2012,4119.9,2852.3,1267.6,19141.9,6.6
+2013,4423.3,3009.2,1414.1,22011.599999999995,6.4
+2014,4864.9,3349.2,1515.7,22452.7,6.8
+2015,4613.3,2968.9,1644.4,22248.5,7.4
+2016,5199.1,3212.7,1986.4,24112.7,8.2
+2017,7004.9,4745.3,2259.6,27286.7,8.3
+2018,7928.4,5126.5,2801.9,29822.5,9.4
+2019,9601.5,6397.0,3204.5,32672.9,9.8
+2020,11134.5,7398.3,3736.2,37702.899999999994,9.9
+2021,14798.1,11096.7,3701.4,40234.1,9.2
+2022,14441.5,9778.1,4663.4,46219.2,10.1
+2023,20750.5,14920.0,5830.5,48622.630000000005,12.0
+2024,24811.7,18521.0,6290.7,51180.57,12.3
+2025,24441.5,17983.0,6458.5,52494.96,12.3

@@ -1,0 +1,70 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : protectorat-recettes-publiees
+# sources (citation) : @rapport-situation-tunisie; @rapports-activite-protectorat; @jort-ar-budgets-1924-1927; @douanes-tunisie-documents-statistiques; @statistique-generale-tunisie; @annuaire-statistique-tunisie-1940-1956; @cogneau-dupraz-mesple-somps-2021; @cogneau-dupraz-mesple-somps-2021-donnees
+# fiches : 
+# méthode/hypothèses : TROIS PRÉSENTATIONS, PAS UNE SÉRIE HOMOGÈNE : A (1893-1945) recettes fiscales = chapitres I + II, monopoles au chapitre III ; C (1946) environ 186 MF des chapitres I et II classés ailleurs ; B (1947-1955) chapitres I + II moins monopoles. CALENDRIER : 1930 exercice de 15 mois, 1931 avril-mars, 1932 de 9 mois, 1948-49 de 15 mois, puis l'année a désigne l'exercice a-(a+1). Les six années absentes de la série de Cogneau et al. (1926, 1927, 1929, 1930, 1940, 1942) sont comblées par CALCUL dans `serie_estimee_MF` (méthode dans `estimation`). La série de Cogneau et al. exclut le timbre et l'enregistrement des recettes fiscales. Écarts du document signalés, jamais corrigés.
+# note : Recettes fiscales publiées du budget de l'État tunisien, exercices 1893 à 1955, et série de Cogneau, Dupraz et Mesplé-Somps (2021), en millions de francs courants
+annee,presentation,fiscal_publie_MF,direct_publie_MF,indirect_publie_MF,chap_iii_publie_MF,monopoles_publie_MF,serie_tax_revenue_MF,serie_monopoly_revenue_MF,ecart_pct,statut,calendrier,source,serie_estimee_MF,estimation
+1893,A,15.23,8.15,7.08,5.44,,14.34,6.71,-5.8,comparée,,"Rapport Tunisie 1896 annexe P p. 164 (archive.org rapportauprside01trgoog, p. 168 du PDF) ; ancienne nomenclature reclassée",,
+1894,A,17.04,8.43,8.6,5.9,,16.64,7.74,-2.4,comparée,,Rapport Tunisie 1899 annexe P p. 294 (Gallica bpt6k6459467w vue 300) ; ancienne nomenclature reclassée,,
+1895,A,16.42,7.85,8.57,6.03,,16.02,8.03,-2.4,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375),,
+1896,A,16.04,7.77,8.27,6.22,,14.86,8.71,-7.3,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375),,
+1897,A,15.6,6.84,8.77,6.48,,14.77,9.43,-5.3,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375) ; centimes illisibles (pli),,
+1898,A,18.62,9.49,9.13,7.23,,17.54,9.94,-5.8,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375),,
+1899,A,18.9,8.5,10.4,7.96,,18.32,10.46,-3.1,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375) ; = Rapport 1907,,
+1900,A,17.77,7.91,9.86,8.17,,17.51,11.23,-1.4,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375) ; = Rapport 1907,,
+1901,A,19.0,8.54,10.46,8.72,,18.81,11.88,-1.0,comparée,,Rapport Tunisie 1902 annexe P p. 362-363 (Gallica bpt6k64751519 vues 374-375) ; = Rapport 1907,,
+1902,A,17.96,7.42,10.54,9.19,,17.07,13.06,-4.9,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1903,A,23.11,11.11,12.0,9.97,,22.39,14.89,-3.1,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1904,A,23.33,10.01,13.32,11.66,,23.83,15.77,2.1,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1905,A,21.92,8.12,13.8,11.64,,22.22,17.4,1.4,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1906,A,23.36,10.12,13.24,11.68,,23.11,17.2,-1.1,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1907,A,24.76,10.3,14.46,14.16,,25.3,20.88,2.2,comparée,,Rapport Tunisie 1907 annexe p. 222-223 (Gallica bpt6k64771278 vue 192) ; = Rapport 1910,,
+1908,A,22.29,8.16,14.13,16.69,,23.37,23.47,4.9,comparée,,Rapport Tunisie 1910 annexe p. 268-281 (Gallica bpt6k64707208 vues 249-255 ; totaux de chapitre),,
+1909,A,24.53,10.68,13.85,16.73,,26.34,24.07,7.4,comparée,,Rapport Tunisie 1910 annexe p. 268-281 (Gallica bpt6k64707208 vues 249-255 ; totaux de chapitre),,
+1910,A,24.32,10.16,14.16,17.37,,23.7,26.23,-2.5,comparée,,Rapport Tunisie 1910 annexe p. 268-281 (Gallica bpt6k64707208 vues 249-255 ; totaux de chapitre),,
+1911,A,30.69,15.0,15.68,20.69,,30.12,27.84,-1.9,comparée,,Rapport Tunisie 1911 annexe p. 227-241 (Gallica bpt6k6477149v vues 204-211 ; totaux de chapitre),,
+1912,A,30.97,9.52,21.44,23.49,,29.94,32.03,-3.3,comparée,,Rapport Tunisie 1920 annexe I p. 270-289 (Gallica bd6t57539970 vue 269 ; à l'image),,
+1913,A,39.43,13.46,25.97,23.92,,35.29,32.84,-10.5,comparée,,Rapport Tunisie 1920 annexe I p. 270-289 (Gallica bd6t57539970 vue 269 ; à l'image),,
+1914,A,30.74,7.17,23.57,24.92,,26.14,31.08,-15.0,comparée,,Rapport Tunisie 1920 annexe I p. 270-289 (Gallica bd6t57539970 vue 269 ; à l'image),,
+1915,A,29.01,11.43,17.58,23.04,,25.44,28.84,-12.3,comparée,,SGT 1925 (OCR texteBrut),,
+1916,A,30.79,11.39,19.39,24.96,,27.75,31.53,-9.9,comparée,,"SGT 1925, 1927 (OCR texteBrut, éditions concordantes)",,
+1917,A,34.77,12.87,21.9,30.66,,31.71,36.52,-8.8,comparée,,"SGT 1925, 1927 (OCR texteBrut, éditions concordantes)",,
+1918,A,44.63,13.5,31.13,37.63,,42.41,49.2,-5.0,comparée,,"SGT 1925, 1927 (OCR texteBrut, éditions concordantes)",,
+1919,A,77.61,25.47,52.14,52.56,,64.59,66.94,-16.8,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1920,A,103.62,32.47,71.15,62.09,,82.84,93.39,-20.1,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1921,A,110.64,37.68,72.96,87.65,,93.8,113.3,-15.2,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1922,A,102.94,23.39,79.55,77.97,,99.15,93.16,-3.7,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1923,A,120.62,30.94,89.68,69.62,,100.67,105.2,-16.5,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1924,A,127.08,30.26,96.82,76.8,,103.17,99.66,-18.8,comparée,,"SGT 1925, 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1925,A,145.27,35.17,110.1,87.27,,110.23,109.5,-24.1,comparée,,"SGT 1927, 1929 (OCR texteBrut, éditions concordantes)",,
+1926,A,192.06,47.45,144.62,115.77,,,,,comblée : absente de la série,,"SGT 1927, 1929 (OCR texteBrut, éditions concordantes)",150.26,"publié − timbre et enregistrement (41.80, Odyssée par article) ; par rapport moyen 1925/1928 : 147.08"
+1927,A,244.56,51.07,193.49,135.57,,,,,comblée : absente de la série,,"SGT 1927, 1929 (OCR texteBrut, éditions concordantes)",200.6,"publié − timbre et enregistrement (43.96, Odyssée par article) ; par rapport moyen 1925/1928 : 187.28"
+1928,A,290.83,69.34,221.48,148.26,,224.75,264.7,-22.7,comparée,,SGT 1929 (OCR texteBrut),,
+1929,A,366.2,83.34,282.86,167.29,,,,,comblée : absente de la série,,SGT 1929 (OCR texteBrut),290.2,"publié − timbre et enregistrement (76.00, Odyssée par article) ; par rapport moyen 1928/1931 : 292.32"
+1930,A,430.27,80.18,350.09,225.38,,,,,comblée : absente de la série,exercice de 15 mois (jusqu'au 31 mars 1931),"Rapport d'activité Tunisie 1931, Règlement du budget des recettes 1930 (Odyssée AMU RES-50034, PDF p. 759-760, p. imprimée 740-741 ; à l'image)",339.15,"publié − timbre et enregistrement (91.12, Odyssée par article) ; par rapport moyen 1928/1931 : 343.47"
+1931,A,359.11,78.28,280.83,178.35,,295.81,241.8,-17.6,comparée,exercice avril 1931-mars 1932,"Rapport d'activité Tunisie 1932, Règlement du budget des recettes 1931 (Odyssée AMU RES-50034, PDF p. 733-734, p. imprimée 724-725 ; à l'image)",,
+1932,A,278.93,78.77,200.16,138.09,,228.12,203.9,-18.2,comparée,exercice de 9 mois (avril-décembre 1932),"Rapport d'activité Tunisie 1933, Règlement du budget des recettes 1932 (Odyssée AMU RES-50034, PDF p. 680-681, p. imprimée 670-671 ; à l'image)",,
+1933,A,329.75,78.98,250.77,169.22,,267.14,245.7,-19.0,comparée,,SGT 1936 (OCR texteBrut),,
+1934,A,311.69,72.62,239.07,164.36,,277.37,231.3,-11.0,comparée,,SGT 1936 (OCR texteBrut),,
+1935,A,339.01,72.71,266.3,165.52,,285.21,231.9,-15.9,comparée,,SGT 1936 (OCR texteBrut),,
+1936,A,318.47,48.12,270.36,,125.01,274.76,236.1,-13.7,comparée,,SGT 1939 p. 88,,
+1937,A,452.2,75.81,376.39,,133.99,409.12,268.5,-9.5,comparée,,SGT 1939 p. 88,,
+1938,A,530.1,94.5,435.6,,157.3,490.37,315.9,-7.5,comparée,,Annuaire 1940-46 p. 176,,
+1939,A,558.5,111.5,447.0,,184.6,530.8,343.8,-5.0,comparée,,Annuaire 1940-46 p. 176,,
+1940,A,575.6,136.0,439.6,,232.5,,,,comblée : absente de la série,,Annuaire 1940-46 p. 176,502.29,publié × 0.873 (moyenne des rapports série/publié 1939 et 1941)
+1941,A,594.7,181.6,413.1,,291.7,472.7,539.2,-20.5,comparée,,Annuaire 1940-46 p. 176,,
+1942,A,663.7,209.5,454.2,,458.4,,,,comblée : absente de la série,,Annuaire 1940-46 p. 176,592.87,publié × 0.893 (moyenne des rapports série/publié 1941 et 1943)
+1943,A,620.8,191.9,428.9,,673.4,615.66,879.7,-0.8,comparée,,Annuaire 1940-46 p. 176,,
+1944,A,1242.7,348.3,894.4,,784.5,1182.1,1186.0,-4.9,comparée,,Annuaire 1940-46 p. 176,,
+1945,A,1799.9,512.0,1287.9,,912.1,1728.2,1406.0,-4.0,comparée,,Annuaire 1940-46 p. 176,,
+1946,C,2294.3,521.6,1772.7,,1865.8,2912.7,2709.0,27.0,comparée,,"Annuaire statistique de la Tunisie 1947 p. 166-167 (classement de 1947), 1946 ; raccord à la présentation A : publié × 1.115 (rapport A/C de 1945) = 2558.7",,
+1947,B,3946.4,975.0,2971.4,,2859.6,5130.3,3937.0,30.0,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1947",,
+1948,B,10450.3,2012.0,8438.3,,5057.7,11528.75,7635.29,10.3,comparée,exercice 1948-49 de 15 mois,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1948-49",,
+1949,B,12444.3,2874.0,9570.3,,5913.7,12806.74,8643.91,2.9,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1949-50",,
+1950,B,15460.4,3969.0,11491.4,,7373.6,16012.14,10354.84,3.6,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1950-51",,
+1951,B,19452.7,5703.0,13749.7,,8439.3,18056.0,11650.9,-7.2,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1951-52",,
+1952,B,21531.7,6643.0,14888.7,,9252.3,19922.8,14470.3,-7.5,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1952-53",,
+1953,B,24453.8,6896.0,17557.8,,9440.2,21544.0,13802.0,-11.9,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1953-54",,
+1954,B,26038.3,6794.0,19244.3,,9786.7,23629.0,14282.0,-9.3,comparée,,"Annuaire statistique de la Tunisie 1955 p. 157, exercice 1954-55",,
+1955,B,27730.3,5759.0,21971.3,,8598.7,25607.5,13472.1,-7.7,comparée,,"Annuaire statistique de la Tunisie 1956 p. 174-175, exercice 1955-56",,

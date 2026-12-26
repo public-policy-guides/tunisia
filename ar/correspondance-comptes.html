@@ -1,0 +1,4035 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ar" xml:lang="ar" dir="rtl"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.39">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>الحسابات الوطنية والأجزاء</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
+
+
+<script src="correspondance-comptes_files/libs/clipboard/clipboard.min.js"></script>
+<script src="correspondance-comptes_files/libs/quarto-html/quarto.js"></script>
+<script src="correspondance-comptes_files/libs/quarto-html/popper.min.js"></script>
+<script src="correspondance-comptes_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="correspondance-comptes_files/libs/quarto-html/anchor.min.js"></script>
+<link href="correspondance-comptes_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="correspondance-comptes_files/libs/quarto-html/quarto-syntax-highlighting-e26003cea8cd680ca0c55a263523d882.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="correspondance-comptes_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="correspondance-comptes_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="correspondance-comptes_files/libs/bootstrap/bootstrap-23434218f3d7f848c990c761cca73399.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<!-- Style de la page d'accueil engendrée par ppg-structure (asset du socle, repris du précis
+     tunisien). Déposé en `_socle_accueil.html` à côté de l'accueil et inclus par
+     `include-in-header` quand le manifeste ne déclare pas `site.include_in_header`.
+     Propriétés logiques (inline/block) : la mise en page se retourne d'elle-même en RTL. -->
+<style>
+  .lien-langue {
+    text-align: end;
+    font-size: 0.95rem;
+    margin-block: -0.5rem 1rem;
+  }
+  .lien-langue a {
+    text-decoration: none;
+    padding-block: 0.15rem;
+    padding-inline: 0.6rem;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 999px;
+  }
+  .lien-langue a:hover,
+  .lien-langue a:focus-visible {
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.08);
+  }
+
+  .objet-precis {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-block-end: 1.5rem;
+  }
+
+  /* Les parties : une liste par partie, sans numéro de ligne (sélecteur descendant : Pandoc
+     range chaque partie dans une <section>). */
+  .sommaire-parties ul {
+    list-style: none;
+    padding: 0;
+    margin-block: 0.25rem 1.5rem;
+  }
+  .sommaire-parties ul > li {
+    position: relative;
+    padding: 0.6rem 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-parties ul > li > p {
+    margin: 0;
+  }
+  .sommaire-parties ul > li > a,
+  .sommaire-parties ul > li > p:first-of-type {
+    font-size: 1.15rem;
+    font-weight: 600;
+  }
+  .sommaire-parties ul > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-parties ul > li a {
+    text-decoration: none;
+  }
+  .sommaire-parties ul > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-parties ul > li:hover,
+  .sommaire-parties ul > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+  .sommaire-parties .a-venir {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  /* Étiquette discrète du compte national d'une partie (`compte:`), sous son titre. */
+  .etiquette-compte {
+    display: inline-block;
+    font-size: 0.8rem;
+    letter-spacing: 0.02em;
+    padding-block: 0.05rem;
+    padding-inline: 0.5rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 999px;
+    color: var(--bs-secondary-color, #6c757d);
+  }
+  .sommaire-parties .compte-vide {
+    color: var(--bs-secondary-color, #6c757d);
+  }
+
+  /* Sélecteur de vues (pages de plan) : la vue courante en gras. */
+  .selecteur-plan {
+    font-size: 0.95rem;
+    padding-block: 0.5rem;
+    padding-inline: 0.75rem;
+    margin-block-end: 1.25rem;
+    border-inline-start: 3px solid rgba(var(--bs-primary-rgb, 13, 110, 253), 0.5);
+    background: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.04);
+  }
+  .selecteur-plan p {
+    margin: 0;
+  }
+
+  /* Pages générales au menu, groupées. */
+  .pages-generales ul {
+    padding-inline-start: 1.25rem;
+    margin-block-end: 1rem;
+  }
+  .pages-generales li {
+    margin-block-end: 0.25rem;
+  }
+
+  /* Sommaire numéroté des volumes */
+  .sommaire-volumes > ol {
+    list-style: none;
+    counter-reset: volume;
+    padding: 0;
+    margin-block: 0.5rem 1.5rem;
+  }
+  .sommaire-volumes > ol > li {
+    counter-increment: volume;
+    position: relative;
+    display: grid;
+    grid-template-columns: 3.2rem minmax(0, 1fr);
+    column-gap: 0.75rem;
+    align-items: baseline;
+    padding-block: 0.75rem;
+    padding-inline: 0.75rem;
+    margin: 0;
+    border-block-end: 1px solid rgba(0, 0, 0, 0.12);
+    transition: background-color 0.15s ease-in-out;
+  }
+  .sommaire-volumes > ol > li:first-child {
+    border-block-start: 1px solid rgba(0, 0, 0, 0.12);
+  }
+  .sommaire-volumes > ol > li::before {
+    content: counter(volume, upper-roman);
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    text-align: end;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    font-weight: 600;
+    color: var(--bs-secondary-color, #6c757d);
+    font-variant-numeric: lining-nums;
+  }
+  .sommaire-volumes > ol > li > p {
+    grid-column: 2;
+    margin: 0;
+  }
+  .sommaire-volumes > ol > li > p:first-of-type {
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  .sommaire-volumes > ol > li > p + p {
+    margin-block-start: 0.2rem;
+    color: var(--bs-secondary-color, #555);
+    line-height: 1.5;
+  }
+  .sommaire-volumes > ol > li a {
+    text-decoration: none;
+  }
+  /* Toute la ligne du volume est cliquable. */
+  .sommaire-volumes > ol > li a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .sommaire-volumes > ol > li:hover,
+  .sommaire-volumes > ol > li:focus-within {
+    background-color: rgba(var(--bs-primary-rgb, 13, 110, 253), 0.06);
+  }
+
+  .lecture-precis ul {
+    padding-inline-start: 1.25rem;
+  }
+  .lecture-precis li {
+    margin-block-end: 0.35rem;
+  }
+
+  @media (max-width: 575.98px) {
+    .sommaire-volumes > ol > li {
+      grid-template-columns: 2.4rem minmax(0, 1fr);
+      column-gap: 0.5rem;
+      padding-inline: 0.4rem;
+    }
+    .sommaire-volumes > ol > li::before {
+      font-size: 1.15rem;
+    }
+    .sommaire-volumes > ol > li > p:first-of-type {
+      font-size: 1.1rem;
+    }
+  }
+</style>
+
+<!-- La page d'accueil est rendue seule, hors des `_quarto.yml` qui portent `dir: rtl` pour les
+     livres arabes ; le front matter, traduit depuis le français, ne peut pas le porter non plus.
+     L'orientation se déduit donc de l'URL. -->
+<script>
+  var rtl = location.pathname.match(/\/(ar|fa|he|ur)\//);
+  if (rtl) {
+    document.documentElement.setAttribute("lang", rtl[1]);
+    document.documentElement.setAttribute("dir", "rtl");
+  }
+</script>
+
+
+<style id="socle-optimise-css">.tab-pane:not(.active){content-visibility:auto;contain-intrinsic-size:auto 600px}</style></head>
+
+<body>
+<style>
+/* Fil d'Ariane du socle (« Accueil › Partie › Volume »), injecté en tête de chaque page de volume
+   et de chaque page générale. Propriétés logiques : se retourne d'elle-même en RTL. */
+.socle-fil {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  padding-block: 0.35rem;
+  padding-inline: 1rem;
+  border-block-end: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--bs-body-bg, #fff);
+}
+.socle-fil ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.4rem;
+}
+.socle-fil li {
+  margin: 0;
+  max-inline-size: 40ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.socle-fil li + li::before {
+  content: "›";
+  margin-inline-end: 0.4rem;
+  color: var(--bs-secondary-color, #6c757d);
+}
+[dir="rtl"] .socle-fil li + li::before {
+  content: "‹";
+}
+.socle-fil a {
+  text-decoration: none;
+}
+.socle-fil a:hover,
+.socle-fil a:focus-visible {
+  text-decoration: underline;
+}
+.socle-fil [aria-current] {
+  color: var(--bs-secondary-color, #6c757d);
+}
+@media print {
+  .socle-fil { display: none; }
+}
+</style>
+<nav class="socle-fil" aria-label="أنت هنا"><ol><li><a href="index.html">دليل السياسات العمومية — تونس</a></li><li><span aria-current="page">الحسابات الوطنية والأجزاء</span></li></ol></nav>
+
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-full">
+<div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+  <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">المحتويات</h2>
+   
+  <ul>
+  <li><a href="#sec-cc-vides" id="toc-sec-cc-vides" class="nav-link active" data-scroll-target="#sec-cc-vides">العمليات التي لا يتناولها أيّ جزء</a></li>
+  <li><a href="#sec-cc-matrice" id="toc-sec-cc-matrice" class="nav-link" data-scroll-target="#sec-cc-matrice">المصفوفة، حسابًا بحساب</a>
+  <ul class="collapse">
+  <li><a href="#حساب-الإنتاج" id="toc-حساب-الإنتاج" class="nav-link" data-scroll-target="#حساب-الإنتاج">حساب الإنتاج</a></li>
+  <li><a href="#حساب-الاستغلال" id="toc-حساب-الاستغلال" class="nav-link" data-scroll-target="#حساب-الاستغلال">حساب الاستغلال</a></li>
+  <li><a href="#حساب-تخصيص-الدخل-الأولي" id="toc-حساب-تخصيص-الدخل-الأولي" class="nav-link" data-scroll-target="#حساب-تخصيص-الدخل-الأولي">حساب تخصيص الدخل الأولي</a></li>
+  <li><a href="#حساب-التوزيع-الثانوي-للدخل" id="toc-حساب-التوزيع-الثانوي-للدخل" class="nav-link" data-scroll-target="#حساب-التوزيع-الثانوي-للدخل">حساب التوزيع الثانوي للدخل</a></li>
+  <li><a href="#حساب-استعمال-الدخل-المتاح" id="toc-حساب-استعمال-الدخل-المتاح" class="nav-link" data-scroll-target="#حساب-استعمال-الدخل-المتاح">حساب استعمال الدخل المتاح</a></li>
+  <li><a href="#حساب-رأس-المال" id="toc-حساب-رأس-المال" class="nav-link" data-scroll-target="#حساب-رأس-المال">حساب رأس المال</a></li>
+  <li><a href="#الحساب-المالي" id="toc-الحساب-المالي" class="nav-link" data-scroll-target="#الحساب-المالي">الحساب المالي</a></li>
+  <li><a href="#الحساب-الخارجي-للسلع-والخدمات" id="toc-الحساب-الخارجي-للسلع-والخدمات" class="nav-link" data-scroll-target="#الحساب-الخارجي-للسلع-والخدمات">الحساب الخارجي للسلع والخدمات</a></li>
+  </ul></li>
+  </ul>
+</nav>
+</div>
+<main class="content column-page-left" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">الحسابات الوطنية والأجزاء</h1>
+<p class="subtitle lead">عمليةً بعملية وقطاعًا بقطاع، الجزء الذي يوثّقها أو غيابه: نسخة عمل بتاريخ 24 نوفمبر 2026.</p>
+</div>
+
+
+
+<div class="quarto-title-meta column-page-left">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><a href="../fr/annexe-comptes-nation.html" hreflang="fr">الحسابات الوطنية</a> (النسخة الفرنسية)</p>
+<!-- Édition arabe : traduction de site/fr/correspondance-comptes.qmd. Les tableaux sont
+     construits ici à partir du registre correspondance-comptes.csv (site/fr), libellés par la
+     table libelles-comptes.csv ; le module figures/annexe_comptes_nation.py n'est pas modifié. -->
+<p>تقاطع هذه الصفحة حسابات القطاعات المؤسسية التي ينشرها المعهد الوطني للإحصاء (INS) مع أجزاء الدليل. فكلّ سطر فيها عملية من عمليات الحسابات، لقطاع ولجانب (الاستعمالات أو الموارد): يعطي مستواها في أحدث سنة نهائية أو شبه نهائية، والجزء الذي يوثّقها.</p>
+<p>ويُقرأ الارتباط على النحو التالي:</p>
+<ul>
+<li><strong>موطن</strong>: يوثّق الجزء الآلية التي تقوم بهذه العملية (جزء الجباية بالنسبة إلى الأداء على القيمة المضافة الذي تقبضه الإدارات العمومية، وجزءا التقاعد والمنافع الاجتماعية بالنسبة إلى المنافع الاجتماعية النقدية)؛</li>
+<li><strong>إحالة</strong>: يتناول جزءٌ قسمًا منها، أو يعطي مقدارها في الميزانية (نفقات الصحة ونفقات التربية بالنسبة إلى الإنفاق الاستهلاكي النهائي لـالإدارات العمومية)؛</li>
+<li><strong>فارغ</strong>: لم توثَّق العملية بعدُ في أيّ موضع من الدليل، وهذه الأسطر هي قائمة النقائص؛</li>
+<li><strong>رصيد</strong>: رصيد من أرصدة الحسابات، يُقرأ في تسلسل الحسابات الذي يعرضه ملحق الحسابات الوطنية.</li>
+</ul>
+<p>والمستويات هي مستويات سلسلة حسابات القطاعات، وقد تمّ التحقّق منها بإعادة الحساب (انظر ملحق <a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a>) <span class="citation" data-cites="ins-cnat-2015">(<a href="#ref-ins-cnat-2015" role="doc-biblioref">INS, Les comptes de la nation, éditions successives</a>)</span>. ويُقرأ قطاع « بقية العالم » من وجهة نظره. وتحيل روابط الأجزاء التي لا نسخة عربية لها إلى النسخة الفرنسية.</p>
+<p>تضمّ المصفوفة 232 سطرًا: منها 31 لها جزء يمثّل موطنها، و64 يتناولها جزء تناولًا جزئيًا، و38 أرصدة، و99 لا يوثّقها أيّ جزء.</p>
+<section id="sec-cc-vides" class="level2">
+<h2 class="anchored" data-anchor-id="sec-cc-vides">العمليات التي لا يتناولها أيّ جزء</h2>
+<div id="tbl-cc-vides" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-vides-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;1— عمليات حسابات القطاعات التي لا يوثّقها أيّ جزء بعدُ
+</figcaption>
+<div aria-describedby="tbl-cc-vides-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 13%">
+<col style="width: 13%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الاستهلاك الوسيط</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 413,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الاستهلاك الوسيط</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 266,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>إنتاج السلع والخدمات المسوَّقة</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">9 102,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الإنتاج المسوَّق</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 809,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الإنتاج غير المسوَّق</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">202,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>إنتاج خدمات التأمين</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 455,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>إنتاج خدمات الوساطة المالية المقاسة بصورة غير مباشرة</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 635,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تأجير الأجراء</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">240,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأداءات على التصدير</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">139,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 635,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الفوائض</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">961,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 984,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الفوائض</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 473,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 234,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 722,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">820,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 680,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">66,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">544,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تأجير الأجراء</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">49,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 004,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">762,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 691,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 188,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">7 822,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">125,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 736,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">8 959,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 404,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">6 742,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 840,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 366,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية الراجعة للمؤمَّن لهم</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">499,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية الراجعة للمؤمَّن لهم</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">499,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">8 859,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">9 162,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">541,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">11 779,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 619,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 706,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 590,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 195,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 820,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التعاون الدولي الجاري</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 782,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التعاون الدولي الجاري</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">339,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المساهمات الاجتماعية</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">601,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المساهمات الاجتماعية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">986,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">158,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تعويضات التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تعويضات التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">88,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">601,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">986,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">88,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">762,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تحويلات جارية متنوعة</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">9 732,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تحويلات جارية متنوعة</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 263,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تحويلات جارية متنوعة</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 058,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">23,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-66,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">43,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">339,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 378,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">777,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">31,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-471,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 260,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">167,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 820,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-801,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 051,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">899,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-5 807,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 707,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 761,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">-2 287,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-95,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">550,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 125,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-5 312,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-4 416,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 558,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-4 551,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-1,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 826,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">579,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">735,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 546,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الذهب النقدي وحقوق السحب الخاصة</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">359,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">898,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">83,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>سندات الدين</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">612,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">175,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>سندات الدين</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 544,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">45,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="sec-cc-matrice" class="level2">
+<h2 class="anchored" data-anchor-id="sec-cc-matrice">المصفوفة، حسابًا بحساب</h2>
+<section id="حساب-الإنتاج" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-الإنتاج">حساب الإنتاج</h3>
+<div id="tbl-cc-1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;2— حساب الإنتاج: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الاستهلاك الوسيط</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 413,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الاستهلاك الوسيط</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">28 931,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/energie/" hreflang="fr">الطاقة</a> ؛ <a href="../fr/industrie/" hreflang="fr">الصناعة والمناجم</a> ؛ <a href="../fr/logement/" hreflang="fr">السكن والبناء</a></td>
+</tr>
+<tr class="odd">
+<td>الاستهلاك الوسيط</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 266,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الاستهلاك الوسيط</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">95 078,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/energie/" hreflang="fr">الطاقة</a> ؛ <a href="../fr/industrie/" hreflang="fr">الصناعة والمناجم</a> ؛ <a href="../fr/logement/" hreflang="fr">السكن والبناء</a></td>
+</tr>
+<tr class="odd">
+<td>الإنتاج (إنتاج السلع والخدمات)</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">32 253,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="remunerations_publiques/">الأجور في القطاع العام</a></td>
+</tr>
+<tr class="even">
+<td>الإنتاج (إنتاج السلع والخدمات)</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">86 731,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="agriculture/">الفلاحة</a> ؛ <a href="../fr/transport/" hreflang="fr">النقل</a> ؛ <a href="../fr/environnement/" hreflang="fr">البيئة</a> ؛ <a href="../fr/energie/" hreflang="fr">الطاقة</a> ؛ <a href="../fr/industrie/" hreflang="fr">الصناعة والمناجم</a> ؛ <a href="../fr/logement/" hreflang="fr">السكن والبناء</a></td>
+</tr>
+<tr class="odd">
+<td>إنتاج السلع والخدمات المسوَّقة</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 822,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="remunerations_publiques/">الأجور في القطاع العام</a></td>
+</tr>
+<tr class="even">
+<td>إنتاج السلع والخدمات المسوَّقة</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">9 102,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>إنتاج السلع والخدمات المسوَّقة</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">154 236,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="agriculture/">الفلاحة</a> ؛ <a href="../fr/transport/" hreflang="fr">النقل</a> ؛ <a href="../fr/environnement/" hreflang="fr">البيئة</a> ؛ <a href="../fr/energie/" hreflang="fr">الطاقة</a> ؛ <a href="../fr/industrie/" hreflang="fr">الصناعة والمناجم</a> ؛ <a href="../fr/logement/" hreflang="fr">السكن والبناء</a></td>
+</tr>
+<tr class="even">
+<td>الإنتاج المسوَّق</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">76 477,1</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="agriculture/">الفلاحة</a> ؛ <a href="../fr/transport/" hreflang="fr">النقل</a> ؛ <a href="../fr/environnement/" hreflang="fr">البيئة</a></td>
+</tr>
+<tr class="odd">
+<td>الإنتاج المسوَّق</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 809,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الإنتاج غير المسوَّق</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">30 431,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="remunerations_publiques/">الأجور في القطاع العام</a></td>
+</tr>
+<tr class="odd">
+<td>الإنتاج غير المسوَّق</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">10 254,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="agriculture/">الفلاحة</a></td>
+</tr>
+<tr class="even">
+<td>الإنتاج غير المسوَّق</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">202,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>إنتاج خدمات التأمين</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 455,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>إنتاج خدمات الوساطة المالية المقاسة بصورة غير مباشرة</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 635,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القيمة المضافة الإجمالية</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">27 839,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>القيمة المضافة الإجمالية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">57 800,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>القيمة المضافة الإجمالية</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 835,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>القيمة المضافة الإجمالية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">59 157,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="حساب-الاستغلال" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-الاستغلال">حساب الاستغلال</h3>
+<div id="tbl-cc-2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;3— حساب الاستغلال: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>أداءات أخرى على الإنتاج</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">21,3</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="finances_locales/_impots_activite.html">المالية المحلية</a> ؛ <a href="fiscalite/_taxes_fonds_speciaux.html">الجباية</a> ؛ <a href="cotisations_sociales/_prelevements_salaires.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>أداءات أخرى على الإنتاج</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 026,5</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="finances_locales/_impots_activite.html">المالية المحلية</a> ؛ <a href="fiscalite/_taxes_fonds_speciaux.html">الجباية</a> ؛ <a href="cotisations_sociales/_prelevements_salaires.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="odd">
+<td>أداءات أخرى على الإنتاج</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">140,9</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="finances_locales/_impots_activite.html">المالية المحلية</a> ؛ <a href="fiscalite/_taxes_fonds_speciaux.html">الجباية</a> ؛ <a href="cotisations_sociales/_prelevements_salaires.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>أداءات أخرى على الإنتاج</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 477,2</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="finances_locales/_impots_activite.html">المالية المحلية</a> ؛ <a href="fiscalite/_taxes_fonds_speciaux.html">الجباية</a> ؛ <a href="cotisations_sociales/_prelevements_salaires.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="odd">
+<td>دعم آخر على الإنتاج</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-35,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_transferts.html" hreflang="fr">المنشآت العمومية</a> ؛ <a href="../fr/transport/_depense.html" hreflang="fr">النقل</a> ؛ <a href="agriculture/_depense.html">الفلاحة</a></td>
+</tr>
+<tr class="even">
+<td>دعم آخر على الإنتاج</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-212,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_transferts.html" hreflang="fr">المنشآت العمومية</a> ؛ <a href="../fr/transport/_depense.html" hreflang="fr">النقل</a> ؛ <a href="agriculture/_depense.html">الفلاحة</a></td>
+</tr>
+<tr class="odd">
+<td>المساهمات الاجتماعية المحمولة على المؤجر</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 285,1</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="cotisations_sociales/_taux_global.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>تأجير الأجراء</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">23 838,2</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="remunerations_publiques/">الأجور في القطاع العام</a></td>
+</tr>
+<tr class="odd">
+<td>تأجير الأجراء</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">8 160,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="marche_travail/_conventions.html">سوق الشغل</a></td>
+</tr>
+<tr class="even">
+<td>تأجير الأجراء</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">240,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تأجير الأجراء</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 814,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="marche_travail/_conventions.html">سوق الشغل</a></td>
+</tr>
+<tr class="even">
+<td>تأجير الأجراء</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">34 128,1</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="marche_travail/_conventions.html">سوق الشغل</a></td>
+</tr>
+<tr class="odd">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 980,3</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">48 649,1</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 880,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">23 764,6</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الأجور والمرتبات الخام</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">19 553,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="marche_travail/_salaire_minimum.html">سوق الشغل</a></td>
+</tr>
+<tr class="even">
+<td>رصيد المبادلات الخارجية من السلع والخدمات</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">10 186,1</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+<tr class="odd">
+<td>القيمة المضافة الإجمالية</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">27 839,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>القيمة المضافة الإجمالية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">57 800,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>القيمة المضافة الإجمالية</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">6 835,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>القيمة المضافة الإجمالية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">59 157,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="حساب-تخصيص-الدخل-الأولي" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-تخصيص-الدخل-الأولي">حساب تخصيص الدخل الأولي</h3>
+<div id="tbl-cc-3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;4— حساب تخصيص الدخل الأولي: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>أداءات أخرى على الإنتاج</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 665,9</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="finances_locales/_impots_activite.html">المالية المحلية</a> ؛ <a href="fiscalite/_taxes_fonds_speciaux.html">الجباية</a> ؛ <a href="cotisations_sociales/_prelevements_salaires.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>أداءات أخرى على المنتجات</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">5 609,8</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_droits_consommation.html">الجباية</a> ؛ <a href="fiscalite/_timbre_enregistrement.html">الجباية</a></td>
+</tr>
+<tr class="odd">
+<td>دعم آخر على الإنتاج</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-247,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_transferts.html" hreflang="fr">المنشآت العمومية</a> ؛ <a href="../fr/transport/_depense.html" hreflang="fr">النقل</a> ؛ <a href="agriculture/_depense.html">الفلاحة</a></td>
+</tr>
+<tr class="even">
+<td>المساهمات الاجتماعية المحمولة على المؤجر</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">14 517,1</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="cotisations_sociales/_taux_global.html">المساهمات الاجتماعية</a></td>
+</tr>
+<tr class="odd">
+<td>الأداءات على التصدير</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">139,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المعاليم والأداءات على التوريد (باستثناء الأداء على القيمة المضافة)</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 609,9</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_droits_douane.html">الجباية</a></td>
+</tr>
+<tr class="odd">
+<td>الأداءات على الإنتاج والتوريد</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">22 406,1</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/">الجباية</a></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">419,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_garanties.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="odd">
+<td>الفوائض</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 635,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">961,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الفوائض</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 984,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 907,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>الفوائض</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 473,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الفوائض</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 234,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 722,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">820,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 680,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">66,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">544,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الريوع (ريوع الأراضي والمكامن)</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">7,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تأجير الأجراء</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">70 132,0</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="marche_travail/_salaire_minimum.html">سوق الشغل</a> ؛ <a href="remunerations_publiques/">الأجور في القطاع العام</a></td>
+</tr>
+<tr class="even">
+<td>تأجير الأجراء</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">49,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 980,3</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">48 649,1</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 880,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>فائض الاستغلال الإجمالي / الدخل المختلط</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">23 764,6</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 350,9</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/entreprises_publiques/_recettes.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 004,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">762,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 691,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 188,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">7 822,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المداخيل الموزعة للشركات</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">125,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 386,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-dette-publique.html" hreflang="fr">الدين العمومي</a></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 492,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_recettes.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 736,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">8 959,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 404,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">6 742,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">14 594,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">16 400,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 840,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 366,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>مداخيل الملكية الراجعة للمؤمَّن لهم</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">499,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>مداخيل الملكية الراجعة للمؤمَّن لهم</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">499,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأجور والمرتبات الخام</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">55 615,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="marche_travail/_salaire_minimum.html">سوق الشغل</a></td>
+</tr>
+<tr class="odd">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">12 723,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">126 004,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 686,2</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">13 291,0</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الدعم</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-11 769,0</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="compensation/_depense.html">الدعم</a></td>
+</tr>
+<tr class="even">
+<td>الدعم على المنتجات</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-11 521,3</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="compensation/_depense.html">الدعم</a></td>
+</tr>
+<tr class="odd">
+<td>الأداء على القيمة المضافة (غير القابل للطرح)</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">11 381,3</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_tva.html">الجباية</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="حساب-التوزيع-الثانوي-للدخل" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-التوزيع-الثانوي-للدخل">حساب التوزيع الثانوي للدخل</h3>
+<div id="tbl-cc-4" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;5— حساب التوزيع الثانوي للدخل: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-4-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">8 859,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">9 162,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">541,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">11 779,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 619,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 706,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 590,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 195,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الجارية الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 820,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التعاون الدولي الجاري</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 782,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التعاون الدولي الجاري</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">339,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المساهمات الاجتماعية</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">15 781,7</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="cotisations_sociales/">المساهمات الاجتماعية</a> ؛ <a href="caisses/">صناديق الضمان الاجتماعي</a></td>
+</tr>
+<tr class="odd">
+<td>المساهمات الاجتماعية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">17 650,1</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="cotisations_sociales/">المساهمات الاجتماعية</a> ؛ <a href="caisses/">صناديق الضمان الاجتماعي</a></td>
+</tr>
+<tr class="even">
+<td>المساهمات الاجتماعية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">280,3</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="cotisations_sociales/">المساهمات الاجتماعية</a> ؛ <a href="caisses/">صناديق الضمان الاجتماعي</a></td>
+</tr>
+<tr class="odd">
+<td>المساهمات الاجتماعية</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">601,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>المساهمات الاجتماعية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">986,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">17 421,8</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_impot_revenu.html">الجباية</a> ؛ <a href="fiscalite/_impot_societes.html">الجباية</a></td>
+</tr>
+<tr class="odd">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 930,2</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_impot_revenu.html">الجباية</a></td>
+</tr>
+<tr class="even">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">158,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 417,9</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_impot_societes.html">الجباية</a></td>
+</tr>
+<tr class="even">
+<td>الأداءات الجارية على الدخل والثروة</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">8 903,5</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="fiscalite/_impot_societes.html">الجباية</a></td>
+</tr>
+<tr class="odd">
+<td>تعويضات التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تعويضات التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">88,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">14 255,7</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="retraites/">التقاعد</a> ؛ <a href="prestations_sociales/">المنافع الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">280,3</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="retraites/">التقاعد</a> ؛ <a href="prestations_sociales/">المنافع الاجتماعية</a></td>
+</tr>
+<tr class="odd">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">16 124,0</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="retraites/">التقاعد</a> ؛ <a href="prestations_sociales/">المنافع الاجتماعية</a></td>
+</tr>
+<tr class="even">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">601,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>المنافع الاجتماعية النقدية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">986,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">88,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">15,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>صافي أقساط التأمين ضد الأضرار</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">762,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الدخل المتاح الإجمالي</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">31 963,2</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الدخل المتاح الإجمالي</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">128 786,4</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الدخل المتاح الإجمالي</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 872,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الدخل المتاح الإجمالي</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 153,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">12 723,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">126 004,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 686,2</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>رصيد الدخل الأولي الإجمالي / الدخل الوطني الإجمالي</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">13 291,0</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>تحويلات جارية متنوعة</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">9 732,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>تحويلات جارية متنوعة</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 263,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>تحويلات جارية متنوعة</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 058,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="حساب-استعمال-الدخل-المتاح" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-استعمال-الدخل-المتاح">حساب استعمال الدخل المتاح</h3>
+<div id="tbl-cc-5" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;6— حساب استعمال الدخل المتاح: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-5-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الإنفاق الاستهلاكي النهائي</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">32 051,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="sante/_couverture.html">الصحة</a> ؛ <a href="../fr/education/_depense.html" hreflang="fr">التربية والتكوين</a></td>
+</tr>
+<tr class="even">
+<td>الإنفاق الاستهلاكي النهائي</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">125 362,2</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/consommation/" hreflang="fr">الاستهلاك ومستوى العيش</a></td>
+</tr>
+<tr class="odd">
+<td>الادخار الخام</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-88,6</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الادخار الخام</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 424,3</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الادخار الخام</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 872,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الادخار الخام</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 153,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الدخل المتاح الإجمالي</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">31 963,2</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الدخل المتاح الإجمالي</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">128 786,4</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الدخل المتاح الإجمالي</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 872,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الدخل المتاح الإجمالي</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 153,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="حساب-رأس-المال" class="level3">
+<h3 class="anchored" data-anchor-id="حساب-رأس-المال">حساب رأس المال</h3>
+<div id="tbl-cc-6" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;7— حساب رأس المال: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-6-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">23,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-66,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>اقتناء الأصول غير المنتجة مطروحًا منه التفويت فيها</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">43,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">446,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="agriculture/_credit.html">الفلاحة</a> ؛ <a href="../fr/entreprises_publiques/_restructuration.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="odd">
+<td>القدرة أو الحاجة إلى التمويل</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-8 492,0</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-budget-etat.html" hreflang="fr">ميزانية الدولة</a></td>
+</tr>
+<tr class="even">
+<td>القدرة أو الحاجة إلى التمويل</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">924,8</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>القدرة أو الحاجة إلى التمويل</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 515,5</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>القدرة أو الحاجة إلى التمويل</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 258,6</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>القدرة أو الحاجة إلى التمويل</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 793,0</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الادخار الخام</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-88,6</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الادخار الخام</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 424,3</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>الادخار الخام</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 872,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>الادخار الخام</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 153,9</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="even">
+<td>تكوين رأس المال الثابت الإجمالي</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 190,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/transport/_infrastructure.html" hreflang="fr">النقل</a> ؛ <a href="../fr/environnement/_depense.html" hreflang="fr">البيئة</a></td>
+</tr>
+<tr class="odd">
+<td>تكوين رأس المال الثابت الإجمالي</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">7 714,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/investissement/" hreflang="fr">الاستثمار</a></td>
+</tr>
+<tr class="even">
+<td>تكوين رأس المال الثابت الإجمالي</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">614,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/investissement/" hreflang="fr">الاستثمار</a></td>
+</tr>
+<tr class="odd">
+<td>تكوين رأس المال الثابت الإجمالي</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">9 828,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_longue_periode.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>رصيد العمليات الجارية مع الخارج</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">3 262,3</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 737,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="fiscalite/_regimes_incitation.html">الجباية</a></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 547,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="fiscalite/_regimes_incitation.html">الجباية</a></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">339,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 378,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">777,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">31,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>التحويلات الرأسمالية</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">446,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_restructuration.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>التحويلات الرأسمالية</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 344,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_restructuration.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="odd">
+<td>تغيّر المخزون</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-4 110,5</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/investissement/" hreflang="fr">الاستثمار</a></td>
+</tr>
+<tr class="even">
+<td>تغيّر المخزون</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-7 613,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/investissement/" hreflang="fr">الاستثمار</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="الحساب-المالي" class="level3">
+<h3 class="anchored" data-anchor-id="الحساب-المالي">الحساب المالي</h3>
+<div id="tbl-cc-7" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;8— الحساب المالي: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-7-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">371,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_cessions.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">2021</td>
+<td>إحالة</td>
+<td><a href="../fr/entreprises_publiques/_cessions.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-471,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 260,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">167,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-52,2</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 563,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 820,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الأسهم وصناديق الاستثمار المشترك</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-801,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">4 051,8</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">899,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-5 807,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">4 707,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">3 761,3</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">-2 287,2</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-387,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-2 348,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-95,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>حسابات القبض أو الدفع الأخرى</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">550,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">78,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-dette-publique.html" hreflang="fr">الدين العمومي</a> ؛ <a href="../fr/entreprises_publiques/_garanties.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-1 458,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-dette-publique.html" hreflang="fr">الدين العمومي</a> ؛ <a href="../fr/entreprises_publiques/_garanties.html" hreflang="fr">المنشآت العمومية</a></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">0,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الأسر</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 125,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-5 312,7</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">13 441,1</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">1 566,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>القروض</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-4 416,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>القروض</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">2 558,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">-4 551,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-1,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">11 826,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">579,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">735,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2 085,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>العملة والودائع</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">15 752,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>العملة والودائع</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">6 546,9</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الذهب النقدي وحقوق السحب الخاصة</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">359,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الذهب النقدي وحقوق السحب الخاصة</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">359,6</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">2,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">898,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">5,8</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">989,9</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>الاحتياطيات الفنية للتأمين</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">83,4</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>رصيد المستحقات والديون</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">-8 492,0</td>
+<td style="text-align: right;">2024</td>
+<td>رصيد</td>
+<td><a href="../fr/annexe-comptes-nation.html#sec-cn-comptes-secteurs" hreflang="fr">الحسابات الوطنية</a></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الإدارات العمومية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">612,6</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>سندات الدين</td>
+<td>الإدارات العمومية</td>
+<td>الموارد</td>
+<td style="text-align: right;">9 617,4</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/annexe-dette-publique.html" hreflang="fr">الدين العمومي</a></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الأسر</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">175,0</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>سندات الدين</td>
+<td>الشركات المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">7 680,7</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الشركات المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">350,3</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/cadre/_monnaie_credit.html" hreflang="fr">الإطار</a></td>
+</tr>
+<tr class="even">
+<td>سندات الدين</td>
+<td>الشركات غير المالية</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">1 544,5</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>سندات الدين</td>
+<td>الشركات غير المالية</td>
+<td>الموارد</td>
+<td style="text-align: right;">45,1</td>
+<td style="text-align: right;">2024</td>
+<td>فارغ</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="الحساب-الخارجي-للسلع-والخدمات" class="level3">
+<h3 class="anchored" data-anchor-id="الحساب-الخارجي-للسلع-والخدمات">الحساب الخارجي للسلع والخدمات</h3>
+<div id="tbl-cc-8" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cc-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+جدول&nbsp;9— الحساب الخارجي للسلع والخدمات: العمليات والقطاعات والأجزاء
+</figcaption>
+<div aria-describedby="tbl-cc-8-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>العملية</th>
+<th>القطاع</th>
+<th>الجانب</th>
+<th style="text-align: right;">المستوى (مليون دينار)</th>
+<th style="text-align: right;">السنة</th>
+<th>الارتباط</th>
+<th>الأجزاء</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>صادرات السلع والخدمات</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">79 874,4</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+<tr class="even">
+<td>واردات السلع والخدمات</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">90 060,5</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+<tr class="odd">
+<td>واردات السلع</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">79 306,4</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+<tr class="even">
+<td>واردات الخدمات</td>
+<td>بقية العالم</td>
+<td>الموارد</td>
+<td style="text-align: right;">10 754,1</td>
+<td style="text-align: right;">2024</td>
+<td>موطن</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+<tr class="odd">
+<td>رصيد المبادلات الخارجية من السلع والخدمات</td>
+<td>بقية العالم</td>
+<td>الاستعمالات</td>
+<td style="text-align: right;">10 186,1</td>
+<td style="text-align: right;">2024</td>
+<td>إحالة</td>
+<td><a href="../fr/echanges/" hreflang="fr">المبادلات الخارجية</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+
+</section>
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">المراجع</h2><div id="refs" class="references csl-bib-body" role="list">
+<div id="ref-ins-cnat-2015" class="csl-entry" role="listitem">
+Institut National de la Statistique (INS), Les comptes de la nation (éditions successives, 2001-2005 à 2021-2025) <a href="https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025">https://www.ins.tn/publication/les-comptes-de-la-nation-2021-2025</a>.
+</div>
+</div></section></div></main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "تم النسخ");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "تم النسخ");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+<!-- socle-optimise v1 etapes=css,glossaire,itables,polices,polyfill,styles_itables,svg,svg_externe -->
+</body></html>

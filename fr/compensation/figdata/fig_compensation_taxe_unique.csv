@@ -1,0 +1,74 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : compensation-taxe-unique-1964-1981, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @arrete-1964-09-28-prix-petroliers; @arrete-1965-12-31-prix-petroliers; @arrete-1966-09-23-prix-petroliers; @arrete-1968-12-09-prix-carburants; @decret70-622; @decret74-576; @decret76-1123; @decret77-192; @decret78-316; @decret80-1641; @decret84-210; @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : Avant 1971, la taxe de 1964 s'ajoute à la redevance de 1957 ; la taxe unique de 1971 les réunit : les deux grandeurs ne se raccordent pas. De 1966 à 1970, deux tarifs d'essence, un par qualité. Les taxes sur le fuel-oil léger (6,990 D par tonne au 1er janvier 1977, 26,990 D au 5 janvier 1982), sur le fuel-oil lourd (4 D par tonne, décret de 1980), en dinars par tonne, et sur le fuel-oil domestique (1982) ne sont pas tracées. Les tarifs de l'essence et du gas-oil ordinaire postérieurs à 1981 ne sont pas établis ; le tarif du gas-oil agricole du 22 février 1984 est dans les données, non tracé., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# note : La taxe au profit de la Caisse sur les produits pétroliers, puis la taxe unique de compensation, 1964-1981 (dinars par hectolitre, courants et de 2025)
+Grandeur,Ligne,Date d'effet,Année,Tarif (dinars courants par hectolitre),Ce que fait le texte,"Moyenne annuelle des tarifs en vigueur (dinars courants par hectolitre, calcul)",Indice des prix à la consommation (base 100 en 1970),Tarif moyen en dinars de 2025 par hectolitre (calcul),Texte,Source,Localisation
+Essence : taxe de 1964,tarif à sa date d'effet,1964-09-28,,1.05,fixe la valeur,,,,arrêté du 28 septembre 1964,arrete-1964-09-28-prix-petroliers,art. 1
+Essence : taxe de 1964,tarif à sa date d'effet,1966-01-01,,2.05,change la valeur,,,,arrêté du 31 décembre 1965,arrete-1965-12-31-prix-petroliers,
+Essence : taxe de 1964,tarif à sa date d'effet,1966-09-25,,1.75,change la valeur,,,,arrêté du 23 septembre 1966,arrete-1966-09-23-prix-petroliers,
+Essence : taxe de 1964,tarif à sa date d'effet,1968-12-10,,2.5,change la valeur,,,,arrêté du 9 décembre 1968,arrete-1968-12-09-prix-carburants,"art. 1 et 12, p. 1291-1292"
+"Essence normale : taxe de 1964, tarif propre depuis 1966",tarif à sa date d'effet,1966-09-25,,1.65,fixe la valeur,,,,arrêté du 23 septembre 1966,arrete-1966-09-23-prix-petroliers,
+"Essence normale : taxe de 1964, tarif propre depuis 1966",tarif à sa date d'effet,1968-12-10,,2.3,change la valeur,,,,arrêté du 9 décembre 1968,arrete-1968-12-09-prix-carburants,"art. 1 et 12, p. 1291-1292"
+Pétrole lampant : taxe de 1964,tarif à sa date d'effet,1964-09-28,,0.47,fixe la valeur,,,,arrêté du 28 septembre 1964,arrete-1964-09-28-prix-petroliers,art. 1
+Pétrole lampant : taxe de 1964,tarif à sa date d'effet,1966-09-25,,,supprime la grandeur,,,,arrêté du 23 septembre 1966,arrete-1966-09-23-prix-petroliers,
+Gas-oil : taxe de 1964,tarif à sa date d'effet,1964-09-28,,0.46,fixe la valeur,,,,arrêté du 28 septembre 1964,arrete-1964-09-28-prix-petroliers,art. 1
+Gas-oil : taxe de 1964,tarif à sa date d'effet,1966-09-25,,,supprime la grandeur,,,,arrêté du 23 septembre 1966,arrete-1966-09-23-prix-petroliers,
+Essence : taxe unique de compensation,tarif à sa date d'effet,1971-01-01,,1.378,fixe la valeur,,,,décret n° 70-622,decret70-622,art. 5
+Essence : taxe unique de compensation,tarif à sa date d'effet,1974-05-24,,6.15,change la valeur,,,,décret n° 74-576,decret74-576,
+Essence : taxe unique de compensation,tarif à sa date d'effet,1978-03-25,,7.12,change la valeur,,,,décret n° 78-316,decret78-316,p. 817
+Essence : taxe unique de compensation,tarif à sa date d'effet,1981-01-01,,9.75,change la valeur,,,,décret n° 80-1641,decret80-1641,
+Pétrole lampant : taxe unique de compensation,tarif à sa date d'effet,1971-01-01,,0.036,fixe la valeur,,,,décret n° 70-622,decret70-622,art. 5
+Pétrole lampant : taxe unique de compensation,tarif à sa date d'effet,1977-01-01,,,supprime la grandeur,,,,décrets n° 76-1123 et 77-192,decret76-1123 ; decret77-192,"art. 1 et 3, p. 3241 ; art. 1 (nouveau) et 2, p. 464"
+Gas-oil : taxe unique de compensation,tarif à sa date d'effet,1971-01-01,,0.235,fixe la valeur,,,,décret n° 70-622,decret70-622,art. 5
+Gas-oil : taxe unique de compensation,tarif à sa date d'effet,1977-01-01,,0.89,change la valeur,,,,décret n° 77-192,decret77-192,"art. 1 (nouveau) et 2, p. 464"
+Gas-oil : taxe unique de compensation,tarif à sa date d'effet,1981-01-01,,2.18,change la valeur,,,,décret n° 80-1641,decret80-1641,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,tarif à sa date d'effet,1977-01-01,,0.235,fixe la valeur,,,,décret n° 77-192,decret77-192,"art. 1 (nouveau) et 2, p. 464"
+Gas-oil des travaux agricoles et de la pêche : taxe unique,tarif à sa date d'effet,1981-01-01,,1.525,change la valeur,,,,décret n° 80-1641,decret80-1641,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,tarif à sa date d'effet,1984-02-22,,0.025,change la valeur,,,,décret n° 84-210,decret84-210,"art. 1 et 2, p. 535"
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1965,,,1.05,86.7,25.344,,,
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1966,,,1.975,90.05,45.898,,,
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1967,,,1.75,92.71,39.502,,,
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1968,,,1.75,94.98,38.558,,,
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1969,,,2.5,98.94,52.878,,,
+Essence : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1970,,,2.5,100.0,52.318,,,
+"Essence normale : taxe de 1964, tarif propre depuis 1966",moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1967,,,1.65,92.71,37.245,,,
+"Essence normale : taxe de 1964, tarif propre depuis 1966",moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1968,,,1.65,94.98,36.355,,,
+"Essence normale : taxe de 1964, tarif propre depuis 1966",moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1969,,,2.3,98.94,48.648,,,
+"Essence normale : taxe de 1964, tarif propre depuis 1966",moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1970,,,2.3,100.0,48.132,,,
+Pétrole lampant : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1965,,,0.47,86.7,11.345,,,
+Gas-oil : taxe de 1964,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1965,,,0.46,86.7,11.103,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1971,,,1.378,106.0,27.205,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1972,,,1.378,108.0,26.702,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1973,,,1.378,113.1,25.497,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1974,,,4.1617,117.7,73.995,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1975,,,6.15,128.9,99.846,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1976,,,6.15,135.8,94.773,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1977,,,6.15,144.9,88.821,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1978,,,6.8775,153.0,94.07,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1979,,,7.12,165.9,89.814,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1980,,,7.12,180.7,82.458,,,
+Essence : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1981,,,9.75,197.5,103.311,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1971,,,0.036,106.0,0.711,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1972,,,0.036,108.0,0.698,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1973,,,0.036,113.1,0.666,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1974,,,0.036,117.7,0.64,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1975,,,0.036,128.9,0.584,,,
+Pétrole lampant : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1976,,,0.036,135.8,0.555,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1971,,,0.235,106.0,4.64,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1972,,,0.235,108.0,4.554,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1973,,,0.235,113.1,4.348,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1974,,,0.235,117.7,4.178,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1975,,,0.235,128.9,3.815,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1976,,,0.235,135.8,3.621,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1977,,,0.89,144.9,12.854,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1978,,,0.89,153.0,12.173,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1979,,,0.89,165.9,11.227,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1980,,,0.89,180.7,10.307,,,
+Gas-oil : taxe unique de compensation,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1981,,,2.18,197.5,23.099,,,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1977,,,0.235,144.9,3.394,,,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1978,,,0.235,153.0,3.214,,,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1979,,,0.235,165.9,2.964,,,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1980,,,0.235,180.7,2.722,,,
+Gas-oil des travaux agricoles et de la pêche : taxe unique,moyenne annuelle des tarifs en vigueur au premier jour de chaque mois (calcul),,1981,,,1.525,197.5,16.159,,,

@@ -1,0 +1,69 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : transport-transferts-par-entreprise
+# sources (citation) : @minfin-transferts-garanties
+# fiches : sources/minfin-transferts-transport.md
+# méthode/hypothèses : « INTERVENTIONS » N'EST PAS « COMPENSATION » : la colonne dépasse chaque année le poste « transport » (réseau ferroviaire rapide, météorologie, entretien du réseau ferré, apurements de dettes en 2017) ; rapprochement établi pour 2016 seulement, à 0,5 MD près. AUCUN RACCORD avec le soutien du transport public par société (crédits du budget du ministère du Transport, 2012-2017). Toutes les éditions sont gardées, sans préférer la dernière ; loi de finances et réalisations d'une même année diffèrent. Édition LF 2020 relue sur l'image : groupes de chiffres imprimés à l'envers, restaurés et prouvés par les sommes ; en-têtes déplacés dans ses tableaux de 2018 et 2019 (l'intitulé imprimé ne correspond pas toujours à la nature). Éditions arabes : chiffres contrôlés par les identités comptables (ligne et bloc), deux pages relues sur l'image. Écarts imprimés d'un millier de dinars déclarés. Les éditions LF 2021 et LF 2023 ne sont pas reprises.
+# note : Transferts du budget au réseau ferroviaire rapide de Tunis et au métro léger de Sfax, par nature, 2016-2024, en millions de dinars courants, puis le total en % du PIB et des dépenses de l'État hors service de la dette
+entite,libelle,annee,etat,nature,valeur_md,imprime,edition,document,page_pdf
+metro_sfax,Société du métro léger de Sfax,2016,réalisations,fonctionnement,0.125,125,LF2020,minfin-transferts-2020,76
+metro_sfax,Société du métro léger de Sfax,2016,réalisations,investissements,0.24,240,LF2020,minfin-transferts-2020,76
+metro_sfax,Société du métro léger de Sfax,2016,réalisations,remunerations,0.088,88,LF2020,minfin-transferts-2020,76
+metro_sfax,Société du métro léger de Sfax,2016,réalisations,total,0.453,453,LF2020,minfin-transferts-2020,76
+metro_sfax,Société du métro léger de Sfax,2017,réalisations,fonctionnement,0.32,320,LF2020,minfin-transferts-2020,92
+metro_sfax,Société du métro léger de Sfax,2017,réalisations,investissements,0.139,139,LF2020,minfin-transferts-2020,92
+metro_sfax,Société du métro léger de Sfax,2017,réalisations,remunerations,0.41,410,LF2020,minfin-transferts-2020,92
+metro_sfax,Société du métro léger de Sfax,2017,réalisations,total,0.869,869,LF2020,minfin-transferts-2020,92
+metro_sfax,Société du métro léger de Sfax,2018,réalisations,fonctionnement,0.304,304,LF2022,minfin-transferts-2022,66
+metro_sfax,Société du métro léger de Sfax,2018,réalisations,investissements,0.146,146,LF2022,minfin-transferts-2022,66
+metro_sfax,Société du métro léger de Sfax,2018,réalisations,remunerations,0.672,672,LF2022,minfin-transferts-2022,66
+metro_sfax,Société du métro léger de Sfax,2018,réalisations,total,1.122,1 122,LF2022,minfin-transferts-2022,66
+metro_sfax,Société du métro léger de Sfax,2019,réalisations,fonctionnement,0.285,285,LF2022,minfin-transferts-2022,75
+metro_sfax,Société du métro léger de Sfax,2019,réalisations,investissements,2.046,2 046,LF2022,minfin-transferts-2022,75
+metro_sfax,Société du métro léger de Sfax,2019,réalisations,remunerations,0.743,743,LF2022,minfin-transferts-2022,75
+metro_sfax,Société du métro léger de Sfax,2019,réalisations,total,3.074,3 074,LF2022,minfin-transferts-2022,75
+metro_sfax,Société du métro léger de Sfax,2020,réalisations,fonctionnement,0.341,341,LF2024,minfin-transferts-2024,71
+metro_sfax,Société du métro léger de Sfax,2020,réalisations,investissements,3.925,3 925,LF2024,minfin-transferts-2024,71
+metro_sfax,Société du métro léger de Sfax,2020,réalisations,remunerations,0.993,993,LF2024,minfin-transferts-2024,71
+metro_sfax,Société du métro léger de Sfax,2020,réalisations,total,5.259,5 259,LF2024,minfin-transferts-2024,71
+metro_sfax,Société du métro léger de Sfax,2021,réalisations,fonctionnement,0.3,300,LF2025,minfin-transferts-2025,76
+metro_sfax,Société du métro léger de Sfax,2021,réalisations,investissements,3.116,3 116,LF2025,minfin-transferts-2025,76
+metro_sfax,Société du métro léger de Sfax,2021,réalisations,remunerations,0.96,960,LF2025,minfin-transferts-2025,76
+metro_sfax,Société du métro léger de Sfax,2021,réalisations,total,4.376,4 376,LF2025,minfin-transferts-2025,76
+metro_sfax,Société du métro léger de Sfax,2022,réalisations,fonctionnement,0.243,243,LF2025,minfin-transferts-2025,86
+metro_sfax,Société du métro léger de Sfax,2022,réalisations,investissements,0.004,4,LF2025,minfin-transferts-2025,86
+metro_sfax,Société du métro léger de Sfax,2022,réalisations,remunerations,0.964,964,LF2025,minfin-transferts-2025,86
+metro_sfax,Société du métro léger de Sfax,2022,réalisations,total,1.211,1 211,LF2025,minfin-transferts-2025,86
+metro_sfax,Société du métro léger de Sfax,2023,réalisations,fonctionnement,0.182,182,LF2025,minfin-transferts-2025,98
+metro_sfax,Société du métro léger de Sfax,2023,réalisations,investissements,0.031,31,LF2025,minfin-transferts-2025,98
+metro_sfax,Société du métro léger de Sfax,2023,réalisations,remunerations,0.531,531,LF2025,minfin-transferts-2025,98
+metro_sfax,Société du métro léger de Sfax,2023,réalisations,total,0.744,744,LF2025,minfin-transferts-2025,98
+metro_sfax,Société du métro léger de Sfax,2024,loi de finances,fonctionnement,0.277,277,LF2025,minfin-transferts-2025,109
+metro_sfax,Société du métro léger de Sfax,2024,loi de finances,investissements,5.747,5 747,LF2025,minfin-transferts-2025,109
+metro_sfax,Société du métro léger de Sfax,2024,loi de finances,remunerations,1.065,1 065,LF2025,minfin-transferts-2025,109
+metro_sfax,Société du métro léger de Sfax,2024,loi de finances,total,7.089,7 089,LF2025,minfin-transferts-2025,109
+rfr,Société du réseau ferroviaire rapide de Tunis,2016,réalisations,interventions,12.0,12 000,LF2020,minfin-transferts-2020,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2016,réalisations,investissements,30.0,30 000,LF2020,minfin-transferts-2020,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2016,réalisations,total,42.0,42 000,LF2020,minfin-transferts-2020,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2017,réalisations,interventions,20.0,20 000,LF2020,minfin-transferts-2020,92
+rfr,Société du réseau ferroviaire rapide de Tunis,2017,réalisations,investissements,13.52,13 520,LF2020,minfin-transferts-2020,92
+rfr,Société du réseau ferroviaire rapide de Tunis,2017,réalisations,total,33.52,520 33,LF2020,minfin-transferts-2020,92
+rfr,Société du réseau ferroviaire rapide de Tunis,2018,réalisations,interventions,27.762,27 762,LF2022,minfin-transferts-2022,66
+rfr,Société du réseau ferroviaire rapide de Tunis,2018,réalisations,total,27.762,27 762,LF2022,minfin-transferts-2022,66
+rfr,Société du réseau ferroviaire rapide de Tunis,2019,réalisations,interventions,29.0,29 000,LF2022,minfin-transferts-2022,75
+rfr,Société du réseau ferroviaire rapide de Tunis,2019,réalisations,investissements,17.15,17 150,LF2022,minfin-transferts-2022,75
+rfr,Société du réseau ferroviaire rapide de Tunis,2019,réalisations,total,46.15,46 150,LF2022,minfin-transferts-2022,75
+rfr,Société du réseau ferroviaire rapide de Tunis,2020,réalisations,interventions,37.9,37 900,LF2024,minfin-transferts-2024,71
+rfr,Société du réseau ferroviaire rapide de Tunis,2020,réalisations,investissements,23.2,23 200,LF2024,minfin-transferts-2024,71
+rfr,Société du réseau ferroviaire rapide de Tunis,2020,réalisations,total,61.1,61 100,LF2024,minfin-transferts-2024,71
+rfr,Société du réseau ferroviaire rapide de Tunis,2021,réalisations,interventions,38.875,38 875,LF2025,minfin-transferts-2025,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2021,réalisations,investissements,22.352,22 352,LF2025,minfin-transferts-2025,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2021,réalisations,total,61.227,61 227,LF2025,minfin-transferts-2025,76
+rfr,Société du réseau ferroviaire rapide de Tunis,2022,réalisations,interventions,42.757,42 757,LF2025,minfin-transferts-2025,86
+rfr,Société du réseau ferroviaire rapide de Tunis,2022,réalisations,investissements,39.105,39 105,LF2025,minfin-transferts-2025,86
+rfr,Société du réseau ferroviaire rapide de Tunis,2022,réalisations,total,81.862,81 862,LF2025,minfin-transferts-2025,86
+rfr,Société du réseau ferroviaire rapide de Tunis,2023,réalisations,interventions,49.913,49 913,LF2025,minfin-transferts-2025,98
+rfr,Société du réseau ferroviaire rapide de Tunis,2023,réalisations,investissements,82.942,82 942,LF2025,minfin-transferts-2025,98
+rfr,Société du réseau ferroviaire rapide de Tunis,2023,réalisations,total,132.855,132 855,LF2025,minfin-transferts-2025,98
+rfr,Société du réseau ferroviaire rapide de Tunis,2024,loi de finances,interventions,60.0,60 000,LF2025,minfin-transferts-2025,109
+rfr,Société du réseau ferroviaire rapide de Tunis,2024,loi de finances,investissements,81.329,81 329,LF2025,minfin-transferts-2025,109
+rfr,Société du réseau ferroviaire rapide de Tunis,2024,loi de finances,total,141.329,141 329,LF2025,minfin-transferts-2025,109

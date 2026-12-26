@@ -1,0 +1,47 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : transport-abonnements-scolaires, ins-population-estimations
+# sources (citation) : @minfin-budget-transport-2013; @minfin-budget-transport-2014; @minfin-budget-transport-2015; @minfin-budget-transport-2016; @minfin-budget-transport-2017; @ins-cnat-2015; @ins-annuaire
+# fiches : sources/minfin-budget-transport.md, sources/ins-population-estimations.md
+# méthode/hypothèses : Deux segments qui ne se raccordent pas : éditions 2013 à 2016, puis édition 2017. L'année 2016 a deux valeurs, 565 649 et 433 032, sans explication de la source. Prévisions et chiffres de documents budgétaires, non un dénombrement constaté ; la source ne dit pas l'unité., TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE. LES ESTIMATIONS AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169 habitants) et n'ont pas été révisées ici : aucune estimation au 1er janvier 2025 ou révisée n'a été lue. DATE DE RÉFÉRENCE : 1er janvier pour les estimations ; non imprimée pour les Comptes de la nation — pour 2021, 2022 et 2023 la valeur des Comptes de la nation (éditions jusqu'à 2020-2024) égale, à 0,05 millier près, la moyenne des deux 1er janvier qui encadrent l'année, ce qui la situe au milieu de l'année ; c'est un constat arithmétique, pas une définition donnée par l'INS. RÉVISIONS : 2024 vaut 11 972,2 dans l'édition 2020-2024 et 11 958,9 dans l'édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de 10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3, 2008 de 10 326,6 à 10 328,9 ; l'édition 2015-2020 « base 2015 » porte 2019 à 11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions 2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou non lues). AVANT 2001 : la seule source lue est l'Annuaire statistique 1995-2001 (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation 2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation au milieu de l'année . Les séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l'ONU sont d'autres estimations, plus hautes d'environ 280 000 personnes. Le découpage par gouvernorat et par délégation des rapports n'est pas versé.
+# note : Le nombre d'abonnements scolaires par société de transport, 2012-2017, d'après les budgets du ministère du Transport : deux segments
+Année,État du chiffre,Édition du budget,Segment,Ligne,Abonnements scolaires,Abonnements scolaires (% de la population),Lecture tracée,Page
+2012,loi de finances,2013,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,14000,0.13,oui,10
+2012,loi de finances,2013,éditions 2013 à 2016,Sociétés régionales de transport,290565,2.694,oui,10
+2012,loi de finances,2013,éditions 2013 à 2016,Total,453512,4.205,oui,10
+2012,loi de finances,2013,éditions 2013 à 2016,Société des transports de Tunis,148947,1.381,oui,10
+2013,prévisions,2013,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,16000,0.147,non,10
+2013,prévisions,2013,éditions 2013 à 2016,Sociétés régionales de transport,366665,3.365,non,10
+2013,prévisions,2013,éditions 2013 à 2016,Total,534586,4.907,non,10
+2013,prévisions,2013,éditions 2013 à 2016,Société des transports de Tunis,151921,1.394,non,10
+2013,loi de finances,2014,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,16000,0.147,oui,19
+2013,loi de finances,2014,éditions 2013 à 2016,Sociétés régionales de transport,366665,3.365,oui,19
+2013,loi de finances,2014,éditions 2013 à 2016,Total,534586,4.907,oui,19
+2013,loi de finances,2014,éditions 2013 à 2016,Société des transports de Tunis,151921,1.394,oui,19
+2014,prévisions,2014,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,23500,0.213,non,19
+2014,prévisions,2014,éditions 2013 à 2016,Sociétés régionales de transport,348744,3.167,non,19
+2014,prévisions,2014,éditions 2013 à 2016,Total,528946,4.803,non,19
+2014,prévisions,2014,éditions 2013 à 2016,Société des transports de Tunis,156702,1.423,non,19
+2014,loi de finances complémentaire,2015,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,13000,0.118,oui,18
+2014,loi de finances complémentaire,2015,éditions 2013 à 2016,Sociétés régionales de transport,348744,3.167,oui,18
+2014,loi de finances complémentaire,2015,éditions 2013 à 2016,Total,555444,5.044,oui,18
+2014,loi de finances complémentaire,2015,éditions 2013 à 2016,Société des transports de Tunis,193700,1.759,oui,18
+2015,prévisions,2015,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,13000,0.116,non,18
+2015,prévisions,2015,éditions 2013 à 2016,Sociétés régionales de transport,338288,3.031,non,18
+2015,prévisions,2015,éditions 2013 à 2016,Total,556564,4.986,non,18
+2015,prévisions,2015,éditions 2013 à 2016,Société des transports de Tunis,205276,1.839,non,18
+2015,loi de finances complémentaire,2016,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,13000,0.116,oui,18
+2015,loi de finances complémentaire,2016,éditions 2013 à 2016,Sociétés régionales de transport,338288,3.031,oui,18
+2015,loi de finances complémentaire,2016,éditions 2013 à 2016,Total,556564,4.986,oui,18
+2015,loi de finances complémentaire,2016,éditions 2013 à 2016,Société des transports de Tunis,205276,1.839,oui,18
+2016,prévisions,2016,éditions 2013 à 2016,Société nationale des chemins de fer tunisiens,13390,0.118,oui,18
+2016,prévisions,2016,éditions 2013 à 2016,Sociétés régionales de transport,342912,3.033,oui,18
+2016,prévisions,2016,éditions 2013 à 2016,Total,565649,5.004,oui,18
+2016,prévisions,2016,éditions 2013 à 2016,Société des transports de Tunis,209347,1.852,oui,18
+2016,loi de finances,2017,édition 2017,Société nationale des chemins de fer tunisiens,11739,0.104,oui,17
+2016,loi de finances,2017,édition 2017,Sociétés régionales de transport,326428,2.888,oui,17
+2016,loi de finances,2017,édition 2017,Total,433032,3.831,oui,17
+2016,loi de finances,2017,édition 2017,Société des transports de Tunis,94865,0.839,oui,17
+2017,prévisions,2017,édition 2017,Société nationale des chemins de fer tunisiens,11978,0.105,oui,17
+2017,prévisions,2017,édition 2017,Sociétés régionales de transport,333501,2.916,oui,17
+2017,prévisions,2017,édition 2017,Total,441679,3.863,oui,17
+2017,prévisions,2017,édition 2017,Société des transports de Tunis,96200,0.841,oui,17

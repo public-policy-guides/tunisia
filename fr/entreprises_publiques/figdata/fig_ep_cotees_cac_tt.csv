@@ -1,0 +1,20 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-13
+# séries (tunisia_data) : opinions-cac
+# sources (citation) : @es-tt-2009
+# fiches : 
+# méthode/hypothèses : Le thème d'un motif est un classement fixé dans le relevé (colonne themes), non un jugement du rapport ; un exercice sans rapport lu n'a pas de case. Le délai de publication est celui de la mise en ligne sur la Bourse, non celui de l'assemblée.
+# note : Les réserves des commissaires aux comptes sur les comptes individuels de Tunisie Telecom, par thème et par exercice, et leur nombre, d'après le document de référence de 2010. Source : [@es-tt-2009, p. 16-17 ; @es-tt-2009, p. 19 ; @es-tt-2009, p. 210]
+groupe,exercice,opinion,rang,motif,page_pdf,source,themes
+TT,2007,avec réserves,1,"immobilisations en cours reclassées d'après des fichiers hors comptabilité, faute de comptabilité analytique des investissements ; inventaire physique des immobilisations non achevé",16,es-tt-2009,immobilisations
+TT,2007,avec réserves,2,rattachement des charges à la période : procédures de prise en compte des factures fournisseurs insuffisantes,16,es-tt-2009,tt_charges
+TT,2007,avec réserves,3,situation juridique et comptable des immeubles apportés à la création de la société non entièrement régularisée,16,es-tt-2009,tt_immeubles
+TT,2007,avec réserves,4,"pas de comptabilité auxiliaire des clients : 49,8 MD d'encaissements non identifiés, provisions de 336,2 MD établies sur des situations hors comptabilité",17,es-tt-2009,tt_clients
+TT,2007,avec réserves,5,"avances sur consommation (23,6 MD) et redevances perçues d'avance (17,9 MD) sans situation détaillée par abonné",17,es-tt-2009,tt_passifs_abonnes
+TT,2007,avec réserves,6,"aucune réponse de confirmation de soldes des fournisseurs, avocats, banques, assurances et opérateurs",17,es-tt-2009,tt_confirmations
+TT,2007,avec réserves,7,chiffre d'affaires prépayé passé à la méthode de la consommation : ajustement préalable de 11 MD dans l'attente de l'impact définitif,17,es-tt-2009,tt_prepaye
+TT,2008,avec réserves,1,situation juridique et comptable des immeubles apportés à la création de la société non entièrement régularisée,19,es-tt-2009,tt_immeubles
+TT,2008,avec réserves,2,"pas de comptabilité auxiliaire des clients : 52,5 MD d'encaissements non identifiés, fiabilité des provisions non assurée",19,es-tt-2009,tt_clients
+TT,2008,avec réserves,3,"avances sur consommation (23,6 MD) sans situation détaillée par abonné",19,es-tt-2009,tt_passifs_abonnes
+TT,2008,avec réserves,4,chiffre d'affaires prépayé passé à la méthode de la consommation : ajustement préalable de 22 MD dans l'attente de l'impact définitif,19,es-tt-2009,tt_prepaye
+TT,2008,avec réserves,5,"aucune réponse de confirmation de soldes des fournisseurs, avocats, assurances et opérateurs",19,es-tt-2009,tt_confirmations
+TT,2009,avec réserves,1,situation juridique et comptable des immeubles apportés à la création de la société non entièrement régularisée,210,es-tt-2009,tt_immeubles

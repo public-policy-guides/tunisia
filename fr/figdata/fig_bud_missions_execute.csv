@@ -1,0 +1,146 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : budget-missions-execute, denominateurs-depenses-etat-pib
+# sources (citation) : @gbo-rap-missions; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Les crédits exécutés par mission, tirés des rapports annuels de performance, en millions de dinars, en % des dépenses de l'État et du PIB, 2016-2023
+annee,mission,paye_MDT,engage_MDT,regime,taux_execution_imprime_pct,note
+2018,affaires-etrangeres,236.1,,paiements seuls,111.7,CP seulement (ancienne nomenclature) ; dépassement des crédits (prévu 211 324)
+2019,affaires-etrangeres,249.8,,paiements seuls,98.8,version FR ; CP seulement ; prévu LFC 252 798
+2020,affaires-etrangeres,311.9,314.7,LOB 2019 (hors ressources propres),115/115,"prévu 273 513 (eng.) / 270 543 (paie.) ; dépassement couvert par crédits complémentaires (change, contributions) ; concordant avec version FR 2022-03 p.7"
+2022,affaires-etrangeres,306.5,306.3,LOB 2019 (hors ressources propres),102.83/103.04,prévu 297 860 / 297 460 ; concordant version FR 2024-06 p.6-7
+2023,affaires-etrangeres,323.2,322.3,LOB 2019 (hors ressources propres),97.60/97.64,prévu 330 250 / 331 000
+2017,affaires-religieuses,107.6,,paiements seuls,99.41,CP seulement ; prévu LFC 108 196
+2018,affaires-religieuses,123.2,,paiements seuls,99.77,CP seulement ; prévu LFC 123 535
+2019,affaires-religieuses,125.6,,paiements seuls,99.20,version FR ; CP seulement ; total du tableau par programmes (prévu actualisé 126 650)
+2020,affaires-religieuses,145.3,147.3,LOB 2019 (hors ressources propres),"99,70","« MAR » = Affaires religieuses, pas agriculture ; taux engagé 98,39 % (prévisions LFC 149 745 / 146 127) ; version FR : 2021-10_RAP 2020 MAR.pdf (p. 8-9)."
+2021,affaires-religieuses,158.1,160.0,LOB 2019 (hors ressources propres),"97,13","RAP 2021 (indexé LF2022) ; taux engagé 96,67 %."
+2022,affaires-religieuses,164.3,166.8,LOB 2019 (hors ressources propres),"95,66","Taux engagé 96,51 % ; tableau par programmes (p. 7) : 166 782 / 164 267 (écart de 2)."
+2023,affaires-religieuses,177.8,177.8,LOB 2019 (hors ressources propres),99.51/98.72,prévu 178 645 / 180 140
+2018,affaires-sociales,1721.3,,paiements seuls,"99,89",Unité réelle : dinar (1 721 281 300 DT) malgré l'en-tête « بحساب الألف دينار » ; paiements seuls ; prévu LFC 1 723 192 000 DT.
+2019,affaires-sociales,1777.1,,paiements seuls,99.81,CP seulement ; tableau en dinars (1 777 076 332 DT) converti en milliers ; prévu LFC 1 780 508
+2020,affaires-sociales,2677.9,2683.3,LOB 2019 (hors ressources propres),99.80/100.74,fichier à police corrompue (texte arabe illisible) mais colonnes numériques arithmétiquement cohérentes ; prévu 2 688 447 / 2 658 094 ; pic COVID (aides exceptionnelles)
+2021,affaires-sociales,2234.9,2240.2,LOB 2019 (hors ressources propres),100.88/100.73,prévu LFC 2 220 667 / 2 218 752 ; dépassement lié à 85 MDT complémentaires CNRPS (note du RAP)
+2022,affaires-sociales,2113.1,2117.9,LOB 2019 (hors ressources propres),"95,40","Taux engagé 95,62 % ; réalisés vérifiés par somme des natures ; chiffres des PRÉVISIONS corrompus à l'extraction (glyphes) — prévu paiement ≈ 2 214 903 أد d'après le récit p. 9, à confirmer sur l'image."
+2023,affaires-sociales,2530.2,2587.6,LOB 2019 (hors ressources propres),"97,12","Taux engagé 99,65 % ; prévu LFR 2 596 800 تعهد / 2 605 300 دفع."
+2017,agriculture,1358.5,,paiements seuls,"101,13","Ancienne nomenclature (paiements seuls, إع الدفع) ; total imprimé 1 358 489,8 أد (المجموع العام, p. imprimée 12)."
+2018,agriculture,1351.9,,paiements seuls,"96,4",Ancienne nomenclature (paiements seuls) ; réalisé vs ق.م.ت 1 402 096 أد.
+2020,agriculture,1971.4,2559.1,LOB 2019 (hors ressources propres),"112,0","Engagé pris au tableau 2 (par programmes, 94,7 %) ; le tableau 1 (p. 9) imprime un engagé = prévu 2 702 891 (100 %), incohérent. Version FR (ministeres-tutelle/agriculture/2021-12_RAP2020_MARHP.pdf, p. 11-12) identique. Taux paiement imprimé 112,0 % (LFC)."
+2022,agriculture,1890.3,1352.2,LOB 2019 (hors ressources propres),"103,83",Taux engagé imprimé 55 % ; دون اعتبار الموارد الذاتية.
+2023,agriculture,1900.9,2749.2,LOB 2019 (hors ressources propres),97,Taux engagé imprimé 94 % ; دون اعتبار الموارد الذاتية.
+2017,commerce,1562.0,,paiements seuls,"99,5",Unité du tableau : dinar ; total réalisé 1 561 999 600 DT (إع الدفع seulement).
+2018,commerce,1836.1,,paiements seuls,"99,8",Unité : dinar (1 836 117 421 DT) ; paiements seuls ; police dégradée mais chiffres lisibles.
+2019,commerce,1956.4,,paiements seuls,"100,17","Unité : dinar (1 956 426 887 DT) ; vérifié dans la trad. FR (2021-11_RAP 2019 CommerceFR.pdf, p. 13-14)."
+2020,commerce,2560.1,2560.5,LOB 2019 (hors ressources propres),"105,80","Taux engagé imprimé 105,84 % ; unité mille dinars ; prévisions LFR 2 420 926 / 2 419 707."
+2021,commerce,2299.4,2299.0,LOB 2019 (hors ressources propres),"95,44","Taux engagé 95,45 % ; version AR (2022-08_RAP 2021 version finale COMMERCE.pdf, p. 7-8) identique ; retenue l'édition la plus récente (mars 2023)."
+2022,commerce,3915.4,3916.1,LOB 2019 (hors ressources propres),"98,5","Taux engagé 98,4 % (tableau 1) ; le tableau 2 (p. 6) imprime 89.4 pour l'engagé, coquille probable de 98,4."
+2023,commerce,3934.3,3939.7,LOB 2019 (hors ressources propres),99,"Taux engagé 99,2 %."
+2018,culture,273.2,,paiements seuls,103.28,"CP seulement ; texte PDF à chiffres brouillés, valeurs reconstituées d'après la p. 7 et validées par arithmétique (prévu LFC 264 505, écart +8 679)"
+2019,culture,319.1,,paiements seuls,106,version FR ; CP seulement ; prévu 300 146 ; tableau détaillé p.15
+2020,culture,351.6,414.2,LOB 2019 (hors ressources propres),72/103,y compris subvention du fonds (7 000) ; prévu LFC 578 966 / 341 000 ; concordant version FR 2022-02 p.6
+2021,culture,354.1,376.2,LOB 2019 (hors ressources propres),43.25/98.6,"hors fonds (7 000) ; texte PDF corrompu, valeurs lues sur l'image de la p.8 (tableau 2) ; ligne engagements incohérente dans la source (montant -204 647 et taux 43,25 % ne collent pas avec 376 182/355 100) ; paiements cohérents (357 853 - 3 761)"
+2022,culture,331.7,354.3,LOB 2019 (hors ressources propres),93.7/97.5,"hors fonds (7 000) ; prévu LFC 378 289 / 347 208 ; taux paiements imprimé 97,5 % ≠ calculé 95,5 % (non élucidé)"
+2017,domaines-etat,62.6,,paiements seuls,"96,67","Paiements seuls ; 62 576,918 أد."
+2018,domaines-etat,64.9,,paiements seuls,"101,00","Paiements seuls ; 64 948,765 أد."
+2019,domaines-etat,70.9,,paiements seuls,"101,72","Paiements seuls ; 70 918,400 أد ; texte extrait avec lettres dégradées, chiffres fiables (tableau 1 p. 16)."
+2020,domaines-etat,77.8,80.1,LOB 2019 (hors ressources propres),"106,04","Taux engagé 106,40 % ; 80 120,003 / 77 783,144 أد ; traduction FR (l'original AR 2020 n'est pas dans le lot)."
+2021,domaines-etat,78.9,78.6,LOB 2019 (hors ressources propres),"101,83","Taux engagé 99,60 %."
+2022,domaines-etat,87.1,86.6,LOB 2019 (hors ressources propres),111,Taux engagé 110 % ; doublon identique 2023-06_RAP DOMAINES 2022NV(1).pdf.
+2023,domaines-etat,93.5,100.9,LOB 2019 (hors ressources propres),112,"Taux engagé 122 % ; 100 896,562 / 93 517,199 أد ; année de gestion 2023 (nom de fichier trompeur, indexé LF2024)."
+2021,economie-planification,724.0,723.1,LOB 2019 (hors ressources propres),"81,3","Taux engagé 81,2 % ; prévu 890 300 أد — cohérent avec la ligne « sous-ensemble Développement, investissement et coopération internationale » (890,3 MD) de budget-missions-vote.csv 2021. Seul RAP de la mission dans le lot."
+2018,education,4945.2,,paiements seuls,97.1,"CP seulement ; texte PDF corrompu, valeurs lues sur l'image de la p.6 ; prévu LFC 5 092 892, écart -147 675 ; taux imprimé illisible (« 159 »), 97,1 % calculé ; le RAP cite aussi le réalisé 2017 : 5 162 251"
+2019,education,5699.0,,paiements seuls,99.9,version FR ; CP seulement ; prévu LFC 5 702 083
+2020,education,6452.0,6675.8,LOB 2019 (hors ressources propres),90.23/99.68,version FR ; prévu LFC 7 398 936 / 6 472 817 ; concordant version AR 2021-09 p.7
+2021,education,6715.6,6758.7,LOB 2019 (hors ressources propres),95.75/99.88,"sonde du ticket ; crédits LFC de la phrase (7 071 956 eng. / 8 462 873 paie.) incohérents entre versions (la version 2022-08 dit 6 781 643 paie.) ; taux imprimés douteux (calculés : 95,6 % eng.) ; réalisé identique dans les deux versions AR"
+2022,education,6840.4,7029.4,LOB 2019 (hors ressources propres),98.48/99.23,"tableau par programmes (المجموع العام) ; prévu LFC 7 137 396,8 / 6 892 816,8"
+2023,education,7028.7,7151.8,LOB 2019 (hors ressources propres),92.06/93.09,prévu LFC 7 768 600 / 7 550 000
+2017,emploi-formation,636.2,,paiements seuls,99.8,CP seulement ; prévu LFC 637 496 (y c. fonds du trésor 316 989)
+2018,emploi-formation,699.0,,paiements seuls,98.2,CP seulement ; prévu LFC 712 008 (y c. fonds du trésor 364 314)
+2019,emploi-formation,869.9,,paiements seuls,94,"version FR ; CP seulement ; prévu LFC 927 678,3 (y c. fonds spéciaux du trésor 499 544,5)"
+2020,emploi-formation,991.9,1008.5,LOB 2019 (hors ressources propres),98.19/96.57,"prévu LFC 1 027 034,99 (eng. = paie.)"
+2021,emploi-formation,842.2,852.0,LOB 2019 (hors ressources propres),87.53/86.53,"prévu LFC 973 350,2 ; tableau p.8"
+2022,emploi-formation,825.0,824.8,LOB 2019 (hors ressources propres),86.51/86.54,"prévu LFC 953 339,1"
+2023,emploi-formation,840.9,840.9,LOB 2019 (hors ressources propres),83.57/83.57,prévu LFC 1 006 267 ; engagements = paiements dans la source
+2017,energie-mines,1589.8,,paiements seuls,"99,5","Mission énergie, mines et énergies renouvelables 2017 ; paiements seuls ; inclut compensation hydrocarbures (تدخل عمومي 1 550 204)."
+2018,enseignement-superieur,1487.0,,paiements seuls,99.21,CP seulement ; prévu 1 498 828
+2019,enseignement-superieur,1644.7,,paiements seuls,97.65,CP seulement ; prévu 1 684 200 ; tableau par programmes p.15
+2020,enseignement-superieur,1789.1,1999.5,LOB 2019 (hors ressources propres),66.41/101.50,"prévu LFC 3 010 634 / 1 762 591 ; concordant version FR 2022-01 p.8 ; ATTENTION : l'autre fichier AR (2021-09_RAP 2020 MESRS.pdf, p.7) présente comme « mission » le seul programme enseignement supérieur (1 320 232 / 1 203 457) — ne pas l'utiliser"
+2021,enseignement-superieur,1867.6,1972.3,LOB 2019 (hors ressources propres),91.30/99.65,prévu LFC 2 160 210 / 1 874 268
+2022,enseignement-superieur,1910.8,1926.4,LOB 2019 (hors ressources propres),96.50/98.82,prévu LFC 1 996 312 / 1 933 584
+2023,enseignement-superieur,2061.6,2148.7,LOB 2019 (hors ressources propres),96.62/95.76,"tableau 2 (par programmes), cohérent avec le texte et la somme des programmes ; les totaux du tableau 1 de la même page sont des transpositions de chiffres erronées (2 748 148 / 2 615 061) ; prévu 2 223 994 / 2 153 000"
+2017,environnement,700.6,,paiements seuls,"97,7",Mission = Affaires locales ET environnement ; paiements seuls ; hors صناديق الخزينة (ligne vide au tableau).
+2018,environnement,978.1,,paiements seuls,"110,22",Mission = Affaires locales et environnement ; paiements seuls ; inclut صناديق الخزينة (160 720 réalisés) ; pas de LFC.
+2019,environnement,1101.7,,paiements seuls,109,"Mission = Affaires locales et environnement ; total 1 101 705,9 أد (fonds du Trésor inclus : 180 352) ; le récit p. 9 imprime par erreur « 1001.705 » ; original AR du lot (2021-04_RAP  2019 environnement et affaires locales.pdf) à extraction illisible (police corrompue)."
+2020,environnement,916.8,922.1,LOB 2019 (hors ressources propres),"108,59","Mission = Affaires locales et environnement ; taux engagé 109,21 % ; original AR du lot (2021-10_RAP 2020 ENVIRONNEMENT .pdf) à police corrompue, chiffres non vérifiables en AR."
+2021,environnement,383.0,383.1,LOB 2019 (hors ressources propres),124,Mission البيئة seule désormais ; taux engagé 123 % ; prévisions LFC 311 303 / 308 565 ; version FR 2023-03_RAP2021 Fr environnement.pdf concordante.
+2022,environnement,350.9,353.6,LOB 2019 (hors ressources propres),"100,25","Taux engagé 101,12 %."
+2023,environnement,302.1,302.2,LOB 2019 (hors ressources propres),"81,31","Unité : dinar (302 193 050,928 / 302 140 021,230 DT) ; total « دون اعتبار حسابات الخزينة » ; tableau séparé p. 11 pour les fonds du Trésor (réalisé 93 452 تعهد / 93 166 دفع en milliers) ; taux engagé 81,20 %."
+2018,equipement,1440.8,,paiements seuls,90,"Paiements seuls ; tableau par programmes (p. 12) donne 1 429 055 (écart 11 724 non expliqué) ; police partiellement corrompue, chiffres lisibles."
+2019,equipement,1262.5,,paiements seuls,105,Paiements seuls ; fonds du Trésor inclus (58 268) ; original AR du lot : 2022-06_RAP 2019 MEH2206 .pdf.
+2020,equipement,1609.7,3793.7,LOB 2019 (hors ressources propres),"98,51","Taux engagé 42,80 % (3 793 694,44 sur prévu 8 863 533,50) ; paiement 1 609 715,80 أد."
+2021,equipement,1446.9,1994.6,LOB 2019 (hors ressources propres),"88,49","Taux engagé 142,21 % ; 1 994 567,21 / 1 446 887,31 أد."
+2022,equipement,1423.5,2747.8,LOB 2019 (hors ressources propres),"91,4","Taux engagé 186,7 %."
+2023,equipement,1603.1,2189.7,LOB 2019 (hors ressources propres),85,Taux engagé 126 %.
+2019,femme-famille,164.0,,paiements seuls,94,CP seulement ; prévu LFC 175 219 ; colonne « montant disponible » du tableau illisible mais totaux cohérents
+2020,femme-famille,169.2,220.1,LOB 2019 (hors ressources propres),85/91,"prévu LFC 257 647 / 185 379 ; le texte p.10 cite 169 720, le tableau 169 200 (écart non élucidé, tableau arithmétiquement cohérent)"
+2021,femme-famille,198.8,215.8,LOB 2019 (hors ressources propres),98/98,prévu LFC 220 136 / 202 781
+2022,femme-famille,191.5,215.7,LOB 2019 (hors ressources propres),96/94,prévu LFC 225 574 / 204 718
+2023,femme-famille,218.7,236.8,LOB 2019 (hors ressources propres),95/92,prévu LFC 249 238 / 239 000 ; en-têtes d'années illisibles (police) mais colonnes arithmétiquement cohérentes
+2016,finances,681.7,,paiements seuls,81,"Hors période 2017-2023, relevé en bonus ; paiements seuls ; le tableau par programmes (p. 11) imprime 83.8 % — deux taux imprimés divergents."
+2017,finances,745.7,,paiements seuls,"98,2",Paiements seuls ; copie identique : 2021-03_RAP_2017_Finances.pdf (total p. 8-10).
+2018,finances,787.9,,paiements seuls,107,Paiements seuls ; dépassement dû aux dépenses de développement (135 %).
+2019,finances,867.9,,paiements seuls,"103,9",Paiements seuls ; trad. FR : ministeres-tutelle/finances-dgppp/2021-11_Rap_2019_FinancesFR.pdf.
+2020,finances,1120.1,1192.1,LOB 2019 (hors ressources propres),"102,47","Taux engagé 99,67 % ; traduction FR ; tableau par programmes (p. 11) : colonnes montant/taux partiellement incohérentes (112 %), total identique."
+2021,finances,1144.7,1168.0,LOB 2019 (hors ressources propres),97,Taux engagé 90 % ; version FR juillet 2023 (ministeres-tutelle/finances-dgppp/2023-07_RAP_2021_ministère_des_finances.pdf) concordante.
+2022,finances,1014.9,1019.0,LOB 2019 (hors ressources propres),92,Taux engagé 97 %.
+2023,finances,1158.4,1139.5,LOB 2019 (hors ressources propres),98,"Taux engagé 103 % ; extraction aux lettres dégradées, chiffres fiables ; paiement réalisé > engagé (opérations financières 15 238 non prévues)."
+2017,industrie,151.3,,paiements seuls,"90,28",Mission scindée en 2017 : industrie et PME seulement ; paiements = اعتمادات مأمور بصرفها ; prévu = crédits répartis 167 550.
+2018,industrie,199.1,,paiements seuls,103,"Ligne « وزارة الصناعة... (جزء الصناعة) » ; tableau RTL aux colonnes mal ordonnées à l'extraction : paiement réalisé 199 052 fiable (taux 1,03 imprimé), engagé probable 259 874 (اعتمادات متعهد بها) non retenu faute de certitude."
+2019,industrie,178.4,,paiements seuls,"90,18","Paiements seuls ; original AR : ministeres-tutelle/energie-industrie-commerce/gbo/2021-03_RAP2019 INDUSTRIE.pdf (p. 10-14, mêmes montants)."
+2020,industrie-energie,1891.8,1896.0,LOB 2019 (hors ressources propres),"97,3","Mission fusionnée صناعة وطاقة ومناجم ; taux engagé 97,4 % ; y compris دعم المحروقات ; tableau par programmes imprime 1 896 204 en engagé (écart 217) ; sans compensation : 426 204 أد (89,3 %). Version FR : 2022-02_RAP2020 Industrie Énergie et Mines.pdf."
+2021,industrie-energie,3464.0,3578.1,LOB 2019 (hors ressources propres),96,"Fichier mal classé (dossier environnement, indexé LF2023) : RAP 2021 de la mission الصناعة والمناجم والطاقة ; y compris دعم المحروقات ; taux engagé 99 % ; tableau 1 (p. 7) corrompu à l'extraction (total nature 1 877 632 incohérent), total retenu au tableau 2 par programmes."
+2022,industrie-energie,7248.8,7249.1,LOB 2019 (hors ressources propres),89,Fichier mal classé (dossier environnement) ; taux engagé 89 % ; y compris دعم المحروقات (تدخلات 7 206 858) ; version FR : 2024-06_RAP FR-2022-MIME- 141123.pdf.
+2023,industrie-energie,7183.5,7184.6,LOB 2019 (hors ressources propres),"97,97","Année de gestion 2023 (indexé LF2024) ; taux engagé 97,95 % ; y compris دعم ; sans compensation : 154 563 تعهد / 153 491 دفع (50,70 / 50,79 %)."
+2018,jeunesse-sport,633.1,,paiements seuls,95.3,"CP seulement ; prévu LFC 663 839 (la cellule « prévu » du tableau nature porte 633 839, coquille probable) ; le tableau par programmes p.10 donne un total divergent (571 796, 86,1 %) — incohérence interne du RAP"
+2019,jeunesse-sport,662.4,,paiements seuls,102.68,CP seulement ; prévu LFC 645 164 ; dépassement (crédits additionnels)
+2020,jeunesse-sport,750.5,942.0,LOB 2019 (hors ressources propres),76.83/93.46,prévu LFC 1 226 065 / 802 977 ; le tableau par programmes p.11 donne un total engagements divergent (919 173 / 1 204 666) — incohérence interne du RAP
+2021,jeunesse-sport,752.8,789.2,LOB 2019 (hors ressources propres),91/97,"prévu LFC 866 633 / 780 000 ; en-têtes de colonnes marqués « 2020 » par erreur, titres de tableaux « لسنة 2021 » ; p.7 taux paiements 96,51 % (variante)"
+2022,jeunesse-sport,718.7,778.0,LOB 2019 (hors ressources propres),92.02/93.23,"prévu LFC 845 016 / 770 792 (p.6, cohérent) ; le tableau p.7 porte un prévu paiements 790 792 et un taux 90,9 % divergents"
+2023,jeunesse-sport,782.1,782.6,LOB 2019 (hors ressources propres),91/95,prévu LFC 867 200 / 826 030 ; ligne engagements : écart arithmétique de 10 000 (867 200 - 74 570 = 792 630 ≠ 782 630 imprimé) ; titre du tableau « لسنة 2022 » erroné (données 2023)
+2017,justice,531.8,,paiements seuls,98.11,CP seulement ; prévu 542 054 ; tableau par programmes p.12 : 531 817 (écart 19)
+2018,justice,588.4,,paiements seuls,99.4,"CP seulement ; tableaux en images, valeurs lues sur l'image de la p.12 ; prévu 591 578"
+2019,justice,673.3,,paiements seuls,98.73,CP seulement ; prévu LFC 681 938
+2020,justice,740.0,790.7,LOB 2019 (hors ressources propres),60.81/99.23,"prévu LFC 1 300 262 / 745 782 ; faible taux d'engagement lié aux crédits d'investissement reportés (17,56 %)"
+2021,justice,797.6,794.0,LOB 2019 (hors ressources propres),99.76/99.51,prévu LFC 795 910 / 801 505
+2022,justice,840.0,821.9,LOB 2019 (hors ressources propres),99.21/98.52,prévu LFC 828 420 / 852 670
+2023,justice,898.8,896.9,LOB 2019 (hors ressources propres),98.46/97.51,prévu LFC 910 985 / 921 715
+2020,presidence-gouvernement,224.6,,LOB 2019 (hors ressources propres),97.42,"paiements du tableau par nature (hors ressources propres), prévu LFC 230 527,333 ; engagements non retenus : totaux incohérents entre tableaux (49 414 par nature / 90 641 par programmes) ; le tableau par programmes donne paiements 225 531,7 (98 %) ; concordant version FR 2022-03 p.10-11"
+2021,presidence-gouvernement,233.2,235.2,LOB 2019 (hors ressources propres),99/98,version FR ; prévu 238 586 / 237 449
+2022,presidence-gouvernement,233.1,232.8,LOB 2019 (hors ressources propres),96.25/95.87,prévu 241 814 / 243 119 ; y compris fonds de participation (note du RAP)
+2023,presidence-gouvernement,241.8,241.7,LOB 2019 (hors ressources propres),93.84/92.88,prévu 257 579 / 260 341 ; y compris fonds de participation
+2017,sante,2533.2,,paiements seuls,,"Total « باعتبار الموارد الذاتية للمؤسسات » (convention différente des autres missions) ; paiements seuls ; écart imprimé +2,3 % vs prévisions."
+2018,sante,2675.9,,paiements seuls,,"Y compris ressources propres des établissements ; paiements seuls ; écart imprimé +1,2 %."
+2019,sante,2240.0,,paiements seuls,,"Hors ressources propres ; écart imprimé -0,4 % (prévu LFC 2 249 449) ; original AR du lot (2021-03_RAP Mission santé 2019.pdf) à police corrompue illisible."
+2020,sante,2858.4,3113.5,LOB 2019 (hors ressources propres),"98,9","Taux engagé 89,3 % ; hors ressources propres ; version AR du lot (sante/2021-10_التقرير السنوي للأداء لمهمة الصحة1012 12021.pdf, p. 7-8) identique."
+2021,sante,3400.6,3433.8,LOB 2019 (hors ressources propres),"87,9","Taux engagé 81,8 % ; hors ressources propres ; réédition FR déc. 2022/mars 2023 (ministeres-tutelle/sante/2023-03_RAP_santé_2021VF_2023_30.pdf, p. 9-10) : mêmes réalisés ; prévision engagée 4 199 131 (tableau nature FR) vs 4 204 063 (AR), réalisés identiques."
+2022,sante,3054.3,3142.0,LOB 2019 (hors ressources propres),97,"Taux engagé 88,4 % ; hors ressources propres."
+2023,sante,3512.4,3639.8,LOB 2019 (hors ressources propres),"96,0","Taux engagé 100,0 % ; hors ressources propres ; tableau par programmes (p. 9) imprime 3 639 607 / 3 514 406 — micro-écarts internes."
+2017,tic,108.4,,paiements seuls,101,"Pas de tableau mission : récit seulement (prévu 107 142, réalisé 108 409 أد) ; paiements seuls."
+2018,tic,122.5,,paiements seuls,"102,00","122 532,681 أد ; fonds du Trésor inclus (100 615) ; paiements seuls."
+2019,tic,122.2,,paiements seuls,"100,89",Paiements seuls ; fonds de trésorerie inclus (98 818) ; original AR du lot : 2021-03_RAP 2019 MTCTD.pdf.
+2020,tic,157.7,160.9,LOB 2019 (hors ressources propres),118,Taux engagé 103 % ; pas d'édition AR dans le lot.
+2021,tic,114.1,112.9,LOB 2019 (hors ressources propres),74,Taux engagé 63 % ; pas d'édition AR dans le lot.
+2022,tic,140.3,171.7,LOB 2019 (hors ressources propres),87,Taux engagé 47 % (investissements fonds du Trésor non exécutés).
+2023,tic,155.6,253.3,LOB 2019 (hors ressources propres),94,Taux engagé 76 %.
+2018,tourisme,146.4,,paiements seuls,95.25,"CP seulement ; tableau en dinars converti en milliers ; prévu LFC 153 727,806 (y c. fonds du trésor)"
+2019,tourisme,142.3,,paiements seuls,95.73,"CP seulement ; prévu LFC 148 652,351"
+2020,tourisme,110.7,110.7,LOB 2019 (hors ressources propres),70.25/70.25,prévu LFC 157 582 ; lignes engagements et paiements identiques au total dans la source (douteux pour les engagements) ; non-versement de subventions ONTT/ONAT (COVID)
+2021,tourisme,104.7,104.8,LOB 2019 (hors ressources propres),65.47/65.41,"prévu LFC 160 004 ; faible exécution des interventions (21 %) et fonds du trésor (43,8 %)"
+2022,tourisme,113.0,113.0,LOB 2019 (hors ressources propres),77.58/77.56,prévu LFC 145 700 ; concordant avec 2023-06_RAP 216TOURISME.pdf
+2023,tourisme,107.0,107.0,LOB 2019 (hors ressources propres),60.68/60.67,"tableau par programmes, cohérent avec le texte (106 964, 60,67 %) ; le tableau par nature de la même page donne 107 258 / 107 246 (écart ~290 non élucidé) ; prévu LFC 176 291"
+2018,transport,640.0,,paiements seuls,"99,91",Paiements seuls ; « مجموع ميزانية الدولة ».
+2019,transport,616.3,,paiements seuls,"99,12","Paiements seuls ; original AR du lot : 2021-03_RAP2019 VF Transport.pdf (tableau mission non repéré dans l'extraction AR, totaux pris à la trad. FR)."
+2020,transport,808.0,813.4,LOB 2019 (hors ressources propres),"96,89","Année de gestion 2020 (nom de fichier trompeur) ; taux engagé 94,40 % ; réédition FR déc. 2021 (ministeres-tutelle/transport-equipement-habitat/transport/gbo_2022-01_RAP_TRANSPORT_fr_révisé.pdf, p. 7-8) identique."
+2021,transport,705.6,707.9,LOB 2019 (hors ressources propres),"96,90","Taux engagé 93,41 % ; réédition FR avril 2023 (2023-04_RAP TRANSPORT2021AVRIL2023verif.pdf, p. 6) : mêmes totaux."
+2022,transport,878.2,879.7,LOB 2019 (hors ressources propres),96,Taux engagé 96 %.
+2023,transport,935.5,937.7,LOB 2019 (hors ressources propres),92,Unité : dinar (937 684 068 / 935 526 110 DT) ; taux engagé 94 %.

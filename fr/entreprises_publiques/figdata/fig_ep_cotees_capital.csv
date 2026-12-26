@@ -1,0 +1,62 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : societes-cotees-capital
+# sources (citation) : @bvmt-stb; @bvmt-bh-bank; @bvmt-bna
+# fiches : 
+# méthode/hypothèses : La page imprime ses chiffres tels quels : une ligne de la BH (6 juin 1995) donne un capital inférieur à celui de la ligne précédente et n'est pas tracée. Les dates sont celles de l'assemblée, non de la libération du capital.
+# note : Le capital de la STB, de la BH et de la BNA depuis leur constitution, d'après l'historique du capital que donne la page de chaque banque à la Bourse de Tunis, en millions de dinars courants. Source : Bourse de Tunis [@bvmt-stb ; @bvmt-bh-bank ; @bvmt-bna]
+banque,date,operation,augmentation_dt,capital_dt
+BH,1989-05-30,Augmentation du capital en nature,15000000,15000000
+BH,1989-05-30,Augmentation en Numéraire,100000,15100000
+BH,1992-04-02,Augmentation du capital par la conversion de créances de l'Etat,4867545,19967545
+BH,1992-04-02,Augmentation en Numéraire,32455,20000000
+BH,1992-06-16,Augmentation en Numéraire,7500000,27500000
+BH,1992-07-27,Augmentation en Numéraire,7500000,35000000
+BH,1995-06-06,Augmentation en Numéraire,10000000,45000000
+BH,1996-01-02,Augmentation par Incorporation de Réserves,2500000,47500000
+BH,1997-01-02,Augmentation par Incorporation de Réserves,2500000,50000000
+BH,1998-10-23,Augmentation en Numéraire,10000000,60000000
+BH,1998-10-23,Augmentation par Incorporation de Réserves,2500000,62500000
+BH,1998-10-23,Augmentation en Numéraire,10000000,72500000
+BH,1998-10-23,Augmentation par Incorporation de Réserves,2500000,75000000
+BH,2007-02-27,Augmentation en Numéraire,10000000,85000000
+BH,2007-05-28,Augmentation par Incorporation de Réserves,5000000,90000000
+BH,2016-06-16,Augmentation en Numéraire,50000000,140000000
+BH,2016-06-16,Augmentation par Incorporation de Réserves,30000000,170000000
+BH,2017-09-07,Augmentation en Numéraire,34000000,204000000
+BH,2017-09-07,Augmentation par Incorporation de Réserves,34000000,238000000
+BNA,1959-05-31,Capital Initial,400000,400000
+BNA,1968-05-18,Augmentation en Numéraire & Incorporation,800000,1200000
+BNA,1969-08-18,Augmentation en Numéraire,400000,1600000
+BNA,1974-04-16,Augmentation en Numéraire & Incorporation,2000000,10000000
+BNA,1981-06-23,Augmentation en Numéraire & Incorporation,6000000,16000000
+BNA,1985-05-25,Augmentation en Numéraire & Incorporation,11000000,27000000
+BNA,1989-06-24,Fusion par absorption,10000000,33000000
+BNA,1991-08-30,Augmentation par Incorporation de Réserves,3000000,36000000
+BNA,1991-08-30,Augmentation en Numéraire,14000000,50000000
+BNA,1994-01-29,Augmentation par Incorporation de Réserves,2500000,52500000
+BNA,1994-02-15,Augmentation en Numéraire,22500000,75000000
+BNA,1994-12-01,Augmentation en Numéraire,22500000,97500000
+BNA,1995-05-02,Augmentation par Incorporation de Réserves,2500000,100000000
+BNA,2007-05-23,Split du nominal,0,100000000
+BNA,2009-03-14,Augmentation par Incorporation de Réserves,10000000,110000000
+BNA,2009-07-06,Augmentation en Numéraire,50000000,160000000
+BNA,2018-05-23,Augmentation par Incorporation de Réserves,16000000,176000000
+BNA,2019-03-06,Augmentation par Incorporation de Réserves,144000000,320000000
+STB,1957-01-18,Capital Initial,10000,2000
+STB,1957-10-09,Augmentation en Numéraire,390000,400000
+STB,1960-06-26,Augmentation en Numéraire,600000,1000000
+STB,1964-06-28,Augmentation par Incorporation de Réserves,1000000,2000000
+STB,1973-05-05,Augmentation par Incorporation de Réserves,2000000,4000000
+STB,1978-05-20,Augmentation par Incorporation de Réserves,4000000,8000000
+STB,1981-10-17,Augmentation par Incorporation de Réserves,4000000,12000000
+STB,1981-10-17,Augmentation en Numéraire,8000000,20000000
+STB,1986-01-25,Augmentation par Incorporation de Réserves,4000000,24000000
+STB,1986-01-25,Augmentation en Numéraire,6000000,30000000
+STB,1990-06-30,Augmentation par Incorporation de Réserves,4000000,34000000
+STB,1990-06-30,Augmentation en Numéraire,6000000,40000000
+STB,1990-06-30,Augmentation en Numéraire,8000000,48000000
+STB,1990-06-30,Augmentation par Incorporation de Réserves,2000000,50000000
+STB,1992-06-27,Augmentation en Numéraire,15000000,65000000
+STB,1994-04-27,Augmentation en Numéraire,15000000,80000000
+STB,2000-11-04,Fusion par absorption,44300000,124300000
+STB,2015-06-03,Augmentation en Numéraire,652575000,776875000

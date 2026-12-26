@@ -1,0 +1,63 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : cnss-salaire-moyen-declare-smig, ins-salaires-prive-annuel, marche-travail-smig-smag, ipc-longue-periode, bct-ipc-base2015
+# المصادر (للاستشهاد) : @cnss-annuaire-2006; @cnss-annuaire-2018; @cnss-annuaire-2013; @decret61-145; @decret74-63; @decret81-437; @decret92-1299; @ins-bms; @ins-guide-salaires-prive-2026; @ins-portail-2006-salaires-prive; @ins-portail-2009-salaires-prive; @decret74-571; @decret2026-66; @decret2026-67; @bct-ra; @ins-annuaire
+# البطاقات : docs/salaire-moyen-declare-smig.md, sources/ins-bms-salaires-prive.md, sources/bct-archives.md
+# المنهجية/الفرضيات : SÉRIE CALCULÉE, LIVRÉE PAR SEGMENTS (colonne `segment`), SANS RACCORD NI CORRECTION : ne jamais tracer d'un trait continu ni comparer les niveaux de part et d'autre d'une rupture. DEUX MILLÉSIMES SUR 2002-2006, LES DEUX GARDÉS, une ligne par édition (2002 : 4 525 D et rapport de 1,89 dans l'édition 2006 ; 3 856 D et 1,61 dans l'édition 2018 ; 2006 : 4 926 et 4 954 D) ; l'écart n'est expliqué par aucune note de la source. RUPTURES : 1981, l'indemnité complémentaire provisoire entre dans le SMIG mais reste hors de l'assiette des cotisations (décret n° 81-437, art. 7), d'où un rapport abaissé par construction de 1981 à 1987 ; 1988, l'annuaire signale l'inclusion de l'ICP et de « MIT » (sigle non précisé par la source), salaire moyen + 34,9 % ; 2000 et 2001 masquées par le pli du scan de l'édition 2006, non reconstituées ; 2003, taxis et louages ; 1974, à l'intérieur du premier segment, le SMIG intègre l'indemnité de cherté de vie (décret n° 74-63), rapport de 2,06 en 1973 et de 1,54 en 1974. BIAIS DU DÉNOMINATEUR : tout salarié déclaré au moins une fois dans l'année est compté, le salaire mensuel et le rapport sont tirés vers le bas par les années incomplètes. Édition 2006 saisie à la main. SMIG : montants par date d'effet de la série `smig-smag` de ce dépôt (décrets tels que le précis socio-fiscal les réunit, non relus ici) ; avant 1974, conversion du minimum horaire ; indemnité de cherté de vie de 1971-1973 et indemnités spéciales de 1989 et de 1991 non comprises. S'ARRÊTE EN 2018 : aucun annuaire postérieur., L'INS NE DIT PAS COMMENT IL CALCULE SON TAUX ANNUEL ; le chaînage le redonne à 0,22 point près de 2010 à 2021 (écart de −0,02 à +0,22), la moyenne annuelle s'en écarte jusqu'à 1,37 point : le chaînage est retenu. 2022 : 5,61 % contre 4,6 % publié, taux provisoire de l'INS calculé avant la révision des trimestres de 2022. Le taux de 2025 est provisoire. PÉRIODE T1 2001 - T1 2007, PREMIER PORTAIL DE L'INS (www.ins.nat.tn, indicateur 0402040, pages mises à jour le 06/10/2006 et le 30/06/2009, seules captures des archives du web) : (a) ces pages ne nomment pas la CNSS (« Source : Institut National de la Statistique (INS) ») : l'appui sur les salaires déclarés à la CNSS pour 2001-2006 est DÉDUIT de la continuité de l'indicateur (même code, mêmes valeurs que le BMS sur T2 2007 - T1 2009, redressement de 2009 compris), non affirmé par la source ; (b) la méthode de la période ancienne n'est pas documentée : le panel de salariés permanents et les seuils viennent du guide de 2026 et ne peuvent être remontés à 2001 ; le libellé de 2006 dit « salaire moyen » ; (c) on ignore si l'indicateur commence en 2001 ou si l'affichage était tronqué ; (d) aucune autre version archivée (recherche CDX sur le code 0402040 et les familles de pages conjoncturelles) ; les URL d'origine ne répondent plus. T2 2006 vaut 1,69 dans la mise à jour de 2006, 1,45 dans celle de 2009, retenue ; T1 2007 (1,11) n'est dans aucun BMS en ligne., Avant le 1er mai 1968, minimum de la première zone seulement. De 1971 à 1973, l'indemnité de cherté de vie de 0,020 D l'heure, servie en sus du minimum et hors assiette sociale, n'est pas comprise ; le SMIG l'intègre le 1er janvier 1974. Avant 1974, les montants mensuels sont la conversion du minimum horaire. Les indemnités spéciales de 1989 et de 1991 ne sont pas comprises., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# ملاحظة : الأجر المتوسط للقطاع الخاص غير الفلاحي، الأجر الأدنى المضمون لمختلف المهن لنظام 48 ساعة وأسعار الاستهلاك: الأجر الشهري المتوسط المُصرّح به لدى الصندوق الوطني للضمان الاجتماعي والأجر الأدنى المضمون بالدينار الثابت لسنة 2025، حسب الشرائح، 1970-2018؛ المؤشرات على أساس 100 سنة 2001 والقوة الشرائية، 2001-2025
+السنة,معدّل الأجر السنوي المصرّح به، دليل 2006 (د جارية),معدّل الأجر السنوي المصرّح به، دليل 2018 (د جارية),الأجر الأدنى 48 ساعة، المعدّل السنوي (د جارية),معدّل الأجر الشهري المصرّح به، دليل 2006 (د 2025),معدّل الأجر الشهري المصرّح به، دليل 2018 (د 2025),معدّل الأجر الشهري للمصرّح بهم في الثلاثيات الأربع (د 2025),الأجر الأدنى 48 ساعة، المعدّل السنوي (د 2025),عيّنة المعهد: النسبة السنوية المتسلسلة (%),نسبة وقتية,عيّنة المعهد، الثلاثي الرابع (رقم قياسي، 2001 = 100),معدّل الأجر المصرّح به لدى الصندوق (رقم قياسي، 2001 = 100),الأجر الأدنى 48 ساعة، المعدّل السنوي (رقم قياسي، 2001 = 100),أسعار الاستهلاك (رقم قياسي، 2001 = 100),القدرة الشرائية، عيّنة المعهد (2001 = 100),القدرة الشرائية، معدّل الأجر المصرّح به (2001 = 100),القدرة الشرائية، الأجر الأدنى 48 ساعة (2001 = 100)
+1970,368.0,,17.472,641.8,,,365.6,,,,,,,,,
+1971,388.0,,17.472,638.3,,,344.9,,,,,,,,,
+1972,400.0,,17.472,645.9,,,338.6,,,,,,,,,
+1973,431.0,,17.472,664.6,,,323.3,,,,,,,,,
+1974,500.0,,27.04,740.8,,,480.8,,,,,,,,,
+1975,614.0,,28.86,830.7,,,468.5,,,,,,,,,
+1976,722.0,,30.16,927.2,,,464.8,,,,,,,,,
+1977,826.0,,39.327,994.1,,,568.0,,,,,,,,,
+1978,912.0,,43.107,1039.5,,,589.6,,,,,,,,,
+1979,949.0,,47.031,997.6,,,593.3,,,,,,,,,
+1980,1019.0,,52.916,983.4,,,612.8,,,,,,,,,
+1981,1046.0,,62.204,923.6,,,659.1,,,,,,,,,
+1982,1101.0,,83.375,852.2,,,774.4,,,,,,,,,
+1983,1256.0,,95.056,887.5,,,806.0,,,,,,,,,
+1984,1306.0,,95.056,849.8,,,742.3,,,,,,,,,
+1985,1357.0,,95.056,821.7,,,690.7,,,,,,,,,
+1986,1428.0,,97.552,813.8,,,667.2,,,,,,,,,
+1987,1435.0,,100.88,756.3,,,638.0,,,,,,,,,
+1988,1936.0,,108.784,951.6,,,641.6,,,,,,,,,
+1989,1974.0,,110.032,900.7,,,602.5,,,,,,,,,
+1990,2151.0,,120.016,920.8,,,616.5,,,,,,,,,
+1991,2390.0,,120.016,949.4,,,572.1,,,,,,,,,
+1992,2667.0,,129.48,1003.7,,,584.7,,,,,,,,,
+1993,2870.0,,141.128,1036.5,,,611.6,,,,,,,,,
+1994,3119.0,,145.843,1078.2,,,605.0,,,,,,,,,
+1995,3243.0,,151.771,1055.1,,,592.6,,,,,,,,,
+1996,3371.0,,158.669,1057.5,,,597.3,,,,,,,,,
+1997,3521.0,,163.609,1065.1,,,593.9,,,,,,,,,
+1998,3665.0,,171.184,1075.1,,,602.6,,,,,,,,,
+1999,3835.0,,177.563,1095.5,,,608.7,,,,,,,,,
+2000,,3469.0,184.981,,962.9,,616.1,,,,,,,,,
+2001,,3673.0,191.256,,1000.1,,624.9,5.42,,100.0,100.0,100.0,100.0,100.0,100.0,100.0
+2002,4525.0,3856.0,199.056,1198.2,1021.0,,632.5,4.94,,104.9,105.0,104.1,102.8,102.1,102.1,101.2
+2003,4707.0,4142.0,206.856,1213.4,1067.8,,639.9,5.56,,110.8,112.8,108.2,105.6,104.9,106.8,102.4
+2004,4724.0,4368.0,214.656,1175.2,1086.7,,640.8,4.87,,116.2,118.9,112.2,109.4,106.1,108.7,102.5
+2005,4870.0,4560.0,220.203,1187.3,1111.7,,644.2,4.73,,121.7,124.1,115.1,111.7,108.9,111.2,103.1
+2006,4926.0,4954.0,227.76,1153.1,1159.7,,639.8,5.77,,128.7,134.9,119.1,116.3,110.6,116.0,102.4
+2007,,5190.0,235.56,,1174.5,,639.7,5.15,,135.3,141.3,123.2,120.3,112.5,117.4,102.4
+2008,,5451.0,245.856,,1175.9,,636.5,5.08,,142.2,148.4,128.5,126.2,112.7,117.6,101.8
+2009,,5865.0,255.528,,1222.0,,638.9,5.93,,150.6,159.7,133.6,130.7,115.3,122.2,102.2
+2010,,6235.0,266.552,,1244.2,,638.3,5.92,,159.5,169.8,139.4,136.4,116.9,124.4,102.1
+2011,,6893.0,281.493,,1328.6,,651.1,6.37,,169.7,187.7,147.2,141.3,120.1,132.8,104.2
+2012,,7674.0,293.904,,1401.2,,644.0,7.42,,182.3,208.9,153.7,149.1,122.2,140.1,103.1
+2013,,8495.0,301.808,,1461.7,1898.9,623.2,6.1,,193.4,231.3,157.8,158.2,122.2,146.2,99.7
+2014,,8998.0,313.872,,1467.9,,614.4,5.58,,204.2,245.0,164.1,166.9,122.3,146.8,98.3
+2015,,9591.0,331.968,,1494.1,,620.6,6.48,,217.4,261.1,173.6,174.8,124.4,149.4,99.3
+2016,,10350.0,345.973,,1554.4,,623.5,6.2,,230.9,281.8,180.9,181.3,127.4,155.4,99.8
+2017,,11062.0,357.136,,1577.4,,611.1,6.75,,246.5,301.2,186.7,190.9,129.1,157.7,97.8
+2018,,11567.0,371.419,,1534.9,,591.4,6.0,,261.3,314.9,194.2,205.2,127.3,153.5,94.6
+2019,,,,,,,,6.23,,277.6,,206.5,219.1,126.7,,94.2
+2020,,,,,,,,3.99,,288.6,,214.2,231.5,124.7,,92.5
+2021,,,,,,,,3.88,,299.8,,224.5,244.7,122.5,,91.7
+2022,,,,,,,,5.61,,316.7,,228.4,265.0,119.5,,86.2
+2023,,,,,,,,6.34,,336.7,,240.1,289.7,116.2,,82.9
+2024,,,,,,,,6.87,,359.9,,251.4,310.1,116.1,,81.1
+2025,,,,,,,,5.92,نعم,381.2,,276.2,326.7,116.7,,84.5

@@ -1,0 +1,140 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : transport-transferts-par-entreprise, compensation-parts
+# المصادر (للاستشهاد) : @minfin-transferts-garanties; @minfin-note-execution-2018-12; @bct-ra-2020; @bct-ra-2021; @bct-ra-2022; @bct-ra-2023; @bct-ra-2024; @bct-ra-2025
+# البطاقات : sources/minfin-transferts-transport.md, docs/compensation-depense-par-poste.md
+# المنهجية/الفرضيات : Les interventions dépassent chaque année le poste « transport » : elles comptent la société du réseau ferroviaire rapide, l'entretien du réseau ferré et, en 2017, des prises en charge de dettes. Le rapprochement avec le poste n'est établi que pour 2016. Réalisations de 2016 à 2023, loi de finances pour 2024., Colonnes annuelles des rapports du ministère des Finances, relayées par la Banque centrale à partir de 2019 ; 2024 est une colonne que la source ne qualifie pas.
+# ملاحظة : التدخلات العمومية للميزانية لفائدة مؤسسات وزارة النقل، 2016-2024، مقارنة ببند « النقل » لنفقة الدعم: بملايين الدنانير الجارية وكنسبة من الناتج المحلي الإجمالي
+Année,État du chiffre,Édition du rapport,Lecture tracée,Entité,Interventions (millions de dinars),Page,En % du PIB,PIB (millions de dinars),Base du PIB,En % des dépenses de l'État hors service de la dette
+2016,réalisations,LF2020,oui,Institut national de la météorologie,1.089,76,0.001,95286.9,base 2015,0.005
+2016,réalisations,LF2020,oui,Société nouvelle de transport de Kerkennah,9.5,76,0.01,95286.9,base 2015,0.039
+2016,réalisations,LF2020,oui,Ministère du Transport (ligne du ministère),461.587,76,0.484,95286.9,base 2015,1.914
+2016,réalisations,LF2020,oui,Société du réseau ferroviaire rapide de Tunis,12.0,76,0.013,95286.9,base 2015,0.05
+2016,réalisations,LF2020,oui,Société nationale des chemins de fer tunisiens,65.5,76,0.069,95286.9,base 2015,0.272
+2016,réalisations,LF2020,oui,Société nationale de transport interurbain,3.0,76,0.003,95286.9,base 2015,0.012
+2016,réalisations,LF2020,oui,Sociétés régionales de transport,241.955,76,0.254,95286.9,base 2015,1.003
+2016,réalisations,LF2020,oui,Société des transports de Tunis,126.543,76,0.133,95286.9,base 2015,0.525
+2016,réalisations,LF2020,oui,Tunisair Express,2.0,76,0.002,95286.9,base 2015,0.008
+2017,réalisations,LF2020,oui,Institut national de la météorologie,0.336,92,0.0,102011.5,base 2015,0.001
+2017,réalisations,LF2020,oui,Société nouvelle de transport de Kerkennah,10.0,92,0.01,102011.5,base 2015,0.037
+2017,réalisations,LF2020,oui,Ministère du Transport (ligne du ministère),820.422,92,0.804,102011.5,base 2015,3.007
+2017,réalisations,LF2020,oui,Société du réseau ferroviaire rapide de Tunis,20.0,92,0.02,102011.5,base 2015,0.073
+2017,réalisations,LF2020,oui,Société nationale des chemins de fer tunisiens,219.624,92,0.215,102011.5,base 2015,0.805
+2017,réalisations,LF2020,oui,Société nationale de transport interurbain,32.7,92,0.032,102011.5,base 2015,0.12
+2017,réalisations,LF2020,oui,Sociétés régionales de transport,258.755,92,0.254,102011.5,base 2015,0.948
+2017,réalisations,LF2020,oui,Société des transports de Tunis,276.007,92,0.271,102011.5,base 2015,1.012
+2017,réalisations,LF2020,oui,Tunisair Express,3.0,92,0.003,102011.5,base 2015,0.011
+2018,réalisations,LF2020,non,Institut national de la météorologie,0.626,108,0.001,112985.5,base 2015,0.002
+2018,réalisations,LF2020,non,Société nouvelle de transport de Kerkennah,10.0,108,0.009,112985.5,base 2015,0.034
+2018,réalisations,LF2020,non,Ministère du Transport (ligne du ministère),550.395,108,0.487,112985.5,base 2015,1.846
+2018,réalisations,LF2020,non,Société du réseau ferroviaire rapide de Tunis,27.762,108,0.025,112985.5,base 2015,0.093
+2018,réalisations,LF2020,non,Société nationale des chemins de fer tunisiens,91.0,108,0.081,112985.5,base 2015,0.305
+2018,réalisations,LF2020,non,Société nationale de transport interurbain,1.0,108,0.001,112985.5,base 2015,0.003
+2018,réalisations,LF2020,non,Sociétés régionales de transport,255.0,108,0.226,112985.5,base 2015,0.855
+2018,réalisations,LF2020,non,Société des transports de Tunis,162.007,108,0.143,112985.5,base 2015,0.543
+2018,réalisations,LF2020,non,Tunisair Express,3.0,108,0.003,112985.5,base 2015,0.01
+2018,réalisations,LF2022,oui,Institut national de la météorologie,0.626,66,0.001,112985.5,base 2015,0.002
+2018,réalisations,LF2022,oui,Société nouvelle de transport de Kerkennah,10.0,66,0.009,112985.5,base 2015,0.034
+2018,réalisations,LF2022,oui,Ministère du Transport (ligne du ministère),550.395,66,0.487,112985.5,base 2015,1.846
+2018,réalisations,LF2022,oui,Société du réseau ferroviaire rapide de Tunis,27.762,66,0.025,112985.5,base 2015,0.093
+2018,réalisations,LF2022,oui,Société nationale des chemins de fer tunisiens,91.0,66,0.081,112985.5,base 2015,0.305
+2018,réalisations,LF2022,oui,Société nationale de transport interurbain,1.0,66,0.001,112985.5,base 2015,0.003
+2018,réalisations,LF2022,oui,Sociétés régionales de transport,255.0,66,0.226,112985.5,base 2015,0.855
+2018,réalisations,LF2022,oui,Société des transports de Tunis,162.007,66,0.143,112985.5,base 2015,0.543
+2018,réalisations,LF2022,oui,Tunisair Express,3.0,66,0.003,112985.5,base 2015,0.01
+2019,loi de finances,LF2020,non,Institut national de la météorologie,1.0,123,0.001,122969.3,base 2015,0.003
+2019,loi de finances,LF2020,non,Société nouvelle de transport de Kerkennah,10.0,123,0.008,122969.3,base 2015,0.031
+2019,loi de finances,LF2020,non,Ministère du Transport (ligne du ministère),493.6,123,0.401,122969.3,base 2015,1.511
+2019,loi de finances,LF2020,non,Société du réseau ferroviaire rapide de Tunis,20.0,123,0.016,122969.3,base 2015,0.061
+2019,loi de finances,LF2020,non,Société nationale des chemins de fer tunisiens,73.0,123,0.059,122969.3,base 2015,0.223
+2019,loi de finances,LF2020,non,Société nationale de transport interurbain,1.0,123,0.001,122969.3,base 2015,0.003
+2019,loi de finances,LF2020,non,Sociétés régionales de transport,255.0,123,0.207,122969.3,base 2015,0.78
+2019,loi de finances,LF2020,non,Société des transports de Tunis,130.6,123,0.106,122969.3,base 2015,0.4
+2019,loi de finances,LF2020,non,Tunisair Express,3.0,123,0.002,122969.3,base 2015,0.009
+2019,réalisations,LF2022,oui,Société nouvelle de transport de Kerkennah,10.0,75,0.008,122969.3,base 2015,0.031
+2019,réalisations,LF2022,oui,Ministère du Transport (ligne du ministère),501.472,75,0.408,122969.3,base 2015,1.535
+2019,réalisations,LF2022,oui,Société du réseau ferroviaire rapide de Tunis,29.0,75,0.024,122969.3,base 2015,0.089
+2019,réalisations,LF2022,oui,Société nationale des chemins de fer tunisiens,72.065,75,0.059,122969.3,base 2015,0.221
+2019,réalisations,LF2022,oui,Société nationale de transport interurbain,1.0,75,0.001,122969.3,base 2015,0.003
+2019,réalisations,LF2022,oui,Sociétés régionales de transport,255.0,75,0.207,122969.3,base 2015,0.78
+2019,réalisations,LF2022,oui,Société des transports de Tunis,131.407,75,0.107,122969.3,base 2015,0.402
+2019,réalisations,LF2022,oui,Tunisair Express,3.0,75,0.002,122969.3,base 2015,0.009
+2020,réalisations,LF2022,non,Société nouvelle de transport de Kerkennah,12.5,85,0.01,119502.1,base 2015,0.033
+2020,réalisations,LF2022,non,Ministère du Transport (ligne du ministère),659.058,85,0.552,119502.1,base 2015,1.748
+2020,réalisations,LF2022,non,Société du réseau ferroviaire rapide de Tunis,37.9,85,0.032,119502.1,base 2015,0.101
+2020,réalisations,LF2022,non,Société nationale des chemins de fer tunisiens,110.958,85,0.093,119502.1,base 2015,0.294
+2020,réalisations,LF2022,non,Société nationale de transport interurbain,7.5,85,0.006,119502.1,base 2015,0.02
+2020,réalisations,LF2022,non,Sociétés régionales de transport,325.0,85,0.272,119502.1,base 2015,0.862
+2020,réalisations,LF2022,non,Société des transports de Tunis,155.2,85,0.13,119502.1,base 2015,0.412
+2020,réalisations,LF2022,non,Tunisair Express,10.0,85,0.008,119502.1,base 2015,0.027
+2020,réalisations,LF2024,oui,Société nouvelle de transport de Kerkennah,12.5,71,0.01,119502.1,base 2015,0.033
+2020,réalisations,LF2024,oui,Ministère du Transport (ligne du ministère),659.058,71,0.552,119502.1,base 2015,1.748
+2020,réalisations,LF2024,oui,Société du réseau ferroviaire rapide de Tunis,37.9,71,0.032,119502.1,base 2015,0.101
+2020,réalisations,LF2024,oui,Société nationale des chemins de fer tunisiens,110.958,71,0.093,119502.1,base 2015,0.294
+2020,réalisations,LF2024,oui,Société nationale de transport interurbain,7.5,71,0.006,119502.1,base 2015,0.02
+2020,réalisations,LF2024,oui,Sociétés régionales de transport,325.0,71,0.272,119502.1,base 2015,0.862
+2020,réalisations,LF2024,oui,Société des transports de Tunis,155.2,71,0.13,119502.1,base 2015,0.412
+2020,réalisations,LF2024,oui,Tunisair Express,10.0,71,0.008,119502.1,base 2015,0.027
+2021,loi de finances,LF2022,non,Société nouvelle de transport de Kerkennah,14.0,95,0.011,131544.6,base 2015,0.035
+2021,loi de finances,LF2022,non,Ministère du Transport (ligne du ministère),556.0,94,0.423,131544.6,base 2015,1.382
+2021,loi de finances,LF2022,non,Société du réseau ferroviaire rapide de Tunis,37.0,95,0.028,131544.6,base 2015,0.092
+2021,loi de finances,LF2022,non,Société nationale des chemins de fer tunisiens,69.0,95,0.052,131544.6,base 2015,0.171
+2021,loi de finances,LF2022,non,Société nationale de transport interurbain,2.5,95,0.002,131544.6,base 2015,0.006
+2021,loi de finances,LF2022,non,Sociétés régionales de transport,288.5,94,0.219,131544.6,base 2015,0.717
+2021,loi de finances,LF2022,non,Société des transports de Tunis,135.0,95,0.103,131544.6,base 2015,0.336
+2021,loi de finances,LF2022,non,Tunisair Express,10.0,95,0.008,131544.6,base 2015,0.025
+2021,réalisations,LF2024,non,Société nouvelle de transport de Kerkennah,14.0,81,0.011,131544.6,base 2015,0.035
+2021,réalisations,LF2024,non,Ministère du Transport (ligne du ministère),560.801,81,0.426,131544.6,base 2015,1.394
+2021,réalisations,LF2024,non,Société du réseau ferroviaire rapide de Tunis,38.875,81,0.03,131544.6,base 2015,0.097
+2021,réalisations,LF2024,non,Société nationale des chemins de fer tunisiens,71.926,81,0.055,131544.6,base 2015,0.179
+2021,réalisations,LF2024,non,Société nationale de transport interurbain,2.5,81,0.002,131544.6,base 2015,0.006
+2021,réalisations,LF2024,non,Sociétés régionales de transport,288.5,81,0.219,131544.6,base 2015,0.717
+2021,réalisations,LF2024,non,Société des transports de Tunis,135.0,81,0.103,131544.6,base 2015,0.336
+2021,réalisations,LF2024,non,Tunisair Express,10.0,81,0.008,131544.6,base 2015,0.025
+2021,réalisations,LF2025,oui,Société nouvelle de transport de Kerkennah,14.0,76,0.011,131544.6,base 2015,0.035
+2021,réalisations,LF2025,oui,Ministère du Transport (ligne du ministère),560.801,76,0.426,131544.6,base 2015,1.394
+2021,réalisations,LF2025,oui,Société du réseau ferroviaire rapide de Tunis,38.875,76,0.03,131544.6,base 2015,0.097
+2021,réalisations,LF2025,oui,Société nationale des chemins de fer tunisiens,71.926,76,0.055,131544.6,base 2015,0.179
+2021,réalisations,LF2025,oui,Société nationale de transport interurbain,2.5,76,0.002,131544.6,base 2015,0.006
+2021,réalisations,LF2025,oui,Sociétés régionales de transport,288.5,76,0.219,131544.6,base 2015,0.717
+2021,réalisations,LF2025,oui,Société des transports de Tunis,135.0,76,0.103,131544.6,base 2015,0.336
+2021,réalisations,LF2025,oui,Tunisair Express,10.0,76,0.008,131544.6,base 2015,0.025
+2022,réalisations,LF2024,non,Société nouvelle de transport de Kerkennah,16.0,91,0.011,139444.5,base 2015,0.035
+2022,réalisations,LF2024,non,Ministère du Transport (ligne du ministère),661.396,91,0.474,139444.5,base 2015,1.431
+2022,réalisations,LF2024,non,Société du réseau ferroviaire rapide de Tunis,42.757,91,0.031,139444.5,base 2015,0.093
+2022,réalisations,LF2024,non,Société nationale des chemins de fer tunisiens,86.639,91,0.062,139444.5,base 2015,0.187
+2022,réalisations,LF2024,non,Société nationale de transport interurbain,5.0,91,0.004,139444.5,base 2015,0.011
+2022,réalisations,LF2024,non,Sociétés régionales de transport,361.0,91,0.259,139444.5,base 2015,0.781
+2022,réalisations,LF2024,non,Société des transports de Tunis,140.0,91,0.1,139444.5,base 2015,0.303
+2022,réalisations,LF2024,non,Tunisair Express,10.0,91,0.007,139444.5,base 2015,0.022
+2022,réalisations,LF2025,oui,Société nouvelle de transport de Kerkennah,16.0,86,0.011,139444.5,base 2015,0.035
+2022,réalisations,LF2025,oui,Ministère du Transport (ligne du ministère),661.396,86,0.474,139444.5,base 2015,1.431
+2022,réalisations,LF2025,oui,Société du réseau ferroviaire rapide de Tunis,42.757,86,0.031,139444.5,base 2015,0.093
+2022,réalisations,LF2025,oui,Société nationale des chemins de fer tunisiens,86.639,86,0.062,139444.5,base 2015,0.187
+2022,réalisations,LF2025,oui,Société nationale de transport interurbain,5.0,86,0.004,139444.5,base 2015,0.011
+2022,réalisations,LF2025,oui,Sociétés régionales de transport,361.0,86,0.259,139444.5,base 2015,0.781
+2022,réalisations,LF2025,oui,Société des transports de Tunis,140.0,86,0.1,139444.5,base 2015,0.303
+2022,réalisations,LF2025,oui,Tunisair Express,10.0,86,0.007,139444.5,base 2015,0.022
+2023,loi de finances,LF2024,non,Société nouvelle de transport de Kerkennah,17.0,101,0.011,149793.6,base 2015,0.035
+2023,loi de finances,LF2024,non,Ministère du Transport (ligne du ministère),694.0,101,0.463,149793.6,base 2015,1.427
+2023,loi de finances,LF2024,non,Société du réseau ferroviaire rapide de Tunis,47.0,101,0.031,149793.6,base 2015,0.097
+2023,loi de finances,LF2024,non,Société nationale des chemins de fer tunisiens,83.0,101,0.055,149793.6,base 2015,0.171
+2023,loi de finances,LF2024,non,Société nationale de transport interurbain,3.0,101,0.002,149793.6,base 2015,0.006
+2023,loi de finances,LF2024,non,Sociétés régionales de transport,393.0,101,0.262,149793.6,base 2015,0.808
+2023,loi de finances,LF2024,non,Société des transports de Tunis,141.0,101,0.094,149793.6,base 2015,0.29
+2023,loi de finances,LF2024,non,Tunisair Express,10.0,101,0.007,149793.6,base 2015,0.021
+2023,réalisations,LF2025,oui,Société nouvelle de transport de Kerkennah,17.0,98,0.011,149793.6,base 2015,0.035
+2023,réalisations,LF2025,oui,Ministère du Transport (ligne du ministère),696.407,97,0.465,149793.6,base 2015,1.432
+2023,réalisations,LF2025,oui,Société du réseau ferroviaire rapide de Tunis,49.913,98,0.033,149793.6,base 2015,0.103
+2023,réalisations,LF2025,oui,Société nationale des chemins de fer tunisiens,82.494,98,0.055,149793.6,base 2015,0.17
+2023,réalisations,LF2025,oui,Société nationale de transport interurbain,3.0,98,0.002,149793.6,base 2015,0.006
+2023,réalisations,LF2025,oui,Sociétés régionales de transport,393.0,97,0.262,149793.6,base 2015,0.808
+2023,réalisations,LF2025,oui,Société des transports de Tunis,141.0,98,0.094,149793.6,base 2015,0.29
+2023,réalisations,LF2025,oui,Tunisair Express,10.0,98,0.007,149793.6,base 2015,0.021
+2024,loi de finances,LF2025,oui,Société nouvelle de transport de Kerkennah,18.0,109,0.011,159852.7,base 2015,0.035
+2024,loi de finances,LF2025,oui,Ministère du Transport (ligne du ministère),727.0,109,0.455,159852.7,base 2015,1.42
+2024,loi de finances,LF2025,oui,Société du réseau ferroviaire rapide de Tunis,60.0,109,0.038,159852.7,base 2015,0.117
+2024,loi de finances,LF2025,oui,Société nationale des chemins de fer tunisiens,83.0,109,0.052,159852.7,base 2015,0.162
+2024,loi de finances,LF2025,oui,Société nationale de transport interurbain,3.0,109,0.002,159852.7,base 2015,0.006
+2024,loi de finances,LF2025,oui,Sociétés régionales de transport,400.0,109,0.25,159852.7,base 2015,0.782
+2024,loi de finances,LF2025,oui,Société des transports de Tunis,153.0,109,0.096,159852.7,base 2015,0.299
+2024,loi de finances,LF2025,oui,Tunisair Express,10.0,109,0.006,159852.7,base 2015,0.02

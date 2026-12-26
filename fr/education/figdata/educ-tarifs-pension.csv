@@ -1,0 +1,95 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : educ-tarifs-pension-escalier, ipc-longue-periode
+# sources (citation) : @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015.
+# note : Tarifs trimestriels de pension et de demi-pension dans les établissements publics, premier trimestre, fixés par les arrêtés conjoints, 1966-1988
+Grandeur,Année,"Montant en vigueur, moyenne de l'année (dinars courants)",Indice des prix à la consommation,Montant en dinars de 2023
+"Lycées et collèges, 2e cycle : pension",1967,25.38,92.71,508.0
+"Lycées et collèges, 2e cycle : pension",1968,25.38,94.98,495.9
+"Lycées et collèges, 2e cycle : pension",1969,25.38,98.94,476.0
+"Lycées et collèges, 2e cycle : pension",1970,25.38,100.0,471.0
+"Lycées et collèges, 2e cycle : pension",1971,25.38,106.0,444.3
+"Lycées et collèges, 2e cycle : pension",1972,25.38,108.0,436.1
+"Lycées et collèges, 2e cycle : pension",1973,28.71,113.1,471.1
+"Lycées et collèges, 2e cycle : pension",1974,28.71,117.7,452.7
+"Lycées et collèges, 2e cycle : pension",1975,28.71,128.9,413.3
+"Lycées et collèges, 2e cycle : pension",1976,28.71,135.8,392.3
+"Lycées et collèges, 2e cycle : pension",1977,34.0,144.9,435.4
+"Lycées et collèges, 2e cycle : pension",1978,34.0,153.0,412.4
+"Lycées et collèges, 2e cycle : pension",1979,36.0,165.9,402.7
+"Lycées et collèges, 2e cycle : pension",1980,36.0,180.7,369.7
+"Lycées et collèges, 2e cycle : pension",1981,36.0,197.5,338.3
+"Lycées et collèges, 2e cycle : pension",1982,36.0,225.3,296.5
+"Lycées et collèges, 2e cycle : pension",1983,45.6,246.8,342.9
+"Lycées et collèges, 2e cycle : pension",1984,45.6,268.0,315.7
+"Lycées et collèges, 2e cycle : pension",1985,45.6,288.0,293.8
+"Lycées et collèges, 2e cycle : pension",1986,45.6,306.0,276.5
+"Lycées et collèges, 2e cycle : pension",1987,46.2,330.9,259.1
+"Lycées et collèges, 2e cycle : pension",1988,50.5,354.8,264.1
+"Lycées et collèges, 2e cycle : demi-pension",1967,13.05,92.71,261.2
+"Lycées et collèges, 2e cycle : demi-pension",1968,13.05,94.98,255.0
+"Lycées et collèges, 2e cycle : demi-pension",1969,13.05,98.94,244.8
+"Lycées et collèges, 2e cycle : demi-pension",1970,13.05,100.0,242.2
+"Lycées et collèges, 2e cycle : demi-pension",1971,13.05,106.0,228.5
+"Lycées et collèges, 2e cycle : demi-pension",1972,13.05,108.0,224.2
+"Lycées et collèges, 2e cycle : demi-pension",1973,14.73,113.1,241.7
+"Lycées et collèges, 2e cycle : demi-pension",1974,14.73,117.7,232.2
+"Lycées et collèges, 2e cycle : demi-pension",1975,14.73,128.9,212.1
+"Lycées et collèges, 2e cycle : demi-pension",1976,14.73,135.8,201.3
+"Lycées et collèges, 2e cycle : demi-pension",1977,17.5,144.9,224.1
+"Lycées et collèges, 2e cycle : demi-pension",1978,17.5,153.0,212.3
+"Lycées et collèges, 2e cycle : demi-pension",1979,18.0,165.9,201.3
+"Lycées et collèges, 2e cycle : demi-pension",1980,18.0,180.7,184.9
+"Lycées et collèges, 2e cycle : demi-pension",1981,18.0,197.5,169.1
+"Lycées et collèges, 2e cycle : demi-pension",1982,18.0,225.3,148.3
+"Lycées et collèges, 2e cycle : demi-pension",1983,22.8,246.8,171.4
+"Lycées et collèges, 2e cycle : demi-pension",1984,22.8,268.0,157.9
+"Lycées et collèges, 2e cycle : demi-pension",1985,22.8,288.0,146.9
+"Lycées et collèges, 2e cycle : demi-pension",1986,22.8,306.0,138.3
+"Lycées et collèges, 2e cycle : demi-pension",1987,23.1,330.9,129.5
+"Lycées et collèges, 2e cycle : demi-pension",1988,25.25,354.8,132.1
+Internats primaires : pension,1967,18.0,92.71,360.3
+Internats primaires : pension,1968,18.0,94.98,351.7
+Internats primaires : pension,1969,18.0,98.94,337.6
+Internats primaires : pension,1970,18.0,100.0,334.0
+Internats primaires : pension,1971,18.0,106.0,315.1
+Internats primaires : pension,1972,18.0,108.0,309.3
+Internats primaires : pension,1973,21.33,113.1,350.0
+Internats primaires : pension,1974,21.33,117.7,336.3
+Internats primaires : pension,1975,21.33,128.9,307.1
+Internats primaires : pension,1976,21.33,135.8,291.5
+Internats primaires : pension,1977,27.0,144.9,345.8
+Internats primaires : pension,1978,27.0,153.0,327.5
+Internats primaires : pension,1979,28.15,165.9,314.9
+Internats primaires : pension,1980,28.15,180.7,289.1
+Internats primaires : pension,1981,28.15,197.5,264.5
+Internats primaires : pension,1982,28.15,225.3,231.9
+Internats primaires : pension,1983,35.6,246.8,267.7
+Internats primaires : pension,1984,35.6,268.0,246.5
+Internats primaires : pension,1985,35.6,288.0,229.4
+Internats primaires : pension,1986,35.6,306.0,215.9
+Internats primaires : pension,1987,35.95,330.9,201.6
+Internats primaires : pension,1988,39.25,354.8,205.3
+Internats primaires : demi-pension,1967,8.28,92.71,165.7
+Internats primaires : demi-pension,1968,8.28,94.98,161.8
+Internats primaires : demi-pension,1969,8.28,98.94,155.3
+Internats primaires : demi-pension,1970,8.28,100.0,153.7
+Internats primaires : demi-pension,1971,8.28,106.0,145.0
+Internats primaires : demi-pension,1972,8.28,108.0,142.3
+Internats primaires : demi-pension,1973,9.96,113.1,163.4
+Internats primaires : demi-pension,1974,9.96,117.7,157.0
+Internats primaires : demi-pension,1975,9.96,128.9,143.4
+Internats primaires : demi-pension,1976,9.96,135.8,136.1
+Internats primaires : demi-pension,1977,12.3,144.9,157.5
+Internats primaires : demi-pension,1978,12.3,153.0,149.2
+Internats primaires : demi-pension,1979,14.1,165.9,157.7
+Internats primaires : demi-pension,1980,14.1,180.7,144.8
+Internats primaires : demi-pension,1981,14.1,197.5,132.5
+Internats primaires : demi-pension,1982,14.1,225.3,116.1
+Internats primaires : demi-pension,1983,17.8,246.8,133.8
+Internats primaires : demi-pension,1984,17.8,268.0,123.3
+Internats primaires : demi-pension,1985,17.8,288.0,114.7
+Internats primaires : demi-pension,1986,17.8,306.0,107.9
+Internats primaires : demi-pension,1987,17.975,330.9,100.8
+Internats primaires : demi-pension,1988,19.625,354.8,102.6

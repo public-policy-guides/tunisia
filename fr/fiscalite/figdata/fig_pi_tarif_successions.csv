@@ -1,0 +1,31 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : successions-tarif
+# sources (citation) : @lf-1969; @loi74-101-lf1975; @lf-1984; @loi-93-53-cdet; @loi-98-73
+# fiches : 
+# méthode/hypothèses : La figure commence au barème de 1984 ; les barèmes de 1969 et de 1975 sont au tableau des barèmes successoraux du chapitre. Pour 1984, la figure donne le taux de la tranche où tombe la part. Depuis 1993, le taux est unique et vaut aussi pour les donations ; les donations familiales sont au droit fixe depuis 2006.
+# note : Mutations par décès : taux du droit d'enregistrement selon la part nette et la parenté, au 1^er^ janvier 1984, au 17 mai 1993 et au 17 août 1998
+Parenté,Part nette (D),"1984, taux de la tranche (%)","1993, taux marginal (%)","1993, taux moyen (%)","1998, taux marginal (%)","1998, taux moyen (%)"
+Ligne directe et époux,5000,6.0,5.0,5.0,2.5,2.5
+Ligne directe et époux,10000,8.0,5.0,5.0,2.5,2.5
+Ligne directe et époux,15000,10.0,5.0,5.0,2.5,2.5
+Ligne directe et époux,45000,13.0,5.0,5.0,2.5,2.5
+Ligne directe et époux,90000,18.0,5.0,5.0,2.5,2.5
+Ligne directe et époux,120000,25.0,5.0,5.0,2.5,2.5
+Frères et sœurs,5000,20.0,5.0,5.0,5.0,5.0
+Frères et sœurs,10000,25.0,5.0,5.0,5.0,5.0
+Frères et sœurs,15000,30.0,5.0,5.0,5.0,5.0
+Frères et sœurs,45000,36.0,5.0,5.0,5.0,5.0
+Frères et sœurs,90000,42.0,5.0,5.0,5.0,5.0
+Frères et sœurs,120000,50.0,5.0,5.0,5.0,5.0
+"Oncles, neveux et cousins",5000,25.0,25.0,25.0,25.0,25.0
+"Oncles, neveux et cousins",10000,35.0,25.0,25.0,25.0,25.0
+"Oncles, neveux et cousins",15000,45.0,25.0,25.0,25.0,25.0
+"Oncles, neveux et cousins",45000,55.0,25.0,25.0,25.0,25.0
+"Oncles, neveux et cousins",90000,65.0,25.0,25.0,25.0,25.0
+"Oncles, neveux et cousins",120000,75.0,25.0,25.0,25.0,25.0
+Au-delà du quatrième degré et non-parents,5000,35.0,35.0,35.0,35.0,35.0
+Au-delà du quatrième degré et non-parents,10000,45.0,35.0,35.0,35.0,35.0
+Au-delà du quatrième degré et non-parents,15000,55.0,35.0,35.0,35.0,35.0
+Au-delà du quatrième degré et non-parents,45000,65.0,35.0,35.0,35.0,35.0
+Au-delà du quatrième degré et non-parents,90000,75.0,35.0,35.0,35.0,35.0
+Au-delà du quatrième degré et non-parents,120000,85.0,35.0,35.0,35.0,35.0
