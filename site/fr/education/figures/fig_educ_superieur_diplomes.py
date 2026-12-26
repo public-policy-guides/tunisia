@@ -12,6 +12,7 @@ chapitre. Relancer après une correction de la série (`tunisia-data`, puis
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -70,7 +71,7 @@ def _ecrire(df: pd.DataFrame) -> None:
     ]
     (FIGDATA / f"{SLUG}.csv").write_text("\n".join(head) + "\n" + df.to_csv(index=False), encoding="utf-8")
     side = "series: [{}]\nsources: [{}]\nfiches: [{}]\ncaveats: [{}]\ngenerated: {}\n".format(
-        SERIE, ", ".join(SOURCES), FICHE, ". ".join(CAVEATS), DATE)
+        SERIE, ", ".join(SOURCES), FICHE, json.dumps(". ".join(CAVEATS), ensure_ascii=False), DATE)
     (FIGDATA / f"{SLUG}.csv.yml").write_text(side, encoding="utf-8")
 
 

@@ -9,6 +9,7 @@ Les chunks du chapitre ne lancent PAS ce script : ils lisent le figdata. Pour le
 
 Répertoire par défaut : ~/projets/tunisia-data/data/raw/finances_locales/dgct_portail (hors git).
 """
+import json
 import sys
 import warnings
 from pathlib import Path
@@ -77,7 +78,7 @@ def main(rep):
             "# note : Articles 3303 (dépenses) et 4101 (recettes) des budgets des communes en parts des dépenses et des recettes, 2022 et 2023"]
     (OUT / "fig_educ_communes.csv").write_text("\n".join(head) + "\n" + df.to_csv(index=False), encoding="utf-8")
     (OUT / "fig_educ_communes.csv.yml").write_text(
-        f"series: []\nsources: [dgct-donnees-ouvertes]\nfiches: [{FICHE}]\ncaveats: [{cav}]\ngenerated: {DATE}\n",
+        f"series: []\nsources: [dgct-donnees-ouvertes]\nfiches: [{FICHE}]\ncaveats: [{json.dumps(cav, ensure_ascii=False)}]\ngenerated: {DATE}\n",
         encoding="utf-8")
     print(df.to_string())
 

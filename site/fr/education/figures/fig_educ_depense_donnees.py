@@ -19,6 +19,7 @@ de la note, qui comprennent la recherche, ne servent plus que de contrôle de la
 
 L'argument facultatif reçoit les tableaux Markdown des blocs repliés du chapitre.
 """
+import json
 import io
 import re
 import sys
@@ -119,7 +120,7 @@ def ecrire(slug, df, sources, caveats, note, series=()):
     ]
     (OUT / f"{slug}.csv").write_text("\n".join(head) + "\n" + df.to_csv(index=False), encoding="utf-8")
     side = "series: [{}]\nsources: [{}]\nfiches: [{}]\ncaveats: [{}]\ngenerated: {}\n".format(
-        ", ".join(series), ", ".join(sources), FICHE, ". ".join(caveats), DATE)
+        ", ".join(series), ", ".join(sources), FICHE, json.dumps(". ".join(caveats), ensure_ascii=False), DATE)
     (OUT / f"{slug}.csv.yml").write_text(side, encoding="utf-8")
 
 
