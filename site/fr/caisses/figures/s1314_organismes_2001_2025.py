@@ -25,8 +25,8 @@ base est marquée. Sur 2015-2017, la note de concordance de la série montre que
 prestations en espèce et capacité de financement sont quasi identiques d'une base à l'autre ; la
 rupture n'est pas corrigée pour autant. Les transferts courants entre APU ne sont isolés qu'à
 partir de 2005 (versés) et 2006 (reçus) : avant, les éditions base 1983 les fondent dans « autres
-transferts courants ». Le PIB au dénominateur est celui que retient le ministère des Finances
-(série `irpp-ratios`). 2024 est semi-définitif, 2025 provisoire.
+transferts courants ». Le PIB au dénominateur est le PIB de normalisation du guide
+(Q87 a ; série `denominateurs-depenses-etat-pib`). 2024 est semi-définitif, 2025 provisoire.
 """
 from __future__ import annotations
 
@@ -42,7 +42,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import figtools  # noqa: E402
 
 SERIE = "ins-comptes-organismes-securite-sociale"
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE = 2015  # base 1983 (2001-2014) → base 2015 (2015-2025)
 VUES = ("flux", "solde", "solde_pib", "transferts", "transferts_dep")
 
@@ -114,8 +114,8 @@ _L = {
                          "ar": "التحويلات بين الإدارات العمومية المقبوضة (م.د)"},
     "col_transf_verses": {"fr": "Transferts entre APU versés (MD)",
                           "ar": "التحويلات بين الإدارات العمومية المصروفة (م.د)"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "base_1983": {"fr": "base 1983", "ar": "أساس 1983"},
     "base_2015": {"fr": "base 2015", "ar": "أساس 2015"},
     "statut_definitif": {"fr": "définitif", "ar": "نهائي"},
@@ -153,10 +153,11 @@ def _grandeur(key: str) -> dict[int, tuple[float, int, str]]:
 
 
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} retenu par le ministère des Finances."""
+    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
+    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _segments(annees: list[int]) -> list[list[int]]:

@@ -58,7 +58,7 @@ import figtools  # noqa: E402
 SERIE = "cnss-retrospective-ressources-emplois"
 PAGE = 79  # ensemble des régimes, par régime : ressources, emplois, résultat
 PAGE_CAISSE = 78  # ensemble des régimes, toutes branches, avec CTF et RC
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE_PIB = 1997  # base 1983 → base 1997 des comptes nationaux
 MESURES = ("couverture", "md", "pib", "ressources")
 
@@ -118,8 +118,8 @@ _L = {
     "col_resultat_ressources": {"fr": "Résultat (% des ressources de la CNSS)",
                                 "ar": "النتيجة (% من موارد الصندوق)"},
     "col_estimations": {"fr": "Estimations provisoires", "ar": "تقديرات مؤقّتة"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "col_caisse": {"fr": "Total des ressources de la CNSS (MD)",
                    "ar": "مجموع موارد الصندوق الوطني للضمان الاجتماعي (م.د)"},
 }
@@ -164,10 +164,11 @@ def _ressources_caisse() -> dict[int, tuple[float, bool]]:
 
 
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} retenu par le ministère des Finances."""
+    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
+    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _donnees() -> dict[str, dict[int, dict[str, tuple[float, bool]]]]:

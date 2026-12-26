@@ -25,11 +25,11 @@ série sont tracés pour le montrer, dans la vue en dinars seulement : rapporté
 ressources des comptes de bilan, ils mêleraient deux comptabilités.
 
 LES DÉNOMINATEURS DES VUES EN POURCENTAGE.
-  - PIB : le PIB nominal retenu par le ministère des Finances (série `irpp-ratios`,
-    colonne `pib_minfin_MDT`, en millions de dinars courants), déduit du déficit budgétaire
-    publié en dinars et en points de PIB (fiche `sources/minfinances-recettes-fiscales.md`
-    de tunisia-data). Il passe en 1997 de la base 1983 à la base 1997 des comptes
-    nationaux : 19 066,2 MD en 1996, valeur de la base 1983 (série 30 d'UNdata, annuaire
+  - PIB : le PIB de normalisation du guide (Q87 a), base de l'INS la plus récente qui
+    couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`, en millions
+    de dinars courants ; PIB du ministère des Finances, base 1983 présumée, avant 1992).
+    Il passe en 1997 de la base 1983 à la base 1997 des comptes
+    nationaux : 19 066,0 MD en 1996, valeur de la base 1983 (série 30 d'UNdata, annuaire
     statistique de l'INS 1995-2001) ; 22 943,9 MD en 1997, valeur de la base 1997 (série 100
     d'UNdata), quand la base 1983 donnait 20 898 pour la même année — environ 10 % de plus
     du seul fait de la base (tunisia-data, `docs/croissances-revenus-prix.md`, et les
@@ -64,7 +64,7 @@ import figtools  # noqa: E402
 SERIE = "cnss-retrospective-ressources-emplois"
 SERIE_ENCAISSEES = "cnss-cotisations"
 PAGE_CAISSE = 78  # ensemble des régimes, toutes branches, avec CTF et RC
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE_PIB = 1997  # base 1983 → base 1997 des comptes nationaux (voir l'en-tête)
 MESURES = ("md", "pib", "ressources")
 
@@ -119,8 +119,8 @@ _L = {
     "col_ecart": {"fr": "Écart du total à la série encaissée (%)",
                   "ar": "فارق المجموع عن السلسلة المستخلصة (٪)"},
     "col_estimations": {"fr": "Estimations provisoires (MD)", "ar": "تقديرات مؤقّتة (م.د)"},
-    "col_pib": {"fr": "PIB, ministère des Finances (MD)",
-                "ar": "الناتج المحلي الإجمالي، وزارة المالية (م.د)"},
+    "col_pib": {"fr": "PIB retenu (MD)",
+                "ar": "الناتج المحلي الإجمالي المعتمد (م.د)"},
     "col_caisse": {"fr": "Total des ressources de la CNSS (MD)",
                    "ar": "مجموع موارد الصندوق الوطني للضمان الاجتماعي (م.د)"},
     "total": {"fr": "Total", "ar": "المجموع"},
@@ -177,10 +177,11 @@ def _ressources_caisse() -> dict[int, tuple[float, bool]]:
 
 
 def _pib() -> dict[int, float]:
-    """{année: PIB nominal en MD} retenu par le ministère des Finances."""
+    """{année: PIB nominal en MD} : PIB de normalisation du guide (Q87 a), base de l'INS la plus
+    récente qui couvre l'année (série `denominateurs-depenses-etat-pib`, colonne `pib_MDT`)."""
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _ratios(g: dict, mesure: str) -> dict:

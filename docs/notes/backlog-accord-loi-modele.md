@@ -344,6 +344,40 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   l'année), ruptures marquées, aucun coefficient calculé. Exception : un relevé documentaire garde le PIB du même
   document. Point de départ : `figures-denominateurs.csv`, ppg-check-denominators, note
   en-attente-revision-pib-ins-2026-12-09.md.
+  - [x] Constat (26/12) : la variante `accolee` de `pib-courant-enchaine` EST déjà la série de normalisation
+    (base INS la plus récente par année ; WDI « base non dite » avant 1992). Le dénominateur commun
+    (`denominateurs-depenses-etat-pib`, 68 figures ; `masse-salariale-ratios` ; `compensation-*`) prenait le PIB du
+    ministère en 1986-2009 et 2025 : il ne différait de l'INS qu'en 2002-2004 (− 2,1 à − 3,2 %), 2007-2009
+    (− 0,03 à + 0,35 %) et 2025 (+ 0,57 %).
+  - [x] tunisia-data #200 (fusionnée ; pas de CI dans ce dépôt, tests locaux verts sauf
+    `test_scan_tables.py::test_pilote_page_13`, qui échoue aussi sur main) : `masse_salariale.pib_retenu` = base INS
+    la plus récente (2015 > 1997 > 1983), ministère seulement en 1990-1991 ; propagé (masse salariale, irpp-ratios
+    `pib_cnat_MDT`, compensation, dénominateurs, LF) ; catalogue FR, fiches, tests.
+  - [ ] Branche `pib-normalisation-q87` de tunisia (worktree `../tunisia-q87`, poussée, sans PR) : caches
+    rafraîchis (10 séries + 4 caveats du catalog.snapshot) ; 20 modules de figures fr/ar passés de
+    `irpp-ratios.pib_minfin_MDT` à `denominateurs-depenses-etat-pib.pib_MDT` (caisses, cotisations, allocations
+    familiales, RSNA, tva_regimes ; libellé « PIB retenu (MD) » / « الناتج المحلي الإجمالي المعتمد (م.د) »).
+    RESTE : (a) la prose FR qui dit « PIB que retient le ministère des Finances » ou décrit l'ancienne règle :
+    caisses/_comptes_longue_periode.qmd (l. 39, 108, 165, 279, 345), cotisations_sociales/_bilan.qmd:111,
+    prestations_sociales/_prestations_familiales.qmd (512, 539, 552), _logement_social.qmd:644,
+    retraites/_secteur_prive.qmd:828, fiscalite/_tva.qmd:1180, remunerations_publiques/index.qmd:99 (chiffres :
+    2002-2004 11,20 ; 11,22 ; 10,95 %, 2025 13,56 %), entreprises_publiques/_recettes.qmd:116 ; puis les mêmes
+    passages en AR (terminologue) ; (b) rendre les volumes touchés un par un (plafond mémoire), comparer les figdata
+    (seules les années 2002-2004, 2007-2009, 2025 doivent bouger), régénérer `figures-denominateurs.csv`,
+    golden si besoin ; (c) PR, CI, fusion.
+  - [ ] tunisia-data : `caveats_ar` de `masse-salariale-ratios` (catalog.yml l. 26) décrit encore l'ancienne règle
+    (terminologue) ; `irpp_sur_pib_pct` reste sur le PIB du ministère (aucun lecteur dans les repères).
+  - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
+    avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
+    lecteur core-uemoa) — recherche de données, ralentie.
+- [ ] DÉCISION (auteur) — affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
+  construit par le guide, croissance des bases raccordée aux jonctions), et `annexe_dette._g_nominal` en tire la
+  croissance nominale du r − g. Q87 a dit « sans raccord ». Options : (A) retirer la vue enchaînée et calculer g
+  base par base (taux de la base la plus récente qui porte l'année et la précédente, sans indice) ; + conforme à
+  Q87 a, − perd l'illustration et réécrit ~2 paragraphes ; (B) garder la vue comme illustration, déjà dite
+  « construction du guide, ne sert de dénominateur à aucun ratio » ; + aucun travail, − écart à la lettre de Q87 a.
+  Recommandation : A (Sénégal a écarté toute série raccordée de l'affichage) ; changerait si l'auteur tient Q87 a
+  pour limité aux niveaux. Vérifier aussi que le WEO figure parmi les comparaisons (WDI et UNdata y sont).
 - Info (INF-09) : la copie ~/data/policy-guides-sources/tunisia/legislation-pdfs reste sur la branche
   catalogue-provenance jusqu'à la fusion par l'auteur (PR tricoteuses tunisian-tax-pdfs-data#1) : ne pas la
   repasser sur main avant (sinon Jo07178.pdf redevient un fichier de zéros).

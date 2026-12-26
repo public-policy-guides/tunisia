@@ -15,7 +15,8 @@ CNSS, forfait hospitalier CNRPS, contribution au programme des familles nécessi
 produit de la majoration FSE de 0,5 point. De 1995 à 2005, une seule ligne agrégée, « versements
 et contributions des caisses de sécurité sociale ». Le total détaillé de 1994 (37,0 MD) saute à
 57,0 MD en agrégat (1995) : la rupture de périmètre est marquée, jamais lissée. Le PIB au
-dénominateur de la vue au PIB est celui que retient le ministère des Finances (série `irpp-ratios`).
+dénominateur de la vue au PIB est le PIB de normalisation du guide (Q87 a ; série
+`denominateurs-depenses-etat-pib`).
 """
 from __future__ import annotations
 
@@ -30,7 +31,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[4] / "scripts"))
 import figtools  # noqa: E402
 
 SERIE = "lf-tableau-a-caisses"
-SERIE_PIB = "irpp-ratios"
+SERIE_PIB = "denominateurs-depenses-etat-pib"
 RUPTURE = 1995  # détail en trois composantes (1985-1994) → ligne agrégée (1995-2005)
 VUES = ("composantes", "pib", "recettes")
 
@@ -104,8 +105,8 @@ def _d():
 
 def _pib() -> dict[int, float]:
     import pandas as pd
-    return {int(r.annee): float(r.pib_minfin_MDT)
-            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_minfin_MDT)}
+    return {int(r.annee): float(r.pib_MDT)
+            for r in figtools.series(SERIE_PIB).itertuples() if not pd.isna(r.pib_MDT)}
 
 
 def _par_annee() -> dict[int, dict]:
@@ -121,7 +122,7 @@ def _par_annee() -> dict[int, dict]:
 
 def fig_vue(vue: str = "composantes"):
     """Une vue : "composantes" (empilement des trois lignes, puis agrégat, MD courants) ou
-    "pib" (total des versements prévus en % du PIB retenu par le ministère des Finances)."""
+    "pib" (total des versements prévus en % du PIB de normalisation du guide)."""
     figtools.apply_lang_font()
     ft = figtools.fig_text
     fig, ax = plt.subplots(figsize=(9, 5.2))
