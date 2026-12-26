@@ -218,10 +218,22 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
-  aucune cotisation salariée, alors que le modèle porte 0,2778 % salarié (à trancher, voir décision 4) ; art. 28 du
-  décret 95-538 (date d'effet), loi 94-28, décret 2007-1366, loi 2004-71 art. 15, loi 88-38, décret 90-548
-  (pêcheurs, « répartition du taux entre les régimes ») non lus ; éditions arabes non relues ; décret 2007-1406
+  aucune cotisation salariée, alors que le modèle porte 0,2778 % salarié (tranché : décision 4A) ; décret 2007-1406
   art. 6 : seconde lecture possible (supplément total 1,29 puis 2,00 au salarié, employeur ramené à 0).
+  **Lus le 26/12 (documentaliste, note `.claude/note-cnss-reports.md`, versée ici)** : décret 95-538 art. 28 (p. 693)
+  « entre en vigueur à compter du 1er janvier 1995 » → versé à `dispositifs/cnss.yml` ; art. 2 « taux de cotisations
+  des employeurs » (ar. concordant) : vise les taux sectoriels nets du point, ne dit pas sur quelle part le point
+  est pris ; loi 94-28 art. 15 (cotisation AT à la charge de l'employeur), art. 16 (« part de prélèvement … sur les
+  cotisations au titre des régimes de sécurité sociale » = base du point), art. 91 et 94 (interdiction des retenues
+  sur salaire pour les risques à la charge de l'employeur). → la décision 4A n'est PAS remise en cause : le point
+  est un prélèvement sur des cotisations payées par les deux parties (art. 16) ; les art. 15, 91, 94 visent la
+  cotisation AT propre (taux sectoriel), que le modèle laisse bien à l'employeur. Options si l'on rouvre : (A)
+  statu quo 13/18 sur le point ; (B) point entier à l'employeur (lecture de l'art. 15 étendue au point). Reco A
+  maintenue (rien de nouveau ne tranche ; la CNSS imprime 0,7222/0,2778). Loi 2004-71 art. 15 (p. 2229) : 6,75 %,
+  4 % employeur / 2,75 % salarié, concorde. Loi 88-38 : ne touche pas l'art. 41 (taux) → retirée des candidats
+  « taux » (intérêt : allocations familiales, 3 enfants, plafond 122 D, 1/1/1989). Décret 90-548 : pêcheurs
+  (loi 81-6), 7,5/4,5/3 % par branche, hors RSNA (précédent de ventilation réglementaire seulement).
+  Restent : OCR arabe de 94-28 (art. 15, 16, 91), 2004-71, 88-38, 90-548 ; loi 81-6 art. 30 ; décret 2007-1366.
 - [x] **DÉCISION 1 TRANCHÉE le 26/12 : A** (lecture en points gardée ; motivation versée au modèle, openfisca-tunisia #594) — (ancien libellé : DÉCISION À REPRENDRE, RSNA quote-part) — fait nouveau du 26/12 : relecture faite (97-555 : seulement
   l'art. 9 ; 2003-1212 fr et ar : « 7,25/20e de la masse » / « 7,25 من 20 من جملة مساهمات ») → indécidable par les
   textes, lecture littérale seule appuyée sur un texte. MAIS les autres branches sont fixées EN POINTS de salaire

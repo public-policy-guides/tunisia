@@ -37,20 +37,23 @@ etapes:
     nature: >
       Décret 95-538 : art. 1er fixe le tarif AT par 18 secteurs (de 0,60 % à 7,20 %) ; art. 2 « il est procédé
       au transfert d'un point des cotisations au régime général (loi 60-30) au profit du régime AT (loi 94-28) »
-      et fixe les taux des employeurs affiliés à la CNSS (de 0,50 % à 5 %). Art. 28 non relu (effet au
-      1er janvier 1995 d'après la note du modèle). La cotisation AT est celle des employeurs : le texte ne
-      crée aucune cotisation salariée AT et ne partage pas le « point » entre employeur et travailleur.
+      et fixe les taux des employeurs affiliés à la CNSS (de 0,50 % à 5 %). Art. 28 : « Le présent décret
+      entre en vigueur à compter du 1er janvier 1995 » (effet rétroactif). Loi 94-28 : art. 15, cotisation à
+      la charge de l'employeur seul ; art. 16, le décret fixe « la part de prélèvement à opérer au profit de ce
+      régime, sur les cotisations au titre des régimes de sécurité sociale » (base du point transféré). Aucun
+      texte ne dit sur quelle part (employeur ou travailleur) le point est pris : le modèle applique la clé
+      13/18 (convention, décision 4A du 26/12).
     date_effet: "1995-01-01"
     rupture: true
-    statut: verifie        # couche texte ; date d'effet (art. 28) non relue par le juriste, lue par le modèle (éd. ar. p. 693)
+    statut: verifie        # couche texte ; art. 28 lu (fr p. 693, documentaliste 26/12)
     textes:
       - loi: Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
-        article: art. 1er et 2
-        jo: JORT n° 30 du 14 avril 1995, p. 690 (art. 1er, début) et p. 691 (art. 1er fin, art. 2) (couche texte)
+        article: art. 1er, 2 et 28
+        jo: JORT n° 30 du 14 avril 1995, p. 690 (art. 1er, début), p. 691 (art. 1er fin, art. 2) et p. 693 (art. 28) (couche texte)
         url: https://www.pist.tn/jort/1995/1995F/Jo03095.pdf
       - loi: Loi n° 94-28 du 21 février 1994 portant régime de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
-        article: non relue
-        jo: JORT n° 15 de 1994, p. 308-318 (catalogue)
+        article: art. 15 et 16
+        jo: JORT n° 15 du 22 février 1994, p. 309 (art. 15) et p. 310 (art. 16) (couche texte)
         url: https://www.pist.tn/jort/1994/1994F/Jo01594.pdf
 
   - id: cnss-1996
