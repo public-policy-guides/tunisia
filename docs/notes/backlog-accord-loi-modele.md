@@ -165,8 +165,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   lecture de l'art. 27 de la LF 1983, éd. arabe ; (3) pensionnés CNRPS 1973 → **A**, garder 2 %.
   → (2) FAIT le 26/12 (LF 1983 art. 27-28, LF 1988 art. 29, LF 1989 art. 60 lus en arabe à l'OCR ; voir
   resolution-todo-irpp.md) ; (3) appliqué (rien à changer) ; (1) reste à faire.
-- [ ] **Dispositif cotisations (RSNA, pensions)** — décision B prise (voir ci-dessus) : brouillon
-  `docs/notes/brouillon-dispositif-cotisations.yml` (1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
+- [ ] **Dispositif cotisations (RSNA, pensions)** — décision 1 finalement A (26/12, après relecture) : le brouillon peut passer dans `dispositifs/` avec la lecture en points (valeurs du modèle), la lettre de l'art. 5 b exposée en note ; brouillon
+  `dispositifs/rsna-pensions.yml` (ex-brouillon, 26/12 ; 1960, 1974, 1988, 1994, 1997, 2003 lus au JORT). Désaccord
   d'interprétation avec le modèle sur la quote-part (art. 5 b du décret 74-499) : le modèle la lit en points de
   salaire (partage 5/18 – 13/18), le texte en fraction × taux global ; écarts dès 1997 (employeur 7,0139 % contre
   6,5625 % ; 2003 : 7,7639 % contre 7,2125 %, salarié 4,7361 % contre 4,5625 %). Reliquat : date d'effet de
@@ -197,14 +197,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2002-24), taux global 13/5 (loi 97-4), assurance maladie 5,32/6,04/6,75 % (décret 2007-1406 art. 6, JORT n° 49/2007
   p. 2158-2159, OCR). Accord : valeur 122/124, date 123/123, texte 119/121 (planchers réécrits). Écarts restants :
   maladie 1997 (3,4306/1,3194 : aucun texte, indécidable) ; citation de la protection sociale (2002-24 contre 60-30).
-- [ ] **CNSS hors pensions, reports** : aucun texte ne partage entre employeur et salarié les parts prélevées sur
+- [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
   aucune cotisation salariée, alors que le modèle porte 0,2778 % salarié (à trancher, voir décision 4) ; art. 28 du
   décret 95-538 (date d'effet), loi 94-28, décret 2007-1366, loi 2004-71 art. 15, loi 88-38, décret 90-548
   (pêcheurs, « répartition du taux entre les régimes ») non lus ; éditions arabes non relues ; décret 2007-1406
   art. 6 : seconde lecture possible (supplément total 1,29 puis 2,00 au salarié, employeur ramené à 0).
-- [ ] **DÉCISION À REPRENDRE (1, RSNA quote-part)** — fait nouveau du 26/12 : relecture faite (97-555 : seulement
+- [x] **DÉCISION 1 TRANCHÉE le 26/12 : A** (lecture en points gardée ; motivation versée au modèle, openfisca-tunisia #594) — (ancien libellé : DÉCISION À REPRENDRE, RSNA quote-part) — fait nouveau du 26/12 : relecture faite (97-555 : seulement
   l'art. 9 ; 2003-1212 fr et ar : « 7,25/20e de la masse » / « 7,25 من 20 من جملة مساهمات ») → indécidable par les
   textes, lecture littérale seule appuyée sur un texte. MAIS les autres branches sont fixées EN POINTS de salaire
   (maladie « 4,75 % prélevé sur le taux global », AT « un point », protection sociale « 0,4 % à prélever sur le
@@ -216,7 +216,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   modèle** (cohérence avec les branches fixées en points et avec le taux global), le guide exposant la lettre de
   l'art. 5 b et les deux lectures ; B2 si l'on tient à la lettre jusque dans la ventilation. Rien n'a été
   modifié dans le modèle en attendant.
-- [ ] **DÉCISION 4 (nouvelle) : cotisation AT salariée du modèle** (0,2778 % depuis 1995, 0,7222 % employeur) :
+- [x] **DÉCISION 4 TRANCHÉE le 26/12 : A** (convention documentée dans le modèle, #594) — cotisation AT salariée du modèle (0,2778 % depuis 1995, 0,7222 % employeur) :
   le décret 95-538 transfère « un point » du régime général sans le partager. (A) garder (clé 13/18 appliquée
   au point, comme les autres branches) ; (B) tout mettre à l'employeur. Reco A tant qu'aucun texte ne tranche
   (le point vient d'un taux global payé par les deux parties) ; à noter comme convention dans le modèle.
