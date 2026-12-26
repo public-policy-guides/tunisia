@@ -334,3 +334,16 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   de service), liens des registres, statuts « annonce », intégrité ~/data. ppg-verify-all du 26/12 : seul échec
   « contribute » (corrigé dans #103) et pytest absent du venv du worktree (non pertinent).
 - Gelés (ralentissement des collectes) : lots juriste CNRPS, TVA, lot 3 IRPP, IS.
+
+## Séries longues du PIB (Q87 a, décision de l'auteur du 26/12, tous pays ; sans urgence)
+
+- [ ] Affichage : toutes les séries du PIB ensemble, en ne gardant que les séries rétropolées (bases officielles de
+  l'INS et leurs rétropolations), sans raccord ; les écarts sur les années communes vont en note (modèle : senegal #100).
+  EDEN, WDI et WEO sont montrés en comparaison.
+- [ ] Ratios au PIB : série de normalisation choisie par période (la base officielle la plus récente qui couvre
+  l'année), ruptures marquées, aucun coefficient calculé. Exception : un relevé documentaire garde le PIB du même
+  document. Point de départ : `figures-denominateurs.csv`, ppg-check-denominators, note
+  en-attente-revision-pib-ins-2026-12-09.md.
+- Info (INF-09) : la copie ~/data/policy-guides-sources/tunisia/legislation-pdfs reste sur la branche
+  catalogue-provenance jusqu'à la fusion par l'auteur (PR tricoteuses tunisian-tax-pdfs-data#1) : ne pas la
+  repasser sur main avant (sinon Jo07178.pdf redevient un fichier de zéros).
