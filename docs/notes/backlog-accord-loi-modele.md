@@ -143,8 +143,13 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   2024-48 lu par le juriste ; « code annexé » traduit, non imprimé tel quel) ; LF 2001-2005 relues seulement par filiation du code et catalogue
   (couche texte chiffrée) ; origine des tirets du 10 % ajoutés 1990-2016 et texte supprimant le tiret
   « exportation » (loi 2006-80 art. 5) ; pages LF 2019 art. 14/18 (4529/4531) non vues à l'image ; modèle :
-  minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée ; note
-  droit_commun.yaml « pages 3429-3431 » à revoir.
+  minimum d'impôt 1990-2005 (plafond) non représenté ; plus-value optionnelle non mesurée .
+  **Lot du 26/12 (juriste, lecture à l'image)** : LF 2019 (loi 2018-56) art. 14 = p. 4528-4529 (et non 4529
+  seule), art. 18 = p. 4531 (effet 1/1/2021), art. 16 § 3 p. 4530 (minimum 0,2 %/0,1 %) ; LF 2025 (loi 2024-48)
+  art. 37 = p. 3430-3432 (§ 1 p. 3430-3431, § 2 40 % p. 3431, § 16 effet p. 3432) → notes du modèle corrigées
+  (openfisca-tunisia #596) et `is.yml` complété ; loi 2006-80 art. 5 § 1 (p. 4301) AJOUTE le tiret
+  « exportation » au 10 % (bénéfices dès 2008). Reports : texte qui RETIRE ce tiret (LF 2009-2018, art. 49 § I)
+  non trouvé ; éditions arabes des LF 2019 et 2025 non relues ; `jort_cache.db` sans pages pour 2018-56.
 - [x] **Dispositif TVA** (25/12 soir) : `dispositifs/tva.yml`, taux normal, réduit, intermédiaire, majoré
   1988-2018 lus au JORT ; accord 66/66 après openfisca-tunisia #589 (0.201.5 : entrée 2002 du taux
   intermédiaire, simple codification par la loi 2001-123, passée en note). Reliquat : fascicule 2001 (couche
