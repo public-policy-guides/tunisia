@@ -394,6 +394,12 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (à faire relire par le terminologue). Reste : d'autres caveats du catalogue portent des noms de colonnes entre
     accents graves (compensation-prevu-realise, energie-*, etc.) : la recette les refusera dès qu'une page les
     affichera ; règle à tenir dans tunisia-data : un caveat est lu par le public.
+    Lot 2 FAIT (27/12, tunisia-data #202) : 65 séries réécrites (contrôle : aucun chiffre perdu, un seul rétabli à
+    la main ; renvois docs/… retirés quand la série a une fiche ; accents graves retirés aussi de perimetre et
+    unite). RESTENT 57 séries : conventions collectives (grilles), CNSS (pyramides, rétrospective, résultat,
+    produits-charges), BCT (balance des paiements 1964-1996, résumé budgétaire), finances locales (CPSCL, BM,
+    interieur-article), entreprises publiques et STEG, commerce extérieur par régime, protectorat, smig-smag,
+    smig-48h, gbo-avantages, dette-exterieure-echeancier-creanciers, education-boursiers, finances-publiques-indicateurs.
   - [ ] tunisia-data : `irpp_sur_pib_pct` reste sur le PIB du ministère (aucun lecteur dans les repères).
   - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
     avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
