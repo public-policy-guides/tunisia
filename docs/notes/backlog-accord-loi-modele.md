@@ -224,7 +224,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   AS 4,5139/1,7361 (6,25, non ventilées), pensions 7,7639/4,7361, ATMP 0,7222/0,2778, PST 0,2889/0,1111, FSE 0,5 ;
   total 16/7,75 → taux de 2003 inchangés en 2006, conformes au modèle ; maladie/maternité/décès toujours non
   ventilés. Annuaires 2007-2009 : introuvables en ligne (CDX Wayback de cnss.tn : seuls 2010, 2013, 2017) →
-  exemplaire papier à demander (comme la Rétrospective). Repère : l'OCR échoue si la page n'est pas redressée
+  exemplaire papier à demander (comme la Rétrospective) → brouillon prêt, NON ENVOYÉ, pour notre contact juriste au CRES (nom hors git : elle ne doit pas être citée sans son accord ;
+  référente législation et données sociales) : brouillon du 26/12 dans le carnet de relations (hors git)
+  (la page des taux seulement ; vérifié : jamais reçus d'elle ; à joindre au fil du 27/11, à sa réponse ou avec la
+  relance du 12/01 ; envoi soumis à l'accord de l'utilisateur). Repère : l'OCR échoue si la page n'est pas redressée
   (pages pivotées de 90° ou 180° dans ce scan).
 - [ ] **CNSS hors pensions, reports** (piste de l'utilisateur, 26/12 : les annuaires statistiques précisent généralement les taux par branche — recherche en cours) : aucun texte ne partage entre employeur et salarié les parts prélevées sur
   le taux global (clé 13/18 du modèle = calcul) ; ventilation famille, maternité, décès : aucun texte trouvé
@@ -245,7 +248,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   « taux » (intérêt : allocations familiales, 3 enfants, plafond 122 D, 1/1/1989). Décret 90-548 : pêcheurs
   (loi 81-6), 7,5/4,5/3 % par branche, hors RSNA (précédent de ventilation réglementaire seulement).
   Restent : OCR arabe de 94-28 (art. 15, 16, 91), 2004-71, 88-38, 90-548 ; loi 81-6 art. 30 ; décret 2007-1366.
-- [ ] **DÉCISION 5 À PRENDRE (26/12) — date des taux de la loi 97-4** (RSNA : pensions, maladie, maternité,
+- [ ] **DÉCISION 5 TRANCHÉE le 26/12 : B** (tous les paliers de la loi 97-4 au 01/10/1996, modèle et guide ; À APPLIQUER : openfisca-tunisia rsna/* clés 1997-02-04 → 1996-10-01, notes « date inférée de l'art. 2 et de la pratique de la CNSS », tests ; guide : cnss.yml et rsna-pensions.yml, puis snapshots et accord) — (ancien libellé) date des taux de la loi 97-4** (RSNA : pensions, maladie, maternité,
   décès, famille, AT ; modèle et guide : 04/02/1997, publication ; CNSS : 01/10/1996). Faits : loi 97-4 art. 2, lu
   en français (JORT n° 10/1997 p. 155) et en arabe (Ja01097 p. 155, OCR 300 dpi, concordant : « تنطبق أحكام الفقرة
   الثانية من الفصل 41 … والخاصة بالتخفيض بنقطتين من نسبة الاشتراك المحمولة على كاهل المؤجر ابتداء من غرة أكتوبر
