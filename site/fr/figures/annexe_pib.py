@@ -16,8 +16,9 @@ D'OÙ VIENNENT LES DONNÉES. Cinq séries de `tunisia-data`, lues par `figtools.
 
   - `pib-courant-enchaine` : une ligne par année et par `variante` — `ins_base_1983`,
     `ins_base_1997`, `ins_base_2015` (les niveaux que l'INS a publiés ou recalculés),
-    `accolee` (ces niveaux mis bout à bout, sans correction) et `enchainee` (indice 100 en
-    2015, chaîné par les taux de croissance ; construction à fin d'illustration) ;
+    `accolee` (ces niveaux mis bout à bout, sans correction) et `enchainee` (indice chaîné
+    par les taux de croissance ; ni tracée ni diffusée ici, règle du 27/12/2026 : aucune série
+    aux prix courants n'est raccordée d'une base à l'autre) ;
   - `pib-croissance-par-base` : le taux de croissance annuel calculé à l'intérieur de chaque
     base, et sur les niveaux de la Banque mondiale avant 1992 ;
   - `pib-courant-recouvrements` : les années connues dans deux bases, et l'écart de niveau ;
@@ -43,9 +44,11 @@ RÈGLES.
     ronds, trait plein — les traits sont ceux des figures des volumes. La Banque mondiale,
     source extérieure et base non dite, est en gris.
   - **Une valeur recalculée par l'INS** (« rétropolée ») porte une marque creuse et un trait fin.
-  - **Les séries enchaînées sont des illustrations** : aucune ne sert de dénominateur à un ratio.
-  - Le seul calcul fait ici est l'indice de la série accolée (PIB de l'année ÷ PIB de 2015),
-    pour la comparer à l'indice de la série enchaînée ; il a sa propre colonne dans les données.
+  - **Aucune série aux prix courants n'est raccordée** : la croissance se lit base par base ; la
+    série accolée n'est tracée que pour montrer ses deux taux faux. Seul l'indice de volume
+    enchaîné (`fig-pib-volume`) reste, comme illustration ; il ne sert de dénominateur à aucun
+    ratio.
+  - Aucun calcul n'est fait ici : tout est lu dans les séries.
 """
 from __future__ import annotations
 
@@ -84,23 +87,25 @@ VARIANTES_INS = {"ins_base_1983": "base 1983", "ins_base_1997": "base 1997",
                  "ins_base_2015": "base 2015"}
 RETROPOLEE = "rétropolée par l'INS"   # valeur de la colonne `construction`
 EXTERIEUR = "rapport extérieur"       # valeur de la colonne `famille` : la Banque mondiale
-ANNEE_INDICE = 2015                   # l'indice de la série enchaînée vaut 100 cette année-là
+# Colonnes propres à la variante `enchainee` de `pib-courant-enchaine`, non diffusée.
+COLONNES_ENCHAINEE = ("indice_2015_100", "base_du_taux", "ecart_base_1983_pct",
+                      "ecart_base_1997_pct", "ecart_base_2015_pct")
 
 _L = {
     "x": {"fr": "Année", "ar": "السنة"},
+    "y_md_court": {"fr": "PIB aux prix courants, millions de dinars\n(échelle logarithmique)",
+                   "ar": "الناتج المحلي الإجمالي بالأسعار الجارية، بملايين الدنانير\n(سلّم لوغاريتمي)"},
     "y_md": {"fr": "PIB aux prix courants, millions de dinars (échelle logarithmique)",
              "ar": "الناتج المحلي الإجمالي بالأسعار الجارية، بملايين الدنانير (سلّم لوغاريتمي)"},
     "y_taux": {"fr": "Croissance du PIB aux prix courants, % par an",
                "ar": "نموّ الناتج المحلي الإجمالي بالأسعار الجارية، % سنويًا"},
-    "y_indice": {"fr": "PIB aux prix courants, indice 2015 = 100\n(échelle logarithmique)",
-                 "ar": "الناتج بالأسعار الجارية، مؤشّر 2015 = 100\n(سلّم لوغاريتمي)"},
     "y_taux_court": {"fr": "Croissance aux prix courants,\n% par an",
                      "ar": "النموّ بالأسعار الجارية،\n% سنويًا"},
     # vues
     "vue_niveaux": {"fr": "Les niveaux, base par base", "ar": "المستويات حسب الأساس"},
     "vue_croissance": {"fr": "La croissance, base par base", "ar": "النموّ حسب الأساس"},
-    "vue_enchainee": {"fr": "Série accolée et série enchaînée",
-                      "ar": "السلسلة الموصولة دون تصحيح والسلسلة المسلسلة"},
+    "vue_accolee": {"fr": "La série accolée et ses deux taux faux",
+                    "ar": "السلسلة الموصولة دون تصحيح ونسبتاها الخاطئتان"},
     # bases et séries
     "b1983": {"fr": "base 1983", "ar": "أساس 1983"},
     "b1997": {"fr": "base 1997", "ar": "أساس 1997"},
@@ -115,16 +120,13 @@ _L = {
     "retropole_court": {"fr": "rétropolé par l'INS", "ar": "معاد احتسابه من المعهد"},
     "publie_court": {"fr": "publié", "ar": "منشور"},
     "recouvrement": {"fr": "années connues dans deux bases", "ar": "سنوات معروفة على أساسين"},
-    "enchainee": {"fr": "série enchaînée par nos soins — illustration",
-                  "ar": "سلسلة مسلسلة من إعدادنا — للتوضيح"},
     "accolee": {"fr": "série accolée : niveaux publiés mis bout à bout",
                 "ar": "سلسلة موصولة دون تصحيح: المستويات المنشورة متتالية"},
-    "enchainee_court": {"fr": "série enchaînée", "ar": "السلسلة المسلسلة"},
     "accolee_court": {"fr": "série accolée", "ar": "السلسلة الموصولة دون تصحيح"},
     "taux_faux": {"fr": "taux faux de la série accolée (année de jonction)",
                   "ar": "نسبة خاطئة في السلسلة الموصولة (سنة الوصل)"},
-    "taux_base": {"fr": "croissance dans l'ancienne base (retenue par la série enchaînée)",
-                  "ar": "النموّ في الأساس القديم (المعتمد في السلسلة المسلسلة)"},
+    "taux_base": {"fr": "croissance calculée dans l'ancienne base",
+                  "ar": "النموّ المحسوب في الأساس القديم"},
     # textes des ruptures et des infobulles
     "rup": {"fr": "{a} : niveau {e} %", "ar": "{a}: المستوى {e} %"},
     "ib_rup": {"fr": "Jonction de {a} : le PIB de {a} vaut {n} MD dans la {bn} et {o} MD dans "
@@ -144,19 +146,14 @@ _L = {
                       "({v} % dans la {bo}) et le changement de base (niveau {e} %)",
                 "ar": "{a} · السلسلة الموصولة دون تصحيح: {f} % — نسبة خاطئة. تجمع بين النموّ "
                       "({v} % في {bo}) وتغيير الأساس (المستوى {e} %)"},
-    "ib_vrai": {"fr": "{a} · série enchaînée : {v} %, taux calculé dans la {bo}",
-                "ar": "{a} · السلسلة المسلسلة: {v} %، نسبة محسوبة في {bo}"},
-    "ib_indice": {"fr": "{a} · {s} : indice {v}", "ar": "{a} · {s}: المؤشّر {v}"},
+    "ib_vrai": {"fr": "{a} · croissance dans la {bo} : {v} %",
+                "ar": "{a} · النموّ في {bo}: {v} %"},
     "et_faux": {"fr": "{f} % apparent\npour {v} %", "ar": "{f} % ظاهريًا\nمقابل {v} %"},
     # figure en volume
     "y_vol": {"fr": "Croissance du PIB en volume, % par an",
               "ar": "نموّ الناتج المحلي الإجمالي بالحجم، % سنويًا"},
-    "y_indices": {"fr": "PIB, indice 2015 = 100 (échelle logarithmique)",
-                  "ar": "الناتج المحلي الإجمالي، مؤشّر 2015 = 100 (سلّم لوغاريتمي)"},
     "vue_volume": {"fr": "La croissance en volume, 1961-2025",
                    "ar": "النموّ بالحجم، 1961-2025"},
-    "vue_nominal_volume": {"fr": "Prix courants et volume",
-                           "ar": "الأسعار الجارية والحجم"},
     "vol_retenu": {"fr": "taux retenu pour l'indice enchaîné",
                    "ar": "النسبة المعتمدة في المؤشّر المسلسل"},
     "vol_tn": {"fr": "comptes tunisiens (INS, Nations unies) :",
@@ -179,12 +176,6 @@ _L = {
                       "ar": "{a} · النسبة المعتمدة: {v} % ({s}، {b}، {p})"},
     "ib_vol_bm": {"fr": " — Banque mondiale : {v} %, écart de {e} point(s)",
                   "ar": " — البنك الدولي: {v} %، فارق {e} نقطة"},
-    "ind_nominal": {"fr": "aux prix courants : série enchaînée par nos soins — illustration",
-                    "ar": "بالأسعار الجارية: سلسلة مسلسلة من إعدادنا — للتوضيح"},
-    "ind_volume": {"fr": "en volume : indice enchaîné par nos soins — illustration",
-                   "ar": "بالحجم: مؤشّر مسلسل من إعدادنا — للتوضيح"},
-    "ind_nominal_court": {"fr": "prix courants", "ar": "الأسعار الجارية"},
-    "ind_volume_court": {"fr": "volume", "ar": "الحجم"},
     "col_famille": {"fr": "Famille de sources", "ar": "صنف المصدر"},
     "col_prix": {"fr": "Année de prix", "ar": "سنة الأسعار"},
     "col_taux_vol": {"fr": "Croissance en volume (%)", "ar": "النموّ بالحجم (%)"},
@@ -192,10 +183,6 @@ _L = {
     "col_taux_imprime": {"fr": "Taux imprimé (%)", "ar": "النسبة المطبوعة (%)"},
     "col_indice_vol": {"fr": "Indice de volume enchaîné, 2015 = 100",
                        "ar": "مؤشّر الحجم المسلسل، 2015 = 100"},
-    "col_indice_nominal": {"fr": "Indice aux prix courants enchaîné, 2015 = 100",
-                           "ar": "مؤشّر الأسعار الجارية المسلسل، 2015 = 100"},
-    "col_taux_nominal": {"fr": "Croissance aux prix courants (%)",
-                         "ar": "النموّ بالأسعار الجارية (%)"},
     "col_taux_bm": {"fr": "Croissance en volume selon la Banque mondiale (%)",
                     "ar": "النموّ بالحجم حسب البنك الدولي (%)"},
     "col_ecart_bm": {"fr": "Écart à la Banque mondiale (points)",
@@ -208,18 +195,9 @@ _L = {
     "col_construction": {"fr": "Construction", "ar": "طريقة الإعداد"},
     "col_base": {"fr": "Base", "ar": "الأساس"},
     "col_pib": {"fr": "PIB aux prix courants (MD)", "ar": "الناتج بالأسعار الجارية (م.د)"},
-    "col_indice": {"fr": "Indice de la série enchaînée, 2015 = 100",
-                   "ar": "مؤشّر السلسلة المسلسلة، 2015 = 100"},
-    "col_indice_accolee": {"fr": "Indice de la série accolée, 2015 = 100 (calculé ici : PIB ÷ "
-                                 "PIB de 2015)",
-                           "ar": "مؤشّر السلسلة الموصولة، 2015 = 100 (محسوب هنا)"},
     "col_taux": {"fr": "Croissance aux prix courants (%)", "ar": "النموّ بالأسعار الجارية (%)"},
     "col_faux": {"fr": "Taux faux", "ar": "نسبة خاطئة"},
-    "col_base_taux": {"fr": "Base du taux", "ar": "أساس النسبة"},
     "col_jonction": {"fr": "Jonction", "ar": "الوصل"},
-    "col_e1983": {"fr": "Écart à la base 1983 (%)", "ar": "الفارق مع أساس 1983 (%)"},
-    "col_e1997": {"fr": "Écart à la base 1997 (%)", "ar": "الفارق مع أساس 1997 (%)"},
-    "col_e2015": {"fr": "Écart à la base 2015 (%)", "ar": "الفارق مع أساس 2015 (%)"},
     "col_pib_n": {"fr": "PIB de l'année, base du taux (MD)", "ar": "ناتج السنة (م.د)"},
     "col_pib_n1": {"fr": "PIB de l'année précédente, même base (MD)",
                    "ar": "ناتج السنة السابقة، الأساس نفسه (م.د)"},
@@ -452,19 +430,20 @@ def _recouvrements() -> dict[tuple[int, str], dict]:
 def _jonctions() -> list[dict]:
     """Les années où la série accolée change de base : une ligne par jonction.
 
-    `faux` : le taux apparent de la série accolée ; `vrai` : le taux retenu par la série
-    enchaînée, calculé dans l'ancienne base ; `ecart` : l'écart de niveau entre les deux bases
-    cette année-là. Tout est lu dans les séries.
+    `faux` : le taux apparent de la série accolée ; `vrai` : le taux calculé dans l'ancienne
+    base (`pib-croissance-par-base`) ; `ecart` : l'écart de niveau entre les deux bases cette
+    année-là. Tout est lu dans les séries.
     """
     acc = _variante("accolee")
-    ench = _variante("enchainee").set_index("annee")
+    cro = _croissance().set_index(["annee", "base"])["croissance_pct"]
     rec = _recouvrements()
     out = []
     for r in acc[acc["croissance_fausse"] == "oui"].itertuples(index=False):
         a = int(r.annee)
         e = rec[(a, r.base)]
         out.append(dict(annee=a, base_nouvelle=r.base, base_ancienne=e["base_ancienne"],
-                        faux=float(r.croissance_pct), vrai=float(ench.loc[a, "croissance_pct"]),
+                        faux=float(r.croissance_pct),
+                        vrai=float(cro.loc[(a, e["base_ancienne"])]),
                         ecart=float(e["ecart_pct"]), nouveau=float(e["pib_base_nouvelle_MD"]),
                         ancien=float(e["pib_base_ancienne_MD"])))
     return out
@@ -626,39 +605,29 @@ def fig_croissance():
     return fig
 
 
-# --- vue 3 : série accolée et série enchaînée --------------------------------------------
+# --- vue 3 : la série accolée et ses deux taux faux ---------------------------------------
 
-def _indice_accolee():
-    """Indice 2015 = 100 de la série accolée : PIB de l'année ÷ PIB de 2015 (seul calcul fait ici)."""
-    acc = _variante("accolee").set_index("annee")
-    return 100 * acc["pib_MD"] / float(acc.loc[ANNEE_INDICE, "pib_MD"])
-
-
-def fig_enchainee():
-    """Indice (haut) et taux de croissance (bas) de la série accolée et de la série enchaînée."""
+def fig_accolee():
+    """Niveaux (haut) et taux de croissance (bas) de la série accolée, avec ses deux taux faux."""
     figtools.apply_lang_font()
-    ench = _variante("enchainee").set_index("annee")
     acc = _variante("accolee").set_index("annee")
-    indice_acc = _indice_accolee()
     jonctions = _jonctions()
+    x0, x1 = int(acc.index.min()), int(acc.index.max())
     fig, (haut, bas) = plt.subplots(2, 1, figsize=(9.5, 8.2), sharex=True,
                                     gridspec_kw=dict(height_ratios=[3, 2.4], hspace=0.08))
-    # Haut : les deux indices.
-    haut.plot(indice_acc.index, indice_acc.values, ls="--", lw=1.6, color=BRUN, zorder=2)
-    haut.plot(ench.index, ench["indice_2015_100"], ls="-", lw=1.9, color=VIOLET, zorder=3)
-    for j in jonctions:   # l'année de jonction et celle qui la précède, sur les deux séries
+    # Haut : les niveaux mis bout à bout.
+    haut.plot(acc.index, acc["pib_MD"], ls="--", lw=1.6, color=BRUN, zorder=2)
+    for j in jonctions:   # l'année de jonction et celle qui la précède
         for a in (j["annee"] - 1, j["annee"]):
-            for valeur, coul, marque, cle in (
-                    (float(indice_acc.loc[a]), BRUN, "D", "accolee_court"),
-                    (float(ench.loc[a, "indice_2015_100"]), VIOLET, "o", "enchainee_court")):
-                p, = haut.plot([a], [valeur], marque, ms=4.2, color=coul, mfc="white", zorder=4)
-                figtools.infobulle(p, _lab("ib_indice", a=a, s=_lab(cle), v=_nombre(valeur, 2)))
-    _cadre(haut, _lab("y_indice"), int(ench.index.min()), int(ench.index.max()), xlabel=False)
-    _echelle_log(haut, [0.5, 1, 2, 5, 10, 20, 50, 100, 200])
+            valeur = float(acc.loc[a, "pib_MD"])
+            p, = haut.plot([a], [valeur], "D", ms=4.2, color=BRUN, mfc="white", zorder=4)
+            figtools.infobulle(p, _lab("ib_niveau", a=a, b=_lab("accolee_court"),
+                                       c=_base(acc.loc[a, "base"]), v=_nombre(valeur)))
+    _cadre(haut, _lab("y_md_court"), x0, x1, xlabel=False)
+    _echelle_log(haut, [500, 1000, 2000, 5000, 10000, 20000, 50000, 100000, 200000])
     _marque_jonctions(haut)
-    # Bas : les taux. Les deux séries ont le même taux partout, sauf aux jonctions.
+    # Bas : les taux ; aux jonctions, le taux apparent et le taux calculé dans l'ancienne base.
     bas.plot(acc.index, acc["croissance_pct"], ls="--", lw=1.2, color=BRUN, zorder=2)
-    bas.plot(ench.index, ench["croissance_pct"], ls="-", lw=1.5, color=VIOLET, zorder=3)
     bas.axhline(0, color=GRIS, lw=0.8, zorder=1)
     for j in jonctions:
         a = j["annee"]
@@ -673,10 +642,9 @@ def fig_enchainee():
         bas.annotate(_ft("et_faux", f=_signe(j["faux"]), v=_signe(j["vrai"])),
                      xy=(a, j["faux"]), xytext=(9, 2), textcoords="offset points",
                      ha="left", va="center", fontsize=7.5, color=ROUGE)
-    _cadre(bas, _lab("y_taux_court"), int(ench.index.min()), int(ench.index.max()))
+    _cadre(bas, _lab("y_taux_court"), x0, x1)
     _marque_jonctions(bas, texte=False)
     poignees = [
-        Line2D([], [], color=VIOLET, ls="-", lw=1.9, label=figtools.fig_text(_lab("enchainee"))),
         Line2D([], [], color=BRUN, ls="--", lw=1.6, label=figtools.fig_text(_lab("accolee"))),
         Line2D([], [], color=ROUGE, marker="X", ms=8, ls="", mec="white",
                label=figtools.fig_text(_lab("taux_faux"))),
@@ -690,7 +658,7 @@ def fig_enchainee():
 
 def vues_bases():
     return [(_lab("vue_niveaux"), fig_niveaux()), (_lab("vue_croissance"), fig_croissance()),
-            (_lab("vue_enchainee"), fig_enchainee())]
+            (_lab("vue_accolee"), fig_accolee())]
 
 
 # --- données téléchargeables -------------------------------------------------------------
@@ -698,16 +666,14 @@ def vues_bases():
 def table_bases():
     """Toutes les lignes tracées, avec leurs colonnes de provenance.
 
-    Les lignes de `pib-courant-enchaine` (cinq variantes) puis celles de
-    `pib-croissance-par-base` (variante « croissance par base »), sans rien retrancher. Une
-    seule colonne est calculée ici : l'indice de la série accolée.
+    Les lignes de `pib-courant-enchaine` (quatre variantes : les trois bases et la série
+    accolée ; la variante `enchainee` n'est pas tracée, donc pas diffusée, avec ses colonnes
+    propres) puis celles de `pib-croissance-par-base` (variante « croissance par base »).
     """
     import pandas as pd
-    e = _enchaine().copy()
+    e = _enchaine()
+    e = e[e["variante"] != "enchainee"].drop(columns=list(COLONNES_ENCHAINEE)).copy()
     e.insert(1, "serie", SERIE_ENCHAINE)
-    indice = _indice_accolee()
-    e["indice_accolee"] = [round(float(indice.loc[a]), 3) if v == "accolee" else None
-                           for a, v in zip(e["annee"], e["variante"])]
     c = _croissance().copy()
     c.insert(1, "serie", SERIE_CROISSANCE)
     c["variante"] = "croissance_par_base"
@@ -715,11 +681,8 @@ def table_bases():
     colonnes = {
         "annee": "col_annee", "serie": "col_serie", "variante": "col_variante",
         "construction": "col_construction", "base": "col_base", "pib_MD": "col_pib",
-        "indice_2015_100": "col_indice", "indice_accolee": "col_indice_accolee",
         "croissance_pct": "col_taux", "croissance_fausse": "col_faux",
-        "base_du_taux": "col_base_taux", "jonction": "col_jonction",
-        "ecart_base_1983_pct": "col_e1983", "ecart_base_1997_pct": "col_e1997",
-        "ecart_base_2015_pct": "col_e2015", "pib_n_MD": "col_pib_n",
+        "jonction": "col_jonction", "pib_n_MD": "col_pib_n",
         "pib_n_1_MD": "col_pib_n1", "publication": "col_publication",
         "meme_publication": "col_meme_publication", "retropole": "col_retropole",
         "source": "col_source", "provenance": "col_provenance",
@@ -876,58 +839,22 @@ def fig_volume():
     return fig
 
 
-def fig_nominal_volume():
-    """Les deux indices enchaînés, 2015 = 100 : aux prix courants et en volume."""
-    figtools.apply_lang_font()
-    nominal = _variante("enchainee")
-    volume = _volume_enchaine()
-    fig, ax = plt.subplots(figsize=(9.5, 5.6))
-    ax.plot(nominal["annee"], nominal["indice_2015_100"], ls="-", lw=1.9, color=VIOLET, zorder=3)
-    ax.plot(volume["annee"], volume["indice_volume_2015_100"], ls="-.", lw=1.9, color=SARCELLE,
-            zorder=3)
-    for d, col, coul, marque, cle in (
-            (nominal, "indice_2015_100", VIOLET, "o", "ind_nominal_court"),
-            (volume, "indice_volume_2015_100", SARCELLE, "D", "ind_volume_court")):
-        for r in d[d["annee"] % 5 == 0].itertuples(index=False):
-            v = float(getattr(r, col))
-            p, = ax.plot([r.annee], [v], marque, ms=4, color=coul, mfc="white", zorder=4)
-            figtools.infobulle(p, _lab("ib_indice", a=int(r.annee), s=_lab(cle),
-                                       v=_nombre(v, 2)))
-    _cadre(ax, _lab("y_indices"), int(volume["annee"].min()), int(volume["annee"].max()))
-    _echelle_log(ax, [0.5, 1, 2, 5, 10, 20, 50, 100, 200])
-    poignees = [
-        Line2D([], [], color=VIOLET, ls="-", lw=1.9, marker="o", mfc="white", ms=4,
-               label=figtools.fig_text(_lab("ind_nominal"))),
-        Line2D([], [], color=SARCELLE, ls="-.", lw=1.9, marker="D", mfc="white", ms=4,
-               label=figtools.fig_text(_lab("ind_volume"))),
-    ]
-    _legende(ax, poignees, ncol=1)
-    fig.tight_layout()
-    return fig
-
-
 def vues_volume():
-    return [(_lab("vue_volume"), fig_volume()),
-            (_lab("vue_nominal_volume"), fig_nominal_volume())]
+    return [(_lab("vue_volume"), fig_volume())]
 
 
 def table_volume():
-    """Tous les taux en volume, l'indice de volume enchaîné et l'indice aux prix courants tracé.
+    """Tous les taux en volume et l'indice de volume enchaîné.
 
     Les lignes de `pib-croissance-volume`, puis celles de `pib-volume-enchaine`, sans rien
-    retrancher ; puis la variante enchaînée de `pib-courant-enchaine`, que la seconde vue trace.
+    retrancher.
     """
     import pandas as pd
     v = _volume().copy()
     v.insert(1, "serie", SERIE_VOLUME)
     e = _volume_enchaine().copy()
     e.insert(1, "serie", SERIE_VOLUME_ENCHAINE)
-    n = _variante("enchainee")[["annee", "construction", "indice_2015_100", "croissance_pct",
-                                "base_du_taux"]].copy()
-    n = n.rename(columns={"indice_2015_100": "indice_nominal", "croissance_pct": "taux_nominal",
-                          "base_du_taux": "base"})
-    n.insert(1, "serie", SERIE_ENCHAINE)
-    d = _lisible(pd.concat([v, e, n], ignore_index=True))
+    d = _lisible(pd.concat([v, e], ignore_index=True))
     colonnes = {
         "annee": "col_annee", "serie": "col_serie", "source": "col_source",
         "famille": "col_famille", "base": "col_base", "annee_de_prix": "col_prix",
@@ -936,8 +863,8 @@ def table_volume():
         "publication": "col_publication", "indice_volume_2015_100": "col_indice_vol",
         "jonction": "col_jonction", "construction": "col_construction",
         "croissance_banque_mondiale_pct": "col_taux_bm",
-        "ecart_banque_mondiale_points": "col_ecart_bm", "indice_nominal": "col_indice_nominal",
-        "taux_nominal": "col_taux_nominal", "provenance": "col_provenance", "note": "col_note",
+        "ecart_banque_mondiale_points": "col_ecart_bm", "provenance": "col_provenance",
+        "note": "col_note",
     }
     oubliees = set(d.columns) - set(colonnes)
     if oubliees:

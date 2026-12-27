@@ -752,20 +752,35 @@ _L["v_solde"] = {"fr": "solde global = primaire − intérêts", "ar": "النت
 SERIE_INTERET = "finances-publiques-charge-interet"
 
 
+# Ordre de préférence des bases pour le taux d'une année : la plus récente d'abord.
+_BASES_G = ("base 2015", "base 1997", "base 1983", "base non dite (Banque mondiale, avant 1992)")
+
+
 def _g_nominal() -> dict:
-    """Croissance nominale du PIB, base-cohérente (série enchaînée), pour éviter les sauts de base."""
-    p = figtools.series("pib-courant-enchaine")
-    p = p[p["variante"] == "enchainee"][["annee", "pib_MD"]].sort_values("annee")
-    niv = dict(zip(p["annee"].astype(int), p["pib_MD"]))
-    return {a: (niv[a] / niv[a - 1] - 1) * 100 for a in niv if (a - 1) in niv}
+    """Croissance nominale du PIB, calculée base par base, sans série raccordée ni indice.
+
+    Pour chaque année, le taux de la base la plus récente qui porte à la fois l'année et la
+    précédente (série `pib-croissance-par-base`, rapport des deux niveaux de la même base) ;
+    aux jonctions, c'est donc le taux de l'ancienne base, jamais le saut d'une base à l'autre
+    (annexe PIB, règle du 27/12/2026). Avant 1992, niveaux de la Banque mondiale.
+    """
+    c = figtools.series("pib-croissance-par-base")
+    rang = {b: i for i, b in enumerate(_BASES_G)}
+    inconnues = set(c["base"]) - set(rang)
+    if inconnues:   # une base nouvelle en amont doit être classée ici, pas ignorée
+        raise KeyError(f"bases sans rang : {sorted(inconnues)}")
+    c = c.assign(rang=c["base"].map(rang)).sort_values(["annee", "rang"])
+    c = c.drop_duplicates("annee", keep="first")
+    return {int(r.annee): (float(r.pib_n_MD) / float(r.pib_n_1_MD) - 1) * 100
+            for r in c.itertuples(index=False)}
 
 
 def _rg() -> pd.DataFrame:
     """Écart r − g sur longue période : coût apparent (intérêt/dette) vs croissance nominale.
 
     `r` = charge d'intérêt de l'année / encours de dette publique de l'année précédente (MdF).
-    `g` = croissance nominale du PIB, série ENCHAÎNÉE base-cohérente (sans les sauts de base des
-    comptes nationaux — cf. annexe PIB).
+    `g` = croissance nominale du PIB, base par base (taux de la base la plus récente qui porte
+    l'année et la précédente ; jamais le saut d'une base à l'autre — cf. annexe PIB).
     """
     fp = _fp()[["annee", "dette_MDT"]].copy()
     it = figtools.series(SERIE_INTERET).copy()
