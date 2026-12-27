@@ -516,7 +516,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
-- [ ] Tier C, décompte (core e511fa9, openfisca-tunisia après #607, 27/12) : A 0, B 1, C 2 310, D 5 758 ; avant
+- [ ] Tier C, décompte (openfisca-tunisia après #615, 0.201.30, 27/12 après-midi) : **C 961** (950 dans
+  fonction_publique, 13 couples corps × date : `/tmp/tierc/lot8-paires.csv`, lot 8 en cours chez le juriste) ; 2 hors
+  grilles (BIC, sans référence). Après #614 : C 1 122.
+  Décompte précédent (core e511fa9, openfisca-tunisia après #607, 27/12) : A 0, B 1, C 2 310, D 5 758 ; avant
   (core d5f72e4+, openfisca-tunisia b71b7e11) : A 0, B 1, C 3 134, D 5 065
   (palier D de core #252). C restants : ISM de fonction_publique (27 couples du lot 2 et 3 corps sans référence,
   385 « no reference »), plus ~60 hors grilles (accises sans référence, forfaits BIC, cotisations maladie RSA/RSAA
@@ -572,11 +575,16 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   établi : absence au catalogue ≠ absence de texte ; BCT 80 millimes en 1980).
   Lot 7 (27/12, d'après les constats des lots 3-4) : openfisca-tunisia #612 (0.201.27) : notes D datées sur 31 fichiers
   (instituteurs 1999, surveillance socio-éducative 2000, métiers du sport 2008, bibliothèques 1999), valeurs inchangées.
-  - [ ] **RSA (MOD-25, en cours 27/12, modeliste, PR 0.201.29 attendue)** : CONSTAT : `periode_remplacement_base`
+  - [x] **RSA (MOD-25, openfisca-tunisia #614, 0.201.29)** : CONSTAT : `periode_remplacement_base`
     (10 ans) n'est pas la fenêtre du salaire de référence mais le seuil du barème d'annuités (4 %/an puis 2 %/an),
     conforme à l'art. 49 de la loi 81-6 (40 trimestres) ; seule sa documentation était fausse. La règle de l'art. 50
     (moyenne des 3 ou 5 dernières années, la plus avantageuse) va dans une `rsa_salaire_de_reference` calquée sur
-    le RSNA (`regimes/rsna.py`, formula_1974_01_01).
+    le RSNA (`regimes/rsna.py`, formula_1974_01_01). Fait : paramètres `retraite/rsa/salaire_reference/` (3 et 5
+    ans), année d'ouverture exclue (aligné sur le RSNA, sans texte propre), 2 tests. Reports (REFONTE RSA) : l'art. 50
+    définit le salaire de référence comme SMAG × 300 jours × coefficient multiplicateur moyen des cotisations des 3
+    ou 5 dernières années (non modélisé : moyenne des salaires de base à la place) ; `rsa_pension` toujours cassée ;
+    base de 180 jours sans texte ; rectificatif JORT 26/1981 p. 844 non lu ; tests Python de tests_pension en erreur
+    numba (`partition(float32)`) en local, préexistants.
   - [x] **Accises (MOD-26, 27/12)** : `docs/notes/tier-c/mod26-resultats.csv` (43 lignes : 25 conformes, 3 dates
     fausses, 2 taux faux, 1 absent du texte, 10 positions non modélisées, 2 indécidables) → openfisca-tunisia #613
     (0.201.28) : maassel 135 % (2018-2020) puis 10 %, recharges de vapotage 10 % dès le 1/1/2021 (LF 2021 art. 22,
@@ -594,13 +602,18 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Plafond SS (TXT-22, `txt22-resultats.csv`) : loi 60-30 art. 40-41 (JORT 57/1960 p. 1605, lu à l'image) :
     cotisations sur « l'ensemble des salaires », sans plafond ; le « 6 SMIG » du modèle n'a pas de base dans cette
     loi ; art. 88 renvoie à l'art. 27 de la loi 57-73 (JORT 43/1957, non lu) pour les indemnités en espèces.
-  - [ ] Lots 6 et 4 relus (TXT-22 b, `txt22b-resultats.csv`, 12 vérifiés) : 0 faux à montants lus — technologues
+  - [x] Lots 6 et 4 relus (TXT-22 b, `txt22b-resultats.csv`, 12 vérifiés) : 0 faux à montants lus — technologues
     150/305/415 D dès le 9/2/1993 (D. 93-316), pharmaciens HU (D. 81-979, 776/732/400 D dès 1981), vétérinaires HU
     (D. 83-1217 art. 15, renvoi), inspection pédagogique (D. 2001-2351/2352 au 1/10/2001), professeurs hors classe
     jeunesse et sports 570/451 D (D. 2000-2491, contredit le « zero_juste » du lot 6), greffes judiciaires 444,5/424,5 D
     dès le 26/7/1999 (D. 2000-2452) ; 0 juste : spécialiste major (D. 2011-1093), inspecteur des règlements
     municipaux (probable) ; D. 2019-209 : IGE +90/80/75/70 D au 1/3/2019 (et non 1/4) ; D. 2016-44 sans montant.
-    → à appliquer au modèle (0.201.30, après MOD-25). Reports : D. 99-2266 autres grades, D. 2000-251, 2000-1900 ;
+    → appliqué : openfisca-tunisia #615 (0.201.30) : valeurs insérées (technologues 1993, inspection pédagogique
+    1/10/2001, prof hors classe JS 15/9/2000, greffes 26/7/1999), spécialiste major redaté au 1/1/2011, IGE au
+    1/3/2019 pour 2 grades de surveillants ; HU et vétérinaires : note D (indemnité de non-clientèle). Reports
+    nouveaux : inspection pédagogique, majorations 2002-2016 absentes (969/795/670 D tiennent jusqu'en 2017 ;
+    inspecteur principal de la vie scolaire : 795 D sans valeur postérieure, jusqu'à aujourd'hui) ; greffes, tranche
+    de +32 D au 1/7/2000 non reprise ; technologues, 0 du 29/2/2000 gardé (D. 2000-251 non lu). Reports : D. 99-2266 autres grades, D. 2000-251, 2000-1900 ;
     montants pharmaciens HU au 11/2/2000 ; relecture à l'image D. 2000-2490 art. 14 et D. 2000-2452 ; couche texte
     JORT 1999-2004 corrompue (décalage de 29 sur les codes : OCR obligatoire).
   - [ ] Reports de lecture : arrêtés de
