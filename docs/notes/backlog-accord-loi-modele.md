@@ -516,7 +516,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
-- [ ] Tier C, décompte (core main d5f72e4+, openfisca-tunisia master b71b7e11, 27/12) : A 0, B 1, C 3 134, D 5 065
+- [ ] Tier C, décompte (core e511fa9, openfisca-tunisia après #607, 27/12) : A 0, B 1, C 2 310, D 5 758 ; avant
+  (core d5f72e4+, openfisca-tunisia b71b7e11) : A 0, B 1, C 3 134, D 5 065
   (palier D de core #252). C restants : ISM de fonction_publique (27 couples du lot 2 et 3 corps sans référence,
   385 « no reference »), plus ~60 hors grilles (accises sans référence, forfaits BIC, cotisations maladie RSA/RSAA
   2007-2011, PNAFN 1987-2014, smig_ext, plafond SS, farine, pain 1980, bonification militaire CNRPS, RSA pension
@@ -553,6 +554,17 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   secondaire technique, maîtres principaux EPS, vétérinaires et pharmaciens HU, inspection pédagogique, professeur
   hors classe jeunesse/sports…) ; totaux aux dates (tranches 2003-2009) ; D. 2014-2861 (comité général) ; D. 96-1136
   (délégués) ; pages du catalogue fausses pour 2020-635 (1875, non 1813) et 2010-2770 (2989, non 2988).
+  Lot 6 (27/12, `docs/notes/tier-c/lot6-resultats.csv`, 14 couples 1998-2001) : 6 zero_faux (1 vérifié :
+  conseillers des services publics, D. 96-1991 ; 5 probables, décrets identifiés au catalogue, pages non lues),
+  3 zero_juste probables (non appliqués), 5 indécidables → openfisca-tunisia #609 (0.201.24) : notes D sur 18
+  fichiers. Reports : OCR page à page (D. 93-316, 81-979, 99-2266, 2011-1093, 83-1217 art. 15, 2000-2490/2491,
+  2001-2351/2352, 2000-2452, 2004-1327) ; nature de l'indemnité des chercheurs agricoles et vétérinaires HU ; le
+  modèle cite D. 2000-2452 (greffes judiciaires) pour la Cour des comptes.
+  Lot H (27/12, `docs/notes/tier-c/lotH-resultats.csv`, 16 cas sur 54 hors grilles) : cotisations maladie RSA/RSAA
+  2007-2011 (D. 2007-1406 art. 7 et 8, 13 dates) et abattement pensions 2028-2029 (LF 2026 art. 56) référencés,
+  smig_ext D → openfisca-tunisia #610 (0.201.25). Les 38 restants (plafond SS, PNAFN, CNRPS, RSA pension
+  minimale, BIC forfait, logement, accises, énergie, farine, pain) : juriste lot H2 lancé le 27/12
+  (/tmp/tierc/lotH2-paires.csv).
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
   (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
   passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
