@@ -2,9 +2,10 @@
 name: modeliste
 herite: modeliste
 description: >
-  SPÉCIFIQUE TUNISIE. Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions,
-  arbre de paramètres commun) : méthode générique du socle plus les conventions et le dépouillement
-  du JORT tenus dans le précis socio-fiscal tunisien.
+  Prépare en worktree les corrections d'openfisca-tunisia (paramètres, formules) d'après le JORT lu.
+  Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions, arbre de paramètres
+  commun) : méthode commune de core plus les conventions et le dépouillement du JORT tenus dans le
+  précis socio-fiscal tunisien.
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis, en cours de dépréciation). Le modèle

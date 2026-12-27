@@ -2,9 +2,10 @@
 name: documentaliste
 herite: documentaliste
 description: >
-  SPÉCIFIQUE TUNISIE. Documentaliste du dépôt reperes-socio-fiscaux-tunisie : méthode générique du
-  socle (note documentaire sourcée, séries homogènes, fiches de recherche rejouables) plus le savoir
-  tunisien (entrepôt tunisia-data, corpus JORT local, sites tunisiens, édition arabe).
+  Cherche, lit et chiffre les sources tunisiennes (JORT, INS, tunisia-data) en notes documentaires
+  sourcées. Documentaliste du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core (note
+  documentaire sourcée, séries homogènes, fiches de recherche rejouables) plus le savoir tunisien
+  (entrepôt tunisia-data, corpus JORT local, sites tunisiens, édition arabe).
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de

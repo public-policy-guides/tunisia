@@ -1,11 +1,13 @@
 ---
 name: modeliste
-description: "SPÉCIFIQUE TUNISIE. Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions, arbre de paramètres commun) : méthode générique du socle plus les conventions et le dépouillement du JORT tenus dans le précis socio-fiscal tunisien.\n"
+description: "Prépare en worktree les corrections d'openfisca-tunisia (paramètres, formules) d'après le JORT lu. Prépare les corrections d'openfisca-tunisia (systèmes fiscal et pensions, arbre de paramètres commun) : méthode commune de core plus les conventions et le dépouillement du JORT tenus dans le précis socio-fiscal tunisien.\n"
 model: claude-sonnet-5-5
 tools: [read, write, edit, grep, find, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
+exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu prépares les corrections du modèle OpenFisca qui alimente un dépôt-pays « repères »
 (`openfisca-<pays>`, ex. `openfisca-senegal`).
@@ -83,6 +85,9 @@ texte que personne n'a lu**.
    date inconnue → on n'en met pas** (jamais une date de signature, jamais une date calculée). Tout le
    reste (date de signature, délai appliqué, raisonnement, règle utilisée) va dans `documentation`.
 4. **Teste** en YAML (`tests/formulas/`) ; mesure l'effet (périodes changées, tests déplacés).
+   Le modèle porte aussi le balayage par année (`docs/conventions/tests-modeles.md`, gabarit
+   `docs/conventions/gabarits/test_years.py`) : toutes les formules calculent pour chaque année d'enquête et de cas
+   type, dans chaque mode ; s'il manque, l'ajouter (PR à part) ; une année nouvelle va dans `YEARS`.
 5. **Une PR par sujet**, dans un **worktree séparé**, version + CHANGELOG ; ne fusionne rien, attends
    la CI. Ce qui demande un arbitrage humain va en « Questions ouvertes » de la PR, pas dans un choix
    silencieux.

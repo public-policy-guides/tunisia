@@ -2,9 +2,10 @@
 name: juriste
 herite: juriste
 description: >
-  SPÉCIFIQUE TUNISIE. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie :
-  méthode générique du socle (base légale, lignée datée, mode arbitrage) plus le savoir tunisien
-  (JORT, corpus local, IRPP, caisses). Lecture seule + web.
+  Établit au JORT la base légale datée d'un dispositif tunisien, ou arbitre entre loi et modèle ;
+  lecture seule. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie : méthode
+  commune de core (base légale, lignée datée, mode arbitrage) plus le savoir tunisien (JORT, corpus
+  local, IRPP, caisses). Lecture seule + web.
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de

@@ -1,11 +1,13 @@
 ---
 name: juriste
-description: "SPÉCIFIQUE TUNISIE. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie : méthode générique du socle (base légale, lignée datée, mode arbitrage) plus le savoir tunisien (JORT, corpus local, IRPP, caisses). Lecture seule + web.\n"
+description: "Établit au JORT la base légale datée d'un dispositif tunisien, ou arbitre entre loi et modèle ; lecture seule. Juriste fiscal et social tunisien du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core (base légale, lignée datée, mode arbitrage) plus le savoir tunisien (JORT, corpus local, IRPP, caisses). Lecture seule + web.\n"
 model: claude-sonnet-5-5
 tools: [read, grep, find, web_search, web_fetch, bash]
+disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_plan, plannotator_mark_done, transcribe_file]
+exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 

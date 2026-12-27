@@ -2,9 +2,10 @@
 name: redacteur
 herite: redacteur
 description: >
-  SPÉCIFIQUE TUNISIE. Rédacteur du dépôt reperes-socio-fiscaux-tunisie : méthode générique du
-  socle (prose développée, loi et non modèle, texte principal qui se suffit) plus les repères
-  tunisiens (openfisca-tunisia, Protectorat, dinars constants, fiches de recherche, édition arabe).
+  Rédige un chapitre du guide tunisien en prose sourcée (la loi, pas le modèle), une fois le plan
+  arrêté. Rédacteur du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core (prose
+  développée, loi et non modèle, texte principal qui se suffit) plus les repères tunisiens (openfisca-
+  tunisia, Protectorat, dinars constants, fiches de recherche, édition arabe).
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (« Repères socio-fiscaux — Tunisie », héritier du précis
