@@ -424,7 +424,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 - [x] **DÉCISION TRANCHÉE le 27/12 : A, APPLIQUÉE le 28/12** (tunisia #117 : 3e vue = série accolée seule et ses deux
   taux faux ; seconde vue de @fig-pib-volume (indice nominal enchaîné) retirée ; `_g_nominal` lu base par base dans
   `pib-croissance-par-base`, écart max 0,013 point à l'ancien calcul ; prose fr (pas d'annexe PIB en ar) ; golden
-  recapturé. Reste, hors décision : l'indice de VOLUME enchaîné, gardé comme illustration) — (ancien libellé) affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
+  recapturé. Indice de VOLUME enchaîné : gardé comme illustration, décision de l'auteur du 27/12, « je suis tes recos ») — (ancien libellé) affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
   construit par le guide, croissance des bases raccordée aux jonctions), et `annexe_dette._g_nominal` en tire la
   croissance nominale du r − g. Q87 a dit « sans raccord ». Options : (A) retirer la vue enchaînée et calculer g
   base par base (taux de la base la plus récente qui porte l'année et la précédente, sans indice) ; + conforme à
