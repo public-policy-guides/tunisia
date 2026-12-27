@@ -421,8 +421,10 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
     avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
     lecteur core-uemoa) — recherche de données, ralentie.
-- [ ] **DÉCISION TRANCHÉE le 27/12 : A** (l'auteur suit la recommandation ; à appliquer : PR tunisia, retrait de la vue
-  enchaînée de @fig-pib-bases, `_g_nominal` base par base, ~2 paragraphes fr/ar, golden) — (ancien libellé) affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
+- [x] **DÉCISION TRANCHÉE le 27/12 : A, APPLIQUÉE le 28/12** (tunisia #117 : 3e vue = série accolée seule et ses deux
+  taux faux ; seconde vue de @fig-pib-volume (indice nominal enchaîné) retirée ; `_g_nominal` lu base par base dans
+  `pib-croissance-par-base`, écart max 0,013 point à l'ancien calcul ; prose fr (pas d'annexe PIB en ar) ; golden
+  recapturé. Indice de VOLUME enchaîné : gardé comme illustration, décision de l'auteur du 27/12, « je suis tes recos ») — (ancien libellé) affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
   construit par le guide, croissance des bases raccordée aux jonctions), et `annexe_dette._g_nominal` en tire la
   croissance nominale du r − g. Q87 a dit « sans raccord ». Options : (A) retirer la vue enchaînée et calculer g
   base par base (taux de la base la plus récente qui porte l'année et la précédente, sans indice) ; + conforme à
@@ -542,6 +544,15 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   Surveillance socio-éducative : le surveillant suit la catégorie B (+80, +70) ; 459,5 au 2013-06-25 indécidable.
   Primaire : rien de lu. Reports : OCR JORT 2001-2003, D. 2016-44, D. 2019-209, totaux IGE A2 à D, décrets du primaire
   (2003-2431 et antérieurs) ; contrôle A1 : chaîne depuis 689,5 jusqu'à l'ancrage AGCS 1432.
+  Lot 5 du juriste (28/12, `docs/notes/tier-c/lot5-resultats.csv`, 22 couples « probables » du lot 2) : 6 zero_faux
+  (4 vérifiés : inspection pédagogique jeunesse et sports, D. 2002-107 ; dentistes hospitalo-sanitaires, D. 2010-1983 ;
+  hospitalo-universitaires, D. 2008-4071 ; délégués à la protection de l'enfance, D. 2005-3192 ; 2 probables :
+  comité général d'inspection du travail, dentistes HU), 16 indécidables, 0 zéro juste → openfisca-tunisia #608
+  (0.201.23) : notes D datées sur 23 fichiers, valeurs inchangées. Reports : 14 couples de 1998-2001 non traités
+  (chercheurs agricoles, conseillers des services publics, enseignants d'anglais/informatique, technologues,
+  secondaire technique, maîtres principaux EPS, vétérinaires et pharmaciens HU, inspection pédagogique, professeur
+  hors classe jeunesse/sports…) ; totaux aux dates (tranches 2003-2009) ; D. 2014-2861 (comité général) ; D. 96-1136
+  (délégués) ; pages du catalogue fausses pour 2020-635 (1875, non 1813) et 2010-2770 (2989, non 2988).
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
   (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
   passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
