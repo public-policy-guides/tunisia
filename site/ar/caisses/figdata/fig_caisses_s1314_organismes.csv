@@ -1,24 +1,24 @@
 # Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
-# séries (tunisia_data) : ins-comptes-organismes-securite-sociale, denominateurs-depenses-etat-pib
-# المصادر (للاستشهاد) : @ins-cnat-2015; @minfin-remunerations; @minfin-indicateurs-fp; @wb-wdi
-# البطاقات : sources/ins-comptes-nationaux-publications.md, sources/jort-lois-de-finances-fonds-credits.md
-# المنهجية/الفرضيات : DEUX SEGMENTS, JAMAIS RACCORDÉS : base 1983 (années 2001-2014) et base 2015 (années 2015-2025). La rupture de base est quasi nulle pour ce compte — sur 2015-2017, cotisations, prestations en espèce, capacité de financement, rémunération et transferts sont IDENTIQUES entre bases ; seule la consommation intermédiaire (et, du même montant, la consommation finale et le revenu disponible brut) diffère de ~18-25 MD. 2024 semi-définitif, 2025 provisoire. Le compte financier ne se réconcilie ni entre bases ni poste à poste (ligne de bouclage) : hors analyse des caisses. Édition 2003-2007 à police décalée : valeurs validées par croisement avec 2002-2006, mais le détail des sous-lignes est imparfait., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# séries (tunisia_data) : ins-comptes-organismes-securite-sociale, pib-courant-par-base, denominateurs-depenses-etat-pib
+# المصادر (للاستشهاد) : @ins-cnat-2015; @ins-pib-base-2015-2010-2020; @undata-sna; @minfin-indicateurs-fp; @minfin-remunerations; @wb-wdi
+# البطاقات : sources/ins-comptes-nationaux-publications.md, docs/pib-courant-par-base.md, sources/jort-lois-de-finances-fonds-credits.md
+# المنهجية/الفرضيات : TROIS SEGMENTS, JAMAIS RACCORDÉS : base 1983 (années 2001-2004), base 1997 (années 2005-2014) et base 2015 (années 2015-2025) ; chaque année prend la base la plus récente qui la couvre. Tracer par segments, jamais d'un trait continu. Les années 2005-2008 sont aussi publiées en base 1983 et les années 2015-2017 en base 1997 : la série retenue ne les emploie pas. Entre base 1997 et base 2015, sur 2015-2017, cotisations, prestations en espèce, capacité de financement, rémunération et transferts sont IDENTIQUES ; seule la consommation intermédiaire (et, du même montant, la consommation finale et le revenu disponible brut) diffère de 18 à 25 MD. Aucune comparaison n'a été faite entre base 1983 et base 1997. Un rapport au PIB se calcule avec le PIB de la même base. 2024 semi-définitif, 2025 provisoire, comme l'indiquent les données. Le compte financier ne se réconcilie ni entre bases ni poste à poste (ligne de bouclage) : hors analyse des caisses. Édition 2003-2007 à police décalée : valeurs validées par croisement avec l'édition 2002-2006, mais repérage des sous-lignes imparfait., TROIS BASES, JAMAIS RACCORDÉES : chaque base se trace à part, jamais d'un trait d'une base à l'autre. L'écart entre bases n'est pas constant (il se mesure sur les années connues dans deux bases). Rétropolation : oui pour la base 2015 en 2010-2014 et la base 1997 en 1997-2004, non pour une année publiée dans une édition de sa base, « non précisé par la source » pour la base 1983 et le ministère. Aucune base dite avant 1992 ; rien en base 1997 après 2017 ni en base 2015 avant 2010., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
 # ملاحظة : الحسابات المدمجة لمجموع هياكل الضمان الاجتماعي (القطاع S1314): الاشتراكات المقبوضة، المنافع المسداة، التحويلات بين الإدارات العمومية والقدرة أو الحاجة إلى التمويل، بالدينار الجاري ومنسوبة إلى الناتج المحلي الإجمالي، 2001-2025
-السنة,أساس الحسابات,حالة الحساب,المساهمات المقبوضة (م.د),المنافع المصروفة (م.د),القدرة (+) / الحاجة (−) للتمويل (م.د),القدرة / الحاجة (% من الناتج),التحويلات بين الإدارات العمومية المقبوضة (م.د),التحويلات بين الإدارات العمومية المصروفة (م.د),التحويلات المقبوضة (% من نفقات الدولة),الناتج المحلي الإجمالي المعتمد (م.د)
-2001,أساس 1983,نهائي,1795.7,1403.6,217.8,0.69,,,,31746.5
-2002,أساس 1983,نهائي,1930.5,1516.4,257.8,0.78,,,,32901.4
-2003,أساس 1983,نهائي,2094.8,1684.8,178.6,0.5,,,,35373.3
-2004,أساس 1983,نهائي,2288.9,1887.5,154.2,0.4,,,,38838.6
-2005,أساس 1983,نهائي,2440.2,1607.7,59.0,0.14,,224.6,,41871.0
-2006,أساس 1983,نهائي,2638.6,1602.5,396.0,0.87,0.0,151.5,0.0,45756.2
-2007,أساس 1983,نهائي,2760.6,1678.5,459.1,0.92,0.0,130.3,0.0,49857.5
-2008,أساس 1983,نهائي,3563.1,2589.5,43.7,0.08,0.0,411.1,0.0,55267.8
-2009,أساس 1983,نهائي,3943.3,2827.1,140.4,0.24,126.3,368.0,0.89,58677.2
-2010,أساس 1983,نهائي,4428.8,3196.3,70.2,0.11,172.2,400.1,1.21,66139.7
-2011,أساس 1983,نهائي,4989.8,3707.5,-46.6,-0.07,185.3,321.4,1.08,67747.3
-2012,أساس 1983,نهائي,5581.8,4046.0,235.0,0.32,231.5,401.7,1.21,73895.4
-2013,أساس 1983,نهائي,6231.1,4535.8,278.9,0.35,221.4,497.9,1.01,79096.6
-2014,أساس 1983,نهائي,6586.3,4999.0,-54.3,-0.06,194.5,538.3,0.87,85345.7
+السنة,أساس الحسابات,حالة الحساب,المساهمات المقبوضة (م.د),المنافع المصروفة (م.د),القدرة (+) / الحاجة (−) للتمويل (م.د),القدرة / الحاجة (% من الناتج),التحويلات بين الإدارات العمومية المقبوضة (م.د),التحويلات بين الإدارات العمومية المصروفة (م.د),التحويلات المقبوضة (% من نفقات الدولة),الناتج المحلي الإجمالي من نفس الأساس، المعهد الوطني للإحصاء (م.د)
+2001,أساس 1983,نهائي,1795.7,1403.6,217.8,0.76,,,,28757.2
+2002,أساس 1983,نهائي,1930.5,1516.4,257.8,0.86,,,,29923.8
+2003,أساس 1983,نهائي,2094.8,1684.8,178.6,0.56,,,,32170.2
+2004,أساس 1983,نهائي,2288.9,1887.5,154.2,0.44,,,,35216.8
+2005,أساس 1997,نهائي,2440.2,1607.7,59.0,0.14,,224.6,,41871.0
+2006,أساس 1997,نهائي,2638.6,1602.5,396.0,0.87,0.0,151.5,0.0,45756.2
+2007,أساس 1997,نهائي,2760.6,1678.5,459.1,0.92,0.0,130.3,0.0,49857.5
+2008,أساس 1997,نهائي,3563.1,2589.5,43.7,0.08,0.0,411.1,0.0,55267.8
+2009,أساس 1997,نهائي,3943.3,2827.1,140.4,0.24,126.3,368.0,0.89,58677.2
+2010,أساس 1997,نهائي,4428.8,3196.3,70.2,0.11,172.2,400.1,1.21,63054.8
+2011,أساس 1997,نهائي,4989.8,3707.5,-46.6,-0.07,185.3,321.4,1.08,64492.2
+2012,أساس 1997,نهائي,5581.8,4046.0,235.0,0.33,231.5,401.7,1.21,70354.4
+2013,أساس 1997,نهائي,6231.1,4535.8,278.9,0.37,221.4,497.9,1.01,75144.1
+2014,أساس 1997,نهائي,6586.3,4999.0,-54.3,-0.07,194.5,538.3,0.87,80865.5
 2015,أساس 2015,نهائي,7243.9,5648.9,-175.6,-0.2,280.6,539.0,1.26,89802.2
 2016,أساس 2015,نهائي,8214.5,6582.3,120.5,0.13,305.1,580.9,1.27,95286.9
 2017,أساس 2015,نهائي,8744.8,7212.0,268.4,0.26,431.2,600.9,1.58,102011.5

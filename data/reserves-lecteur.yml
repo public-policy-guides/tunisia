@@ -225,20 +225,6 @@ ins-annuaire-ipc:
     remplacer:
       - ["يبيّن العمود `retenu` القيمة المعتمدة", "تُبيَّن القيمة المعتمدة"]
 
-ins-comptes-organismes-securite-sociale:
-  caveats:
-    remplacer:
-      - ["JAMAIS RACCORDÉS (colonne `segment`) :", "JAMAIS RACCORDÉS :"]
-      - ["2025 provisoire (colonne `statut`).", "2025 provisoire."]
-      - ["mais colonne `sous_ligne` imparfaite.", "mais le détail des sous-lignes est imparfait."]
-      - [" Détail, concordance et invariants : docs/cnat-s1314-comptes-organismes-securite-sociale.md.", ""]
-  caveats_ar:
-    remplacer:
-      - [" (العمود segment)", ""]
-      - [" (العمود statut)", ""]
-      - ["لكن العمود sous_ligne غير دقيق.", "لكن تفصيل البنود الفرعية غير دقيق."]
-      - [" التفاصيل: docs/cnat-s1314-comptes-organismes-securite-sociale.md.", ""]
-
 cnss-produits-charges-techniques:
   caveats:
     remplacer:
