@@ -516,7 +516,22 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
-- [ ] Tier C, décompte (openfisca-tunisia après #615, 0.201.30, 27/12 après-midi) : **C 961** (950 dans
+- [ ] Tier C, décompte (openfisca-tunisia après #616, 0.201.31, 27/12 fin d'après-midi) : **C 312** : primaire
+  2013-06-07 (98), lycées 2015-09-04 (76), surveillants généraux 2014-05-06 (40) — grades restés sans référence après
+  le lot 8 —, greffes de la Cour des comptes 2000-03-14 (36), contrôleurs des règlements municipaux 2000-06-02 (25),
+  infirmiers 2011-07-12 (24), BIC sans référence (2, paire mal classée : 0 « sans objet »).
+  Lot 8 (27/12, `docs/notes/tier-c/lot8-resultats.csv`, 13 couples, 43 grades : 12 vérifiés, 11 zéros faux, 3 zéros
+  justes, 2 écarts, 15 indécidables) → openfisca-tunisia #616 (0.201.31) : références (primaire D. 2013-2227 ; maîtres
+  auxiliaires D. 2012-2973, +35 ; lycées D. gouv. 2015-1164 ; surveillants généraux D. 2014-1463) ; maître
+  d'application (et éducation manuelle) 471 → 471,5 ; corps technique commun 0 → 385/338,5/292/231/193,75 au
+  23/4/1999 (D. 99-823 art. 3, JORT 33 p. 620 ; tient jusqu'en 2020, majorations 2000-2012 non converties) ; Cour des
+  comptes : référence D. 2000-2452 (greffes judiciaires) retirée au 1/1/2001 pour 2 grades ; notes D (dentistes,
+  infirmiers, langue anglaise, chercheurs agricoles, formation santé). Reports : maître d'application principal
+  541 → 541,5 (D. 2013-2227, hors lot) ; 6 autres grades de la Cour des comptes citant à tort D. 2000-2452 ; valeurs
+  après 2013 des maîtres d'application ; chercheurs agricoles : corps supprimé en 2015 (D. 2015-709) mais valeurs
+  2021-2025 ; séries 1999-2019 du corps technique ; dentistes (D. 91-237, majorations 1996-2001) ; formation santé
+  (OCR D. 81-1531, 82-523, 82-1685) ; décret de l'indemnité des infirmiers ; référence D. 2020-142 à revoir.
+  Après #615 : C 961. (950 dans
   fonction_publique, 13 couples corps × date : `/tmp/tierc/lot8-paires.csv`, lot 8 en cours chez le juriste) ; 2 hors
   grilles (BIC, sans référence). Après #614 : C 1 122.
   Décompte précédent (core e511fa9, openfisca-tunisia après #607, 27/12) : A 0, B 1, C 2 310, D 5 758 ; avant
