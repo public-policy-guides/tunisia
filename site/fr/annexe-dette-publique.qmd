@@ -458,8 +458,10 @@ figtools.figure_tabs(
              "et charge d'intérêt"),
     note_lecture=(
         "Coût apparent de la dette : charge d'intérêt de l'année rapportée à l'encours de la dette "
-        "publique de l'année précédente. Croissance nominale : variation du PIB de la série "
-        "enchaînée, base-cohérente (sans les sauts de base des comptes nationaux ; voir l'annexe PIB). "
+        "publique de l'année précédente. Croissance nominale : variation du PIB calculée "
+        "à l'intérieur d'une même base, la plus récente qui porte l'année et la précédente ; aux "
+        "changements de base, le taux est celui de l'ancienne base, jamais le saut de l'une à l'autre "
+        "(voir l'annexe PIB). "
         "Le trait vertical marque le changement de source de la charge "
         "d'intérêt (statistiques GFS avant 2012, bulletins d'exécution ensuite). La seconde vue "
         "partage le solde budgétaire (points) en solde primaire et charge d'intérêt, en points de "

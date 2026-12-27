@@ -256,9 +256,9 @@ Du côté des sources extérieures, la série du PIB en monnaie nationale de la 
 
 Ces pourcentages mesurent l'écart entre les deux niveaux du PIB à la jonction, non un taux de croissance : ils s'ajoutent, cette année-là, à la croissance du PIB.
 
-### La croissance sur longue période : publier, recalculer, enchaîner {#pib-croissance-longue-periode}
+### La croissance sur longue période : publier, recalculer, ne pas raccorder {#pib-croissance-longue-periode}
 
-La @fig-pib-bases réunit en trois vues ce qui précède : les niveaux de chaque base, sur les années que l'INS a publiées ou recalculées ; la croissance calculée à l'intérieur de chaque base ; et deux façons de faire une série longue, accoler les bases ou les enchaîner. Toutes les grandeurs y sont aux prix courants : la croissance tracée est celle du PIB nominal ; la croissance en volume est à la @fig-pib-volume.
+La @fig-pib-bases réunit en trois vues ce qui précède : les niveaux de chaque base, sur les années que l'INS a publiées ou recalculées ; la croissance calculée à l'intérieur de chaque base ; et la série accolée, qui met les bases bout à bout, avec les deux taux qu'elle fausse. Toutes les grandeurs y sont aux prix courants : la croissance tracée est celle du PIB nominal ; la croissance en volume est à la @fig-pib-volume.
 
 ```{python}
 #| label: fig-pib-bases
@@ -272,9 +272,9 @@ figtools.figure_tabs(
     "pib-courant-enchaine", "pib-croissance-par-base", "pib-courant-recouvrements",
     slug="fig_pib_bases",
     caption=("Le PIB aux prix courants sur longue période : niveaux et croissance base par "
-             "base, série accolée et série enchaînée, 1961-2025"),
+             "base, et la série accolée, 1961-2025"),
     note_lecture=(
-        "Tout est aux prix courants ; les niveaux et l'indice sont en échelle logarithmique, "
+        "Tout est aux prix courants ; les niveaux sont en échelle logarithmique, "
         "où un même écart en pourcentage occupe partout la même hauteur. Une base garde sa "
         "couleur et sa marque d'une vue à l'autre ; une marque creuse et un trait fin "
         "signalent une valeur rétropolée par l'INS, qui n'a recalculé la base 1997 que "
@@ -284,10 +284,9 @@ figtools.figure_tabs(
         "connues dans deux bases sont sur fond gris, et les taux de 1962 à 1992 sont "
         "calculés sur la série de la Banque mondiale, dont la base n'est pas dite. Dans la "
         "troisième, "
-        "les croix rouges sont les deux taux faux de la série accolée. La série enchaînée est "
-        "une construction du guide, à fin d'illustration : elle préserve les taux de "
-        "croissance, pas les niveaux ni les structures, ne remplace pas une rétropolation et "
-        "ne sert de dénominateur à aucun ratio du guide."),
+        "les croix rouges sont les deux taux faux de la série accolée et les ronds le taux "
+        "calculé dans l'ancienne base, le seul que retient le guide pour l'année de "
+        "jonction. Aucune série n'est raccordée d'une base à l'autre."),
 )
 ```
 
@@ -295,7 +294,7 @@ figtools.figure_tabs(
 
 **La série accolée porte deux taux qui ne mesurent pas la croissance.** En 1997, elle passe de 19 066,0 MD en base 1983 à 22 943,9 MD en base 1997, soit + 20,34 % en apparence, alors que le PIB croît de 9,61 % dans la base 1983 et que le changement de base relève le niveau de 9,79 %. En 2010, elle passe de 58 677,2 MD en base 1997 à 66 139,7 MD en base 2015, soit + 12,72 %, pour une croissance de 7,46 % dans la base 1997 et un relèvement de 4,89 % [@undata-sna ; @ins-cnat-2015 ; @ins-pib-base-2015-2010-2020].
 
-**La série enchaînée évite ces deux sauts, sans devenir une rétropolation.** Elle vaut 100 en 2015 et se déduit, année après année, du taux de croissance de la base la plus récente qui porte à la fois l'année et la précédente ; aux deux jonctions, le taux est donc celui de l'ancienne base. C'est une construction du guide, non une donnée de l'INS. Elle conserve les taux de croissance, mais ni les niveaux ni les structures : elle reporte sur toutes les années antérieures l'écart de l'année de jonction — + 4,89 % en 2010, + 9,79 % en 1997 —, alors que les écarts observés varient d'une année à l'autre ([tableaux des écarts](#sec-pib-ecarts)). Avant 1992, où aucune base n'est dite, ses taux sont ceux de la série de la Banque mondiale [@wb-wdi]. Elle ne sert de dénominateur à aucun ratio du guide.
+**La croissance sur longue période se lit donc base par base, sans raccord.** Pour chaque année, le taux retenu est celui de la base la plus récente qui porte à la fois l'année et la précédente ; aux deux jonctions, c'est donc celui de l'ancienne base : + 9,61 % en 1997 (base 1983), + 7,46 % en 2010 (base 1997), et non les sauts de la série accolée. Avant 1992, où aucune base n'est dite, les taux sont calculés sur les niveaux de la Banque mondiale [@wb-wdi]. Ces taux ne forment pas une série de niveaux : le guide ne raccorde pas les bases entre elles, ni par un coefficient ni par un indice, parce que l'écart entre deux bases varie d'une année à l'autre ([tableaux des écarts](#sec-pib-ecarts)) et qu'un raccord reporterait sur toutes les années antérieures l'écart d'une seule. C'est cette croissance, base par base, que retient l'écart entre le coût de la dette et la croissance ([annexe « Dette publique »](annexe-dette-publique.qmd#fig-dette-cout)).
 
 ### La croissance en volume {#pib-croissance-volume}
 
@@ -313,7 +312,7 @@ figtools.figure_tabs(
     "pib-croissance-volume", "pib-volume-enchaine", "pib-courant-enchaine",
     slug="fig_pib_volume", nominal=False,
     caption=("La croissance du PIB en volume selon les sources, les bases et les années de "
-             "prix, et l'indice de volume enchaîné, 1961-2025"),
+             "prix, 1961-2025"),
     note_lecture=(
         "Un taux en volume dépend de la base des comptes et de "
         "[l'année de prix](#pib-annee-de-prix), qui ne sont pas la même chose. Les marques "
@@ -323,10 +322,7 @@ figtools.figure_tabs(
         "mondiale. Le trait relie le taux retenu chaque année pour l'indice enchaîné. "
         "Chaque trait vertical marque une jonction de cet indice et dit ce qui change : la "
         "base, l'année de prix, la série ou seulement la source. Le fond gris signale "
-        "1962-1965, où les deux familles de sources divergent. Dans la seconde vue, l'écart "
-        "entre les deux indices donne une idée de ce que les prix ajoutent à la croissance "
-        "du volume ; ce n'est pas un indice de prix publié, les deux indices ne chaînant pas "
-        "chaque année les mêmes sources. L'indice enchaîné est une construction du guide, à fin d'illustration : il "
+        "1962-1965, où les deux familles de sources divergent. L'indice enchaîné est une construction du guide, à fin d'illustration : il "
         "préserve les taux de croissance, pas les niveaux ni les structures, et ne sert de "
         "dénominateur à aucun ratio du guide."),
 )
@@ -336,7 +332,7 @@ figtools.figure_tabs(
 
 **La Banque mondiale s'en écarte sur quelques périodes.** Ses taux sont identiques à ceux des comptes tunisiens de 1991 à 1997 et, à une année près, de 1971 à 1985 ; ils s'en éloignent de 1,3 point en moyenne de 1986 à 1990. De 1962 à 1965, les deux familles de sources divergent de 6 à 22 points : la Banque mondiale donne − 4,6 %, − 10,7 %, − 4,7 % et − 2,5 %, la série transmise aux Nations unies + 1,6 %, + 11,0 %, + 3,8 % et + 3,8 %. Les métadonnées de la Banque mondiale n'en donnent pas l'explication [@wb-wdi ; @undata-sna].
 
-**L'indice de volume enchaîné est, comme la série enchaînée aux prix courants, une illustration.** Il vaut 100 en 2015 et retient pour chaque année un seul taux : celui de l'INS dans la base la plus récente, à défaut celui que l'INS a transmis aux Nations unies, et pour la seule année 1970, qui n'a aucun taux d'origine tunisienne, celui de la Banque mondiale (+ 4,67 %) [@wb-wdi]. Il chaîne ainsi des taux de sept combinaisons de base et d'année de prix. C'est une construction du guide, non une donnée de l'INS ; il n'a pas de niveau en dinars et ne sert de dénominateur à aucun ratio.
+**L'indice de volume enchaîné est une illustration.** Il vaut 100 en 2015 et retient pour chaque année un seul taux : celui de l'INS dans la base la plus récente, à défaut celui que l'INS a transmis aux Nations unies, et pour la seule année 1970, qui n'a aucun taux d'origine tunisienne, celui de la Banque mondiale (+ 4,67 %) [@wb-wdi]. Il chaîne ainsi des taux de sept combinaisons de base et d'année de prix. C'est une construction du guide, non une donnée de l'INS ; il n'a pas de niveau en dinars et ne sert de dénominateur à aucun ratio.
 
 ## Quel PIB dans quelle source {#sec-pib-sources}
 
@@ -406,7 +402,7 @@ Une exception : quand le guide relève un ratio tout fait dans un document, il g
 Quand une figure ou un tableau rapporte une grandeur au PIB, le guide suit cinq règles :
 
 1. **La base est nommée.** La légende ou la note dit dans quelle base est le PIB, et s'il est recalculé pour le passé ; quand il ne l'est pas, ou quand la source ne précise pas sa base, elle le dit.
-2. **Les séries sont tracées par segments de base, jamais chaînées.** Aucun raccord n'est calculé entre deux bases pour rapporter une grandeur au PIB : l'écart entre elles n'étant pas constant, un coefficient de passage fabriquerait des valeurs qu'aucune source ne publie. La série enchaînée de la @fig-pib-bases n'y déroge pas : elle illustre la croissance sur longue période et ne sert de dénominateur à aucun ratio.
+2. **Les séries sont tracées par segments de base, jamais chaînées.** Aucun raccord n'est calculé entre deux bases pour rapporter une grandeur au PIB : l'écart entre elles n'étant pas constant, un coefficient de passage fabriquerait des valeurs qu'aucune source ne publie. La croissance sur longue période se lit base par base (@fig-pib-bases) ; seul l'indice de volume enchaîné de la @fig-pib-volume chaîne des taux, à fin d'illustration, et il ne sert de dénominateur à aucun ratio.
 3. **Le changement de base est marqué.** Un trait vertical signale l'année où la série change de base ; la légende renvoie à cette annexe.
 4. **Une année publiée dans deux bases porte deux points**, chacun rapporté au PIB de sa propre base.
 5. **Une part qui ne dépend d'aucune base est donnée à côté**, quand la grandeur s'y prête : la part dans les dépenses de l'État, par exemple, ne fait intervenir aucun PIB et traverse les changements de base sans rupture.
