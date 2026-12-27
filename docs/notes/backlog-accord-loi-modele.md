@@ -421,7 +421,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Avant 1992 : aucune base INS dans l'entrepôt (PIB du ministère 1986-1991 « base 1983 présumée », WDI
     avant). Piste : séries SCN 1968 plus anciennes de l'UNdata pour la Tunisie (comme Sénégal et Côte d'Ivoire,
     lecteur core-uemoa) — recherche de données, ralentie.
-- [ ] DÉCISION (auteur) — affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
+- [ ] **DÉCISION TRANCHÉE le 27/12 : A** (l'auteur suit la recommandation ; à appliquer : PR tunisia, retrait de la vue
+  enchaînée de @fig-pib-bases, `_g_nominal` base par base, ~2 paragraphes fr/ar, golden) — (ancien libellé) affichage de l'annexe PIB : la @fig-pib-bases montre une série « enchaînée » (indice
   construit par le guide, croissance des bases raccordée aux jonctions), et `annexe_dette._g_nominal` en tire la
   croissance nominale du r − g. Q87 a dit « sans raccord ». Options : (A) retirer la vue enchaînée et calculer g
   base par base (taux de la base la plus récente qui porte l'année et la précédente, sans indice) ; + conforme à
@@ -522,8 +523,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   4 probables, 3 indécidables. Application des vérifiés (bibliothèques 2019-436 en 4 paliers, sport 2009-2972,
   géologues 2000-1440, administrateur général de classe supérieure 2021-59) : openfisca-tunisia #606 (0.201.21,
   30 fichiers). Relecture à l'image : géologue général 586 (et non 386, erreur d'OCR du juriste ; le modèle était
-  juste) ; divisionnaire 398 (art. 7, p. 1631) référencé. Reports : AGCS, modèle au 28/02/2020, texte « à partir du
-  25 février 2020 » (date à arbitrer) ; sport et géologues, clauses d'effet non lues (dates du modèle = dates des
+  juste) ; divisionnaire 398 (art. 7, p. 1631) référencé. Reports : AGCS, **TRANCHÉ le 27/12 (auteur) : date de
+  valeur 25/02/2020** (décret gouv. 2021-59, JORT 8/2021 p. 166), appliqué dans openfisca-tunisia #607 (0.201.22) ; sport et géologues, clauses d'effet non lues (dates du modèle = dates des
   décrets). Restent : les 0
   sont FAUX pour corps administratif commun (indemnité de gestion et d'exécution, décret 82-505, depuis 1982 ; IGE A1
   au 01/08/2006 : 689,5 / 650 / 611), surveillance socio-éducative (ISP depuis le décret 85-707 ; textes 2002-329,
@@ -533,6 +534,14 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   plein-temps 99-2139, 2001-320), cadres techniques (99-823), formation santé (81-1531, taux non trouvé).
   Lacune : JORT 2001-2003, couche texte décalée et sans chiffres (OCR : /tmp/tierc/ocr.sh, à verser au socle ?).
   Corps restants non traités : 21 couples du lot 2.
+  Lot 4 du juriste (27/12, `docs/notes/tier-c/lot4-resultats.csv`, partiel) : IGE du corps administratif commun,
+  ancrage A1 au 01/08/2006 (D. 2006-2183, JORT 66 p. 2396, et non 2395) et majorations lues (2007-1671, 2009-2145,
+  2012-2959 : deux tranches de +35, 2019-1133, 2020-767 ; 2008-4047 et 2010-1973 probables). Total au 28/02/2020
+  non reconstitué (manquent 2011, 2013-2018, D. 2019-209 absent de la couche texte du JORT 20/2019, totaux A2 à D) :
+  openfisca-tunisia #607 (0.201.22) marque D les 0 des huit grades, note datée citant l'ancrage, valeurs inchangées.
+  Surveillance socio-éducative : le surveillant suit la catégorie B (+80, +70) ; 459,5 au 2013-06-25 indécidable.
+  Primaire : rien de lu. Reports : OCR JORT 2001-2003, D. 2016-44, D. 2019-209, totaux IGE A2 à D, décrets du primaire
+  (2003-2431 et antérieurs) ; contrôle A1 : chaîne depuis 689,5 jusqu'à l'ancrage AGCS 1432.
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
   (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
   passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
