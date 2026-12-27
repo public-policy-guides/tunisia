@@ -2,9 +2,10 @@
 name: comptable-national
 herite: comptable-national
 description: >
-  SPÉCIFIQUE TUNISIE. Comptable national du dépôt reperes-socio-fiscaux-tunisie : méthode générique
-  du socle plus les comptes de l'INS (série cnat-secteurs), la matrice correspondance-comptes, les
-  postes comptables et les scripts de reconstruction du dépôt.
+  Reconstruit les comptes nationaux tunisiens (INS, cnat-secteurs) ; à appeler pour une série ou un
+  poste macro. Comptable national du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core
+  plus les comptes de l'INS (série cnat-secteurs), la matrice correspondance-comptes, les postes
+  comptables et les scripts de reconstruction du dépôt.
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en

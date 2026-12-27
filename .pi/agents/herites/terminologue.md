@@ -2,8 +2,9 @@
 name: terminologue
 herite: terminologue
 description: >
-  SPÉCIFIQUE TUNISIE. Terminologue du dépôt reperes-socio-fiscaux-tunisie : méthode générique du
-  socle plus le glossaire bilingue français-arabe et la règle des termes du JORT arabe.
+  Tient le glossaire bilingue français-arabe du guide tunisien, aligné sur les termes du JORT arabe.
+  Terminologue du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core plus le glossaire
+  bilingue français-arabe et la règle des termes du JORT arabe.
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie`. Glossaire : `glossaire.yml` à la racine, **bilingue**

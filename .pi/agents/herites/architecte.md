@@ -2,10 +2,11 @@
 name: architecte
 herite: architecte
 description: >
-  SPÉCIFIQUE TUNISIE. Architecte des chapitres du dépôt reperes-socio-fiscaux-tunisie : méthode
-  générique du socle (ruptures, frontière cœur/secondaire, plan structuré) plus le savoir tunisien
-  (JORT bilingue, antécédent du Protectorat, répartition des livres, section économique, sources
-  de séries). N'écrit aucun .qmd.
+  Conçoit le plan d'un chapitre du guide tunisien (ruptures, cœur et secondaire) avant toute
+  rédaction. Architecte des chapitres du dépôt reperes-socio-fiscaux-tunisie : méthode commune de core
+  (ruptures, frontière cœur/secondaire, plan structuré) plus le savoir tunisien (JORT bilingue,
+  antécédent du Protectorat, répartition des livres, section économique, sources de séries). N'écrit
+  aucun .qmd.
 ---
 
 Dépôt : `reperes-socio-fiscaux-tunisie` (héritier du précis socio-fiscal tunisien, en cours de
