@@ -531,9 +531,8 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   après 2013 des maîtres d'application ; chercheurs agricoles : corps supprimé en 2015 (D. 2015-709) mais valeurs
   2021-2025 ; séries 1999-2019 du corps technique ; dentistes (D. 91-237, majorations 1996-2001) ; formation santé
   (OCR D. 81-1531, 82-523, 82-1685) ; décret de l'indemnité des infirmiers ; référence D. 2020-142 à revoir.
-  Après #615 : C 961. (950 dans
-  fonction_publique, 13 couples corps × date : `/tmp/tierc/lot8-paires.csv`, lot 8 en cours chez le juriste) ; 2 hors
-  grilles (BIC, sans référence). Après #614 : C 1 122.
+  Après #615 : C 961 (950 dans fonction_publique, 13 couples : `docs/notes/tier-c/lot8-paires.csv`) ; après #614 :
+  C 1 122.
   Décompte précédent (core e511fa9, openfisca-tunisia après #607, 27/12) : A 0, B 1, C 2 310, D 5 758 ; avant
   (core d5f72e4+, openfisca-tunisia b71b7e11) : A 0, B 1, C 3 134, D 5 065
   (palier D de core #252). C restants : ISM de fonction_publique (27 couples du lot 2 et 3 corps sans référence,
