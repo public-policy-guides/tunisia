@@ -1,0 +1,39 @@
+parameter,file,gap
+energie.electricite.prix_de_la_tranche_atteinte_sur_toute_la_consommation,energie/electricite/prix_de_la_tranche_atteinte_sur_toute_la_consommation.yaml,value date 2014-05-01 not covered
+energie.electricite.taxe_fte,energie/electricite/taxe_fte.yaml,no reference
+energie.gaz.taxe_fte,energie/gaz/taxe_fte.yaml,no reference
+fiscalite_indirecte.accises.alcool.produits,fiscalite_indirecte/accises/alcool/produits.yaml,no reference
+fiscalite_indirecte.accises.alcool.taux,fiscalite_indirecte/accises/alcool/taux.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_100pct.produits,fiscalite_indirecte/accises/autres/taux_100pct/produits.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_10pct.produits,fiscalite_indirecte/accises/autres/taux_10pct/produits.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_135pct.produits,fiscalite_indirecte/accises/autres/taux_135pct/produits.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_135pct.taux,fiscalite_indirecte/accises/autres/taux_135pct/taux.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_25pct.produits,fiscalite_indirecte/accises/autres/taux_25pct/produits.yaml,no reference
+fiscalite_indirecte.accises.autres.taux_25pct.taux,fiscalite_indirecte/accises/autres/taux_25pct/taux.yaml,no reference
+fiscalite_indirecte.accises.cafe_the.taux_10pct.produits,fiscalite_indirecte/accises/cafe_the/taux_10pct/produits.yaml,no reference
+fiscalite_indirecte.accises.cosmetiques.produits,fiscalite_indirecte/accises/cosmetiques/produits.yaml,no reference
+fiscalite_indirecte.accises.cosmetiques.taux,fiscalite_indirecte/accises/cosmetiques/taux.yaml,no reference
+impot_revenu.bic.forf.acc,impot_revenu/bic/forf/acc.yaml,no reference
+impot_revenu.bic.forf.bareme,impot_revenu/bic/forf/bareme.yaml,no reference
+impot_revenu.bic.forf.forfait,impot_revenu/bic/forf/forfait.yaml,no reference
+impot_revenu.bic.reel.forfait,impot_revenu/bic/reel/forfait.yaml,no reference
+impot_revenu.bic.simpl.forfait,impot_revenu/bic/simpl/forfait.yaml,no reference
+impot_revenu.deductions.logement.prix_max,impot_revenu/deductions/logement/prix_max.yaml,undated reference
+prelevements_sociaux.plafond_securite_sociale,prelevements_sociaux/plafond_securite_sociale.yaml,no reference
+prestations.non_contributives.pnafn.aides_ponctuelles.scolarite.rentree_scolaire_nombre_max,prestations/non_contributives/pnafn/aides_ponctuelles/scolarite/rentree_scolaire_nombre_max.yaml,value date 2020-05-25 not covered
+prestations.non_contributives.pnafn.aides_ponctuelles.scolarite.rentree_universitaire_nombre_max,prestations/non_contributives/pnafn/aides_ponctuelles/scolarite/rentree_universitaire_nombre_max.yaml,value date 2020-05-25 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 1987-01-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2000-01-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2009-01-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2009-07-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2012-04-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2013-07-01 not covered
+prestations.non_contributives.pnafn.allocation,prestations/non_contributives/pnafn/allocation.yaml,value date 2014-07-01 not covered
+prestations.non_contributives.pnafn.complement_enfant.nombre_max,prestations/non_contributives/pnafn/complement_enfant/nombre_max.yaml,value date 2020-05-25 not covered
+produits_subventionnes.farine,produits_subventionnes/farine.yaml,no reference
+produits_subventionnes.prix_administres_1974_1991.pain.gros_pain_700g,produits_subventionnes/prix_administres_1974_1991/pain/gros_pain_700g.yaml,value date 1980-01-01 not covered
+produits_subventionnes.prix_administres_1974_1991.pain.petit_pain_300g,produits_subventionnes/prix_administres_1974_1991/pain/petit_pain_300g.yaml,value date 1980-01-01 not covered
+retraite.cnrps.bonifications.militaire.bonus,retraite/cnrps/bonifications/militaire/bonus.yaml,no reference
+retraite.cnrps.depart_anticipe.meres_3_enfants.age_minimum,retraite/cnrps/depart_anticipe/meres_3_enfants/age_minimum.yaml,value date 1985-09-12 not covered
+retraite.rsa.pension_min,retraite/rsa/pension_min.yaml,no reference
+retraite.rsa.periode_remplacement_base,retraite/rsa/periode_remplacement_base.yaml,no reference
