@@ -234,7 +234,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   (décision du conseil d'administration de la CNSS ? arrêté non recensé ?) ; AT : le décret 95-538 ne crée
   aucune cotisation salariée, alors que le modèle porte 0,2778 % salarié (tranché : décision 4A) ; décret 2007-1406
   art. 6 : seconde lecture possible (supplément total 1,29 puis 2,00 au salarié, employeur ramené à 0).
-  **Lus le 26/12 (documentaliste, note `.claude/note-cnss-reports.md`, versée ici)** : décret 95-538 art. 28 (p. 693)
+  **Lus le 26/12 (documentaliste, note versée dans `docs/notes/note-cnss-reports-2026-12-26.md`)** : décret 95-538 art. 28 (p. 693)
   « entre en vigueur à compter du 1er janvier 1995 » → versé à `dispositifs/cnss.yml` ; art. 2 « taux de cotisations
   des employeurs » (ar. concordant) : vise les taux sectoriels nets du point, ne dit pas sur quelle part le point
   est pris ; loi 94-28 art. 15 (cotisation AT à la charge de l'employeur), art. 16 (« part de prélèvement … sur les
@@ -563,8 +563,23 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   Lot H (27/12, `docs/notes/tier-c/lotH-resultats.csv`, 16 cas sur 54 hors grilles) : cotisations maladie RSA/RSAA
   2007-2011 (D. 2007-1406 art. 7 et 8, 13 dates) et abattement pensions 2028-2029 (LF 2026 art. 56) référencés,
   smig_ext D → openfisca-tunisia #610 (0.201.25). Les 38 restants (plafond SS, PNAFN, CNRPS, RSA pension
-  minimale, BIC forfait, logement, accises, énergie, farine, pain) : juriste lot H2 lancé le 27/12
-  (/tmp/tierc/lotH2-paires.csv).
+  minimale, BIC forfait, logement, accises, énergie, farine, pain) : lots H2 et H3 ci-dessous.
+  Lots H2-H3 (27/12, `docs/notes/tier-c/lotH2-resultats.csv`, `lotH3-resultats.csv` ; H3 reprend 9 cas de H2) :
+  openfisca-tunisia #611 (0.201.26). Forfait BIC re-daté (acc 1997, forfait 1999, fin au 1/1/2011 ; non lus par le
+  modèle) ; références : plafonds PNAFN supprimés (arrêtés du 19/05/2020), taxe FTE (LF 2024 art. 51), 8 accises
+  (LF 2018 art. 45), logement 200 000 D (LFC 2015 art. 26) ; notes D : PNAFN 1987-2014, plafond SS, farine, STEG
+  2014, vapotage, œufs, RSA pension minimale, bonus militaire CNRPS, mères de 3 enfants, pain 1980-1983 (laissé non
+  établi : absence au catalogue ≠ absence de texte ; BCT 80 millimes en 1980).
+  - [ ] **RSA, période de remplacement** : modèle 10 ans ; loi 81-6 art. 50 (p. 270, OCR) : salaire moyen des 3 ou
+    5 dernières années, la plus avantageuse (non modifié par les lois 89-73, 95-102, 96-66, 97-61) → changement de
+    formule (modeliste).
+  - [ ] **Accises 10 %** : confiture_et_compote_de_fruits et maassel_chicha absents de la LF 2018 art. 45 (maassel :
+    24.03 à 135 %) → arbitrage modeliste ; dates d'effet des accises restées à 2024-01-01 pour un texte de 2018 ; LF
+    2022-2024 non examinées position par position ; texte d'origine vapotage et œufs (LF 2019-2022).
+  - [ ] Reports de lecture : OCR LF 1993 art. 101 (barème forfaitaire 1990-2005 : 15 D ?, tranches 460/580/700 D,
+    seuil 18 000 D en double) ; clause d'effet LF 1997 ; décret d'assiette du plafond SS (1960-1974) ; arrêtés de
+    prix de la farine 2023-2025 ; arrêté STEG 2014 ; plafonds logement avant 2016 (LF 1999 art. 46, LF 2010 art. 39) ;
+    seuils FTE (100 kWh, 30 m³).
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
   (D) » à la racine des 220 fichiers, sans référence ; aucune formule ne lit `fonction_publique`, donc aucun corps ne
   passe en b à ce titre. Marqueur D proposé à core (intercom, 27/12) pour que l'audit le compte. Texte de la question :
