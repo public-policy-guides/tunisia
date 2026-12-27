@@ -570,14 +570,40 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   (LF 2018 art. 45), logement 200 000 D (LFC 2015 art. 26) ; notes D : PNAFN 1987-2014, plafond SS, farine, STEG
   2014, vapotage, œufs, RSA pension minimale, bonus militaire CNRPS, mères de 3 enfants, pain 1980-1983 (laissé non
   établi : absence au catalogue ≠ absence de texte ; BCT 80 millimes en 1980).
-  - [ ] **RSA, période de remplacement** : modèle 10 ans ; loi 81-6 art. 50 (p. 270, OCR) : salaire moyen des 3 ou
-    5 dernières années, la plus avantageuse (non modifié par les lois 89-73, 95-102, 96-66, 97-61) → changement de
-    formule (modeliste).
-  - [ ] **Accises 10 %** : confiture_et_compote_de_fruits et maassel_chicha absents de la LF 2018 art. 45 (maassel :
-    24.03 à 135 %) → arbitrage modeliste ; dates d'effet des accises restées à 2024-01-01 pour un texte de 2018 ; LF
-    2022-2024 non examinées position par position ; texte d'origine vapotage et œufs (LF 2019-2022).
-  - [ ] Reports de lecture : OCR LF 1993 art. 101 (barème forfaitaire 1990-2005 : 15 D ?, tranches 460/580/700 D,
-    seuil 18 000 D en double) ; clause d'effet LF 1997 ; décret d'assiette du plafond SS (1960-1974) ; arrêtés de
+  Lot 7 (27/12, d'après les constats des lots 3-4) : openfisca-tunisia #612 (0.201.27) : notes D datées sur 31 fichiers
+  (instituteurs 1999, surveillance socio-éducative 2000, métiers du sport 2008, bibliothèques 1999), valeurs inchangées.
+  - [ ] **RSA (MOD-25, en cours 27/12, modeliste, PR 0.201.29 attendue)** : CONSTAT : `periode_remplacement_base`
+    (10 ans) n'est pas la fenêtre du salaire de référence mais le seuil du barème d'annuités (4 %/an puis 2 %/an),
+    conforme à l'art. 49 de la loi 81-6 (40 trimestres) ; seule sa documentation était fausse. La règle de l'art. 50
+    (moyenne des 3 ou 5 dernières années, la plus avantageuse) va dans une `rsa_salaire_de_reference` calquée sur
+    le RSNA (`regimes/rsna.py`, formula_1974_01_01).
+  - [x] **Accises (MOD-26, 27/12)** : `docs/notes/tier-c/mod26-resultats.csv` (43 lignes : 25 conformes, 3 dates
+    fausses, 2 taux faux, 1 absent du texte, 10 positions non modélisées, 2 indécidables) → openfisca-tunisia #613
+    (0.201.28) : maassel 135 % (2018-2020) puis 10 %, recharges de vapotage 10 % dès le 1/1/2021 (LF 2021 art. 22,
+    JORT 128 du 25/12/2020 p. 3131, lu ; art. 42), confiture retirée, dates 2024 → 2018 (alcool, cosmétiques).
+  - [ ] Accises, reports : positions non modélisées (tabac chauffé 50 % en 2021, 24.01 40 %, 19.05 10 % en 2018
+    supprimée en 2019, Ex 21.03, Ex 21.06, 33.02, 48.13, biens de luxe) — demandent des produits nouveaux ;
+    bières et vins (LF 2021 art. 20) non confrontés ; `autre_tabac`/`nefa` à 135 % après 2021 par déduction ;
+    rattachements probables (`the_infusion`, after-shave 33.07 ?) ; œufs 25 % toujours sans texte ; LF 2022-2024 lues
+    en traduction française seulement. Aucune variable ne lit encore les listes d'accises.
+  - [x] **Forfait BIC (MOD-28 + TXT-22, 27/12)** : LF 1993 art. 101 lu à l'OCR (JORT 88 du 31/12/1992 p. 1676) :
+    dix tranches de 3 000 D, 15 à 700 D ; LF 2006 art. 44 (p. 3601) ne change que la première (25 D) → #613
+    (0.201.28), doublon 18 000 supprimé. Plafonds du régime (art. 102 rectifié, JORT 33/1993 p. 579 : 20 000 D
+    services, 30 000 D production) en note. Reports : annexe II d'origine (1990-1992) non lue (valeurs 1990 notées D) ;
+    aucune variable ne lit le barème.
+  - [ ] Plafond SS (TXT-22, `txt22-resultats.csv`) : loi 60-30 art. 40-41 (JORT 57/1960 p. 1605, lu à l'image) :
+    cotisations sur « l'ensemble des salaires », sans plafond ; le « 6 SMIG » du modèle n'a pas de base dans cette
+    loi ; art. 88 renvoie à l'art. 27 de la loi 57-73 (JORT 43/1957, non lu) pour les indemnités en espèces.
+  - [ ] Lots 6 et 4 relus (TXT-22 b, `txt22b-resultats.csv`, 12 vérifiés) : 0 faux à montants lus — technologues
+    150/305/415 D dès le 9/2/1993 (D. 93-316), pharmaciens HU (D. 81-979, 776/732/400 D dès 1981), vétérinaires HU
+    (D. 83-1217 art. 15, renvoi), inspection pédagogique (D. 2001-2351/2352 au 1/10/2001), professeurs hors classe
+    jeunesse et sports 570/451 D (D. 2000-2491, contredit le « zero_juste » du lot 6), greffes judiciaires 444,5/424,5 D
+    dès le 26/7/1999 (D. 2000-2452) ; 0 juste : spécialiste major (D. 2011-1093), inspecteur des règlements
+    municipaux (probable) ; D. 2019-209 : IGE +90/80/75/70 D au 1/3/2019 (et non 1/4) ; D. 2016-44 sans montant.
+    → à appliquer au modèle (0.201.30, après MOD-25). Reports : D. 99-2266 autres grades, D. 2000-251, 2000-1900 ;
+    montants pharmaciens HU au 11/2/2000 ; relecture à l'image D. 2000-2490 art. 14 et D. 2000-2452 ; couche texte
+    JORT 1999-2004 corrompue (décalage de 29 sur les codes : OCR obligatoire).
+  - [ ] Reports de lecture : arrêtés de
     prix de la farine 2023-2025 ; arrêté STEG 2014 ; plafonds logement avant 2016 (LF 1999 art. 46, LF 2010 art. 39) ;
     seuils FTE (100 kWh, 30 m³).
 - [x] TRANCHÉ (auteur, Q121 a, 26/12 21 h) : option A. openfisca-tunisia #604 (0.201.19) : note datée « Indécidable
