@@ -241,7 +241,24 @@ def main() -> int:
 
     (FR / "vue-comptes.qmd").write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"→ site/fr/vue-comptes.qmd  ({len(recon)} opérations, {len(comptes_tries)} comptes)")
+    ecrire_selecteurs()
     return 0
+
+
+# Vues écrites à la main (Q270 b) : le sélecteur leur est servi par un fragment inclus en tête.
+PAGES_ECRITES = ("correspondance-instruments", "index-institutions")
+
+
+def fragment_selecteur(page: str) -> Path:
+    return FR / f"_selecteur-{page}.md"
+
+
+def ecrire_selecteurs() -> None:
+    m = charger(MANIFESTE)
+    for page in PAGES_ECRITES:
+        texte = ("<!-- Engendré par scripts/vues.py depuis site.vues du manifeste : ne pas éditer. -->\n\n"
+                 + selecteur_vues(m, page) + "\n")
+        fragment_selecteur(page).write_text(texte, encoding="utf-8")
 
 
 def verifier(cibles: list[Path], moteur) -> int:
@@ -261,5 +278,6 @@ def verifier(cibles: list[Path], moteur) -> int:
 
 if __name__ == "__main__":
     if "--verifier" in sys.argv:
-        raise SystemExit(verifier([FR / "vue-comptes.qmd"], main))
+        raise SystemExit(verifier([FR / "vue-comptes.qmd"] + [fragment_selecteur(p) for p in PAGES_ECRITES],
+                                  main))
     raise SystemExit(main())

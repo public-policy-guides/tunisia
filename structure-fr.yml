@@ -37,6 +37,8 @@ site:
     aux économistes et aux responsables de politiques publiques. Ses volumes suivent la séquence
     des comptes nationaux ; il se parcourt aussi [par thème](plan-thematique.html) et [opération par
     opération des comptes](vue-comptes.html).'
+  # Q270 b (28/12/2026) : les cinq vues qui existent, sélecteur aussi sur l'accueil ; aucune section déplacée.
+  selecteur_accueil: true
   vues:
   - id: plan-comptes
     onglet: Par les comptes (structure du guide)
@@ -44,6 +46,10 @@ site:
     onglet: Par thème (aide à la lecture)
   - id: vue-comptes
     onglet: Vue par opération · couverture
+  - id: correspondance-instruments
+    onglet: Instruments, institutions et textes
+  - id: index-institutions
+    onglet: Index par institution
   pages_generales:
   - index
   - {id: a-propos, groupe: Lire le guide}

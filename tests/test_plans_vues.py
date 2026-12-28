@@ -26,7 +26,17 @@ def test_plans_a_jour(langue):
 
 
 def test_vue_comptes_a_jour():
-    assert vues.verifier([vues.FR / "vue-comptes.qmd"], vues.main) == 0
+    cibles = [vues.FR / "vue-comptes.qmd"] + [vues.fragment_selecteur(p) for p in vues.PAGES_ECRITES]
+    assert vues.verifier(cibles, vues.main) == 0
+
+
+def test_vues_ecrites_incluent_le_selecteur():
+    """Q270 b : chaque vue écrite à la main inclut son fragment de sélecteur et figure dans site.vues."""
+    ids = [v.id for v in structure.vues(structure.charger(RACINE / "structure-fr.yml"))]
+    for page in vues.PAGES_ECRITES:
+        assert page in ids
+        texte = (vues.FR / f"{page}.qmd").read_text(encoding="utf-8")
+        assert f"{{{{< include _selecteur-{page}.md >}}}}" in texte
 
 
 def test_plans_arabes_liens_vers_le_francais():
