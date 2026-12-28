@@ -121,7 +121,7 @@ Mesure du 25/11/2026 sur `integration/option-d`. Ces listes sont seulement **pro
 | _taxes_fonds_speciaux | Les autres taxes au profit d'un fonds | sec-fst-dispositifs | D.2 | II. Affectation des revenus primaires |
 | _taxes_fonds_speciaux | La longue période : ce que pèsent les fonds spéciaux | sec-fst-longue-periode | D.2 | II. Affectation des revenus primaires |
 | _taxes_fonds_speciaux | Ce qu'en dit l'économie | sec-fst-economie | D.2 | II. Affectation des revenus primaires |
-| _regimes_incitation | Vue d'ensemble | sec-ri-vue-ensemble | transversal | 0. Cadre |
+| _regimes_incitation | Vue d'ensemble | sec-incit-vue-ensemble | transversal | 0. Cadre |
 | _regimes_incitation | La mise en place, 1969-1974 | sec-df-avant-1993 | transversal | 0. Cadre |
 | _regimes_incitation | Les grandes réformes | sec-df-reformes | transversal | 0. Cadre |
 | _regimes_incitation | L'état du droit en 2026 : qui a droit à quoi | sec-ri-etat-du-droit | transversal | 0. Cadre |
