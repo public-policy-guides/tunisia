@@ -516,7 +516,19 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     (lycées 2015-09-04 ; maîtres auxiliaires 2013-01-01, décret 2012-2973).
     Conséquence pour la décision : 3 cas sur 3 lus contredisent le 0 ; l'option A (marquer D) laisserait des 0
     faux ; B s'impose au moins pour les corps des décrets de régime de 2012-2019.
-- [ ] Tier C, décompte (openfisca-tunisia après #616, 0.201.31, 27/12 fin d'après-midi) : **C 312** : primaire
+- [x] Tier C, lot 9 (28/12, MOD-27, `docs/notes/tier-c/lot9-resultats.csv`) : openfisca-tunisia #617 (0.201.32) :
+  **C 312 → 13** (résumé de l'audit ; le détail ne liste que 2 C : forfait.yaml de bic/reel et bic/simpl, sans
+  référence). traitement_de_base référencé (concordance + grille D. 2007-268, JORT 14/2007 p. 500-501) : lycées
+  (D. gouv. 2015-1165), surveillants généraux (D. 2014-1462), infirmier principal (D. 2011-920). Notes D : primaire
+  2013, Cour des comptes 2000, règlements municipaux 2000. Reports :
+  - [ ] Primaire 2013 : écart probable, valeur A2 (521,25/530,25) contre la concordance D. 2013-2226 (maître B 360,25 ;
+    maître d'application A3 451,25) ; chercher une grille postérieure à 2007 avant de corriger.
+  - [ ] Lire D. 2000-506 et 2000-507 (greffes de la Cour des comptes), D. 2000-1121, 2000-1122, 2000-1032 (règlements
+    municipaux), D. 2000-1691 (concordance).
+  - [ ] Échelons ≥ 3 non comparés à la grille 2007-268 ; note de l'infirmier principal (baisse 451,25 → 443) posée sur
+    tous les échelons alors qu'elle ne vaut que pour l'échelon 1.
+  - [ ] Signaler à core l'écart entre le résumé (13) et le détail (2) de `ppg-explorer audit`.
+- [x] Tier C, décompte (openfisca-tunisia après #616, 0.201.31, 27/12 fin d'après-midi) : **C 312** : primaire
   2013-06-07 (98), lycées 2015-09-04 (76), surveillants généraux 2014-05-06 (40) — grades restés sans référence après
   le lot 8 —, greffes de la Cour des comptes 2000-03-14 (36), contrôleurs des règlements municipaux 2000-06-02 (25),
   infirmiers 2011-07-12 (24), BIC sans référence (2, paire mal classée : 0 « sans objet »).
