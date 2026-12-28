@@ -1,0 +1,605 @@
+# GUI-16 (core, ppg_core.facets). Facette institution : tenue à la main ici. Facette instrument :
+# engendrée depuis site/fr/correspondance-instruments.csv par scripts/facettes_instruments.py.
+schema: facettes/1
+facettes:
+  institution:
+    titre:
+      fr: Index par institution
+      ar: فهرس المؤسسات
+    valeurs:
+      cnss:
+        libelle:
+          fr: Caisse nationale de sécurité sociale (CNSS)
+          ar: الصندوق الوطني للضمان الاجتماعي (CNSS)
+        sigle: CNSS
+      cnrps:
+        libelle:
+          fr: Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+          ar: الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS)
+        sigle: CNRPS
+      cnam:
+        libelle:
+          fr: Caisse nationale d'assurance maladie (CNAM)
+          ar: الصندوق الوطني للتأمين على المرض (CNAM)
+        sigle: CNAM
+      cgc:
+        libelle:
+          fr: Caisse générale de compensation (CGC)
+          ar: الصندوق العام للتعويض (CGC)
+        sigle: CGC
+      cpscl:
+        libelle:
+          fr: Caisse des prêts et de soutien des collectivités locales (CPSCL)
+          ar: صندوق القروض ومساعدة الجماعات المحلية (CPSCL)
+        sigle: CPSCL
+      fne:
+        libelle:
+          fr: Fonds national de l'emploi (FNE)
+          ar: الصندوق الوطني للتشغيل (FNE)
+        sigle: FNE
+      steg:
+        libelle:
+          fr: Société tunisienne de l'électricité et du gaz (STEG)
+          ar: الشركة التونسية للكهرباء والغاز (STEG)
+        sigle: STEG
+      etap:
+        libelle:
+          fr: Entreprise tunisienne d'activités pétrolières (ETAP)
+          ar: المؤسسة التونسية للأنشطة البترولية (ETAP)
+        sigle: ETAP
+      stir:
+        libelle:
+          fr: Société tunisienne des industries de raffinage (STIR)
+          ar: الشركة التونسية لصناعات التكرير (STIR)
+        sigle: STIR
+      sncft:
+        libelle:
+          fr: Société nationale des chemins de fer tunisiens (SNCFT)
+          ar: الشركة الوطنية للسكك الحديدية التونسية (SNCFT)
+        sigle: SNCFT
+      tunisair:
+        libelle:
+          fr: Tunisair
+          ar: الخطوط التونسية (Tunisair)
+      onas:
+        libelle:
+          fr: Office national de l'assainissement (ONAS)
+          ar: الديوان الوطني للتطهير (ONAS)
+        sigle: ONAS
+  instrument:
+    titre:
+      fr: Index par instrument
+      ar: فهرس الأدوات
+    valeurs:
+      personal-income-tax:
+        libelle:
+          fr: Impôt sur le revenu des personnes physiques
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-irpp-is-1989
+        gestion: Direction générale des impôts
+      corporate-income-tax:
+        libelle:
+          fr: Impôt sur les sociétés
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-irpp-is-1989
+          modificatifs:
+          - loi-2006-80-reduction-taux
+          - loi-avantages-fiscaux-2017
+        gestion: '*Proposition : Direction générale des impôts, comme pour l''impôt sur le revenu*'
+      vat:
+        libelle:
+          fr: Taxe sur la valeur ajoutée
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-88-61-tva
+          application:
+          - decret-88-1109-calendrier-tva
+        gestion: Direction générale des impôts
+      excise-duties:
+        libelle:
+          fr: Droits de consommation
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-88-62-droit-consommation
+          application:
+          - decret-97-1368-regime-alcools
+        gestion: '*Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à
+          l''importation*'
+      registration-stamp-duties:
+        libelle:
+          fr: Droits d'enregistrement et de timbre
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-93-53-cdet
+          application:
+          - arrete-2022-05-23-timbre-quittance
+        gestion: Recette des finances
+      customs-duties:
+        libelle:
+          fr: Droits de douane
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi-59-95-tarif-douanes
+          - loi-89-113-tarif-douanes
+          modificatifs:
+          - lf-2018
+          - dl2021-21-lf2022
+          - loi-2008-34-code-douanes
+        gestion: Direction générale des douanes
+      wealth-tax:
+        libelle:
+          fr: Impôt sur la fortune
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - lf-2023
+          modificatifs:
+          - lf-2026
+        gestion: Recette des finances du domicile principal du redevable
+      investment-incentives:
+        libelle:
+          fr: Régimes d'incitation à l'investissement
+        famille: Droit fiscal et douanier
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi-69-35-code-investissements
+          modificatifs:
+          - loi-93-120-code-incitations
+          - loi-2016-71-investissement
+          - loi-avantages-fiscaux-2017
+          application:
+          - decret-gouv-2017-389-incitations-financieres
+        gestion: Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en
+          fonction, le décret de 2017 impute les primes aux budgets existants
+      local-taxes:
+        libelle:
+          fr: Impôts locaux (code de la fiscalité locale)
+        famille: Droit fiscal et douanier
+        categorie: Impôt
+        textes:
+          fondateur:
+          - loi97-11
+          application:
+          - decret2017-397
+          - decret2017-396
+        gestion: Collectivités locales
+      social-security-organisation:
+        libelle:
+          fr: Organisation des régimes de sécurité sociale
+        famille: Droit de la sécurité sociale
+        categorie: Cotisation ; prestation contributive
+        institution:
+        - cnss
+        textes:
+          fondateur:
+          - loi60-30
+          modificatifs:
+          - loi70-34
+          - loi81-5
+          - loi95-101
+          - loi2007-51
+          application:
+          - arrete-1965-10-04-reglement-interieur-cnss
+        gestion: Caisse nationale de sécurité sociale (CNSS)
+      private-sector-pensions:
+        libelle:
+          fr: Pensions du secteur privé non agricole
+        famille: Droit de la sécurité sociale
+        categorie: Prestation contributive
+        institution:
+        - cnss
+        textes:
+          fondateur:
+          - loi60-33
+          modificatifs:
+          - loi88-38
+          - decret90-1455
+          - decret94-1429
+          - decret2001-779
+          application:
+          - decret74-499
+        gestion: CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants
+      agricultural-employee-pensions:
+        libelle:
+          fr: Pensions des salariés agricoles
+        famille: Droit de la sécurité sociale
+        categorie: Prestation contributive
+        institution:
+        - cnss
+        textes:
+          fondateur:
+          - loi81-6
+          modificatifs:
+          - loi89-73
+        gestion: CNSS
+      self-employed-pensions:
+        libelle:
+          fr: Pensions des non-salariés
+        famille: Droit de la sécurité sociale
+        categorie: Prestation contributive
+        institution:
+        - cnss
+        textes:
+          fondateur:
+          - decret82-1359
+          - decret82-1360
+          modificatifs:
+          - decret89-107
+          - decret95-1166
+          - loi2002-104
+        gestion: CNSS
+      civil-military-pensions:
+        libelle:
+          fr: Pensions civiles et militaires
+        famille: Droit de la sécurité sociale
+        categorie: Prestation contributive
+        institution:
+        - cnrps
+        textes:
+          fondateur:
+          - loi59-18
+          modificatifs:
+          - loi59-100
+          - loi73-71
+          - loi85-12
+          application:
+          - decret85-980
+          - decret85-1176
+        gestion: Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+      private-sector-family-benefits:
+        libelle:
+          fr: Prestations familiales du secteur privé
+        famille: Droit de la sécurité sociale
+        categorie: Prestation contributive
+        institution:
+        - cnss
+        textes:
+          fondateur:
+          - loi58-130
+          - loi60-30
+          modificatifs:
+          - loi80-36
+          - loi88-38
+          - loi88-39
+          application:
+          - decret95-114
+        gestion: CNSS
+      health-insurance:
+        libelle:
+          fr: Assurance maladie
+        famille: Droit de la sécurité sociale
+        categorie: Cotisation ; prestation contributive
+        institution:
+        - cnam
+        textes:
+          fondateur:
+          - loi2004-71
+          modificatifs:
+          - loi2017-47
+          - decret2021-318
+          application:
+          - decret2007-1366
+          - decret2007-1367
+        gestion: Caisse nationale d'assurance maladie (CNAM)
+      work-injury:
+        libelle:
+          fr: Accidents du travail et maladies professionnelles
+        famille: Droit de la sécurité sociale
+        categorie: Cotisation ; prestation contributive
+        institution:
+        - cnam
+        textes:
+          fondateur:
+          - loi94-28
+          - loi95-56
+          modificatifs:
+          - decret99-1010
+          application:
+          - decret95-538
+        gestion: CNAM, pour les régimes légaux de réparation
+      free-medical-assistance:
+        libelle:
+          fr: Assistance médicale gratuite
+        famille: Droit de l'assistance
+        categorie: Prestation non contributive
+        textes:
+          fondateur:
+          - loi-87-29-amg
+          modificatifs:
+          - decret-2005-2886-amg2-ascendants
+          - decret-2012-2521-amg1-pnafn
+          - decret-2012-2522-amg2-commissions
+          application:
+          - decret-98-1812-amg1
+          - decret-98-409-amg2
+        gestion: Ministère de la Santé (structures sanitaires publiques)
+      amen-social:
+        libelle:
+          fr: Programme AMEN SOCIAL
+        famille: Droit de l'assistance
+        categorie: Prestation non contributive
+        textes:
+          fondateur:
+          - loi-amen-social-2019
+          modificatifs:
+          - decret-loi-2022-8-allocation-familiale
+          application:
+          - decret-gouv-2020-317-amen
+        gestion: Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du
+          développement social
+      pnafn:
+        libelle:
+          fr: Programme national d'aide aux familles nécessiteuses
+        famille: Droit de l'assistance
+        categorie: Prestation non contributive
+        textes:
+          application:
+          - arrete-1987-01-06-financement-pnafn
+        gestion: Ministère des Affaires sociales
+      labour-code:
+        libelle:
+          fr: Code du travail
+        famille: Droit du travail et de la fonction publique
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi66-27
+          modificatifs:
+          - loi88-55
+          - loi91-15
+          - loi94-29
+          - loi96-62
+        gestion: '*Proposition : ministère des Affaires sociales, par l''inspection du travail*'
+      minimum-wage:
+        libelle:
+          fr: Salaire minimum interprofessionnel garanti (SMIG) et agricole garanti (SMAG)
+        famille: Droit du travail et de la fonction publique
+        categorie: Cadre
+        textes:
+          fondateur:
+          - decret74-493
+          modificatifs:
+          - decret74-63
+          - decret2024-419
+          - decret2026-67
+          application:
+          - decret2026-66
+        gestion: Commission nationale du salaire minimum garanti
+      civil-service-statute:
+        libelle:
+          fr: Statut général des agents de l'État, des collectivités locales et des établissements publics administratifs
+        famille: Droit du travail et de la fonction publique
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi83-112
+          modificatifs:
+          - loi97-83
+          - loi2021-27
+          application:
+          - decret-97-1832
+          - decret-99-12
+        gestion: '*Proposition : Présidence du Gouvernement, direction générale de la fonction publique*'
+      administered-prices:
+        libelle:
+          fr: Prix administrés et compensation
+        famille: Prix administrés
+        categorie: Prix administré ; subvention
+        institution:
+        - cgc
+        textes:
+          fondateur:
+          - loi70-26
+          - lf-1971
+          modificatifs:
+          - loi86-106-lf1987
+          application:
+          - decret70-622
+        gestion: Caisse générale de compensation
+      public-enterprises:
+        libelle:
+          fr: 'Entreprises publiques : participations et tutelle de l''État'
+        famille: Finances publiques, entreprises publiques et collectivités
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi89-9
+          modificatifs:
+          - loi94-102
+          - loi96-74
+          - loi2001-33
+          application:
+          - decret97-565
+        gestion: Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État
+      local-authorities-code:
+        libelle:
+          fr: 'Collectivités locales : code des collectivités locales'
+        famille: Finances publiques, entreprises publiques et collectivités
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi-org-2018-29-ccl
+          modificatifs:
+          - loi-org2025-4
+          application:
+          - decret2025-177
+        gestion: Communes, régions et districts
+      education:
+        libelle:
+          fr: Enseignement
+        famille: Enseignement et formation
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi58-118
+          modificatifs:
+          - loi91-65
+          - loi2002-80
+          - loi2017-13
+          - loi2008-9
+          application:
+          - decret2004-2437
+          - decret2012-827
+        gestion: Ministère de l'Éducation
+      school-education:
+        libelle:
+          fr: Enseignement scolaire
+        famille: Enseignement et formation
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi91-65
+          - loi2002-80
+          modificatifs:
+          - loi2002-5
+          - loi2008-9
+          - loi2017-13
+          application:
+          - decret2004-2437
+          - decret2012-827
+        gestion: Ministère de l'Éducation
+      higher-education:
+        libelle:
+          fr: Enseignement supérieur
+        famille: Enseignement et formation
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi89-70
+          - loi2008-19
+          modificatifs:
+          - decret-loi2011-31
+          - loi2017-38
+          application:
+          - decret2008-2716
+          - decret2008-3123
+        gestion: Ministère de l'Enseignement supérieur
+      private-higher-education:
+        libelle:
+          fr: Enseignement supérieur privé
+        famille: Enseignement et formation
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi2000-73
+          modificatifs:
+          - loi2006-50
+          - loi2008-59
+        gestion: Ministère de l'Enseignement supérieur, par l'autorisation du ministre
+      vocational-training:
+        libelle:
+          fr: Formation professionnelle initiale
+        famille: Enseignement et formation
+        categorie: Cadre
+        textes:
+          fondateur:
+          - loi93-10
+          - loi2008-10
+          modificatifs:
+          - loi2017-13
+          application:
+          - decret2009-2139
+          - arrete2010-08-02-cadre-reference
+        gestion: Ministère chargé de la formation professionnelle
+      school-grants:
+        libelle:
+          fr: Bourses scolaires
+        famille: Enseignement et formation
+        categorie: Prestation non contributive
+        textes:
+          fondateur:
+          - loi58-118
+          - arrete-1966-10-03-bourses-scolaires
+          modificatifs:
+          - decret-71-356-bourses-scolaires
+          - decret-72-229-bourses-scolaires
+          - decret-74-783-bourses-scolaires
+          application:
+          - arrete-1974-08-12-criteres-bourses
+          - decret-gouv-2016-664-office-services-scolaires
+        gestion: Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation
+      school-canteens:
+        libelle:
+          fr: Cantines et foyers scolaires
+        famille: Enseignement et formation
+        categorie: Prestation en nature
+        textes:
+          fondateur:
+          - decret-gouv-2016-664-office-services-scolaires
+        gestion: Office des services scolaires, sous la tutelle du ministère de l'Éducation
+      school-fees:
+        libelle:
+          fr: Droits d'inscription scolaires et exonération
+        famille: Enseignement et formation
+        categorie: Droit d'inscription ; exonération
+        textes:
+          fondateur:
+          - decret-92-1185-droits-inscription
+          modificatifs:
+          - decret-97-1355-droits-inscription
+          - decret-2010-1928-droits-inscription
+          - decret-gouv-2019-898-droits-inscription
+          application:
+          - arrete2021-03-12-repartition-droits
+      university-grants-loans:
+        libelle:
+          fr: Bourse nationale et prêt universitaire
+        famille: Enseignement et formation
+        categorie: Prestation non contributive
+        textes:
+          fondateur:
+          - decret57-78-bourse-nationale
+          - arrete-1957-10-12-bourse-montant
+          modificatifs:
+          - decret86-688-bourses-prets
+          - decret2009-3040-bourses-prets
+          - decret2018-927
+          application:
+          - arrete-2009-10-26-bourses-prets
+        gestion: Ministère de l'Enseignement supérieur
+      social-security-student-loans:
+        libelle:
+          fr: Prêt universitaire des caisses de sécurité sociale
+        famille: Enseignement et formation
+        categorie: Prestation non contributive
+        institution:
+        - cnrps
+        - cnss
+        textes:
+          fondateur:
+          - decret99-1544-prets-caisses
+          modificatifs:
+          - decret2017-369
+        gestion: Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+      student-welfare:
+        libelle:
+          fr: Œuvres universitaires (restauration et logement des étudiants)
+        famille: Enseignement et formation
+        categorie: Prestation en nature
+        textes:
+          fondateur:
+          - loi70-9-onou
+          modificatifs:
+          - loi88-135-oou-nord
+          - loi88-136-oou-centre
+          - loi88-137-oou-sud
+          application:
+          - decret2014-4200-oou
+        gestion: Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement
+          supérieur

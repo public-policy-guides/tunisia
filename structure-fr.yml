@@ -48,8 +48,12 @@ site:
     onglet: Vue par opération · couverture
   - id: correspondance-instruments
     onglet: Instruments, institutions et textes
-  - id: index-institutions
+  # GUI-16 lot 4 (core#388) : index engendrés depuis facettes.yml et sections-facettes.yml (ppg_core.facets).
+  - id: index-institution
     onglet: Index par institution
+  - id: index-instrument
+    onglet: Index par instrument
+  facets: [institution, instrument]
   pages_generales:
   - index
   - {id: a-propos, groupe: Lire le guide}
@@ -62,7 +66,8 @@ site:
   - {id: annexe-dette-publique, groupe: Annexes}
   - {id: annexe-sources, groupe: Annexes}
   - {id: comment-constitue, groupe: Lire le guide}
-  - {id: index-institutions, groupe: Lire le guide}
+  - {id: index-institution, groupe: Lire le guide}   # page de facette (GUI-16) : à rendre, le socle ne l'ajoute pas
+  - {id: index-instrument, groupe: Lire le guide}
   - {id: parcours-atmp, groupe: Lire le guide}
   - {id: correspondance-instruments, groupe: Lire le guide}
   - {id: correspondance-comptes, groupe: Les comptes nationaux}
