@@ -551,7 +551,15 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     même sous-évaluation probable (D. 94-194) ; taux 1995 greffier adjoint et huissier à lire à l'image (D. 93-2582) ;
     grille 1997 (D. 97-1832), D. 99-1634, date d'effet de 2003-2432 ; maître d'application principal avant 2013 (A3,
     échelons 1-19 ↔ niveaux 7-25) ; création de professeur principal, hors classe, émérite (statuts 2003-2430, 2013).
-  - [ ] **Lot 12 (chantier)** : D. 2022-797 posé en bloc au 2025-01-01 dans les indemnités spécifiques mensuelles
+  - [x] **Lot 12 FAIT (28/12)** : openfisca-tunisia #622 (0.201.37) : 6 893 ISM (303 fichiers) à cumul exact par
+    catégorie reçoivent les crans 2022-10-01 et 2024-01-01 (D. 2022-797 art. 2, JORT 120/2022 p. 2965), valeur 2025
+    inchangée ; catégorie déduite du cumul (recoupée par les sauts 2020 quand ils existent). Dates 2020 du modèle
+    conformes (2019-1133 au 1/1/2020, 2020-767 au 1/8/2020). Deploy prévenu (hausse attendue des ISM 2022-2024).
+  - [ ] Reports du lot 12 : 643 ISM à saut 2025 non conforme (465, 570, 540, 400, 435 : chaînes de décrets type
+    2019-433+…+2022-797) ; 315 A1 à +50 seul au 1/1/2020 (3e tranche sans cumul) ; 372 sauts de 28,875 au 1/1/2020
+    (autre décret) ; ~4 000 ISM sans entrée 2020 (ex. greffes du tribunal administratif) : 2019-1133 et 2020-767
+    s'y appliquent-ils ? ; pages de 2019-1133 (p. 4282-4283) et 2020-767 à lire page à page.
+  - [x] (texte d'origine du lot 12) D. 2022-797 posé en bloc au 2025-01-01 dans les indemnités spécifiques mensuelles
     (cumul A1 +300, A2 +270, A3 +220, B +210, C/D +195) au lieu de trois crans (1/10/2022, 1/1/2024, 1/1/2025 :
     A1 100, A2 90, A3 73/73/74, B 70, C/D 65) ; D. 2019-1133 (1/1/2020 : 90/90/80/65) et 2020-767 (1/8/2020 :
     90/75/70/70) à confronter ; ils ne touchent pas le traitement de base. Pages de 2020-767 à vérifier (catalogue
