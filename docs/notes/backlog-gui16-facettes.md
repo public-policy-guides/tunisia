@@ -24,7 +24,7 @@
 - [x] Textes (fondateur, modificatifs, application) rendus en citations (`forme: citation`) depuis core#401
   (bibliographie propre aux pages de facette, 28/12) : 156 citations, 0 non résolue, fr et ar (rendu avec
   `_socle_pages.yml`, CSL precis et precis-ar).
-- [ ] Socle : plusieurs clés d'un attribut rendues en citations séparées (« ( A ) , ( B ) ») ; une citation
+- [x] Socle : citations groupées « [@a; @b] » par attribut (core#402, 28/12).
   groupée `[@a; @b]` serait plus lisible. À proposer à core.
 - [ ] `gestion` est en français dans la page arabe (texte libre du CSV) : colonne arabe à ajouter au CSV.
 - [ ] Choix à confirmer (roadmap) : la table des juristes (`correspondance-instruments`) reste une vue, à côté
