@@ -100,9 +100,12 @@ site:
   - id: correspondance-instruments
     onglet: الأدوات والمؤسسات والنصوص (النسخة الفرنسية)
     href: ../fr/correspondance-instruments.html
-  - id: index-institutions
-    onglet: فهرس المؤسسات (النسخة الفرنسية)
-    href: ../fr/index-institutions.html
+  # GUI-16 lot 4 (core#388, #398) : index engendrés depuis facettes.yml et sections-facettes.yml.
+  - id: index-institution
+    onglet: فهرس المؤسسات
+  - id: index-instrument
+    onglet: فهرس الأدوات
+  facets: [institution, instrument]
   # pages au menu de l'accueil, sans intertitre (titre_pages vide : pas de libellé arabe validé)
   titre_pages: ''
   pages_generales:

@@ -246,7 +246,7 @@ def main() -> int:
 
 
 # Vues écrites à la main (Q270 b) : le sélecteur leur est servi par un fragment inclus en tête.
-PAGES_ECRITES = ("correspondance-instruments", "index-institutions")
+PAGES_ECRITES = ("correspondance-instruments",)
 
 
 def fragment_selecteur(page: str) -> Path:
