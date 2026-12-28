@@ -119,6 +119,21 @@ facettes:
         titre:
           fr: Gestion
           ar: التصرّف
+      fondateur:
+        titre:
+          fr: Textes fondateurs
+          ar: النصوص المؤسِّسة
+        forme: citation
+      modificatifs:
+        titre:
+          fr: Textes modificatifs
+          ar: النصوص المنقِّحة
+        forme: citation
+      application:
+        titre:
+          fr: Textes d'application
+          ar: نصوص التطبيق
+        forme: citation
     valeurs:
       personal-income-tax:
         libelle:

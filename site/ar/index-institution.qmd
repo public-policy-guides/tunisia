@@ -1,5 +1,45 @@
 ---
 title: فهرس المؤسسات
+bibliography:
+- ../fr/agriculture/references.json
+- ../fr/references.json
+- ../fr/references.bib
+- ../fr/cadre/references.json
+- ../fr/caisses/references.json
+- ../fr/compensation/references.json
+- ../fr/consommation/references.json
+- ../fr/cotisations_sociales/references.json
+- ../fr/echanges/references.json
+- ../fr/education/references.json
+- ../fr/energie/references.json
+- ../fr/entreprises_publiques/references.json
+- ../fr/environnement/references.json
+- ../fr/finances_locales/references.json
+- ../fr/fiscalite/references.json
+- ../fr/industrie/references.json
+- ../fr/informel/references.json
+- ../fr/investissement/references.json
+- ../fr/logement/references.json
+- ../fr/marche_travail/references.json
+- ../fr/prestations_sociales/references.json
+- ../fr/remunerations_publiques/references.json
+- ../fr/retraites/references.json
+- ../fr/sante/references.json
+- ../fr/synthese/references.json
+- ../fr/transport/references.json
+- agriculture/references.json
+- references.json
+- references.bib
+- caisses/references.json
+- compensation/references.json
+- cotisations_sociales/references.json
+- finances_locales/references.json
+- fiscalite/references.json
+- marche_travail/references.json
+- prestations_sociales/references.json
+- remunerations_publiques/references.json
+- retraites/references.json
+- sante/references.json
 format:
   html:
     include-in-header: _socle_accueil.html

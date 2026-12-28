@@ -1,5 +1,32 @@
 ---
 title: Index par instrument
+bibliography:
+- agriculture/references.json
+- references.json
+- references.bib
+- cadre/references.json
+- caisses/references.json
+- compensation/references.json
+- consommation/references.json
+- cotisations_sociales/references.json
+- echanges/references.json
+- education/references.json
+- energie/references.json
+- entreprises_publiques/references.json
+- environnement/references.json
+- finances_locales/references.json
+- fiscalite/references.json
+- industrie/references.json
+- informel/references.json
+- investissement/references.json
+- logement/references.json
+- marche_travail/references.json
+- prestations_sociales/references.json
+- remunerations_publiques/references.json
+- retraites/references.json
+- sante/references.json
+- synthese/references.json
+- transport/references.json
 format:
   html:
     include-in-header: _socle_accueil.html
@@ -17,55 +44,55 @@ Chaque instrument renvoie aux sections du guide qui le décrivent, avec l'organi
 
 ### Droits d'enregistrement et de timbre {#f-instrument-registration-stamp-duties}
 
-Gestion : Recette des finances
+Gestion : Recette des finances; Textes fondateurs : [@loi-93-53-cdet]; Textes d'application : [@arrete-2022-05-23-timbre-quittance]
 
 - [La mise en place : du tarif du protectorat au code de 1993](fiscalite/_timbre_enregistrement.html#sec-te-mise-en-place) · *Fiscalité*
 
 ### Droits de consommation {#f-instrument-excise-duties}
 
-Gestion : Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à l'importation
+Gestion : Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à l'importation; Textes fondateurs : [@loi-88-62-droit-consommation]; Textes d'application : [@decret-97-1368-regime-alcools]
 
 - [Les droits de consommation](fiscalite/_droits_consommation.html#sec-droits-consommation) · *Fiscalité*
 
 ### Droits de douane {#f-instrument-customs-duties}
 
-Gestion : Direction générale des douanes
+Gestion : Direction générale des douanes; Textes fondateurs : [@loi-59-95-tarif-douanes], [@loi-89-113-tarif-douanes]; Textes modificatifs : [@lf-2018], [@dl2021-21-lf2022], [@loi-2008-34-code-douanes]
 
 - [La mise en place : de l'union douanière au tarif de 1959](fiscalite/_droits_douane.html#sec-dd-mise-en-place) · *Fiscalité*
 
 ### Impôt sur la fortune {#f-instrument-wealth-tax}
 
-Gestion : Recette des finances du domicile principal du redevable
+Gestion : Recette des finances du domicile principal du redevable; Textes fondateurs : [@lf-2023]; Textes modificatifs : [@lf-2026]
 
 - [L'impôt sur la fortune depuis 2026](fiscalite/_impot_fortune.html#sec-fortune-2026) · *Fiscalité*
 
 ### Impôt sur le revenu des personnes physiques {#f-instrument-personal-income-tax}
 
-Gestion : Direction générale des impôts
+Gestion : Direction générale des impôts; Textes fondateurs : [@loi-irpp-is-1989]
 
 - [L'institution de 1989-1990](fiscalite/_impot_revenu.html#sec-irpp-institution) · *Fiscalité*
 
 ### Impôt sur les sociétés {#f-instrument-corporate-income-tax}
 
-Gestion : Proposition : Direction générale des impôts, comme pour l'impôt sur le revenu
+Gestion : Proposition : Direction générale des impôts, comme pour l'impôt sur le revenu; Textes fondateurs : [@loi-irpp-is-1989]; Textes modificatifs : [@loi-2006-80-reduction-taux], [@loi-avantages-fiscaux-2017]
 
 - [L'impôt sur les sociétés](fiscalite/_impot_societes.html#sec-impot-societes) · *Fiscalité*
 
 ### Impôts locaux (code de la fiscalité locale) {#f-instrument-local-taxes}
 
-Gestion : Collectivités locales
+Gestion : Collectivités locales; Textes fondateurs : [@loi97-11]; Textes d'application : [@decret2017-397], [@decret2017-396]
 
 - [La mise en place, 1997](finances_locales/_impots_immeubles.html#sec-fl-immeubles-code) · *Les finances locales*
 
 ### Régimes d'incitation à l'investissement {#f-instrument-investment-incentives}
 
-Gestion : Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en fonction, le décret de 2017 impute les primes aux budgets existants
+Gestion : Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en fonction, le décret de 2017 impute les primes aux budgets existants; Textes fondateurs : [@loi-69-35-code-investissements]; Textes modificatifs : [@loi-93-120-code-incitations], [@loi-2016-71-investissement], [@loi-avantages-fiscaux-2017]; Textes d'application : [@decret-gouv-2017-389-incitations-financieres]
 
 - [La mise en place, 1969-1974](fiscalite/_regimes_incitation.html#sec-df-avant-1993) · *Fiscalité*
 
 ### Taxe sur la valeur ajoutée {#f-instrument-vat}
 
-Gestion : Direction générale des impôts
+Gestion : Direction générale des impôts; Textes fondateurs : [@loi-88-61-tva]; Textes d'application : [@decret-88-1109-calendrier-tva]
 
 - [La mise en place, 1988-1990](fiscalite/_tva.html#sec-tva-mise-en-place) · *Fiscalité*
 
@@ -73,7 +100,7 @@ Gestion : Direction générale des impôts
 
 ### Accidents du travail et maladies professionnelles {#f-instrument-work-injury}
 
-Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : CNAM, pour les régimes légaux de réparation
+Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : CNAM, pour les régimes légaux de réparation; Textes fondateurs : [@loi94-28], [@loi95-56]; Textes modificatifs : [@decret99-1010]; Textes d'application : [@decret95-538]
 
 - [La loi n° 94-28](cotisations_sociales/_accidents_travail.html#sec-cot-at-94-28) · *Cotisations sociales*
 - [Maladie, maternité, décès, accidents du travail, cessation d'activité pour raisons économiques](prestations_sociales/_autres_risques.html#sec-prest-autres-risques) · *Prestations sociales*
@@ -81,7 +108,7 @@ Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : C
 
 ### Assurance maladie {#f-instrument-health-insurance}
 
-Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : Caisse nationale d'assurance maladie (CNAM)
+Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : Caisse nationale d'assurance maladie (CNAM); Textes fondateurs : [@loi2004-71]; Textes modificatifs : [@loi2017-47], [@decret2021-318]; Textes d'application : [@decret2007-1366], [@decret2007-1367]
 
 - [La réforme de 2004](cotisations_sociales/_maladie.html#sec-cot-maladie-2004) · *Cotisations sociales*
 - [Les indemnités de maladie et de maternité](prestations_sociales/_autres_risques.html#sec-ar-maladie-maternite) · *Prestations sociales*
@@ -89,37 +116,37 @@ Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : C
 
 ### Organisation des régimes de sécurité sociale {#f-instrument-social-security-organisation}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS); Textes fondateurs : [@loi60-30]; Textes modificatifs : [@loi70-34], [@loi81-5], [@loi95-101], [@loi2007-51]; Textes d'application : [@arrete-1965-10-04-reglement-interieur-cnss]
 
 - [La CNSS et ce qu'elle reprend (1960)](caisses/_histoire.html#sec-caisses-cnss-1960) · *Les caisses de sécurité sociale*
 
 ### Pensions civiles et militaires {#f-instrument-civil-military-pensions}
 
-Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Gestion : Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Gestion : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Textes fondateurs : [@loi59-18]; Textes modificatifs : [@loi59-100], [@loi73-71], [@loi85-12]; Textes d'application : [@decret85-980], [@decret85-1176]
 
 - [Avant 1985 : le régime de la loi n° 59-18](retraites/_secteur_public.html#sec-cnrps-loi-1959) · *Retraites*
 
 ### Pensions des non-salariés {#f-instrument-self-employed-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS; Textes fondateurs : [@decret82-1359], [@decret82-1360]; Textes modificatifs : [@decret89-107], [@decret95-1166], [@loi2002-104]
 
 - [Les non-salariés et les régimes particuliers](retraites/_secteur_prive.html#sec-regimes-particuliers) · *Retraites*
 
 ### Pensions des salariés agricoles {#f-instrument-agricultural-employee-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS; Textes fondateurs : [@loi81-6]; Textes modificatifs : [@loi89-73]
 
 - [Les salariés agricoles](retraites/_secteur_prive.html#sec-agricoles) · *Retraites*
 
 ### Pensions du secteur privé non agricole {#f-instrument-private-sector-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants; Textes fondateurs : [@loi60-33]; Textes modificatifs : [@loi88-38], [@decret90-1455], [@decret94-1429], [@decret2001-779]; Textes d'application : [@decret74-499]
 
 - [Le régime des salariés non agricoles](retraites/_secteur_prive.html#sec-rsna) · *Retraites*
 
 ### Prestations familiales du secteur privé {#f-instrument-private-sector-family-benefits}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS; Textes fondateurs : [@loi58-130], [@loi60-30]; Textes modificatifs : [@loi80-36], [@loi88-38], [@loi88-39]; Textes d'application : [@decret95-114]
 
 - [La mise en place, 1944-1961](prestations_sociales/_prestations_familiales.html#sec-pf-loi-1960) · *Prestations sociales*
 
@@ -127,20 +154,20 @@ Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion :
 
 ### Assistance médicale gratuite {#f-instrument-free-medical-assistance}
 
-Gestion : Ministère de la Santé (structures sanitaires publiques)
+Gestion : Ministère de la Santé (structures sanitaires publiques); Textes fondateurs : [@loi-87-29-amg]; Textes modificatifs : [@decret-2005-2886-amg2-ascendants], [@decret-2012-2521-amg1-pnafn], [@decret-2012-2522-amg2-commissions]; Textes d'application : [@decret-98-1812-amg1], [@decret-98-409-amg2]
 
 - [Les soins ouverts par l'assistance](prestations_sociales/_soins.html#sec-soins-assistance) · *Prestations sociales*
 - [La mise en place, 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *Prestations sociales*
 
 ### Programme AMEN SOCIAL {#f-instrument-amen-social}
 
-Gestion : Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du développement social
+Gestion : Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du développement social; Textes fondateurs : [@loi-amen-social-2019]; Textes modificatifs : [@decret-loi-2022-8-allocation-familiale]; Textes d'application : [@decret-gouv-2020-317-amen]
 
 - [Les grandes réformes, 1988-2025](prestations_sociales/_non_contributives.html#sec-nc-reformes) · *Prestations sociales*
 
 ### Programme national d'aide aux familles nécessiteuses {#f-instrument-pnafn}
 
-Gestion : Ministère des Affaires sociales
+Gestion : Ministère des Affaires sociales; Textes d'application : [@arrete-1987-01-06-financement-pnafn]
 
 - [La mise en place, 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *Prestations sociales*
 
@@ -148,19 +175,19 @@ Gestion : Ministère des Affaires sociales
 
 ### Code du travail {#f-instrument-labour-code}
 
-Gestion : Proposition : ministère des Affaires sociales, par l'inspection du travail
+Gestion : Proposition : ministère des Affaires sociales, par l'inspection du travail; Textes fondateurs : [@loi66-27]; Textes modificatifs : [@loi88-55], [@loi91-15], [@loi94-29], [@loi96-62]
 
 - [Le code du travail, 1966-1996](marche_travail/_institutions.html#sec-mt-code) · *Le marché du travail*
 
 ### Salaire minimum interprofessionnel garanti (SMIG) et agricole garanti (SMAG) {#f-instrument-minimum-wage}
 
-Gestion : Commission nationale du salaire minimum garanti
+Gestion : Commission nationale du salaire minimum garanti; Textes fondateurs : [@decret74-493]; Textes modificatifs : [@decret74-63], [@decret2024-419], [@decret2026-67]; Textes d'application : [@decret2026-66]
 
 - [La mise en place, 1961-1974](marche_travail/_salaire_minimum.html#sec-mt-mise-en-place) · *Le marché du travail*
 
 ### Statut général des agents de l'État, des collectivités locales et des établissements publics administratifs {#f-instrument-civil-service-statute}
 
-Gestion : Proposition : Présidence du Gouvernement, direction générale de la fonction publique
+Gestion : Proposition : Présidence du Gouvernement, direction générale de la fonction publique; Textes fondateurs : [@loi83-112]; Textes modificatifs : [@loi97-83], [@loi2021-27]; Textes d'application : [@decret-97-1832], [@decret-99-12]
 
 - [Champ d'application](remunerations_publiques/_regime_indiciaire.html#sec-ri-champ) · *Les rémunérations dans le secteur public*
 
@@ -168,7 +195,7 @@ Gestion : Proposition : Présidence du Gouvernement, direction générale de la 
 
 ### Prix administrés et compensation {#f-instrument-administered-prices}
 
-Index par institution : Caisse générale de compensation (CGC); Gestion : Caisse générale de compensation
+Index par institution : Caisse générale de compensation (CGC); Gestion : Caisse générale de compensation; Textes fondateurs : [@loi70-26], [@lf-1971]; Textes modificatifs : [@loi86-106-lf1987]; Textes d'application : [@decret70-622]
 
 - [1970-1971 : la Caisse générale](compensation/_institution.html#sec-compensation-institution) · *La compensation*
 
@@ -176,13 +203,13 @@ Index par institution : Caisse générale de compensation (CGC); Gestion : Caiss
 
 ### Collectivités locales : code des collectivités locales {#f-instrument-local-authorities-code}
 
-Gestion : Communes, régions et districts
+Gestion : Communes, régions et districts; Textes fondateurs : [@loi-org-2018-29-ccl]; Textes modificatifs : [@loi-org2025-4]; Textes d'application : [@decret2025-177]
 
 - [Les grandes réformes](finances_locales/_histoire.html#sec-fl-hist-reformes) · *Les finances locales*
 
 ### Entreprises publiques : participations et tutelle de l'État {#f-instrument-public-enterprises}
 
-Gestion : Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État
+Gestion : Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État; Textes fondateurs : [@loi89-9]; Textes modificatifs : [@loi94-102], [@loi96-74], [@loi2001-33]; Textes d'application : [@decret97-565]
 
 - [Ce qu'est une entreprise publique, et la tutelle de l'État](entreprises_publiques/_statut.html#sec-ep-statut) · *Les entreprises publiques*
 - [Qui détient quoi](entreprises_publiques/_cotees.html#sec-ep-cotees-detention) · *Les entreprises publiques*
@@ -191,35 +218,37 @@ Gestion : Ministère de tutelle (ministère chargé du secteur d'activité) ; co
 
 ### Bourse nationale et prêt universitaire {#f-instrument-university-grants-loans}
 
-Gestion : Ministère de l'Enseignement supérieur
+Gestion : Ministère de l'Enseignement supérieur; Textes fondateurs : [@decret57-78-bourse-nationale], [@arrete-1957-10-12-bourse-montant]; Textes modificatifs : [@decret86-688-bourses-prets], [@decret2009-3040-bourses-prets], [@decret2018-927]; Textes d'application : [@arrete-2009-10-26-bourses-prets]
 
 - [La bourse nationale et le prêt universitaire](education/_aides.html#sec-educ-bourse-nationale) · *L'éducation et la formation*
 
 ### Bourses scolaires {#f-instrument-school-grants}
 
-Gestion : Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation
+Gestion : Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation; Textes fondateurs : [@loi58-118], [@arrete-1966-10-03-bourses-scolaires]; Textes modificatifs : [@decret-71-356-bourses-scolaires], [@decret-72-229-bourses-scolaires], [@decret-74-783-bourses-scolaires]; Textes d'application : [@arrete-1974-08-12-criteres-bourses], [@decret-gouv-2016-664-office-services-scolaires]
 
 - [Les bourses scolaires](education/_aides.html#sec-educ-bourses-scolaires) · *L'éducation et la formation*
 
 ### Cantines et foyers scolaires {#f-instrument-school-canteens}
 
-Gestion : Office des services scolaires, sous la tutelle du ministère de l'Éducation
+Gestion : Office des services scolaires, sous la tutelle du ministère de l'Éducation; Textes fondateurs : [@decret-gouv-2016-664-office-services-scolaires]
 
 - [Les cantines et les foyers scolaires](education/_aides.html#sec-educ-restauration-scolaire) · *L'éducation et la formation*
 
 ### Droits d'inscription scolaires et exonération {#f-instrument-school-fees}
 
+Textes fondateurs : [@decret-92-1185-droits-inscription]; Textes modificatifs : [@decret-97-1355-droits-inscription], [@decret-2010-1928-droits-inscription], [@decret-gouv-2019-898-droits-inscription]; Textes d'application : [@arrete2021-03-12-repartition-droits]
+
 - [Les droits d'inscription et leur exonération](education/_aides.html#sec-educ-frais-familles) · *L'éducation et la formation*
 
 ### Enseignement {#f-instrument-education}
 
-Gestion : Ministère de l'Éducation
+Gestion : Ministère de l'Éducation; Textes fondateurs : [@loi58-118]; Textes modificatifs : [@loi91-65], [@loi2002-80], [@loi2017-13], [@loi2008-9]; Textes d'application : [@decret2004-2437], [@decret2012-827]
 
 - [La mise en place : la loi de 1958](education/_histoire.html#sec-educ-1958) · *L'éducation et la formation*
 
 ### Enseignement scolaire {#f-instrument-school-education}
 
-Gestion : Ministère de l'Éducation
+Gestion : Ministère de l'Éducation; Textes fondateurs : [@loi91-65], [@loi2002-80]; Textes modificatifs : [@loi2002-5], [@loi2008-9], [@loi2017-13]; Textes d'application : [@decret2004-2437], [@decret2012-827]
 
 - [1991 : l'école de base et l'obligation de six à seize ans](education/_histoire.html#sec-educ-1991) · *L'éducation et la formation*
 - [2002 : la loi d'orientation et l'année préparatoire](education/_histoire.html#sec-educ-2002) · *L'éducation et la formation*
@@ -227,31 +256,31 @@ Gestion : Ministère de l'Éducation
 
 ### Enseignement supérieur {#f-instrument-higher-education}
 
-Gestion : Ministère de l'Enseignement supérieur
+Gestion : Ministère de l'Enseignement supérieur; Textes fondateurs : [@loi89-70], [@loi2008-19]; Textes modificatifs : [@decret-loi2011-31], [@loi2017-38]; Textes d'application : [@decret2008-2716], [@decret2008-3123]
 
 - [La mise en place et les grandes réformes](education/_superieur.html#sec-educ-superieur-lois) · *L'éducation et la formation*
 - [Les universités, la qualité et l'accréditation](education/_superieur.html#sec-educ-superieur-universites) · *L'éducation et la formation*
 
 ### Enseignement supérieur privé {#f-instrument-private-higher-education}
 
-Gestion : Ministère de l'Enseignement supérieur, par l'autorisation du ministre
+Gestion : Ministère de l'Enseignement supérieur, par l'autorisation du ministre; Textes fondateurs : [@loi2000-73]; Textes modificatifs : [@loi2006-50], [@loi2008-59]
 
 - [L'enseignement supérieur privé](education/_superieur.html#sec-educ-superieur-prive) · *L'éducation et la formation*
 
 ### Formation professionnelle initiale {#f-instrument-vocational-training}
 
-Gestion : Ministère chargé de la formation professionnelle
+Gestion : Ministère chargé de la formation professionnelle; Textes fondateurs : [@loi93-10], [@loi2008-10]; Textes modificatifs : [@loi2017-13]; Textes d'application : [@decret2009-2139], [@arrete2010-08-02-cadre-reference]
 
 - [La refonte de 1993, la loi de 2008 et l'obligation de 2017](education/_formation_professionnelle.html#sec-educ-fp-lois) · *L'éducation et la formation*
 
 ### Prêt universitaire des caisses de sécurité sociale {#f-instrument-social-security-student-loans}
 
-Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS); Textes fondateurs : [@decret99-1544-prets-caisses]; Textes modificatifs : [@decret2017-369]
 
 - [Le prêt des caisses de sécurité sociale](education/_aides.html#sec-educ-prets-caisses) · *L'éducation et la formation*
 
 ### Œuvres universitaires (restauration et logement des étudiants) {#f-instrument-student-welfare}
 
-Gestion : Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement supérieur
+Gestion : Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement supérieur; Textes fondateurs : [@loi70-9-onou]; Textes modificatifs : [@loi88-135-oou-nord], [@loi88-136-oou-centre], [@loi88-137-oou-sud]; Textes d'application : [@decret2014-4200-oou]
 
 - [La restauration et le logement universitaires](education/_aides.html#sec-educ-oeuvres-universitaires) · *L'éducation et la formation*

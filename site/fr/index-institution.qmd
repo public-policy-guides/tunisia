@@ -1,5 +1,32 @@
 ---
 title: Index par institution
+bibliography:
+- agriculture/references.json
+- references.json
+- references.bib
+- cadre/references.json
+- caisses/references.json
+- compensation/references.json
+- consommation/references.json
+- cotisations_sociales/references.json
+- echanges/references.json
+- education/references.json
+- energie/references.json
+- entreprises_publiques/references.json
+- environnement/references.json
+- finances_locales/references.json
+- fiscalite/references.json
+- industrie/references.json
+- informel/references.json
+- investissement/references.json
+- logement/references.json
+- marche_travail/references.json
+- prestations_sociales/references.json
+- remunerations_publiques/references.json
+- retraites/references.json
+- sante/references.json
+- synthese/references.json
+- transport/references.json
 format:
   html:
     include-in-header: _socle_accueil.html
