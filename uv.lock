@@ -2161,7 +2161,7 @@ wheels = [
 [[package]]
 name = "ppg-core"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#1a54e30c4e34215f12f81d5303dfa6f924a0f886" }
+source = { git = "ssh://git@github.com/public-policy-guides/core.git?branch=main#b19fdbeb500dcbdf76c22599aca18f29d955d78d" }
 dependencies = [
     { name = "httpx" },
     { name = "jsonschema" },

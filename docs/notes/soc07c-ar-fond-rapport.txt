@@ -48,3 +48,10 @@ Outil : uv run ppg-translate parite --meaning DIR (ppg-core 1a54e30). Base : bra
    Estimation : 15 % de vraies erreurs, soit ≈ 40 lignes sur 285 (intervalle à 95 % large : 3 % à 38 %,
    soit 9 à 108 lignes). Report : tri complet de meaning-nombre, puis meaning-montant (122) et
    meaning-numero-texte (95), non ouverts.
+
+5. Après core#399 (ppg-core b19fdbe) : date-graphie 2 → 0 (« ووانفي 2024 » → وجانفي, deux fois ; « لشواني 2010 » →
+   لجوان) ; date-presence 11 lignes, 5 vraies erreurs corrigées : JORT n° 131 « 1 جانفي 2022 (والصحيح 1 ديسمبر
+   2022) » → 1 ديسمبر 2022 ; dépôt du JORT n° 60 « 30 جويلية 1996 » omis, rétabli ; JORT n° 74 « du 11 novembre
+   1975 » rétabli ; JORT n° 28 « du 4 avril 2008, déposé le 5 avril » (l'arabe disait déposé le 4) ; phrase omise
+   sur la grille de 1993 (remunerations_publiques/_regime_marche_controle) traduite. Restent 6 faux positifs.
+   Comptes : nombre 157, montant 102, numero-texte 90 (non triés).
