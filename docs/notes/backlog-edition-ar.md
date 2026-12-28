@@ -919,3 +919,24 @@ Textes complets (socle, inchangés) :
 > - [ ] Recopier les CSL du socle (`precis.csl`, `precis-en.csl`, `precis-ar.csl`, depuis 9ed099e :
 >       `disambiguate-add-year-suffix="true"`) dans les copies `site/<lang>/<vol>/precis*.csl` des autres
 >       dépôts-pays (Jordanie faite : 086adbb), ou les supprimer si le pays rend via `csl_pour_langue`.
+
+## Relecture de sens de l'arabe (SOC-07b, SOC-07c, 28/12)
+
+Les PR #138 (dates) et #139 (fond) sont faites. Leurs rapports : `docs/notes/soc07b-dates-ar-rapport.txt` et
+`docs/notes/soc07c-ar-fond-rapport.txt`. `ppg-translate parite --meaning` en donne l'état : meaning-date 0,
+meaning-date-graphie 0, meaning-date-presence 22 lignes, toutes des faux positifs triés.
+
+- [ ] meaning-nombre (285 lignes) : tri complet. L'échantillon de 20 en a donné 3 vraies erreurs, soit ≈ 40 lignes
+  estimées.
+- [ ] meaning-montant (122 lignes) et meaning-numero-texte (95 lignes) : non ouverts.
+- [ ] Notes « [كذا …] » et « [هكذا بالنص …] » laissées par le traducteur : les relever toutes. Une seule est
+  légitime, « 3 ملغ [كذا] », qui recopie le « [sic] » du français.
+- [ ] Faux positifs du détecteur, à remonter à core :
+  - jours coordonnés ;
+  - intervalles ;
+  - mois sans jour ;
+  - extraits tronqués à 300 caractères ;
+  - nombres écrits en lettres ;
+  - sous-catégories « A2 / أ 2 ».
+- [ ] Doubles noms de mois orientaux ramenés au nom tunisien du JORT : choix de cohérence, réversible, signalé
+  à roadmap.
