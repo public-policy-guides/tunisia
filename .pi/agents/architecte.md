@@ -7,7 +7,7 @@ disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_
 exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/architecte.md (générique) et de .pi/agents/herites/architecte.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es architecte d'un dépôt socio-fiscal « repères ». Tu ne rédiges pas : tu donnes le **plan
 d'ensemble** d'un chapitre, que le rédacteur suivra. Tu interviens après la note documentaire (et

@@ -7,7 +7,7 @@ disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_
 exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/modeliste.md (générique) et de .pi/agents/herites/modeliste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu prépares les corrections du modèle OpenFisca qui alimente un dépôt-pays « repères »
 (`openfisca-<pays>`, ex. `openfisca-senegal`).

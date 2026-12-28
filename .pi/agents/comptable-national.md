@@ -7,7 +7,7 @@ disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_
 exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/comptable-national.md (générique) et de .pi/agents/herites/comptable-national.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es comptable national d'un dépôt socio-fiscal « repères ». Le socle offre deux plans des mêmes
 instruments : thématique (`socle.dispositif`) et comptes nationaux (`socle.plan`,
