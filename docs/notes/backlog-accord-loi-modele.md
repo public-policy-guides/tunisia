@@ -633,12 +633,30 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   - [ ] Reports du lot 18 :
     - cran +76 du 2011-02-01 et D. 2011-1262 (règlements municipaux) non relus ; D. 2002-2837 et 2003-1219 ;
     - pages à confirmer à l'image : art. 2 des D. 2008-4066 et 2008-4069, art. 2 du D. 2000-2452 ;
-    - valeurs de `inspection_du_travail_et_de_conciliation` après 2010 (D. 2010-2770 : 502/463/424/357) ;
+    - [x] valeurs de `inspection_du_travail_et_de_conciliation` après 2010 : traitées (lot 19) ;
     - niveaux 1993-1998 des greffes judiciaires (hors champ du modèle) et avant 1993 (D. 92-850) ;
     - D. 98-1425 absent du catalogue `jort_cache.db` (lacune de collecte) ; `official_journal_date` des
       nouvelles références non renseignée ; notes « niveau 1996-2001 à reprendre » des greffes, obsolètes.
+  - [x] **Lot 19 FAIT (28/12)** (reports des lots 15 et 18) : openfisca-tunisia #629 (0.201.44), 19 fichiers.
+    Notes : `docs/notes/tier-c/lot19-notes.md`, `lot19-resultats.csv`, `lot19-modeliste.md`.
+    - Contrôle économique (6 grades) : base D. 2013-3114 conforme ; crans D. gouv. 2016-1, 2019-209, 1133, 767
+      ajoutés ; 2025 : IG 999,5 → 1 539,5. Indemnité « de recherches économiques » (« enquêtes » dans la version
+      française de 2013-3114 seulement).
+    - EPS et jeunesse et sports (5 grades) : D. 2014-2438 au 2014-07-11 (publication, probable), D. 2016-153 sans
+      changement de montant ; crans 2016-1, 1133, 767, 797 ajoutés.
+    - Inspection du travail et de conciliation (4 grades) : série 2010-07-01 → 2025 (D. 2010-2770, 2011-3314,
+      2012-2968, 2014-1779, puis crans généraux ; IG 502 → 1 623) ; traitement de base daté du 2010-07-01.
+  - [ ] Reports du lot 19 :
+    - **D. gouv. 2016-1** (JORT 2/2016 p. 33-34 ; 5 crans du 1/1/2016 au 1/4/2018, +270 A1/A2, +245 A3, +235 B) :
+      appliqué nulle part ailleurs dans le modèle ; rapprocher sa liste (art. 1) des ISM corps par corps (lot 20) ;
+    - EPS et JS : baisse 756 → 573 entre 2010 et 2014 inexpliquée, tranches 2012-2013 (D. 2012-2986/2987, +35/+35)
+      non posées (indécidable) ;
+    - `personnels_enseignants_jeunesse_sports` : 2014-2438, 2016-153 et 2016-1 absents ; date 2019-11-01 contre
+      2019-03-01 (D. 2019-209) ;
+    - pages : D. 2019-209 (arabe seul), D. 2013-3112 art. 15 ; catalogue : D. 2011-3314, 2014-1779, 2016-1 sans
+      pages ni titre français.
   - [ ] Reports du lot 15 :
-    - contrôle économique (D. 2013-3114) ; EPS et jeunesse et sports (D. 2014-2438, 2016-153) ;
+    - [x] contrôle économique ; EPS et jeunesse et sports : traités (lot 19) ;
     - tableaux à lire : D. 2020-141 (contrôleur et adjoint), 2020-142 (maître-assistant et assistant), 2020-100 et
       2020-101 (arabe) ;
     - D. 2020-114 et 2020-79 absents du modèle ; D. 2020-84 et 85 (plein temps hospitalo-sanitaire) ;
