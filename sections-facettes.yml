@@ -1,0 +1,279 @@
+# GUI-16 (core, ppg_core.facets). Facette institution : tenue à la main ici. Facette instrument :
+# engendrée depuis site/fr/correspondance-instruments.csv par scripts/facettes_instruments.py.
+schema: sections-facettes/1
+sections:
+  sec-caisses-panorama:
+    institution:
+    - cnss
+    - cnrps
+  sec-caisses-statut:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-caisses-etat:
+    institution:
+    - cnss
+    - cnrps
+  sec-caisses-regimes:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-caisses-longue-periode:
+    institution:
+    - cnss
+  sec-cot-at:
+    institution:
+    - cnss
+    - cnam
+  parcours-atmp:
+    institution:
+    - cnss
+    - cnam
+    instrument:
+    - work-injury
+  sec-cot-bilan:
+    institution:
+    - cnss
+  sec-cot-regimes:
+    institution:
+    - cnss
+    - cnrps
+  sec-cot-maladie:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-secteur-prive:
+    institution:
+    - cnss
+  sec-prest-autres-risques:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+    instrument:
+    - work-injury
+  sec-soins-histoire:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-prest-soins:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-sante-couverture:
+    institution:
+    - cnss
+    - cnrps
+    - cnam
+  sec-secteur-public:
+    institution:
+    - cnrps
+  sec-banque-mondiale:
+    institution:
+    - cnrps
+  sec-regime-indiciaire:
+    institution:
+    - cnrps
+  sec-regime-conventionnel:
+    institution:
+    - cnrps
+  sec-caisses-cnam:
+    institution:
+    - cnam
+  sec-sante-hopital:
+    institution:
+    - cnam
+  sec-sante-ville:
+    institution:
+    - cnam
+  sec-compensation-caisse:
+    institution:
+    - cgc
+  sec-compensation-reformes:
+    institution:
+    - cgc
+  sec-compensation-longue-periode:
+    institution:
+    - cgc
+  sec-compensation-sources-exterieures:
+    institution:
+    - cgc
+  sec-fl-competences:
+    institution:
+    - cpscl
+  sec-fl-transferts:
+    institution:
+    - cpscl
+    - onas
+  sec-mt-politiques-emploi:
+    institution:
+    - fne
+  sec-compensation-electricite-gaz:
+    institution:
+    - steg
+  sec-compensation-carburants-chapitre:
+    institution:
+    - steg
+    - etap
+    - stir
+  sec-ep-lp-entreprises:
+    institution:
+    - steg
+    - etap
+    - stir
+    - sncft
+  sec-ep-transferts:
+    institution:
+    - steg
+    - stir
+  sec-ep-garanties-prets:
+    institution:
+    - steg
+  sec-compensation-transport:
+    institution:
+    - sncft
+    - tunisair
+  sec-ep-restructuration:
+    institution:
+    - tunisair
+  sec-ep-statut:
+    institution:
+    - tunisair
+    instrument:
+    - public-enterprises
+  sec-caisses-chronologie:
+    institution:
+    - cnss
+    - cnrps
+  sec-irpp-institution:
+    instrument:
+    - personal-income-tax
+  sec-impot-societes:
+    instrument:
+    - corporate-income-tax
+  sec-tva-mise-en-place:
+    instrument:
+    - vat
+  sec-droits-consommation:
+    instrument:
+    - excise-duties
+  sec-te-mise-en-place:
+    instrument:
+    - registration-stamp-duties
+  sec-dd-mise-en-place:
+    instrument:
+    - customs-duties
+  sec-fortune-2026:
+    instrument:
+    - wealth-tax
+  sec-df-avant-1993:
+    instrument:
+    - investment-incentives
+  sec-fl-immeubles-code:
+    instrument:
+    - local-taxes
+  sec-caisses-cnss-1960:
+    instrument:
+    - social-security-organisation
+  sec-rsna:
+    instrument:
+    - private-sector-pensions
+  sec-agricoles:
+    instrument:
+    - agricultural-employee-pensions
+  sec-regimes-particuliers:
+    instrument:
+    - self-employed-pensions
+  sec-cnrps-loi-1959:
+    instrument:
+    - civil-military-pensions
+  sec-pf-loi-1960:
+    instrument:
+    - private-sector-family-benefits
+  sec-cot-maladie-2004:
+    instrument:
+    - health-insurance
+  sec-soins-base:
+    instrument:
+    - health-insurance
+  sec-ar-maladie-maternite:
+    instrument:
+    - health-insurance
+  sec-cot-at-94-28:
+    instrument:
+    - work-injury
+  sec-nc-mise-en-place:
+    instrument:
+    - free-medical-assistance
+    - pnafn
+  sec-soins-assistance:
+    instrument:
+    - free-medical-assistance
+  sec-nc-reformes:
+    instrument:
+    - amen-social
+  sec-mt-code:
+    instrument:
+    - labour-code
+  sec-mt-mise-en-place:
+    instrument:
+    - minimum-wage
+  sec-ri-champ:
+    instrument:
+    - civil-service-statute
+  sec-compensation-institution:
+    instrument:
+    - administered-prices
+  sec-ep-cotees-detention:
+    instrument:
+    - public-enterprises
+  sec-fl-hist-reformes:
+    instrument:
+    - local-authorities-code
+  sec-educ-1958:
+    instrument:
+    - education
+  sec-educ-etat-droit:
+    instrument:
+    - school-education
+  sec-educ-1991:
+    instrument:
+    - school-education
+  sec-educ-2002:
+    instrument:
+    - school-education
+  sec-educ-superieur-lois:
+    instrument:
+    - higher-education
+  sec-educ-superieur-universites:
+    instrument:
+    - higher-education
+  sec-educ-superieur-prive:
+    instrument:
+    - private-higher-education
+  sec-educ-fp-lois:
+    instrument:
+    - vocational-training
+  sec-educ-bourses-scolaires:
+    instrument:
+    - school-grants
+  sec-educ-restauration-scolaire:
+    instrument:
+    - school-canteens
+  sec-educ-frais-familles:
+    instrument:
+    - school-fees
+  sec-educ-bourse-nationale:
+    instrument:
+    - university-grants-loans
+  sec-educ-prets-caisses:
+    instrument:
+    - social-security-student-loans
+  sec-educ-oeuvres-universitaires:
+    instrument:
+    - student-welfare
