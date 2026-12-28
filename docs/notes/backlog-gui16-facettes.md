@@ -23,7 +23,7 @@
 - [ ] Relecture arabophone des libellés arabes : 37 instruments, 7 familles, 2 intros, Tunisair « الخطوط التونسية ».
 - [ ] Textes (fondateur, modificatifs, application) : gardés au registre, non rendus. 89 de leurs 143 clés ne
   sont que dans les bibliographies des volumes : la page générale ne les lit pas, et `site.bibliography` sert
-  aussi aux volumes. Demander au socle une bibliographie propre aux pages de facette (signalé à core).
+  aussi aux volumes. Demander au socle une bibliographie propre aux pages de facette (core#400, 28/12).
 - [ ] `gestion` est en français dans la page arabe (texte libre du CSV) : colonne arabe à ajouter au CSV.
 - [ ] Choix à confirmer (roadmap) : la table des juristes (`correspondance-instruments`) reste une vue, à côté
   de l'index par instrument, et le CSV reste la source.

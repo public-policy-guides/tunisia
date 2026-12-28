@@ -612,6 +612,31 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     - doublon des dossiers dentistes (`medecins_dentistes_sante_publique`) à fusionner ; conseillers des services
       publics, échelon 2 ;
     - D. 96-1908 art. 1 ; éditions arabes des D. 2020-100 et 101 ; rectificatifs des JORT 2020.
+  - [x] **Lot 17 FAIT (28/12)** : openfisca-tunisia #627 (0.201.42), tunisia #141. Note :
+    `docs/notes/tier-c/lot17-modeliste.md`. 161 ISM de deux corps éteints arrêtées (`value: null`) : agents de
+    conciliation (61) au 2010-10-29 (D. 2010-2768, JORT 87/2010 p. 2986) ; contrôleurs des règlements municipaux
+    (100) au 2012-06-08 (D. 2012-518, JORT 45/2012 p. 1376). Dates de publication, probable. Aucune formule ne lit
+    ces paramètres. Deploy prévenu.
+  - [x] Reports du lot 17 : traités par le lot 18 (dates d'effet, `traitement_de_base` arrêtés).
+  - [x] **Lot 18 FAIT (28/12)** (reports des lots 14 et 17) : openfisca-tunisia #628 (0.201.43), 23 fichiers. Notes :
+    `docs/notes/tier-c/lot18-notes.md`, `lot18-resultats.csv`, `lot18-modeliste.md`.
+    - Conciliation : effet de l'intégration au **2010-07-01** (D. 2010-2768 art. 24, JORT 87/2010 p. 2986,
+      établi) ; ISM et `traitement_de_base` arrêtés à cette date ; tranches 2008 et 2009 posées (590/636 ;
+      général 600/646), bloc 683/693 retiré.
+    - Règlements municipaux : `traitement_de_base` arrêté au 2012-06-08 (D. 2012-518 sans clause d'effet :
+      probable) ; D. 2013-3829 sans effet sur la date. Inspecteur : tranche du 1/7/2004 oubliée par le modèle
+      (D. 2004-1934, +29), d'où le « −29 D » ; tranches 2004-2011 posées. A/C/S : 2007-01-01 → 2007-07-01
+      (D. 2007-1942), tranche 2008-07-01 ajoutée (D. 2008-4066).
+    - Greffes judiciaires : niveaux 1999-08-06 relevés (D. 96-1912, 97-900, 98-1425, 99-2311 ; modèle trop bas de
+      55 à 126 D), tranche 2000-07-01 ajoutée (D. 2000-1452), 2001-01-01 → 2001-07-01 (D. 2001-1149), AG/AEC
+      datés (D. 2000-2452). Page de D. 94-194 : p. 190.
+  - [ ] Reports du lot 18 :
+    - cran +76 du 2011-02-01 et D. 2011-1262 (règlements municipaux) non relus ; D. 2002-2837 et 2003-1219 ;
+    - pages à confirmer à l'image : art. 2 des D. 2008-4066 et 2008-4069, art. 2 du D. 2000-2452 ;
+    - valeurs de `inspection_du_travail_et_de_conciliation` après 2010 (D. 2010-2770 : 502/463/424/357) ;
+    - niveaux 1993-1998 des greffes judiciaires (hors champ du modèle) et avant 1993 (D. 92-850) ;
+    - D. 98-1425 absent du catalogue `jort_cache.db` (lacune de collecte) ; `official_journal_date` des
+      nouvelles références non renseignée ; notes « niveau 1996-2001 à reprendre » des greffes, obsolètes.
   - [ ] Reports du lot 15 :
     - contrôle économique (D. 2013-3114) ; EPS et jeunesse et sports (D. 2014-2438, 2016-153) ;
     - tableaux à lire : D. 2020-141 (contrôleur et adjoint), 2020-142 (maître-assistant et assistant), 2020-100 et
@@ -625,13 +650,11 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
       D. 2012-2983 et 2012-2984.
   - [ ] Reports du lot 14 :
     - lecture A ou B de 2014-2598 (3 crans cumulés ?) : chercher une note CNRPS, une fiche de paie ou le texte arabe ;
-    - judiciaire avant 2002-07-01 : décrets 96-1912, 97-900, 99-2311, 2000-1452 et 2001-1149. Le modèle saute au
-      2002-07-01 ;
-    - AG/AEC : base de la Cour des comptes introuvable ; 508,5/488,5 à dater du 2001-07-01 ;
+    - [x] judiciaire avant 2002-07-01 : traité (lot 18) ;
+    - AG/AEC : base de la Cour des comptes introuvable ; 508,5/488,5 datés du 2001-07-01 (lot 18) ;
     - tribunal administratif : non traité (sous-évalué, rien avant 2004-10-22) ;
-    - inspecteur des règlements municipaux : −29 D en 2004 ;
-    - municipaux 2007-2008 : D. 2007-1942 et 2008-4066 ;
-    - date d'effet de 2003-2432 et de 2004-1327 ; page de 94-194 (p. 189 ou 190) ;
+    - [x] inspecteur des règlements municipaux (−29 D en 2004) et municipaux 2007-2008 : traités (lot 18) ;
+    - date d'effet de 2003-2432 et de 2004-1327 (2004-1327 : publication 2004-06-15, probable, lot 18) ; page de 94-194 : p. 190 (lot 18) ;
     - les greffes n'ont rien entre 2016 et 2022 : le lot 13 y a posé 209/1133/767, sur une catégorie déduite du cran
       797. À recouper par grade.
   - [x] (texte d'origine) Reports du lot 12 : 643 ISM à saut 2025 non conforme (465, 570, 540, 400, 435 : chaînes de décrets type
