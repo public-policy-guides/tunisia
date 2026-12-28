@@ -643,7 +643,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
       2020-101 (arabe) ;
     - D. 2020-114 et 2020-79 absents du modèle ; D. 2020-84 et 85 (plein temps hospitalo-sanitaire) ;
     - chercheurs agricoles : sauts inexpliqués au 2021-07-01 ; enseignants du supérieur agricole (D. 2020-142 ?) ;
-    - arrêter les séries de la conciliation (2010-10-29) et des contrôleurs municipaux (2012-06-08) ;
+    - [x] séries de la conciliation et des contrôleurs municipaux arrêtées (lots 17 et 18) ;
     - catégories des grades à vérifier au statut (professeur émérite du primaire classé A2) ; périmètre du service
       social (liste de 1133 contre D. 2012-2967) ;
     - inspecteur principal de la vie scolaire : page 3135 à confirmer ; relèvement de 2017 des grades voisins ;
