@@ -539,10 +539,23 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     classement conforme (D. 2000-507 p. 629, 2000-1122 p. 1322), 0 initial « probable » ; échelons ≥ 3 : 0 écart ;
     infirmier principal : baisse −8,25 D sur les échelons 1-24, échelon 25 nouveau (641). Correction : modeliste,
     openfisca-tunisia #619 (0.201.34, 28/12), fusionnée.
-  - [ ] Reports du lot 10 : D. 92-2125 (absent du catalogue) et 99-2427 (indemnité Cour des comptes, texte de 488,5 /
-    508,5) ; 96-1913 et 99-2186 (règlements municipaux) ; majoration 2000-1032 (+25/+20/+17 D au 1/7/2000) non datée
-    dans le modèle ; grille de 1997 ; grades de 2013 existaient-ils avant (D. 2003-2432) ; augmentations 2019-1133,
-    2020-767, 2022-797 non lues ; grades non traités des mêmes décrets ; D. 2002-323 non lu.
+  - [x] Reports du lot 10 lus (lot 11, 28/12, `docs/notes/tier-c/lot11-resultats.csv` et `lot11-notes.md`) →
+    openfisca-tunisia #621 (0.201.36) : règlements municipaux en 3 tranches (2000-06-02, 2000-07-01, 2001-07-01 ;
+    D. 99-2186, 2000-1032, 2001-819) ; Cour des comptes : base relevée par le D. 93-2582 (JORT 3/1994 p. 28) et
+    tranches 1999-2001 (D. 99-2427, 2000-1207, 2001-854), 2004-2025 décalées de 95/86/72/56/45/40 D (probable) ;
+    référence 2002-3023 → 2002-2824 ; maître principal : grille 2007 A3 posée au 2007-04-01 (grade existant, D.
+    2003-2432). Notes D : 488,5 / 508,5 (général, en chef : chiffres des greffes judiciaires, aucun texte de la Cour).
+  - [ ] Reports du lot 11 : Cour des comptes 2002-2025 décret par décret (2002-2824, 2003-1757, 2004-1613, 2005-3164,
+    2006-460/2103, 2008-4064, 2009-2144, 2010-1752, 2012-2961, 2014-2598 ; tranches probablement lissées) ; même
+    contrôle des dates pour les règlements municipaux après 2001 ; greffes judiciaires et tribunal administratif :
+    même sous-évaluation probable (D. 94-194) ; taux 1995 greffier adjoint et huissier à lire à l'image (D. 93-2582) ;
+    grille 1997 (D. 97-1832), D. 99-1634, date d'effet de 2003-2432 ; maître d'application principal avant 2013 (A3,
+    échelons 1-19 ↔ niveaux 7-25) ; création de professeur principal, hors classe, émérite (statuts 2003-2430, 2013).
+  - [ ] **Lot 12 (chantier)** : D. 2022-797 posé en bloc au 2025-01-01 dans les indemnités spécifiques mensuelles
+    (cumul A1 +300, A2 +270, A3 +220, B +210, C/D +195) au lieu de trois crans (1/10/2022, 1/1/2024, 1/1/2025 :
+    A1 100, A2 90, A3 73/73/74, B 70, C/D 65) ; D. 2019-1133 (1/1/2020 : 90/90/80/65) et 2020-767 (1/8/2020 :
+    90/75/70/70) à confronter ; ils ne touchent pas le traitement de base. Pages de 2020-767 à vérifier (catalogue
+    « 1072-1078 », pied de page 2078).
   - [x] Écart résumé/détail de `ppg-explorer audit` : traité par core (11 titres de dossier dans le CSV des titres).
 - [x] **Tier C soldé (28/12)** : openfisca-tunisia #618 (0.201.33) : 11 `index.yaml` de dossiers, `bic/{reel,simpl}/forfait`
   fictifs retirés, référence de `taux_plafond_partiel` datée du 1/1/1990 (loi 89-114 art. 2, JORT 88/1989 p. 2142,
