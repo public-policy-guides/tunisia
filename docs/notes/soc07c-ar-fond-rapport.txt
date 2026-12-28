@@ -1,0 +1,50 @@
+SOC-07c : erreurs de fond de l'édition arabe (28/12/2026), après core#397 (détecteur de dates affiné)
+=====================================================================================================
+
+Outil : uv run ppg-translate parite --meaning DIR (ppg-core 1a54e30). Base : branche de #138 (SOC-07b).
+
+1. meaning-date.csv : 4 lignes, 4 vraies erreurs, toutes corrigées (0 ligne après)
+   - fiscalite/_tva_tableaux : JORT n° 51 « 26 جويلية (جويلية) 2009 » → 26 جوان 2009 (fr : 26 juin 2009) ;
+     dépôt « 27 جويلية/جوان » → 27 جوان ; « 2 جويلية (جويلية) » → 2 جويلية.
+   - fiscalite/_tva_tableaux : « ساري المفعول في 1 جانفي 2016 [كذا، بالفرنسية 1er septembre] » → 1 سبتمبر 2016.
+   - compensation/_produits_base : JORT n° 50 « بين 28 نوفمبر و1 جانفي 1967 [كذا، 1 ديسمبر 1967] » → 1 ديسمبر 1967.
+   - compensation/_institution : « 1 أفيفري/جويلية 1947 » → 1 جويلية 1947 (deux occurrences, tableau et texte).
+
+2. meaning-date-graphie.csv : 24 lignes signalées ; 0 après. Correction sur toute l'édition arabe
+   (sources .qmd, hors gels), bornée aux mots isolés précédés d'un jour ou suivis d'une année :
+   - coquilles : جوين (15), جون/حُميّة (12), جويليا (9), أكتوير (6), جويليات (5), جون (3), جوفي (2 : juin),
+     جوئن (2), جوولية (1), ماي/ميار (1), أکتوبر à kaf persan (6), جويليه (1), « ويفيلية 1981 » → وجوان 1981,
+     « جوان والسبتمبر » → جوان وسبتمبر ;
+   - doubles noms orientaux ramenés au seul nom tunisien du JORT (choix de cohérence, réversible) :
+     ديسمبر/كانون الأول (62), جانفي/كانون الثاني (26), أكتوبر/تشرين الأول (25), نوفمبر/تشرين الثاني (22),
+     أفريل/نيسان (18), مارس/آذار (17), سبتمبر/أيلول (15), جوان/حزيران (13), أوت/غشت (9), ماي/أيار (6).
+   Non touchés : « الجوفية » (géothermie), « يروّجون » (verbe), dates hégiriennes (رجب، شعبان، شوال، رمضان).
+   Écart avec les comptes de roadmap (≈ 84 جوين, 72 جون/حُميّة…) : ces comptes incluent les gels et les
+   search.json ; les sources n'en portaient que les nombres ci-dessus. Les gels sont recalculés par rendu.
+
+3. meaning-date-presence.csv : 23 lignes triées une à une ; 1 vraie erreur corrigée, 22 faux positifs
+   - vraie erreur : prestations_sociales/_prestations_familiales, D. 95-114 : « ابتداءً من 1 أفريل 1994
+     [هكذا بالنص، 1 أكتوبر 1994] » → 1 أكتوبر 1994 (fr : 1 octobre 1994).
+   - précision ajoutée en arabe, juste, gardée : remunerations_publiques/_regime_indiciaire, tableau
+     « من 1 جانفي 2018 إلى 1 جانفي 2021 » pour « de 2018 à 2021 » (le français dit ces dates plus bas).
+   - faux positifs du détecteur (à remonter à core) :
+     a) jours coordonnés non lus d'un côté : « 1 جانفي و1 جوان 2014 », « 1er avril et 9 octobre 1988 »,
+        « 23 février et 7 mai 2018 », « 30 septembre et 31 décembre 2014 », « 28 نوفمبر و1 ديسمبر 1967 » ;
+     b) intervalles : « 26-30 juillet 1985 », « entre le 28 juillet et le 1er août 1985 » ;
+     c) mois sans jour ou en tête de phrase : « juin 1981 », « juin 2010 », « juillet 1984 », « février 2022 » ;
+     d) extrait tronqué : la date est dans le bloc, hors des 300 caractères comparés (22 mai 1966, 11 novembre
+        1975, 4 avril 2008, 30 juillet 1996, 1er juin 1993, janvier 2024, 1er octobre 1988, 1er janvier 2022).
+
+4. meaning-nombre.csv : 285 lignes ; échantillon de 20 (random.seed(20261228), indices dans
+   /tmp/nombre_sample.json de la session) : 3 vraies erreurs (15 %), 1 défaut de mise en page, 16 faux positifs
+   - finances_locales/_budgets : « décret de 1937 » rendu « أمر صادر سنة 1975 » → 1937 ; libellé « Textes
+     remplacés » rendu « النصوص المُعلّقة » (suspendus) → النصوص المعوَّضة.
+   - prestations_sociales/_logement_social : « textes préparés en 2025 » rendu « سنة 2015 » → 2025.
+   - sante/_histoire : phrase omise (« Extrait de la série 2000-2020 tracée au livre « Retraites » ») → traduite.
+   - fiscalite/_impot_revenu : cellule de libellé qui recopiait la cellule de valeur → libellé seul.
+   - faux positifs : nombres écrits en lettres d'un côté (« sixième », « الثالثة », « نقطتين أو ثلاث »,
+     « التسعينيات », « ثمانينات القرن الماضي »), sous-catégories « A2 / أ 2 », « 1000Kgs » collé, numéros d'actes
+     « 99-92 », extraits tronqués.
+   Estimation : 15 % de vraies erreurs, soit ≈ 40 lignes sur 285 (intervalle à 95 % large : 3 % à 38 %,
+   soit 9 à 108 lignes). Report : tri complet de meaning-nombre, puis meaning-montant (122) et
+   meaning-numero-texte (95), non ouverts.
