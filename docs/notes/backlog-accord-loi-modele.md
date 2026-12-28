@@ -582,6 +582,28 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     - Judiciaire relevé de 95/86/72/56/45/40 D à partir de 2002-07-01.
     - Règlements municipaux : tranches annuelles dé-lissées.
     - D. 94-194 : taux 1995 identiques à ceux du D. 93-2582. Lacune close.
+  - [x] **Lot 15 FAIT (28/12)** (reports du lot 13) : openfisca-tunisia #625 (0.201.40), 1 754 paramètres. Notes :
+    `docs/notes/tier-c/lot15-notes.md`, `lot15-resultats.csv`, `lot15-modeliste.md`.
+    - Crans généraux sur les indemnités listées sans date après 2019 :
+      - primaire et service social : 4 décrets ;
+      - conservation foncière et rédacteurs : sans 797 ;
+      - conseillers des services publics : sans 767.
+    - Inspecteur principal de la vie scolaire : D. 2012-2971.
+    - D. 2020-73, 80-83, 127-130, 141-143 : quatre tranches au lieu du total au 2021-07-01. Crans 209/1133/767 ajoutés
+      (aucune clause d'exclusion, cumul par défaut).
+    - Exclus : conciliation (corps intégré, D. 2010-2768), contrôleurs municipaux (corps supprimé, D. 2012-518),
+      vétérinaires (indemnité non listée).
+  - [ ] Reports du lot 15 :
+    - contrôle économique (D. 2013-3114) ; EPS et jeunesse et sports (D. 2014-2438, 2016-153) ;
+    - tableaux à lire : D. 2020-141 (contrôleur et adjoint), 2020-142 (maître-assistant et assistant), 2020-100 et
+      2020-101 (arabe) ;
+    - D. 2020-114 et 2020-79 absents du modèle ; D. 2020-84 et 85 (plein temps hospitalo-sanitaire) ;
+    - chercheurs agricoles : sauts inexpliqués au 2021-07-01 ; enseignants du supérieur agricole (D. 2020-142 ?) ;
+    - arrêter les séries de la conciliation (2010-10-29) et des contrôleurs municipaux (2012-06-08) ;
+    - catégories des grades à vérifier au statut (professeur émérite du primaire classé A2) ; périmètre du service
+      social (liste de 1133 contre D. 2012-2967) ;
+    - inspecteur principal de la vie scolaire : page 3135 à confirmer ; relèvement de 2017 des grades voisins ;
+      D. 2012-2983 et 2012-2984.
   - [ ] Reports du lot 14 :
     - lecture A ou B de 2014-2598 (3 crans cumulés ?) : chercher une note CNRPS, une fiche de paie ou le texte arabe ;
     - judiciaire avant 2002-07-01 : décrets 96-1912, 97-900, 99-2311, 2000-1452 et 2001-1149. Le modèle saute au
