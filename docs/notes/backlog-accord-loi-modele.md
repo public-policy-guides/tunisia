@@ -476,13 +476,19 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     p. 270) : « trois ou cinq dernières années », la plus avantageuse ; le modèle a 10 ans. Note datée ajoutée, valeur
     inchangée : la formule du salaire de référence RSA est inachevée (`n` non défini), `regimes/rsa.py` n'est branché
     nulle part, et `periode_remplacement_base` sert de seuil d'annuités dans `pension_generique`.
-  - [ ] REFONTE RSA : base légale établie (juriste, 28/12, `docs/notes/tier-c/rsa-loi-81-6-resultats.md`) : art. 18
+  - [x] REFONTE RSA : FAIT, openfisca-tunisia #620 (0.201.35, 28/12) : variable d'entrée `rsa_coefficient_multiplicateur`,
+    paramètres `retraite/rsa/coefficient_multiplicateur/*` et `salaire_reference/jours_annuels_smag`, taux, éligibilité
+    (>= 60), pension sans minimum ; 24 tests rsa verts. Reports : arabe des art. 18, 49-50 en OCR seulement ; art. 45
+    (trimestres assimilés) supposés dans `rsa_duree_assurance` ; coefficient 1 par défaut si aucun trimestre (ajout du
+    modeliste, à confirmer) ; paramètres de coefficients lus par aucune formule (référence légale) ; test_sous_ensembles
+    en erreur numba `partition(float32)` (préexistant) ; textes 2008-2025 modifiant la loi 81-6 non recherchés aux
+    visas ; circulaire CNSS sur la pondération du coefficient et la date du SMAG à trouver. Base légale (juriste, 28/12, `docs/notes/tier-c/rsa-loi-81-6-resultats.md`) : art. 18
     assiette forfaitaire SMAG × 45 j/trimestre × coefficient de qualification 1 / 1,5 (probable, « 1/5 » imprimé) / 2 ;
     art. 48 âge ≥ 60 et 40 trimestres ; art. 49 40 % + 0,5 %/trimestre, plafond 80 % ; art. 50 SMAG × 300 j × coefficient
     moyen 3 ou 5 ans ; rectificatif p. 844 et lois 89-73, 95-102, 96-66, 97-61, 2007-43 ne touchent pas ces articles ;
     pension minimale 0,4 SMAG sans texte (régime ordinaire) ; « 180 jours » = 4 × 45 j de l'assiette, pas une base
     de salaire. Hypothèses du modèle (texte muet) : coefficient moyen pondéré par trimestres, SMAG de l'année
-    d'ouverture. Modeliste lancé (PR 0.201.35). Texte d'origine : réécrire le salaire de référence annuel (SMAG × 300 jours × coefficient
+    d'ouverture.  Texte d'origine : réécrire le salaire de référence annuel (SMAG × 300 jours × coefficient
     moyen des 3 ou 5 dernières années, la plus avantageuse), séparer le seuil d'annuités en paramètre propre,
     brancher `regimes/rsa.py` ; test du choix 3/5 ans ; vérifier l'art. 50 après 1997.
   - [ ] (texte d'origine) Écarts (c) et (d) du lot 1 restent (texte ci-dessous). Écarts du lot 1 (modeliste, chacun avec son test) : (a) CSS, minimums de 400/500 D datés du 1er janvier 2023
@@ -532,7 +538,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     principal A3, professeur principal A1, PPHC et professeur émérite A1) ; Cour des comptes et règlements municipaux :
     classement conforme (D. 2000-507 p. 629, 2000-1122 p. 1322), 0 initial « probable » ; échelons ≥ 3 : 0 écart ;
     infirmier principal : baisse −8,25 D sur les échelons 1-24, échelon 25 nouveau (641). Correction : modeliste,
-    PR 0.201.34 (en cours, 28/12).
+    openfisca-tunisia #619 (0.201.34, 28/12), fusionnée.
   - [ ] Reports du lot 10 : D. 92-2125 (absent du catalogue) et 99-2427 (indemnité Cour des comptes, texte de 488,5 /
     508,5) ; 96-1913 et 99-2186 (règlements municipaux) ; majoration 2000-1032 (+25/+20/+17 D au 1/7/2000) non datée
     dans le modèle ; grille de 1997 ; grades de 2013 existaient-ils avant (D. 2003-2432) ; augmentations 2019-1133,
