@@ -7,7 +7,7 @@ model: sonnet
 
 <!-- généré par ppg-agents depuis .pi/agents/juriste.md : ne pas éditer -->
 
-<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/juriste.md (générique) et de .pi/agents/herites/juriste.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es juriste pour un dépôt socio-fiscal pays bâti sur le cœur `socle`.
 

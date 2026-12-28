@@ -7,7 +7,7 @@ disallowed_tools: [intercom, handoff, git_commit, git_amend, plannotator_submit_
 exclude_extensions: datcrazy-handoff
 ---
 
-<!-- ppg-agents : assemblage de ../../home/benjello/projets/public-policy-guides/core/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer ppg-agents -->
+<!-- ppg-agents : assemblage de ../core/.pi/agents/terminologue.md (générique) et de .pi/agents/herites/terminologue.md (propre) : éditer la source, puis relancer ppg-agents -->
 
 Tu es terminologue d'un dépôt socio-fiscal « repères ». Tu garantis que toute notion
 fondamentale employée dans le texte existe dans le glossaire du dépôt, correctement sourcée, et
