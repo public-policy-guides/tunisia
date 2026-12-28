@@ -1,5 +1,45 @@
 ---
 title: فهرس الأدوات
+bibliography:
+- ../fr/agriculture/references.json
+- ../fr/references.json
+- ../fr/references.bib
+- ../fr/cadre/references.json
+- ../fr/caisses/references.json
+- ../fr/compensation/references.json
+- ../fr/consommation/references.json
+- ../fr/cotisations_sociales/references.json
+- ../fr/echanges/references.json
+- ../fr/education/references.json
+- ../fr/energie/references.json
+- ../fr/entreprises_publiques/references.json
+- ../fr/environnement/references.json
+- ../fr/finances_locales/references.json
+- ../fr/fiscalite/references.json
+- ../fr/industrie/references.json
+- ../fr/informel/references.json
+- ../fr/investissement/references.json
+- ../fr/logement/references.json
+- ../fr/marche_travail/references.json
+- ../fr/prestations_sociales/references.json
+- ../fr/remunerations_publiques/references.json
+- ../fr/retraites/references.json
+- ../fr/sante/references.json
+- ../fr/synthese/references.json
+- ../fr/transport/references.json
+- agriculture/references.json
+- references.json
+- references.bib
+- caisses/references.json
+- compensation/references.json
+- cotisations_sociales/references.json
+- finances_locales/references.json
+- fiscalite/references.json
+- marche_travail/references.json
+- prestations_sociales/references.json
+- remunerations_publiques/references.json
+- retraites/references.json
+- sante/references.json
 format:
   html:
     include-in-header: _socle_accueil.html
@@ -17,55 +57,55 @@ format:
 
 ### أنظمة حوافز الاستثمار {#f-instrument-investment-incentives}
 
-التصرّف: Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en fonction, le décret de 2017 impute les primes aux budgets existants
+التصرّف: Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en fonction, le décret de 2017 impute les primes aux budgets existants; النصوص المؤسِّسة: [@loi-69-35-code-investissements]; النصوص المنقِّحة: [@loi-93-120-code-incitations; @loi-2016-71-investissement; @loi-avantages-fiscaux-2017]; نصوص التطبيق: [@decret-gouv-2017-389-incitations-financieres]
 
 - [الإحداث، 1969-1974](fiscalite/_regimes_incitation.html#sec-df-avant-1993) · *الجباية*
 
 ### الأداء على القيمة المضافة {#f-instrument-vat}
 
-التصرّف: Direction générale des impôts
+التصرّف: Direction générale des impôts; النصوص المؤسِّسة: [@loi-88-61-tva]; نصوص التطبيق: [@decret-88-1109-calendrier-tva]
 
 - [الإرساء، 1988-1990](fiscalite/_tva.html#sec-tva-mise-en-place) · *الجباية*
 
 ### الجباية المحلية (مجلة الجباية المحلية) {#f-instrument-local-taxes}
 
-التصرّف: Collectivités locales
+التصرّف: Collectivités locales; النصوص المؤسِّسة: [@loi97-11]; نصوص التطبيق: [@decret2017-397; @decret2017-396]
 
 - [التركيز، 1997](finances_locales/_impots_immeubles.html#sec-fl-immeubles-code) · *المالية المحلية*
 
 ### الضريبة على الثروة {#f-instrument-wealth-tax}
 
-التصرّف: Recette des finances du domicile principal du redevable
+التصرّف: Recette des finances du domicile principal du redevable; النصوص المؤسِّسة: [@lf-2023]; النصوص المنقِّحة: [@lf-2026]
 
 - [الضريبة على الثروة منذ سنة 2026](fiscalite/_impot_fortune.html#sec-fortune-2026) · *الجباية*
 
 ### الضريبة على الشركات {#f-instrument-corporate-income-tax}
 
-التصرّف: Proposition : Direction générale des impôts, comme pour l'impôt sur le revenu
+التصرّف: Proposition : Direction générale des impôts, comme pour l'impôt sur le revenu; النصوص المؤسِّسة: [@loi-irpp-is-1989]; النصوص المنقِّحة: [@loi-2006-80-reduction-taux; @loi-avantages-fiscaux-2017]
 
 - [الضريبة على الشركات](fiscalite/_impot_societes.html#sec-impot-societes) · *الجباية*
 
 ### الضريبة على دخل الأشخاص الطبيعيين {#f-instrument-personal-income-tax}
 
-التصرّف: Direction générale des impôts
+التصرّف: Direction générale des impôts; النصوص المؤسِّسة: [@loi-irpp-is-1989]
 
 - [إحداث سنة 1989-1990](fiscalite/_impot_revenu.html#sec-irpp-institution) · *الجباية*
 
 ### المعاليم الديوانية {#f-instrument-customs-duties}
 
-التصرّف: Direction générale des douanes
+التصرّف: Direction générale des douanes; النصوص المؤسِّسة: [@loi-59-95-tarif-douanes; @loi-89-113-tarif-douanes]; النصوص المنقِّحة: [@lf-2018; @dl2021-21-lf2022; @loi-2008-34-code-douanes]
 
 - [الإرساء: من الاتحاد الجمركي إلى تعريفة 1959](fiscalite/_droits_douane.html#sec-dd-mise-en-place) · *الجباية*
 
 ### معاليم التسجيل والطابع الجبائي {#f-instrument-registration-stamp-duties}
 
-التصرّف: Recette des finances
+التصرّف: Recette des finances; النصوص المؤسِّسة: [@loi-93-53-cdet]; نصوص التطبيق: [@arrete-2022-05-23-timbre-quittance]
 
 - [التركيز: من تعريفة الحماية إلى مجلة 1993](fiscalite/_timbre_enregistrement.html#sec-te-mise-en-place) · *الجباية*
 
 ### معلوم الاستهلاك {#f-instrument-excise-duties}
 
-التصرّف: Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à l'importation
+التصرّف: Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à l'importation; النصوص المؤسِّسة: [@loi-88-62-droit-consommation]; نصوص التطبيق: [@decret-97-1368-regime-alcools]
 
 - [معاليم الاستهلاك](fiscalite/_droits_consommation.html#sec-droits-consommation) · *الجباية*
 
@@ -73,7 +113,7 @@ format:
 
 ### التأمين على المرض {#f-instrument-health-insurance}
 
-فهرس المؤسسات: الصندوق الوطني للتأمين على المرض (CNAM); التصرّف: Caisse nationale d'assurance maladie (CNAM)
+فهرس المؤسسات: الصندوق الوطني للتأمين على المرض (CNAM); التصرّف: Caisse nationale d'assurance maladie (CNAM); النصوص المؤسِّسة: [@loi2004-71]; النصوص المنقِّحة: [@loi2017-47; @decret2021-318]; نصوص التطبيق: [@decret2007-1366; @decret2007-1367]
 
 - [إصلاح 2004](cotisations_sociales/_maladie.html#sec-cot-maladie-2004) · *الاشتراكات الاجتماعية*
 - [تعويضات المرض والأمومة](prestations_sociales/_autres_risques.html#sec-ar-maladie-maternite) · *المنافع الاجتماعية*
@@ -81,43 +121,43 @@ format:
 
 ### الجرايات المدنية والعسكرية {#f-instrument-civil-military-pensions}
 
-فهرس المؤسسات: الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS); التصرّف: Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+فهرس المؤسسات: الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS); التصرّف: Caisse nationale de retraite et de prévoyance sociale (CNRPS); النصوص المؤسِّسة: [@loi59-18]; النصوص المنقِّحة: [@loi59-100; @loi73-71; @loi85-12]; نصوص التطبيق: [@decret85-980; @decret85-1176]
 
 - [قبل 1985: نظام القانون عدد 59-18](retraites/_secteur_public.html#sec-cnrps-loi-1959) · *التقاعد*
 
 ### المنح العائلية في القطاع الخاص {#f-instrument-private-sector-family-benefits}
 
-فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS
+فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS; النصوص المؤسِّسة: [@loi58-130; @loi60-30]; النصوص المنقِّحة: [@loi80-36; @loi88-38; @loi88-39]; نصوص التطبيق: [@decret95-114]
 
 - [الإرساء، 1944-1961](prestations_sociales/_prestations_familiales.html#sec-pf-loi-1960) · *المنافع الاجتماعية*
 
 ### تنظيم أنظمة الضمان الاجتماعي {#f-instrument-social-security-organisation}
 
-فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: Caisse nationale de sécurité sociale (CNSS)
+فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: Caisse nationale de sécurité sociale (CNSS); النصوص المؤسِّسة: [@loi60-30]; النصوص المنقِّحة: [@loi70-34; @loi81-5; @loi95-101; @loi2007-51]; نصوص التطبيق: [@arrete-1965-10-04-reglement-interieur-cnss]
 
 - [الصندوق الوطني للضمان الاجتماعي وما يحل محله (1960)](caisses/_histoire.html#sec-caisses-cnss-1960) · *صناديق الضمان الاجتماعي*
 
 ### جرايات الأجراء الفلاحيين {#f-instrument-agricultural-employee-pensions}
 
-فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS
+فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS; النصوص المؤسِّسة: [@loi81-6]; النصوص المنقِّحة: [@loi89-73]
 
 - [الأجراء الفلاحيون](retraites/_secteur_prive.html#sec-agricoles) · *التقاعد*
 
 ### جرايات العملة غير الأجراء {#f-instrument-self-employed-pensions}
 
-فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS
+فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS; النصوص المؤسِّسة: [@decret82-1359; @decret82-1360]; النصوص المنقِّحة: [@decret89-107; @decret95-1166; @loi2002-104]
 
 - [غير الأجراء والأنظمة الخاصة](retraites/_secteur_prive.html#sec-regimes-particuliers) · *التقاعد*
 
 ### جرايات القطاع الخاص غير الفلاحي {#f-instrument-private-sector-pensions}
 
-فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants
+فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants; النصوص المؤسِّسة: [@loi60-33]; النصوص المنقِّحة: [@loi88-38; @decret90-1455; @decret94-1429; @decret2001-779]; نصوص التطبيق: [@decret74-499]
 
 - [نظام الأجراء غير الفلاحيين](retraites/_secteur_prive.html#sec-rsna) · *التقاعد*
 
 ### حوادث الشغل والأمراض المهنية {#f-instrument-work-injury}
 
-فهرس المؤسسات: الصندوق الوطني للتأمين على المرض (CNAM); التصرّف: CNAM, pour les régimes légaux de réparation
+فهرس المؤسسات: الصندوق الوطني للتأمين على المرض (CNAM); التصرّف: CNAM, pour les régimes légaux de réparation; النصوص المؤسِّسة: [@loi94-28; @loi95-56]; النصوص المنقِّحة: [@decret99-1010]; نصوص التطبيق: [@decret95-538]
 
 - [القانون عدد 94-28](cotisations_sociales/_accidents_travail.html#sec-cot-at-94-28) · *الاشتراكات الاجتماعية*
 - [المرض، الأمومة، الوفاة، حوادث الشغل، التوقف عن النشاط لأسباب اقتصادية](prestations_sociales/_autres_risques.html#sec-prest-autres-risques) · *المنافع الاجتماعية*
@@ -127,20 +167,20 @@ format:
 
 ### البرنامج الوطني لإعانة العائلات المعوزة {#f-instrument-pnafn}
 
-التصرّف: Ministère des Affaires sociales
+التصرّف: Ministère des Affaires sociales; نصوص التطبيق: [@arrete-1987-01-06-financement-pnafn]
 
 - [التركيز، 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *المنافع الاجتماعية*
 
 ### المساعدة الطبية المجانية {#f-instrument-free-medical-assistance}
 
-التصرّف: Ministère de la Santé (structures sanitaires publiques)
+التصرّف: Ministère de la Santé (structures sanitaires publiques); النصوص المؤسِّسة: [@loi-87-29-amg]; النصوص المنقِّحة: [@decret-2005-2886-amg2-ascendants; @decret-2012-2521-amg1-pnafn; @decret-2012-2522-amg2-commissions]; نصوص التطبيق: [@decret-98-1812-amg1; @decret-98-409-amg2]
 
 - [العلاجات المسداة في إطار المساعدة](prestations_sociales/_soins.html#sec-soins-assistance) · *المنافع الاجتماعية*
 - [التركيز، 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *المنافع الاجتماعية*
 
 ### برنامج الأمان الاجتماعي {#f-instrument-amen-social}
 
-التصرّف: Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du développement social
+التصرّف: Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du développement social; النصوص المؤسِّسة: [@loi-amen-social-2019]; النصوص المنقِّحة: [@decret-loi-2022-8-allocation-familiale]; نصوص التطبيق: [@decret-gouv-2020-317-amen]
 
 - [الإصلاحات الكبرى، 1988-2025](prestations_sociales/_non_contributives.html#sec-nc-reformes) · *المنافع الاجتماعية*
 
@@ -148,19 +188,19 @@ format:
 
 ### الأجر الأدنى المهني المضمون والأجر الأدنى الفلاحي المضمون {#f-instrument-minimum-wage}
 
-التصرّف: Commission nationale du salaire minimum garanti
+التصرّف: Commission nationale du salaire minimum garanti; النصوص المؤسِّسة: [@decret74-493]; النصوص المنقِّحة: [@decret74-63; @decret2024-419; @decret2026-67]; نصوص التطبيق: [@decret2026-66]
 
 - [الإرهاصات، 1961-1974](marche_travail/_salaire_minimum.html#sec-mt-mise-en-place) · *سوق الشغل*
 
 ### النظام الأساسي العام لأعوان الدولة والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية {#f-instrument-civil-service-statute}
 
-التصرّف: Proposition : Présidence du Gouvernement, direction générale de la fonction publique
+التصرّف: Proposition : Présidence du Gouvernement, direction générale de la fonction publique; النصوص المؤسِّسة: [@loi83-112]; النصوص المنقِّحة: [@loi97-83; @loi2021-27]; نصوص التطبيق: [@decret-97-1832; @decret-99-12]
 
 - [نطاق التطبيق](remunerations_publiques/_regime_indiciaire.html#sec-ri-champ) · *الأجور في القطاع العام*
 
 ### مجلة الشغل {#f-instrument-labour-code}
 
-التصرّف: Proposition : ministère des Affaires sociales, par l'inspection du travail
+التصرّف: Proposition : ministère des Affaires sociales, par l'inspection du travail; النصوص المؤسِّسة: [@loi66-27]; النصوص المنقِّحة: [@loi88-55; @loi91-15; @loi94-29; @loi96-62]
 
 - [مجلة الشغل، 1966-1996](marche_travail/_institutions.html#sec-mt-code) · *سوق الشغل*
 
@@ -168,7 +208,7 @@ format:
 
 ### الأسعار المؤطرة والدعم {#f-instrument-administered-prices}
 
-فهرس المؤسسات: الصندوق العام للتعويض (CGC); التصرّف: Caisse générale de compensation
+فهرس المؤسسات: الصندوق العام للتعويض (CGC); التصرّف: Caisse générale de compensation; النصوص المؤسِّسة: [@loi70-26; @lf-1971]; النصوص المنقِّحة: [@loi86-106-lf1987]; نصوص التطبيق: [@decret70-622]
 
 - [1970-1971: الصندوق العام](compensation/_institution.html#sec-compensation-institution) · *الدعم*
 
@@ -176,13 +216,13 @@ format:
 
 ### الجماعات المحلية: مجلة الجماعات المحلية {#f-instrument-local-authorities-code}
 
-التصرّف: Communes, régions et districts
+التصرّف: Communes, régions et districts; النصوص المؤسِّسة: [@loi-org-2018-29-ccl]; النصوص المنقِّحة: [@loi-org2025-4]; نصوص التطبيق: [@decret2025-177]
 
 - [الإصلاحات الكبرى](finances_locales/_histoire.html#sec-fl-hist-reformes) · *المالية المحلية*
 
 ### المنشآت العمومية: المساهمات وإشراف الدولة {#f-instrument-public-enterprises}
 
-التصرّف: Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État
+التصرّف: Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État; النصوص المؤسِّسة: [@loi89-9]; النصوص المنقِّحة: [@loi94-102; @loi96-74; @loi2001-33]; نصوص التطبيق: [@decret97-565]
 
 - [Ce qu'est une entreprise publique, et la tutelle de l'État](../fr/entreprises_publiques/_statut.html#sec-ep-statut){hreflang="fr"} · *Les entreprises publiques* (النسخة الفرنسية)
 - [Qui détient quoi](../fr/entreprises_publiques/_cotees.html#sec-ep-cotees-detention){hreflang="fr"} · *Les entreprises publiques* (النسخة الفرنسية)
@@ -191,26 +231,26 @@ format:
 
 ### التعليم {#f-instrument-education}
 
-التصرّف: Ministère de l'Éducation
+التصرّف: Ministère de l'Éducation; النصوص المؤسِّسة: [@loi58-118]; النصوص المنقِّحة: [@loi91-65; @loi2002-80; @loi2017-13; @loi2008-9]; نصوص التطبيق: [@decret2004-2437; @decret2012-827]
 
 - [La mise en place : la loi de 1958](../fr/education/_histoire.html#sec-educ-1958){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### التعليم العالي {#f-instrument-higher-education}
 
-التصرّف: Ministère de l'Enseignement supérieur
+التصرّف: Ministère de l'Enseignement supérieur; النصوص المؤسِّسة: [@loi89-70; @loi2008-19]; النصوص المنقِّحة: [@decret-loi2011-31; @loi2017-38]; نصوص التطبيق: [@decret2008-2716; @decret2008-3123]
 
 - [La mise en place et les grandes réformes](../fr/education/_superieur.html#sec-educ-superieur-lois){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 - [Les universités, la qualité et l'accréditation](../fr/education/_superieur.html#sec-educ-superieur-universites){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### التعليم العالي الخاص {#f-instrument-private-higher-education}
 
-التصرّف: Ministère de l'Enseignement supérieur, par l'autorisation du ministre
+التصرّف: Ministère de l'Enseignement supérieur, par l'autorisation du ministre; النصوص المؤسِّسة: [@loi2000-73]; النصوص المنقِّحة: [@loi2006-50; @loi2008-59]
 
 - [L'enseignement supérieur privé](../fr/education/_superieur.html#sec-educ-superieur-prive){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### التعليم المدرسي {#f-instrument-school-education}
 
-التصرّف: Ministère de l'Éducation
+التصرّف: Ministère de l'Éducation; النصوص المؤسِّسة: [@loi91-65; @loi2002-80]; النصوص المنقِّحة: [@loi2002-5; @loi2008-9; @loi2017-13]; نصوص التطبيق: [@decret2004-2437; @decret2012-827]
 
 - [1991 : l'école de base et l'obligation de six à seize ans](../fr/education/_histoire.html#sec-educ-1991){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 - [2002 : la loi d'orientation et l'année préparatoire](../fr/education/_histoire.html#sec-educ-2002){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
@@ -218,40 +258,42 @@ format:
 
 ### التكوين المهني الأساسي {#f-instrument-vocational-training}
 
-التصرّف: Ministère chargé de la formation professionnelle
+التصرّف: Ministère chargé de la formation professionnelle; النصوص المؤسِّسة: [@loi93-10; @loi2008-10]; النصوص المنقِّحة: [@loi2017-13]; نصوص التطبيق: [@decret2009-2139; @arrete2010-08-02-cadre-reference]
 
 - [La refonte de 1993, la loi de 2008 et l'obligation de 2017](../fr/education/_formation_professionnelle.html#sec-educ-fp-lois){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### الخدمات الجامعية (الإطعام والسكن الجامعي) {#f-instrument-student-welfare}
 
-التصرّف: Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement supérieur
+التصرّف: Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement supérieur; النصوص المؤسِّسة: [@loi70-9-onou]; النصوص المنقِّحة: [@loi88-135-oou-nord; @loi88-136-oou-centre; @loi88-137-oou-sud]; نصوص التطبيق: [@decret2014-4200-oou]
 
 - [La restauration et le logement universitaires](../fr/education/_aides.html#sec-educ-oeuvres-universitaires){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### القرض الجامعي لصناديق الضمان الاجتماعي {#f-instrument-social-security-student-loans}
 
-فهرس المؤسسات: الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS); فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+فهرس المؤسسات: الصندوق الوطني للتقاعد والحيطة الاجتماعية (CNRPS); فهرس المؤسسات: الصندوق الوطني للضمان الاجتماعي (CNSS); التصرّف: Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS); النصوص المؤسِّسة: [@decret99-1544-prets-caisses]; النصوص المنقِّحة: [@decret2017-369]
 
 - [Le prêt des caisses de sécurité sociale](../fr/education/_aides.html#sec-educ-prets-caisses){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### المطاعم والمبيتات المدرسية {#f-instrument-school-canteens}
 
-التصرّف: Office des services scolaires, sous la tutelle du ministère de l'Éducation
+التصرّف: Office des services scolaires, sous la tutelle du ministère de l'Éducation; النصوص المؤسِّسة: [@decret-gouv-2016-664-office-services-scolaires]
 
 - [Les cantines et les foyers scolaires](../fr/education/_aides.html#sec-educ-restauration-scolaire){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### المنح المدرسية {#f-instrument-school-grants}
 
-التصرّف: Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation
+التصرّف: Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation; النصوص المؤسِّسة: [@loi58-118; @arrete-1966-10-03-bourses-scolaires]; النصوص المنقِّحة: [@decret-71-356-bourses-scolaires; @decret-72-229-bourses-scolaires; @decret-74-783-bourses-scolaires]; نصوص التطبيق: [@arrete-1974-08-12-criteres-bourses; @decret-gouv-2016-664-office-services-scolaires]
 
 - [Les bourses scolaires](../fr/education/_aides.html#sec-educ-bourses-scolaires){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### المنحة الوطنية والقرض الجامعي {#f-instrument-university-grants-loans}
 
-التصرّف: Ministère de l'Enseignement supérieur
+التصرّف: Ministère de l'Enseignement supérieur; النصوص المؤسِّسة: [@decret57-78-bourse-nationale; @arrete-1957-10-12-bourse-montant]; النصوص المنقِّحة: [@decret86-688-bourses-prets; @decret2009-3040-bourses-prets; @decret2018-927]; نصوص التطبيق: [@arrete-2009-10-26-bourses-prets]
 
 - [La bourse nationale et le prêt universitaire](../fr/education/_aides.html#sec-educ-bourse-nationale){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)
 
 ### معاليم التسجيل المدرسي والإعفاء منها {#f-instrument-school-fees}
+
+النصوص المؤسِّسة: [@decret-92-1185-droits-inscription]; النصوص المنقِّحة: [@decret-97-1355-droits-inscription; @decret-2010-1928-droits-inscription; @decret-gouv-2019-898-droits-inscription]; نصوص التطبيق: [@arrete2021-03-12-repartition-droits]
 
 - [Les droits d'inscription et leur exonération](../fr/education/_aides.html#sec-educ-frais-familles){hreflang="fr"} · *L'éducation et la formation* (النسخة الفرنسية)

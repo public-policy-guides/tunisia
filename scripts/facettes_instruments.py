@@ -137,9 +137,11 @@ INTRO = {
 }
 ATTRIBUTS = {
     "gestion": {"titre": {"fr": "Gestion", "ar": "التصرّف"}},
+    # Textes rendus en citations : la page de facette lit les bibliographies des volumes (core#401).
+    "fondateur": {"titre": {"fr": "Textes fondateurs", "ar": "النصوص المؤسِّسة"}, "forme": "citation"},
+    "modificatifs": {"titre": {"fr": "Textes modificatifs", "ar": "النصوص المنقِّحة"}, "forme": "citation"},
+    "application": {"titre": {"fr": "Textes d'application", "ar": "نصوص التطبيق"}, "forme": "citation"},
 }
-# Textes (fondateur, modificatifs, application) gardés au registre mais non rendus : 89 de leurs 143 clés ne sont
-# que dans les bibliographies des volumes, que la page générale ne lit pas (signalé à core, 28/12).
 
 # Gestionnaire nommé par le CSV → valeurs de la facette `institution` (seuls les organismes du vocabulaire).
 SIGLES = {"CNSS": "cnss", "CNRPS": "cnrps", "CNAM": "cnam", "Caisse générale de compensation": "cgc"}
