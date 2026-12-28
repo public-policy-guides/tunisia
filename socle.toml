@@ -37,6 +37,8 @@ archive = "../../precis-socio-fiscal-tunisie"   # historique arabe antérieur à
 archive_chemin = "precis/{langue}/{volume}/{fichier}"
 numeros_textes = true                        # numéros de textes tunisiens AA-NNN
 consignes = "docs/traduction-consignes-ar.md"   # ajoutées à celles du socle
+# SOC-07a (Q283 a) : ppg-verify-all échoue sur les divergences de parité nouvelles par rapport à la base (les anciennes restent tolérées).
+blocking = "new"
 # Parité : les renvois voulus vers l'édition française (page sans édition arabe) ne sont pas des divergences.
 liens_repli = ["../../{source}/*"]
 # Expressions en ligne propres à la cible (arabes, volontairement différentes) : hors parité.
