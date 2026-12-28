@@ -9,43 +9,63 @@ format:
 **Vues du guide** : [Par les comptes (structure du guide)](plan-comptes.html) · [Par thème (aide à la lecture)](plan-thematique.html) · [Vue par opération · couverture](vue-comptes.html) · [Instruments, institutions et textes](correspondance-instruments.html) · [Index par institution](index-institution.html) · **Index par instrument**
 :::
 
+Chaque instrument renvoie aux sections du guide qui le décrivent, avec l'organisme qui le gère. La [table de correspondance](correspondance-instruments.html), version de travail pour un lecteur juriste, donne ses textes fondateurs, modificatifs et d'application, et leur statut.
+
 *45 sections, 37 entrées.*
 
 ## Droit fiscal et douanier
 
 ### Droits d'enregistrement et de timbre {#f-instrument-registration-stamp-duties}
 
+Gestion : Recette des finances
+
 - [La mise en place : du tarif du protectorat au code de 1993](fiscalite/_timbre_enregistrement.html#sec-te-mise-en-place) · *Fiscalité*
 
 ### Droits de consommation {#f-instrument-excise-duties}
+
+Gestion : Proposition : Direction générale des impôts pour la production locale, Direction générale des douanes à l'importation
 
 - [Les droits de consommation](fiscalite/_droits_consommation.html#sec-droits-consommation) · *Fiscalité*
 
 ### Droits de douane {#f-instrument-customs-duties}
 
+Gestion : Direction générale des douanes
+
 - [La mise en place : de l'union douanière au tarif de 1959](fiscalite/_droits_douane.html#sec-dd-mise-en-place) · *Fiscalité*
 
 ### Impôt sur la fortune {#f-instrument-wealth-tax}
+
+Gestion : Recette des finances du domicile principal du redevable
 
 - [L'impôt sur la fortune depuis 2026](fiscalite/_impot_fortune.html#sec-fortune-2026) · *Fiscalité*
 
 ### Impôt sur le revenu des personnes physiques {#f-instrument-personal-income-tax}
 
+Gestion : Direction générale des impôts
+
 - [L'institution de 1989-1990](fiscalite/_impot_revenu.html#sec-irpp-institution) · *Fiscalité*
 
 ### Impôt sur les sociétés {#f-instrument-corporate-income-tax}
+
+Gestion : Proposition : Direction générale des impôts, comme pour l'impôt sur le revenu
 
 - [L'impôt sur les sociétés](fiscalite/_impot_societes.html#sec-impot-societes) · *Fiscalité*
 
 ### Impôts locaux (code de la fiscalité locale) {#f-instrument-local-taxes}
 
+Gestion : Collectivités locales
+
 - [La mise en place, 1997](finances_locales/_impots_immeubles.html#sec-fl-immeubles-code) · *Les finances locales*
 
 ### Régimes d'incitation à l'investissement {#f-instrument-investment-incentives}
 
+Gestion : Fonds tunisien de l'investissement pour les primes (loi n° 2016-71, art. 16 à 18) ; jusqu'à son entrée en fonction, le décret de 2017 impute les primes aux budgets existants
+
 - [La mise en place, 1969-1974](fiscalite/_regimes_incitation.html#sec-df-avant-1993) · *Fiscalité*
 
 ### Taxe sur la valeur ajoutée {#f-instrument-vat}
+
+Gestion : Direction générale des impôts
 
 - [La mise en place, 1988-1990](fiscalite/_tva.html#sec-tva-mise-en-place) · *Fiscalité*
 
@@ -53,15 +73,15 @@ format:
 
 ### Accidents du travail et maladies professionnelles {#f-instrument-work-injury}
 
-Index par institution : Caisse nationale d'assurance maladie (CNAM)
+Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : CNAM, pour les régimes légaux de réparation
 
 - [La loi n° 94-28](cotisations_sociales/_accidents_travail.html#sec-cot-at-94-28) · *Cotisations sociales*
 - [Maladie, maternité, décès, accidents du travail, cessation d'activité pour raisons économiques](prestations_sociales/_autres_risques.html#sec-prest-autres-risques) · *Prestations sociales*
-- [parcours-atmp](parcours-atmp.html)
+- [Parcours de lecture : les accidents du travail et les maladies professionnelles](parcours-atmp.html)
 
 ### Assurance maladie {#f-instrument-health-insurance}
 
-Index par institution : Caisse nationale d'assurance maladie (CNAM)
+Index par institution : Caisse nationale d'assurance maladie (CNAM); Gestion : Caisse nationale d'assurance maladie (CNAM)
 
 - [La réforme de 2004](cotisations_sociales/_maladie.html#sec-cot-maladie-2004) · *Cotisations sociales*
 - [Les indemnités de maladie et de maternité](prestations_sociales/_autres_risques.html#sec-ar-maladie-maternite) · *Prestations sociales*
@@ -69,37 +89,37 @@ Index par institution : Caisse nationale d'assurance maladie (CNAM)
 
 ### Organisation des régimes de sécurité sociale {#f-instrument-social-security-organisation}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS)
 
 - [La CNSS et ce qu'elle reprend (1960)](caisses/_histoire.html#sec-caisses-cnss-1960) · *Les caisses de sécurité sociale*
 
 ### Pensions civiles et militaires {#f-instrument-civil-military-pensions}
 
-Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS)
+Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Gestion : Caisse nationale de retraite et de prévoyance sociale (CNRPS)
 
 - [Avant 1985 : le régime de la loi n° 59-18](retraites/_secteur_public.html#sec-cnrps-loi-1959) · *Retraites*
 
 ### Pensions des non-salariés {#f-instrument-self-employed-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
 
 - [Les non-salariés et les régimes particuliers](retraites/_secteur_prive.html#sec-regimes-particuliers) · *Retraites*
 
 ### Pensions des salariés agricoles {#f-instrument-agricultural-employee-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
 
 - [Les salariés agricoles](retraites/_secteur_prive.html#sec-agricoles) · *Retraites*
 
 ### Pensions du secteur privé non agricole {#f-instrument-private-sector-pensions}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS, par la Caisse d'assurance vieillesse, invalidité et survivants
 
 - [Le régime des salariés non agricoles](retraites/_secteur_prive.html#sec-rsna) · *Retraites*
 
 ### Prestations familiales du secteur privé {#f-instrument-private-sector-family-benefits}
 
-Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : CNSS
 
 - [La mise en place, 1944-1961](prestations_sociales/_prestations_familiales.html#sec-pf-loi-1960) · *Prestations sociales*
 
@@ -107,14 +127,20 @@ Index par institution : Caisse nationale de sécurité sociale (CNSS)
 
 ### Assistance médicale gratuite {#f-instrument-free-medical-assistance}
 
+Gestion : Ministère de la Santé (structures sanitaires publiques)
+
 - [Les soins ouverts par l'assistance](prestations_sociales/_soins.html#sec-soins-assistance) · *Prestations sociales*
 - [La mise en place, 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *Prestations sociales*
 
 ### Programme AMEN SOCIAL {#f-instrument-amen-social}
 
+Gestion : Services du ministère des Affaires sociales, dans l'attente de l'Agence nationale de l'intégration et du développement social
+
 - [Les grandes réformes, 1988-2025](prestations_sociales/_non_contributives.html#sec-nc-reformes) · *Prestations sociales*
 
 ### Programme national d'aide aux familles nécessiteuses {#f-instrument-pnafn}
+
+Gestion : Ministère des Affaires sociales
 
 - [La mise en place, 1986-1988](prestations_sociales/_non_contributives.html#sec-nc-mise-en-place) · *Prestations sociales*
 
@@ -122,13 +148,19 @@ Index par institution : Caisse nationale de sécurité sociale (CNSS)
 
 ### Code du travail {#f-instrument-labour-code}
 
+Gestion : Proposition : ministère des Affaires sociales, par l'inspection du travail
+
 - [Le code du travail, 1966-1996](marche_travail/_institutions.html#sec-mt-code) · *Le marché du travail*
 
 ### Salaire minimum interprofessionnel garanti (SMIG) et agricole garanti (SMAG) {#f-instrument-minimum-wage}
 
+Gestion : Commission nationale du salaire minimum garanti
+
 - [La mise en place, 1961-1974](marche_travail/_salaire_minimum.html#sec-mt-mise-en-place) · *Le marché du travail*
 
 ### Statut général des agents de l'État, des collectivités locales et des établissements publics administratifs {#f-instrument-civil-service-statute}
+
+Gestion : Proposition : Présidence du Gouvernement, direction générale de la fonction publique
 
 - [Champ d'application](remunerations_publiques/_regime_indiciaire.html#sec-ri-champ) · *Les rémunérations dans le secteur public*
 
@@ -136,7 +168,7 @@ Index par institution : Caisse nationale de sécurité sociale (CNSS)
 
 ### Prix administrés et compensation {#f-instrument-administered-prices}
 
-Index par institution : Caisse générale de compensation (CGC)
+Index par institution : Caisse générale de compensation (CGC); Gestion : Caisse générale de compensation
 
 - [1970-1971 : la Caisse générale](compensation/_institution.html#sec-compensation-institution) · *La compensation*
 
@@ -144,9 +176,13 @@ Index par institution : Caisse générale de compensation (CGC)
 
 ### Collectivités locales : code des collectivités locales {#f-instrument-local-authorities-code}
 
+Gestion : Communes, régions et districts
+
 - [Les grandes réformes](finances_locales/_histoire.html#sec-fl-hist-reformes) · *Les finances locales*
 
 ### Entreprises publiques : participations et tutelle de l'État {#f-instrument-public-enterprises}
+
+Gestion : Ministère de tutelle (ministère chargé du secteur d'activité) ; contrôleur d'État
 
 - [Ce qu'est une entreprise publique, et la tutelle de l'État](entreprises_publiques/_statut.html#sec-ep-statut) · *Les entreprises publiques*
 - [Qui détient quoi](entreprises_publiques/_cotees.html#sec-ep-cotees-detention) · *Les entreprises publiques*
@@ -155,13 +191,19 @@ Index par institution : Caisse générale de compensation (CGC)
 
 ### Bourse nationale et prêt universitaire {#f-instrument-university-grants-loans}
 
+Gestion : Ministère de l'Enseignement supérieur
+
 - [La bourse nationale et le prêt universitaire](education/_aides.html#sec-educ-bourse-nationale) · *L'éducation et la formation*
 
 ### Bourses scolaires {#f-instrument-school-grants}
 
+Gestion : Office des services scolaires depuis 2016, sous la tutelle du ministère de l'Éducation
+
 - [Les bourses scolaires](education/_aides.html#sec-educ-bourses-scolaires) · *L'éducation et la formation*
 
 ### Cantines et foyers scolaires {#f-instrument-school-canteens}
+
+Gestion : Office des services scolaires, sous la tutelle du ministère de l'Éducation
 
 - [Les cantines et les foyers scolaires](education/_aides.html#sec-educ-restauration-scolaire) · *L'éducation et la formation*
 
@@ -171,9 +213,13 @@ Index par institution : Caisse générale de compensation (CGC)
 
 ### Enseignement {#f-instrument-education}
 
+Gestion : Ministère de l'Éducation
+
 - [La mise en place : la loi de 1958](education/_histoire.html#sec-educ-1958) · *L'éducation et la formation*
 
 ### Enseignement scolaire {#f-instrument-school-education}
+
+Gestion : Ministère de l'Éducation
 
 - [1991 : l'école de base et l'obligation de six à seize ans](education/_histoire.html#sec-educ-1991) · *L'éducation et la formation*
 - [2002 : la loi d'orientation et l'année préparatoire](education/_histoire.html#sec-educ-2002) · *L'éducation et la formation*
@@ -181,23 +227,31 @@ Index par institution : Caisse générale de compensation (CGC)
 
 ### Enseignement supérieur {#f-instrument-higher-education}
 
+Gestion : Ministère de l'Enseignement supérieur
+
 - [La mise en place et les grandes réformes](education/_superieur.html#sec-educ-superieur-lois) · *L'éducation et la formation*
 - [Les universités, la qualité et l'accréditation](education/_superieur.html#sec-educ-superieur-universites) · *L'éducation et la formation*
 
 ### Enseignement supérieur privé {#f-instrument-private-higher-education}
 
+Gestion : Ministère de l'Enseignement supérieur, par l'autorisation du ministre
+
 - [L'enseignement supérieur privé](education/_superieur.html#sec-educ-superieur-prive) · *L'éducation et la formation*
 
 ### Formation professionnelle initiale {#f-instrument-vocational-training}
+
+Gestion : Ministère chargé de la formation professionnelle
 
 - [La refonte de 1993, la loi de 2008 et l'obligation de 2017](education/_formation_professionnelle.html#sec-educ-fp-lois) · *L'éducation et la formation*
 
 ### Prêt universitaire des caisses de sécurité sociale {#f-instrument-social-security-student-loans}
 
-Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Index par institution : Caisse nationale de sécurité sociale (CNSS)
+Index par institution : Caisse nationale de retraite et de prévoyance sociale (CNRPS); Index par institution : Caisse nationale de sécurité sociale (CNSS); Gestion : Caisse nationale de sécurité sociale (CNSS) et Caisse nationale de retraite et de prévoyance sociale (CNRPS)
 
 - [Le prêt des caisses de sécurité sociale](education/_aides.html#sec-educ-prets-caisses) · *L'éducation et la formation*
 
 ### Œuvres universitaires (restauration et logement des étudiants) {#f-instrument-student-welfare}
+
+Gestion : Offices des œuvres universitaires du Nord, du Centre et du Sud, sous la tutelle du ministère de l'Enseignement supérieur
 
 - [La restauration et le logement universitaires](education/_aides.html#sec-educ-oeuvres-universitaires) · *L'éducation et la formation*

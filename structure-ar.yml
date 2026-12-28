@@ -100,14 +100,12 @@ site:
   - id: correspondance-instruments
     onglet: الأدوات والمؤسسات والنصوص (النسخة الفرنسية)
     href: ../fr/correspondance-instruments.html
-  # GUI-16 lot 4 : index engendrés en français seulement ; pages arabes à brancher quand le socle renverra
-  # au français les ancres absentes de l'arabe et traduira son gabarit (signalé à core).
+  # GUI-16 lot 4 (core#388, #398) : index engendrés depuis facettes.yml et sections-facettes.yml.
   - id: index-institution
-    onglet: فهرس المؤسسات (النسخة الفرنسية)
-    href: ../fr/index-institution.html
+    onglet: فهرس المؤسسات
   - id: index-instrument
-    onglet: فهرس الأدوات (النسخة الفرنسية)
-    href: ../fr/index-instrument.html
+    onglet: فهرس الأدوات
+  facets: [institution, instrument]
   # pages au menu de l'accueil, sans intertitre (titre_pages vide : pas de libellé arabe validé)
   titre_pages: ''
   pages_generales:

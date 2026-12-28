@@ -20,10 +20,6 @@ sections:
     - cnss
     - cnrps
     - cnam
-  caisses/_chronologie:
-    institution:
-    - cnss
-    - cnrps
   sec-caisses-longue-periode:
     institution:
     - cnss
@@ -150,6 +146,10 @@ sections:
     - tunisair
     instrument:
     - public-enterprises
+  sec-caisses-chronologie:
+    institution:
+    - cnss
+    - cnrps
   sec-irpp-institution:
     instrument:
     - personal-income-tax

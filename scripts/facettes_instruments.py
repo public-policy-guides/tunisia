@@ -65,7 +65,7 @@ IDS = {
     "Œuvres universitaires (restauration et logement des étudiants)": "student-welfare",
 }
 
-FAMILLES = {   # repris de scripts/correspondance.py (le socle groupe sur la valeur, sans la traduire)
+FAMILLES = {   # repris de scripts/correspondance.py ; libellés de groupe de la page (socle : familles)
     "fiscal": "Droit fiscal et douanier",
     "secu": "Droit de la sécurité sociale",
     "assistance": "Droit de l'assistance",
@@ -74,6 +74,72 @@ FAMILLES = {   # repris de scripts/correspondance.py (le socle groupe sur la val
     "enseignement": "Enseignement et formation",
     "prix": "Prix administrés",
 }
+
+# Libellés arabes (traduction de la session, à relire par un arabophone), par identifiant.
+AR = {
+    "personal-income-tax": "الضريبة على دخل الأشخاص الطبيعيين",
+    "corporate-income-tax": "الضريبة على الشركات",
+    "vat": "الأداء على القيمة المضافة",
+    "excise-duties": "معلوم الاستهلاك",
+    "registration-stamp-duties": "معاليم التسجيل والطابع الجبائي",
+    "customs-duties": "المعاليم الديوانية",
+    "wealth-tax": "الضريبة على الثروة",
+    "investment-incentives": "أنظمة حوافز الاستثمار",
+    "local-taxes": "الجباية المحلية (مجلة الجباية المحلية)",
+    "social-security-organisation": "تنظيم أنظمة الضمان الاجتماعي",
+    "private-sector-pensions": "جرايات القطاع الخاص غير الفلاحي",
+    "agricultural-employee-pensions": "جرايات الأجراء الفلاحيين",
+    "self-employed-pensions": "جرايات العملة غير الأجراء",
+    "civil-military-pensions": "الجرايات المدنية والعسكرية",
+    "private-sector-family-benefits": "المنح العائلية في القطاع الخاص",
+    "health-insurance": "التأمين على المرض",
+    "work-injury": "حوادث الشغل والأمراض المهنية",
+    "free-medical-assistance": "المساعدة الطبية المجانية",
+    "amen-social": "برنامج الأمان الاجتماعي",
+    "pnafn": "البرنامج الوطني لإعانة العائلات المعوزة",
+    "labour-code": "مجلة الشغل",
+    "minimum-wage": "الأجر الأدنى المهني المضمون والأجر الأدنى الفلاحي المضمون",
+    "civil-service-statute": "النظام الأساسي العام لأعوان الدولة والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية",
+    "administered-prices": "الأسعار المؤطرة والدعم",
+    "public-enterprises": "المنشآت العمومية: المساهمات وإشراف الدولة",
+    "local-authorities-code": "الجماعات المحلية: مجلة الجماعات المحلية",
+    "education": "التعليم",
+    "school-education": "التعليم المدرسي",
+    "higher-education": "التعليم العالي",
+    "private-higher-education": "التعليم العالي الخاص",
+    "vocational-training": "التكوين المهني الأساسي",
+    "school-grants": "المنح المدرسية",
+    "school-canteens": "المطاعم والمبيتات المدرسية",
+    "school-fees": "معاليم التسجيل المدرسي والإعفاء منها",
+    "university-grants-loans": "المنحة الوطنية والقرض الجامعي",
+    "social-security-student-loans": "القرض الجامعي لصناديق الضمان الاجتماعي",
+    "student-welfare": "الخدمات الجامعية (الإطعام والسكن الجامعي)",
+}
+
+FAMILLES_AR = {
+    "fiscal": "القانون الجبائي والديواني",
+    "secu": "قانون الضمان الاجتماعي",
+    "assistance": "قانون الإعانة الاجتماعية",
+    "travail": "قانون الشغل والوظيفة العمومية",
+    "publiques": "المالية العمومية والمنشآت العمومية والجماعات المحلية",
+    "enseignement": "التعليم والتكوين",
+    "prix": "الأسعار المؤطرة",
+}
+
+# Présentation de la page (socle : intro, familles, attributs).
+INTRO = {
+    "fr": "Chaque instrument renvoie aux sections du guide qui le décrivent, avec l'organisme qui le gère. La "
+          "[table de correspondance](correspondance-instruments.html), version de travail "
+          "pour un lecteur juriste, donne ses textes fondateurs, modificatifs et d'application, et leur statut.",
+    "ar": "تُحيل كل أداة إلى أقسام الدليل التي تصفها، مع الهيكل الذي يتولى التصرف فيها (بالفرنسية). "
+          "ويقدّم [جدول التطابق](../fr/correspondance-instruments.html) (النسخة الفرنسية)، وهو نسخة عمل موجّهة "
+          "إلى القارئ القانوني، نصوصها المؤسِّسة والمنقِّحة ونصوص التطبيق ووضعيتها.",
+}
+ATTRIBUTS = {
+    "gestion": {"titre": {"fr": "Gestion", "ar": "التصرّف"}},
+}
+# Textes (fondateur, modificatifs, application) gardés au registre mais non rendus : 89 de leurs 143 clés ne sont
+# que dans les bibliographies des volumes, que la page générale ne lit pas (signalé à core, 28/12).
 
 # Gestionnaire nommé par le CSV → valeurs de la facette `institution` (seuls les organismes du vocabulaire).
 SIGLES = {"CNSS": "cnss", "CNRPS": "cnrps", "CNAM": "cnam", "Caisse générale de compensation": "cgc"}
@@ -100,15 +166,16 @@ def construire(lignes: list[dict]) -> tuple[dict, dict[str, list[str]]]:
     valeurs, rattachements = {}, {}
     for r in lignes:
         iid = IDS[r["instrument"]]
-        v: dict = {"libelle": {"fr": r["instrument"]}, "famille": FAMILLES[r["famille"]], "categorie": r["categorie"]}
+        v: dict = {"libelle": {"fr": r["instrument"], "ar": AR[iid]}, "famille": r["famille"],
+                   "categorie": r["categorie"]}
         inst = sorted({code for sigle, code in SIGLES.items() if sigle in r["institution"]})
         if inst:
             v["institution"] = inst
-        textes = {k: _cles(r[k]) for k in ("fondateur", "modificatifs", "application") if _cles(r[k])}
-        if textes:
-            v["textes"] = textes
         if r["institution"].strip():
-            v["gestion"] = r["institution"].strip()
+            v["gestion"] = r["institution"].strip().strip("*")
+        for role in ("fondateur", "modificatifs", "application"):
+            if _cles(r[role]):
+                v[role] = _cles(r[role])
         valeurs[iid] = v
         for cle in _ancres(r["chapitres"]):
             rattachements.setdefault(cle, []).append(iid)
@@ -127,8 +194,10 @@ def appliquer(facettes: dict, sections: dict, valeurs: dict, rattachements: dict
     facettes = dict(facettes)
     f = dict(facettes.get("facettes") or {})
     ancienne = f.get("instrument") or {}
-    f["instrument"] = {"titre": ancienne.get("titre") or {"fr": "Instruments, institutions et textes"},
-                       **({"seuil": ancienne["seuil"]} if "seuil" in ancienne else {}), "valeurs": valeurs}
+    f["instrument"] = {"titre": ancienne.get("titre") or {"fr": "Index par instrument"},
+                       **({"seuil": ancienne["seuil"]} if "seuil" in ancienne else {}), "intro": INTRO,
+                       "familles": {k: {"libelle": {"fr": FAMILLES[k], "ar": FAMILLES_AR[k]}} for k in FAMILLES},
+                       "attributs": ATTRIBUTS, "valeurs": valeurs}
     facettes["facettes"] = f
     secs = {}
     for cle, par in (sections.get("sections") or {}).items():

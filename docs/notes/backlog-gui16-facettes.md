@@ -10,22 +10,21 @@
   `scripts/facettes_instruments.py` (37 instruments, 45 sections) ; test `tests/test_facettes.py`.
 - [x] Comparaison scriptée avec les pages d'avant : 66/66 liens (institution), 46/46 (instrument).
 
+## Suite (core#398, 28/12)
+- [x] ppg-core monté. Arabe exposé : `facets:` dans `structure-ar.yml`. Les ancres absentes de l'arabe renvoient
+  au français, marquées (النسخة الفرنسية).
+- [x] Intro fr et ar des deux facettes. Familles de l'instrument libellées en fr et ar.
+- [x] Libellés arabes des 37 instruments (traduction de la session).
+- [x] Attribut `gestion` rendu.
+- [x] Pages retirées de `pages_generales`. Ancre `sec-caisses-chronologie` rétablie.
+- [x] `ppg-facets check` sans avertissement. Golden des 4 pages fr et ar.
+
 ## Reports
-- [ ] Exposer l'arabe (`facets:` dans `structure-ar.yml`, vues sans `href`) quand le socle aura :
-  1. renvoyé au français les ancres absentes de l'arabe (aujourd'hui lien cassé) ;
-  2. traduit « N sections, N entrées » et le séparateur « : » ;
-  3. traduit les familles (vocabulaire avec libellés) ;
-  4. titré les liens de page (parcours-atmp, annexes).
-  Signalé à core et à roadmap le 28/12.
-- [ ] Libellés arabes des 37 instruments (37 avertissements de `ppg-facets check`) : à tirer des titres arabes
-  des chapitres ou du glossaire, relecture arabophone.
-- [ ] Retirer `index-institution` et `index-instrument` de `pages_generales` quand le socle les rendra lui-même
-  (contournement : sans cela, la page est écrite mais jamais rendue).
-- [ ] Lien vers l'annexe chronologie des caisses : repasser de `caisses/_chronologie` à l'ancre
-  `sec-caisses-chronologie` quand `ppg_core.sections` inventoriera les annexes.
-- [ ] Texte d'introduction perdu (règle « objet d'étude, pas simple mention », renvoi au parcours AT-MP) : à
-  remettre quand le socle acceptera une `intro` par facette.
+- [ ] Relecture arabophone des libellés arabes : 37 instruments, 7 familles, 2 intros, Tunisair « الخطوط التونسية ».
+- [ ] Textes (fondateur, modificatifs, application) : gardés au registre, non rendus. 89 de leurs 143 clés ne
+  sont que dans les bibliographies des volumes : la page générale ne les lit pas, et `site.bibliography` sert
+  aussi aux volumes. Demander au socle une bibliographie propre aux pages de facette (signalé à core).
+- [ ] `gestion` est en français dans la page arabe (texte libre du CSV) : colonne arabe à ajouter au CSV.
 - [ ] Choix à confirmer (roadmap) : la table des juristes (`correspondance-instruments`) reste une vue, à côté
-  de l'index par instrument, et le CSV reste la source. Le socle ne rend pas les colonnes application, statut et
-  notes.
+  de l'index par instrument, et le CSV reste la source.
 - [ ] Vue par opération branchée sur le socle (facette dérivée `operation`, depuis `plan-macro.yml`).
