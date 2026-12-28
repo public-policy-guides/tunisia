@@ -87,6 +87,8 @@ site:
     و[عمليةً بعملية من الحسابات](../fr/vue-comptes.html){hreflang="fr"} (النسخة الفرنسية).
   titre_parties: الأقسام
   libelle_vues: عروض الدليل
+  # Q270 b (28/12/2026) : sélecteur aussi sur l'accueil ; les vues sans édition arabe renvoient au français.
+  selecteur_accueil: true
   vues:
   - id: plan-comptes
     onglet: حسب الحسابات (هيكل الدليل)
@@ -95,6 +97,12 @@ site:
   - id: vue-comptes
     onglet: عرض حسب العمليات · التغطية (النسخة الفرنسية)
     href: ../fr/vue-comptes.html
+  - id: correspondance-instruments
+    onglet: الأدوات والمؤسسات والنصوص (النسخة الفرنسية)
+    href: ../fr/correspondance-instruments.html
+  - id: index-institutions
+    onglet: فهرس المؤسسات (النسخة الفرنسية)
+    href: ../fr/index-institutions.html
   # pages au menu de l'accueil, sans intertitre (titre_pages vide : pas de libellé arabe validé)
   titre_pages: ''
   pages_generales:

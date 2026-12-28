@@ -14,7 +14,16 @@
 ## Décision
 
 - **Question 1, table des matières : plan A, par les comptes.** Le plan B sert seulement d'aide
-  à la lecture. Pas de voie mixte (§ 6) : le plan B n'est pas un second sommaire engendré.
+  à la lecture. Pas de voie mixte (§ 6) : le plan B ne remplace pas la table des matières et ne
+  déplace aucune section. *Correction du 28/12/2026 (Q270 b)* : la décision du 05/12 disait « le
+  plan B n'est pas un second sommaire engendré », alors que la page « Le guide par thème » est
+  engendrée par le socle depuis le manifeste. Elle est maintenue comme **vue** : les mêmes volumes,
+  rangés autrement, sans changer leur domicile.
+- **Vues du guide (Q270 b, 28/12/2026)** : un sélecteur, aussi sur l'accueil, offre les cinq vues
+  qui existent : par les comptes (défaut), par thème, par opération (couverture), instruments,
+  institutions et textes, index par institution. Les index par facette engendrés depuis un
+  registre des sections (option b de `roadmap/docs/notes/gui16-vues-2026-12-28.md`) relèvent du
+  socle.
 - **Question 9, sommaire par situation de vie : non.** La proposition (PR #884 du précis,
   `sections-situations.csv`) reste lisible dans l'archive.
 - **Questions encore ouvertes** : 2 à 8, 10 (devenue sans objet si le plan B n'est pas une table
