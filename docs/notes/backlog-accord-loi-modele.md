@@ -555,7 +555,45 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
     catégorie reçoivent les crans 2022-10-01 et 2024-01-01 (D. 2022-797 art. 2, JORT 120/2022 p. 2965), valeur 2025
     inchangée ; catégorie déduite du cumul (recoupée par les sauts 2020 quand ils existent). Dates 2020 du modèle
     conformes (2019-1133 au 1/1/2020, 2020-767 au 1/8/2020). Deploy prévenu (hausse attendue des ISM 2022-2024).
-  - [ ] Reports du lot 12 : 643 ISM à saut 2025 non conforme (465, 570, 540, 400, 435 : chaînes de décrets type
+  - [x] **Lot 13 FAIT (28/12)** : openfisca-tunisia #623 (0.201.38). Notes : `docs/notes/tier-c/lot13-notes.md`,
+    `lot13-resultats.csv`, `lot13-modeliste.md`. Barème établi : D. 2019-209 (JORT 20/2019 p. 733, arabe seul),
+    1/3/2019 : 90/90/80/75/70 ; 2019-1133 (JORT 100/2019 p. 4284), versé au 1/1/2020 : 90/90/90/80/65 (et non
+    80/65 pour A3/B) ; 2020-767 (JORT 94/2020 p. 2079), 1/8/2020 : 90/90/75/70/70 ; tableau de 2022-797 en p. 2966.
+    Les décrets visent une liste fermée d'indemnités (art. 1), pas des corps : 2020-767 omet 8 indemnités
+    (informatique, architecture, urbanisme, géologie…), et 2022-797 omet les opérations foncières et la rédaction.
+    Appliqué : 643 blocs 2025 étalés en 6 dates ; bibliothèques (186) ; 2 948 paramètres (25 corps) qui n'avaient
+    que 2022-797, complétés ; inspection du travail (166) : bloc 2022-11-08 remplacé par 3 crans.
+  - [ ] Reports du lot 13 :
+    - 315 A1 à « +40 au 1/7/2019, +50 au 1/1/2020 » : choisir une convention de date, avec ou sans rappel
+      (circulaire à chercher) ;
+    - 1 118 ISM non nulles sans date après 2019 (primaire 255, service social 161, conciliation 61, conservation
+      foncière 186, rédacteurs 103) : à prolonger avec les hausses (probable) ;
+    - 5 135 ISM à 0,0 (« indécidable ») : bases à lire dans les décrets de rémunération des 7 corps administratifs ;
+    - décrets 2020-73…143 (clauses de cumul, ~1 766 ISM) ; contrôle économique (136 : « enquêtes » ou
+      « recherches » économiques ?) ; EPS et jeunesse et sports (114, dernière valeur au 1/3/2019) ; D. 2019-922 ;
+      D. 2011-4836 ;
+    - motif de l'omission des 8 indemnités dans 2020-767 ; lien du JORT 20/2019 en version française, non vérifié.
+  - [x] **Lot 14 FAIT (28/12)** (reports du lot 11) : openfisca-tunisia #624 (0.201.39). Notes :
+    `docs/notes/tier-c/lot14-notes.md`, `lot14-resultats.csv`, `lot14-modeliste.md`.
+    - Greffes de la Cour des comptes et des juridictions judiciaires : tranches du 1er juillet de 2002 à 2010, plus
+      le 2006-01-01 (13 décrets lus, dont 2007-1792).
+    - D. 2012-2961 et 2012-2964 : +35 au 1/7/2012 et +35 au 1/1/2013 pour les 8 grades.
+    - D. 2014-2598 et 2014-1715 : hausse datée du 1/1/2014 (lecture A).
+    - Judiciaire relevé de 95/86/72/56/45/40 D à partir de 2002-07-01.
+    - Règlements municipaux : tranches annuelles dé-lissées.
+    - D. 94-194 : taux 1995 identiques à ceux du D. 93-2582. Lacune close.
+  - [ ] Reports du lot 14 :
+    - lecture A ou B de 2014-2598 (3 crans cumulés ?) : chercher une note CNRPS, une fiche de paie ou le texte arabe ;
+    - judiciaire avant 2002-07-01 : décrets 96-1912, 97-900, 99-2311, 2000-1452 et 2001-1149. Le modèle saute au
+      2002-07-01 ;
+    - AG/AEC : base de la Cour des comptes introuvable ; 508,5/488,5 à dater du 2001-07-01 ;
+    - tribunal administratif : non traité (sous-évalué, rien avant 2004-10-22) ;
+    - inspecteur des règlements municipaux : −29 D en 2004 ;
+    - municipaux 2007-2008 : D. 2007-1942 et 2008-4066 ;
+    - date d'effet de 2003-2432 et de 2004-1327 ; page de 94-194 (p. 189 ou 190) ;
+    - les greffes n'ont rien entre 2016 et 2022 : le lot 13 y a posé 209/1133/767, sur une catégorie déduite du cran
+      797. À recouper par grade.
+  - [x] (texte d'origine) Reports du lot 12 : 643 ISM à saut 2025 non conforme (465, 570, 540, 400, 435 : chaînes de décrets type
     2019-433+…+2022-797) ; 315 A1 à +50 seul au 1/1/2020 (3e tranche sans cumul) ; 372 sauts de 28,875 au 1/1/2020
     (autre décret) ; ~4 000 ISM sans entrée 2020 (ex. greffes du tribunal administratif) : 2019-1133 et 2020-767
     s'y appliquent-ils ? ; pages de 2019-1133 (p. 4282-4283) et 2020-767 à lire page à page.
