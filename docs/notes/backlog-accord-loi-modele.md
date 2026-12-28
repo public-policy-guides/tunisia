@@ -593,6 +593,25 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
       (aucune clause d'exclusion, cumul par défaut).
     - Exclus : conciliation (corps intégré, D. 2010-2768), contrôleurs municipaux (corps supprimé, D. 2012-518),
       vétérinaires (indemnité non listée).
+  - [x] **Lot 16 FAIT (28/12)** : openfisca-tunisia #626 (0.201.41), 842 paramètres. Notes :
+    `docs/notes/tier-c/lot16-notes.md`, `lot16-resultats.csv`, `lot16-modeliste.md`.
+    - Décrets de majoration 2020-141, 142, 100, 101, 114 et 85 : quatre tranches posées (pagination française du
+      JORT 16 : p. 547-548).
+    - Géologues : crans 209 et 1133 ajoutés.
+    - Chercheurs agricoles : corps supprimé par le D. 2015-709 (JORT 11/2015 p. 403, intégré au supérieur agricole) ;
+      série arrêtée au 2015-02-06 (`value: null`). Aucune formule ne lit ce paramètre ; deploy est prévenu.
+    - Greffes du tribunal administratif : D. 93-151, relevés par le D. 93-2306 au 1/7 de 1993, 1994 et 1995 ;
+      tranches 2002-2010 ; 2012-2960 ; 2014-2597 en lecture A ; relèvement de +35 à +165 jusqu'en 2025.
+  - [ ] Reports du lot 16 :
+    - pharmaciens (D. 2020-84) : correspondance des grades au statut D. 2019-771 ;
+    - D. 2020-79 (ingénieurs formateurs en agriculture et pêche) : aucun fichier dans le modèle ;
+    - D. 2015-14 (indemnité de permanence, 70 puis 30 D) : absente du modèle ;
+    - supérieur agricole : saut de 2021-07-01 sans décret propre ; chercheurs d'EPST sans fichier ;
+    - administrateurs généraux et en chef du tribunal administratif : niveaux 2004-2008, dé-lissage de 2007 et 2010 ;
+    - lecture A ou B des D. 2014-2597 et 2014-2598 : le juriste penche pour B (probable), sans pièce externe ;
+    - doublon des dossiers dentistes (`medecins_dentistes_sante_publique`) à fusionner ; conseillers des services
+      publics, échelon 2 ;
+    - D. 96-1908 art. 1 ; éditions arabes des D. 2020-100 et 101 ; rectificatifs des JORT 2020.
   - [ ] Reports du lot 15 :
     - contrôle économique (D. 2013-3114) ; EPS et jeunesse et sports (D. 2014-2438, 2016-153) ;
     - tableaux à lire : D. 2020-141 (contrôleur et adjoint), 2020-142 (maître-assistant et assistant), 2020-100 et
