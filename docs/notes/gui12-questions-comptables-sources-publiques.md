@@ -1,0 +1,243 @@
+# GUI-12 (Q335 a) : peut-on répondre nous-mêmes aux questions comptables #15 à #44 ?
+
+Examen des 30 issues ouvertes « question-comptable » de public-policy-guides/tunisia (QC5 à QC41).
+Lecture seule. Sources lues : les 19 éditions des *Comptes de la nation* (2001-2005 à 2021-2025,
+`tunisia-data/data/raw/ins-publications/comptes-de-la-nation/`, texte extrait par pdftotext), la note
+INS du 15/08/2021 « Les comptes nationaux changent de base », la présentation INS du SCNT97 (mars
+2021), Frigui 2017 (ACN16), la *Série méthodes statistiques* n° 6 (INS, février 2009), le classeur
+« Les comptes de la nation en 2018 » (`comptes-de-la-nation-en-2018/site_2018_1.xls`), la série
+`cnrps-regime-general-finances` de tunisia-data. Numéros de page = page du fichier PDF.
+
+Bilan : **0 RÉSOLUE, 9 PARTIELLES, 21 OUVERTES, 0 non examinée.** Les méthodes de l'INS sur les
+administrations publiques (passage budget → SCN, droits constatés, cotisations imputées) ne sont
+décrites dans aucune publication lue : la plupart des questions restent à poser à l'INS.
+
+| Issue | QC | Verdict | Source principale | En une ligne |
+|---|---|---|---|---|
+| #15 | QC5 | PARTIELLE | CN 2019-2023 p. 24 ; CN 2020-2024 p. 24 (statuts des comptes) | Révision = passage 2022 semi-définitif → définitif et 2023 provisoire → semi-définitif ; source de la donnée révisée non dite |
+| #16 | QC6 | PARTIELLE | Note INS 15/08/2021, p. 1-2 | La note ne donne aucun coefficient par secteur ; révisions agrégées seulement (PIB 2015 +6 %, consommation des APU −564,3 MD) |
+| #17 | QC7 | PARTIELLE | `site_2018_1.xls` (INS, « Les comptes de la nation en 2018 ») | 2014-2018 publiés en base 1997 (PIB 2015 = 84 689,2 MD) mais seulement PIB, VA, FBCF ; pas de comptes de secteur |
+| #18 | QC32 | OUVERTE | — | Aucune note de raccord 1983/1997 dans les éditions lues |
+| #19 | QC33 | OUVERTE | Frigui 2017, diapo « séries rétropolées » (base 2015 seulement) | Méthode de rétropolation de la base 1997 non publiée |
+| #20 | QC11 | OUVERTE | CN 2021-2025 p. 36 | L'égalité D.612 = prestations directes d'employeur est lisible (1 121,7 MD en 2021), la méthode non |
+| #21 | QC12 | OUVERTE | — | Traitement INS de la péréquation non écrit |
+| #22 | QC13 | OUVERTE | — | Aucune liste des régimes retenus dans D.61/D.62 |
+| #23 | QC15 | PARTIELLE | `cnrps_regime_general_finances.csv` (états financiers CNRPS 2015-2018) | 2014-2018 : remboursements et transferts ≤ 0,012 % des dépenses ; 2019-2020 non décomposés |
+| #24 | QC17 | OUVERTE | — | Écart non décomposé dans les documents lus |
+| #25 | QC19 | OUVERTE | — | Aucune description du traitement de la TVA en base 2015 |
+| #26 | QC20 | OUVERTE | CN 2021-2025 p. 35 | Seul le total « dont impôts sur les importations » est publié |
+| #27 | QC21 | OUVERTE | — | Aucune ventilation publiée |
+| #28 | QC22 | OUVERTE | recherche « droits constatés » dans les éditions base 2015 : aucune occurrence | Confirme le silence de la base 2015 |
+| #29 | QC23 | OUVERTE | CN 2021-2025 p. 15 | Le reclassement de la redevance est dit ; l'écart 2018/2022, non |
+| #30 | QC24 | OUVERTE | — | Contenu des « revenus pétroliers » chez l'INS non décrit |
+| #31 | QC25 | OUVERTE | CN 2021-2025 p. 98-99 (D.45 local publié) | Passage articles → D.45 non publié |
+| #32 | QC26 | OUVERTE | — | Rien au-delà de ce que l'issue établit déjà |
+| #33 | QC27 | OUVERTE | — | Rubriques non publiées |
+| #34 | QC29 | PARTIELLE | CN 2021-2025 p. 15 | L'INS annonce des écarts avec la BdP sur les importations de services et en donne cinq causes, dont la révision du taux CAF/FAB |
+| #35 | QC30 | OUVERTE | CN 2021-2025 p. 15 (causes d'écart BdP : rémunération absente) | Cause non publiée |
+| #36 | QC31 | OUVERTE | — | Question pour la CNSS, aucune page ne l'explique |
+| #37 | QC34 | OUVERTE | CN 2021-2025 p. 11 (ADEB, pour la seule R&D) | Aucune table publiée ; piste ADEB |
+| #38 | QC35 | OUVERTE | CN 2005-2009 p. 23 ; présentation SCNT97 (mars 2021) p. 18 | Note citée de nouveau en 2021, jamais publiée |
+| #39 | QC36 | PARTIELLE | CN 2021-2025 p. 11 ; CN 2005-2009 p. 25 | Fonds spéciaux et fonds de concours sont des sources de S1311 ; CST et partie 9 non mentionnés |
+| #40 | QC37 | PARTIELLE | CN 2021-2025 p. 15 | Hôpitaux publics dans l'administration centrale : leur P.2 et D.1 propres sont dans S1311 ; remplacement des interventions non écrit |
+| #41 | QC38 | PARTIELLE | CN 2021-2025 p. 15 ; CN 2005-2009 p. 25 | D.1 de l'AC comprend les EPNA nationaux (hôpitaux) : la concordance avec la masse budgétaire reste à expliquer |
+| #42 | QC39 | PARTIELLE | CN 2021-2025 p. 96, 100-101 | S1314 reçoit des transferts entre APU (1 148,9 MD en 2021) ; l'AC verse du D.121 (3 703,5 MD) ; ventilation par caisse non publiée |
+| #43 | QC40 | OUVERTE | — | Pratique INS non écrite |
+| #44 | QC41 | OUVERTE | — | Pratique INS non écrite |
+
+---
+
+## #15 — QC5 (révision de S1314 en 2022-2023, édition 2020-2024) — PARTIELLE
+
+Établi : les statuts des comptes changent d'une édition à l'autre. Dans l'édition 2019-2023, les
+en-têtes portent « 2022* 2023** » (p. 24-25 : * compte semi-définitif, ** compte provisoire). Dans
+l'édition 2020-2024 (p. 24), « 2023* 2024** » : 2022 devient définitif, 2023 semi-définitif. La
+révision de S1314 en 2022-2023 coïncide donc avec la révision normale des comptes d'une édition à
+l'autre. C'est donc a priori une révision, pas une rupture. Non établi : quelle source a changé
+(états financiers définitifs des caisses ?) ; aucune édition ne le dit.
+Reformulation : « La révision de S1314 2022-2023 dans l'édition 2020-2024 vient-elle des états
+financiers définitifs des caisses, ou d'un changement de méthode ? »
+
+## #16 — QC6 (raccord des bases 2015, 1997, 1983) — PARTIELLE
+
+La note du 15/08/2021, que l'issue n'avait pas consultée, est dans tunisia-data
+(`INS_2021-08-15_note_changement_de_base_2015.pdf`). Elle dit que le passage 1997 → 2015 « se
+caractérise par peu de changements conceptuels, par le quasi maintien des nomenclatures »
+(p. 1). Elle chiffre des révisions agrégées : PIB 2015 +5 113 MD (+6 %), dont 331,2 MD pour
+l'activité non marchande ; consommation finale des APU −564,3 MD (R&D et armement) (p. 1-2).
+Elle ne donne aucun coefficient par secteur ni par opération. Elle renvoie à une « note
+méthodologique plus complète » (p. 3, note 1), qui est le chapitre méthodologique des éditions
+en base 2015. Rien sur le raccord 1983/1997.
+Reformulation : « L'INS a-t-il publié une rétropolation de la base 2015 avant 2015 (comptes de
+secteur), ou des coefficients de raccord 1983/1997 ? »
+
+## #17 — QC7 (2018 en base 1997) — PARTIELLE
+
+Établi : le classeur INS « Les comptes de la nation en 2018 » (`site_2018_1.xls`, feuille unique)
+donne 2014-2018 : PIB 2015 = 84 689,2 MD. Ce chiffre est en base 1997 : la note du 15/08/2021 donne
+89 802,2 MD en base 2015, soit 5 113 MD de plus. Le classeur ne contient que le PIB (ressources et
+emplois), les valeurs ajoutées par branche et la FBCF par domaine. Il ne contient ni comptes de
+secteur, ni APU, ni statut des années. Reste à demander : 2016-2017 définitifs et comptes de
+secteur 2018 en base 1997 ont-ils été produits ?
+
+## #18 — QC32 (D.62, rapport 0,88 → 0,83) — OUVERTE
+
+Aucune note de raccord 1983/1997 dans les éditions 2001-2005 à 2013-2017 (recherche de
+« rétropol » : aucune occurrence dans les éditions). La question porte sur le recodage des Nations
+unies (série 30) : elle se pose aux Nations unies autant qu'à l'INS.
+
+## #19 — QC33 (D.1, jonction 2004/2005) — OUVERTE
+
+La seule mention de rétropolation trouvée (Frigui 2017, diapositive du calendrier) concerne la base
+2015, pas la base 1997. Méthode de rétropolation 1999-2004 non publiée.
+
+## #20 — QC11 (cotisations imputées D.612) — OUVERTE
+
+CN 2021-2025 p. 36 : cotisations sociales imputées = prestations d'assurance sociale directe
+d'employeur = 1 121,7 MD (2021), 1 415,4 (2022), 1 692,3 (2023) ; ventilation par secteur aux
+comptes de secteur (ex. p. 104-105, cotisations imputées à la charge des employeurs d'un secteur :
+168,2 MD en 2021). Méthode d'estimation : absente des chapitres méthodologiques (éditions base
+2015, p. 9-16), de la présentation SCNT97 et de la Série méthodes n° 6.
+
+## #21 — QC12 (péréquation CNRPS) — OUVERTE
+
+Le classement par l'INS n'est écrit nulle part. Côté droit, le catalogue de tunisia-data
+(caveats de `cnrps-pensions`) rattache la péréquation des affiliés à l'art. 37 de la loi 85-12,
+cité d'après le précis. Rien sur la part employeur.
+
+## #22 — QC13 (régimes hors CNSS/CNRPS/CNAM) — OUVERTE
+
+CN 2021-2025 p. 36 donne prestations d'assurance sociale (351,8 MD en 2021) et assurance directe
+d'employeur ; aucune liste de régimes.
+
+## #23 — QC15 (dépenses du régime général CNRPS) — PARTIELLE
+
+Établi pour 2014-2018 (série `cnrps-regime-general-finances`, états financiers CNRPS 2015, 2016 et
+2018 provisoires) : 2018 = pensions des retraités et veuves 4 553,9 MD + allocations familiales et
+pensions temporaires d'orphelins 80,5 MD + remboursements et transferts de cotisations 0,54 MD =
+4 634,9 MD. La part qui n'est pas une prestation en espèces est donc au plus de 0,012 % (2014 :
+0,13 MD sur 2 680,0). Le biais de couverture de D.62 est négligeable sur 2014-2018. Reste ouvert :
+la composition de 2019 (5 489,0) et 2020 (5 849,3), rapports d'activité sans détail.
+Reformulation : « La CNRPS peut-elle communiquer la ventilation par nature des dépenses du régime
+général 2019-2020 ? » (question à la caisse, pas à l'INS).
+
+## #24 — QC17 (recettes techniques ministère / CNRPS) — OUVERTE
+Aucun document lu ne décompose l'écart (+138 à +197 MD).
+
+## #25 — QC19 (TVA nette, calendrier) — OUVERTE
+Les éditions base 2015 ne décrivent pas le traitement de la TVA ; les restitutions de crédit ne
+sont pas publiées par l'INS. Piste non suivie : les lois de règlement publient-elles les
+restitutions de TVA ? (report).
+
+## #26 — QC20 (contenu de D.212) — OUVERTE
+CN 2021-2025 p. 35 : seul le total « dont impôts sur les importations » (1 780,5 MD en 2021) est
+imprimé, repris tel quel en ressource de l'administration centrale sous le libellé « Droits et
+impôts sur les importations (hors TVA) » (p. 97) ; aucune décomposition par prélèvement.
+
+## #27 — QC21 (« autres impôts indirects ») — OUVERTE
+Aucune ventilation D.214/D.29 par prélèvement dans les éditions.
+
+## #28 — QC22 (D.5 en droits constatés) — OUVERTE
+Vérifié : « droits constatés » n'apparaît dans aucune des éditions 2015-2020, 2020-2024 et
+2021-2025 ; il figure dans la 2005-2009 (p. 23) et la présentation SCNT97 (mars 2021, p. 18).
+
+## #29 — QC23 (redevance de gazoduc) — OUVERTE
+CN 2021-2025 p. 15 confirme le reclassement de la redevance « liée au passage du gaz algérien » en
+revenu de la propriété des APU, et le dit à nouveau à propos du reste du monde. Aucun
+mot sur les écarts 2018/2022.
+
+## #30 — QC24 (« revenus pétroliers » en D.45) — OUVERTE
+Rien dans les éditions.
+
+## #31 — QC25 (D.45 local) — OUVERTE
+Le D.45 des collectivités locales est publié (CN 2021-2025 p. 99, « loyers nets des terres et
+redevances » : 109,8 MD en 2021), mais aucun passage depuis les articles budgétaires.
+
+## #32 — QC26 (compensation D.31) — OUVERTE
+Rien de plus que l'issue dans les éditions.
+
+## #33 — QC27 (titre II → P.51g) — OUVERTE
+CN 2021-2025 p. 11 décrit seulement la capitalisation de la R&D (données ADEB) et de l'armement.
+
+## #34 — QC29 (importations de services) — PARTIELLE
+Établi (CN 2021-2025 p. 15, même texte dans les éditions base 2015) : l'INS annonce des écarts
+avec la BdP « notamment les exportations et les importations de biens et services ». Il en donne
+cinq causes : sous-traitance, commerce extérieur informel, reclassement de la redevance gazière,
+« révision du taux CAF/FAB », exportations de services informatiques. La correction CAF/FAB déplace
+fret et assurance des biens vers les services : c'est un candidat direct pour l'excès de P.72,
+non chiffré par l'INS. Reformulation : « Quel montant de P.72 vient de la correction CAF/FAB, et
+quel taux est appliqué ? »
+
+## #35 — QC30 (rémunération reçue du RdM) — OUVERTE
+La liste des causes d'écart BdP de la p. 15 ne mentionne pas la rémunération des salariés.
+
+## #36 — QC31 (CNSS, 10,5 MD) — OUVERTE
+Question pour la CNSS, hors comptes nationaux ; aucune page lue.
+
+## #37 — QC34 (table budget → S1311) — OUVERTE
+Aucune table publiée. Seule indication : la R&D des APU est évaluée « en se basant sur les données
+détaillées du système d'Aide à la Décision Budgétaire (ADEB) » (CN 2021-2025 p. 11). L'INS dispose
+donc du budget au grain fin ; la table elle-même reste à demander.
+
+## #38 — QC35 (note technique caisse → droits constatés) — OUVERTE
+Citée dans CN 2005-2009 p. 23 et reprise mot pour mot dans la présentation SCNT97 de mars 2021
+(p. 18). Elle n'est publiée nulle part et elle est absente des éditions base 2015. Sa communicabilité
+ne peut se décider que par l'INS.
+
+## #39 — QC36 (CST, fonds spéciaux, fonds de concours, partie 9) — PARTIELLE
+Établi : l'INS cite le « budget général de l'État, fonds spéciaux, bordereaux des établissements
+publics administratifs » parmi les sources des APU (CN 2005-2009 p. 25 ; Série méthodes n° 6,
+p. 76). En base 2015, les achats d'armement « sont inscrits dans le budget de l'État tunisien, y
+compris fonds spéciaux et fonds de concours » (CN 2021-2025 p. 11). Fonds spéciaux et fonds de
+concours entrent donc dans S1311, au moins pour cette dépense. Non établi : les comptes spéciaux
+du Trésor et la partie 9. Reformulation : « Les comptes spéciaux du Trésor et la partie 9
+(ressources extérieures affectées) sont-ils dans S1311, et sur quelle base ? »
+
+## #40 — QC37 (interventions aux EPA hospitaliers) — PARTIELLE
+Établi : « L'Administration Centrale comprend l'État (au sens de la comptabilité nationale) et les
+établissements publics non administratifs (EPNA) à compétence nationale, en particulier les
+hôpitaux publics » (CN 2021-2025 p. 15). La consommation intermédiaire et la rémunération propres
+des hôpitaux sont donc dans S1311. Les transferts de l'État vers eux sont internes au sous-secteur.
+L'INS ne dit pas qu'il consolide S1311 en remplaçant les interventions par ces charges.
+Reformulation : « Le compte de S1311 est-il consolidé des transferts État → EPA/EPNA nationaux,
+remplacés par leurs P.2 et D.1 ? »
+
+## #41 — QC38 (D.1 AC / masse salariale budgétaire) — PARTIELLE
+Même pièce (p. 15) : le D.1 de l'AC (20 584,3 MD en 2021, p. 96) comprend celui des EPNA nationaux,
+dont les hôpitaux. La concordance à 0,5-4 % avec une masse budgétaire qui les exclut suppose une
+compensation (ou un paiement de ces agents sur le titre I), non documentée. Reformulation : « Les
+agents des EPA/EPNA nationaux sont-ils payés sur le titre I du budget de l'État, ou leur D.1 est-il
+ajouté à la masse budgétaire ? »
+
+## #42 — QC39 (versements de l'État aux caisses) — PARTIELLE
+Établi (CN 2021-2025) : S1314 reçoit des « transferts courants entre administrations publiques »
+de 1 148,9 MD (2021), 1 071,1 (2022), 1 199,4 (2023) (p. 101). L'administration centrale en verse
+4 351,0 MD en 2021 (p. 96) et inscrit 3 703,5 MD de cotisations à la charge des employeurs (D.121,
+p. 96). Une partie des versements de l'État aux caisses est donc en D.73 et la contribution
+employeur en D.121. Non établi : la répartition de chaque versement (couverture de déficit,
+retraites anticipées, contributions d'équilibre) entre D.73, D.61 et D.62.
+Reformulation : « Quels versements de l'État à la CNRPS et à la CNSS forment les 1 148,9 MD de D.73
+reçus par S1314 en 2021 ? »
+
+## #43 — QC40 (partie 7, prêts rétrocédés) — OUVERTE
+Pratique non décrite. Les TOF publient F.4/F.5 de l'AC (CN 2021-2025 p. 96) sans lien à la partie 7.
+
+## #44 — QC41 (arriérés) — OUVERTE
+Aucune mention d'arriérés dans les éditions base 2015 (recherche « arriéré » : aucune occurrence).
+
+---
+
+## Reports
+- QC19, QC26, QC27 et QC40 : les lois de règlement (restitutions de TVA, arriérés, détail du titre
+  II et de la partie 7) n'ont pas été lues. Elles pourraient faire passer QC19 et QC27 à PARTIELLE.
+- QC31 et QC17 : les rapports CNSS et CNRPS au-delà de la série tunisia-data n'ont pas été relus.
+- QC5 : l'ampleur de la révision de S1314 n'a pas été chiffrée par `cnat` (inutile pour le verdict).
+- Le chapitre méthodologique de l'édition 2015-2020 n'a été lu que par recherche de mots-clés. Il
+  est en principe identique à celui de 2021-2025.
+
+## Lacunes
+- Méthodes de l'INS sur les APU (table budget → SCN, droits constatés, D.612, consolidation de S1311)
+  : non publiées ; la note technique caisse → droits constatés n'est citée que pour mémoire.
+- Pas de comptes de secteur 2018 en base 1997, ni de raccord publié 1983/1997 et 1997/2015 par
+  secteur.
+- CNRPS : aucune ventilation des dépenses du régime général après 2018.
