@@ -714,10 +714,24 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       alignées sur l'échelon 1) ; contrôle indépendant : rien trouvé, aucune contradiction. Notes :
       `lot23b-notes.md`, `lot23b-resultats.csv`, `lot23b-modeliste.md`. Reports : D. 2000-948 à lire par OCR
       (échelons des hors classe avant 2015) ; circulaire d'effet de 2015-1164/1165 (publication retenue) ;
-    - `conseillers_services_publics` (exclu au lot 20, applicable ici) à relire avec D. 2017-813 (966/1 220/1 396 D,
-      grades absents du modèle) ; D. 2015-2720 à lire ;
-    - 201 lignes « à instruire » : barèmes 2017 des animateurs culturels, de l'inspection pédagogique, jeunesse et
-      sports (saut de +240 au 2019-03-01) ;
+    - [x] **lot 24 FAIT (29/12)** : openfisca-tunisia #635 (0.201.50), 31 fichiers, 3 053 valeurs relues sans écart.
+      Notes : `lot24-notes.md`, `lot24-resultats.csv` (385 lignes), `lot24-modeliste.md`.
+      - Conseillers des services publics : D. gouv. 2017-813 (JORT 54 du 7/7/2017, p. 2351 : 966/1 220/1 396/1 766 D,
+        publication retenue) = base D. 2014-61 + 160 (2015-462 et 2016-1 jusqu'au 1/7/2016) ; crans 2015-2018 datés,
+        +320 / +690 (échelons 13+) à partir du 2019-03-01 (cumul des crans 2017-2018 probable ; lecture contraire :
+        baisse de 110 D en juillet 2017). Presse du 29/4/2020 confirmant les montants. D. 2015-2720 : autre corps.
+      - Animateurs culturels : D. 2017-69 intègre déjà 2015-462 ; tranche +35 du 1/1/2013 et crans 2017-2018 posés ;
+        palier du 2017-01-06 (signature) posé au 2017-01-01 (effet de 2016-1), publication 17/1/2017 en référence.
+      - Jeunesse et sports : barème 2019-958 intègre les crans antérieurs ; dates 2016-01-01, 2017-01-01 posées ;
+        classes exceptionnelles 833 → 893 au 2016-01-26.
+      - Inspection pédagogique : indécidable (base de 2001, chaîne 2002-2013 absente), rien posé.
+  - [ ] Reports du lot 24 :
+    - inspection pédagogique : reconstituer la chaîne ISM 2001-2014 (valeur 720 du 2015-01-01 sur base périmée),
+      puis barèmes D. gouv. 2017-347 / 2017-349 (989, 1 154, 1 408, 1 658 D) ;
+    - conseillers des services publics : ISM à 0 avant 2014-04-01 (faux), chaîne 1998-2014 à reconstituer ;
+    - 4 grades d'animateurs culturels absents (853, 943, 967, 1 087 D) ; indemnités distinctes D. 2014-2149,
+      2015-1229, 2015-2719, 2015-2720 (EPS jeunesse et sports, +150 D) non modélisées ;
+    - dates d'effet de 2017-813, 2017-69, 2017-347/349 (circulaire) ; pagination arabe de 2017-69, 347, 349 ;
     - balayage des PDF 2018-2019 citant 2015-462 inachevé ; catalogue : titre « au titre de 2015 » erroné (2014) ;
       pages de la clé `decret2015-462` (1320-1325 contre 1621-1627 en arabe) à vérifier ;
     - contrôle : grille p. 26 du recueil Bououni (mars 2015) à lire à l'image ; bulletins de paie de maîtres ou
