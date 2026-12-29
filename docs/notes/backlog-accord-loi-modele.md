@@ -739,11 +739,28 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
         hors classe à 25 échelons au 17/1/2017 ; D. 2017-69 existe en français (p. 306-308 ; arabe p. 233-234).
       - Jeunesse et sports : ISM distincte (D. 2014-2149, 2015-1229, 2015-2719, 2015-2720, 2019-759) posée en
         paramètre distinct `indemnite_specifique_mensuelle_distincte` (3 régimes uniformes), sans variable.
-  - [ ] **Transversal (lot 25) : transfert de D. 2007-267** (A1 408, A2 340, A3 297, B 232, C 189,25, D 170 D, au
-    1/4/2007, « dans la limite des montants », pour les indemnités spécifiques visées) : **aucune** ISM du modèle n'a
-    de palier au 2007-04-01 ; 164 fichiers ISM ont une valeur positive avant 2007 sans baisse à cette date. Risque :
-    toute chaîne construite par crans depuis une base d'avant 2007 est surévaluée (cas avéré : inspection, +408).
-    Lot dédié : lister les décrets visés par 2007-267 (JORT 14/2007, p. 496-499), confronter aux 164 fichiers.
+  - [ ] **Transversal : transfert de D. 2007-267** (A1 408, A2 340, A3 297, B 232, C 189,25, D 170 D intégrés au
+    traitement de base au 1/4/2007, art. 1-2, JORT 14 du 16/2/2007, p. 499 ; 51 décrets visés, aucune exclusion) :
+    lot ouvert par roadmap (29/12). Notes : `tier-c/d2007-267-notes.md`, `-correspondance.csv` (36 corps, classe,
+    catégorie), `-echantillon.csv` (10 grades), `-ism-avant-2007.csv` (158 fichiers), `-pr-a-modeliste.md`.
+    Constat : aucune 1re valeur après 2007 n'est un barème absolu net du transfert ; les textes de 2007, 2008-2010
+    et 2012 sont des majorations : chaînes surévaluées de M (probable ; identité exacte au lot 25 pour l'inspection).
+    - [x] **PR a** : openfisca-tunisia #637 (0.201.52), 40 fichiers : 6 corps à paliers annuels exacts (conciliation,
+      règlements municipaux, greffes ×3, maîtres auxiliaires) et échantillon (analyste, architecte, conseiller
+      éducatif, etc.) ; contrôle 23 629 valeurs, 0 écart.
+    - [ ] **PR b** : 20 corps CRAN_TERME (valeur « à terme » 2005-2007 datée avant la 3e tranche) : lire la T3 de
+      chacun (lue pour 8) ; poser 2007-04-01 = (valeur à terme − T3) − M, T3 à sa date, puis −M ensuite ;
+    - [ ] **PR c** : 5 corps CUMUL_LACUNAIRE (contrôle général ×3, pharmaciens, vétérinaires) : −M dès la 1re valeur
+      après 2007, paliers à reconstituer ; 3 corps J&S à barème absolu D. 2014-2438 : corriger avant le 2014-07-11 ;
+      lien éventuel avec la baisse 756 → 573 (lot 19) ;
+    - exceptions justifiées : cadres techniques (barème absolu D. gouv. 2019-1241, période 2000-2019 à
+      reconstituer), service social (D. 2010-2743, nature indécidable), 12 grades « ISM < M » (chaînes de 1999) ;
+    - reports : conciliateurs (valeur avant = 2004, tranches 2005-2006 absentes : palier 2007-04-01 de 44 D bas) ;
+      Cour des comptes (dates des tranches après 2001 « à contrôler ») ; tranches 2005-2006 non lues (tous corps) ;
+      grille annexée de D. 2007-268 (images) ; ouvriers ; répartition du plafond en cas de cumul d'indemnités ;
+      visa indirect (maîtres auxiliaires, civils de l'enseignement supérieur militaire) à confirmer ;
+    - core : `qa_tout.PRECIS` relatif (RACINE.parent.parent) fait échouer `test_invariants_du_depot` hors
+      ~/projets (worktree /tmp) : à rendre robuste.
   - [ ] Reports du lot 25 :
     - inspection : sort de l'inspecteur principal de la vie scolaire après 2017 (valeurs ≥ 2019 incohérentes avec la
       chaîne) ; concordance D. gouv. 2017-348 ; rang « expert » 1 658 D ; pages à confirmer à l'image (D. 2000-1198,
