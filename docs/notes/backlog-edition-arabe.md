@@ -87,6 +87,15 @@ Doutes pour un arabophone : `retraite.differentiel_petites_pensions.seuil` rendu
 (`sante.tarifs_hospitaliers.malades_payants.forfaits_actes.*`) ; unités عُشير, يوم عطلة (ou عطلة رسمية), الأجر الموافق
 للمؤشر 100, et les unités de base sans citation JORT.
 
+## openfisca-json-model 5.2.0 (29/12/2026)
+
+- [x] json-model 5.2.0 (npm, MR !17) admet `label_ar` / `short_label_ar` (paramètres, unités) : openfisca-tunisia #639
+  (0.201.54) ne retire plus les libellés arabes pour DBnomics ; pour l'explorateur, retrait conditionnel (verrou < 5.2.0).
+- [ ] LexImpact legislation-parameters-explorer!7 (branche `labels-ar`, ^5.2.0, portée par morocco) : à sa fusion, le
+  retrait cesse de lui-même ; vérifier alors le job `deploy_parameters` (journal : « Libellés arabes gardés ») puis
+  retirer `.github/strip-arabic-labels.sh` et l'étape conditionnelle.
+- [ ] Branche `labels-ar-grilles` (ci-dessous) : à pousser après la relecture Q224 (choix des relecteurs le 05/01).
+
 ## Libellés arabes des grilles (lot 2, branche locale `labels-ar-grilles`) — 21/12/2026
 
 Branche `labels-ar-grilles` d'openfisca-tunisia (worktree `~/projets/openfisca-tunisia-labels-ar`, commits aa92f659 +
