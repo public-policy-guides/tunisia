@@ -225,9 +225,10 @@ def categories_presentes(rangs: list[dict]) -> list[str]:
     """Les catégories effectivement RENDUES, dans l'ordre hiérarchique.
 
     Seules comptent les lignes portant une date d'effet établie : ce sont les seules que
-    la grille affiche. Sans cette restriction, la catégorie « tous » — qui n'apparaît que
-    sous le décret n° 2015-462, lequel n'énonce aucune date — ouvrirait une colonne
-    entière qu'aucune valeur ne viendrait jamais remplir.
+    la grille affiche. Sans cette restriction, une catégorie dont aucune ligne n'est
+    datée ouvrirait une colonne entière qu'aucune valeur ne viendrait jamais remplir. La
+    catégorie « tous » n'apparaît que sous le décret n° 2015-462 (+50 D uniformes au
+    1er janvier 2015, art. 1er) : elle a sa colonne, remplie à cette seule date.
     """
     dates = {r["date_effet"] for r in rangs if r["date_effet"]}
     return [c for c in ORDRE

@@ -843,8 +843,9 @@ figtools.figure_tabs(
     note_lecture=(
         "Chaque marche est une **tranche** servie à une date d'effet ; la courbe donne "
         "le **cumul** acquis depuis 2016, en dinars par mois. Ce cumul est calculé, et "
-        "ne figure comme tel dans aucun texte. Le décret n°2015-462 n'énonçant aucune "
-        "date d'effet, il reste hors de la série. Les courbes s'arrêtent en 2028, terme "
+        "ne figure comme tel dans aucun texte. Le décret n°2015-462, qui relève de 50 "
+        "dinars au 1^er^ janvier 2015 une liste fermée d'indemnités spécifiques sans "
+        "distinguer les catégories, reste hors de la série. Les courbes s'arrêtent en 2028, terme "
         "du programme fixé par le dernier décret, et non parce que les revalorisations "
         "cesseraient."
     ),
@@ -914,7 +915,7 @@ Ces montants ne valent que pour les bénéficiaires de l'indemnité de gestion e
 
 <!-- TODO (modéliste) : la majoration de 2011 (décret n° 2011-2281, effet au 1er juillet 2011 ; montants à la ligne du registre tbl-ri-ige-textes et dans la note de la clé decret2011-2281) manque au relevé augmentations/augmentations-ige.csv et à la table DECRETS de scripts/augmentations.py : les deux tableaux engendrés (tbl-augmentations-ige, tbl-augmentations-ige-montants) passent de 2010 à 2012 sans elle. À verser, avec l'intitulé français une fois l'édition française du JORT n° 73 de 2011 obtenue. Voir docs/notes/backlog-modele.md. -->
 
-<!-- TODO (documentaliste) : les décrets des cycles 2015-2028 sont identifiés et lus (docs/notes/retraites-revalorisation.md, § 6.2) ; ceux de l'indemnité de gestion et d'exécution, de 1993 à 2013, aussi (docs/notes/remunerations-accords-salariaux-publics.md). Restent à lire les décrets parallèles des autres corps, et à confirmer l'effet du décret n°2015-462, qui n'énonce pas de date. -->
+<!-- TODO (documentaliste) : les décrets des cycles 2015-2028 sont identifiés et lus (docs/notes/retraites-revalorisation.md, § 6.2) ; ceux de l'indemnité de gestion et d'exécution, de 1993 à 2013, aussi (docs/notes/remunerations-accords-salariaux-publics.md). Restent à lire les décrets parallèles des autres corps. -->
 
 :::: {.chronologie-repliable titre="Indemnité de gestion et d'exécution : montants de la majoration par grade et décrets, date par date, 1993-2013"}
 
@@ -962,11 +963,11 @@ import augmentations
 augmentations.imprime("augmentations/augmentations-fonction-publique.csv", "cycles")
 ```
 
-Le cycle 2015-2018 comprend aussi une majoration des indemnités spécifiques au titre de l'année 2014, dont le [décret](#r-ri-aug-2015) n'énonce aucune date d'effet. Pour le cycle 2023-2025, le [décret n°2022-797](#r-ri-aug-2022) fixe trois tranches : au total, de 300 dinars par mois pour la sous-catégorie A1 à 195 dinars pour les catégories C et D. Le procès-verbal d'accord publié par l'UGTT donne la même ventilation [@ugtt-pv-augmentation-2022] ; le décret demeure la source juridique opposable. Le programme 2026-2028 fixe trois tranches, aux 1^er^ janvier 2026, 2027 et 2028.
+Le cycle 2015-2018 s'ouvre sur une majoration des indemnités spécifiques au titre de l'année 2014 : à compter du [1^er^ janvier 2015](#r-ri-aug-2015), l'État relève de 50 dinars, uniformément et sans distinction de catégorie, les montants des quarante et une indemnités spécifiques énumérées par le décret gouvernemental n° 2015-462 [@decret2015-462, art. 1]. Cette liste est celle que reprend, un an plus tard, le décret n° 2016-1 pour y ajouter les augmentations générale et spécifique [@decret2016-1, art. 1]. Pour le cycle 2023-2025, le [décret n°2022-797](#r-ri-aug-2022) fixe trois tranches : au total, de 300 dinars par mois pour la sous-catégorie A1 à 195 dinars pour les catégories C et D. Le procès-verbal d'accord publié par l'UGTT donne la même ventilation [@ugtt-pv-augmentation-2022] ; le décret demeure la source juridique opposable. Le programme 2026-2028 fixe trois tranches, aux 1^er^ janvier 2026, 2027 et 2028.
 
 :::: {.chronologie-repliable titre="Augmentations générales des salaires : montants par catégorie et décrets, date par date, 2015-2028"}
 
-: Montants mensuels de l'augmentation, par catégorie statutaire et par date d'effet, en dinars. Une case vide : le décret ne vise pas cette catégorie à cette date. {#tbl-augmentations-montants}
+: Montants mensuels de l'augmentation, par catégorie statutaire et par date d'effet, en dinars. Une case vide : le décret ne vise pas cette catégorie à cette date. La colonne « tous » porte le montant uniforme du décret n° 2015-462, servi sur les indemnités spécifiques de sa liste. {#tbl-augmentations-montants}
 
 ```{python}
 #| echo: false
@@ -978,7 +979,7 @@ augmentations.imprime("augmentations/augmentations-fonction-publique.csv", "mont
 
 | Effet | Portée | Texte et articles | Ce qui change |
 |---|---|---|---|
-| []{#r-ri-aug-2015}— | transition | décret gouvernemental n° 2015-462 du 24 juin 2015 [@decret2015-462] | majoration des indemnités spécifiques au titre de l'année 2014 ; aucune date d'effet énoncée |
+| []{#r-ri-aug-2015}[1^er^ janvier 2015]{.insecable} | transition | décret gouvernemental n° 2015-462 du 24 juin 2015 [@decret2015-462, art. 1 et 2] | majoration des indemnités spécifiques au titre de l'année 2014 : + 50 dinars, uniformes, sur les quarante et une indemnités énumérées à l'article 1 (les mêmes que celles du décret n° 2016-1) ; l'augmentation de l'indemnité de gestion et d'exécution ne se cumule pas avec celle de l'indemnité de résultat d'exploitation des agents du ministère des technologies de la communication (art. 2) ; décret cité d'après l'édition arabe du *Journal officiel* |
 | []{#r-ri-aug-2016}[1^er^ janvier 2016]{.insecable}<br>[1^er^ juillet 2016]{.insecable}<br>[1^er^ janvier 2017]{.insecable}<br>[1^er^ avril 2017]{.insecable}<br>[1^er^ avril 2018]{.insecable} | étape — changement d'instrument | décret gouvernemental n° 2016-1 du 5 janvier 2016 [@decret2016-1, art. 1 à 5] | majoration de l'indemnité propre à chaque corps → augmentation générale (art. 2) et augmentation spécifique (art. 3), fixées par catégorie statutaire et ajoutées aux indemnités spécifiques énumérées à l'article 1 ; l'augmentation spécifique ne se cumule pas avec la majoration de l'indemnité spécifique mensuelle des enseignants des écoles préparatoires et des lycées, prévue par le décret gouvernemental n° 2015-1162 (art. 4) |
 | [1^er^ mars 2019]{.insecable} | étape | décret gouvernemental n° 2019-209 du 5 mars 2019 [@decret2019-209] | première tranche du cycle 2019-2020 ; décret cité d'après l'édition arabe du *Journal officiel* |
 | [1^er^ juillet 2019]{.insecable}<br>[1^er^ janvier 2020]{.insecable} | étape | décret gouvernemental n° 2019-1133 du 12 décembre 2019 [@decret2019-1133] | deuxième et troisième tranches |

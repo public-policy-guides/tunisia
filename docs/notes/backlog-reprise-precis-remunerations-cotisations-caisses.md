@@ -122,8 +122,12 @@ du précis n'est cité nommément dans cette plage : aucune conversion de numér
   (hérité l. 1848-1856).
 - [ ] Décret d'application de la loi n° 2005-55 (art. 3, avantages anciens Premiers ministres) non
   identifié ; loi n° 2005-88 à lire (hérité l. 1874).
-- [ ] Date exacte d'entrée en vigueur du décret n° 76-843 (fascicule couvrant plusieurs jours) et
-  effet du décret n° 2015-462 (aucune date énoncée) : restent ouverts (hérité l. 1877-1879).
+- [ ] Date exacte d'entrée en vigueur du décret n° 76-843 (fascicule couvrant plusieurs jours) : reste
+  ouverte (hérité l. 1877-1879). L'effet du décret n° 2015-462 est établi : 1er janvier 2015 (art. 1er,
+  JORT n° 51, éd. arabe, p. 1625), guide fr et ar corrigés (branche `guide-2015-462-date`).
+- [ ] Clé `decret2015-462` (`references.json` fr et ar) : champ `page` « 1320-1325 » à vérifier sur
+  le fascicule français (l'édition arabe place le texte pp. 1621-1627) ; l'intitulé arabe de la
+  notice (« بعنوان سنة 2015 ») contredit le texte (« بعنوان سنة 2014 »).
 - [ ] Numéro du décret imprimé « 85-908 »/« 85-909 » (liste des cadres mis à la retraite à 65 ans,
   JORT n° 54 de 1985) à confirmer à l'image (hérité l. 1882).
 

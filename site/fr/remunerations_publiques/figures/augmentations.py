@@ -62,12 +62,15 @@ figtools.register_provenance(
     perimetre_ar="أعوان الدولة والجماعات المحلية والمؤسسات العمومية ذات الصبغة الإدارية",
     caveats=("Les décrets fixent des montants en dinars, jamais des pourcentages. Le "
              "cumul tracé additionne les tranches acquises : il est calculé, et ne "
-             "figure comme tel dans aucun texte. Le décret n° 2015-462 n'énonce aucune "
-             "date d'effet et reste hors de la série. Avant 2015, les augmentations "
-             "étaient accordées par corps et ne se rangent pas par catégorie."),
+             "figure comme tel dans aucun texte. Le décret n° 2015-462, qui relève de "
+             "50 dinars au 1er janvier 2015 une liste fermée d'indemnités spécifiques "
+             "sans distinguer les catégories, reste hors de la série. Avant 2015, les "
+             "augmentations étaient accordées par corps et ne se rangent pas par "
+             "catégorie."),
     caveats_ar=("تحدّد الأوامر مبالغ بالدينار لا نسباً مئوية. والتراكم المرسوم يجمع "
-                "الأقساط المكتسبة: فهو محسوب ولا يرد بهذه الصفة في أيّ نصّ. ولا يذكر "
-                "الأمر عدد 2015-462 أيّ تاريخ سريان فيبقى خارج السلسلة. وقبل 2015 كانت "
+                "الأقساط المكتسبة: فهو محسوب ولا يرد بهذه الصفة في أيّ نصّ. ويبقى الأمر "
+                "عدد 2015-462، الذي يرفّع ابتداءً من أول جانفي 2015 بخمسين ديناراً قائمة "
+                "مغلقة من المنح الخصوصية دون تمييز بين الأصناف، خارج السلسلة. وقبل 2015 كانت "
                 "الزيادات تُسند حسب الأسلاك ولا تنتظم حسب الأصناف."),
 )
 
@@ -90,7 +93,10 @@ def _lab(key: str) -> str:
 
 
 def _rangs():
-    return aug.charge(CSV)
+    """Les lignes fixées PAR CATÉGORIE. La ligne « tous » (décret n° 2015-462 : +50 D
+    uniformes au 1er janvier 2015 sur une liste fermée d'indemnités spécifiques) n'entre
+    pas dans un cumul par catégorie ; la grille des montants la donne à sa date."""
+    return [r for r in aug.charge(CSV) if r["categorie"] != "tous"]
 
 
 def table():
