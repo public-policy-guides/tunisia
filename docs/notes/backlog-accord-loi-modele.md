@@ -748,8 +748,18 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     - [x] **PR a** : openfisca-tunisia #637 (0.201.52), 40 fichiers : 6 corps à paliers annuels exacts (conciliation,
       règlements municipaux, greffes ×3, maîtres auxiliaires) et échantillon (analyste, architecte, conseiller
       éducatif, etc.) ; contrôle 23 629 valeurs, 0 écart.
-    - [ ] **PR b** : 20 corps CRAN_TERME (valeur « à terme » 2005-2007 datée avant la 3e tranche) : lire la T3 de
-      chacun (lue pour 8) ; poser 2007-04-01 = (valeur à terme − T3) − M, T3 à sa date, puis −M ensuite ;
+    - [x] **Contrôle de la thèse** (demande de roadmap) : `d2007-267-b-notes.md` (tête). EPS et J&S contre le barème
+      absolu D. 2014-2438 : chaîne sans M trop haute de 253 / 314 D (lecture écartée), avec M trop basse de 87 / 94 D
+      (cran de 2011 probable, non trouvé : ordre des crans 2011 des autres corps, +91 A1 / +79 A2). Animateurs :
+      indécidable (chaîne culture 2005-2012 absente). Thèse renforcée, non établie ; aucun barème absolu postérieur
+      à 2007 trouvé pour les 20 corps CRAN_TERME.
+    - [~] **PR b** : openfisca-tunisia #638 (0.201.53), 5 grades (risque de contagion : infirmier, infirmier major,
+      technicien supérieur, TS major, TS principal) ; T3 = D. 2007-1673, JORT 56 du 13/7/2007, p. 2359 (relue : A1
+      31, A2 28, A3 24,5, B 20) ; 2 000 valeurs, 0 écart. Reste : T3 des 14 autres corps CRAN_TERME ; cran 2011 des
+      EPS (y compris en arabe) ; refaire le test pour l'éducation (D. 2012-2973 contre D. gouv. 2017-347) ;
+      `ppg-align` sur ces grades. Constat annexe : technologues, +230/180/130 au 1/12/2012 (D. 2013-1473) absent
+      du modèle (indemnité distincte ou oubli ?) ; barèmes absolus 2009 (D. 2009-910, 911, 1972) sur des indemnités
+      non visées ;
     - [ ] **PR c** : 5 corps CUMUL_LACUNAIRE (contrôle général ×3, pharmaciens, vétérinaires) : −M dès la 1re valeur
       après 2007, paliers à reconstituer ; 3 corps J&S à barème absolu D. 2014-2438 : corriger avant le 2014-07-11 ;
       lien éventuel avec la baisse 756 → 573 (lot 19) ;
