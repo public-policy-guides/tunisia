@@ -780,8 +780,18 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       (métiers du sport) ; conseillers éducatifs : crans 2011 (D. 2011-3320) et 2012 manquants ; primaire,
       surveillants (D. 2011-3318, 3321) ; professeur technique 636 au 2013 contre 573 (D. 2013-667) ; édition arabe
       du guide : le transfert y est dit (régime indiciaire, glossaire), ni crans 2011 ni barème EPS : rien à reporter.
-    - [ ] **PR c** : 5 corps CUMUL_LACUNAIRE (contrôle général ×3, pharmaciens, vétérinaires) : −M dès la 1re valeur
-      après 2007, paliers à reconstituer ; (J&S avant le 2014-07-11 : fait en PR EPS) ;
+    - [x] **PR c** (29/12) : openfisca-tunisia #642 (0.201.57), 21 grades A1 (contrôle général ×3, pharmaciens 5,
+      vétérinaires 4 ; pharmacien biologiste déjà en PR a) : −408 dès la 1re valeur après 2007 (2010-12-31 ou
+      2013-01-01), aucun palier 2007-04-01 ; 6 532 valeurs, 0 écart (`tier-c/d2007-267-pr-c-modeliste.md`). Reports :
+      paliers 2000-2012 à reconstituer (globaux 1996-2012, nature lue aux libellés seulement) ; `ppg-align`.
+    - [x] **Technologues** (29/12) : openfisca-tunisia #643 (0.201.58). Le fichier ISM du corps porte l'IPET
+      (D. 2001-2591 art. 2), documenté ; cran IPET 1/5/2011 +80/75/69 (D. 2011-3327, JORT 85, p. 2470) posé et
+      reporté ; tranches IPET 2008-2010 datées (D. 2008-4093, 2009-3217, 2010-1673). Indemnité spécifique
+      (art. 1) : nouveau paramètre `indemnite_specifique_technologues`, sans variable (D. 2001-2591, 2009-911,
+      2013-1473 ; 2013-12 et 2014-07 probables, lecture cumulée). Notes : `tier-c/technologues-*`. Reports :
+      tranches 2002-2008 de l'indemnité spécifique (8 décrets listés) ; cumul ou non de 2013-1473 ; transfert
+      2007-267 imputé à l'IPET (probable : 408 > indemnité spécifique) ; avance D. 2008-229 ; T1/T2 IPET 2005-2006 ;
+      D. 2013-4509 (retenue pour retraite ?).
     - exceptions justifiées : cadres techniques (barème absolu D. gouv. 2019-1241, période 2000-2019 à
       reconstituer), service social (D. 2010-2743, nature indécidable), 12 grades « ISM < M » (chaînes de 1999) ;
     - reports : conciliateurs (valeur avant = 2004, tranches 2005-2006 absentes : palier 2007-04-01 de 44 D bas) ;
@@ -790,7 +800,15 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       visa indirect (maîtres auxiliaires, civils de l'enseignement supérieur militaire) à confirmer ;
     - core : `qa_tout.PRECIS` relatif (RACINE.parent.parent) fait échouer `test_invariants_du_depot` hors
       ~/projets (worktree /tmp) : à rendre robuste.
-  - [ ] Reports du lot 25 :
+  - [ ] Reports du lot 25 (juriste 29/12, points 1-2 traités, 3-4 non : `tier-c/lot25-reports-notes.md`,
+    `-attendu.csv`, 38 lignes) :
+    - constats : inspecteur principal de la vie scolaire abrogé en 2017 (D. gouv. 2017-296 art. 21), valeurs ≥ 2019
+      du modèle (1 005…) sans texte ; choix à faire : clore au 2017-03-10 ou alias de l'inspecteur principal (reco
+      juriste) ; rang « expert » 1 658 D créé par 2017-296, à créer (grade) ; concordance 2017-348 établie
+      (p. 956-958) ; pages du point 1 confirmées (couche texte) ; D. 2002-2850 p. 2581 (catalogue à corriger) ;
+      conseillers : échelon 1 absent de D. 2014-61 (omission probable : suivre les échelons 2-5 ; 806 figé faux) ;
+      chaîne avant 1998 non fermée (manque 196-284 D, textes 1991-1995 à lire) ; anomalie 2020-01-01 (échelon 2
+      1 306 contre échelon 5 1 420) ;
     - inspection : sort de l'inspecteur principal de la vie scolaire après 2017 (valeurs ≥ 2019 incohérentes avec la
       chaîne) ; concordance D. gouv. 2017-348 ; rang « expert » 1 658 D ; pages à confirmer à l'image (D. 2000-1198,
       2005-3212, 2007-1664, 2008-4099, 2010-525) ; catalogue : D. 2002-2850 en p. 2581, non 2580 ;

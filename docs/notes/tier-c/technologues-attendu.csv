@@ -1,0 +1,25 @@
+parametre_cible,grade,date_effet,montant_D_mois,nature,texte,jort,statut,remarque
+indemnite_pedagogie_encadrement_technologique (= ISM actuel du modele),professeur_technologue,2011-05-01,+80 (majoration; attendu 1504 si base modele 1424),majoration cumulative,D. 2011-3327 du 27/10/2011 art.1,JORT 85 du 8/11/2011 p.2469-2470 (table p.2470),etabli (texte) / probable (cumul aval),absent du modele; tous les crans 2019-2025 en decoulent (+80)
+indemnite_pedagogie_encadrement_technologique,maitre_technologue,2011-05-01,+75 (attendu 1372 sur base 1297),majoration cumulative,D. 2011-3327,idem,idem,+75 sur tous les crans aval
+indemnite_pedagogie_encadrement_technologique,technologue,2011-05-01,+69 (attendu 1233 sur base 1164),majoration cumulative,D. 2011-3327,idem,idem,+69 sur tous les crans aval
+indemnite_specifique (NOUVEAU parametre; absent du modele),professeur_technologue,2001-11-01,183,absolu,D. 2001-2591 art.2,JORT 92 du 16/11/2001 p.3944,etabli (OCR),
+indemnite_specifique,maitre_technologue,2001-11-01,166,absolu,D. 2001-2591 art.2,idem,etabli (OCR),
+indemnite_specifique,technologue,2001-11-01,140,absolu,D. 2001-2591 art.2,idem,etabli (OCR),
+indemnite_specifique,professeur_technologue,2009-01-01,209,absolu,D. 2009-911 art.1,JORT 29 du 10/4/2009 p.1020,etabli,chaine 2002-2008 non lue (D. 2002-1358 ... 2008-4095)
+indemnite_specifique,maitre_technologue,2009-01-01,186,absolu,D. 2009-911,idem,etabli,
+indemnite_specifique,technologue,2009-01-01,156,absolu,D. 2009-911,idem,probable (valeur reprise de d2007-267-b-notes.md; ligne non relue au PDF),
+indemnite_specifique,professeur_technologue,2010-01-01,236,absolu,D. 2009-911,idem,etabli,
+indemnite_specifique,maitre_technologue,2010-01-01,206,absolu,D. 2009-911,idem,etabli,
+indemnite_specifique,technologue,2010-01-01,173,absolu,D. 2009-911,idem,probable,
+indemnite_specifique,professeur_technologue,2011-01-01,263,absolu,D. 2009-911,idem,etabli,
+indemnite_specifique,maitre_technologue,2011-01-01,226,absolu,D. 2009-911,idem,etabli,
+indemnite_specifique,technologue,2011-01-01,190,absolu,D. 2009-911,idem,probable,
+indemnite_specifique,professeur_technologue,2012-12-01,493 (263+230),majoration,D. 2013-1473 art.1,JORT 38 du 10/5/2013 p.1448-1449 (tableau p.1449),etabli (texte) / probable (lecture en tranches cumulees),230 en ligne 1
+indemnite_specifique,maitre_technologue,2012-12-01,406 (226+180),majoration,D. 2013-1473,idem,idem,
+indemnite_specifique,technologue,2012-12-01,320 (190+130),majoration,D. 2013-1473,idem,idem,
+indemnite_specifique,professeur_technologue,2013-12-01,723 (493+230),majoration,D. 2013-1473,idem,probable (lecture A: tranches cumulees),lecture B (niveaux d'augmentation 230/230/240 non cumules) : 493 puis 493 puis 503
+indemnite_specifique,maitre_technologue,2013-12-01,586 (406+180),majoration,D. 2013-1473,idem,probable,
+indemnite_specifique,technologue,2013-12-01,450 (320+130),majoration,D. 2013-1473,idem,probable,
+indemnite_specifique,professeur_technologue,2014-07-01,963 (723+240),majoration,D. 2013-1473,idem,probable,lecture B : 503
+indemnite_specifique,maitre_technologue,2014-07-01,776 (586+190),majoration,D. 2013-1473,idem,probable,lecture B : 596
+indemnite_specifique,technologue,2014-07-01,590 (450+140),majoration,D. 2013-1473,idem,probable,lecture B : 330

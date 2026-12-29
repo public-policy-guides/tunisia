@@ -1,0 +1,39 @@
+corps,grade,echelon,date,valeur,statut,source
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2017-03-10,1214,indecidable (grade abroge) ; si alias de l'inspecteur principal : probable,D. gouv. 2017-296 art. 16 et 21 (JORT 15 du 21/2/2017 p. 796) ; 2017-347 art. 10 et 3 (JORT 20 p. 955-956) ; 2017-348 art. 5 (p. 959) : aucune ligne pour ce grade
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2017-04-01,1264,idem (alias principal),lecture (i) des lots 24-25 : cran 2016-1 art. 3
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2018-04-01,1314,idem (alias principal),lecture (i) : cran 2016-1 art. 3
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2019-03-01,1404,idem (alias principal),meme chaine que l'inspecteur principal du modele (le modele a 1005 : base 915 + 90)
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2019-07-01,1444,idem (alias principal),absent du modele pour ce grade
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2020-01-01,1494,idem (alias principal),modele : 1095
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2020-08-01,1584,idem (alias principal),modele : 1185
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2022-10-01,1684,idem (alias principal),modele : 1285
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2024-01-01,1784,idem (alias principal),modele : 1385
+inspection_pedagogique,inspecteur_principal_de_la_vie_scolaire,tous,2025-01-01,1884,idem (alias principal),modele : 1485
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2017-01-01,1718,probable (lecture (i)),D. gouv. 2017-296 art. 2-4 et 17 (creation ; promotion exceptionnelle des IG au 1/1/2017) ; 2017-347 art. 3 : 1658 = 1408+250 (JORT 20 p. 955) ; 2017-348 art. 1 : echelons 1-16 = niveaux 10-25 (p. 957) ; +60 cran 2017-01-01
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2017-04-01,1768,probable (lecture (i)),+50 (2016-1 art. 3)
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2018-04-01,1818,probable (lecture (i)),+50 (2016-1 art. 3)
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2019-03-01,1908,probable (lecture (i)),= IG du modele (1658) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2019-07-01,1948,probable (lecture (i)),= IG (1698) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2020-01-01,1998,probable (lecture (i)),= IG (1748) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2020-08-01,2088,probable (lecture (i)),= IG (1838) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2022-10-01,2188,probable (lecture (i)),= IG (1938) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2024-01-01,2288,probable (lecture (i)),= IG (2038) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2025-01-01,2388,probable (lecture (i)),= IG (2138) + 250
+inspection_pedagogique,inspecteur_general_expert_en_education (grade a creer),1-16,2017-03-10,1658,probable (lecture (ii) : le bareme remplace tout),D. gouv. 2017-347 art. 3 (JORT 20 p. 955) ; sans relevement ulterieur
+conseillers_services_publics,conseiller_des_services_publics,1,2014-04-01,0,indecidable (lecture litterale de D. 2014-61 art. 1 : echelon 1 non liste),D. 2014-61 art. 1-2 (JORT 7 du 24/1/2014 p. 201 ; AR : meme liste 2-5) ; D. gouv. 2017-813 art. 1 (JORT 54 p. 2351) idem
+conseillers_services_publics,conseiller_des_services_publics,1,2014-04-01,806,probable (omission de redaction : le statut garde 25 echelons de niveaux 1-25),D. 98-1622 art. 7 (nouveau) et 98-1623 art. 1 (JORT 67 du 21/8/1998 p. 1778) ; echelon 1 = valeur des echelons 2-5
+conseillers_services_publics,conseiller_des_services_publics,1,2015-01-01,856,probable (idem),chaine des echelons 2-5 du modele
+conseillers_services_publics,conseiller_des_services_publics,1,2016-01-01,916,probable (idem),idem
+conseillers_services_publics,conseiller_des_services_publics,1,2016-07-01,966,probable (idem),D. gouv. 2017-813 : 966 (cliche au 1/7/2016)
+conseillers_services_publics,conseiller_des_services_publics,1,2017-01-01,1026,probable (idem),idem
+conseillers_services_publics,conseiller_des_services_publics,1,2017-04-01,1076,probable (idem),idem
+conseillers_services_publics,conseiller_des_services_publics,1,2018-04-01,1126,probable (idem),idem
+conseillers_services_publics,conseiller_des_services_publics,1,2019-03-01,1216,probable (idem),idem ; au-dela : meme chaine que l'echelon 2 (le modele differe entre echelons 2 et 5 en 2020 : a relire)
+conseillers_services_publics,conseiller_des_services_publics,1-5,1990-07-01,54,etabli (lu a l'image) - MAJORATION et non niveau,D. 90-1000 art. 1 (JORT 42 du 19/6/1990 p. 807)
+conseillers_services_publics,conseiller_des_services_publics,6-9,1990-07-01,62,etabli (image) - majoration,idem
+conseillers_services_publics,conseiller_des_services_publics,10+,1990-07-01,70,etabli (image) - majoration,idem
+conseillers_services_publics,conseiller_des_services_publics,1-5,1991-07-01,81,etabli (image) - majoration ; cumul ou increment : ambigu,idem (le texte dit « majores successivement »)
+conseillers_services_publics,conseiller_des_services_publics,6-9,1991-07-01,93,etabli (image) - majoration ; ambigu,idem
+conseillers_services_publics,conseiller_des_services_publics,10+,1991-07-01,105,etabli (image) - majoration ; ambigu,idem
+conseillers_services_publics,conseiller_des_services_publics,10+,1993-07-01,80,etabli (texte) - majoration,D. 94-4 art. 1 (JORT 4 du 14/1/1994 p. 67) : +80 au 1/7/1993 et +80 au 1/7/1994 (total 160)
+conseillers_services_publics,conseiller_des_services_publics,6-9,1993-07-01,70,etabli (texte) - majoration,idem : +70 et +70 (total 140) ; echelons 1-5 non vises
