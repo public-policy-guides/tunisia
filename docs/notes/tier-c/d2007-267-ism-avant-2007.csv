@@ -1,0 +1,159 @@
+corps,grade,derniere_date_avant,valeur_avant,premiere_date_apres,valeur_apres,dates_apres
+agents_de_conciliation,conciliateur,2004-07-01,452.0,2007-07-01,544.0,2007-07-01 2008-07-01 2009-07-01
+agents_de_conciliation,conciliateur_en_chef,2004-07-01,452.0,2007-07-01,544.0,2007-07-01 2008-07-01 2009-07-01
+agents_de_conciliation,conciliateur_general,2004-07-01,462.0,2007-07-01,554.0,2007-07-01 2008-07-01 2009-07-01
+analystes_techniciens_informatique,analyste,2007-01-01,629.0,2010-01-01,768.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+analystes_techniciens_informatique,analyste_central,2007-01-01,743.0,2010-01-01,903.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+analystes_techniciens_informatique,analyste_en_chef,2007-01-01,847.0,2010-01-01,1029.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+analystes_techniciens_informatique,analyste_general,2007-01-01,951.0,2010-01-01,1155.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+analystes_techniciens_informatique,programmeur,2007-01-01,512.0,2010-01-01,621.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+analystes_techniciens_informatique,technicien_laboratoire_informatique,2007-01-01,407.0,2010-01-01,494.0,2010-01-01 2011-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+architectes_de_l_administration,architecte,2007-01-01,629.0,2010-01-01,768.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+architectes_de_l_administration,architecte_divisionnaire,2007-01-01,659.0,2010-01-01,805.0,2010-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+architectes_de_l_administration,architecte_en_chef,2007-01-01,847.0,2010-01-01,1029.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+architectes_de_l_administration,architecte_general,2007-01-01,951.0,2010-01-01,1155.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+architectes_de_l_administration,architecte_principal,2007-01-01,743.0,2010-01-01,903.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+cadre_commun_medecins_veterinaires,medecin_veterinaire,1999-11-19,515.0,2013-01-01,1254.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+cadre_commun_medecins_veterinaires,medecin_veterinaire_principal,1999-11-19,665.0,2013-01-01,1515.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+cadre_commun_medecins_veterinaires,medecin_veterinaire_specialiste,1999-11-19,695.0,2013-01-01,1545.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+cadre_commun_medecins_veterinaires,medecin_veterinaire_specialiste_principal,1999-11-19,856.0,2013-01-01,1876.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+cadres_techniques_administration,adjoint_technique,1999-04-23,231.0,2020-01-10,727.0,2020-01-10 2020-08-01 2022-10-01 2024-01-01 2025-01-01
+cadres_techniques_administration,agent_technique,1999-04-23,193.75,2020-01-10,649.5,2020-01-10 2020-08-01 2022-10-01 2024-01-01 2025-01-01
+cadres_techniques_administration,technicien,1999-04-23,292.0,2020-01-10,813.0,2020-01-10 2020-08-01 2022-10-01 2024-01-01 2025-01-01
+cadres_techniques_administration,technicien_en_chef,1999-04-23,385.0,2020-01-10,931.0,2020-01-10 2020-08-01 2022-10-01 2024-01-01 2025-01-01
+cadres_techniques_administration,technicien_principal,1999-04-23,338.5,2020-01-10,902.5,2020-01-10 2020-08-01 2022-10-01 2024-01-01 2025-01-01
+conseillers_educatifs,conseiller_educatif,2007-01-01,617.0,2010-01-01,756.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conseillers_educatifs,conseiller_educatif_adjoint,2007-01-01,553.0,2010-01-01,665.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conseillers_educatifs,conseiller_educatif_principal,2007-01-01,733.0,2010-01-01,886.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conseillers_rapporteurs_contentieux_etat,conseiller_rapporteur,2007-01-01,983.0,2010-01-01,1151.0,2010-01-01 2013-01-01 2014-07-01 2015-01-01 2016-01-01 2016-07-01
+conseillers_rapporteurs_contentieux_etat,conseiller_rapporteur_adjoint,2007-01-01,860.0,2010-01-01,1006.0,2010-01-01 2013-01-01 2014-07-01 2015-01-01 2016-01-01 2016-07-01
+conseillers_rapporteurs_contentieux_etat,conseiller_rapporteur_en_chef,2007-01-01,1122.0,2010-01-01,1319.0,2010-01-01 2013-01-01 2014-07-01 2015-01-01 2016-01-01 2016-07-01
+conseillers_rapporteurs_contentieux_etat,conseiller_rapporteur_general,2007-01-01,1257.0,2010-01-01,1483.0,2010-01-01 2013-01-01 2014-07-01 2015-01-01 2016-01-01 2016-07-01
+conservation_de_la_propriete_fonciere,agent_de_constatation_de_la_propriete_fonciere,2007-01-01,327.75,2010-12-31,400.75,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,attache_d_inspection_de_la_propriete_fonciere,2007-01-01,503.5,2010-12-31,612.5,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,controleur_de_la_propriete_fonciere,2007-01-01,402.0,2010-12-31,489.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,inspecteur_central_de_la_propriete_fonciere,2007-01-01,682.5,2010-12-31,821.5,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,inspecteur_de_la_propriete_fonciere,2007-01-01,582.5,2010-12-31,706.5,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,inspecteur_en_chef_de_la_propriete_fonciere,2007-01-01,707.5,2010-12-31,846.5,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,inspecteur_general_de_la_propriete_fonciere,2007-01-01,732.5,2010-12-31,871.5,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+conservation_de_la_propriete_fonciere,prepose_de_la_propriete_fonciere,2007-01-01,292.75,2010-12-31,358.75,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_domaines_etat,controleur_adjoint_domaines_etat,2000-04-14,475.0,2010-12-31,1010.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_domaines_etat,controleur_domaines_etat,2000-04-14,535.0,2010-12-31,1151.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_domaines_etat,controleur_en_chef_domaines_etat,2000-04-14,596.0,2010-12-31,1319.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_domaines_etat,controleur_general_domaines_etat,2000-04-14,652.0,2010-12-31,1483.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_finances,controleur_finances_deuxieme_classe,2000-03-14,535.0,2010-12-31,1151.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_finances,controleur_finances_premiere_classe,2000-03-14,596.0,2010-12-31,1319.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_finances,controleur_finances_troisieme_classe,2000-03-14,475.0,2010-12-31,1010.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_finances,controleur_general_finances,2000-03-14,652.0,2010-12-31,1483.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_services_publics,controleur_adjoint_services_publics,2000-01-18,475.0,2010-12-31,1010.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_services_publics,controleur_en_chef_services_publics,2000-01-18,596.0,2010-12-31,1319.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_services_publics,controleur_general_services_publics,2000-01-18,652.0,2010-12-31,1483.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controle_general_services_publics,controleur_services_publics,2000-01-18,535.0,2010-12-31,1151.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+controleurs_reglements_municipaux,attache_inspection_reglements_municipaux,2006-07-01,464.0,2007-07-01,488.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2011-02-01
+controleurs_reglements_municipaux,controleur_reglements_municipaux,2006-07-01,367.0,2007-07-01,387.0,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2011-02-01
+controleurs_reglements_municipaux,inspecteur_reglements_municipaux,2006-07-01,534.5,2007-07-01,562.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2011-02-01
+controleurs_reglements_municipaux,surveillant_reglements_municipaux,2006-07-01,301.25,2007-07-01,317.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2011-02-01
+delegues_protection_enfance,delegue_adjoint_protection_enfance,2006-09-05,472.0,2007-12-31,527.5,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+delegues_protection_enfance,delegue_protection_enfance_1er_grade,2005-12-23,525.0,2007-12-31,617.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+delegues_protection_enfance,delegue_protection_enfance_2eme_grade,2005-12-23,567.0,2007-12-31,659.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+delegues_protection_enfance,delegue_protection_enfance_3eme_grade,2005-12-23,597.0,2007-12-31,689.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+enseignants_chercheurs_superieur_agricole,assistant_de_l_enseignement_superieur_agricole,2004-05-01,850.5,2007-05-01,971.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_superieur_agricole,maitre_assistant_de_l_enseignement_superieur_agricole,2004-05-01,1045.0,2007-05-01,1185.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_superieur_agricole,maitre_de_conferences_de_l_enseignement_sup_agricole,2004-05-01,1289.0,2007-05-01,1453.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_superieur_agricole,professeur_de_l_enseignement_superieur_agricole,2004-05-01,1598.0,2007-05-01,1796.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_universites,assistant,2004-05-01,850.5,2007-05-01,971.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_universites,maitre_assistant,2004-05-01,1045.0,2007-05-01,1185.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_universites,maitre_de_conferences,2004-05-01,1289.0,2007-05-01,1453.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_chercheurs_universites,professeur_de_l_enseignement_superieur,2004-05-01,1598.0,2007-05-01,1796.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+enseignants_education_physique,professeur_education_physique,2004-05-01,525.0,2007-05-01,617.0,2007-05-01 2010-05-01 2014-07-11 2015-01-01 2016-01-01 2016-07-01
+enseignants_education_physique,professeur_principal_education_physique,2004-05-01,631.5,2007-05-01,733.0,2007-05-01 2010-05-01 2014-07-11 2015-01-01 2016-01-01 2016-07-01
+enseignants_technologues,maitre_technologue,2007-01-01,1131.0,2010-01-01,1297.0,2010-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+enseignants_technologues,professeur_technologue,2007-01-01,1251.0,2010-01-01,1424.0,2010-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+enseignants_technologues,technologue,2007-01-01,1006.0,2010-01-01,1164.0,2010-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+enseignement_jeunesse_enfance,animateur,2004-12-31,356.0,2007-12-31,419.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+enseignement_jeunesse_enfance,animateur_d_application,2004-12-31,428.5,2007-12-31,503.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+geologues,geologue,2007-01-01,629.0,2010-01-01,768.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+geologues,geologue_adjoint,2007-01-01,512.0,2010-01-01,621.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+geologues,geologue_divisionnaire,2007-01-01,659.0,2010-01-01,805.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+geologues,geologue_en_chef,2007-01-01,847.0,2010-01-01,1029.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+geologues,geologue_general,2007-01-01,951.0,2010-01-01,1155.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+geologues,geologue_principal,2007-01-01,743.0,2010-01-01,903.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+greffe_tribunal_administratif,administrateur_conseiller_du_greffe,2006-07-01,634.5,2007-07-01,665.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffe_tribunal_administratif,administrateur_du_greffe,2006-07-01,542.5,2007-07-01,570.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffe_tribunal_administratif,administrateur_en_chef_du_greffe,2007-01-01,685.5,2010-01-01,882.5,2010-01-01 2012-07-01 2013-01-01 2014-01-01 2015-01-01 2016-01-01
+greffe_tribunal_administratif,administrateur_general_du_greffe,2007-01-01,705.5,2010-01-01,931.5,2010-01-01 2012-07-01 2013-01-01 2014-01-01 2015-01-01 2016-01-01
+greffe_tribunal_administratif,greffier,2006-07-01,385.0,2007-07-01,405.0,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffe_tribunal_administratif,greffier_adjoint,2006-07-01,294.25,2007-07-01,310.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffe_tribunal_administratif,greffier_principal,2006-07-01,477.0,2007-07-01,501.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffe_tribunal_administratif,huissier_du_tribunal,2006-07-01,266.25,2007-07-01,280.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,administrateur_conseiller_greffe_cour_comptes,2006-07-01,634.5,2007-07-01,665.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,administrateur_en_chef_greffe_cour_comptes,2006-07-01,654.5,2007-07-01,685.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,administrateur_general_greffe_cour_comptes,2006-07-01,674.5,2007-07-01,705.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,administrateur_greffe_cour_comptes,2006-07-01,542.5,2007-07-01,570.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,greffier_adjoint_cour_comptes,2006-07-01,294.25,2007-07-01,310.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,greffier_cour_comptes,2006-07-01,385.0,2007-07-01,405.0,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,greffier_principal_cour_comptes,2006-07-01,477.0,2007-07-01,501.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_cour_des_comptes,huissier_cour_comptes,2006-07-01,266.25,2007-07-01,280.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,administrateur_conseiller_greffe_juridiction,2006-07-01,634.5,2007-07-01,665.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,administrateur_en_chef_greffe_juridiction,2006-07-01,654.5,2007-07-01,685.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,administrateur_general_greffe_juridiction,2006-07-01,674.5,2007-07-01,705.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,administrateur_greffe_juridiction,2006-07-01,542.5,2007-07-01,570.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,greffier_adjoint_juridiction,2006-07-01,294.25,2007-07-01,310.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,greffier_juridiction,2006-07-01,385.0,2007-07-01,405.0,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,greffier_principal_juridiction,2006-07-01,477.0,2007-07-01,501.5,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+greffes_juridictions_ordre_judiciaire,huissier_juridictions,2006-07-01,266.25,2007-07-01,280.75,2007-07-01 2008-07-01 2009-07-01 2010-07-01 2012-07-01 2013-01-01
+infirmiers_de_la_sante_publique,auxiliaire_de_la_sante_publique,2004-07-01,270.5,2007-07-01,319.0,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+infirmiers_de_la_sante_publique,infirmier_de_la_sante_publique,2004-07-01,324.0,2007-07-01,383.0,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+infirmiers_de_la_sante_publique,infirmier_major_de_la_sante_publique,2004-07-01,445.0,2007-07-01,527.5,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+ingenieurs_des_administrations_publiques,ingenieur_des_travaux,2007-01-01,629.0,2010-01-01,768.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+ingenieurs_des_administrations_publiques,ingenieur_en_chef,2007-01-01,926.0,2010-01-01,1123.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+ingenieurs_des_administrations_publiques,ingenieur_general,2007-01-01,1055.0,2010-01-01,1281.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+ingenieurs_des_administrations_publiques,ingenieur_principal,2007-01-01,798.0,2010-01-01,966.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+inspecteurs_medicaux,inspecteur_divisionnaire_de_la_sante_publique,2004-05-01,1729.5,2007-05-01,1894.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+inspecteurs_medicaux,inspecteur_general_de_la_sante_publique,2004-05-01,1943.5,2007-05-01,2132.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+inspecteurs_medicaux,inspecteur_regional_de_la_sante_publique,2004-05-01,1400.0,2007-05-01,1545.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+maitres_auxiliaires_education,maitre_auxiliaire_de_la_categorie_a,2006-05-01,396.0,2007-05-01,427.0,2007-05-01 2008-05-01 2009-05-01 2010-05-01 2012-05-01 2013-01-01
+maitres_auxiliaires_education,maitre_auxiliaire_de_la_categorie_b,2006-05-01,323.0,2007-05-01,348.5,2007-05-01 2008-05-01 2009-05-01 2010-05-01 2012-05-01 2013-01-01
+maitres_auxiliaires_education,maitre_auxiliaire_de_la_categorie_c,2006-05-01,273.0,2007-05-01,294.0,2007-05-01 2008-05-01 2009-05-01 2010-05-01 2012-05-01 2013-01-01
+maitres_auxiliaires_education,maitre_auxiliaire_de_la_categorie_d,2006-05-01,205.625,2007-05-01,220.125,2007-05-01 2008-05-01 2009-05-01 2010-05-01 2012-05-01 2013-01-01
+medical_hospitalo_sanitaire,medecin_de_la_sante_publique,2004-05-01,1105.5,2007-05-01,1241.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+medical_hospitalo_sanitaire,medecin_major_de_la_sante_publique,2004-05-01,1693.5,2007-05-01,1892.0,2007-05-01 2010-05-01 2011-01-01 2011-08-03 2015-01-01 2016-01-01
+medical_hospitalo_sanitaire,medecin_principal_de_la_sante_publique,2004-05-01,1355.5,2007-05-01,1520.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+medical_hospitalo_sanitaire,medecin_specialiste_de_la_sante_publique,2004-05-01,1355.5,2007-05-01,1520.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+medical_hospitalo_sanitaire,medecin_specialiste_principal_de_la_sante_publique,2004-05-01,1668.5,2007-05-01,1867.0,2007-05-01 2010-05-01 2011-01-01 2015-01-01 2016-01-01 2016-07-01
+personnels_civils_enseignement_superieur_militaire,maitre_assistant_enseignement_superieur_militaire,2004-05-01,1045.0,2007-05-01,1185.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+personnels_civils_enseignement_superieur_militaire,maitre_conferences_enseignement_superieur_militaire,2004-05-01,1289.0,2007-05-01,1453.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+personnels_civils_enseignement_superieur_militaire,professeur_enseignement_superieur_militaire,2004-05-01,1598.0,2007-05-01,1796.5,2007-05-01 2010-05-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+pharmaciens_de_la_sante_publique,pharmacien_biologiste_de_la_sante_publique,1999-10-22,545.0,2013-01-01,1365.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+pharmaciens_de_la_sante_publique,pharmacien_biologiste_major_de_la_sante_publique,1999-10-22,875.0,2013-01-01,2046.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+pharmaciens_de_la_sante_publique,pharmacien_biologiste_principal_de_la_sante_publique,1999-10-22,676.0,2013-01-01,1658.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+pharmaciens_de_la_sante_publique,pharmacien_de_la_sante_publique,1999-10-22,385.0,2013-01-01,1097.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+pharmaciens_de_la_sante_publique,pharmacien_major_de_la_sante_publique,1999-10-22,676.0,2013-01-01,1658.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+pharmaciens_de_la_sante_publique,pharmacien_principal_de_la_sante_publique,1999-10-22,515.0,2013-01-01,1335.0,2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+professeur_hors_classe_jeunesse_sports,professeur_hors_classe_jeunesse_sports,2004-05-01,575.0,2007-05-01,667.0,2007-05-01 2010-05-01 2014-07-11 2015-01-01 2016-01-01 2016-07-01
+professeur_hors_classe_jeunesse_sports,professeur_principal_hors_classe_jeunesse_sports,2004-05-01,706.5,2007-05-01,808.0,2007-05-01 2010-05-01 2014-07-11 2015-01-01 2016-01-01 2016-07-01
+professeur_principal_jeunesse_sports,professeur_principal_jeunesse_sports,2004-05-01,631.5,2007-05-01,733.0,2007-05-01 2010-05-01 2014-07-11 2015-01-01 2016-01-01 2016-07-01
+psychologues_administrations_publiques,psychologue,2004-12-31,499.0,2007-12-31,586.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+psychologues_administrations_publiques,psychologue_en_chef,2004-12-31,673.0,2007-12-31,770.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+psychologues_administrations_publiques,psychologue_general,2004-12-31,707.5,2007-12-31,809.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+psychologues_administrations_publiques,psychologue_principal,2004-12-31,601.0,2007-12-31,698.0,2007-12-31 2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+redacteurs_actes_conservation_fonciere,redacteur_actes_cpf,2007-01-01,604.0,2010-12-31,743.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+redacteurs_actes_conservation_fonciere,redacteur_adjoint_actes_cpf,2007-01-01,526.0,2010-12-31,650.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+redacteurs_actes_conservation_fonciere,redacteur_en_chef_actes_cpf,2007-01-01,644.0,2010-12-31,783.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+redacteurs_actes_conservation_fonciere,redacteur_general_actes_cpf,2007-01-01,664.0,2010-12-31,803.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+redacteurs_actes_conservation_fonciere,redacteur_principal_actes_cpf,2007-01-01,624.0,2010-12-31,763.0,2010-12-31 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+service_social_administrations_publiques,administrateur_conseiller_du_service_social,1999-11-05,144.0,2010-07-01,368.0,2010-07-01 2013-01-01
+service_social_administrations_publiques,administrateur_du_service_social,1999-11-05,126.5,2010-07-01,326.5,2010-07-01 2013-01-01
+service_social_administrations_publiques,administrateur_en_chef_du_service_social,1999-11-05,144.0,2010-07-01,397.0,2010-07-01 2013-01-01
+service_social_administrations_publiques,administrateur_general_du_service_social,1999-11-05,144.0,2010-07-01,426.0,2010-07-01 2013-01-01
+service_social_administrations_publiques,animatrice_sociale,1999-11-05,85.75,2010-07-01,206.5,2010-07-01 2013-01-01 2014-04-01 2015-01-01 2016-01-01 2016-07-01
+service_social_administrations_publiques,assistant_social,1999-11-05,90.0,2010-07-01,232.0,2010-07-01 2013-01-01
+service_social_administrations_publiques,assistant_social_principal,1999-11-05,111.5,2010-07-01,285.5,2010-07-01 2013-01-01
+techniciens_superieurs_de_la_sante_publique,technicien_superieur_de_la_sante_publique,2004-07-01,400.0,2007-07-01,472.5,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+techniciens_superieurs_de_la_sante_publique,technicien_superieur_major_de_la_sante_publique,2004-07-01,530.5,2007-07-01,622.5,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+techniciens_superieurs_de_la_sante_publique,technicien_superieur_principal_de_la_sante_publique,2004-07-01,445.0,2007-07-01,527.5,2007-07-01 2010-07-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01
+urbanistes_de_l_administration,urbaniste,2007-01-01,629.0,2010-01-01,768.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+urbanistes_de_l_administration,urbaniste_divisionnaire,2007-01-01,659.0,2010-01-01,805.0,2010-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01 2017-04-01
+urbanistes_de_l_administration,urbaniste_en_chef,2007-01-01,847.0,2010-01-01,1029.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+urbanistes_de_l_administration,urbaniste_general,2007-01-01,951.0,2010-01-01,1155.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
+urbanistes_de_l_administration,urbaniste_principal,2007-01-01,743.0,2010-01-01,903.0,2010-01-01 2013-01-01 2015-01-01 2016-01-01 2016-07-01 2017-01-01
