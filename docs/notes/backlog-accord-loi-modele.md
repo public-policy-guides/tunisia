@@ -78,7 +78,7 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
 
 Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
 
-- Lots 13 à 20, D. 2016-1, 2019-209, 2019-1133, 2020-767, 2022-797 : crans cumulés entre eux et avec les
+- Lots 13 à 23, D. gouv. 2015-462, D. 2016-1, 2019-209, 2019-1133, 2020-767, 2022-797 : crans cumulés entre eux et avec les
   majorations propres des corps (« lecture cumulative », probable). Non confirmée par une grille indépendante
   (recherche du 29/12, `tier-c/lot20-verification.md`). Confirmerait : grille ministérielle ou syndicale, bulletin
   de paie type ou simulateur donnant l'ISM seule après 2018. Essai de relock de deploy (29/12, 0.201.35 → 0.201.45) :
@@ -700,9 +700,27 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       A1 des 3 professeurs (les `traitement_de_base` l'étaient déjà) ; « maître » intégré par D. gouv. 2015-520
       art. 4 : séries arrêtées au 2015-09-01 (jour probable).
     - Jeunesse et sports : D. gouv. 2019-956/957 sans montant ; crans 2016-2018 toujours indécidables.
+  - [x] **Lot 23 FAIT (29/12)** : openfisca-tunisia #633 (0.201.48). D. gouv. 2015-462 du 24/6/2015 (« au titre de
+    2014 », JORT 51 du 26/6/2015, arabe seul ; art. 1 p. 1625 : +50 D à compter du 1/1/2015 ; liste fermée de 41
+    indemnités p. 1626-1627, mêmes libellés que 2016-1 ; art. 2 p. 1627 : non-cumul limité aux technologies de la
+    communication). 304 fichiers ISM, 60 corps, 75 591 couples relus sans écart ; 2 grades « classe exceptionnelle »
+    du secondaire à 833/977 (D. gouv. 2017-990, JORT 73 p. 3114). Contrôle grille indépendante : 0/3, aucune
+    contradiction → mention « non confirmée ». Notes : `docs/notes/tier-c/lot23-notes.md`, `lot23-resultats.csv`
+    (3 597 lignes), `lot23-verification.md`, `lot23-modeliste.md`. Guide corrigé (date d'effet) : tunisia #148.
+  - [ ] Reports du lot 23 :
+    - **lot 23 bis** (roadmap, 29/12, règle du lot 20) : échelons 21-25 des grades hors classe, principal hors
+      classe, secondaire émérite et échelons 17-25 du professeur principal émérite (valeurs depuis le 2015-09-04,
+      hors CSV, non relevés) ;
+    - `conseillers_services_publics` (exclu au lot 20, applicable ici) à relire avec D. 2017-813 (966/1 220/1 396 D,
+      grades absents du modèle) ; D. 2015-2720 à lire ;
+    - 201 lignes « à instruire » : barèmes 2017 des animateurs culturels, de l'inspection pédagogique, jeunesse et
+      sports (saut de +240 au 2019-03-01) ;
+    - balayage des PDF 2018-2019 citant 2015-462 inachevé ; catalogue : titre « au titre de 2015 » erroné (2014) ;
+      pages de la clé `decret2015-462` (1320-1325 contre 1621-1627 en arabe) à vérifier ;
+    - contrôle : grille p. 26 du recueil Bououni (mars 2015) à lire à l'image ; bulletins de paie de maîtres ou
+      professeurs.
   - [ ] Reports du lot 22 :
-    - **D. gouv. 2015-462** (+50 D au 1/1/2015, ~60 indemnités, JORT 51/2015 p. 1625-1626, arabe ; date explicite)
-      absent de la plupart des dossiers → lot 23 (ampleur proche du lot 20) ; page à caler sur l'imprimé ;
+    - [x] **D. gouv. 2015-462** : traité (lot 23) ;
     - jeunesse et sports : un ajustement par crans 2016-1 existe mais n'est pas unique ; alerte sur les corps du
       primaire des lots 20-21 si ce schéma (valeur 2019 fixée en bloc) valait aussi pour eux ;
     - D. 2019-209 (relevés A3) à relire ; base 2011 et tranche du 1/7/2012 du service social ; maître de l'éducation
