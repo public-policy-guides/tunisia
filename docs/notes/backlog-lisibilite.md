@@ -15,6 +15,12 @@ le réécrire par `uv run ppg-check-layout --lock` après correction).
 
 - [ ] C2 (16 rafales de petites sections, surtout dans l'édition arabe) : regrouper, en gardant les ancres citées.
 - [ ] B1 de `site/fr/entreprises_publiques/_transports.qmd` (ouverture et vue d'ensemble à 0,41, seuil 0,40).
-- [ ] Intertitres arabes du lot 2 à faire relire par un arabisant.
+- [ ] Intertitres arabes du lot 2 à faire relire par les relecteurs arabophones (Q224, roadmap 29/12) :
+  `site/ar/caisses/_statut_cadre.qmd` (`sec-caisses-tutelle-1961`, `-1997`),
+  `site/ar/compensation/_produits_base.qmd` (`sec-compensation-pb-trois-elements`, `-1967-1975`),
+  `site/ar/fiscalite/_impot_revenu.qmd` (`sec-irpp-foncier-poids-protectorat`, `-apres-1956`, `sec-irpp-calcul-chaine`,
+  `-formules`), `site/ar/fiscalite/_patrimoine_immobilier.qmd` (`sec-pi-antecedents-avant-1885`, `-1885`, `-1956`),
+  `site/ar/retraites/_secteur_public.qmd` (`sec-cnrps-ouverture-1959`, `sec-cnrps-calcul-1959`) ; liste à puces du
+  D. 85-1025 dans `site/ar/remunerations_publiques/_regime_conventionnel.qmd`.
 - [ ] Restent au cliquet : C1 141, B3 120, C3 68, B1 43, C6 12, A1 8 (options `parties_mono_volume: aplatir`),
   C4 6 : à traiter par l'architecte (mode réorganisation) puis le rédacteur, par volume.
