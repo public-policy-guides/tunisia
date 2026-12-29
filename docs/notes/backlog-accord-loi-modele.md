@@ -706,11 +706,14 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     communication). 304 fichiers ISM, 60 corps, 75 591 couples relus sans écart ; 2 grades « classe exceptionnelle »
     du secondaire à 833/977 (D. gouv. 2017-990, JORT 73 p. 3114). Contrôle grille indépendante : 0/3, aucune
     contradiction → mention « non confirmée ». Notes : `docs/notes/tier-c/lot23-notes.md`, `lot23-resultats.csv`
-    (3 597 lignes), `lot23-verification.md`, `lot23-modeliste.md`. Guide corrigé (date d'effet) : tunisia #148.
+    (3 597 lignes), `lot23-verification.md`, `lot23-modeliste.md`. Guide corrigé (date d'effet) : tunisia #148 (fusionnée, golden recapturé).
   - [ ] Reports du lot 23 :
-    - **lot 23 bis** (roadmap, 29/12, règle du lot 20) : échelons 21-25 des grades hors classe, principal hors
-      classe, secondaire émérite et échelons 17-25 du professeur principal émérite (valeurs depuis le 2015-09-04,
-      hors CSV, non relevés) ;
+    - [x] **lot 23 bis FAIT (29/12)** : openfisca-tunisia #634 (0.201.49) : échelons 21-25 (hors classe, principal
+      hors classe, secondaire émérite) et 17-25 (principal émérite) de `enseignants_lycees`, créés par D. gouv.
+      2015-1165 (ISM de D. gouv. 2015-1164, JORT 71 du 4/9/2015), relevés de +50 D aux 9 dates (216 valeurs,
+      alignées sur l'échelon 1) ; contrôle indépendant : rien trouvé, aucune contradiction. Notes :
+      `lot23b-notes.md`, `lot23b-resultats.csv`, `lot23b-modeliste.md`. Reports : D. 2000-948 à lire par OCR
+      (échelons des hors classe avant 2015) ; circulaire d'effet de 2015-1164/1165 (publication retenue) ;
     - `conseillers_services_publics` (exclu au lot 20, applicable ici) à relire avec D. 2017-813 (966/1 220/1 396 D,
       grades absents du modèle) ; D. 2015-2720 à lire ;
     - 201 lignes « à instruire » : barèmes 2017 des animateurs culturels, de l'inspection pédagogique, jeunesse et
