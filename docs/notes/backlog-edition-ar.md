@@ -940,3 +940,8 @@ meaning-date-graphie 0, meaning-date-presence 22 lignes, toutes des faux positif
   - sous-catégories « A2 / أ 2 ».
 - [ ] Doubles noms de mois orientaux ramenés au nom tunisien du JORT : choix de cohérence, réversible, signalé
   à roadmap.
+
+## Glossaire : statuts contre issues (signalé par roadmap, 29/12)
+- [ ] 3 termes « valide » dans `glossaire.yml` alors que les issues tunisia #7-#10 restent ouvertes ; deux formes
+  divergent (n° 19 et 25 de `~/rendus-brouillons/relecture-ar/tunisie.md`). À aligner au prochain passage du
+  terminologue (non prioritaire).

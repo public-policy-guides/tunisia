@@ -1,0 +1,42 @@
+# Lot 25r — reprise des reports du lot 25 (juriste, lecture seule)
+
+Budget 50 min atteint après les points 1 et 2. **Points 3 (animateurs) et 4 (J&S) : non traités** (voir Reports).
+Modèle lu : origin/master (contient déjà le lot 25). Catalogue : `tunisia-data/data/derived/jort-catalogue.sqlite` (le `jort_cache.db` du dépôt PDF fait 0 octet ; `pages` y est vide). Outils : pdftotext par page, décodeur `dec.py` (1999-2004), OCR tesseract fra (1 page, 1 fil) pour D. 90-1000 + lecture de l'image recadrée.
+Convention de page vérifiée sur les sommaires : la ligne « Page N » termine sa page (JORT 2005 n° 100, 2007 n° 56, 2009 n° 3, 2010 n° 25, 2017 n° 15 et 20). **« À l'image » : pour les 5 pages du point 1, j'ai lu la couche texte page par page (pied de page inclus), pas l'image** ; seule l'image du D. 90-1000 a été regardée.
+
+## 1. Inspection pédagogique
+
+**1a. Inspecteur principal de la vie scolaire (IPVS) après 2017.** Établi : le grade disparaît.
+- Il existait au statut D. 2001-2348 art. 1-2 (A1, 22 échelons ; promotion parmi les inspecteurs principaux des écoles préparatoires, art. 10 ; JORT 81 du 9/10/2001).
+- D. gouv. 2017-296 du 13/2/2017 (statut, JORT 15 du 21/2/2017) : art. 2 liste 4 grades, sans IPVS ; art. 16 (p. 796, intégration au 1/7/2016) : 3 lignes (IG de l'éducation issus de principal → IG ; principal → principal ; inspecteur → inspecteur), **aucune ligne IPVS** ; art. 21 abroge les dispositions relatives aux IPVS. Même silence dans 2017-297 (primaires), 2017-347 art. 10 (p. 956) et 2017-348 art. 5 (p. 959). Le barème 2017-347 art. 3 (p. 955) n'a que 4 rangs.
+- **Non trouvé** : aucun texte de reclassement des IPVS en poste (ni le catalogue, ni les sommaires JORT 15 et 20/2017). Leur sort réel est indécidable.
+- Modèle ≥ 2019 incohérent : IPVS = 1005 / 1095 / 1185 / 1285 / 1385 / 1485 (2019-03-01 … 2025-01-01, base 915 + 90) ; aucune ligne 2017-03-10, 2017-04-01, 2018-04-01, 2019-07-01 ; dernière valeur de la chaîne = 1214 (2017-01-01). L'inspecteur principal du modèle donne 1214 → 1264 → 1314 → 1404 → 1444 → 1494 → 1584 → 1684 → 1784 → 1884. Écart 399 D en 2019.
+- Décision : aucune lecture ne produit 1005. Deux options : (i) clore la chaîne IPVS au 2017-03-10 (grade abrogé) ; (ii) la prolonger comme alias de l'inspecteur principal (même catégorie A1, mêmes tranches depuis 2001 : tous les paliers 2002-2017 sont identiques à ceux des principaux). **Recommandé : (ii), « probable »**, car le modèle sert des carrières, et sa valeur 1005 est fausse de toute façon. Valeurs dans `attendu.csv`.
+
+**1b. Concordance D. gouv. 2017-348** (JORT 20 du 10/3/2017, titre p. 956, art. 1 tableaux p. 957-958, art. 3 p. 958, art. 5 p. 959) : établi. Niveaux de rémunération : inspecteur général-expert échelons 1-16 → niveaux 10-25 ; inspecteur général 1-16 → 10-25 ; inspecteur principal 1-22 → 4-25 ; inspecteur 1-25 → 1-25. Pas de ligne IPVS. (Les pages 954-959 sont celles du JORT français ; le lot 25a citait les pages arabes 778/783.)
+
+**1c. Rang « expert » 1 658 D.** Texte de création : D. gouv. 2017-296 art. 2-4 (grade « inspecteur général-expert en éducation », A1, 16 échelons ; JORT 15, p. 789) ; promotion exceptionnelle au 1/1/2017 des inspecteurs généraux au grade supérieur (art. 17, p. 796) ; rémunération : 2017-347 art. 3 (1 658 D ; 1 408 pour l'IG ; 1 154 ; 989), art. 7 (prime de rendement 1 600/0) ; concordance 2017-348 art. 1. Même rang « émérite » au primaire (2017-349 : 1 658, p. 959-960). Établi pour la création et le chiffre 1 658 ; **valeurs ultérieures : probables** (lecture (i) : 1 658 + 60 + 50 + 50, puis les crans de l'IG ; = IG + 250 à toute date). Lecture (ii) : 1 658 constant. Grade à créer dans le modèle (16 échelons).
+Remarque : le « IG » du modèle correspond au nouvel IG (1 408), cohérent avec la chaîne ; les anciens IG sont promus experts au 1/1/2017 (art. 17), c'est une affaire de carrière, pas de barème.
+
+**1d. Pages (couche texte, pied de page lu)** — confirmées :
+D. 2000-1198 : titre p. 1432, art. 1 et tableau (52/45/38) p. 1433 (JORT 47 du 13/6/2000) ; D. 2005-3212 : titre p. 3582, art. 2 et tableau (50/43,5/40) **p. 3583** (JORT 100) ; D. 2007-1664 : titre/visas p. 2352, art. 1 et tableau (50/43,5/37,5) **p. 2353** (JORT 56 du 13/7/2007) ; D. 2008-4099 : titre, art. 1 et art. 2 (75/65/60) tous **p. 130** (JORT 3 du 9/1/2009) ; D. 2010-525 : tableau (76/66/61) **p. 840** (JORT 25). Catalogue : **D. 2002-2850 est en p. 2581** (sommaire 2581 ; décret entier entre « Page 2580 » et « Page 2581 ») ; le catalogue (2580) est faux d'une unité sur ce fascicule.
+
+## 2. Conseillers des services publics
+
+**2a. Échelon 1 après le 1/4/2014.** Établi : D. 2014-61 (JORT 7 du 24/1/2014, art. 1 p. 201 ; effet 1/4/2014, art. 2) liste trois groupes : 10e et plus (1 236), 6e-9e (1 060), **2e à 5e (806)** — le texte arabe dit de même (الدرجات 2 و3 و4 و5). L'échelon 1 n'est plus listé (il l'était : « 1er à 5e » dans D. 84-1267 mod. 88-1833 et D. 90-1000/94-4/2000-1198). D. gouv. 2017-813 art. 1 (JORT 54 du 7/7/2017, p. 2351) : même liste (2e-5e : 966). Le statut garde pourtant 25 échelons, niveaux 1-25 (D. 98-1622 art. 7 nouveau, 98-1623 art. 1, JORT 67 du 21/8/1998 p. 1778) ; D. 2017-812 art. 3 (p. 2349) reclasse +2 échelons en 2017. Aucun texte ne dit que l'échelon 1 perd l'indemnité ni qu'il la garde. **Deux lectures** : littérale (0 D) ou omission (valeur des échelons 2-5). **Indécidable par le texte ; recommandé : omission, « probable »** (rien ne supprime l'indemnité, le statut garde l'échelon 1). Dans les deux cas, le modèle (806 maintenu à l'infini) est faux. Voir `attendu.csv`. Au passage : à 2020-01-01 le modèle donne 1 306 (échelon 2) mais 1 420 (échelon 5) pour le même groupe : à relire.
+
+**2b. Chaîne avant 1998 : toujours non fermée.** Établi (lu à l'image, D. 90-1000 art. 1, JORT 42 du 19/6/1990 p. 807 — l'OCR de la page PDF 3 + recadrage) : majorations « successives » à 1/7/1990 et 1/7/1991 : 54 / 81 (échelons 1-5), 62 / 93 (6-9), 70 / 105 (10+) ; **pas de colonne 1992**. Cumul ou incrément : ambigu (81 = 1,5 × 54, etc. plaide pour un cumul). Établi (texte) : D. 94-4 (JORT 4 du 14/1/1994, p. 67) : +80 au 1/7/1993 et +80 au 1/7/1994 (total 160) pour le 10e échelon et plus ; +70/+70 (total 140) pour 6e-9e ; échelons 1-5 non visés. D. 96-1991 (JORT 88, p. 2195) : total 1996-98 = 150 / 130 / 110 (10+, 6-9, 1-5) = tranches 1996 + 1997 + 1998 (50/43/36 ; 50/43/36 ; 50/44/38 : 98-1290).
+Test de fermeture (niveaux 1988 OCR : 115/105/95, D. 88-1833) : somme des textes lus 1988-1998 = 10+ : 115+105(ou 135)+160+150 = 530 (ou 560) contre 802 dérivé de 2014-61 ; 6-9 : 468 (530) contre 726 ; 1-5 : 286 (340) contre 570. **Il manque 196 à 284 D selon la lecture** : un ou plusieurs textes 1991-1996 (catalogue : aucun décret conseillers des services publics entre 94-4 et 96-1991, ni entre 90-1000 et 94-4) ou un rebasage en 1997-98 (grille D. 97-1832) ; ou les montants 1988 de l'OCR sont faux, ou D. 2014-61 relève le niveau de 2013. **Les niveaux 1998-2013 du modèle restent « probables » ; la chaîne avant 1998 reste « non trouvée ».** D. 97-2131 (JORT 93, p. 2083) ne concerne que la prime de rendement : sans effet.
+
+## 3. Animateurs / 4. J&S — non traités (budget)
+Rappel des notes 25b : +35 de 2013 des animateurs culturels sans texte propre (D. 2012-2986/2987/2963 en modèles) ; échelons 21-25 des hors classe = échelon 20 (probable) ; D. gouv. 2015-2719 (JORT 2 du 5/1/2016, p. 44-45) sans date d'effet ; ISM distincte J&S après 10/2019 : rien de lu.
+
+## Reports
+- Points 3 et 4 en entier (animateurs : JO 2013 ; échelons 21-25 ; J&S : date d'effet de 2015-2719, arrêtés des postes, sort après 10/2019).
+- Chercher un texte de reclassement des IPVS (JORT 2016-2018, arrêtés du ministre de l'éducation, concours) ; chercher la presse/circulaire de la prime des experts.
+- Conseillers : chercher les textes 1991-1993 et 1995 (JORT 1991-1995, Jo…91/92/95 non lus), D. 91-802, et un éventuel rebasage de 1997-98 ; relire D. 88-1833 art. 4 (OCR) pour confirmer 95/105/115 mensuels.
+- Image : les 5 pages du point 1 sont confirmées par le texte seulement ; image à regarder si exigée.
+- Catalogue : corriger la page de D. 2002-2850 (2581) ; `pages` vide dans la version actuelle.
+## Lacunes
+- Aucun texte de reclassement des IPVS ; aucune source indépendante pour le rang expert (valeurs 2017-2025) ni pour les niveaux conseillers 1998-2013.
+- Pré-1998 : table 1992 absente de D. 90-1000 (une seule colonne 1991) ; interprétation cumul/incrément indécidable.
