@@ -81,7 +81,9 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
 - Lots 13 à 20, D. 2016-1, 2019-209, 2019-1133, 2020-767, 2022-797 : crans cumulés entre eux et avec les
   majorations propres des corps (« lecture cumulative », probable). Non confirmée par une grille indépendante
   (recherche du 29/12, `tier-c/lot20-verification.md`). Confirmerait : grille ministérielle ou syndicale, bulletin
-  de paie type ou simulateur donnant l'ISM seule après 2018.
+  de paie type ou simulateur donnant l'ISM seule après 2018. Essai de relock de deploy (29/12, 0.201.35 → 0.201.45) :
+  0 écart sur 1 053 montants de cas types et sur les 8 agrégats, les ISM ne nourrissant ni les uns ni les autres ;
+  le lab ne peut donc pas juger cette lecture. Piste : un cas type « agent public » lisant les ISM (à proposer).
 - Lots 14 et 16, D. 2014-2597 et 2014-2598 : lecture A (hausse datée du 1/1/2014) retenue, le juriste penche
   pour B. Confirmerait : note CNRPS, fiche de paie de 2014, texte arabe.
 - Lot 13 : 315 ISM A1 à « +40 au 1/7/2019, +50 au 1/1/2020 » : convention de date (avec ou sans rappel).
@@ -92,6 +94,10 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
   Confirmerait : circulaire ou texte d'application daté.
 - Lot 19, EPS et jeunesse et sports : baisse 756 → 573 entre 2010 et 2014 laissée (indécidable). Confirmerait :
   texte de 2010-2014 réduisant l'indemnité, ou erreur de saisie avérée du modèle.
+- Lot 21, D. 2014-3774 : tranches « en janvier » datées du 1er janvier ; cumul avec 2016-1 probable. D. gouv.
+  2019-215 : 1 187 / 1 083 lus comme valeurs finales de mars 2019 (2016-1 et 2019-209 inclus). D. gouv. 2018-842 :
+  affectation 977/833 par grade déduite de la hiérarchie (tableau mêlé à l'extraction). Confirmerait : texte
+  arabe relu à l'image, grille du ministère de l'éducation ou de la jeunesse et des sports.
 
 ## Reports
 
@@ -672,21 +678,38 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     (tableau avant/après par corps et par année), `lot20-modeliste-tableau.csv`, `lot20-verification.md` (aucune
     source indépendante trouvée), `lot20-primaire.md` (D. 2015-522 et 2019-215 : grades supérieurs seulement ;
     lecture du primaire confirmée). Feu vert et règle de vérification : roadmap, 28/12.
+  - [x] **Lot 21 FAIT (29/12)** (reports des lots 19 et 20) : openfisca-tunisia #631 (0.201.46), 48 fichiers.
+    Notes : `docs/notes/tier-c/lot21-notes.md`, `lot21-resultats.csv` (335 lignes), `lot21-modeliste.md`.
+    - Primaire : D. 2014-3774 (JORT 85/2014 p. 2795) = paramètre distinct (30/60/90 D en janvier 2015-2017, tous
+      grades, cumul avec 2016-1 probable ; 1er janvier retenu), non branché (aucune formule ne lit les ISM de
+      grade) ; ISM du primaire relibellée « sujétions pédagogiques » (D. 2013-2227) ; maître principal 459,5 en A3 ;
+      maître d'application principal 541,5 ; A1 +100 (et non +90) en 2022-2025 (D. 2022-797 art. 2) ; 4 grades
+      nouveaux (D. gouv. 2015-522 : 693/623 ; 2019-215 : 1 187/1 083, lus comme valeurs finales de mars 2019).
+    - Travailleurs sociaux (6 grades) : D. gouv. 2018-529 (JORT 50/2018 p. 2808), +75 D au 1/1/2018 et au 1/1/2019.
+    - Jeunesse et sports (27 grades) : D. gouv. 2019-958 au 2019-03-01 (et non 2019-11-01), +170/+160 ; bases
+      D. 2014-2438 ; classes exceptionnelles de 2016-153 corrigées par 2018-842 (977/833 au 26/1/2016) ; EPS école
+      primaire 953/883 (et non 713).
+  - [ ] Reports du lot 21 :
+    - `service_social_administrations_publiques` : doublon des travailleurs sociaux depuis D. 2013-304 (art. 32 et
+      35, JORT 7/2013 p. 379-380), sauf l'animatrice sociale ; le cran 2016-1 posé au lot 20 est à reprendre ;
+    - jeunesse et sports : crans 2016-2018 indécidables (total 2019-958 de +260/+240 non décomposable), non posés ;
+      statut D. gouv. 2019-956 et concordance 2019-957 à lire ;
+    - primaire : traitement de base des 4 nouveaux grades (D. gouv. 2015-521, 2019-214) ; sort du grade « maître »
+      après D. gouv. 2019-213 ; catégorie A1 des professeurs principaux, principaux hors classe et émérites dans
+      les ISM, mais A2 dans `index` et `traitement_de_base` ; relire 2019-1133 et 2020-767 pour ces chaînes ;
+    - libellé arabe de D. 2013-2227 non relu (extraction illisible) ; liens pist.tn non rouverts un à un.
   - [ ] Reports du lot 20 :
     - corps exclus ou à instruire : 29 corps à 0 nominal (indemnité de gestion et d'exécution non modélisée),
-      animateurs culturels, inspection pédagogique, CIOSU, agrégés, enseignants jeunesse et sports (27 grades à
-      compléter avec D. 2014-2438 d'abord) ; `cadres_techniques_administration` (base de 1999 jusqu'en 2020) ;
+      animateurs culturels, inspection pédagogique, CIOSU, agrégés ; [x] enseignants jeunesse et sports (lot 21) ; `cadres_techniques_administration` (base de 1999 jusqu'en 2020) ;
     - nature de l'ISM non relue : infirmiers et techniciens supérieurs de la santé (D. 96-1910 absent du corpus),
       médecins et pharmaciens, maîtres auxiliaires, conservation foncière, enseignants-chercheurs agricoles ;
-    - primaire : D. 2014-3774 (JORT 85/2014 p. 2795, « indemnité mensuelle spécifique », 3 × 30 D en janvier
-      2015-2017) absent du modèle, et le libellé arabe du fichier ISM du primaire est celui de cette indemnité :
-      paramètre distinct ou renommage ; grades de D. 2015-522 (693/623) et 2019-215 (1187/1083) absents ;
-    - D. 2018-529 (service social) à lire et à ajouter ; lien pist.tn et `official_journal_date` du JORT 2/2016.
+    - [x] primaire : D. 2014-3774, grades de D. 2015-522 et 2019-215 : traités (lot 21) ;
+    - [x] D. 2018-529 : traité (lot 21) ; reste : lien pist.tn et `official_journal_date` du JORT 2/2016.
   - [x] Reports du lot 19 :
     - [x] **D. gouv. 2016-1** : traité (lot 20) ;
     - EPS et JS : baisse 756 → 573 entre 2010 et 2014 inexpliquée, tranches 2012-2013 (D. 2012-2986/2987, +35/+35)
       non posées (indécidable) ;
-    - `personnels_enseignants_jeunesse_sports` : 2014-2438, 2016-153 et 2016-1 absents ; date 2019-11-01 contre
+    - [x] (lot 21, sauf crans 2016-1 indécidables) `personnels_enseignants_jeunesse_sports` : 2014-2438, 2016-153 et 2016-1 absents ; date 2019-11-01 contre
       2019-03-01 (D. 2019-209) ;
     - pages : D. 2019-209 (arabe seul), D. 2013-3112 art. 15 ; catalogue : D. 2011-3314, 2014-1779, 2016-1 sans
       pages ni titre français.
