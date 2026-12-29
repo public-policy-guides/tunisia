@@ -13,6 +13,12 @@ conventions de core (`../core/docs/conventions/`).
   (`ppg-agents --configure .`) ; ne jamais éditer les fichiers générés (`.pi/agents/*.md` hors `herites/`,
   `.claude/agents/`, `opencode.json`). Convention : `../core/docs/conventions/core-et-surcharges.md`.
 - **Modèle** : `~/projets/openfisca-tunisia` (corrections par le modeliste, en worktree depuis `origin/master`).
+- **Édition arabe** (consigne du rédacteur) : `../core/docs/conventions/traduction.md` (Q280 a). Modification courante =
+  co-rédaction fr et ar dans le même commit ; `ppg-translate` réservé à une première traduction de volume ou à un
+  rattrapage ; contrôle traduction de `ppg-verify-all` à chaque PR ; `ppg-translate parity --meaning` sur les
+  chapitres touchés quand le changement porte des chiffres ou des dates.
+- **Politique IA** : `../core/docs/conventions/politique-ia.md` (Q308 a) : trailer `Assisted-by: <modèle>` sur tout
+  commit produit avec un agent, sous-agents compris.
 
 ## Invariants du dépôt
 

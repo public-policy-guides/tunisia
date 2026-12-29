@@ -689,14 +689,33 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     - Jeunesse et sports (27 grades) : D. gouv. 2019-958 au 2019-03-01 (et non 2019-11-01), +170/+160 ; bases
       D. 2014-2438 ; classes exceptionnelles de 2016-153 corrigées par 2018-842 (977/833 au 26/1/2016) ; EPS école
       primaire 953/883 (et non 713).
-  - [ ] Reports du lot 21 :
-    - `service_social_administrations_publiques` : doublon des travailleurs sociaux depuis D. 2013-304 (art. 32 et
-      35, JORT 7/2013 p. 379-380), sauf l'animatrice sociale ; le cran 2016-1 posé au lot 20 est à reprendre ;
+  - [x] **Lot 22 FAIT (29/12)** (reports du lot 21) : openfisca-tunisia #632 (0.201.47). Notes :
+    `docs/notes/tier-c/lot22-notes.md`, `lot22-resultats.csv` (281 lignes), `lot22-modeliste.md`.
+    - Service social : 6 grades reclassés chez les travailleurs sociaux par D. 2013-304 (art. 32, p. 379) : séries
+      arrêtées au 2013-01-22 (`value: null`, publication faute de clause d'effet : probable), valeurs 2016-2025 du
+      lot 20 retirées ; animatrice sociale gardée (D. 99-2359, art. 34-35), série complète posée (15 dates).
+    - Travailleurs sociaux : D. 2014-1780 (JORT 42/2014 p. 1347, au 1/4/2014) et D. gouv. 2015-462 (JORT 51/2015,
+      +50 D au 1/1/2015) ajoutés ; valeurs suivantes relevées de 185 à 261 D (cumul probable).
+    - Primaire : traitement de base des 4 grades de 2015-521 / 2019-214 (grille D. 97-1832 modifié) ; documentation
+      A1 des 3 professeurs (les `traitement_de_base` l'étaient déjà) ; « maître » intégré par D. gouv. 2015-520
+      art. 4 : séries arrêtées au 2015-09-01 (jour probable).
+    - Jeunesse et sports : D. gouv. 2019-956/957 sans montant ; crans 2016-2018 toujours indécidables.
+  - [ ] Reports du lot 22 :
+    - **D. gouv. 2015-462** (+50 D au 1/1/2015, ~60 indemnités, JORT 51/2015 p. 1625-1626, arabe ; date explicite)
+      absent de la plupart des dossiers → lot 23 (ampleur proche du lot 20) ; page à caler sur l'imprimé ;
+    - jeunesse et sports : un ajustement par crans 2016-1 existe mais n'est pas unique ; alerte sur les corps du
+      primaire des lots 20-21 si ce schéma (valeur 2019 fixée en bloc) valait aussi pour eux ;
+    - D. 2019-209 (relevés A3) à relire ; base 2011 et tranche du 1/7/2012 du service social ; maître de l'éducation
+      manuelle et technique (indécidable) ; sort des maîtres restants après 9/2015 ;
+    - `label_ar` corrompus des échelons du professeur hors classe émérite (ISM, lot 21) : PR à part, vérifier les
+      autres grades ; dispositif « service social » des repères à réconcilier avec ces dates ;
+    - lien pist.tn du JORT 50/2018 en 404 ; page de D. 2012-2967 (p. 3133) à reconfirmer.
+  - [x] Reports du lot 21 (traités au lot 22, sauf jeunesse et sports et relecture de 2019-1133 / 2020-767) :
+    - [x] `service_social_administrations_publiques` : doublon des travailleurs sociaux depuis D. 2013-304 ;
     - jeunesse et sports : crans 2016-2018 indécidables (total 2019-958 de +260/+240 non décomposable), non posés ;
-      statut D. gouv. 2019-956 et concordance 2019-957 à lire ;
-    - primaire : traitement de base des 4 nouveaux grades (D. gouv. 2015-521, 2019-214) ; sort du grade « maître »
-      après D. gouv. 2019-213 ; catégorie A1 des professeurs principaux, principaux hors classe et émérites dans
-      les ISM, mais A2 dans `index` et `traitement_de_base` ; relire 2019-1133 et 2020-767 pour ces chaînes ;
+      [x] statut D. gouv. 2019-956 et concordance 2019-957 lus (sans montant) ;
+    - [x] primaire : traitement de base des 4 nouveaux grades, sort du « maître », catégorie A1 ; reste : relire
+      2019-1133 et 2020-767 pour ces chaînes ;
     - libellé arabe de D. 2013-2227 non relu (extraction illisible) ; liens pist.tn non rouverts un à un.
   - [ ] Reports du lot 20 :
     - corps exclus ou à instruire : 29 corps à 0 nominal (indemnité de gestion et d'exécution non modélisée),
