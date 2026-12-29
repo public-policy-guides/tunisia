@@ -74,6 +74,25 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
   « numéro 22 » ; la LF 2017 art. 14 § 5 abroge le « point 23 … tel que ajouté par le paragraphe 1
   de l'article 73 » de la LF 2014. Numérotation à vérifier dans l'édition arabe (texte qui fait foi).
 
+## Incertitudes ouvertes (créée le 29/12 à la demande de roadmap)
+
+Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
+
+- Lots 13 à 20, D. 2016-1, 2019-209, 2019-1133, 2020-767, 2022-797 : crans cumulés entre eux et avec les
+  majorations propres des corps (« lecture cumulative », probable). Non confirmée par une grille indépendante
+  (recherche du 29/12, `tier-c/lot20-verification.md`). Confirmerait : grille ministérielle ou syndicale, bulletin
+  de paie type ou simulateur donnant l'ISM seule après 2018.
+- Lots 14 et 16, D. 2014-2597 et 2014-2598 : lecture A (hausse datée du 1/1/2014) retenue, le juriste penche
+  pour B. Confirmerait : note CNRPS, fiche de paie de 2014, texte arabe.
+- Lot 13 : 315 ISM A1 à « +40 au 1/7/2019, +50 au 1/1/2020 » : convention de date (avec ou sans rappel).
+  Confirmerait : circulaire d'application de 2019-1133.
+- Lots 17 et 18, D. 2012-518 (contrôleurs des règlements municipaux) : arrêt à la publication (2012-06-08),
+  faute de clause d'effet. Confirmerait : note de la DGFP ou texte d'application.
+- Lots 18 et 19, D. 2004-1327, 2013-3114, 2014-2438 : date de publication retenue, sans clause d'effet.
+  Confirmerait : circulaire ou texte d'application daté.
+- Lot 19, EPS et jeunesse et sports : baisse 756 → 573 entre 2010 et 2014 laissée (indécidable). Confirmerait :
+  texte de 2010-2014 réduisant l'indemnité, ou erreur de saisie avérée du modèle.
+
 ## Reports
 
 - [ ] **Périmètre étroit** : un seul paramètre (le barème). Étendre aux paramètres IRPP dont le chapitre
@@ -646,9 +665,25 @@ d'après la loi) et l'instantané `data/instantanes.yml` ; planchers dans `agree
       changement de montant ; crans 2016-1, 1133, 767, 797 ajoutés.
     - Inspection du travail et de conciliation (4 grades) : série 2010-07-01 → 2025 (D. 2010-2770, 2011-3314,
       2012-2968, 2014-1779, puis crans généraux ; IG 502 → 1 623) ; traitement de base daté du 2010-07-01.
-  - [ ] Reports du lot 19 :
-    - **D. gouv. 2016-1** (JORT 2/2016 p. 33-34 ; 5 crans du 1/1/2016 au 1/4/2018, +270 A1/A2, +245 A3, +235 B) :
-      appliqué nulle part ailleurs dans le modèle ; rapprocher sa liste (art. 1) des ISM corps par corps (lot 20) ;
+  - [x] **Lot 20 FAIT (29/12)** : openfisca-tunisia #630 (0.201.45). D. gouv. 2016-1 appliqué à 274 fichiers ISM,
+    54 corps : 5 crans et relèvement cumulé des valeurs 2019-2025 ; lycées et anglais-informatique : art. 2 seul
+    (non-cumul de l'art. 4 avec D. 2015-1162). 2 424 couples grade × année sur 2 740 bougent de plus de 10 %
+    (jusqu'à +78 %). Notes : `docs/notes/tier-c/lot20-notes.md`, `lot20-resultats.csv`, `lot20-modeliste.md`
+    (tableau avant/après par corps et par année), `lot20-modeliste-tableau.csv`, `lot20-verification.md` (aucune
+    source indépendante trouvée), `lot20-primaire.md` (D. 2015-522 et 2019-215 : grades supérieurs seulement ;
+    lecture du primaire confirmée). Feu vert et règle de vérification : roadmap, 28/12.
+  - [ ] Reports du lot 20 :
+    - corps exclus ou à instruire : 29 corps à 0 nominal (indemnité de gestion et d'exécution non modélisée),
+      animateurs culturels, inspection pédagogique, CIOSU, agrégés, enseignants jeunesse et sports (27 grades à
+      compléter avec D. 2014-2438 d'abord) ; `cadres_techniques_administration` (base de 1999 jusqu'en 2020) ;
+    - nature de l'ISM non relue : infirmiers et techniciens supérieurs de la santé (D. 96-1910 absent du corpus),
+      médecins et pharmaciens, maîtres auxiliaires, conservation foncière, enseignants-chercheurs agricoles ;
+    - primaire : D. 2014-3774 (JORT 85/2014 p. 2795, « indemnité mensuelle spécifique », 3 × 30 D en janvier
+      2015-2017) absent du modèle, et le libellé arabe du fichier ISM du primaire est celui de cette indemnité :
+      paramètre distinct ou renommage ; grades de D. 2015-522 (693/623) et 2019-215 (1187/1083) absents ;
+    - D. 2018-529 (service social) à lire et à ajouter ; lien pist.tn et `official_journal_date` du JORT 2/2016.
+  - [x] Reports du lot 19 :
+    - [x] **D. gouv. 2016-1** : traité (lot 20) ;
     - EPS et JS : baisse 756 → 573 entre 2010 et 2014 inexpliquée, tranches 2012-2013 (D. 2012-2986/2987, +35/+35)
       non posées (indécidable) ;
     - `personnels_enseignants_jeunesse_sports` : 2014-2438, 2016-153 et 2016-1 absents ; date 2019-11-01 contre
