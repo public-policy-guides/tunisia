@@ -94,5 +94,5 @@ Doc : `socle-socio-fiscal/docs/traduction.md`. `ppg-translate status` redonne le
 ci-dessus (41 traduits : R 16, M 12, à jour 13). Essai à blanc du pilote M :
 `ppg-translate diff cotisations_sociales/_bilan --dry-run` → base « archive »,
 4 changements (3 remplacer, 1 insérer), tous alignés, 10 blocs, 4 140 caractères, 1 appel.
-`scripts/etat_traduction_ar.py` est désormais un doublon (à retirer une fois le socle poussé).
+`scripts/etat_traduction_ar.py` était un doublon de `ppg-translate status` : retiré le 29/12 (montée de core 1e7a66d).
 Reste : clé `GEMINI_API_KEY`, puis pilotes réels (M `_bilan`, R `caisses/_comptes_longue_periode`).

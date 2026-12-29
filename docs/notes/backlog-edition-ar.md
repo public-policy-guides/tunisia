@@ -635,7 +635,7 @@ Git laissé prêt, non committé.
     FR et la table ; aucune modification du script.
   - [ ] `_comptes_longue_periode` : passe de style à faire sur les notes de lecture longues, puis
     relecture humaine.
-  - [ ] Retirer `scripts/etat_traduction_ar.py` (doublon de `ppg-translate status`) après accord.
+  - [x] Retirer `scripts/etat_traduction_ar.py` (doublon de `ppg-translate status`) : fait le 29/12 (accord de core).
   - [ ] Contrôle terminologique naïf (sans flexions, 698 écarts sur 41 chapitres) : à affiner.
   - [ ] CI de traduction ou local seulement : à décider.
   - [ ] En suspens : budget ; sort des 59 pages-relais ; relecteur des chapitres retraduits.
@@ -654,7 +654,7 @@ Git laissé prêt, non committé.
     `_socle_rangement.md` au `.gitignore`), au choix ; `postes-comptables.csv` →
     `plan.Rattachement` puis `vues.py` / `sommaire_comptes.py` sur `vue_par_operation_md` ;
     `structure-fr.yml` : résumé du volume agriculture dit « partie IV », rangé en partie II.
-  - [ ] `etat_traduction_ar.py` : candidat au socle avec l'outillage (commande de paire de langues).
+  - [x] `etat_traduction_ar.py` : couvert par `ppg-translate status` ; candidat au socle avec l'outillage (commande de paire de langues).
 - **Scrub OpenFisca** : `scripts/bascule_ar.py` rejoue le scrub de la bascule FR (commentaires
   TODO en français recopiés tels quels dans les .qmd AR) : `openfisca-tunisia#NNN`→`réf. interne`,
   `openfisca-tunisia X.Y`→`paramétrage interne`, URLs d'issues idem ; `legendes.html` prise dans
