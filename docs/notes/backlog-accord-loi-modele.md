@@ -724,12 +724,40 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
         palier du 2017-01-06 (signature) posé au 2017-01-01 (effet de 2016-1), publication 17/1/2017 en référence.
       - Jeunesse et sports : barème 2019-958 intègre les crans antérieurs ; dates 2016-01-01, 2017-01-01 posées ;
         classes exceptionnelles 833 → 893 au 2016-01-26.
-      - Inspection pédagogique : indécidable (base de 2001, chaîne 2002-2013 absente), rien posé.
+      - Inspection pédagogique : indécidable (base de 2001, chaîne 2002-2013 absente), rien posé (traité au lot 25).
+    - [x] **lot 25 FAIT (29/12)** : openfisca-tunisia #636 (0.201.51), 36 fichiers, 4 878 valeurs relues sans écart.
+      Notes : `lot25a-notes.md`, `lot25a-resultats.csv` (210 lignes), `lot25b-notes.md`, `lot25b-resultats.csv`
+      (200 lignes), `lot25-modeliste.md`.
+      - Inspection pédagogique : chaîne 2002-2018 établie texte par texte, dont le **transfert de 408 D (A1) au
+        traitement de base au 1/4/2007** (D. 2007-267, art. 1-2, JORT 14 du 16/2/2007, p. 499) ; barème de
+        D. gouv. 2017-347 / 349 (JORT 20, p. 778, vérifié à l'image) = cliché au 1/7/2016 (1 248 / 994 / 829 + 160 =
+        1 408 / 1 154 / 989) ; 1 658 = rang nouveau « expert » (non créé) ; inspecteur général −90 D dès 2019,
+        inspecteurs +160 D (crans 2017-2018, probable).
+      - Conseillers des services publics : chaîne 1998-2013 (17 paliers et transfert), niveaux probables (remontée
+        depuis D. 2014-61, chaîne d'avant 1998 non fermée).
+      - Animateurs culturels : 4 grades de D. gouv. 2017-67 (853 / 943 / 967 / 1 087 D, grille D. 2007-268) ; grades
+        hors classe à 25 échelons au 17/1/2017 ; D. 2017-69 existe en français (p. 306-308 ; arabe p. 233-234).
+      - Jeunesse et sports : ISM distincte (D. 2014-2149, 2015-1229, 2015-2719, 2015-2720, 2019-759) posée en
+        paramètre distinct `indemnite_specifique_mensuelle_distincte` (3 régimes uniformes), sans variable.
+  - [ ] **Transversal (lot 25) : transfert de D. 2007-267** (A1 408, A2 340, A3 297, B 232, C 189,25, D 170 D, au
+    1/4/2007, « dans la limite des montants », pour les indemnités spécifiques visées) : **aucune** ISM du modèle n'a
+    de palier au 2007-04-01 ; 164 fichiers ISM ont une valeur positive avant 2007 sans baisse à cette date. Risque :
+    toute chaîne construite par crans depuis une base d'avant 2007 est surévaluée (cas avéré : inspection, +408).
+    Lot dédié : lister les décrets visés par 2007-267 (JORT 14/2007, p. 496-499), confronter aux 164 fichiers.
+  - [ ] Reports du lot 25 :
+    - inspection : sort de l'inspecteur principal de la vie scolaire après 2017 (valeurs ≥ 2019 incohérentes avec la
+      chaîne) ; concordance D. gouv. 2017-348 ; rang « expert » 1 658 D ; pages à confirmer à l'image (D. 2000-1198,
+      2005-3212, 2007-1664, 2008-4099, 2010-525) ; catalogue : D. 2002-2850 en p. 2581, non 2580 ;
+    - conseillers : fermer la chaîne avant 1998 (D. 90-1000, tranches 1990-1996) ; échelon 1 après le 1/4/2014 ;
+    - animateurs : texte du +35 de 2013 propre au corps non trouvé ; 4 nouveaux grades au 2017-01-17 contre palier
+      2017-01-01 des anciens (à harmoniser ?) ; échelons 21-25 des hors classe = échelon 20 (probable) ;
+    - J&S : arrêtés des postes ouvrant droit à l'ISM distincte ; date d'effet de 2015-2719 ; sort après 10/2019 ;
+      cadres des métiers du sport non posés ; variable à créer si le modèle sert ces cas.
   - [ ] Reports du lot 24 :
-    - inspection pédagogique : reconstituer la chaîne ISM 2001-2014 (valeur 720 du 2015-01-01 sur base périmée),
+    - [x] (lot 25) inspection pédagogique : reconstituer la chaîne ISM 2001-2014 (valeur 720 du 2015-01-01 sur base périmée),
       puis barèmes D. gouv. 2017-347 / 2017-349 (989, 1 154, 1 408, 1 658 D) ;
-    - conseillers des services publics : ISM à 0 avant 2014-04-01 (faux), chaîne 1998-2014 à reconstituer ;
-    - 4 grades d'animateurs culturels absents (853, 943, 967, 1 087 D) ; indemnités distinctes D. 2014-2149,
+    - [x] (lot 25, niveaux probables) conseillers des services publics : ISM à 0 avant 2014-04-01 (faux), chaîne 1998-2014 à reconstituer ;
+    - [x] (lot 25) 4 grades d'animateurs culturels absents (853, 943, 967, 1 087 D) ; indemnités distinctes D. 2014-2149,
       2015-1229, 2015-2719, 2015-2720 (EPS jeunesse et sports, +150 D) non modélisées ;
     - dates d'effet de 2017-813, 2017-69, 2017-347/349 (circulaire) ; pagination arabe de 2017-69, 347, 349 ;
     - balayage des PDF 2018-2019 citant 2015-462 inachevé ; catalogue : titre « au titre de 2015 » erroné (2014) ;
