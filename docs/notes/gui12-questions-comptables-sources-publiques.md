@@ -379,3 +379,16 @@ R&D, armement ? »
   variation de −304 MD à fin octobre 2021 est publiée.
 - Table de passage de l'INS entre les dépenses d'investissement du budget et le P.51g : non publiée.
   Le rapprochement ci-dessus est un ordre de grandeur, non un raccord.
+
+## Reformulation de QC37 (#40) et QC38 (#41), 29/12 (Q348 a)
+
+Décision Q348 a (roadmap, formulation neutre) : les deux issues sont réécrites en « établissements publics nationaux
+(EPA/EPNA) », avec la citation des Comptes de la nation 2021-2025, p. 15 (« L'Administration Centrale comprend l'État
+[…] et les établissements publics non administratifs (EPNA) à compétence nationale, en particulier les hôpitaux
+publics »). Titres et corps des issues mis à jour le 29/12 :
+- #40 : « Le compte de S1311 est-il consolidé des transferts de l'État vers les établissements publics nationaux
+  (EPA/EPNA), ces interventions étant remplacées par leurs P.2 et D.1 propres ? »
+- #41 : « Les agents des EPA/EPNA nationaux sont-ils payés sur le titre I du budget de l'État, ou leur D.1 s'ajoute-t-il
+  à la masse salariale budgétaire ? »
+Règle (roadmap, 29/12) : les questions de formulation technique d'un courrier à un institut sont tranchées par la session
+du pays (relecture « relations »), sans passer par l'auteur.

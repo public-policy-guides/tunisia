@@ -800,6 +800,15 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       visa indirect (maîtres auxiliaires, civils de l'enseignement supérieur militaire) à confirmer ;
     - core : `qa_tout.PRECIS` relatif (RACINE.parent.parent) fait échouer `test_invariants_du_depot` hors
       ~/projets (worktree /tmp) : à rendre robuste.
+  - [ ] Reports du lot 25, suite (29/12 soir) : Q349 tranchée b (IPVS = alias de l'inspecteur principal, probable).
+    PR openfisca-tunisia 0.201.59 en cours (modéliste, worktree /tmp/oft-lot25r, branche tierc-lot25-reports,
+    compte rendu /tmp/lot25r/pr-modeliste.md) : IPVS alias ; conseillers échelon 1 = chaîne des échelons 2-5 ;
+    échelons 21-25 du principal hors classe des animateurs avant le 2017-01-17 supprimés. Points 3-4 lus
+    (`tier-c/lot25-reports-p34-notes.md`, `-attendu.csv`) : +35 de 2013 des animateurs sans texte (aucune correction) ;
+    échelons 21-25 = échelon 20 (établi) ; date des 4 nouveaux grades : publication (17 ou 18/1/2017, loi 93-64 non
+    lue) ; D. 2015-2719 : lecture A probable ; ISM distincte J&S maintenue à 240 D après 2019 (aucun texte contraire) ;
+    arrêtés de postes non trouvés. Reports : grade « inspecteur général expert » à créer ; cadres des métiers du sport
+    (60/110/190/240, lecture A) ; conseillers avant 1998 et anomalie 2020-01-01.
   - [ ] Reports du lot 25 (juriste 29/12, points 1-2 traités, 3-4 non : `tier-c/lot25-reports-notes.md`,
     `-attendu.csv`, 38 lignes) :
     - constats : inspecteur principal de la vie scolaire abrogé en 2017 (D. gouv. 2017-296 art. 21), valeurs ≥ 2019
