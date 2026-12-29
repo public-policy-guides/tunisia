@@ -801,8 +801,7 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     - core : `qa_tout.PRECIS` relatif (RACINE.parent.parent) fait échouer `test_invariants_du_depot` hors
       ~/projets (worktree /tmp) : à rendre robuste.
   - [ ] Reports du lot 25, suite (29/12 soir) : Q349 tranchée b (IPVS = alias de l'inspecteur principal, probable).
-    PR openfisca-tunisia 0.201.59 en cours (modéliste, worktree /tmp/oft-lot25r, branche tierc-lot25-reports,
-    compte rendu /tmp/lot25r/pr-modeliste.md) : IPVS alias ; conseillers échelon 1 = chaîne des échelons 2-5 ;
+    Fait : openfisca-tunisia #644 (0.201.59, fusionnée ; 1 748 valeurs, 0 écart ; `tier-c/lot25-reports-pr-modeliste.md`) : IPVS alias ; conseillers échelon 1 = chaîne des échelons 2-5 ;
     échelons 21-25 du principal hors classe des animateurs avant le 2017-01-17 supprimés. Points 3-4 lus
     (`tier-c/lot25-reports-p34-notes.md`, `-attendu.csv`) : +35 de 2013 des animateurs sans texte (aucune correction) ;
     échelons 21-25 = échelon 20 (établi) ; date des 4 nouveaux grades : publication (17 ou 18/1/2017, loi 93-64 non
