@@ -81,7 +81,9 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
 - Lots 13 à 20, D. 2016-1, 2019-209, 2019-1133, 2020-767, 2022-797 : crans cumulés entre eux et avec les
   majorations propres des corps (« lecture cumulative », probable). Non confirmée par une grille indépendante
   (recherche du 29/12, `tier-c/lot20-verification.md`). Confirmerait : grille ministérielle ou syndicale, bulletin
-  de paie type ou simulateur donnant l'ISM seule après 2018.
+  de paie type ou simulateur donnant l'ISM seule après 2018. Essai de relock de deploy (29/12, 0.201.35 → 0.201.45) :
+  0 écart sur 1 053 montants de cas types et sur les 8 agrégats, les ISM ne nourrissant ni les uns ni les autres ;
+  le lab ne peut donc pas juger cette lecture. Piste : un cas type « agent public » lisant les ISM (à proposer).
 - Lots 14 et 16, D. 2014-2597 et 2014-2598 : lecture A (hausse datée du 1/1/2014) retenue, le juriste penche
   pour B. Confirmerait : note CNRPS, fiche de paie de 2014, texte arabe.
 - Lot 13 : 315 ISM A1 à « +40 au 1/7/2019, +50 au 1/1/2020 » : convention de date (avec ou sans rappel).
