@@ -760,9 +760,28 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
       `ppg-align` sur ces grades. Constat annexe : technologues, +230/180/130 au 1/12/2012 (D. 2013-1473) absent
       du modèle (indemnité distincte ou oubli ?) ; barèmes absolus 2009 (D. 2009-910, 911, 1972) sur des indemnités
       non visées ;
+    - [x] **PR T3** (29/12) : openfisca-tunisia #640 (0.201.55), 75 grades de 18 corps CRAN_TERME (analyste,
+      architecte, conseiller éducatif : déjà en PR a, recoupés sans écart) ; T3 lues pour 78 grades, toutes des
+      majorations au 1/5 ou au 1/7/2007 (`tier-c/d2007-267-t3.csv`, `-t3-notes.md`, `-pr-t3-modeliste.md`) ;
+      33 883 valeurs, 0 écart. Médecin major : barème D. 2011-1093 (2011-08-03) laissé (net ou non du transfert :
+      indécidable). Reports : T1/T2 2005-2006 non lues (saut au 2007-04-01 pour les corps sans palier T2, ex.
+      délégué adjoint 472 → 159,5) ; dates « 2010-12-31 » (CPF, délégués, psychologues, rédacteurs) ; 4 grades du
+      décret absents du modèle (ingénieur divisionnaire, analyste principal, mécanographe, médecin spécialiste
+      major) ; rattachement du supérieur agricole au D. 2007-1038 (probable) ; `ppg-align`.
+    - [x] **PR EPS** (29/12) : openfisca-tunisia #641 (0.201.56). Cran 2011 trouvé : +56 (A2) / +62 (A1) au
+      1/5/2011 (D. 2011-3344, JORT 85, arabe seul, p. 2648 ; éducation : D. 2011-3319, p. 2612), puis +35 +35
+      (D. 2012-2986). Chaîne 1995-2013 refaite texte par texte (base 1995 : D. 93-2506 / 93-2358 ; tranches
+      1996-2010 ; −M au 2007-04-01) : base du modèle exacte. Résidu non expliqué au barème D. 2014-2438
+      (= D. 2013-667 art. 3, nouveau régime avec reclassement) : +31 (A2) / +32 (A1), identique pour l'éducation
+      (test 2012-2973 / 2013-667 : réfuté au même résidu ; D. gouv. 2017-347 ne vise que l'inspection) ; laissé en
+      saut au 2014-07-11, noté. Maîtres auxiliaires : cran 2011 posé (+56/45/38/27). Notes : `tier-c/d2007-267-eps-*`,
+      `-education-*`, `-base1995-2010-*`, `-pr-eps-modeliste.md`. Reports : entrée en vigueur de D. 2014-2438 et
+      2013-667 ; D. 2013-666 et piste M' = 309/376 ; dates 2008-05 / 2009-05 « à confirmer » ; D. 2011-4836
+      (métiers du sport) ; conseillers éducatifs : crans 2011 (D. 2011-3320) et 2012 manquants ; primaire,
+      surveillants (D. 2011-3318, 3321) ; professeur technique 636 au 2013 contre 573 (D. 2013-667) ; édition arabe
+      du guide : le transfert y est dit (régime indiciaire, glossaire), ni crans 2011 ni barème EPS : rien à reporter.
     - [ ] **PR c** : 5 corps CUMUL_LACUNAIRE (contrôle général ×3, pharmaciens, vétérinaires) : −M dès la 1re valeur
-      après 2007, paliers à reconstituer ; 3 corps J&S à barème absolu D. 2014-2438 : corriger avant le 2014-07-11 ;
-      lien éventuel avec la baisse 756 → 573 (lot 19) ;
+      après 2007, paliers à reconstituer ; (J&S avant le 2014-07-11 : fait en PR EPS) ;
     - exceptions justifiées : cadres techniques (barème absolu D. gouv. 2019-1241, période 2000-2019 à
       reconstituer), service social (D. 2010-2743, nature indécidable), 12 grades « ISM < M » (chaînes de 1999) ;
     - reports : conciliateurs (valeur avant = 2004, tranches 2005-2006 absentes : palier 2007-04-01 de 44 D bas) ;
