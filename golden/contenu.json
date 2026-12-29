@@ -359,9 +359,9 @@
    ]
   },
   "ar/caisses/_statut_cadre.html": {
-   "empreinte": "23875bf1d145f3a8b500b280f314eab21cbd27ea",
+   "empreinte": "17a1e1db6ae403c0396fc4eeda208055b79423a8",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "25df5c06fc87d3edecc2bc9c8d1883d52584adf7",
+   "empreinte_titres": "96fd5b4e35436feb9ff54c03b853769989df741d",
    "figures": 0,
    "mots_prose": 2415,
    "n_cellules": 0,
@@ -370,7 +370,9 @@
     "3 ثلاثة صناديق، وضع قانوني واحد",
     "3.1 مؤسسات عمومية ملزمة بمسك محاسبة تجارية",
     "3.2 ميزانية تصرف، وليست سقفًا للمنافع",
-    "3.3 الإشراف والرقابة"
+    "3.3 الإشراف والرقابة",
+    "3.3.1 1961-1989: القوانين المعدِّلة، مراجعة الحسابات والإشراف القطاعي",
+    "3.3.2 1997-2005: إشراف الوزارة المكلّفة بالقطاع ونظام المنشآت العمومية"
    ]
   },
   "ar/caisses/index.html": {
@@ -615,9 +617,9 @@
    ]
   },
   "ar/compensation/_produits_base.html": {
-   "empreinte": "6a133373e77344531537bf36ff9ae6b57a927794",
+   "empreinte": "d8f9088f8fb174f4b6ee641f553ba5a2516ea621",
    "empreinte_cellules": "1bf32859028fde0d7f1f58294e43c68d4c11d975",
-   "empreinte_titres": "70c9f941c6c3fec057a3b3dfd1345b5763f40114",
+   "empreinte_titres": "23473cb0e1919f11c102f9529cba77ce8a25f54c",
    "figures": 0,
    "mots_prose": 20101,
    "n_cellules": 15308,
@@ -626,6 +628,8 @@
     "5 المواد الأساسية",
     "5.1 نظرة عامة",
     "5.2 الإرساء: الدواوين، القائمة والصندوق، 1962-1975",
+    "5.2.1 العناصر الثلاثة: الدواوين وقانون الأسعار والقائمة، 1962-1970",
+    "5.2.2 1967-1975: تعديل بين أنواع الفرينة، سعر مخفض للقمح وأول ترفيع",
     "5.3 الإصلاحات الكبرى",
     "5.3.1 1984: إلغاء دعم الحبوب، إقراراً ثم إلغاءً",
     "5.3.2 1991-1993 : حرية الأسعار باستثناء المواد الأساسية وسعر القمح المحدّد من قبل الوزير",
@@ -1774,9 +1778,9 @@
    ]
   },
   "ar/fiscalite/_impot_revenu.html": {
-   "empreinte": "422162cc5b3bf31ddcd389561f64a133d096c8d5",
+   "empreinte": "1feceb8b8001acffe6fd094913ada51f34e896ed",
    "empreinte_cellules": "aa388dec4f969f42c51e044b6ae70cac7dd1499a",
-   "empreinte_titres": "bf48d4885c339bbd42a6027b34cb524c6ddfba3d",
+   "empreinte_titres": "6c77ca93a2ec3faacc19f8809e8460d05983e235",
    "figures": 2,
    "mots_prose": 34123,
    "n_cellules": 7710,
@@ -1786,12 +1790,16 @@
     "2.1 ما قبل الضريبة على دخل الأشخاص الطبيعيين: الضرائب النوعية والضريبة الشخصية للدولة (إلى غاية دخل سنة 1989)",
     "2.1.1 الإرث البايلي والاستعماري (قبل سنة 1956)",
     "2.1.2 الجباية الفلاحية والعقارية، من الحماية إلى الاستقلال",
+    "2.1.2.1 ثقل هذه الضرائب تحت الحماية",
+    "2.1.2.2 مآلها بعد الاستقلال",
     "2.1.3 النظام النوعي والضريبة الشخصية للدولة بعد الاستقلال",
     "2.1.4 التعريِفات المتتالية للضريبة الشخصية للدولة",
     "2.1.5 تسقيف الأداء الفعلي",
     "2.1.6 إلغاء سنة 1990",
     "2.2 إحداث سنة 1989-1990",
     "2.3 كيف تُحتسب الضريبة على دخل الأشخاص الطبيعيين",
+    "2.3.1 سلسلة الاحتساب في تسع عمليات",
+    "2.3.2 السلسلة في صيغ",
     "2.4 تطوّر جدول الضريبة",
     "2.4.1 المداخيل من 1990 إلى 2016",
     "2.4.2 المداخيل من 2017 إلى 2024",
@@ -1890,9 +1898,9 @@
    ]
   },
   "ar/fiscalite/_patrimoine_immobilier.html": {
-   "empreinte": "9cf471ac584264b7cf438604f908346dd2cadb7d",
+   "empreinte": "8c9cd1bce51f4ee7bb82705c7e7b8e272ed81523",
    "empreinte_cellules": "6507ef1c8445f7b323c47f3c24acdf52ca510aa4",
-   "empreinte_titres": "5932f8b2ba0ad7f3555e52f4e3658bea7270aea9",
+   "empreinte_titres": "e88fb6141e7a23d63be83aca3e3c8d35d95f1d17",
    "figures": 2,
    "mots_prose": 12036,
    "n_cellules": 4074,
@@ -1902,6 +1910,9 @@
     "6.1 نظرة شاملة",
     "6.2 الإرساء: الخلفية التاريخية وتعريفة سنة 1969",
     "6.2.1 الخلفية العقارية",
+    "6.2.1.1 قبل سنة 1885: الفقه الإسلامي للأموال والأحباس",
+    "6.2.1.2 القانون العقاري لسنة 1885 والتسجيل العقاري، 1885-1892",
+    "6.2.1.3 من الاستقلال إلى مجلة الحقوق العينية، وما بعدها",
     "6.2.2 معلوم التسجيل قبل سنة 1969",
     "6.2.3 تعريفة سنة 1969",
     "6.3 الإصلاحات الكبرى",
@@ -3395,9 +3406,9 @@
    ]
   },
   "ar/retraites/_secteur_public.html": {
-   "empreinte": "9508d6d53702b34db084b969d1c9ea5f67bb609c",
+   "empreinte": "0e4b3c6eea4497ada3ace3b6d9b062e6f7bc66b5",
    "empreinte_cellules": "dcb1e99191d50b26d455cd966cb1f2a2e7c1829f",
-   "empreinte_titres": "db1f14095bfea3dbfe7ef6f0f6748fb25fce050f",
+   "empreinte_titres": "ee478fcc7f2952c134ed47b1cb22f2f59af326bf",
    "figures": 4,
    "mots_prose": 24579,
    "n_cellules": 2114,
@@ -3405,6 +3416,8 @@
     "المحتويات",
     "2 القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية",
     "2.1 قبل 1985: نظام القانون عدد 59-18",
+    "2.1.1 فتح الحق",
+    "2.1.2 الاحتساب وإعادة صياغته",
     "2.2 نظام القانون عدد 85-12",
     "2.2.1 المبادئ والمجال",
     "2.2.2 فتح الحق",
@@ -4360,9 +4373,9 @@
    ]
   },
   "fr/caisses/_statut_cadre.html": {
-   "empreinte": "f683a656f4acb99af829f805f3217b99bf34942c",
+   "empreinte": "01d6e91cf9da1b95c327b6aec8a414bf38c728c0",
    "empreinte_cellules": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-   "empreinte_titres": "03308f81625d53bff8820d383a6761ef8260e534",
+   "empreinte_titres": "6adfccfe313f539110f539b8c3630830a73f681e",
    "figures": 0,
    "mots_prose": 2770,
    "n_cellules": 0,
@@ -4371,7 +4384,9 @@
     "3 Trois caisses, un même statut",
     "3.1 Des établissements publics tenus d'une comptabilité commerciale",
     "3.2 Un budget de gestion, non un plafond de prestations",
-    "3.3 La tutelle et le contrôle"
+    "3.3 La tutelle et le contrôle",
+    "3.3.1 1961-1989 : modificatifs, révision des comptes et tutelle sectorielle",
+    "3.3.2 1997-2005 : la tutelle du ministère du secteur et le régime des entreprises publiques"
    ]
   },
   "fr/caisses/index.html": {
@@ -4644,9 +4659,9 @@
    ]
   },
   "fr/compensation/_produits_base.html": {
-   "empreinte": "45c3b752a70dda8e00443d27703c63baac3e8762",
+   "empreinte": "4386383014de446e96679e16a0f4359cd77990a1",
    "empreinte_cellules": "b1112ac0b37bc8cd2f1595b13a2753f30b0e1bbb",
-   "empreinte_titres": "92c3c668cfb38a22f3f12946a250a008150df4f8",
+   "empreinte_titres": "24b57a9ac7a118103c8fdd67538cbc435ff39d7e",
    "figures": 0,
    "mots_prose": 25118,
    "n_cellules": 15308,
@@ -4655,6 +4670,8 @@
     "5 Les produits de base",
     "5.1 Vue d'ensemble",
     "5.2 La mise en place : les offices, la liste et la Caisse, 1962-1975",
+    "5.2.1 Les trois éléments : offices, loi des prix et liste, 1962-1970",
+    "5.2.2 1967-1975 : péréquation entre farines, prix réduit du blé et premier relèvement",
     "5.3 Les grandes réformes",
     "5.3.1 1984 : la suppression de la compensation des céréales, votée puis abrogée",
     "5.3.2 1991-1993 : la liberté des prix, sauf les produits de première nécessité, et le prix du blé fixé par le ministre",
@@ -5770,16 +5787,17 @@
    ]
   },
   "fr/energie/_produits_petroliers.html": {
-   "empreinte": "759934845c7363670a3f8c84dfdb1a66a1c67fd9",
+   "empreinte": "21c6ebea5c4409a677368054ab2be07a4d931093",
    "empreinte_cellules": "d00bdb20296cd333ea1223c2bb9b54591334f80a",
-   "empreinte_titres": "24e70be7930e03f915773a39d911154559669062",
+   "empreinte_titres": "ab6e04658d0e9ddefa305f8e5dbc30dcff3716b5",
    "figures": 1,
-   "mots_prose": 16622,
+   "mots_prose": 16628,
    "n_cellules": 8647,
    "titres": [
     "Table des matières",
     "7 Le raffinage, le transport et la distribution des produits pétroliers",
     "7.1 La Société tunisienne des industries de raffinage (STIR)",
+    "7.1.1 Mission et concours de l'État",
     "7.2 La Société de transport des hydrocarbures par pipelines (SOTRAPIL)",
     "7.2.1 Les rapports annuels en ligne",
     "7.2.2 L'opinion des commissaires aux comptes",
@@ -5928,21 +5946,24 @@
    ]
   },
   "fr/entreprises_publiques/_eau_communications.html": {
-   "empreinte": "5618e4107867feec6a3ea715cc8acb59572c5d88",
+   "empreinte": "e7f8bb1958a193e50a57879afe3f0bb9bd966998",
    "empreinte_cellules": "c2f2d6c035019325da8f22e5ed864c0fb885504c",
-   "empreinte_titres": "335392bc2c451f2ea5950c764f4d3572add9630c",
+   "empreinte_titres": "ae6f08a55fa72180ed97eb24ffac1b08a300a683",
    "figures": 0,
-   "mots_prose": 25506,
+   "mots_prose": 25526,
    "n_cellules": 11372,
    "titres": [
     "Table des matières",
     "13 L'eau et les communications",
     "13.1 La SONEDE",
+    "13.1.1 Mission, prix de l'eau et concours de l'État",
     "13.2 L'ONAS",
+    "13.2.1 Mission, redevances et concours de l'État",
     "13.3 Tunisie Télécom",
     "13.3.1 Les rapports annuels en ligne",
     "13.3.2 L'opinion des commissaires aux comptes",
-    "13.4 La Poste"
+    "13.4 La Poste",
+    "13.4.1 Mission, gouvernance et comptes courants postaux"
    ]
   },
   "fr/entreprises_publiques/_emploi_comptes.html": {
@@ -6114,23 +6135,28 @@
    ]
   },
   "fr/entreprises_publiques/_offices.html": {
-   "empreinte": "c529aebe316c5cc2da66df28ee34675202ea7c85",
+   "empreinte": "216a3b3784da967999da04c5317e5a4bbac9ac08",
    "empreinte_cellules": "d664fef09260eaedffc8c0047af259ee4c84b903",
-   "empreinte_titres": "034fb5fbeac3bc2e4249149c1c165c5e37f45f76",
+   "empreinte_titres": "b2806aeacc8fa125f0b863831bd6ec75d87663ce",
    "figures": 0,
-   "mots_prose": 49853,
+   "mots_prose": 49884,
    "n_cellules": 23349,
    "titres": [
     "Table des matières",
     "12 Les offices et les monopoles",
     "12.1 L'Office des céréales",
+    "12.1.1 Mission et concours de l'État",
     "12.2 L'Office national de l'huile",
+    "12.2.1 Mission et concours de l'État",
     "12.3 La RNTA",
     "12.4 L'Office du commerce de la Tunisie",
+    "12.4.1 Mission et concours de l'État",
     "12.5 La Régie des alcools",
     "12.6 La Manufacture des tabacs de Kairouan",
     "12.7 L'Office des terres domaniales",
+    "12.7.1 Mission et concours de l'État",
     "12.8 La Pharmacie centrale de Tunisie",
+    "12.8.1 Mission et concours de l'État",
     "12.9 La SOTUMAG",
     "12.9.1 Capital, résultats et dividende",
     "12.9.2 L'opinion des commissaires aux comptes"
@@ -6257,27 +6283,32 @@
    ]
   },
   "fr/entreprises_publiques/_transports.html": {
-   "empreinte": "149e19b0135d56c7e01408251f4e930a6617e0cc",
+   "empreinte": "bdeca264de091d98077e88d2d4fa43ad0fd83df9",
    "empreinte_cellules": "1a03149ae1a672d7324b1880d25d4f52440c77f5",
-   "empreinte_titres": "aa411a677c7cf34fbd19883d199aa7c1343fb8d3",
+   "empreinte_titres": "5a91ec8d06e5396aa9b9ebd177f47b54f2612e7f",
    "figures": 5,
-   "mots_prose": 61528,
+   "mots_prose": 61567,
    "n_cellules": 28997,
    "titres": [
     "Table des matières",
     "11 Les transports",
     "11.1 Tunisie Autoroutes",
+    "11.1.1 Mission, concessions et péages",
     "11.2 La Transtu",
+    "11.2.1 Mission et concours de l'État",
     "11.3 La Société nationale des chemins de fer tunisiens (SNCFT)",
     "11.4 La Société du réseau ferroviaire rapide de Tunis (RFR)",
     "11.5 La Société du métro léger de Sfax",
     "11.6 Tunisair",
     "11.6.1 L'opinion des commissaires aux comptes",
+    "11.6.1.1 Les motifs de réserve de 2002 à 2015",
     "11.6.2 Les sociétés consolidées, de 2006 à 2022",
     "11.7 L'Agence technique des transports terrestres (ATTT)",
     "11.8 L'Office de l'aviation civile et des aéroports (OACA)",
+    "11.8.1 Mission, concessions et redevances",
     "11.9 L'Office de la marine marchande et des ports (OMMP)",
     "11.10 La Compagnie tunisienne de navigation (CTN)",
+    "11.10.1 Statut, capital, garanties et personnel",
     "11.11 La Société nationale de transport interurbain (SNTRI)",
     "11.12 Les sociétés régionales de transport",
     "11.12.1 La Société régionale de transport de Sfax",
@@ -7126,9 +7157,9 @@
    ]
   },
   "fr/fiscalite/_impot_revenu.html": {
-   "empreinte": "e01f4d4c55e2e19e6393a7d5e1c5704a1da29bae",
+   "empreinte": "63cb104daddf274dd06a7f5168b2fa5f657c4eb5",
    "empreinte_cellules": "157ed02dc56ab8fbbeb17a4f1c308fe600798b98",
-   "empreinte_titres": "2ac530871f790cd48d164d0e3537765d0c99e7e2",
+   "empreinte_titres": "4b6bb978dc9db3fe55ec374df1e526361dfee478",
    "figures": 2,
    "mots_prose": 40768,
    "n_cellules": 7710,
@@ -7138,12 +7169,16 @@
     "2.1 Avant l'IRPP : impôts cédulaires et contribution personnelle d'État (jusqu'aux revenus de 1989)",
     "2.1.1 L'héritage beylical et colonial (avant 1956)",
     "2.1.2 La fiscalité agricole et foncière, du Protectorat à l'indépendance",
+    "2.1.2.1 Le poids de ces impôts sous le Protectorat",
+    "2.1.2.2 Leur devenir après l'indépendance",
     "2.1.3 Le système cédulaire et la contribution personnelle d'État après l'indépendance",
     "2.1.4 Les tarifs successifs de la contribution personnelle d'État",
     "2.1.5 Le plafonnement de la cotisation effective",
     "2.1.6 La suppression de 1990",
     "2.2 L'institution de 1989-1990",
     "2.3 Comment se calcule l'IRPP",
+    "2.3.1 La chaîne de calcul en neuf opérations",
+    "2.3.2 La chaîne en formules",
     "2.4 L'évolution du barème",
     "2.4.1 Revenus 1990 à 2016",
     "2.4.2 Revenus 2017 à 2024",
@@ -7242,9 +7277,9 @@
    ]
   },
   "fr/fiscalite/_patrimoine_immobilier.html": {
-   "empreinte": "c28b52cb3736ce7a0a270b80c9d5e3ef6e99c45f",
+   "empreinte": "27788db1ea5078070d8a4ff4a03dd4b3b99bb419",
    "empreinte_cellules": "19707527ace4337cae2684a2a8e7d796ecc7cf39",
-   "empreinte_titres": "8054bf7d3dec7fe0b10e631c28fce82986428ffa",
+   "empreinte_titres": "fcab6b642de002241f3a8cb72ce0372dfef878e7",
    "figures": 2,
    "mots_prose": 14480,
    "n_cellules": 4074,
@@ -7254,6 +7289,9 @@
     "6.1 Vue d'ensemble",
     "6.2 La mise en place : les antécédents et le tarif de 1969",
     "6.2.1 Les antécédents fonciers",
+    "6.2.1.1 Avant 1885 : le droit musulman des biens et les habous",
+    "6.2.1.2 La loi foncière de 1885 et l'immatriculation, 1885-1892",
+    "6.2.1.3 De l'indépendance au code des droits réels, et après",
     "6.2.2 Le droit d'enregistrement avant 1969",
     "6.2.3 Le tarif de 1969",
     "6.3 Les grandes réformes",
@@ -7964,18 +8002,19 @@
    ]
   },
   "fr/logement/_promotion_immobiliere.html": {
-   "empreinte": "c3374e239e39998ed47dda2554cf05cea3918fc2",
+   "empreinte": "47d39a5385dc0ef9fa7ff360132688d3d1c9fd93",
    "empreinte_cellules": "96adab777d0441279aa07f151223129f9b25e034",
-   "empreinte_titres": "de6f67f1246e83b76382e06944e381ce5ec20359",
+   "empreinte_titres": "510586138f591cbd7a97090b617d672f29ee98a8",
    "figures": 0,
-   "mots_prose": 11979,
+   "mots_prose": 11986,
    "n_cellules": 7820,
    "titres": [
     "Table des matières",
     "4 Le foncier et la promotion immobilière",
     "4.1 L'Agence foncière d'habitation",
     "4.2 La Société de promotion des logements sociaux",
-    "4.3 La SNIT"
+    "4.3 La SNIT",
+    "4.3.1 Mission, capital et logement social"
    ]
   },
   "fr/logement/_renovation_travaux.html": {
@@ -9208,9 +9247,9 @@
    ]
   },
   "fr/retraites/_secteur_public.html": {
-   "empreinte": "f933a0647c387ed015431bd45a99d892134fefb4",
+   "empreinte": "876e52d19f4a26e91426b433d96f119035f5e791",
    "empreinte_cellules": "a98c391691052350300803e0e9626771ccf3892e",
-   "empreinte_titres": "f04d5fa2747dc732ac4c3e84243eb541889623fd",
+   "empreinte_titres": "8105c0d2175fd9a3b8c17d65b05360e1821a43ec",
    "figures": 4,
    "mots_prose": 30811,
    "n_cellules": 2114,
@@ -9218,6 +9257,8 @@
     "Table des matières",
     "2 Le secteur public : la CNRPS",
     "2.1 Avant 1985 : le régime de la loi n° 59-18",
+    "2.1.1 L'ouverture du droit",
+    "2.1.2 Le calcul et ses refontes",
     "2.2 Le régime de la loi n° 85-12",
     "2.2.1 Les principes et le champ",
     "2.2.2 L'ouverture du droit",
