@@ -20,10 +20,10 @@ colonnes:
   cycle: cycle de négociation auquel le décret se rattache
   texte: clé de citation du décret (résout dans precis/fr/references.json)
   nature: augmentation générale, spécifique, ou majoration d'indemnités
-  date_effet: date d'effet énoncée par le décret ; vide si le texte n'en énonce aucune
-  categorie: catégorie statutaire (A1 à D), poste d'ouvriers, ou « tous »
+  date_effet: date d'effet énoncée par le décret
+  categorie: catégorie statutaire (A1 à D), poste d'ouvriers, ou « tous » (montant uniforme)
   montant: montant mensuel en dinars, tel que le décret le fixe
-  statut: lu (valeur lue dans le texte) ou « date non établie »
+  statut: lu (valeur lue dans le texte)
 
 sources:
   - decret2015-462
@@ -53,10 +53,15 @@ reserves:
     être calculé sans lui adjoindre un traitement de référence, qui n'est pas dans ces
     textes.
 
-  date_non_etablie: >-
-    Le décret n° 2015-462 n'énonce aucune date d'effet : sa ligne porte le statut
-    « date non établie », date_effet reste vide, et elle est écartée de toute série
-    datée plutôt que rattachée à une date supposée.
+  decret_2015_462: >-
+    Le décret gouvernemental n° 2015-462 du 24 juin 2015 relève de 50 dinars, « à
+    compter du 1er janvier 2015 », les montants d'une liste fermée de 41 indemnités
+    spécifiques, au titre de l'année 2014 (art. 1er, lu dans l'édition arabe du JORT
+    n° 51 du 26 juin 2015, p. 1625 ; liste pp. 1626-1627, mêmes libellés que celle du
+    décret n° 2016-1). Le montant est uniforme, sans distinction de catégorie : sa ligne
+    porte la catégorie « tous ». La série cumulée par catégorie (figures) l'écarte, car
+    elle n'additionne que des montants fixés par catégorie ; la grille des montants le
+    donne à sa date.
 
   cumul_et_tranche: >-
     Un même décret sert souvent plusieurs tranches à des dates successives, et le
@@ -77,7 +82,7 @@ reserves:
 
   2019_209_edition_arabe: >-
     Le décret n° 2019-209 a été consulté dans l'édition arabe du Journal officiel, de
-    même que l'article 15 de la loi de finances pour 2026.
+    même que l'article 15 de la loi de finances pour 2026 et le décret n° 2015-462.
 
 titres_en_infobulle: >-
   Les intitulés officiels de ces décrets font de 234 à 383 caractères. Ils ne sont pas

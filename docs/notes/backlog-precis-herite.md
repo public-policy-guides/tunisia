@@ -1874,7 +1874,7 @@ liste qui suit le tableau, citations comprises. Restent :
     loi n° 87-83 (LF 1988), art. 60 et 61 : lus et versés à `#sec-fp-anciens` le 1er novembre 2026 (PR #693 ; texte tel que modifié par la loi n° 2005-55 : à relever) ; loi n° 2005-88 (anciens présidents de la République) : à lire ;
   - décret n° 76-843 : jour exact d'entrée en vigueur (fascicule des 24-28 septembre 1976 couvrant plusieurs jours) ;
     reste en fourchette ;
-  - effet du décret n° 2015-462 : aucune date d'effet énoncée, reste ouvert ;
+  - ~~effet du décret n° 2015-462~~ : FAIT (branche `guide-2015-462-date`) — l'art. 1er (JORT n° 51 du 26 juin 2015, éd. arabe, p. 1625) énonce « à compter du 1er janvier 2015 » ; guide fr et ar corrigés ;
   - corrections de données : jort_cache porte 91-666 pour le décret imprimé 91-664 (confirmé à l'image, clé
     `decret91-664`) ; le PDF du rapport FMI 00/37 (sans couche texte, lu dans la page HTML) est à cataloguer dans
     `tunisia-data/sources/` (celui de 97/57 l'est) ;
