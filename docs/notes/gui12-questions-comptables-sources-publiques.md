@@ -241,3 +241,141 @@ Aucune mention d'arriérés dans les éditions base 2015 (recherche « arriéré
 - Pas de comptes de secteur 2018 en base 1997, ni de raccord publié 1983/1997 et 1997/2015 par
   secteur.
 - CNRPS : aucune ventilation des dépenses du régime général après 2018.
+
+
+## Complément du 29/12 (soir) : rapports de clôture du budget (QC19, QC27)
+
+Bilan révisé : **0 RÉSOLUE, 11 PARTIELLES, 19 OUVERTES** (#25 et #33 passent en partielle).
+
+### GUI-12 : QC19 (#25) et QC27 (#33) au vu des rapports de clôture du budget de l'État
+
+Lecture seule, 40 min. Documents lus (texte extrait par pdftotext ; « p. » = page du fichier PDF) :
+
+- Cour des comptes, *Rapport sur la clôture du budget de l'État* (تقرير عن غلق ميزانية الدولة), exercices
+  2018 à 2022 : `~/data/policy-guides-sources/tunisia/legislation-pdfs/Lois_de_Reglement/loi_reglement_{2018..2022}_fr.pdf`
+  (les fichiers sont nommés « loi_reglement » mais ce sont les rapports de la Cour, en arabe). Le
+  texte de la loi de règlement et ses annexes ne sont pas dans le dépôt.
+- Ministère des Finances, *Rapport sur le budget de l'État 2022* (تقرير حول ميزانية الدولة لسنة 2022),
+  finances.gov.tn, `sites/default/files/2021-12/تقرير حول ميزانية الدولة لسنة 2022.pdf`, copie
+  dans `/tmp/gui12/reglement/rapport_budget_2022.pdf`.
+- Ministère des Finances, *Résultats provisoires de l'exécution du budget de l'État, fin décembre 2024*
+  (`tunisia-data/data/raw/minfinances/execution_budget_dec2024.pdf`, note méthodologique, p. 24-27).
+- INS : D.211 et P.51g de l'administration centrale lus par `uv run cnat serie` (tunisia-data),
+  *Les comptes de la nation* 2018-2022 (p. 96-97) et 2021-2025 (p. 96-97).
+
+## QC19 (#25) : TVA nette des restitutions ? → PARTIELLE
+
+**Établi sur pièce.**
+1. La TVA budgétaire est **nette des restitutions de crédits, en caisse**. Ministère des Finances,
+   *Rapport sur le budget de l'État 2022*, p. 12 : à fin octobre 2021, les recouvrements du régime
+   intérieur progressent de 12,2 % (+1 990 MD), « compte tenu du ralentissement du rythme de
+   restitution des excédents d'impôt (−304 MD) ». La Cour des comptes reprend ce constat pour la TVA
+   intérieure (rapport 2021, p. 56, note 40, qui cite cette page 12). Une baisse des restitutions ne
+   peut augmenter le produit que si les restitutions sont déduites des recettes. Base caisse :
+   note méthodologique du ministère, *exécution fin décembre 2024*, p. 24 (« Encaissements pour les
+   recettes »).
+2. **Les montants annuels des restitutions ne sont pas publiés** dans les rapports de la Cour 2018-2022.
+   Une recherche de « فائض الأداء », « استرجاع الأداء » et « الأداء الزائد » dans les cinq rapports ne
+   donne que la phrase de 2021. La même recherche dans le rapport budgétaire 2022 ne donne que la page 12.
+3. Recoupement de la TVA de la Cour (régime intérieur + importation) avec le D.211 de
+   l'administration centrale publié par l'INS (D.211 des APU = D.211 de l'administration centrale) :
+
+| Année | TVA réalisée, Cour des comptes (MD) | Source | D.211 INS (MD) | INS − budget | % |
+|---|---|---|---|---|---|
+| 2018 | 7 372,962 (3 394,304 + 3 978,658) | rapport 2019, p. 56 | 7 534,5 | +161,5 | +2,2 |
+| 2019 | 7 798,047 | rapport 2020, p. 43 | 7 927,8 | +129,8 | +1,7 |
+| 2020 | 7 202,113 | rapport 2021, p. 56 | 7 174,4 | −27,7 | −0,4 |
+| 2021 | 8 765,754 | rapport 2021, p. 56 ; rapport 2022, p. 45 | 8 745,0 | −20,8 | −0,2 |
+| 2022 | 10 176,774 | rapport 2022, p. 45 | 10 429,3 | +252,5 | +2,5 |
+
+INS : CN 2018-2022, p. 97 (2018-2020) ; CN 2021-2025, p. 97 (2021-2022). Tous les écarts dépassent
+le seuil de 0,05 MD.
+
+**Lecture.** Les deux sources sont nettes des restitutions et suivent toutes deux la caisse ; la
+restitution ne peut donc pas, à elle seule, expliquer un écart. L'écart change de signe d'une année
+à l'autre (+2 %, puis −0,3 %, puis +2,5 %). Cela fait penser à un retraitement de calendrier (droits
+constatés, restitutions rattachées à l'exercice du crédit) plutôt qu'à une différence de concept.
+C'est une hypothèse, non vérifiée.
+<!-- TODO (documentaliste) : vérifier si une part de la TVA est affectée à des comptes spéciaux du
+Trésor ou à d'autres APU hors titre I. Ce serait un écart de périmètre possible pour 2018, 2019 et
+2022, non vérifié ici. -->
+
+**Question réduite pour l'INS.** « Le D.211 de l'administration centrale reprend-il la TVA budgétaire
+nette des restitutions payées dans l'année (base caisse), ou applique-t-il un retraitement
+(restitutions rattachées à l'exercice du crédit, décalage de recouvrement) ? Qu'est-ce qui explique
+les écarts au réalisé budgétaire (+161,5 MD en 2018, +129,8 en 2019, −27,7 en 2020, −20,8 en 2021,
++252,5 en 2022) ? »
+
+## QC27 (#33) : rubriques du titre II en P.51g → PARTIELLE
+
+**Établi sur pièce.**
+1. **2018-2019, ancienne nomenclature (titre II).** Cour des comptes, rapport 2019, p. 99 :
+   - investissements directs réalisés : 3 510,329 MD (2018) et 3 228,576 MD (2019), dont ceux liés
+     aux ressources extérieures affectées : 672,826 et 515,100 ;
+   - financement public : 1 702,077 et 2 001,255 MD.
+
+   Rapport 2019, p. 106 : le financement public sur ressources de l'État se ventile **par nature** :
+
+   | Nature | 2018 | 2019 |
+   |---|---|---|
+   | Investissements | 246,560 | 290,543 |
+   | Interventions | 1 202,321 | 1 410,827 |
+   | Remboursement de prêts | 50,800 | 51,503 |
+   | Participations | 55,621 | 105,531 |
+   | Prêts | 1,620 | 1,7 |
+   | Équilibre financier | 61,300 | 64 |
+   | Assainissement des entreprises publiques | 50,000 | 0 |
+   | Total | 1 668,222 | 1 924,104 |
+
+2. **2020-2022, nomenclature de la loi organique du budget 2019-15.** Le titre II disparaît ; la
+   partie « dépenses d'investissement » réalisée vaut 4 049,161 MD en 2020, 3 625,847 en 2021 et
+   3 525,052 en 2022. Elle se ventile entre budget général, emprunts extérieurs affectés, comptes
+   spéciaux du Trésor et fonds de concours (rapport 2020, p. 81 ; rapport 2021, p. 157 ; rapport 2022,
+   p. 139 ; sommes recalculées, exactes). Les dépenses d'opérations financières (participations,
+   prêts) forment une partie distincte : 187,809 ; 302,565 ; 133,662 MD.
+3. Le ministère des Finances, en présentation MSFP, classe l'investissement de la Défense en biens
+   et services, non en dépenses en capital (*exécution fin décembre 2024*, p. 27). L'INS capitalise
+   l'armement (CN 2021-2025, p. 11, déjà cité dans la note GUI-12).
+
+**Recoupement** (investissements directs + investissements du financement public jusqu'en 2019 ;
+dépenses d'investissement ensuite) face au P.51g de l'administration centrale (INS, CN 2018-2022,
+p. 96 et CN 2021-2025, p. 96) :
+
+| Année | Budget (MD) | P.51g S1311 (MD) | Écart | Part couverte (%) |
+|---|---|---|---|---|
+| 2018 | 3 756,889 | 4 665,3 | 908,4 | 80,5 |
+| 2019 | 3 519,119 | 4 496,9 | 977,8 | 78,3 |
+| 2020 | 4 049,161 | 5 086,4 | 1 037,2 | 79,6 |
+| 2021 | 3 625,847 | 4 620,1 | 994,3 | 78,5 |
+| 2022 | 3 525,052 | 4 162,2 | 637,1 | 84,7 |
+
+**Lecture.** Les rubriques budgétaires d'investissement, emprunts affectés et fonds spéciaux
+compris, couvrent 78 à 85 % du P.51g, de façon stable sur cinq ans et à travers le changement de
+nomenclature. Ajouter les interventions du financement public (1 202 et 1 411 MD) mène à 106 et 110 %
+en 2018-2019 : elles ne passent donc pas en bloc. Le résidu, de 0,64 à 1,04 milliard de dinars, n'est
+pas décomposé. Les pistes (FBCF des EPA nationaux sur ressources propres ou transferts, R&D
+capitalisée, armement s'il n'est pas déjà dans l'investissement) restent des hypothèses, sans source.
+Les rapports de la Cour ne ventilent pas l'investissement par nature économique (terrains,
+bâtiments, équipements, études) ; ils le ventilent par ministère et par source de financement.
+
+**Question réduite pour l'INS.** « La FBCF de l'administration centrale est-elle établie à partir des
+dépenses d'investissement du budget (investissements directs et investissements du financement
+public, toutes sources : budget général, emprunts extérieurs affectés, comptes spéciaux, fonds de
+concours), soit 78 à 85 % du P.51g en 2018-2022 ? Quels postes forment le complément (0,64 à
+1,04 milliard de dinars) : FBCF propre des EPA nationaux, part des interventions de développement,
+R&D, armement ? »
+
+## Reports
+- Texte des lois de règlement et de leurs annexes (tableaux par article) non trouvé dans le dépôt
+  ni dans `~/data` : seuls les rapports de la Cour sont disponibles. Non cherché sur le web, faute de temps.
+- Rapports de la Cour 2023-2024 (clôture) non examinés ; rapports semestriels du ministère
+  (`telechargements/`) : pas de couche texte exploitable, recherche sans résultat, non océrisés.
+- Ventilation par nature (articles et paragraphes) de l'investissement : à chercher dans les annexes
+  de la loi de règlement ou dans les données ADEB (mizaniatouna).
+- TVA affectée aux comptes spéciaux du Trésor : non vérifiée (TODO ci-dessus).
+
+## Lacunes
+- Montants annuels des restitutions de crédits de TVA : non publiés dans les sources lues. Seule la
+  variation de −304 MD à fin octobre 2021 est publiée.
+- Table de passage de l'INS entre les dépenses d'investissement du budget et le P.51g : non publiée.
+  Le rapprochement ci-dessus est un ordre de grandeur, non un raccord.
