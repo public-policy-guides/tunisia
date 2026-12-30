@@ -115,3 +115,17 @@ Texte complet (socle, inchangé) :
   « bandeau-verification » (Q379 c : verification.yml vide, 254 chapitres × langue en premier jet) ; relancer
   `ppg-country criteria` après fusion ; l'étape non vérifiée (61e) reste à identifier.
 - [ ] Explorateur : proposé 2, critère 3 (explorateur traduit) non mesuré par core : rien à faire.
+
+## Niveau 2 du bandeau (Q395 a, tunisia #173, 30/12)
+
+- [x] Plans de rattachement (6 dispositifs), registre `sources/citations-jo.yml` 50/50 vérifiées et conservées
+  (sha256) ; niveau 2 (fr) : fiscalite/_impot_revenu 22/22, _impot_societes 11/11, _tva 5/5,
+  retraites/_secteur_public 12/12.
+- [ ] cotisations_sociales/_taux_global retenu par la concordance guide/modèle (14/16) : PST au 1996-11-22
+  (guide : loi 2002-24 ; modèle : loi 60-30, même taux) ; maladie au 1996-10-01 (modèle 3,43 % / 1,32 %, dispositif
+  cnss sans valeur). Aligner le dispositif cnss (`ppg-align`), puis relancer `ppg-verification --write`.
+- [ ] Étape irpp « avant 1956 » (a_reconstituer, raison en commentaire) : lire au JOT les décrets du 23/12/1918
+  (n° 103-104) et du 29/3/1945 (n° 32 et suivants), à l'image ou dans l'édition française (Gallica) ; aussi
+  1919 et 1932 ; page JORT de la loi 89-114 art. 2. Seule cause du palier 2 du guide (`ppg-country criteria` : 60/61).
+- [ ] Éditions arabes : aucun plan ne pointe les chapitres ar (bandeaux ar au niveau 1).
+- [ ] `.gitignore` : ligne canonique `**/_socle_*` (`ppg-doctor --fix`, conseil de core) à la place de la liste.
