@@ -1013,7 +1013,15 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     plafond d'assiette 1960-1975 (probable) ; modèle #645 confirmé, rien à changer. D. 99-2266 : déjà lu (TXT-22 b).
     Lecture à l'image (OCR bloqué : ppg-long en attente de créneau). Reports : lois 61-9, 64-31, 75-82 ; arrêtés
     29/3/1961 et 16/8/1961 ; loi 60-30 art. 42 et 90 ; plafond d'assiette après 1975 (LF 1975, JORT 80/1974).
-- [ ] **Hygiène : catalogue JORT** (signalé à TXT-22 c, 30/12 ; accord à soumettre par roadmap, rien écrit dans ~/data).
+- [x] **Q365 a fait (30/12)** : `jort_cache.db` et `jort_texte.db` liés (cp -al, mêmes inodes, quick_check ok,
+  79 790 textes) dans `~/data/policy-guides-sources/tunisia/jort-catalogue/` ; MANIFEST : machine-config #8 ;
+  `JORT_DB` et `JORT_CACHE_DB` dans `~/.bashrc` (copie `.bashrc.bak-2026-12-30`) et `env` du serveur `jort-tunisie`
+  de `~/.pi/agent/mcp.json` (copie `.bak-2026-12-30`) ; tunisia-data #207 (`catalogue.py` lit `JORT_DB`) ; fichier
+  vide de legislation-pdfs supprimé (accord consigné) ; `jort_api stats` répond sur le nouveau chemin.
+  - [ ] 04/01 (rappel de roadmap, après la passe restic A) : supprimer l'ancien chemin
+    (`~/projets/PDFs-legislation-tunisie/jort_cache.db`, `jort_texte.db`, -shm, -wal) après contrôle des inodes, et
+    `PDFs-legislation-tunisie/data/jort_cache.db` (vide).
+- [x] (proposition) **Hygiène : catalogue JORT** (signalé à TXT-22 c, 30/12 ; accord à soumettre par roadmap, rien écrit dans ~/data).
   Faits : `~/data/policy-guides-sources/tunisia/legislation-pdfs/jort_cache.db` est vide (0 octet, créé le 26/12 à
   08:11, non suivi par git : probablement une ouverture SQLite sur un mauvais chemin) ; le catalogue réel (247 Mo,
   tables `textes`, `fascicules_anciens`, `keywords`, FTS) est `~/projets/PDFs-legislation-tunisie/jort_cache.db`,
