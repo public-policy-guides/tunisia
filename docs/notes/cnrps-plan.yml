@@ -1,0 +1,9 @@
+# Rattachement du dispositif cnrps à son chapitre principal (décision Q395 a, 30/12/2026) : lu par
+# ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/cnrps.yml
+qmd: site/fr/retraites/_secteur_public.qmd
+chapitre:
+  titre: "Le secteur public : la CNRPS"
+  prefixe: cnrps
+sections: []
+base_legislative: false

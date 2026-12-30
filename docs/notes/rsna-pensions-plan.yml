@@ -1,0 +1,9 @@
+# Rattachement du dispositif rsna-pensions à son chapitre principal (décision Q395 a, 30/12/2026) : lu par
+# ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/rsna-pensions.yml
+qmd: site/fr/cotisations_sociales/_taux_global.qmd
+chapitre:
+  titre: "Le taux global et le coin social"
+  prefixe: rsna-pensions
+sections: []
+base_legislative: false

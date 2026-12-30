@@ -1,0 +1,9 @@
+# Rattachement du dispositif tva à son chapitre principal (décision Q395 a, 30/12/2026) : lu par
+# ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/tva.yml
+qmd: site/fr/fiscalite/_tva.qmd
+chapitre:
+  titre: "La taxe sur la valeur ajoutée (TVA)"
+  prefixe: tva
+sections: []
+base_legislative: false

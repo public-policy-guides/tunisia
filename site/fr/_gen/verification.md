@@ -33,7 +33,7 @@
 | consommation | [La dépense des ménages selon l'enquête budget-consommation](consommation/_enquete.html) | premier jet |
 | consommation | [Les prix à la consommation](consommation/_prix.html) | premier jet |
 | cotisations_sociales | [L'assiette](cotisations_sociales/_assiette.html) | premier jet |
-| cotisations_sociales | [Le taux global et le coin social](cotisations_sociales/_taux_global.html) | premier jet |
+| cotisations_sociales | [Le taux global et le coin social](cotisations_sociales/_taux_global.html) | premier jet — 10/10 dispositions datées prouvées par un texte conservé |
 | cotisations_sociales | [Les autres prélèvements sur les salaires](cotisations_sociales/_prelevements_salaires.html) | premier jet |
 | cotisations_sociales | [Les pensions](cotisations_sociales/_pensions.html) | premier jet |
 | cotisations_sociales | [L'assurance maladie](cotisations_sociales/_maladie.html) | premier jet |
@@ -95,13 +95,13 @@
 | finances_locales | [Les impôts sur l'activité](finances_locales/_impots_activite.html) | premier jet |
 | finances_locales | [Taxes, redevances et autonomie fiscale](finances_locales/_taxes_redevances.html) | premier jet |
 | finances_locales | [Les transferts de l'État](finances_locales/_transferts.html) | premier jet |
-| fiscalite | [L'impôt sur le revenu des personnes physiques (IRPP)](fiscalite/_impot_revenu.html) | premier jet |
-| fiscalite | [L'impôt sur les sociétés](fiscalite/_impot_societes.html) | premier jet |
+| fiscalite | [L'impôt sur le revenu des personnes physiques (IRPP)](fiscalite/_impot_revenu.html) | premier jet, comparé automatiquement aux textes (22/22) |
+| fiscalite | [L'impôt sur les sociétés](fiscalite/_impot_societes.html) | premier jet, comparé automatiquement aux textes (11/11) |
 | fiscalite | [L'impôt sur la fortune](fiscalite/_impot_fortune.html) | premier jet |
 | fiscalite | [Les contributions conjoncturelles au profit du budget de l'État](fiscalite/_contributions_conjoncturelles.html) | premier jet |
 | fiscalite | [Le patrimoine immobilier : mutations, plus-values, antécédents fonciers](fiscalite/_patrimoine_immobilier.html) | premier jet |
 | fiscalite | [Le droit de timbre et les droits d'enregistrement](fiscalite/_timbre_enregistrement.html) | premier jet |
-| fiscalite | [La taxe sur la valeur ajoutée (TVA)](fiscalite/_tva.html) | premier jet |
+| fiscalite | [La taxe sur la valeur ajoutée (TVA)](fiscalite/_tva.html) | premier jet, comparé automatiquement aux textes (5/5) |
 | fiscalite | [Les droits de consommation](fiscalite/_droits_consommation.html) | premier jet |
 | fiscalite | [Les droits de douane](fiscalite/_droits_douane.html) | premier jet |
 | fiscalite | [Les taxes au profit des fonds spéciaux du Trésor](fiscalite/_taxes_fonds_speciaux.html) | premier jet |
@@ -151,7 +151,7 @@
 | remunerations_publiques | [Les fonctions politiques](remunerations_publiques/_fonctions_politiques.html) | premier jet |
 | remunerations_publiques | [Le régime conventionnel public](remunerations_publiques/_regime_conventionnel.html) | premier jet |
 | remunerations_publiques | [Le régime de marché contrôlé](remunerations_publiques/_regime_marche_controle.html) | premier jet |
-| retraites | [Le secteur public : la CNRPS](retraites/_secteur_public.html) | premier jet |
+| retraites | [Le secteur public : la CNRPS](retraites/_secteur_public.html) | premier jet, comparé automatiquement aux textes (12/12) |
 | retraites | [Le secteur privé : la CNSS](retraites/_secteur_prive.html) | premier jet |
 | retraites | [Un regard extérieur : la Banque mondiale](retraites/_regard_banque_mondiale.html) | premier jet |
 | sante | [La politique sanitaire et l'élargissement de la couverture](sante/_histoire.html) | premier jet |
