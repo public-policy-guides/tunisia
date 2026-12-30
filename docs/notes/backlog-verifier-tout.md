@@ -107,3 +107,11 @@ Texte complet (socle, inchangé) :
   Bloque le passage de l'étape en bloquant dans les huit guides : prévenir la session policy-lab-deploy une fois vert.
 - [ ] D14 (socle `param_tables`) : les 6 tableaux `amen_*` du précis ne sont reproduits ni par le script tunisien
   (`openfisca_tables`) ni par le socle ; à régénérer ou retirer lors de la migration des générateurs du précis.
+
+## Critères de palier (core#455, 30/12 ; `ppg-country criteria --online`)
+
+- [x] Mesure du 30/12 : textes, statistiques, microdonnées, modèle, lab : déclaré 3 = proposé 3.
+- [ ] Guide : proposé 2 (60/61 étapes vérifiées ; bandeaux de vérification absents). Bandeaux posés par la PR
+  « bandeau-verification » (Q379 c : verification.yml vide, 254 chapitres × langue en premier jet) ; relancer
+  `ppg-country criteria` après fusion ; l'étape non vérifiée (61e) reste à identifier.
+- [ ] Explorateur : proposé 2, critère 3 (explorateur traduit) non mesuré par core : rien à faire.

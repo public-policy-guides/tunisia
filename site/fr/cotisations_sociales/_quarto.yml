@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - filtres/insecables.lua
+- _socle_verification.lua
 book:
   title: Cotisations sociales
   author: Mahdi Ben Jelloul

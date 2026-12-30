@@ -33,6 +33,7 @@ site-ar/_fig/
 **/_socle_pied.html
 **/_socle_theme.scss
 **/_socle_localisateurs.lua
+**/_socle_verification.lua
 
 # Secrets locaux (GEMINI_API_KEY…)
 .env

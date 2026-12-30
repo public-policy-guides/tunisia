@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - filtres/insecables.lua
+- _socle_verification.lua
 book:
   title: Les rémunérations dans le secteur public
   author: Mahdi Ben Jelloul

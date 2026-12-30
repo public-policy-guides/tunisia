@@ -14,6 +14,7 @@ site:
   - fr
   - ar
   langue_defaut: fr
+  verification: true
   csl: precis-ar.csl
   # Localisateurs `[@k, art. 4 et 5]` gardés dans la forme source, traduits au rendu (décision C', 16/12).
   filtres:
@@ -111,6 +112,7 @@ site:
   pages_generales:
   - index
   - {id: a-propos, menu: true}
+  - {id: verification, menu: true}
   - {id: contribute, menu: true}
   - correspondance-comptes
   - compte-apu
