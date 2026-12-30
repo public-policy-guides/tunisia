@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - filtres/insecables.lua
+- _socle_verification.lua
 book:
   title: Retraites
   author: Mahdi Ben Jelloul

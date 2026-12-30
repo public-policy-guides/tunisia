@@ -5,6 +5,7 @@ project:
 lang: ar
 filters:
 - _socle_localisateurs.lua
+- _socle_verification.lua
 book:
   title: الجباية
   author: Mahdi Ben Jelloul

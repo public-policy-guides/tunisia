@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - filtres/insecables.lua
+- _socle_verification.lua
 book:
   title: Le logement et la construction
   author: Mahdi Ben Jelloul

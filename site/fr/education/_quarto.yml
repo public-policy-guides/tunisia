@@ -5,6 +5,7 @@ project:
 lang: fr
 filters:
 - filtres/insecables.lua
+- _socle_verification.lua
 book:
   title: L'éducation et la formation
   author: Mahdi Ben Jelloul

@@ -5,6 +5,7 @@ project:
 lang: ar
 filters:
 - _socle_localisateurs.lua
+- _socle_verification.lua
 book:
   title: الاشتراكات الاجتماعية
   author: Mahdi Ben Jelloul
