@@ -33,7 +33,7 @@
 | consommation | [La dépense des ménages selon l'enquête budget-consommation](consommation/_enquete.html) | premier jet |
 | consommation | [Les prix à la consommation](consommation/_prix.html) | premier jet |
 | cotisations_sociales | [L'assiette](cotisations_sociales/_assiette.html) | premier jet |
-| cotisations_sociales | [Le taux global et le coin social](cotisations_sociales/_taux_global.html) | premier jet — 10/10 dispositions datées prouvées par un texte conservé |
+| cotisations_sociales | [Le taux global et le coin social](cotisations_sociales/_taux_global.html) | premier jet, comparé automatiquement aux textes (10/10) |
 | cotisations_sociales | [Les autres prélèvements sur les salaires](cotisations_sociales/_prelevements_salaires.html) | premier jet |
 | cotisations_sociales | [Les pensions](cotisations_sociales/_pensions.html) | premier jet |
 | cotisations_sociales | [L'assurance maladie](cotisations_sociales/_maladie.html) | premier jet |

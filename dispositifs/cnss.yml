@@ -70,10 +70,10 @@ etapes:
         article: art. 5
         jo: JORT n° 94 du 22 novembre 1996, p. 2320 (couche texte ; art. 2-5 sous la ligne « Page 2319 », donc p. 2320)
         url: https://www.pist.tn/jort/1996/1996F/Jo09496.pdf
-      - loi: Loi n° 2002-24 du 27 février 2002 modifiant la loi 96-101
-        article: art. 2 (réécrit les art. 1, 2, 6, 7 ; supprime l'art. 8) — l'art. 5 n'est pas cité, donc maintenu
-        jo: JORT n° 18 de 2002, p. 515 (image, OCR p. 515 partiel)
-        url: https://www.pist.tn/jort/2002/2002F/Jo0182002.pdf
+    # Loi n° 2002-24 du 27 février 2002 modifiant la loi 96-101 (JORT n° 18 de 2002, p. 515, image, OCR partiel ;
+    # https://www.pist.tn/jort/2002/2002F/Jo0182002.pdf) : son art. 2 réécrit les art. 1, 2, 6, 7 et supprime l'art. 8 ;
+    # l'art. 5 (0,4 %) n'est pas touché, donc maintenu. Retirée des textes de l'étape le 30/12/2026 : elle ne fixe pas
+    # le taux (alignement avec le modèle, concordance ppg-agreement : seul l'art. 5 de la loi 96-101 le fixe).
 
   - id: cnss-1997
     periode: paie 1997
