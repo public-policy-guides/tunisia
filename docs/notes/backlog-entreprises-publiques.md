@@ -87,3 +87,14 @@ Texte complet (socle, inchangé) :
 
 > - [ ] (2026-12-04 soir : localisé dans `/tmp/rendu_ep.log`, volume entreprises_publiques — `_recettes`, `_energie` (et `_garanties` selon son backlog) ; les `:::` des sources sont équilibrés (hors code), la cause est donc dans la sortie engendrée par les chunks ou dans le parsage pandoc → rendu `keep-md` à faire ; suivi dans `reperes-socio-fiscaux-tunisie/docs/notes/backlog-entreprises-publiques.md`, chantier programme-socle) Rendu FR Tunisie : avertissements Quarto « Div unclosed » / « ::: » dans un volume rendu le
 >   2026-12-04 (vers `_cessions.qmd`, entreprises_publiques ?) — antérieur, à localiser.
+
+## Sources des banques publiques dans tunisia-data (GUI-18, signalé par roadmap le 30/12)
+
+Constat de GUI-18 (notes-tunisie!1, fusionnée). À corriger dans ~/projets/tunisia-data, par branche et PR ; sans urgence.
+- [ ] `bh-bank/2017_consolide.pdf` : c'est toujours le fichier d'HexaByte (102 138 octets), pas les états de la BH.
+  Remplacer par les états financiers consolidés 2017 de la BH (site de la BH, BVMT ou CMF), provenance et SHA256 à
+  jour.
+- [ ] `bh-bank/2007_consolide.pdf` : mal cadré, sans aucune mention de périmètre ni de consolidation. Remplacer par les
+  vrais états consolidés 2007 de la BH (mêmes sources).
+- [ ] STB 2020 : la note de périmètre de consolidation manque ; la p. 21 du consolidé ne donne que l'actionnariat.
+  Chercher la note des états consolidés 2020 (rapport annuel complet, CMF).
