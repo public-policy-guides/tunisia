@@ -999,7 +999,14 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     (0.201.28), doublon 18 000 supprimé. Plafonds du régime (art. 102 rectifié, JORT 33/1993 p. 579 : 20 000 D
     services, 30 000 D production) en note. Reports : annexe II d'origine (1990-1992) non lue (valeurs 1990 notées D) ;
     aucune variable ne lit le barème.
-  - [ ] Plafond SS (TXT-22, `txt22-resultats.csv`) : loi 60-30 art. 40-41 (JORT 57/1960 p. 1605, lu à l'image) :
+  - [x] Plafond SS tranché (TXT-22 c, 30/12, `txt22c-notes.md`, `-resultats.csv`) : « 6 SMIG » = D. 74-499 art. 18
+    (JORT 30/1974, p. 917, à l'image), plafond des salaires de référence de la pension, effet au 1/1/1974 ; pas de
+    plafond d'assiette (art. 9 : 3,75 % sans plafond) ; 1960-1973 : aucun plafond de cotisation trouvé ; loi 57-73
+    art. 27 (JORT 43/1957, p. 588, OCR) : plafond en francs des rentes AT. → openfisca-tunisia #645 (0.201.60).
+    Reports : lois 61-9, 63-26, 64-31, 70-34, 75-82 et loi 60-33 (plafond d'assiette ?) ; rectificatif JORT 39/1974
+    p. 1252 ; plafond d'assiette CNSS après 1974 ; jort_cache.db de ~/data vide (catalogue utilisé :
+    ~/projets/PDFs-legislation-tunisie/jort_cache.db).
+  - [x] (historique) Plafond SS (TXT-22, `txt22-resultats.csv`) : loi 60-30 art. 40-41 (JORT 57/1960 p. 1605, lu à l'image) :
     cotisations sur « l'ensemble des salaires », sans plafond ; le « 6 SMIG » du modèle n'a pas de base dans cette
     loi ; art. 88 renvoie à l'art. 27 de la loi 57-73 (JORT 43/1957, non lu) pour les indemnités en espèces.
   - [x] Lots 6 et 4 relus (TXT-22 b, `txt22b-resultats.csv`, 12 vérifiés) : 0 faux à montants lus — technologues
