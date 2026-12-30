@@ -1,0 +1,545 @@
+citations:
+- jo: JORT n° 8 des 3-6 février 1959, p. 93-94 (image, OCR)
+  texte_cite: Loi n° 59-18 du 5 février 1959 fixant le régime des pensions civiles et militaires de retraite
+  url: https://www.pist.tn/jort/1959/1959F/Jo00859.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: a_verifier
+  note_verification: 'numéro 59-18 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1959/fr/Jo00859.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 80 du 31 décembre 1974, p. 2917 (art. 38) et p. 2918 (art. 39) (image)
+  texte_cite: Loi n° 74-101 du 25 décembre 1974 portant loi de finances pour la gestion 1975
+  url: https://www.pist.tn/jort/1974/1974F/Jo08074.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  - dispositifs/cnss.yml
+  statut: a_verifier
+  note_verification: 'numéro 74-101 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1974/fr/Jo08074.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 20 du 12 mars 1985, p. 359 (art. 9) et p. 360 (art. 13) (image, OCR)
+  texte_cite: Loi n° 85-12 du 5 mars 1985 portant régime des pensions civiles et militaires de retraite
+    et des survivants dans le secteur public
+  url: https://www.pist.tn/jort/1985/1985F/Jo02085.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: a_verifier
+  note_verification: 'numéro 85-12 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1985/fr/Jo02085.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 50 du 28 juin 1994, p. 1086
+  texte_cite: Loi n° 94-71 du 27 juin 1994 relative à la révision des taux de la contribution aux régimes
+    de retraite dans le secteur public
+  url: https://www.pist.tn/jort/1994/1994F/Jo05094.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1994/fr/Jo05094.pdf
+  sha256: e66b5e211f042a56a17f90bbf9d0d64505900ff0171ae21d2c4bd57646ba82df
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 94-71 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 104 du 28 décembre 2001, p. 4260
+  texte_cite: Loi n° 2001-123 du 28 décembre 2001 portant loi de finances pour l'année 2002
+  url: https://www.pist.tn/jort/2001/2001F/Jo1042001.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2001/fr/Jo1042001.pdf
+  sha256: d6e7200499d8696959eaaafd3d83e03a7205a6707976402df188bbb1168f96d2
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2001-123 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 51 du 26 juin 2007, p. 2198
+  texte_cite: Loi n° 2007-43 du 25 juin 2007 modifiant et complétant les lois régissant les pensions servies
+    au titre des régimes de retraite, d'invalidité et de survivants dans les secteurs public et privé
+  url: https://www.pist.tn/jort/2007/2007F/Jo0512007.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2007/fr/Jo0512007.pdf
+  sha256: 12da7679bf2c216af2de5cd4245dae79e4bc16ba41f755d58479f675e1eb3258
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2007-43 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 41 du 7 juin 2011, p. 844
+  texte_cite: Décret-loi n° 2011-48 du 4 juin 2011 modifiant les lois régissant les pensions civiles et
+    militaires de retraite et des survivants dans le secteur public
+  url: https://www.pist.tn/jort/2011/2011F/Jo0412011.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2011/fr/Jo0412011.pdf
+  sha256: 3ca892914d349e3e2dafcaad78ca62ae898a0350f558a055d86b77c3ac035225
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2011-48 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 35 du 30 avril 2019, p. 1314
+  texte_cite: Loi n° 2019-37 du 30 avril 2019 modifiant et complétant la loi n° 85-12 du 5 mars 1985 relative
+    au régime des pensions civiles et militaires de retraite et des survivants dans le secteur public
+  url: https://www.pist.tn/jort/2019/2019F/Jo0352019.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2019/fr/Jo0352019.pdf
+  sha256: 78a2394ca7a502bc2b122a3df9bcc8ec608bd26b9e51a5db43fcb0d5e4bbaae0
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2019-37 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 10 des 9, 13 et 16 mars 1973, p. 356 (image, OCR)
+  texte_cite: Décret n° 73-91 du 12 mars 1973 portant organisation des régimes de prévoyance sociale
+  url: https://www.pist.tn/jort/1973/1973F/Jo01073.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: a_verifier
+  note_verification: 'numéro 73-91 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1973/fr/Jo01073.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 36 du 24 mai 1974, p. 1109 (image, OCR)
+  texte_cite: Décret n° 74-572 du 22 mai 1974 relatif au capital-décès
+  url: https://www.pist.tn/jort/1974/1974F/Jo03674.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: a_verifier
+  note_verification: 'numéro 74-572 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1974/fr/Jo03674.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 13 du 16 février 1993, p. 246-247 (image, OCR)
+  texte_cite: Décret n° 93-308 du 1er février 1993 relatif au régime du capital-décès
+  url: https://www.pist.tn/jort/1993/1993F/Jo01393.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  statut: a_verifier
+  note_verification: 'numéro 93-308 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1993/fr/Jo01393.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 49 du 19 juin 2007, p. 2157-2158 (art. 4) et p. 2162 (art. 13) (image, OCR)
+  texte_cite: Décret n° 2007-1406 du 18 juin 2007 fixant l'assiette de calcul des taux de cotisations
+    dues au titre du régime de base d'assurance maladie et ses étapes d'application
+  url: https://www.pist.tn/jort/2007/2007F/Jo0492007.pdf
+  fichiers:
+  - dispositifs/cnrps.yml
+  - dispositifs/cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2007/fr/Jo0492007.pdf
+  sha256: a10211bb68cf8d873fe7337f34f7faaa56afdafeb578b066d140d207ab06f448
+  page_constatee: 2
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2007-1406 retrouvé dans la couche texte du fascicule (page PDF 2)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 30 du 14 avril 1995, p. 690 (art. 1er, début), p. 691 (art. 1er fin, art. 2) et p. 693 (art.
+    28) (couche texte)
+  texte_cite: Décret n° 95-538 du 1er avril 1995 relatif à la fixation des taux de cotisations au régime
+    de réparation des préjudices résultant des accidents du travail et des maladies professionnelles
+  url: https://www.pist.tn/jort/1995/1995F/Jo03095.pdf
+  fichiers:
+  - dispositifs/cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1995/fr/Jo03095.pdf
+  sha256: 716e7c8a5d42945a0778df9276904b484dca81375e035955e1cf87ef179ecfef
+  page_constatee: 2
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 95-538 retrouvé dans la couche texte du fascicule (page PDF 2)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 15 du 22 février 1994, p. 309 (art. 15) et p. 310 (art. 16) (couche texte)
+  texte_cite: Loi n° 94-28 du 21 février 1994 portant régime de réparation des préjudices résultant des
+    accidents du travail et des maladies professionnelles
+  url: https://www.pist.tn/jort/1994/1994F/Jo01594.pdf
+  fichiers:
+  - dispositifs/cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1994/fr/Jo01594.pdf
+  sha256: bd143d4a6c8896c20fec636fabcc5cfad9eca28702e9432ea4e94a7b4441b72e
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 94-28 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 94 du 22 novembre 1996, p. 2320 (couche texte ; art. 2-5 sous la ligne « Page 2319 », donc
+    p. 2320)
+  texte_cite: Loi n° 96-101 du 18 novembre 1996 relative à la protection sociale des travailleurs
+  url: https://www.pist.tn/jort/1996/1996F/Jo09496.pdf
+  fichiers:
+  - dispositifs/cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1996/fr/Jo09496.pdf
+  sha256: 292d023de4dfd90ab42b42cbc2adfad173b9f06bedee1c8b1442836541e6332f
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 96-101 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 18 de 2002, p. 515 (image, OCR p. 515 partiel)
+  texte_cite: Loi n° 2002-24 du 27 février 2002 modifiant la loi 96-101
+  url: https://www.pist.tn/jort/2002/2002F/Jo0182002.pdf
+  fichiers:
+  - dispositifs/cnss.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2002/fr/Jo0182002.pdf
+  sha256: 4f3a4738dc7e1c79725f70dddc17e4e68cfb6d7e3108eb54f74d37dd67a9259b
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2002-24 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 10 du 4 février 1997, p. 155 (couche texte)
+  texte_cite: Loi n° 97-4 du 3 février 1997 modifiant la loi n° 60-30
+  url: https://www.pist.tn/jort/1997/1997F/Jo01097.pdf
+  fichiers:
+  - dispositifs/cnss.yml
+  - dispositifs/rsna-pensions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1997/fr/Jo01097.pdf
+  sha256: 6926cd7a2bfd73233ab754fa9da23b7824666b4061d703a9ac81b5ff319a40c7
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 97-4 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 64 des 28-31 décembre 1962, p. 1647
+  texte_cite: Loi n° 62-73 du 31 décembre 1962 portant modification du décret organique du 31 mars 1932
+  url: https://www.pist.tn/jort/1962/1962F/Jo06462.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 62-73 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1962/fr/Jo06462.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 91 du 31 décembre 1985, p. 1731
+  texte_cite: Loi n° 85-109 du 31 décembre 1985 portant loi de finances pour la gestion 1986
+  url: https://www.pist.tn/jort/1985/1985F/Jo09185.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 85-109 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1985/fr/Jo09185.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 1 des 2-5 janvier 1990, p. 3-21 (art. 44 p. 9)
+  texte_cite: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS
+  url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 89-114 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1990/fr/Jo00190.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 88 du 31 décembre 1992, p. 1678
+  texte_cite: Loi n° 92-122 du 29 décembre 1992 portant loi de finances pour la gestion 1993
+  url: https://www.pist.tn/jort/1992/1992F/Jo08892.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 92-122 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1992/fr/Jo08892.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 100 du 31 décembre 1993, p. 2198
+  texte_cite: Loi n° 93-125 du 27 décembre 1993 portant loi de finances pour la gestion 1994
+  url: https://www.pist.tn/jort/1993/1993F/Jo10093.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 93-125 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1993/fr/Jo10093.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 104 des 30-31 décembre 1997, p. 2441
+  texte_cite: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour l'année 1998
+  url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1997/fr/Jo10497.pdf
+  sha256: c5cf99ba6f783f172e63bfc651279aec95fa2e02c0bbe3f328e589f3f906e707
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 97-88 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 105 du 31 décembre 1996, p. 2580
+  texte_cite: Loi n° 96-113 du 30 décembre 1996 portant loi de finances pour la gestion 1997
+  url: https://www.pist.tn/jort/1996/1996F/Jo10596.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1996/fr/Jo10596.pdf
+  sha256: 5d077c984102793e6ce9d63791b1bc0b1e30d60c553c9bb01e69620836c62a7e
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 96-113 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 105 du 31 décembre 2004, p. 3440
+  texte_cite: Loi n° 2004-90 du 31 décembre 2004 portant loi de finances pour l'année 2005
+  url: https://www.pist.tn/jort/2004/2004F/Jo1052004.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2004/fr/Jo1052004.pdf
+  sha256: f6907db6178554f02bc11c048207cc872c913776c9896dd146982219ae566dfd
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2004-90 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 103 du 26 décembre 2006, p. 4387
+  texte_cite: Loi n° 2006-85 du 25 décembre 2006 portant loi de finances pour l'année 2007
+  url: https://www.pist.tn/jort/2006/2006F/Jo1032006.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2006/fr/Jo1032006.pdf
+  sha256: c417a327d9b4f1f484d579ddb57ebe04ee9227628c296b1d22ada122cc4c69a4
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2006-85 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 102 du 22 décembre 2009, p. 3919
+  texte_cite: Loi n° 2009-71 du 21 décembre 2009 portant loi de finances pour l'année 2010
+  url: https://www.pist.tn/jort/2009/2009F/Jo1022009.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2009/fr/Jo1022009.pdf
+  sha256: 028dcbc3bcb4e5329f88f3c000ff2a5325d6d34048d635d674c1e61424aa39bb
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2009-71 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 105 du 31 décembre 2013, p. 3699
+  texte_cite: Loi n° 2013-54 du 30 décembre 2013 portant loi de finances pour l'année 2014
+  url: https://www.pist.tn/jort/2013/2013F/Jo1052013.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  - dispositifs/is.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2013/fr/Jo1052013.pdf
+  sha256: 757766da66c01b6c81899b4711491c75d694023c045f815030a2af5fdccd025b
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2013-54 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 101 du 19 décembre 2017, p. 4290
+  texte_cite: Loi n° 2017-66 du 18 décembre 2017 portant loi de finances pour l'année 2018
+  url: https://www.pist.tn/jort/2017/2017F/Jo1012017.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  - dispositifs/is.yml
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2017/fr/Jo1012017.pdf
+  sha256: f9c0d232ff6adc433d9e40ed6a7710839cdf3ef4d746ce3b44a891e12413e5fb
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2017-66 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 105 du 27 décembre 2016, p. 3832
+  texte_cite: Loi n° 2016-78 du 17 décembre 2016 portant loi de finances pour l'année 2017
+  url: https://www.pist.tn/jort/2016/2016F/Jo1052016.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2016/fr/Jo1052016.pdf
+  sha256: 1dd4030ac26a7e6d92e37b499c45bdf2c379869cee89a37556c55ccd21622108
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2016-78 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 15 du 21 février 2017, p. 778
+  texte_cite: Loi n° 2017-8 du 14 février 2017 portant refonte du dispositif des avantages fiscaux
+  url: https://www.pist.tn/jort/2017/2017F/Jo0152017.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2017/fr/Jo0152017.pdf
+  sha256: 382b2ff1bf1f0bfabbf66221f689d9d08f28e270eab401e9adaa55c1c56aac4b
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2017-8 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 104 du 27 décembre 2019, p. 4435
+  texte_cite: Loi n° 2019-78 du 23 décembre 2019 portant loi de finances pour l'année 2020
+  url: https://www.pist.tn/jort/2019/2019F/Jo1042019.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2019/fr/Jo1042019.pdf
+  sha256: 996cc17acb3f88f7fe6087e66c00e44ffd985afe847e73c9e484f3dd079e3967
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2019-78 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 149 du 10 décembre 2024, p. 6429 de l'édition arabe (p. 3430 de l'édition française)
+  texte_cite: Loi n° 2024-48 du 9 décembre 2024 portant loi de finances pour l'année 2025
+  url: https://www.pist.tn/jort/2024/2024A/Ja1492024.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  - dispositifs/is.yml
+  statut: a_verifier
+  note_verification: 'numéro 2024-48 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/2024/ar/Ja1492024.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 148 du 12 décembre 2025, p. 4244 (édition arabe)
+  texte_cite: Loi n° 2025-17 du 12 décembre 2025 portant loi de finances pour l'année 2026
+  url: https://www.pist.tn/jort/2025/2025A/Ja1482025.pdf
+  fichiers:
+  - dispositifs/irpp.yml
+  statut: a_verifier
+  note_verification: 'numéro 2025-17 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/2025/ar/Ja1482025.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 88 des 29-31 décembre 1989, p. 2142 (image)
+  texte_cite: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'IRPP et de l'IS
+  url: https://www.pist.tn/jort/1989/1989F/Jo08889.pdf
+  fichiers:
+  - dispositifs/is.yml
+  statut: a_verifier
+  note_verification: 'numéro 89-114 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1989/fr/Jo08889.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 1 des 2-5 janvier 1990, p. 10 (image)
+  texte_cite: Code de l'IRPP et de l'IS annexé à la loi n° 89-114
+  url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+  fichiers:
+  - dispositifs/is.yml
+  statut: a_verifier
+  note_verification: 'numéro 89-114 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1990/fr/Jo00190.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 101 du 19 décembre 2006, p. 4300 (art. 1er) et p. 4303 (art. 19)
+  texte_cite: Loi n° 2006-80 du 18 décembre 2006 relative à la réduction des taux de l'impôt et à l'allègement
+    de la pression fiscale sur les entreprises
+  url: https://www.pist.tn/jort/2006/2006F/Jo1012006.pdf
+  fichiers:
+  - dispositifs/is.yml
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2006/fr/Jo1012006.pdf
+  sha256: 5d3dd37992dcb7b8d2a7d0d178ccaedd4fff63762fd8a111166c4071925433cb
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2006-80 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 128 du 25 décembre 2020, p. 3127 (§ 1) et p. 3128 (§ 28)
+  texte_cite: Loi n° 2020-46 du 23 décembre 2020 portant loi de finances pour l'année 2021
+  url: https://www.pist.tn/jort/2020/2020F/Jo1282020.pdf
+  fichiers:
+  - dispositifs/is.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2020/fr/Jo1282020.pdf
+  sha256: 86c892f9e24c1b7c150e23187938c7ee5fb775389678ed0f2e8d0da050829058
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2020-46 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 104 des 30-31 décembre 1997, p. 2439 (art. 46) et p. 2443 (art. 90)
+  texte_cite: Loi n° 97-88 du 29 décembre 1997 portant loi de finances pour la gestion 1998
+  url: https://www.pist.tn/jort/1997/1997F/Jo10497.pdf
+  fichiers:
+  - dispositifs/is.yml
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1997/fr/Jo10497.pdf
+  sha256: c5cf99ba6f783f172e63bfc651279aec95fa2e02c0bbe3f328e589f3f906e707
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 97-88 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 101 du 20 décembre 2005, p. 3601 (art. 43) et p. 3604 (art. 62)
+  texte_cite: Loi n° 2005-106 du 19 décembre 2005 portant loi de finances pour l'année 2006
+  url: https://www.pist.tn/jort/2005/2005F/Jo1012005.pdf
+  fichiers:
+  - dispositifs/is.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2005/fr/Jo1012005.pdf
+  sha256: a042ce0e99f10e33b9c8fe59a62e72c13bf87517d74916dfece585cac607429e
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2005-106 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 102 du 21 décembre 2010, p. 3474 (art. 38) et p. 3477 (art. 50)
+  texte_cite: Loi n° 2010-58 du 17 décembre 2010 portant loi de finances pour l'année 2011
+  url: https://www.pist.tn/jort/2010/2010F/Jo1022010.pdf
+  fichiers:
+  - dispositifs/is.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2010/fr/Jo1022010.pdf
+  sha256: fa8644187c5b0796bb08cde51a47840ed937053cde197b7a4eb83c129d13c966
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2010-58 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 30 des 30 avril - 3-4 mai 1974, p. 916 (image, lu à l'écran ; en-tête en haut de page)
+  texte_cite: Décret n° 74-499 du 27 avril 1974 relatif au régime de pension de vieillesse, d'invalidité
+    et de survivants dans le secteur non agricole
+  url: https://www.pist.tn/jort/1974/1974F/Jo03074.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: a_verifier
+  note_verification: 'numéro 74-499 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1974/fr/Jo03074.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 57 des 13-16 décembre 1960, p. 1605 (image, OCR ; numéro de page déduit, non lu)
+  texte_cite: Loi n° 60-30 du 14 décembre 1960 relative à l'organisation des régimes de sécurité sociale
+  url: https://www.pist.tn/jort/1960/1960F/Jo05760.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: a_verifier
+  note_verification: 'numéro 60-30 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1960/fr/Jo05760.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 43 du 24 juin 1988, p. 942 (image, OCR ; p. 942 lue en pied de page)
+  texte_cite: Décret n° 88-1137 du 11 juin 1988 amendant le décret n° 74-499
+  url: https://www.pist.tn/jort/1988/1988F/Jo04388.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: a_verifier
+  note_verification: 'numéro 88-1137 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1988/fr/Jo04388.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 52 du 5 juillet 1994, p. 1141 (art. 1er) et p. 1142 (art. 2) (couche texte)
+  texte_cite: Décret n° 94-1429 du 30 juin 1994 portant amendement du décret n° 74-499
+  url: https://www.pist.tn/jort/1994/1994F/Jo05294.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1994/fr/Jo05294.pdf
+  sha256: 2b6ee4459ecfb5559a539c3a54c26ae08b81a4af4070cb94f0a4ac1cf7579e91
+  page_constatee: 2
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 94-1429 retrouvé dans la couche texte du fascicule (page PDF 2)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 27 du 4 avril 1997, p. 553 (couche texte)
+  texte_cite: Décret n° 97-555 du 31 mars 1997 modifiant le décret n° 74-499
+  url: https://www.pist.tn/jort/1997/1997F/Jo02797.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1997/fr/Jo02797.pdf
+  sha256: 9f6f574a6e9210746ff1cbbdc6466ca201cab58828031ad325683265c90cfa0e
+  page_constatee: 2
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 97-555 retrouvé dans la couche texte du fascicule (page PDF 2)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 46 du 10 juin 2003, p. 1834 (visa) et p. 1835 (art. 1-2 ; numéro de page non lu, déduit
+    de la suite) (image, OCR)
+  texte_cite: Décret n° 2003-1212 du 2 juin 2003 modifiant le décret n° 74-499
+  url: https://www.pist.tn/jort/2003/2003F/Jo0462003.pdf
+  fichiers:
+  - dispositifs/rsna-pensions.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/2003/fr/Jo0462003.pdf
+  sha256: 723a8c455e8f142f3b753f6d0c241565b71173732a229f90fa5b7cbd88b4c0dc
+  page_constatee: 2
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 2003-1212 retrouvé dans la couche texte du fascicule (page PDF 2)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 39 du 10 juin 1988, p. 829 (image)
+  texte_cite: Loi n° 88-61 du 2 juin 1988 portant promulgation du code de la taxe sur la valeur ajoutée
+  url: https://www.pist.tn/jort/1988/1988F/Jo03988.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  statut: a_verifier
+  note_verification: 'numéro 88-61 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1988/fr/Jo03988.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 42 du 21 juin 1988, p. 923 (image ; page déduite de la suite des pieds de page 919, 921,
+    922)
+  texte_cite: Décret n° 88-1109 du 11 juin 1988 fixant le calendrier d'application de la TVA et du droit
+    de consommation
+  url: https://www.pist.tn/jort/1988/1988F/Jo04288.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  statut: a_verifier
+  note_verification: 'numéro 88-1109 non retrouvé dans la couche texte de tunisia/legislation-pdfs/JORT/1988/fr/Jo04288.pdf (scan ou couche corrompue, lecture à l''image) (2026-12-30)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30
+- jo: JORT n° 103 des 30-31 décembre 1994, p. 2047 (art. 56) et p. 2051 (art. 100)
+  texte_cite: Loi n° 94-127 du 26 décembre 1994 portant loi de finances pour la gestion 1995
+  url: https://www.pist.tn/jort/1994/1994F/Jo10394.pdf
+  fichiers:
+  - dispositifs/tva.yml
+  statut: verifie
+  fichier_local: ${POLICY_GUIDES_SOURCES}/tunisia/legislation-pdfs/JORT/1994/fr/Jo10394.pdf
+  sha256: 1025f9ffd0e11974cc6bb5453d007f133987ab53f34dbd469833ee899f369590
+  page_constatee: 1
+  verifie_le: '2026-12-30'
+  note_verification: 'numéro 94-127 retrouvé dans la couche texte du fascicule (page PDF 1)'
+  note: Semée par ppg-verification --seed-citations le 2026-12-30

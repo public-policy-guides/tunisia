@@ -10,14 +10,33 @@ traductions:
 etapes:
   - periode: avant 1956 (Régence, protectorat)
     nature: >
-      Fiscalité beylicale et coloniale : impôts affermés et contributions traditionnelles
-      (la mejba, capitation abolie après la révolte de 1864 puis réintroduite). Les impôts
-      directs modernes sur le revenu ne se développent qu'après la Seconde Guerre mondiale.
-    # TODO (juriste) : textes et tarifs précis dans les Journaux officiels de la Régence et du protectorat.
+      Avant l'IRPP, la Régence puis le protectorat imposent le revenu par des impôts distincts,
+      institués par décret beylical : taxe sur le revenu des valeurs mobilières et sur les intérêts
+      des créances hypothécaires ou privilégiées (décret organique du 23 décembre 1918), impôt sur le
+      revenu des créances (décret organique du 20 décembre 1919), contribution personnelle d'État
+      (décret du 31 mars 1932), impôt sur les traitements et salaires (décret du 29 mars 1945). Ces
+      impôts sont supprimés à compter des revenus de 1990 par l'article 2 de la loi n° 89-114.
+    # Raison du statut a_reconstituer (juriste, 30/12/2026, TXT-22) :
+    # (1) décrets de 1918 et 1945 non lus : le JOT de ces années n'existe dans le corpus local qu'en édition
+    #     arabe scannée (OCR inexploitable) ; index lus à l'image : 1918 n° 103-104 (décret non repéré),
+    #     1945 n° 26-31 (absent) ; à chercher au n° 32 et suivants et dans l'édition française (Gallica,
+    #     cote cb328021808, refus en accès automatique). Ni JOT n°, ni page, ni article établis ; décrets de
+    #     1919 et 1932 non lus non plus.
+    # (2) retiré de la nature : « impôts affermés » (aucune source) ; « mejba, capitation abolie après la
+    #     révolte de 1864 puis réintroduite » (non confirmé, probablement inexact : selon Wikipédia, d'après
+    #     Zeys 1901, le doublement de 1864 est retiré, la mejba subsiste jusqu'au décret du 29/12/1913, JOT
+    #     n° 105 du 31/12/1913, absent du corpus) ; « impôts directs modernes seulement après la Seconde
+    #     Guerre mondiale » (contredit par les décrets de 1918, 1919 et 1932).
+    # (3) page JORT de l'art. 2 de la loi n° 89-114 à relever (lu dans l'export du code).
     statut: a_reconstituer
     textes:
+      - loi: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés
+        article: art. 2
+        jo: JORT n° 1 des 2-5 janvier 1990
+        url: https://www.pist.tn/jort/1990/1990F/Jo00190.pdf
+        lecture: export du code (pagination du code) ; page JORT à relever
       - loi: Décret du 29 mars 1945 (impôt sur les traitements et salaires)
-      - loi: Décret organique du 23 décembre 1918 (taxe sur le revenu des valeurs mobilières)
+      - loi: Décret organique du 23 décembre 1918 (taxe sur le revenu des valeurs mobilières et sur les intérêts des créances hypothécaires ou privilégiées)
 
   - periode: revenus 1962-1989
     nature: >
