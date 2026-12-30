@@ -1006,6 +1006,29 @@ Une ligne par point : lot, texte, lecture retenue, ce qui la confirmerait.
     Reports : lois 61-9, 63-26, 64-31, 70-34, 75-82 et loi 60-33 (plafond d'assiette ?) ; rectificatif JORT 39/1974
     p. 1252 ; plafond d'assiette CNSS après 1974 ; jort_cache.db de ~/data vide (catalogue utilisé :
     ~/projets/PDFs-legislation-tunisie/jort_cache.db).
+  - [x] Suite TXT-22 d (30/12, `txt22d-notes.md`, `-resultats.csv`) : loi 60-33 (JORT 57/1960, p. 1616) = loi-cadre,
+    renvoi au décret, aucun plafond ; rectificatif du D. 74-499 (JORT 39/1974, p. 1252) ne touche ni l'art. 18 ni
+    l'art. 9 ; loi 70-34 art. 16 et loi 63-26 art. 24 : plafond des indemnités journalières (renvoi à la loi 57-73
+    art. 27), prestations ; loi 63-26 art. 13 : allocations familiales sous condition de 52,5 D par trimestre. Aucun
+    plafond d'assiette 1960-1975 (probable) ; modèle #645 confirmé, rien à changer. D. 99-2266 : déjà lu (TXT-22 b).
+    Lecture à l'image (OCR bloqué : ppg-long en attente de créneau). Reports : lois 61-9, 64-31, 75-82 ; arrêtés
+    29/3/1961 et 16/8/1961 ; loi 60-30 art. 42 et 90 ; plafond d'assiette après 1975 (LF 1975, JORT 80/1974).
+- [ ] **Hygiène : catalogue JORT** (signalé à TXT-22 c, 30/12 ; accord à soumettre par roadmap, rien écrit dans ~/data).
+  Faits : `~/data/policy-guides-sources/tunisia/legislation-pdfs/jort_cache.db` est vide (0 octet, créé le 26/12 à
+  08:11, non suivi par git : probablement une ouverture SQLite sur un mauvais chemin) ; le catalogue réel (247 Mo,
+  tables `textes`, `fascicules_anciens`, `keywords`, FTS) est `~/projets/PDFs-legislation-tunisie/jort_cache.db`,
+  gitignoré dans ce dépôt de code, lu par `jort_api` (`src/jort_api/db.py` : variable `JORT_DB`, sinon le fichier du
+  dépôt) ; à côté, `jort_texte.db` (1,1 Go). ~/projets n'est pas sauvegardé par restic ; ~/data l'est.
+  `ppg-where` : `policy-guides-sources/tunisia` (corpus, écrivains ppg-corpus, ppg-collect, ppg-capture, jort ;
+  sauvegardé) ; `…/legislation-pdfs` (dépôt git à remote tricoteuses, écrivain git).
+  Proposition (reco) : déplacer les deux bases par `ppg-move` (liens physiques, comme Mali et Sénégal, Q188 a) vers
+  `~/data/policy-guides-sources/tunisia/jort-catalogue/` (`jort_cache.db`, `jort_texte.db`), déclaré au MANIFEST
+  (nature sources, forme corpus, écrivains [jort, ppg-move], sauvegardé) ; `JORT_DB` pointé dessus pour jort_api et le
+  serveur MCP jort ; ancien chemin gardé jusqu'à la passe A restic ; supprimer le fichier vide de legislation-pdfs
+  (suppression : accord requis). Pour : catalogue sauvegardé, hors du dépôt git de 105 Go à remote externe, un seul
+  chemin pour tous. Contre : un réglage `JORT_DB` à poser partout. Autre option : le laisser dans le dépôt de code et
+  seulement supprimer le fichier vide (rien à régler, mais catalogue non sauvegardé). Ce qui ferait changer : que
+  le dépôt tricoteuses veuille versionner le catalogue lui-même (il ne le fait pas aujourd'hui).
   - [x] (historique) Plafond SS (TXT-22, `txt22-resultats.csv`) : loi 60-30 art. 40-41 (JORT 57/1960 p. 1605, lu à l'image) :
     cotisations sur « l'ensemble des salaires », sans plafond ; le « 6 SMIG » du modèle n'a pas de base dans cette
     loi ; art. 88 renvoie à l'art. 27 de la loi 57-73 (JORT 43/1957, non lu) pour les indemnités en espèces.
