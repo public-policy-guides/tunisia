@@ -8,6 +8,7 @@ site:
   - fr
   - ar
   langue_defaut: fr
+  verification: true
   csl: precis.csl
   # Annexes glossaire des volumes engendrées depuis glossaire.yml (socle.glossaire, mode
   # par_volume : notions ancrées par le volume FR, bascule FR ⇄ AR), à chaque ppg-assemble.
@@ -57,6 +58,7 @@ site:
   pages_generales:
   - index
   - {id: a-propos, groupe: Lire le guide}
+  - {id: verification, groupe: Lire le guide}
   - {id: contribute, groupe: Lire le guide}
   - {id: comment-lire, groupe: Lire le guide}
   - {id: principes-structure, groupe: Lire le guide}
