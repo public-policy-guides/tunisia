@@ -1,6 +1,6 @@
 {
  "format": 2,
- "n_pages": 370,
+ "n_pages": 372,
  "pages": {
   "ar/a-propos.html": {
    "empreinte": "fe1615f812e9c203c01384f914c10adf1e1ae577",
@@ -3670,6 +3670,17 @@
     "حساب رأس المال",
     "الحساب الخارجي للسلع والخدمات",
     "المراجع"
+   ]
+  },
+  "ar/verification.html": {
+   "empreinte": "fc9813aa9014b1068fbf3240b53404bffd6d4c77",
+   "empreinte_cellules": "55e7678a3fbd07ced023310f38198f7d1704faf4",
+   "empreinte_titres": "726247cf790ad7a168be7cc7a9a4cad45ec12762",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 255,
+   "titres": [
+    "كيف يُتحقَّق من هذا الدليل"
    ]
   },
   "fr/a-propos.html": {
@@ -9810,6 +9821,17 @@
     "1.4 Les dates clés",
     "1.5 Ce que pèse l'ensemble",
     "1.6 Les conventions de lecture"
+   ]
+  },
+  "fr/verification.html": {
+   "empreinte": "5867a19a13da3cdddd98316032652785c809446e",
+   "empreinte_cellules": "35bc6249dbf4177f00982bd75a309de565ba15bd",
+   "empreinte_titres": "9fce2a3f82080d60de3cb9f452df2e8ee5fc318b",
+   "figures": 0,
+   "mots_prose": 0,
+   "n_cellules": 513,
+   "titres": [
+    "Comment ce guide est vérifié"
    ]
   },
   "fr/vue-comptes.html": {
