@@ -1,0 +1,9 @@
+# Rattachement du dispositif cnss à son chapitre principal (décision Q395 a, 30/12/2026) : lu par
+# ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/cnss.yml
+qmd: site/fr/cotisations_sociales/_taux_global.qmd
+chapitre:
+  titre: "Le taux global et le coin social"
+  prefixe: cnss
+sections: []
+base_legislative: false

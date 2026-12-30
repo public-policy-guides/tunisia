@@ -1,0 +1,9 @@
+# Rattachement du dispositif is à son chapitre principal (décision Q395 a, 30/12/2026) : lu par
+# ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré (pas de sections).
+dispositif: dispositifs/is.yml
+qmd: site/fr/fiscalite/_impot_societes.qmd
+chapitre:
+  titre: "L'impôt sur les sociétés"
+  prefixe: is
+sections: []
+base_legislative: false
