@@ -1,34 +1,47 @@
 {
  "_budgets.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_competences.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_histoire.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_impots_activite.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_impots_immeubles.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_notions.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
+ "_preparation": {
+  "label": "En préparation",
+  "pages": [
+   "_notions.html",
+   "_histoire.html",
+   "_competences.html",
+   "_budgets.html",
+   "_impots_immeubles.html",
+   "_impots_activite.html",
+   "_taxes_redevances.html",
+   "_transferts.html"
+  ]
+ },
  "_taxes_redevances.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_transferts.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  }
 }

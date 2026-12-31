@@ -1,0 +1,9 @@
+# Rattachement du dispositif tva au chapitre fiscalite/_tva_tableaux (fr) : levier GUI-69 (roadmap, 31/12/2026), dispositif déjà prouvé ;
+# lu par ppg-verification (niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/tva.yml
+qmd: site/fr/fiscalite/_tva_tableaux.qmd
+chapitre:
+  titre: "Les tableaux annexés au code de la taxe sur la valeur ajoutée"
+  prefixe: tva-tva-tableaux
+sections: []
+base_legislative: false

@@ -36,9 +36,15 @@ csl: precis-ar.csl
 format:
   html:
     theme:
-    - cosmo
-    - rtl.scss
-    - legendes.scss
+      light:
+      - cosmo
+      - rtl.scss
+      - legendes.scss
+      dark:
+      - darkly
+      - rtl.scss
+      - legendes.scss
+    respect-user-color-scheme: true
     include-after-body:
     - _glossaire.infobulles.html
     - legendes.html

@@ -1,1 +1,118 @@
-{}
+# Registre de vérification (core docs/conventions/verification.md). source_checks : GUI-69, Q435 b (31/12/2026),
+# chiffres concordants avec une source officielle indépendante ; copies au corpus (ppg-capture, provenance.csv).
+version: 1
+chapters:
+  fiscalite/_impot_revenu.qmd:
+    source_checks:
+    - id: irpp-bareme-2017-35pct-50000
+      claim: taux marginal supérieur de 35 % au-delà de 50 000 D (barème 2017-2024)
+      value: four rates ... from 26 percent to 35 percent for incomes above TD 50,000 ; zero tax up to TD 5,000
+      source: Banque mondiale, Tunisia Economic Monitor, Fall 2024 « Equity and Efficiency of Tunisia Tax System », p. 41 du PDF (encadré sur l'IRPP, règles 2023) — https://documents1.worldbank.org/curated/en/099450111122440099/pdf/IDU-4a597e6d-2db7-44c5-bdb6-c083b0765c27.pdf
+      issuer: Banque mondiale
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/banque-mondiale/wb-tunisia-economic-monitor-fall-2024.pdf
+      sha256: 42acaa2673e5b5693bb7b921e7f0fdc398c1f70ad3ca86fe8aa29f25bc10d96b
+      date: '2026-12-31'
+      anchor: sec-irpp-bareme
+    - id: irpp-bareme-2017-mf-tarif
+      claim: tranches 0 % jusqu'à 5 000 D, 26 %, 28 %, 32 %, puis 35 % au-delà de 50 000 D
+      value: '0 % ; 5.000,001 à 20.000 : 26 % ; 20.000,001 à 30.000 : 28 % ; 30.000,001 à 50.000 : 32 % ; au-delà de 50.000 : 35 %'
+      source: Ministère des Finances, « Système fiscal tunisien » (aperçu général sur la fiscalité), rubrique IRPP, « Tarif de l'IRPP » (page © 2019) — https://www.finances.gov.tn/fr/apercu-general-sur-la-fiscalite
+      issuer: Ministère des Finances (Tunisie)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/ministere-finances/mf-systeme-fiscal-tunisien.html
+      sha256: 58839f4479c8c66bee3c542b3b72fe2eaef7437ef86267134f75bb607781a96d
+      date: '2026-12-31'
+      anchor: sec-irpp-bareme
+  cotisations_sociales/_taux_global.qmd:
+    source_checks:
+    - id: cnss-rsna-part-salarie-9-18
+      claim: 9,18 % à la charge du salarié (régime général, avec assurance maladie)
+      value: 9,18 % (total salarié) ; employeur 16,97 à 20,57 % dont AT/MP 0,4 à 4 % (soit 16,57 % hors AT/MP)
+      source: CLEISS, « Les cotisations en Tunisie », cotisations au 1er janvier 2025, tableau des travailleurs salariés — https://www.cleiss.fr/docs/cotisations/tunisie.html
+      issuer: CLEISS (organisme public français, compilation officielle)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/cleiss/cleiss-cotisations-tunisie-2025.html
+      sha256: d49522e14f70732c90e57c5c16896f9ae9733926f8fdb60a0d48d9214d3f6cca
+      date: '2026-12-31'
+      anchor: sec-cot-ventilation
+    - id: cnss-rsna-16-57-9-18-itceq
+      claim: 16,57 % (employeur) et 9,18 % (salarié), régime général
+      value: Total employeur 16,57 ; total employé 9,18 (2009-2013), source CNSS
+      source: 'ITCEQ, note n° 39 (août 2016) « Mesure de la taxation du travail salarié en Tunisie », tableau 1, p. 9 du PDF — http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf
+        (copie d''archive : https://web.archive.org/web/20260610094020/http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf)'
+      issuer: ITCEQ (Institut tunisien de la compétitivité et des études quantitatives, administration tunisienne)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/itceq/itceq-taxation-travail-salarie-2016.pdf
+      sha256: 82113f976864db0aa95e4e393be92e14d16ca90f553d44a23405b61d9b654e2b
+      date: '2026-12-31'
+      anchor: sec-cot-ventilation
+  retraites/_secteur_public.qmd:
+    source_checks:
+    - id: cnrps-taux-legal-global-2012
+      claim: taux légal global de la CNRPS de 20,7 % en 2012 (employeur 12,5 % + agent 8,2 %)
+      value: 'Régime de retraite 2011-2013 : employeur 12,5 ; employé 8,2 (somme 20,7)'
+      source: 'ITCEQ, note n° 39 (août 2016), tableau 2, p. 9 du PDF (source : CNRPS) — http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf (copie d''archive : https://web.archive.org/web/20260610094020/http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf)'
+      issuer: ITCEQ (administration tunisienne)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/itceq/itceq-taxation-travail-salarie-2016.pdf
+      sha256: 82113f976864db0aa95e4e393be92e14d16ca90f553d44a23405b61d9b654e2b
+      date: '2026-12-31'
+      measure: cnrps
+  retraites/_secteur_prive.qmd:
+    source_checks:
+    - id: cnss-rsna-pensions-12-5
+      claim: taux légal de la branche pensions de 12,50 % depuis 2003 (lecture de la caisse)
+      value: 'Vieillesse, invalidité, survivants : employeur 7,76 % + salarié 4,74 % = 12,5 %'
+      source: CLEISS, « Les cotisations en Tunisie », cotisations au 1er janvier 2025, ligne vieillesse-invalidité-survivants — https://www.cleiss.fr/docs/cotisations/tunisie.html
+      issuer: CLEISS (organisme public français, compilation officielle)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/cleiss/cleiss-cotisations-tunisie-2025.html
+      sha256: d49522e14f70732c90e57c5c16896f9ae9733926f8fdb60a0d48d9214d3f6cca
+      date: '2026-12-31'
+      anchor: sec-rsna-equilibre
+    - id: cnss-rsna-pensions-ssa-2019
+      claim: taux de pension 12,50 % (cotisation propre 5,25 % + quote-part 7,25 points)
+      value: Insured person 4.74 % ; employer 7.76 % of gross quarterly earnings (somme 12,50 %)
+      source: 'SSA, Social Security Programs Throughout the World: Africa, 2019, Tunisia, « Old Age, Disability, and Survivors — Source of Funds », p. 1 — https://www.ssa.gov/policy/docs/progdesc/ssptw/2018-2019/africa/tunisia.pdf'
+      issuer: U.S. Social Security Administration (compilation officielle)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/ssa/ssa-ssptw-africa-2019-tunisia.pdf
+      sha256: 2d7ec47b536481e7698d4c994c7574834c0d72d30d4865866a5925445342b79b
+      date: '2026-12-31'
+      anchor: sec-rsna-equilibre
+  cotisations_sociales/_pensions.qmd:
+    source_checks:
+    - id: cnrps-employeur-12-5-2011
+      claim: contribution de l'employeur public de 12,5 % au 1er juillet 2011 (tableau de la série)
+      value: 'Régime de retraite, employeur, 2011-2013 : 12,5 % ; employé 8,2 %'
+      source: 'ITCEQ, note n° 39 (août 2016), tableau 2, p. 9 du PDF — http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf (copie d''archive : https://web.archive.org/web/20260610094020/http://www.itceq.tn/files/politiques-sociales/mesure-taxation-du-travail-salarie.pdf)'
+      issuer: ITCEQ (administration tunisienne)
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/itceq/itceq-taxation-travail-salarie-2016.pdf
+      sha256: 82113f976864db0aa95e4e393be92e14d16ca90f553d44a23405b61d9b654e2b
+      date: '2026-12-31'
+      anchor: sec-cot-pensions-public
+    - id: cnss-pensions-12-5-ssa
+      claim: 12,50 % depuis 2003 dans la lecture de la caisse (secteur non agricole)
+      value: 7.76 % employeur + 4.74 % assuré = 12,50 %
+      source: 'SSA, SSPTW Africa 2019, Tunisia, p. 1 (Source of Funds) ; CLEISS 2025 : 12,5 % — https://www.ssa.gov/policy/docs/progdesc/ssptw/2018-2019/africa/tunisia.pdf'
+      issuer: U.S. Social Security Administration
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/ssa/ssa-ssptw-africa-2019-tunisia.pdf
+      sha256: 2d7ec47b536481e7698d4c994c7574834c0d72d30d4865866a5925445342b79b
+      date: '2026-12-31'
+      anchor: sec-cot-pensions-longue-periode
+  fiscalite/_tva.qmd:
+    source_checks:
+    - id: tva-grille-19-13-7
+      claim: grille 19 %, 13 % et 7 % depuis le 1er janvier 2018
+      value: general 19 percent rate ; reduced VAT rates (7 and 13 percent)
+      source: Banque mondiale, Tunisia Economic Monitor, Fall 2024, p. 40 du PDF — https://documents1.worldbank.org/curated/en/099450111122440099/pdf/IDU-4a597e6d-2db7-44c5-bdb6-c083b0765c27.pdf
+      issuer: Banque mondiale
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/banque-mondiale/wb-tunisia-economic-monitor-fall-2024.pdf
+      sha256: 42acaa2673e5b5693bb7b921e7f0fdc398c1f70ad3ca86fe8aa29f25bc10d96b
+      date: '2026-12-31'
+      anchor: sec-tva-reformes
+  fiscalite/_tva_tableaux.qmd:
+    source_checks:
+    - id: tva-tableaux-taux-reduit-7
+      claim: taux du tableau B porté de 6 % à 7 % au 1er janvier 2018 ; taux de 13 % de l'article 7 n° 3
+      value: reduced VAT rates (7 and 13 percent, below the general 19 percent rate)
+      source: Banque mondiale, Tunisia Economic Monitor, Fall 2024, p. 40 du PDF — https://documents1.worldbank.org/curated/en/099450111122440099/pdf/IDU-4a597e6d-2db7-44c5-bdb6-c083b0765c27.pdf
+      issuer: Banque mondiale
+      copy: ${POLICY_GUIDES_SOURCES}/tunisia/corpus/sources-secondaires/banque-mondiale/wb-tunisia-economic-monitor-fall-2024.pdf
+      sha256: 42acaa2673e5b5693bb7b921e7f0fdc398c1f70ad3ca86fe8aa29f25bc10d96b
+      date: '2026-12-31'
+      anchor: r-tva-tab-2018

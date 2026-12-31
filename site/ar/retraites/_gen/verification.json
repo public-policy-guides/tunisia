@@ -1,14 +1,20 @@
 {
+ "_preparation": {
+  "label": "قيد الإعداد",
+  "pages": [
+   "_regard_banque_mondiale.html"
+  ]
+ },
  "_regard_banque_mondiale.qmd": {
-  "banner": "**حالة التحقق**: مسودة أولى — حُرِّر انطلاقًا من المصادر، ولم يُقابَل بعدُ بالنصوص نقطةً نقطة. [كيف يُتحقَّق من هذا الدليل](../verification.html)",
+  "banner": "**قيد الإعداد**: هذا الفصل خارج نواة الدليل (إعادة التوزيع الضريبي والاجتماعي)؛ يبقى متاحًا دون أن يُحدَّث على سبيل الأولوية.\n\n**حالة التحقق**: مسودة أولى — حُرِّر انطلاقًا من المصادر، ولم يُقابَل بعدُ بالنصوص نقطةً نقطة. [كيف يُتحقَّق من هذا الدليل](../verification.html)",
   "level": 1
  },
  "_secteur_prive.qmd": {
-  "banner": "**حالة التحقق**: مسودة أولى — حُرِّر انطلاقًا من المصادر، ولم يُقابَل بعدُ بالنصوص نقطةً نقطة. [كيف يُتحقَّق من هذا الدليل](../verification.html)",
-  "level": 1
+  "banner": "**حالة التحقق**: مسودة أولى، قُورِن آليًّا بالنصوص (5/5) · 2 أرقام مطابقة لمصدر رسمي (CLEISS (organisme public français, compilation officielle), U.S. Social Security Administration (compilation officielle)). [كيف يُتحقَّق من هذا الدليل](../verification.html)",
+  "level": 3
  },
  "_secteur_public.qmd": {
-  "banner": "**حالة التحقق**: مسودة أولى، قُورِن آليًّا بالنصوص (12/12). [كيف يُتحقَّق من هذا الدليل](../verification.html)",
-  "level": 2
+  "banner": "**حالة التحقق**: مسودة أولى، قُورِن آليًّا بالنصوص (12/12) · 1 رقم مطابق لمصدر رسمي (ITCEQ (administration tunisienne)). [كيف يُتحقَّق من هذا الدليل](../verification.html)",
+  "level": 3
  }
 }
