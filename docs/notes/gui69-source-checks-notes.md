@@ -12,3 +12,14 @@
 - CNSS 2026 : un site tiers (aisysnext) évoque +0,5 pt par côté ; non vérifié, hors périmètre (guide : 16,57/9,18 depuis 07/2009).
 ## Accès
 cnss.tn : wget renvoie vide, web_fetch échoue (la page « cadre légal » donne 16,57/9,18/25,75 d'après la recherche : annonce, non ouverte). IMF : 403 direct, Wayback OK. ITCEQ : URL d'origine 404, copie Wayback 20260610094020 (id_, 767 781 o, 30 p., pdfinfo OK). Le site finances.gov.tn est une copie HTML (sha256 ci-dessus), pas un PDF.
+
+## Désaccords instruits au texte (juriste, 31/12/2026 ; `gui69-desaccords-notes.md`)
+
+- CNRPS 2006-2009 : le guide a raison (9,7 / 10,3 / 10,9 / 11,5 % employeur ; 7 / 7,4 / 7,8 / 8,2 % affilié).
+  Loi 94-71 (JORT 50/1994, p. 1086), LF 2002 art. 85 (loi 2001-123, JORT 104/2001 : +1,5 point employeur de 2002 à
+  2006, +1 point affilié de 2002 à 2004), loi 2007-43 art. 1 (JORT 51/2007, p. 2198). L'ITCEQ (note n° 39, tableau 2)
+  omet la LF 2002 art. 85 ; sa série passe aussi de 10,0 % (2009) à 12,5 % (2011), incohérent avec le décret-loi
+  2011-48 (+1 point). Le source_check retenu (2011-2013, 12,5 + 8,2) n'est pas touché.
+- Barème IRPP 2025 : le guide a raison (38 % de 50 000 à 70 000 D, 40 % au-delà) : loi 2024-48 (LF 2025), art. 36-1,
+  JORT 149 du 10/12/2024, p. 6429 (édition arabe). La Banque mondiale (TEM automne 2024, p. 45) résume « 35 → 40 % au-delà
+  de 50 000 D » et omet le palier de 38 %. Aucun source_check ne porte sur 2025.

@@ -147,7 +147,7 @@ Texte complet (socle, inchangé) :
   _maladie, _accidents_travail, _autres_branches, _prelevements_salaires, prestations (3), _droits_consommation,
   compensation (4 : _carburants, _electricite_gaz, _produits_base, _incidence), synthese/_redistribution (incidence :
   règle de core à attendre).
-- [ ] Désaccords relevés par le chercheur : CNRPS 2006-2009 (ITCEQ : employeur 8,2/8,8/9,4/10,0 % ; guide
+- [x] (instruits le 31/12 : le guide a raison dans les deux cas, `gui69-desaccords-notes.md`) Désaccords relevés par le chercheur : CNRPS 2006-2009 (ITCEQ : employeur 8,2/8,8/9,4/10,0 % ; guide
   9,7/10,3/10,9/11,5 %) ; barème IRPP 2025 (Banque mondiale « 35 → 40 % au-delà de 50 000 D » ; guide 38 % puis
   40 % au-delà de 70 000 D) : à instruire au texte.
 - [ ] `~/data/policy-guides-sources/tunisia/jort_cache.db` : fichier vide (0 o, 25/12), pas créé par cette session ;
