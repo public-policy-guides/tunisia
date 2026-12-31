@@ -945,3 +945,11 @@ meaning-date-graphie 0, meaning-date-presence 22 lignes, toutes des faux positif
 - [ ] 3 termes « valide » dans `glossaire.yml` alors que les issues tunisia #7-#10 restent ouvertes ; deux formes
   divergent (n° 19 et 25 de `~/rendus-brouillons/relecture-ar/tunisie.md`). À aligner au prochain passage du
   terminologue (non prioritaire).
+
+## Passe de style sobre du noyau français (GUI-69, étape 7)
+- [ ] Le français de 12 chapitres du noyau a reçu une passe de style (ponctuation des incises, « l'essentiel »
+  remplacé, sans changement de sens, de chiffre ni de citation) : fiscalite/_impot_revenu, _tva, _tva_tableaux ;
+  retraites/_secteur_prive, _secteur_public ; compensation/_produits_base, _electricite_gaz, _carburants,
+  _incidence ; cotisations_sociales/_taux_global ; prestations_sociales/_non_contributives,
+  _prestations_familiales, _autres_risques. L'arabe n'est pas touché ; pas de retraduction nécessaire (forme
+  seulement), à reprendre seulement si la traduction suit la ponctuation du français.
