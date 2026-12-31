@@ -25,7 +25,7 @@
 | compensation | [ما تقوله التقارير الخارجية](compensation/_exterieurs.html) | مسودة أولى |
 | compensation | [دراسات الأثر: من يستفيد من الدعم؟](compensation/_incidence.html) | مسودة أولى |
 | cotisations_sociales | [قاعدة احتساب الاشتراكات](cotisations_sociales/_assiette.html) | مسودة أولى |
-| cotisations_sociales | [النسبة الجملية والعبء الاجتماعي](cotisations_sociales/_taux_global.html) | مسودة أولى |
+| cotisations_sociales | [النسبة الجملية والعبء الاجتماعي](cotisations_sociales/_taux_global.html) | مسودة أولى، قُورِن آليًّا بالنصوص (10/10) |
 | cotisations_sociales | [بقية الاقتطاعات من الأجور](cotisations_sociales/_prelevements_salaires.html) | مسودة أولى |
 | cotisations_sociales | [الجرايات](cotisations_sociales/_pensions.html) | مسودة أولى |
 | cotisations_sociales | [التأمين على المرض](cotisations_sociales/_maladie.html) | مسودة أولى |
@@ -43,13 +43,13 @@
 | finances_locales | [الضرائب على النشاط](finances_locales/_impots_activite.html) | مسودة أولى |
 | finances_locales | [الضرائب والمعاليم والاستقلالية الجبائية](finances_locales/_taxes_redevances.html) | مسودة أولى |
 | finances_locales | [تحويلات الدولة](finances_locales/_transferts.html) | مسودة أولى |
-| fiscalite | [الضريبة على دخل الأشخاص الطبيعيين](fiscalite/_impot_revenu.html) | مسودة أولى |
-| fiscalite | [الضريبة على الشركات](fiscalite/_impot_societes.html) | مسودة أولى |
+| fiscalite | [الضريبة على دخل الأشخاص الطبيعيين](fiscalite/_impot_revenu.html) | مسودة أولى، قُورِن آليًّا بالنصوص (22/22) |
+| fiscalite | [الضريبة على الشركات](fiscalite/_impot_societes.html) | مسودة أولى، قُورِن آليًّا بالنصوص (11/11) |
 | fiscalite | [الضريبة على الثروة](fiscalite/_impot_fortune.html) | مسودة أولى |
 | fiscalite | [المساهمات الظرفية لفائدة ميزانية الدولة](fiscalite/_contributions_conjoncturelles.html) | مسودة أولى |
 | fiscalite | [العقار: عمليات التفويت، والقيم الزائدة، والخلفية العقارية](fiscalite/_patrimoine_immobilier.html) | مسودة أولى |
 | fiscalite | [معلوم الطابع الجبائي ومعاليم التسجيل](fiscalite/_timbre_enregistrement.html) | مسودة أولى |
-| fiscalite | [الضريبة على القيمة المضافة](fiscalite/_tva.html) | مسودة أولى |
+| fiscalite | [الضريبة على القيمة المضافة](fiscalite/_tva.html) | مسودة أولى، قُورِن آليًّا بالنصوص (5/5) |
 | fiscalite | [معاليم الاستهلاك](fiscalite/_droits_consommation.html) | مسودة أولى |
 | fiscalite | [المعاليم الديوانية](fiscalite/_droits_douane.html) | مسودة أولى |
 | fiscalite | [الأداءات لفائدة الحسابات الخاصة في الخزينة](fiscalite/_taxes_fonds_speciaux.html) | مسودة أولى |
@@ -79,7 +79,7 @@
 | remunerations_publiques | [الوظائف السياسية](remunerations_publiques/_fonctions_politiques.html) | مسودة أولى |
 | remunerations_publiques | [النظام الاتفاقي العمومي](remunerations_publiques/_regime_conventionnel.html) | مسودة أولى |
 | remunerations_publiques | [نظام السوق الموجَّه](remunerations_publiques/_regime_marche_controle.html) | مسودة أولى |
-| retraites | [القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية](retraites/_secteur_public.html) | مسودة أولى |
+| retraites | [القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية](retraites/_secteur_public.html) | مسودة أولى، قُورِن آليًّا بالنصوص (12/12) |
 | retraites | [القطاع الخاص: الصندوق الوطني للضمان الاجتماعي](retraites/_secteur_prive.html) | مسودة أولى |
 | retraites | [نظرة خارجية: البنك الدولي](retraites/_regard_banque_mondiale.html) | مسودة أولى |
 | sante | [السياسة الصحية وتوسيع التغطية](sante/_histoire.html) | مسودة أولى |
