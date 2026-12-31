@@ -1,0 +1,9 @@
+# Rattachement du dispositif cnrps au chapitre cotisations_sociales/_pensions (fr) : levier GUI-69 (roadmap, 31/12/2026), dispositif déjà prouvé ;
+# lu par ppg-verification (niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/cnrps.yml
+qmd: site/fr/cotisations_sociales/_pensions.qmd
+chapitre:
+  titre: "Les pensions"
+  prefixe: cnrps-cotis-pensions
+sections: []
+base_legislative: false

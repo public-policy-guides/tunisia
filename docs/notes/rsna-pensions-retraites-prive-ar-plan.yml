@@ -1,0 +1,9 @@
+# Rattachement du dispositif rsna-pensions au chapitre retraites/_secteur_prive (ar) : levier GUI-69 (roadmap, 31/12/2026), dispositif déjà prouvé ;
+# lu par ppg-verification (niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/rsna-pensions.yml
+qmd: site/ar/retraites/_secteur_prive.qmd
+chapitre:
+  titre: "القطاع الخاص: الصندوق الوطني للضمان الاجتماعي"
+  prefixe: rsna-pensions-retraites-prive-ar
+sections: []
+base_legislative: false

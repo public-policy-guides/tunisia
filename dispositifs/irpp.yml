@@ -29,6 +29,7 @@ etapes:
     #     Guerre mondiale » (contredit par les décrets de 1918, 1919 et 1932).
     # (3) page JORT de l'art. 2 de la loi n° 89-114 à relever (lu dans l'export du code).
     statut: a_reconstituer
+    before_series: true   # Q438 a (31/12/2026) : avant la première étape prouvée, hors décompte
     textes:
       - loi: Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés
         article: art. 2

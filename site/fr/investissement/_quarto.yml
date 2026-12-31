@@ -28,8 +28,13 @@ csl: precis.csl
 format:
   html:
     theme:
-    - cosmo
-    - legendes.scss
+      light:
+      - cosmo
+      - legendes.scss
+      dark:
+      - darkly
+      - legendes.scss
+    respect-user-color-scheme: true
     include-after-body:
     - _glossaire.infobulles.html
     - legendes.html

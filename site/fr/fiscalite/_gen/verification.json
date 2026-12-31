@@ -4,7 +4,7 @@
   "level": 1
  },
  "_depenses_fiscales.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_droits_consommation.qmd": {
@@ -12,43 +12,56 @@
   "level": 1
  },
  "_droits_douane.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_impot_fortune.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_impot_revenu.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (22/22). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (22/22) · 2 chiffres concordants avec une source officielle (Banque mondiale, Ministère des Finances (Tunisie)). [Comment ce guide est vérifié](../verification.html)\n\n<details class=\"chronologie-repliable\">\n<summary>Avant 1986, non vérifié — Impôt sur le revenu des personnes physiques</summary>\n\n| Période | Régime | Texte(s) |\n|---|---|---|\n| avant 1956 (Régence, protectorat) | Avant l'IRPP, la Régence puis le protectorat imposent le revenu par des impôts distincts, institués par décret beylical : taxe sur le revenu des valeurs mobilières et sur les intérêts des créances hypothécaires ou privilégiées (décret organique du 23 décembre 1918), impôt sur le revenu des créances (décret organique du 20 décembre 1919), contribution personnelle d'État (décret du 31 mars 1932), impôt sur les traitements et salaires (décret du 29 mars 1945). Ces impôts sont supprimés à compter des revenus de 1990 par l'article 2 de la loi n° 89-114. | [Loi n° 89-114 du 30 décembre 1989 portant promulgation du code de l'impôt sur le revenu des personnes physiques et de l'impôt sur les sociétés, art. 2](https://www.pist.tn/jort/1990/1990F/Jo00190.pdf) (JORT n° 1 des 2-5 janvier 1990) ; Décret du 29 mars 1945 (impôt sur les traitements et salaires) ; Décret organique du 23 décembre 1918 (taxe sur le revenu des valeurs mobilières et sur les intérêts des créances hypothécaires ou privilégiées) |\n\n</details>",
+  "level": 3
  },
  "_impot_societes.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (11/11). [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet, comparé automatiquement aux textes (11/11). [Comment ce guide est vérifié](../verification.html)",
   "level": 2
  },
  "_patrimoine_immobilier.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
+ "_preparation": {
+  "label": "En préparation",
+  "pages": [
+   "_impot_societes.html",
+   "_impot_fortune.html",
+   "_patrimoine_immobilier.html",
+   "_timbre_enregistrement.html",
+   "_droits_douane.html",
+   "_taxes_fonds_speciaux.html",
+   "_regimes_incitation.html",
+   "_depenses_fiscales.html"
+  ]
+ },
  "_regimes_incitation.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_taxes_fonds_speciaux.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_timbre_enregistrement.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
+  "banner": "**En préparation** : ce chapitre est hors du noyau du guide (redistribution sociofiscale) ; il reste en ligne, sans être tenu à jour en priorité.\n\n**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
   "level": 1
  },
  "_tva.qmd": {
-  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5). [Comment ce guide est vérifié](../verification.html)",
-  "level": 2
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (Banque mondiale). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  },
  "_tva_tableaux.qmd": {
-  "banner": "**Statut de vérification** : premier jet — rédigé à partir des sources, pas encore confronté point par point aux textes. [Comment ce guide est vérifié](../verification.html)",
-  "level": 1
+  "banner": "**Statut de vérification** : premier jet, comparé automatiquement aux textes (5/5) · 1 chiffre concordant avec une source officielle (Banque mondiale). [Comment ce guide est vérifié](../verification.html)",
+  "level": 3
  }
 }
