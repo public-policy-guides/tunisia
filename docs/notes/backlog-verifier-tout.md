@@ -127,5 +127,7 @@ Texte complet (socle, inchangé) :
 - [ ] Étape irpp « avant 1956 » (a_reconstituer, raison en commentaire) : lire au JOT les décrets du 23/12/1918
   (n° 103-104) et du 29/3/1945 (n° 32 et suivants), à l'image ou dans l'édition française (Gallica) ; aussi
   1919 et 1932 ; page JORT de la loi 89-114 art. 2. Seule cause du palier 2 du guide (`ppg-country criteria` : 60/61).
-- [ ] Éditions arabes : aucun plan ne pointe les chapitres ar (bandeaux ar au niveau 1).
+- [x] Éditions arabes (31/12, tunisia #176) : 6 plans docs/notes/<x>-ar-plan.yml ; ar au niveau 2 : avant 0, après 5
+  (mêmes chapitres que fr). Reste : _taux_global fr et ar suivent le dispositif cnss (écart de valeur maladie 1996
+  non bloquant, modèle annoté par openfisca-tunisia #648, 0.201.61).
 - [ ] `.gitignore` : ligne canonique `**/_socle_*` (`ppg-doctor --fix`, conseil de core) à la place de la liste.
