@@ -131,3 +131,24 @@ Texte complet (socle, inchangé) :
   (mêmes chapitres que fr). Reste : _taux_global fr et ar suivent le dispositif cnss (écart de valeur maladie 1996
   non bloquant, modèle annoté par openfisca-tunisia #648, 0.201.61).
 - [ ] `.gitignore` : ligne canonique `**/_socle_*` (`ppg-doctor --fix`, conseil de core) à la place de la liste.
+
+## GUI-69 : noyau redistribution sociofiscale (31/12, tunisia #179 et #178)
+
+- [x] Socle : ppg-core 4db09db, thème clair/sombre, ppg-check-contrast 0 échec ; budget de
+  correspondance-instruments porté à 3000 ko (seconde feuille de style embarquée).
+- [x] Noyau déclaré (socle.toml, 22 chapitres) ; hors noyau « En préparation » (211 chapitres × langue).
+- [x] Niveau 2 et plus dans le noyau : 8 → 14 chapitres × langue ; niveau 3 (chiffres concordants, Q435 b) : 0 → 14
+  (_impot_revenu, _taux_global, _pensions, _secteur_public, _secteur_prive, _tva, _tva_tableaux ; fr et ar).
+  11 source_checks (`gui69-source-checks-notes.md`), copies au corpus `tunisia/corpus/sources-secondaires/`.
+- [x] Passe de style du noyau fr : densité 1,15 → 0,75 /1000 (`gui69-style-noyau-compte-rendu.md`) ; édition arabe
+  non reprise.
+- [x] Points pour les relecteurs envoyés à relations (`gui69-points-relecteurs.md`).
+- [ ] 15 chapitres du noyau au niveau 1, faute de dispositif daté : _contributions_conjoncturelles, _assiette,
+  _maladie, _accidents_travail, _autres_branches, _prelevements_salaires, prestations (3), _droits_consommation,
+  compensation (4 : _carburants, _electricite_gaz, _produits_base, _incidence), synthese/_redistribution (incidence :
+  règle de core à attendre).
+- [ ] Désaccords relevés par le chercheur : CNRPS 2006-2009 (ITCEQ : employeur 8,2/8,8/9,4/10,0 % ; guide
+  9,7/10,3/10,9/11,5 %) ; barème IRPP 2025 (Banque mondiale « 35 → 40 % au-delà de 50 000 D » ; guide 38 % puis
+  40 % au-delà de 70 000 D) : à instruire au texte.
+- [ ] `~/data/policy-guides-sources/tunisia/jort_cache.db` : fichier vide (0 o, 25/12), pas créé par cette session ;
+  signalé à roadmap.
