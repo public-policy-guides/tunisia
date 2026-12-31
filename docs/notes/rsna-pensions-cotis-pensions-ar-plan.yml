@@ -1,0 +1,9 @@
+# Rattachement du dispositif rsna-pensions au chapitre cotisations_sociales/_pensions (ar) : levier GUI-69 (roadmap, 31/12/2026), dispositif déjà prouvé ;
+# lu par ppg-verification (niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/rsna-pensions.yml
+qmd: site/ar/cotisations_sociales/_pensions.qmd
+chapitre:
+  titre: "الجرايات"
+  prefixe: rsna-pensions-cotis-pensions-ar
+sections: []
+base_legislative: false

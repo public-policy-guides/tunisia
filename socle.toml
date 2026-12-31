@@ -126,3 +126,32 @@ sorties = ["site", "data/seriescache"]
 [verifier]
 # Notes de travail (« à reconstituer », « non consulté ») purgées le 23/12/2026 : bloquantes.
 working_notes_blocking = true
+
+# Noyau « redistribution sociofiscale » (GUI-69 ; Q434 b, Q436 a, Q437 a, Q439 a, 31/12/2026) : impôts directs sur
+# les ménages, cotisations sociales, transferts monétaires (retraites comprises), TVA et accises, subventions
+# indirectes, incidence. Hors noyau (« en préparation ») : IS, taxe foncière, patente, transferts en nature, etc.
+[redistribution_core]
+chapters = [
+  "fiscalite/_impot_revenu.qmd",
+  "fiscalite/_contributions_conjoncturelles.qmd",
+  "cotisations_sociales/_taux_global.qmd",
+  "cotisations_sociales/_assiette.qmd",
+  "cotisations_sociales/_pensions.qmd",
+  "cotisations_sociales/_maladie.qmd",
+  "cotisations_sociales/_accidents_travail.qmd",
+  "cotisations_sociales/_autres_branches.qmd",
+  "cotisations_sociales/_prelevements_salaires.qmd",
+  "retraites/_secteur_public.qmd",
+  "retraites/_secteur_prive.qmd",
+  "prestations_sociales/_non_contributives.qmd",
+  "prestations_sociales/_prestations_familiales.qmd",
+  "prestations_sociales/_autres_risques.qmd",
+  "fiscalite/_tva.qmd",
+  "fiscalite/_tva_tableaux.qmd",
+  "fiscalite/_droits_consommation.qmd",
+  "compensation/_carburants.qmd",
+  "compensation/_electricite_gaz.qmd",
+  "compensation/_produits_base.qmd",
+  "compensation/_incidence.qmd",
+  "synthese/_redistribution.qmd",
+]
