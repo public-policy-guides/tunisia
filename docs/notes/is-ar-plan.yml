@@ -1,0 +1,9 @@
+# Rattachement du dispositif is au chapitre arabe correspondant (extension de Q395 a aux éditions arabes, 31/12/2026) :
+# lu par ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/is.yml
+qmd: site/ar/fiscalite/_impot_societes.qmd
+chapitre:
+  titre: "الضريبة على الشركات"
+  prefixe: is-ar
+sections: []
+base_legislative: false

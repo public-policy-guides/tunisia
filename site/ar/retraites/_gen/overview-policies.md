@@ -1,0 +1,7 @@
+## التدابير ونصوصها {#sec-retraites-policies}
+
+| التدبير | النص المؤسس | تاريخ التطبيق | أين يُقرأ |
+|---|---|---|---|
+| المساهمات في نظام الجرايات المدنية والعسكرية للتقاعد | [قانون عدد 18 لسنة 1959 مؤرخ في 5 فيفري 1959 يتعلق بضبط نظام جرايات التقاعد المدني والعسكري، art. 5-I (retenue) et art. 8 (subvention de l'employeur)](https://www.pist.tn/jort/1959/1959A/Ja00859.pdf) (JORT n° 8 des 3-6 février 1959, p. 93-94 (image, OCR)) `traduction manquante : article`{=comment} `traduction manquante : jo`{=comment} | 1 فيفري 1959 | @sec-secteur-public |
+
+: تدابير هذا المجلد ونصوصها المؤسسة والفصل الذي يوثقها {#tbl-retraites-policies .tableau-prose}

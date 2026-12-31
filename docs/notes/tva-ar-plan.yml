@@ -1,0 +1,9 @@
+# Rattachement du dispositif tva au chapitre arabe correspondant (extension de Q395 a aux éditions arabes, 31/12/2026) :
+# lu par ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/tva.yml
+qmd: site/ar/fiscalite/_tva.qmd
+chapitre:
+  titre: "الضريبة على القيمة المضافة"
+  prefixe: tva-ar
+sections: []
+base_legislative: false

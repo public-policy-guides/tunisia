@@ -1,0 +1,9 @@
+# Rattachement du dispositif rsna-pensions au chapitre arabe correspondant (extension de Q395 a aux éditions arabes, 31/12/2026) :
+# lu par ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/rsna-pensions.yml
+qmd: site/ar/cotisations_sociales/_taux_global.qmd
+chapitre:
+  titre: "النسبة الجملية والعبء الاجتماعي"
+  prefixe: rsna-pensions-ar
+sections: []
+base_legislative: false

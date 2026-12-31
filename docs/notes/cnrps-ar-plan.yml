@@ -1,0 +1,9 @@
+# Rattachement du dispositif cnrps au chapitre arabe correspondant (extension de Q395 a aux éditions arabes, 31/12/2026) :
+# lu par ppg-verification (dispositions datées du chapitre, niveau 2 du bandeau). Aucun bloc engendré.
+dispositif: dispositifs/cnrps.yml
+qmd: site/ar/retraites/_secteur_public.qmd
+chapitre:
+  titre: "القطاع العام: الصندوق الوطني للتقاعد والحيطة الاجتماعية"
+  prefixe: cnrps-ar
+sections: []
+base_legislative: false
