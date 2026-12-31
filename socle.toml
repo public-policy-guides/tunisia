@@ -21,7 +21,9 @@ pages_internes = ["dev-qa-*"]
 # correspondance-instruments : page autonome (embed-resources, version de travail pour un lecteur juriste) ;
 # ~1,6 Mo de polices incrustées, contenu ~0,4 Mo — décision du 2026-12-18 (retirer embed-resources si elle
 # n'a plus à circuler seule).
-budget_pages = {"fr/entreprises_publiques/_transports.html" = 2000, "fr/entreprises_publiques/_secteur_financier.html" = 2000, "fr/correspondance-instruments.html" = 2000}
+# 31/12/2026 (GUI-69, Q441 a) : correspondance-instruments.html est autonome (ressources embarquées) ; le thème sombre y
+# embarque une seconde feuille de style (~940 ko) : budget porté de 2000 à 3000 ko.
+budget_pages = {"fr/entreprises_publiques/_transports.html" = 2000, "fr/entreprises_publiques/_secteur_financier.html" = 2000, "fr/correspondance-instruments.html" = 3000}
 
 # Traduction FR → AR (lu par `ppg-translate` ; défauts et clés : socle.traduction.parametres).
 # Clé du modèle : GEMINI_API_KEY dans l'environnement, jamais ici.
