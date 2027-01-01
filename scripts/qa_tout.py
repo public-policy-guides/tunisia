@@ -148,11 +148,15 @@ def verifier() -> list[str]:
         c = r["commit"]
         if c and superficiel and not re.fullmatch(r"[0-9a-f]{7,40}", c):
             bad.append(f"qa-essais.csv : commit mal formé {c} ({r['id']})")
-        elif c and not superficiel and not any(
-                d.is_dir() and subprocess.run(["git", "cat-file", "-e", f"{c}^{{commit}}"], cwd=d,
-                                              capture_output=True).returncode == 0
+        elif c and not superficiel and PRECIS.is_dir() and not any(
+                subprocess.run(["git", "cat-file", "-e", f"{c}^{{commit}}"], cwd=d,
+                               capture_output=True).returncode == 0
                 for d in (RACINE, PRECIS)):
+            # Sans le dépôt voisin du précis (CI, worktree hors de ~/projets), un commit qui y vit est invérifiable :
+            # on ne contrôle alors que la forme (ci-dessous), pas l'existence (CI en historique complet, core#508).
             bad.append(f"qa-essais.csv : commit inconnu {c} ({r['id']})")
+        elif c and not superficiel and not PRECIS.is_dir() and not re.fullmatch(r"[0-9a-f]{7,40}", c):
+            bad.append(f"qa-essais.csv : commit mal formé {c} ({r['id']})")
         for cible in filter(None, r["remplace"].split(";")):
             if cible not in ids:
                 bad.append(f"qa-essais.csv : {r['id']} remplace {cible}, absent")
