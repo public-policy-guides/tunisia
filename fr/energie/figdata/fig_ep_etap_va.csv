@@ -1,0 +1,28 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : entreprises-publiques-comptes-primaires, entreprises-publiques-effectifs-par-entreprise
+# sources (citation) : @steg-ef-2014; @etap-ra-2005; @bvmt-etats-financiers; @minfin-ep-2020; @minfin-ep; @minfin-ep-2022; @minfin-ep-2024; @minfin-ep-2025
+# fiches : sources/entreprises-publiques.md
+# méthode/hypothèses : PROVENANCE PAR LIGNE : chaque valeur porte son document, sa page et sa méthode de lecture. NIVEAU DE PREUVE DE LA VA : A = VA brute imprimée au SIG, re-vérifiée (STEG, Tunisair, SOTRAPIL, Ciments, SOTUMAG) ou posée par l'entreprise (CPG, GCT) ; B = calculée et corroborée par l'identité INDÉPENDANTE résultat+personnel+dotations (ETAP, El Fouladh, TTN, Poste, Tunisie Autoroutes) ; C = calculée, cohérence de lecture seule, non indépendamment corroborée (SNCFT, TRANSTU : identité = clôture du même état ; SONEDE : base SIG vérifiée sur le fond, autres produits post-VA documentés). CONTRÔLES D'IDENTITÉ reportés, JAMAIS forcés : résidus attribués et vérifiés — variation de stock de pétrole brut (ETAP, exclue de la VA), subvention d'équilibre (El Fouladh 2012, hors VA prix de base), quote-part subventions d'investissement et apurement CNRPS 2015 (SONEDE, post-VA). La VA de niveau A vient des vérifications sur état financier, une extraction antérieure du solde « Marge sur coût matières » s'étant révélée fausse (Tunisair 2009/2010). TRAITEMENT DE LA SUBVENTION (prix de base vs coût des facteurs) et séries « hors subvention » (SNCFT, TRANSTU) : conventions de VA propres au précis. Montants en MD ; quelques valeurs calculées sans montant imprimé brut (sans montant imprimé, la valeur est un calcul)., AUCUN RACCORD : un exercice figure dans une à quatre éditions ; toutes les valeurs sont gardées ; 90 lignes diffèrent d'une édition à l'autre (Société générale d'entreprises de matériel et de travaux, SOMATRA-GET, en 2020 : 212 puis 1 194 agents ; Tunisair en 2017 : 3 765 puis 3 565 ; RNTA en 2018 : 1 336 puis 1 130 ; CTN en 2018 : 1 195 puis 734). Statut : le dernier exercice de chaque édition est le plus souvent provisoire, estimé ou probable — NE PAS le tracer comme une réalisation ; Tunisair n'a que des chiffres provisoires pour 2021-2023, la Transtu des chiffres probables. LES BANQUES, LE SECTEUR FINANCIER ET LES CAISSES SOCIALES NE SONT PAS DANS L'ÉCHANTILLON DES 40 : toute somme se fait sur une même catégorie d'entreprises. Le nombre d'agents n'est pas défini par le rapport (permanents, contractuels, équivalents temps plein : non dit) ; la hausse de la CPG en 2019 (6 098 puis 7 421) y est attribuée au programme de recrutement. PREUVES DE LECTURE : 391 variations imprimées d'un exercice à l'autre (éditions LF 2024 et LF 2025) redonnent la différence des niveaux, douze écarts d'arrondi ou d'impression déclarés (dont Groupe chimique, LF 2024 : −278 imprimé pour −287) ; la somme des 40 fiches redonne exactement la ligne « total des 40 » pour 2019 et 2022. L'édition LF 2023 n'est pas reprise (exercices 2019-2021, déjà couverts par deux autres éditions), ni les charges de personnel des éditions françaises, ni l'édition arabe de la LF 2020. Lu sur l'image des pages, valeurs recoupées avec leur texte.
+# note : Valeur ajoutée brute de l'ETAP et valeur ajoutée par agent, exercices 2004-2024.
+Exercice,Valeur ajoutée (MD),Effectif,VA par agent (kD),Niveau de preuve,Fichier source,Page
+2004,300.5,,,B,etap_ra_2005.pdf,53
+2005,535.6,,,B,etap_ra_2005.pdf,53
+2006,677.6,,,B,etap_ra_2007.pdf,51
+2007,893.8,,,B,etap_ra_2007.pdf,51
+2008,1275.0,,,B,etap_ra_2008.pdf,50
+2009,815.3,,,B,etap_ra_2009.pdf,30
+2010,1351.5,,,B,etap_ra_2010.pdf,69
+2011,1664.4,,,B,etap_ra_2011.pdf,64
+2012,2271.9,,,B,etap_ra_2012.pdf,79
+2013,1964.5,,,B,etap_ra_2013.pdf,79
+2014,1834.4,735.0,2495.8,B,etap_ra_2015.pdf,97
+2015,944.2,725.0,1302.4,B,etap_ra_2015.pdf,97
+2016,568.4,700.0,812.0,B,etap_rf_2016.pdf,6
+2017,772.2,812.0,951.0,B,etap_rf_2018.pdf,6
+2018,1312.6,802.0,1636.6,B,etap_rf_2019.pdf,1
+2019,1183.5,785.0,1507.7,B,etap_rf_2019.pdf,1
+2020,681.6,785.0,868.3,B,etap_rf_2020.pdf,1
+2021,1217.5,784.0,1552.9,B,etap_ra_2022.pdf,121
+2022,2504.1,833.0,3006.1,B,etap_ra_2022.pdf,121
+2023,2204.9,796.0,2769.9,B,etap_ra_2024.pdf,94
+2024,1570.6,759.0,2069.3,B,etap_ra_2024.pdf,94

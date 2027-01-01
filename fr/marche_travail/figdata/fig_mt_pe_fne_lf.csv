@@ -1,0 +1,32 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : budget-vote-realise
+# sources (citation) : @minfin-repartition-depenses-xls
+# fiches : 
+# méthode/hypothèses : 
+# note : Le Fonds national de l'emploi et le fonds de la formation au budget de l'État, 2011-2025 : prévisions des lois de finances et dotations des rapports sur le budget, en part de la dépense de l'État
+annee,libelle,valeur_md,part_depense_etat_pct,depense_etat_hors_dette_md,cle,page,remarque
+2011,Fonds national de l'emploi : prévision de la loi de finances,200.0,1.17,17143.3,lf-2011,3481,
+2012,Fonds national de l'emploi : prévision de la loi de finances,420.0,2.19,19141.9,lf-2012,,
+2013,Fonds national de l'emploi : prévision de la loi de finances,520.0,2.36,22011.6,lf-2013,,
+2014,Fonds national de l'emploi : prévision de la loi de finances,350.0,1.56,22452.7,lf-2014,,
+2015,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.48,22248.5,lf-2015,,
+2016,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.37,24112.7,lf-2016,,
+2017,Fonds national de l'emploi : prévision de la loi de finances,330.0,1.21,27286.7,lf-2017,,
+2018,Fonds national de l'emploi : prévision de la loi de finances,300.0,1.01,29822.5,lf-2018,,
+2019,Fonds national de l'emploi : prévision de la loi de finances,450.0,1.38,32672.9,loi2018-56-lf2019,,
+2020,Fonds national de l'emploi : prévision de la loi de finances,420.0,1.11,37702.9,lf-2020,,
+2022,Fonds national de l'emploi : dotation au rapport sur le budget,420.0,0.91,46219.2,minfin-rapport-budget-2022,115-116,
+2024,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,0.82,51180.57,minfin-rapport-budget-2024,159-160,
+2025,Fonds national de l'emploi : dotation au rapport sur le budget,420.5,0.8,52494.96,minfin-rapport-budget-2025,165-167,
+2011,Fonds de la formation : prévision de la loi de finances,60.0,0.35,17143.3,lf-2011,3481,
+2012,Fonds de la formation : prévision de la loi de finances,60.0,0.31,19141.9,lf-2012,,
+2013,Fonds de la formation : prévision de la loi de finances,60.0,0.27,22011.6,lf-2013,,
+2014,Fonds de la formation : prévision de la loi de finances,50.0,0.22,22452.7,lf-2014,,
+2015,Fonds de la formation : prévision de la loi de finances,50.0,0.22,22248.5,lf-2015,,
+2017,Fonds de la formation : prévision de la loi de finances,37.0,0.14,27286.7,lf-2017,,
+2018,Fonds de la formation : prévision de la loi de finances,25.0,0.08,29822.5,lf-2018,,
+2019,Fonds de la formation : prévision de la loi de finances,40.0,0.12,32672.9,loi2018-56-lf2019,,
+2020,Fonds de la formation : prévision de la loi de finances,70.0,0.19,37702.9,lf-2020,,
+2016,Fonds national de l'emploi : excédent transféré au budget (non tracé),324.1,1.34,24112.7,loi2018-49,,sous réserve
+2017,Fonds national de l'emploi : excédent transféré au budget (non tracé),266.4,0.98,27286.7,loi2024-18,art. 5,
+2018,Fonds national de l'emploi : excédent transféré au budget (non tracé),244.7,0.82,29822.5,loi2024-19,art. 5,

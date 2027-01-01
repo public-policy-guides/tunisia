@@ -1,0 +1,27 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : conso-ebcnv-note-synthese
+# sources (citation) : @ins-ebcnv-2021-note-synthese
+# fiches : 
+# méthode/hypothèses : Dépense d'enquête, distincte de la consommation finale des ménages des comptes de la nation. Les seuils de 2021 sont ceux de 2015 actualisés par les prix (p. 10).
+# note : Taux de pauvreté et de pauvreté extrême, Tunisie, milieux et grandes régions, 2005, 2010, 2015 et 2021 (% de la population)
+Indicateur,Zone,2005,2010,2015,2021,Source
+Seuil de pauvreté extrême (D par habitant et par an),Urbain,567.0,761.0,1070.0,1529.0,"INS, note de synthèse, tableau 5, p. 10"
+Seuil de pauvreté extrême (D par habitant et par an),Rural,506.0,679.0,952.0,1347.0,"INS, note de synthèse, tableau 5, p. 10"
+Seuil de pauvreté extrême (D par habitant et par an),Tunisie,546.0,733.0,1032.0,1471.0,"INS, note de synthèse, tableau 5, p. 10"
+Seuil de pauvreté (D par habitant et par an),Urbain,949.0,1275.0,1801.0,2683.0,"INS, note de synthèse, tableau 5, p. 10"
+Seuil de pauvreté (D par habitant et par an),Rural,798.0,1070.0,1501.0,2224.0,"INS, note de synthèse, tableau 5, p. 10"
+Seuil de pauvreté (D par habitant et par an),Tunisie,897.0,1206.0,1706.0,2536.0,"INS, note de synthèse, tableau 5, p. 10"
+Taux de pauvreté extrême (%),Urbain,3.0,2.1,1.2,1.7,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté extrême (%),Rural,15.5,13.6,6.6,5.3,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté extrême (%),Tunisie,7.4,6.0,2.9,2.9,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté (%),Urbain,14.8,12.6,10.1,12.7,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté (%),Rural,38.8,36.0,26.0,24.8,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté (%),Tunisie,23.1,20.5,15.2,16.6,"INS, note de synthèse, tableau 6, p. 10"
+Taux de pauvreté (%),Grand Tunis,12.3,11.1,5.3,4.7,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Nord-Est,21.8,15.2,11.6,15.2,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Nord-Ouest,29.6,36.2,28.4,22.5,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Centre-Est,12.5,11.6,11.5,13.2,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Centre-Ouest,49.7,42.3,30.8,37.0,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Sud-Est,24.5,20.7,18.6,23.2,"INS, note de synthèse, tableau 7, p. 11"
+Taux de pauvreté (%),Sud-Ouest,32.3,25.9,17.6,18.1,"INS, note de synthèse, tableau 7, p. 11"
+Indice de Gini de la dépense (%),Tunisie,,,36.5,35.3,"INS, note de synthèse, tableau 10, p. 13"

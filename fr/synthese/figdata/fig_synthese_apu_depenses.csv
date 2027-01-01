@@ -1,0 +1,17 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : cnat-secteurs, cnat-pib-nominal
+# sources (citation) : @ins-cnat-2015
+# fiches : docs/croissances-revenus-prix.md
+# méthode/hypothèses : LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes.
+# note : Cinq dépenses des administrations publiques, 2015-2024 (% du PIB, base 2015)
+annee,pib_md,remuneration_salaries_md,remuneration_salaries_pct_pib,prestations_especes_md,prestations_especes_pct_pib,subventions_md,subventions_pct_pib,interets_md,interets_pct_pib,fbcf_md,fbcf_pct_pib,statut,edition
+2015,89802.2,12427.2,13.84,6484.9,7.22,2940.6,3.27,1716.1,1.91,4622.0,5.15,definitif,2015-2020
+2016,95286.9,14049.0,14.74,7504.0,7.88,2270.1,2.38,2061.5,2.16,5009.7,5.26,definitif,2015-2020
+2017,102011.5,15368.7,15.07,8147.7,7.99,3858.4,3.78,2331.3,2.29,5302.7,5.2,definitif,2017-2021
+2018,112985.5,16176.1,14.32,9208.5,8.15,5765.8,5.1,2724.3,2.41,5198.7,4.6,definitif,2018-2022
+2019,122969.3,18082.5,14.7,10627.4,8.64,5661.0,4.6,3312.3,2.69,4981.6,4.05,definitif,2019-2023
+2020,119502.1,20508.6,17.16,11434.6,9.57,3977.8,3.33,3828.2,3.2,5479.1,4.58,definitif,2020-2024
+2021,131544.6,21710.6,16.5,11752.7,8.93,6347.3,4.83,3792.1,2.88,5052.6,3.84,definitif,2021-2025
+2022,139444.5,22629.9,16.23,13034.2,9.35,15319.0,10.99,4752.9,3.41,4653.3,3.34,definitif,2021-2025
+2023,149793.6,22945.6,15.32,13691.3,9.14,12153.0,8.11,5919.9,3.95,5346.0,3.57,definitif,2021-2025
+2024,159852.7,23838.2,14.91,14255.7,8.92,11769.0,7.36,6475.4,4.05,6190.7,3.87,semi_definitif,2021-2025

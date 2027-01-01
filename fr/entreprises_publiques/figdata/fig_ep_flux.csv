@@ -1,0 +1,21 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : entreprises-publiques-versements-transferts, entreprises-publiques-denominateurs
+# sources (citation) : @minfin-ep; @minfin-ep-2022; @minfin-ep-2023; @minfin-ep-2024; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @undata-sna
+# fiches : sources/entreprises-publiques.md
+# méthode/hypothèses : QUATRE ÉCHANTILLONS, AUCUN RACCORD : colonne `echantillon` (33, 50, 48, 48 — l'édition LF 2023 exclut la CNSS et le Groupe chimique, la LF 2024 l'Office des terres domaniales et le Groupe chimique). Chaque année figure dans deux ou trois éditions et les valeurs divergent : transferts de 2020, 4 609,7 (LF 2023) puis 6 466,4 (LF 2024, la CNSS réintégrée et la CNRPS mise à jour) — le solde de 2020 passe de + 1 512,6 à − 274. DEUX VALEURS IMPRIMÉES POUR LES TRANSFERTS DE 2022 DANS LA MÊME ÉDITION, GARDÉES TOUTES DEUX : 14 506,6 (tableau 43 et prose) et 14 560,6 (tableau de comparaison, somme de la composition, tableau par entreprise, solde). RUPTURE DE DÉFINITION DES VERSEMENTS entre la LF 2021 et la LF 2022 (2018 : 6 321,6 puis 5 860,8). `statut` : provisoire ou prévisionnel pour la dernière année de chaque édition. Les « versements » sont pour 64 à 84 % des paiements fiscaux et douaniers : ce n'est pas un rendement du capital public. AUTRE PÉRIMÈTRE que entreprises-publiques-transferts-budget (annexe 8, tous établissements) et que entreprises-publiques-resultats-agreges (hors banques et caisses). Écarts imprimés d'un ou deux dixièmes déclarés. SAISI À LA MAIN. L'édition LF 2025 ne donne plus ces flux., Mêmes dénominateurs que le volume « La compensation ». Les bases du PIB ne sont pas raccordées : la part du PIB se lit par segment, chaque changement de base est une rupture du seul dénominateur. Dépenses de l'État non disponibles de 1988 à 1990. Un encours rapporté aux dépenses ou au PIB de l'année rapporte un stock à un flux.
+# note : Versements au budget de l'État et transferts reçus du budget, échantillon du rapport sur les entreprises publiques, par édition, en dinars courants, en % des dépenses de l'État hors service de la dette et en % du PIB, 2017-2022
+Année,État,Édition,Échantillon,transferts : prets_tresor_retrocedes,transferts : subventions_exploitation_equilibre,transferts : subventions_investissement_capital,transferts : total,versements : autres_versements,versements : benefices_transferes_commissions_garantie,versements : fiscaux_douaniers,versements : remboursement_credits_etat,versements : total,"% des dépenses de l'État hors service de la dette — versements, total","% du PIB — versements, total","% des dépenses de l'État hors service de la dette — transferts, total","% du PIB — transferts, total"
+2017,réalisé,LF2021,33,567.5,3438.88,194.818,4201.2,1837.99,25.62,3734.09,22.03,5619.7,20.595,5.509,15.397,4.118
+2018,réalisé,LF2021,33,83.0,4759.58,427.629,5270.21,1972.26,153.67,4133.52,62.2,6321.6,21.197,5.595,17.672,4.665
+2018,réalisé,LF2022,50,86.4,5248.1,529.1,5863.6,1147.8,157.6,4492.9,62.5,5860.8,19.652,5.187,19.662,5.19
+2019,réalisé,LF2021,33,95.0,4859.06,560.15,5514.21,2120.6,349.444,4739.55,141.9,7351.5,22.5,5.978,16.877,4.484
+2019,réalisé,LF2022,50,110.0,5401.2,686.8,6198.0,1030.1,346.1,5160.8,53.3,6590.3,20.171,5.359,18.97,5.04
+2019,réalisé,LF2023,48,112.5,6088.2,428.8,6629.5,1021.3,351.0,5030.0,55.4,6457.7,19.765,5.251,20.291,5.391
+2020,provisoire,LF2021,33,94.0,2075.43,684.8,2854.23,,,,,,,,7.57,2.388
+2020,provisoire,LF2022,50,479.7,3742.2,586.1,4808.0,966.7,203.9,4461.8,174.8,5807.2,15.403,4.859,12.752,4.023
+2020,prévisionnel,LF2021,33,,,,,2201.1,23.53,2388.27,255.57,4868.5,12.913,4.074,,
+2020,réalisé,LF2023,48,524.2,3677.7,407.8,4609.7,1030.1,191.7,4761.0,139.5,6122.3,16.238,5.123,12.226,3.857
+2020,réalisé,LF2024,48,534.8,5488.4,443.2,6466.4,1086.3,191.7,4775.0,139.5,6192.4,16.424,5.182,17.151,5.411
+2021,provisoire,LF2023,48,188.0,5375.0,522.1,6085.1,900.4,112.6,5123.7,150.9,6287.6,15.628,4.78,15.124,4.626
+2021,réalisé,LF2024,48,441.2,7394.8,566.4,8402.2,951.0,115.1,5216.7,150.9,6433.7,15.991,4.891,20.883,6.387
+2022,provisoire,LF2024,48,367.1,13638.3,555.2,14560.6,948.7,167.0,6384.1,121.0,7620.8,16.488,5.465,31.503,10.442

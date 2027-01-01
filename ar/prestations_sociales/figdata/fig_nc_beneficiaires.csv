@@ -1,0 +1,38 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-24
+# séries (tunisia_data) : mas-amen-social-2023-beneficiaires-bruts, amen-social-allocataires-tableau, ins-menages-recensements
+# المصادر (للاستشهاد) : @mas-amen-social-2023; @banquemondiale2021pad4414; @banquemondiale2022pad4815; @banquemondiale2026ppiaf000292; @banquemondiale2025isr04716; @banquemondiale2026isr08116; @ins-rgph-2004-vol1; @ins-rgph-2014-chiffres; @ins-rgph-2014-vol1; @ins-rgph-2024-bilan-demographique
+# البطاقات : sources/mas-amen-social-2023.md, sources/ins-menages-recensements.md
+# المنهجية/الفرضيات : Trois totaux de bénéficiaires en 2023 selon les pages : 337 178 (texte), 337 199 (tableau des flux), 337 200 (répartition et score). Stock 2022 du classement inférieur de 4 au tableau des flux. Les colonnes d'âge du tableau des aides aux enfants ne sont pas sommées à la place du total publié., Deux grandeurs distinctes : des allocataires, individus ou familles, au sens de l'arrêté conjoint du 19 mai 2020, pour le ministère, et des ménages pour la Banque mondiale, dont les décomptes sont ceux du ministère rapportés ; leurs dates, arrêtés au jour, au mois ou à l'année, diffèrent. Chaque document est une famille à part, jamais raccordée à une autre. Un même mois d'avril 2026 porte deux totaux (386 351 et 387 668) dans le même rapport. Le fichier reprend à l'identique les valeurs du tableau du chapitre., RECENSEMENTS SEULEMENT : AUCUNE ANNÉE INTERCENSITAIRE, AUCUNE INTERPOLATION ; une série annuelle (interpolation géométrique, par exemple) est un calcul de l'utilisateur, à marquer comme tel. 1984 non lu (graphique du Bilan en image). Plusieurs publications par recensement, à ne pas additionner. ÉCART 1994 SIGNALÉ, NON CORRIGÉ : 1 704 185 (volume 1 de 2004) contre 1 704,8 milliers (« Recensement en chiffres » de 2014). Les accroissements imprimés par le Bilan de 2024 (+759 214 de 2014 à 2024, +527 135 de 2004 à 2014) supposent 2 712 974 ménages en 2014, contre 2 712 976 au volume 1 (écart de 2). Définition du ménage non reprise ici (voir les publications).
+# ملاحظة : منتفعو المساعدة المالية الدائمة، 2010-2026: مخزونات ديسمبر لوزارة الشؤون الاجتماعية وإحصائيات الأسر بخمس وثائق للبنك الدولي؛ حالات الدخول والخروج للسنة، 2018-2023
+Date,Grandeur,Valeur,Source
+2010,Ménages selon la Banque mondiale,124 000,"banquemondiale2022pad4815, § 11"
+2010,Ménages selon la Banque mondiale,124 000,"banquemondiale2026ppiaf000292, § 11"
+2010,Ménages selon la Banque mondiale,130 000,"banquemondiale2021pad4414, § 84"
+décembre 2018,Allocataires selon le ministère (individus ou familles),242 833,"mas-amen-social-2023, tabl. 4"
+décembre 2019,Allocataires selon le ministère (individus ou familles),255 508,"mas-amen-social-2023, tabl. 4"
+2020,Ménages selon la Banque mondiale,260 000,"banquemondiale2021pad4414, § 84"
+décembre 2020,Allocataires selon le ministère (individus ou familles),261 802,"mas-amen-social-2023, tabl. 4"
+2021,Ménages selon la Banque mondiale,265 000,"banquemondiale2022pad4815, § 11"
+décembre 2021,Allocataires selon le ministère (individus ou familles),268 258,"mas-amen-social-2023, tabl. 4"
+décembre 2022,Allocataires selon le ministère (individus ou familles),305 930,"mas-amen-social-2023, tabl. 4"
+décembre 2023,Allocataires selon le ministère (individus ou familles),337 199,"mas-amen-social-2023, tabl. 4"
+30 novembre 2024,Ménages selon la Banque mondiale,367 550,"banquemondiale2025isr04716, p. 5"
+septembre 2025,Ménages selon la Banque mondiale,385 231,"banquemondiale2025isr04716, p. 5 et 7"
+octobre 2025,Ménages selon la Banque mondiale,383 192,"banquemondiale2025isr04716, p. 2 et 5"
+avril 2026,Ménages selon la Banque mondiale,386 351,"banquemondiale2026isr08116, p. 2 et 9"
+avril 2026,Ménages selon la Banque mondiale,387 668,"banquemondiale2026isr08116, p. 5"
+2019,Entrées de l'année (ministère),21 764,"mas-amen-social-2023, tabl. 4 et 13"
+2020,Entrées de l'année (ministère),16 385,"mas-amen-social-2023, tabl. 4 et 13"
+2021,Entrées de l'année (ministère),19 267,"mas-amen-social-2023, tabl. 4 et 13"
+2022,Entrées de l'année (ministère),44 059,"mas-amen-social-2023, tabl. 4 et 13"
+2023,Entrées de l'année (ministère),46 972,"mas-amen-social-2023, tabl. 4 et 13"
+2019,Sorties de l'année (ministère),9 089,"mas-amen-social-2023, tabl. 4 et 13"
+2020,Sorties de l'année (ministère),10 091,"mas-amen-social-2023, tabl. 4 et 13"
+2021,Sorties de l'année (ministère),12 811,"mas-amen-social-2023, tabl. 4 et 13"
+2022,Sorties de l'année (ministère),6 387,"mas-amen-social-2023, tabl. 4 et 13"
+2023,Sorties de l'année (ministère),15 703,"mas-amen-social-2023, tabl. 4 et 13"
+2019,Solde de l'année (ministère),12 675,"mas-amen-social-2023, tabl. 4 et 13"
+2020,Solde de l'année (ministère),6 294,"mas-amen-social-2023, tabl. 4 et 13"
+2021,Solde de l'année (ministère),6 456,"mas-amen-social-2023, tabl. 4 et 13"
+2022,Solde de l'année (ministère),37 672,"mas-amen-social-2023, tabl. 4 et 13"
+2023,Solde de l'année (ministère),31 269,"mas-amen-social-2023, tabl. 4 et 13"

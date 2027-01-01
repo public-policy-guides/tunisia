@@ -1,0 +1,13 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : cadre-endettement-etat
+# sources (citation) : @bct-stat-endettement-total
+# fiches : 
+# méthode/hypothèses : Concept monétaire, distinct de la dette publique du ministère des Finances.
+# note : Endettement de l'État au sens des statistiques monétaires, part intérieure et part extérieure, 2020-2025 (milliards de dinars courants ; % du PIB)
+Année,Part intérieure (millions de dinars),Part extérieure (millions de dinars),Total (millions de dinars),Part intérieure en % du total (calculé),Total en % du PIB (publié),source
+2020,23189,61291,84480,27.4,70.6,bct-stat-endettement-total
+2021,30901,62940,93841,32.9,71.7,bct-stat-endettement-total
+2022,40304,66669,106973,37.7,76.7,bct-stat-endettement-total
+2023,50075,66874,116949,42.8,78.1,bct-stat-endettement-total
+2024,62098,62537,124635,49.8,78.0,bct-stat-endettement-total
+2025,75498,55557,131055,57.6,75.9,bct-stat-endettement-total

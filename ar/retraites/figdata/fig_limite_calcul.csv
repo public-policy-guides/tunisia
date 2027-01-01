@@ -1,0 +1,34 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : retraites-smig-planchers, cnss-rsna-taux-equilibre, ipc-longue-periode
+# المصادر (للاستشهاد) : @loi81-70; @decret82-972; @loi85-12; @decret74-499; @decret82-1030; @decret94-1429; @cnss-annuaires-statistiques; @bm-1993-social-protection; @bct-ra; @ins-annuaire
+# البطاقات : sources/cnss-annuaires.md, sources/bct-archives.md
+# المنهجية/الفرضيات : SMIG horaire du régime de 48 heures ; celui du régime de 40 heures, plus élevé à l'heure depuis le 1er avril 1981, donnerait des montants supérieurs. Plusieurs dates ou montants du SMIG ne sont pas vérifiés sur le Journal officiel : voir les tableaux de la revalorisation des pensions du régime non agricole., SÉRIE CALCULÉE. TAUX LÉGAL AMBIGU, EXPOSÉ EN DEUX COLONNES : la quote-part du taux global est fixée en vingtièmes (6,25/20e depuis le 1er janvier 1994, décret n° 94-1429 ; 7,25/20e depuis le 1er janvier 2003, décret n° 2003-1212) alors que le taux global est de 18 % depuis la loi n° 97-4. Lecture « en points » (celle de la caisse, qui publie 12,5 %) : 11,50 % puis 12,50 % ; lecture littérale (X/20 × 18 %) : 10,875 % puis 11,775 %, cotisation propre de 5,25 % comprise. POUR 2000-2002 AUCUN DOCUMENT DE LA CAISSE LU NE PUBLIE LE TAUX : 11,50 % est déduit du texte. DÉCLARÉ ≠ ENCAISSÉ : le dénominateur est la masse déclarée, non les cotisations recouvrées. NUMÉRATEUR COMPTABLE (« bilans »), DÉNOMINATEUR DÉCLARATIF. Le travail non déclaré est hors champ. La variante avec régime complémentaire ajoute des pensions financées par une cotisation facultative sur la tranche au-delà de six SMIG. RUPTURE DE 2003 (taxis et louages, décret n° 2002-3018). Le salaire moyen, rapporté aux actifs non-assujettis compris, est un peu plus bas que le salaire moyen publié. Pensions de l'année rapportées à des effectifs de fin d'année. 1980 ET 1985-1991 : AUTRE SOURCE, AUTRE PÉRIMÈTRE, SANS RACCORD. Banque mondiale, rapport n° 11376-TUN (1993), annexe statistique, tableaux 3 et 5, série bm1993-caisses ; rien pour 1981-1984 ni pour 1992-1999. Les grandeurs sont celles de la CAVIS, qui servait les pensions de tout le secteur privé (RSNA et régimes conventionnels fusionnés ; salariés agricoles depuis 1981 ; régime agricole amélioré et Tunisiens à l'étranger depuis 1989 ; indépendants agricoles, date non établie), non du seul RSNA. Taux légal du RSNA : 3,75 % (décret n° 74-499, art. 9) + 1,25/20e (art. 5 b), puis 4,25/20e à compter du 1er janvier 1988 (décret n° 88-1137) ; le taux global de la loi n° 60-30 étant de 20 %, les deux lectures coïncident : 5,00 % puis 8,00 % (8,00 % publiés au tableau 6 pour 1991). Masse = cotisations de pension de la CAVIS ÷ taux du RSNA, « équivalent RSNA », non déclarée : les autres régimes cotisant moins (5,25 % ; 7,5 %), τ* est un MAJORANT de 1988 à 1991 ; de 1981 à 1987 les salariés agricoles cotisent 5,25 % contre 5 % (biais inverse, faible). Contrôle codé : la masse tirée des cotisations de la CNSS hors CAVIS (÷ 18,75 %, puis 15,75 %) vaut 0,83 à 0,97 fois celle-ci, sans saut en 1988 (il valide la date et le niveau de la quote-part, non la lecture de la fraction). Régime complémentaire : la CAVIS le gérait aussi ; son inclusion dans les montants n'est pas connue, et le sens de l'erreur non plus. τ* : 3,2 % (1980), 6,0 % (1985), 8,7 % (1987), 7,9 % (1991)., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015.
+# ملاحظة : حدّ احتساب المنافع (2000-2026) والأجر المتوسط المصرح به (2000-2018)، نظام الأجراء غير الفلاحيين
+السنة,سقف الاحتساب، معدّل السنة (د/شهر),معدّل الأجر المصرّح به (د/شهر),السقف ÷ معدّل الأجر,معدّل الأجر ÷ السقف (%),السقف، معدّل السنة (بدينار سنة 2025),معدّل الأجر المصرّح به (بدينار سنة 2025)
+2000,1067.2,288.58,3.7,27.0,3554.6,961.2
+2001,1103.4,305.63,3.61,27.7,3605.2,998.6
+2002,1148.4,320.89,3.58,27.9,3649.1,1019.6
+2003,1193.4,344.72,3.46,28.9,3691.7,1066.4
+2004,1238.4,363.52,3.41,29.4,3697.0,1085.2
+2005,1270.4,379.49,3.35,29.9,3716.7,1110.3
+2006,1314.0,412.3,3.19,31.4,3691.0,1158.2
+2007,1359.0,432.0,3.15,31.8,3690.6,1173.2
+2008,1418.4,453.79,3.13,32.0,3671.8,1174.7
+2009,1474.2,488.29,3.02,33.1,3685.9,1220.9
+2010,1537.8,519.12,2.96,33.8,3682.6,1243.1
+2011,1624.0,573.91,2.83,35.3,3756.2,1327.4
+2012,1695.6,638.91,2.65,37.7,3715.2,1399.9
+2013,1741.2,707.26,2.46,40.6,3595.3,1460.4
+2014,1810.8,749.18,2.42,41.4,3544.9,1466.6
+2015,1915.2,798.61,2.4,41.7,3580.1,1492.9
+2016,1996.0,861.83,2.32,43.2,3597.2,1553.2
+2017,2060.4,921.11,2.24,44.7,3525.6,1576.1
+2018,2142.8,963.95,2.22,45.0,3412.2,1535.0
+2019,2278.4,,,,3397.3,
+2020,2363.4,,,,3336.0,
+2021,2476.8,,,,3307.3,
+2022,2520.0,,,,3106.9,
+2023,2649.6,,,,2988.0,
+2024,2773.6,,,,2922.6,
+2025,3048.0,,,,3048.0,
+2026,3200.4,,,,,

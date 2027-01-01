@@ -1,0 +1,18 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : masse-salariale-ratios, pib-courant-recouvrements, masse-salariale-reconciliation
+# المصادر (للاستشهاد) : @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @ins-pib-base-2015-2010-2020; @undata-sna; @imf-tunisia-art4-2020; @wb-tunisia-per-2020
+# البطاقات : sources/minfinances-indicateurs.md, docs/pib-courant-par-base.md
+# المنهجية/الفرضيات : Le PIB n'est pas d'une seule base : base 1983 présumée en 1990-1991 (ministère des Finances), base 1983 de l'INS en 1992-1996 ; base 1997 en 1997-2009, rétropolée par l'INS pour 1997-2004 ; base 2015 de 2010 à 2025, rétropolée par l'INS pour 2010-2014. Ruptures de série en 1997 et en 2010 : la part du PIB se lit à l'intérieur d'un segment, les bases n'étant ni chaînées ni raccordées. La part dans les dépenses de l'État ne dépend d'aucune base., Écarts observés entre les deux bases, de + 4,89 à + 6,12 % : ils ne sont pas constants et ne donnent pas de coefficient de passage pour d'autres années. La base 2015 est rétropolée par l'INS pour 2010-2014., Le PIB « aux prix de 2010 » du FMI est, pour ses niveaux aux prix courants, celui de la base 1997 de l'INS : il n'existe pas de PIB aux prix courants « en base 2010 ». La base du PIB employé par la Banque mondiale n'est pas précisée ici. L'INS n'a publié aucun PIB en base 1997 après 2017.
+# ملاحظة : كتلة أجور ميزانية الدولة منسوبة إلى الناتج المحلي الإجمالي بأساس 1997 وإلى الناتج المحلي الإجمالي بأساس 2015، والحصص التي أوردها البنك الدولي وصندوق النقد الدولي، 2010-2020
+السنة,كتلة الأجور (م.د),الناتج، أساس 2015 (م.د),هل أُعيد احتساب ناتج أساس 2015؟,كتلة الأجور، % من ناتج أساس 2015,الناتج، أساس 1997 (م.د),كتلة الأجور، % من ناتج أساس 1997,نسبة أساس 2015 إلى أساس 1997,النسبة الواردة في تقرير خارجي (% من الناتج),صاحب النسبة الواردة,ناتج النسبة الواردة
+2010,6785.2,66139.7,أعاد المعهد الوطني للإحصاء احتسابه,10.26,63054.8,10.76,1.04892,,,
+2011,7679.4,67747.3,أعاد المعهد الوطني للإحصاء احتسابه,11.34,64492.2,11.91,1.05047,,,
+2012,8655.5,73895.4,أعاد المعهد الوطني للإحصاء احتسابه,11.71,70354.4,12.3,1.05033,,,
+2013,9608.0,79096.6,أعاد المعهد الوطني للإحصاء احتسابه,12.15,75144.1,12.79,1.0526,,,
+2014,10540.7,85345.7,أعاد المعهد الوطني للإحصاء احتسابه,12.35,80865.5,13.03,1.0554,,,
+2015,11581.4,89802.2,غير معاد الاحتساب,12.9,84689.2,13.68,1.06037,,,
+2016,13163.9,95286.9,غير معاد الاحتساب,13.82,89792.2,14.66,1.06119,,,
+2017,14352.0,102011.5,غير معاد الاحتساب,14.07,96324.7,14.9,1.05904,14.7,البنك الدولي,سنة أساس الناتج غير محدَّدة هنا
+2018,14776.0,112985.5,غير معاد الاحتساب,13.08,,,,,,
+2019,16765.0,122969.3,غير معاد الاحتساب,13.63,,,,,,
+2020,19200.0,119502.1,غير معاد الاحتساب,16.07,,,,17.6,صندوق النقد الدولي,ناتج أساس 1997 (المسمّى «2010» لدى صندوق النقد الدولي)

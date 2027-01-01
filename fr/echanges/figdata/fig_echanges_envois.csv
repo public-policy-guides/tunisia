@@ -1,0 +1,50 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : echanges-bdp-ra-1978-1996, echanges-bdp-mbp5, echanges-bdp-mbp6, echanges-pib-par-base
+# sources (citation) : @bct-ra-1982; @bct-ra-1984; @bct-ra-1985; @bct-ra-1986; @bct-ra-1988; @bct-ra-1989; @bct-ra-1990; @bct-ra-1992; @bct-ra-1994; @bct-ra-1995; @bct-ra-1996; @bct-balance-paiements; @bct-bdp-2022; @bct-bdp-2023; @bct-bdp-2024; @ins-cnat-2015
+# fiches : 
+# méthode/hypothèses : Présentation antérieure au MBP5, rubriques changeantes ; sans raccord au MBP5., Marchandises FOB en brut, travail à façon compris ; ne se chaîne pas avec le MBP6., Travail à façon net, en services ; ne se chaîne pas avec le MBP5., Voir l'annexe sur le PIB.
+# note : Envois de fonds des travailleurs reçus de l'étranger selon la balance des paiements, 1978-2024 (milliards de dinars courants ; % du PIB)
+Année,Montant (MD),Libellé imprimé,Source,Présentation,Base du PIB,% du PIB (calculé)
+1978,89.0,Economies sur salaires,bct-ra-1982,rapports annuels (avant MBP5),,
+1979,107.0,Economies sur salaires,bct-ra-1982,rapports annuels (avant MBP5),,
+1980,129.0,Revenus du travail,bct-ra-1984,rapports annuels (avant MBP5),,
+1981,178.0,Revenus du travail,bct-ra-1985,rapports annuels (avant MBP5),,
+1982,220.0,Revenus du travail,bct-ra-1986,rapports annuels (avant MBP5),,
+1983,244.0,Revenus du travail,bct-ra-1986,rapports annuels (avant MBP5),,
+1984,246.0,Revenus du travail,bct-ra-1986,rapports annuels (avant MBP5),,
+1985,226.0,Revenus du travail,bct-ra-1986,rapports annuels (avant MBP5),,
+1986,287.0,Revenus du travail,bct-ra-1986,rapports annuels (avant MBP5),,
+1994,635.9,Economies sur salaires,bct-balance-paiements,MBP5,base 1983,4.0
+1995,642.6,Economies sur salaires,bct-balance-paiements,MBP5,base 1983,3.8
+1996,716.5,Economies sur salaires,bct-balance-paiements,MBP5,base 1983,3.8
+1997,756.9,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.3
+1998,817.9,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.3
+1999,903.4,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.3
+2000,961.1,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.3
+2001,1189.7,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.7
+2002,1372.3,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,4.2
+2003,1426.7,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,4.0
+2004,1579.6,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,4.1
+2005,1550.6,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.7
+2006,1735.3,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.8
+2007,1853.2,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.7
+2008,2125.6,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,3.8
+2009,2331.4,Economies sur salaires,bct-balance-paiements,MBP5,base 1997,4.0
+2010,2468.9,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.7
+2011,2335.9,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.4
+2012,2985.6,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,4.0
+2013,3099.0,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.9
+2014,3329.7,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.9
+2015,3241.9,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.6
+2016,3216.6,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.4
+2017,3734.2,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.7
+2018,3990.9,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.5
+2019,4786.2,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,3.9
+2020,5262.4,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,4.4
+2021,6915.1,Economies sur salaires,bct-balance-paiements,MBP5,base 2015,5.3
+2019,3767.9,dont : Envois de fonds des travailleurs,bct-bdp-2022,MBP6,base 2015,3.1
+2020,4969.0,dont : Envois de fonds des travailleurs,bct-bdp-2023,MBP6,base 2015,4.2
+2021,7097.7,dont : Envois de fonds des travailleurs,bct-bdp-2024,MBP6,base 2015,5.4
+2022,7279.3,dont : Envois de fonds des travailleurs,bct-bdp-2024,MBP6,base 2015,5.2
+2023,7551.5,dont : Envois de fonds des travailleurs,bct-bdp-2024,MBP6,base 2015,5.0
+2024,8474.2,dont : Envois de fonds des travailleurs,bct-bdp-2024,MBP6,base 2015,5.3

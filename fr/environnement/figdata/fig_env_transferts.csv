@@ -1,0 +1,13 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : env-transferts-etablissements, budget-vote-realise, denominateurs-depenses-etat-pib
+# sources (citation) : @minfin-transferts-garanties; @minfin-repartition-depenses-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : 2020-2024 réalisations, 2025 loi de finances ; le réalisé dépasse souvent le voté ; le transfert à l'Agence des déchets est intermittent (composante d'investissement)., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Transferts du budget de l'État aux établissements sous tutelle du ministère chargé de l'environnement, par établissement, 2020-2025 (millions de dinars courants, part de la dépense de l'État et % du PIB ; 2025 : loi de finances)
+Établissement,2020,2021,2022,2023,2024,2025
+Office national de l'assainissement,173.8,263.3,205.2,199.2,218.6,334.5
+Agence nationale de gestion des déchets,86.2,99.9,3.1,92.3,116.4,47.0
+Agence nationale de protection de l'environnement,17.1,18.0,18.4,18.3,18.5,20.1
+Agence de protection et d'aménagement du littoral,22.1,13.4,11.3,13.9,12.0,23.3
+Centre international des technologies de l'environnement de Tunis,3.7,4.9,3.7,5.4,5.2,6.1
+Total du ministère,302.9,399.5,241.7,329.1,370.7,431.0

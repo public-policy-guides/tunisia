@@ -1,0 +1,25 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : marche-controle-banques-grilles-escalier, ipc-longue-periode
+# sources (citation) : @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015.
+# note : Bas et haut de la grille de la convention collective des banques, 2012-2021, en dinars par mois
+Grandeur,Année,"Montant en vigueur, moyenne de l'année (dinars courants)",Indice des prix à la consommation,Montant en dinars de 2015
+"Agent de services, 3e classe, stage (bas de la grille)",2013,739.106,1013.5,816.4
+"Agent de services, 3e classe, stage (bas de la grille)",2014,801.106,1069.0,839.0
+"Agent de services, 3e classe, stage (bas de la grille)",2015,895.439,1119.5,895.4
+"Agent de services, 3e classe, stage (bas de la grille)",2016,997.106,1161.2,961.3
+"Agent de services, 3e classe, stage (bas de la grille)",2017,1102.106,1223.0,1008.8
+"Agent de services, 3e classe, stage (bas de la grille)",2018,1223.773,1314.2,1042.5
+"Agent de services, 3e classe, stage (bas de la grille)",2019,1353.773,1403.5,1079.8
+"Agent de services, 3e classe, stage (bas de la grille)",2020,1439.106,1482.6,1086.7
+"Agent de services, 3e classe, stage (bas de la grille)",2021,1632.439,1567.2,1166.1
+"Directeur, 1re classe, 19e degré (haut de la grille)",2013,1843.826,1013.5,2036.7
+"Directeur, 1re classe, 19e degré (haut de la grille)",2014,1953.159,1069.0,2045.4
+"Directeur, 1re classe, 19e degré (haut de la grille)",2015,2118.493,1119.5,2118.5
+"Directeur, 1re classe, 19e degré (haut de la grille)",2016,2294.493,1161.2,2212.1
+"Directeur, 1re classe, 19e degré (haut de la grille)",2017,2475.493,1223.0,2266.0
+"Directeur, 1re classe, 19e degré (haut de la grille)",2018,2693.826,1314.2,2294.7
+"Directeur, 1re classe, 19e degré (haut de la grille)",2019,2930.826,1403.5,2337.8
+"Directeur, 1re classe, 19e degré (haut de la grille)",2020,3086.493,1482.6,2330.6
+"Directeur, 1re classe, 19e degré (haut de la grille)",2021,3438.493,1567.2,2456.2

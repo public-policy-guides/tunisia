@@ -1,0 +1,44 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : budget-recettes-vote-realise, denominateurs-depenses-etat-pib
+# sources (citation) : @minfin-recettes-fiscales; @minfin-recettes-non-fiscales-xls; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Les recettes de l'État, votées et réalisées : en % du PIB, puis l'écart du réalisé au voté, totales, fiscales et non fiscales, 2014-2025
+annee,etat,recettes_fiscales_MDT,recettes_non_fiscales_MDT,recettes_totales_MDT,pib_MDT,base_pib,recettes_totales_pct_pib
+2012,realise,14864.6,3623.8,18488.4,,,
+2013,LFC,16600.0,3945.0,20545.0,,,
+2013,realise,16321.8,3670.7,19992.5,,,
+2014,LF,17897.0,2390.0,20287.0,85345.7,base 2015,23.77
+2014,LFC,18592.0,1739.0,20331.0,85345.7,base 2015,23.82
+2014,realise,18673.6,1686.6,20360.2,85345.7,base 2015,23.86
+2015,LF,19820.0,1775.0,21595.0,89802.2,base 2015,24.05
+2015,LFC,18510.0,2642.0,21152.0,89802.2,base 2015,23.55
+2015,realise,18545.8,1640.0,20185.8,89802.2,base 2015,22.48
+2016,LF,20600.0,2056.0,22656.0,95286.9,base 2015,23.78
+2016,LFC,18835.0,2626.0,21461.0,95286.9,base 2015,22.52
+2016,realise,18702.0,2543.2,21245.2,95286.9,base 2015,22.3
+2017,LF,21625.0,2195.0,23820.0,102011.5,base 2015,23.35
+2017,LFC,21250.0,2875.0,24125.0,102011.5,base 2015,23.65
+2017,realise,21186.5,2704.9,23891.4,102011.5,base 2015,23.42
+2018,LF,23484.0,2931.0,26415.0,112985.5,base 2015,23.38
+2018,realise,24503.3,3439.0,27942.3,112985.5,base 2015,24.73
+2019,LF,27080.0,3639.0,30719.0,122969.3,base 2015,24.98
+2019,LFC,29082.0,3927.0,33009.0,122969.3,base 2015,26.84
+2019,realise,28900.9,3465.9,32366.8,122969.3,base 2015,26.32
+2020,LF,31759.0,4220.0,35979.0,119502.1,base 2015,30.11
+2020,LFC,26407.0,3993.0,30400.0,119502.1,base 2015,25.44
+2020,realise,27147.0,3505.9,30652.9,119502.1,base 2015,25.65
+2021,LF,29825.0,3384.0,33209.0,131544.6,base 2015,25.25
+2021,LFC,30816.0,3783.0,34599.0,131544.6,base 2015,26.3
+2021,realise,30404.8,3360.2,33765.0,131544.6,base 2015,25.67
+2022,LF,35091.0,3677.0,38768.0,139444.5,base 2015,27.8
+2022,LFC,36040.0,5240.0,41280.0,139444.5,base 2015,29.6
+2022,realise,35449.4,5794.4,41243.8,139444.5,base 2015,29.58
+2023,LF,40536.0,6088.0,46624.0,149793.6,base 2015,31.13
+2023,LFC,39488.0,6072.0,45560.0,149793.6,base 2015,30.42
+2023,realise,38037.2,5458.4,43495.6,149793.6,base 2015,29.04
+2024,LF,44050.0,5310.0,49360.0,159852.7,base 2015,30.88
+2024,realise,41723.9,5590.1,47314.0,159852.7,base 2015,29.6
+2025,LF,45249.0,4979.0,50228.0,171642.1,base 2015,29.26
+2025,realise,44749.8,5158.3,49908.1,171642.1,base 2015,29.08
+2026,LF,47773.0,4987.0,52760.0,,,

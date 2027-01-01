@@ -1,0 +1,31 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : cnss-produits-charges-techniques, cnss-resultat-exercice, denominateurs-depenses-etat-pib
+# المصادر (للاستشهاد) : @cnss-chiffres; @minfin-ep; @minfin-ep-2020; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# البطاقات : sources/cnss-concordance-perimetres-post-2004.md, sources/jort-lois-de-finances-fonds-credits.md
+# المنهجية/الفرضيات : LE SOLDE TECHNIQUE (produits − charges) N'EST PAS LE RÉSULTAT DE L'EXERCICE : il est égal à la « marge brute (résultat technique) » des états financiers (2018 : 3 079 699 − 3 411 951 = −332 252 mD), et le résultat en diffère de 40 à 340 MD selon les années (frais de gestion, provisions, placements). Ne JAMAIS déduire le résultat de ce solde — il fait l'objet d'une série distincte. PRODUITS TECHNIQUES : planche 11 « La CNSS en chiffres » (reprise de la série des cotisations encaissées par la CNSS) ; cette planche dite « cotisations » est en fait la série des produits techniques (2017 : 2 794 MD = EF 2 794 297 mD, et non les cotisations hors T.O. 2 774 188 mD). Complets 2000-2020, plus 2021 (مداخيل du rapport EP LF 2024). CHARGES TECHNIQUES : prestations servies hors gestion ; la planche 12 (barres empilées) n'a de total lisible que pour les deux dernières années de chaque millésime, donc les charges sont renseignées par points sourcés (annuaires « dépenses techniques », états financiers, récapitulatif budget) pour 2009, 2010, 2012, 2013, 2015, 2016, 2017, 2018, 2019, 2020 ; LACUNES 2000-2008, 2011, 2014 (cases vides, jamais interpolées). RUPTURE DE CHAMP 2006 (CNAM) : produits 1 351 → 993 MD sans baisse de taux ; les deux tronçons ne sont pas homogènes. MONTANTS COURANTS, non déflatés., SÉRIE LACUNAIRE PAR CONSTRUCTION : la CNSS ne publie pas de résultat annuel continu. Une valeur par année et par source : la valeur retenue est le réalisé le plus récent, les variantes écartées restent ; chaque valeur dit si elle est réalisée, budgétaire ou provisoire. LE RÉSULTAT N'EST PAS LE SOLDE TECHNIQUE produits − charges : il tient compte des frais de gestion, provisions, placements, polycliniques et facturation CNAM, et s'en écarte de 40 à 340 MD. LACUNES 2005-2008, 2011, 2014 : valeurs VIDES, jamais interpolées. AVERTISSEMENT sur 2009-2010 et 2015 : issus d'une « موازنة الصندوق » (budget), pas d'un bilan — fragiles. 2019 = −667 MD lu dans les tableaux arabes EP LF 2022 (p. 46) et LF 2023 (p. 78), confirmé par deux éditions (CNSS 2018/2019/2020 = −530/−667/−1071) ; la prévision LF 2021 était −700, à ne pas confondre. 2020 = −1 091,5 (Bilan 2020 et EP LF 2024), −1071 des EP LF 2022/2023 écarté. 2023 provisoire., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# ملاحظة : حسابات الصندوق الوطني للضمان الاجتماعي بعد سنة 2004، لكافة الأنظمة مجتمعة: المنتوجات والأعباء الفنية (2000-2021)، الرصيد الفني ونتيجة السنة المالية (منقوصة، 2009-2023)، بالدينار الجاري ومنسوبة إلى الناتج المحلي الإجمالي
+السنة,المنتوجات الفنية (م.د),الأعباء الفنية (م.د),الرصيد الفني، المنتوجات − الأعباء (م.د),نتيجة السنة المحاسبية (م.د),حالة النتيجة,النتيجة (% من الناتج),الناتج المحلي الإجمالي المعتمد (م.د)
+2000,984.0,,,,,,29433.3
+2001,1085.0,,,,,,31746.5
+2002,1134.0,,,,,,32901.4
+2003,1196.0,,,,,,35373.3
+2004,1277.0,,,,,,38838.6
+2005,1351.0,,,,لا مصدر مقروء,,41871.0
+2006,993.0,,,,لا مصدر مقروء,,45756.2
+2007,1112.0,,,,لا مصدر مقروء,,49857.5
+2008,1242.0,,,,لا مصدر مقروء,,55267.8
+2009,1376.0,1322.3,53.7,6.8,موازنة (هشّ),0.01,58677.2
+2010,1499.0,1457.2,41.8,7.0,موازنة (هشّ),0.01,66139.7
+2011,1665.0,,,,لا مصدر مقروء,,67747.3
+2012,1844.0,1805.2,38.8,-78.1,منجَز,-0.11,73895.4
+2013,2070.0,1992.2,77.8,-71.9,منجَز,-0.09,79096.6
+2014,2159.0,,,,لا مصدر مقروء,,85345.7
+2015,2308.0,2493.6,-185.6,-442.7,موازنة (هشّ),-0.49,89802.2
+2016,2520.0,2788.9,-268.9,-475.3,منجَز,-0.5,95286.9
+2017,2794.0,3088.0,-294.0,-525.0,منجَز,-0.51,102011.5
+2018,3080.0,3412.0,-332.0,-530.5,منجَز,-0.47,112985.5
+2019,3445.0,3811.3,-366.3,-667.0,منجَز,-0.54,122969.3
+2020,3430.0,4184.0,-754.0,-1091.5,منجَز,-0.91,119502.1
+2021,3749.2,,,-1274.3,منجَز,-0.97,131544.6
+2022,,,,-961.5,منجَز,-0.69,139444.5
+2023,,,,-911.1,وقتي,-0.61,149793.6

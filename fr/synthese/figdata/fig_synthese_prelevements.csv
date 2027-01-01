@@ -1,0 +1,17 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-22
+# séries (tunisia_data) : cnat-secteurs, cnat-pib-nominal
+# sources (citation) : @ins-cnat-2015
+# fiches : docs/croissances-revenus-prix.md
+# méthode/hypothèses : LES NIVEAUX NE SE COMPARENT PAS D'UNE ÉDITION À L'AUTRE : ils changent de base (la base 1997 est d'environ 10 % au-dessus de la base 1983, la base 2015 d'environ 6 % au-dessus de la base 1997). Contrôles : huit valeurs lues à la main ; dans chaque édition, le taux calculé sur les niveaux lus redonne le taux imprimé à 0,1 point près ; chaque valeur d'UNdata de même base se retrouve dans l'une des éditions à 0,1 % près. L'édition 2015-2020 porte six colonnes.
+# note : Les prélèvements obligatoires reçus par les administrations publiques, par opération, 2015-2024 (% du PIB, base 2015)
+annee,pib_md,tva_md,autres_produits_md,autres_production_md,impots_courants_md,impots_capital_md,cotisations_md,total_md,tva_pct_pib,autres_produits_pct_pib,autres_production_pct_pib,impots_courants_pct_pib,impots_capital_pct_pib,cotisations_pct_pib,total_pct_pib,statut,edition
+2015,89802.2,5020.5,4092.6,1360.1,8046.5,54.8,7738.0,26312.5,5.59,4.56,1.51,8.96,0.06,8.62,29.3,definitif,2015-2020
+2016,95286.9,5148.2,4437.2,1390.8,7613.7,62.3,8773.4,27425.6,5.4,4.66,1.46,7.99,0.07,9.21,28.78,definitif,2015-2020
+2017,102011.5,6128.6,4871.9,1429.8,8650.1,33.7,9345.4,30459.5,6.01,4.78,1.4,8.48,0.03,9.16,29.86,definitif,2017-2021
+2018,112985.5,7534.5,5957.0,1949.6,9943.9,65.3,9954.6,35404.9,6.67,5.27,1.73,8.8,0.06,8.81,31.34,definitif,2018-2022
+2019,122969.3,7927.8,6178.700000000001,2102.4,11491.9,63.0,11258.8,39022.6,6.45,5.02,1.71,9.35,0.05,9.16,31.73,definitif,2019-2023
+2020,119502.1,7174.4,5988.7,1775.8,11634.5,52.3,12313.6,38939.299999999996,6.0,5.01,1.49,9.74,0.04,10.3,32.58,definitif,2020-2024
+2021,131544.6,8745.0,6646.0,2182.2,12089.5,74.0,12887.5,42624.2,6.65,5.05,1.66,9.19,0.06,9.8,32.4,definitif,2021-2025
+2022,139444.5,10429.3,7642.6,2374.4,13622.3,80.7,14491.4,48640.700000000004,7.48,5.48,1.7,9.77,0.06,10.39,34.88,definitif,2021-2025
+2023,149793.6,10404.7,8019.1,2472.9,16774.9,50.1,14855.2,52576.90000000001,6.95,5.35,1.65,11.2,0.03,9.92,35.1,definitif,2021-2025
+2024,159852.7,11381.3,8359.0,2665.9,17421.8,55.9,15781.7,55665.600000000006,7.12,5.23,1.67,10.9,0.03,9.87,34.82,semi_definitif,2021-2025

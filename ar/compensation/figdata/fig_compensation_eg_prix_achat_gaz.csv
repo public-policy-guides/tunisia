@@ -1,0 +1,47 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : steg-prix-achat-gaz, ipc-longue-periode, bct-ipc-base2015
+# المصادر (للاستشهاد) : @steg-ef-2014; @steg-ef-2016; @steg-ef-2018; @steg-ef-2019; @steg-ef-2021; @steg-ef-2022; @steg-ef-2023; @minfin-compensation-carburants-2014; @aner-2000-impact-prix-energie; @one-memento-2014; @bct-ra; @ins-annuaire
+# البطاقات : docs/steg-gaz-electricite.md, sources/bct-archives.md
+# المنهجية/الفرضيات : Trois séries qui ne se raccordent pas. Le prix de cession est un prix administré, constant, non un prix d'achat. Le prix moyen de la STEG porte sur toutes les sources de gaz et son numérateur comprend le fuel et le gazole. Ruptures : 2007 (la STEG comptabilise le gaz à sa valeur économique) et 2015 (fin du prix de cession). Aucune valeur avant 1993 ni après 2023. Dinars courants. Monnaie de 2025 : valeurs calculées, non observées. La référence est l'indice annuel moyen de 2025, le dernier indice annuel publié (base 100 en 2015, 186,3, que relaie la Banque centrale) ; elle sera actualisée à la publication de l'indice annuel suivant. Le coefficient d'une année est l'indice annuel moyen de 2025 divisé par celui de cette année ; une date d'effet en cours d'année est ramenée par l'indice annuel moyen de son année d'effet, et une grille qui dure plusieurs années est ramenée année par année (la valeur de la grille baisse en monnaie de 2025 tant qu'elle ne change pas). Les indices annuels sont ceux de l'INS en base 1970 jusqu'en 2023, prolongés pour 2024 et 2025 par la variation de l'indice en base 2015 que relaie la Banque centrale (indice de 2025 : 2 092,7 en base 1970, par ce raccord) ; sur 2015-2023, où les deux bases sont publiées, leur rapport varie de 0,3 %. Les familles et les ruptures de la figure ne sont pas raccordées par ce changement d'unité., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# ملاحظة : سعر شراء طن مكافئ بترول من الغاز من طرف الشركة التونسية للكهرباء والغاز، 1993-2023: السعر التنازلي المؤمم، متوسط سعر الشراء لتقرير التفقد لسنة 2014 والقوائم المالية للشركة التونسية للكهرباء والغاز (الدنانير الجارية، ثم دنانير سنة 2025 المحسوبة، لكل طن مكافئ بترول)
+Famille,Année,Dinars courants par tep,Coefficient de 2025 (calculé),valeur_2025 : dinars de 2025 par tep (calculée),État,Source,Page,Lecture,Rupture
+"prix moyen d'achat, états financiers de la STEG",2013,804.4,2.0648,1661.0,publié,états financiers 2014,p. 7,texte,
+"prix moyen d'achat, états financiers de la STEG",2014,821.2,1.9576,1607.6,publié,états financiers 2014,p. 7,texte,
+"prix moyen d'achat, états financiers de la STEG",2015,583.6,1.8693,1090.9,publié,états financiers 2016,p. 7,texte,2015 : fin du prix de cession ; la STEG achète son gaz au prix mondial et la subvention devient budgétaire (loi de finances complémentaire pour 2015)
+"prix moyen d'achat, états financiers de la STEG",2016,391.7,1.8022,705.9,publié,états financiers 2016,p. 7,texte,
+"prix moyen d'achat, états financiers de la STEG",2017,569.9,1.7111,975.2,publié,états financiers 2018,p. 8,texte,
+"prix moyen d'achat, états financiers de la STEG",2018,805.5,1.5924,1282.7,publié,états financiers 2018,p. 8,texte,
+"prix moyen d'achat, états financiers de la STEG",2019,933.2,1.4911,1391.5,publié,états financiers 2019,p. 5,texte,
+"prix moyen d'achat, états financiers de la STEG",2020,622.7,1.4115,879.0,publié,états financiers 2021,p. 7,texte,
+"prix moyen d'achat, états financiers de la STEG",2021,719.5,1.3353,960.8,publié,états financiers 2021,p. 7,texte,
+"prix moyen d'achat, états financiers de la STEG",2022,1471.6,1.2329,1814.3,publié,états financiers 2022,p. 3,texte,
+"prix moyen d'achat, états financiers de la STEG",2023,1423.9,1.1277,1605.8,publié,états financiers 2023,p. 3,texte,
+prix de cession administré,1993,90.8,4.3336,393.5,fixé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1994,90.8,4.1481,376.6,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1995,90.8,3.9043,354.5,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1996,90.8,3.7646,341.8,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1997,90.8,3.63,329.6,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1998,90.8,3.5201,319.6,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,1999,90.8,3.4279,311.3,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2000,90.8,3.3308,302.4,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2001,90.8,3.2673,296.7,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2002,90.8,3.1775,288.5,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2003,90.8,3.0934,280.9,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2004,90.8,2.9853,271.1,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2005,90.8,2.9256,265.6,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2006,90.8,2.809,255.1,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2007,90.8,2.7157,246.6,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2008,90.8,2.5887,235.1,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2009,90.8,2.5003,227.0,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2010,90.8,2.3947,217.4,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2011,90.8,2.3129,210.0,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2012,90.8,2.1911,199.0,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2013,90.8,2.0648,187.5,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+prix de cession administré,2014,90.8,1.9576,177.8,inchangé,rapport de contrôle de 2014,"p. 7, 22 et 178",texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2007,339.0,2.7157,920.6,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,"À partir de 2007, la STEG comptabilise en subvention d'exploitation l'écart entre la valeur économique du gaz et le prix fixe de 90,800 DT (états financiers 2014, note 11, p. 23)"
+"prix moyen d'achat, rapport de contrôle de 2014",2008,517.7,2.5887,1340.2,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2009,383.813,2.5003,959.6,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2010,496.415,2.3947,1188.8,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2011,622.7,2.3129,1440.2,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2012,799.534,2.1911,1751.9,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,
+"prix moyen d'achat, rapport de contrôle de 2014",2013,808.0,2.0648,1668.4,calculé par le rapport,rapport de contrôle de 2014,p. 72,texte,

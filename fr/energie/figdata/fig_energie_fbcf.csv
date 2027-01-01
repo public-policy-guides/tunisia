@@ -1,0 +1,79 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : cnat-fbcf, pib-courant-par-base
+# sources (citation) : @ins-cnat-2015; @ins-pib-base-2015-2010-2020; @undata-sna; @minfin-indicateurs-fp
+# fiches : sources/ins-comptes-nationaux-publications.md, docs/pib-courant-par-base.md
+# méthode/hypothèses : DEUX BASES, JAMAIS CHAÎNÉES : filtrer `base`. Une même année publiée par plusieurs éditions garde toutes ses lectures (révisions) : choisir une édition par point. Les nomenclatures diffèrent (codes B11, G40… en base 1997 ; libellés en base 2015) : aucune table de passage n'est fournie. 1 491 contrôles sur 1 500 passent ; les 9 autres sont des écarts de 0,2 à 0,4 MD entre deux tableaux d'une même édition (total par secteur contre total par branche, entreprises contre tableau des entreprises), signalés et non corrigés. Les tableaux par édition relevés plus tôt sous cnat*-tables/ ont perdu les lignes à libellé sur deux lignes (électricité et gaz, eau, textile, matériaux) : sur les 2 463 valeurs communes, ils sont identiques à cette lecture, qui y ajoute les lignes perdues., TROIS BASES, JAMAIS RACCORDÉES : chaque base se trace à part, jamais d'un trait d'une base à l'autre. L'écart entre bases n'est pas constant (il se mesure sur les années connues dans deux bases). Rétropolation : oui pour la base 2015 en 2010-2014 et la base 1997 en 1997-2004, non pour une année publiée dans une édition de sa base, « non précisé par la source » pour la base 1983 et le ministère. Aucune base dite avant 1992 ; rien en base 1997 après 2017 ni en base 2015 avant 2010.
+# note : Formation brute de capital fixe des branches de l'énergie, 2005-2025, base 1997 (tirets) et base 2015 (traits pleins), millions de dinars courants et % du PIB
+Base,Branche,Année,FBCF (MD courants),PIB de la même base (MD),En % du PIB
+base 1997,Extraction du pétrole et du gaz,2005,345.0,41871.0,0.824
+base 1997,Extraction du pétrole et du gaz,2006,1123.0,45756.2,2.454
+base 1997,Extraction du pétrole et du gaz,2007,1831.0,49857.5,3.672
+base 1997,Extraction du pétrole et du gaz,2008,2379.0,55267.8,4.304
+base 1997,Extraction du pétrole et du gaz,2009,2277.0,58677.2,3.881
+base 1997,Extraction du pétrole et du gaz,2010,1762.0,63054.8,2.794
+base 1997,Extraction du pétrole et du gaz,2011,1102.0,64492.2,1.709
+base 1997,Extraction du pétrole et du gaz,2012,1120.0,70354.4,1.592
+base 1997,Extraction du pétrole et du gaz,2013,1379.0,75144.1,1.835
+base 1997,Extraction du pétrole et du gaz,2014,1204.0,80865.5,1.489
+base 1997,Extraction du pétrole et du gaz,2015,1400.0,84689.2,1.653
+base 1997,Extraction du pétrole et du gaz,2016,1410.0,89792.2,1.57
+base 1997,Extraction du pétrole et du gaz,2017,1410.0,96324.7,1.464
+base 1997,Électricité et gaz,2005,336.1,41871.0,0.803
+base 1997,Électricité et gaz,2006,382.3,45756.2,0.836
+base 1997,Électricité et gaz,2007,342.1,49857.5,0.686
+base 1997,Électricité et gaz,2008,361.0,55267.8,0.653
+base 1997,Électricité et gaz,2009,796.6,58677.2,1.358
+base 1997,Électricité et gaz,2010,802.0,63054.8,1.272
+base 1997,Électricité et gaz,2011,774.0,64492.2,1.2
+base 1997,Électricité et gaz,2012,569.0,70354.4,0.809
+base 1997,Électricité et gaz,2013,871.0,75144.1,1.159
+base 1997,Électricité et gaz,2014,673.4,80865.5,0.833
+base 1997,Électricité et gaz,2015,506.0,84689.2,0.597
+base 1997,Électricité et gaz,2016,623.0,89792.2,0.694
+base 1997,Électricité et gaz,2017,602.0,96324.7,0.625
+base 1997,Raffinage du pétrole,2005,28.0,41871.0,0.067
+base 1997,Raffinage du pétrole,2006,25.0,45756.2,0.055
+base 1997,Raffinage du pétrole,2007,33.0,49857.5,0.066
+base 1997,Raffinage du pétrole,2008,40.0,55267.8,0.072
+base 1997,Raffinage du pétrole,2009,44.6,58677.2,0.076
+base 1997,Raffinage du pétrole,2010,130.0,63054.8,0.206
+base 1997,Raffinage du pétrole,2011,70.0,64492.2,0.109
+base 1997,Raffinage du pétrole,2012,80.0,70354.4,0.114
+base 1997,Raffinage du pétrole,2013,56.1,75144.1,0.075
+base 1997,Raffinage du pétrole,2014,40.8,80865.5,0.05
+base 1997,Raffinage du pétrole,2015,87.2,84689.2,0.103
+base 1997,Raffinage du pétrole,2016,60.0,89792.2,0.067
+base 1997,Raffinage du pétrole,2017,90.0,96324.7,0.093
+base 2015,Extraction du pétrole et du gaz,2015,1501.0,89802.2,1.671
+base 2015,Extraction du pétrole et du gaz,2016,1430.6,95286.9,1.501
+base 2015,Extraction du pétrole et du gaz,2017,1540.7,102011.5,1.51
+base 2015,Extraction du pétrole et du gaz,2018,1734.3,112985.5,1.535
+base 2015,Extraction du pétrole et du gaz,2019,1300.6,122969.3,1.058
+base 2015,Extraction du pétrole et du gaz,2020,1226.2,119502.1,1.026
+base 2015,Extraction du pétrole et du gaz,2021,1429.3,131544.6,1.087
+base 2015,Extraction du pétrole et du gaz,2022,1535.7,139444.5,1.101
+base 2015,Extraction du pétrole et du gaz,2023,1535.8,149793.6,1.025
+base 2015,Extraction du pétrole et du gaz,2024,1513.9,159852.7,0.947
+base 2015,Extraction du pétrole et du gaz,2025,1762.8,171642.1,1.027
+base 2015,Électricité et gaz,2015,504.4,89802.2,0.562
+base 2015,Électricité et gaz,2016,623.4,95286.9,0.654
+base 2015,Électricité et gaz,2017,553.4,102011.5,0.542
+base 2015,Électricité et gaz,2018,1161.2,112985.5,1.028
+base 2015,Électricité et gaz,2019,1014.1,122969.3,0.825
+base 2015,Électricité et gaz,2020,464.0,119502.1,0.388
+base 2015,Électricité et gaz,2021,541.1,131544.6,0.411
+base 2015,Électricité et gaz,2022,585.6,139444.5,0.42
+base 2015,Électricité et gaz,2023,606.5,149793.6,0.405
+base 2015,Électricité et gaz,2024,597.3,159852.7,0.374
+base 2015,Électricité et gaz,2025,695.3,171642.1,0.405
+base 2015,Raffinage du pétrole,2015,75.3,89802.2,0.084
+base 2015,Raffinage du pétrole,2016,60.3,95286.9,0.063
+base 2015,Raffinage du pétrole,2017,90.0,102011.5,0.088
+base 2015,Raffinage du pétrole,2018,110.0,112985.5,0.097
+base 2015,Raffinage du pétrole,2019,127.0,122969.3,0.103
+base 2015,Raffinage du pétrole,2020,140.0,119502.1,0.117
+base 2015,Raffinage du pétrole,2021,162.9,131544.6,0.124
+base 2015,Raffinage du pétrole,2022,165.7,139444.5,0.119
+base 2015,Raffinage du pétrole,2023,174.4,149793.6,0.116
+base 2015,Raffinage du pétrole,2024,171.8,159852.7,0.107
+base 2015,Raffinage du pétrole,2025,200.0,171642.1,0.117

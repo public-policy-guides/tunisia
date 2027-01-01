@@ -1,0 +1,32 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : ins-repertoire-emploi-tranche, ins-repertoire-emploi-forme, ins-population-estimations
+# المصادر (للاستشهاد) : @ins-repertoire-entreprises-2016; @ins-repertoire-entreprises-2017; @ins-repertoire-entreprises-2018; @ins-repertoire-entreprises-2021; @ins-repertoire-entreprises-2025; @ins-estimation-population-2022; @ins-estimation-population-2023; @ins-estimation-population-2024; @ins-cnat-2015; @ins-annuaire
+# البطاقات : sources/ins-rne-statistiques.md, sources/ins-population-estimations.md
+# المنهجية/الفرضيات : SECTEUR PRIVÉ SEULEMENT, EMPLOI FORMEL (déclarations trimestrielles à la CNSS) : ni le public, ni l'informel. Le total imprimé s'écarte de la somme des tranches de quelques unités (cellules arrondies) et varie d'une unité d'une édition à l'autre ; la somme est retenue. 2020 : recul de 1 144 215 à 1 076 128, surtout dans les entreprises de 200 salariés et plus (502 503 à 444 576). Éditions antérieures à 2016 non reprises., Voir ins-repertoire-emploi-tranche. Les totaux des deux tableaux concordent à quelques unités près (arrondis) ; la somme des formes est retenue., TROIS MESURES DISTINCTES, JAMAIS CHAÎNÉES SANS LE DIRE. LES ESTIMATIONS AU 1ER JANVIER SONT ANTÉRIEURES AU RECENSEMENT DU 6 NOVEMBRE 2024 (11 972 169 habitants) et n'ont pas été révisées ici : aucune estimation au 1er janvier 2025 ou révisée n'a été lue. DATE DE RÉFÉRENCE : 1er janvier pour les estimations ; non imprimée pour les Comptes de la nation — pour 2021, 2022 et 2023 la valeur des Comptes de la nation (éditions jusqu'à 2020-2024) égale, à 0,05 millier près, la moyenne des deux 1er janvier qui encadrent l'année, ce qui la situe au milieu de l'année ; c'est un constat arithmétique, pas une définition donnée par l'INS. RÉVISIONS : 2024 vaut 11 972,2 dans l'édition 2020-2024 et 11 958,9 dans l'édition 2021-2025 ; 2021 passe de 11 783,7 à 11 789,7 ; 2014 et 2015 diffèrent entre les éditions 2012-2016 et 2013-2017 (recensement de 2014) ; 2011 passe de 10 673,8 à 10 674,4 (édition 2011-2015), 2012 de 10 777,5 à 10 776,4 puis 10 784,3, 2008 de 10 326,6 à 10 328,9 ; l'édition 2015-2020 « base 2015 » porte 2019 à 11 658,3 et 2020 à 11 746,7, ramenés à 11 638,1 et 11 726,2 dès 2017-2021. Éditions 2014-2018 à 2016-2020 des Comptes de la nation absentes (non publiées en PDF ou non lues). AVANT 2001 : la seule source lue est l'Annuaire statistique 1995-2001 (population au 1er juillet) ; son 2001 (9 673,6) recoupe les Comptes de la nation 2001-2005 (9 674,0), ce qui situe aussi la population des Comptes de la nation au milieu de l'année . Les séries de la Banque mondiale (WDI, 12 048 622 en 2021) et de l'ONU sont d'autres estimations, plus hautes d'environ 280 000 personnes. Le découpage par gouvernorat et par délégation des rapports n'est pas versé.
+# ملاحظة : الأُجَراء المُصرَّح بهم من قِبل المؤسسات الخاصة المسجلة بدليل مؤسسات المعهد الوطني للإحصاء، حسب حجم المؤسسة وشكلها القانوني، 2000-2024
+السنة,من 1 إلى 9 أجراء,من 10 إلى 49 أجيرًا,من 50 إلى 199 أجيرًا,200 أجير فأكثر,المجموع,شخص طبيعي,شركة ذات مسؤولية محدودة,شركة ذات الشخص الوحيد وذات المسؤولية المحدودة,شركة خفية الاسم,أشكال أخرى,المجموع (% من السكان),طبعة المعهد
+2000,124263,140977,214471,277917,757628,130173,354590,2583,249903,20380,7.92,2016
+2001,125529,143202,224671,309422,802824,129410,395019,3549,255819,19026,8.3,2017
+2002,131545,152358,230360,312433,826696,134792,415576,4364,252713,19252,8.45,2018
+2003,119649,146057,225587,315442,806735,117763,416958,5455,247850,18707,8.2,2018
+2004,122709,147394,229201,329216,828520,120080,431656,6758,250836,19191,8.33,2021
+2005,124218,148545,226893,330306,829962,116148,436843,8352,249812,18806,8.28,2025
+2006,126986,149049,231140,347970,855145,114833,459277,9907,253108,18019,8.44,2025
+2007,132713,155803,235037,371229,894782,115857,489524,13693,258426,17282,8.75,2025
+2008,137982,164027,240046,401623,943678,116646,516824,17999,271218,20990,9.14,2025
+2009,143966,166999,240564,408150,959679,118359,525337,20871,274114,20999,9.19,2025
+2010,148462,170822,248886,423773,991943,116538,558318,24734,270400,21953,9.4,2025
+2011,144780,171877,258437,408955,984049,105032,557252,22858,274714,24193,9.22,2025
+2012,147227,169416,248328,403973,968944,102230,534598,21406,285137,25574,8.98,2025
+2013,152773,170672,247629,418286,989360,102044,540893,22421,295915,28088,9.08,2025
+2014,156022,171953,248794,422207,998976,104027,552434,23628,292451,26437,9.07,2025
+2015,162216,175131,242835,416807,996989,102022,556998,24891,286554,26524,8.93,2025
+2016,166401,178604,235302,421626,1001933,101460,561005,26442,288546,24482,8.86,2025
+2017,182523,188507,245088,444591,1060709,111281,598711,30293,296458,23966,9.28,2025
+2018,192321,197198,249238,475074,1113831,116263,631335,34253,307771,24209,9.64,2025
+2019,194325,198307,249080,502503,1144215,114994,652275,37088,315458,24400,9.83,2025
+2020,196831,191700,243021,444576,1076128,109920,616375,40168,285969,23697,9.18,2025
+2021,197548,191452,240360,457941,1087301,105042,623000,47831,287412,24016,9.22,2025
+2022,198815,193558,243983,498786,1135142,103325,653474,52423,301734,24186,9.6,2025
+2023,207683,198525,247375,511988,1165571,107169,666006,52856,309628,29912,9.82,2025
+2024,201134,196440,245146,522193,1164913,101551,665069,52869,313966,31460,9.74,2025

@@ -1,0 +1,37 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-23
+# séries (tunisia_data) : compensation-import-cession-2016-2025, ipc-longue-periode, bct-ipc-base2015
+# المصادر (للاستشهاد) : @one-conjoncture-energetique; @bct-ra; @ins-annuaire
+# البطاقات : sources/bct-archives.md
+# المنهجية/الفرضيات : L'écart, importation moins cession, est un calcul, que l'Observatoire dit lui-même « indicatif » : le prix de cession est celui de la fin de l'année, le prix d'importation la moyenne de l'année ; l'écart ignore la production de la raffinerie et n'est pas la subvention budgétaire., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# ملاحظة : متوسط سعر الاستيراد للسنة وسعر التفويت المعمول به في موفى السنة، 2016-2025 (مليمات للتر؛ قارورة غاز سعة 13 كغ بالدينار؛ أسعار جارية وأسعار سنة 2025)
+السنة,الفترة المشمولة,المنتوج,الوحدة,معدّل سعر التوريد (جارٍ),سعر الإحالة في آخر السنة (جارٍ),الفارق، التوريد − الإحالة (جارٍ),مؤشّر أسعار الاستهلاك (أساس 100 سنة 1970),معدّل سعر التوريد (بعملة سنة 2025، حساب),سعر الإحالة (بعملة سنة 2025، حساب),الفارق (بعملة سنة 2025، حساب),المصدر,الموضع
+2016,السنة,البنزين,مليم للتر,768.0,817.0,-49.0,1161.2,1384.1,1472.4,-88.3,one-conjoncture-energetique,عدد ديسمبر 2016
+2016,السنة,الغازوال العادي,مليم للتر,716.0,769.0,-53.0,1161.2,1290.4,1385.9,-95.5,one-conjoncture-energetique,عدد ديسمبر 2016
+2016,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),11.559,2.913,,1161.2,20.832,5.25,,one-conjoncture-energetique,عدد ديسمبر 2016
+2017,السنة,البنزين,مليم للتر,1048.0,934.0,114.0,1223.0,1793.3,1598.2,195.1,one-conjoncture-energetique,عدد ديسمبر 2017
+2017,السنة,الغازوال العادي,مليم للتر,1023.0,884.0,139.0,1223.0,1750.5,1512.6,237.8,one-conjoncture-energetique,عدد ديسمبر 2017
+2017,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),15.899,3.06,,1223.0,27.205,5.236,,one-conjoncture-energetique,عدد ديسمبر 2017
+2018,السنة,البنزين,مليم للتر,1381.0,1077.0,304.0,1314.2,2199.1,1715.0,484.1,one-conjoncture-energetique,عدد ديسمبر 2018
+2018,السنة,الغازوال العادي,مليم للتر,1414.0,1051.0,363.0,1314.2,2251.6,1673.6,578.0,one-conjoncture-energetique,عدد ديسمبر 2018
+2018,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),18.027,3.001,,1314.2,28.706,4.779,,one-conjoncture-energetique,عدد ديسمبر 2018
+2019,السنة,البنزين,مليم للتر,1416.0,1138.0,278.0,1403.5,2111.4,1696.8,414.5,one-conjoncture-energetique,عدد ديسمبر 2019
+2019,السنة,الغازوال العادي,مليم للتر,1484.0,1124.0,360.0,1403.5,2212.7,1676.0,536.8,one-conjoncture-energetique,عدد ديسمبر 2019
+2019,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),17.871,2.882,,1403.5,26.647,4.297,,one-conjoncture-energetique,عدد ديسمبر 2019
+2020,السنة,البنزين,مليم للتر,916.0,1004.0,-88.0,1482.6,1293.0,1417.2,-124.2,one-conjoncture-energetique,عدد ديسمبر 2020
+2020,السنة,الغازوال العادي,مليم للتر,963.0,1027.0,-64.0,1482.6,1359.3,1449.6,-90.3,one-conjoncture-energetique,عدد ديسمبر 2020
+2020,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),15.46,2.782,,1482.6,21.822,3.927,,one-conjoncture-energetique,عدد ديسمبر 2020
+2021,السنة,البنزين,مليم للتر,1510.0,1149.0,361.0,1567.2,2016.3,1534.3,482.1,one-conjoncture-energetique,عدد ديسمبر 2021
+2021,السنة,الغازوال العادي,مليم للتر,1366.0,1141.0,225.0,1567.2,1824.1,1523.6,300.4,one-conjoncture-energetique,عدد ديسمبر 2021
+2021,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),24.58,2.782,,1567.2,32.822,3.715,,one-conjoncture-energetique,عدد ديسمبر 2021
+2022,السنة,البنزين,مليم للتر,2570.0,1498.0,1072.0,1697.4,3168.5,1846.9,1321.7,one-conjoncture-energetique,عدد ديسمبر 2022
+2022,السنة,الغازوال العادي,مليم للتر,2912.0,1464.0,1448.0,1697.4,3590.2,1805.0,1785.2,one-conjoncture-energetique,عدد ديسمبر 2022
+2022,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),33.4,3.43,,1697.4,41.179,4.229,,one-conjoncture-energetique,عدد ديسمبر 2022
+2023,السنة,البنزين,مليم للتر,2131.0,1498.0,633.0,1855.7,2403.2,1689.3,713.8,one-conjoncture-energetique,عدد ديسمبر 2023
+2023,السنة,الغازوال العادي,مليم للتر,2082.0,1464.0,618.0,1855.7,2347.9,1651.0,696.9,one-conjoncture-energetique,عدد ديسمبر 2023
+2023,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),26.2,3.43,,1855.7,29.546,3.868,,one-conjoncture-energetique,عدد ديسمبر 2023
+2024,إلى آخر نوفمبر,البنزين,مليم للتر,2039.0,1498.0,541.0,1986.0,2148.6,1578.5,570.1,one-conjoncture-energetique,معطيات إلى آخر نوفمبر 2024
+2024,إلى آخر نوفمبر,الغازوال العادي,مليم للتر,1990.0,1464.0,526.0,1986.0,2096.9,1542.7,554.3,one-conjoncture-energetique,معطيات إلى آخر نوفمبر 2024
+2024,إلى آخر نوفمبر,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),23.98,3.43,,1986.0,25.269,3.614,,one-conjoncture-energetique,معطيات إلى آخر نوفمبر 2024
+2025,السنة,البنزين,مليم للتر,1711.0,1498.0,213.0,2092.72,1711.0,1498.0,213.0,one-conjoncture-energetique,عدد ديسمبر 2025
+2025,السنة,الغازوال العادي,مليم للتر,1765.0,1464.0,301.0,2092.72,1765.0,1464.0,301.0,one-conjoncture-energetique,عدد ديسمبر 2025
+2025,السنة,قارورة الغاز (13 كغ),دينار للقارورة (13 كغ),24.52,3.43,,2092.72,24.52,3.43,,one-conjoncture-energetique,عدد ديسمبر 2025

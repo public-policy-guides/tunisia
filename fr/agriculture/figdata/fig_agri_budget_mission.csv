@@ -1,0 +1,13 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-26
+# séries (tunisia_data) : agri-budget-mission, denominateurs-depenses-etat-pib
+# sources (citation) : @tn-pap-agriculture-2020; @tn-pap-agriculture-2021; @tn-pap-agriculture-2022; @tn-pap-agriculture-2024; @tn-pap-agriculture-2025; @minfin-remunerations; @minfin-indicateurs-fp; @ins-cnat-2015; @wb-wdi
+# fiches : sources/jort-lois-de-finances-fonds-credits.md
+# méthode/hypothèses : Dinars courants. Nomenclature budget-programme stable depuis 2020., LE PIB N'EST JAMAIS CHAÎNÉ : le segment de PIB change en 1986, 1992, 1997 et 2010 ; une part du PIB se trace par segments. 1984-1985 : PIB de la Banque mondiale, bases accolées non raccordées ; 1986-1991 : PIB du ministère des Finances, base 1983 PRÉSUMÉE ; ensuite, base de l'INS la plus récente qui couvre l'année (Q87 a, 26/12/2026) : base 1983 en 1992-1996, base 1997 en 1997-2009 (rétropolée pour 1997-2004), base 2015 en 2010-2025 (rétropolée pour 2010-2014). Jusqu'au 26/12/2026, 2002-2004 et 2025 portaient les valeurs propres au ministère. Les dépenses de l'État sont des RÉALISATIONS : rapportée à elles, une prévision de loi de finances donne un ordre de grandeur, non une exécution. AUCUNE DÉPENSE DE L'ÉTAT AVANT 1986.
+# note : Budget de la mission Agriculture, ressources hydrauliques et pêche maritime, crédits de paiement sur ressources de l'État, 2020-2025
+Année,Budget de la mission (MD),"Budget de la mission, % dépenses de l'État","Budget de la mission, % PIB",Dépenses de l'État hors dette (MD),PIB (MD),Base du PIB
+2020,1726.9,4.58,1.445,37702.9,119502.1,pib-ins 2010-2025 (base 2015)
+2021,1780.0,4.424,1.353,40234.1,131544.6,pib-ins 2010-2025 (base 2015)
+2022,1850.0,4.003,1.327,46219.2,139444.5,pib-ins 2010-2025 (base 2015)
+2023,1965.0,4.041,1.312,48622.6,149793.6,pib-ins 2010-2025 (base 2015)
+2024,2202.1,4.303,1.378,51180.6,159852.7,pib-ins 2010-2025 (base 2015)
+2025,2279.1,4.342,1.328,52495.0,171642.1,pib-ins 2010-2025 (base 2015)

@@ -1,0 +1,148 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-19
+# séries (tunisia_data) : ri-emplois-fonctionnels-evolution-escalier, ipc-longue-periode
+# sources (citation) : @bct-ra; @ins-annuaire
+# fiches : sources/bct-archives.md
+# méthode/hypothèses : DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015.
+# note : Indemnité de fonction mensuelle des emplois fonctionnels d'administration centrale, 1972-2015
+Grandeur,Année,"Montant en vigueur, moyenne de l'année (dinars courants)",Indice des prix à la consommation,Montant en dinars de 2015
+Secrétaire général de ministère,1972,75.0,108.0,777.4
+Secrétaire général de ministère,1973,75.0,113.1,742.4
+Secrétaire général de ministère,1974,75.0,117.7,713.4
+Secrétaire général de ministère,1975,75.0,128.9,651.4
+Secrétaire général de ministère,1976,75.0,135.8,618.3
+Secrétaire général de ministère,1977,75.0,144.9,579.5
+Secrétaire général de ministère,1978,75.0,153.0,548.8
+Secrétaire général de ministère,1979,75.0,165.9,506.1
+Secrétaire général de ministère,1980,75.0,180.7,464.7
+Secrétaire général de ministère,1981,75.0,197.5,425.1
+Secrétaire général de ministère,1982,75.0,225.3,372.7
+Secrétaire général de ministère,1991,200.0,439.0,510.0
+Secrétaire général de ministère,1992,220.0,463.4,531.5
+Secrétaire général de ministère,1993,230.0,482.9,533.2
+Secrétaire général de ministère,1994,230.0,504.5,510.4
+Secrétaire général de ministère,1995,230.0,536.0,480.4
+Secrétaire général de ministère,1996,230.0,555.9,463.2
+Secrétaire général de ministère,1997,230.0,576.5,446.6
+Secrétaire général de ministère,2007,350.0,770.6,508.5
+Secrétaire général de ministère,2008,350.0,808.4,484.7
+Secrétaire général de ministère,2009,412.5,837.0,551.7
+Secrétaire général de ministère,2010,500.0,873.9,640.5
+Secrétaire général de ministère,2011,500.0,904.8,618.6
+Secrétaire général de ministère,2012,500.0,955.1,586.1
+Secrétaire général de ministère,2013,500.0,1013.5,552.3
+Secrétaire général de ministère,2014,500.0,1069.0,523.6
+Secrétaire général de ministère,2015,500.0,1119.5,500.0
+Directeur général,1972,65.0,108.0,673.8
+Directeur général,1973,65.0,113.1,643.4
+Directeur général,1974,65.0,117.7,618.2
+Directeur général,1975,65.0,128.9,564.5
+Directeur général,1976,65.0,135.8,535.8
+Directeur général,1977,65.0,144.9,502.2
+Directeur général,1978,65.0,153.0,475.6
+Directeur général,1979,65.0,165.9,438.6
+Directeur général,1980,65.0,180.7,402.7
+Directeur général,1981,65.0,197.5,368.4
+Directeur général,1982,65.0,225.3,323.0
+Directeur général,1991,190.0,439.0,484.5
+Directeur général,1992,207.5,463.4,501.3
+Directeur général,1993,215.0,482.9,498.4
+Directeur général,1994,215.0,504.5,477.1
+Directeur général,1995,215.0,536.0,449.1
+Directeur général,1996,215.0,555.9,433.0
+Directeur général,1997,215.0,576.5,417.5
+Directeur général,2010,400.0,873.9,512.4
+Directeur général,2011,400.0,904.8,494.9
+Directeur général,2012,400.0,955.1,468.9
+Directeur général,2013,400.0,1013.5,441.8
+Directeur général,2014,400.0,1069.0,418.9
+Directeur général,2015,400.0,1119.5,400.0
+Directeur,1972,60.0,108.0,621.9
+Directeur,1973,60.0,113.1,593.9
+Directeur,1974,60.0,117.7,570.7
+Directeur,1975,60.0,128.9,521.1
+Directeur,1976,60.0,135.8,494.6
+Directeur,1977,60.0,144.9,463.6
+Directeur,1978,60.0,153.0,439.0
+Directeur,1979,60.0,165.9,404.9
+Directeur,1980,60.0,180.7,371.7
+Directeur,1981,60.0,197.5,340.1
+Directeur,1982,60.0,225.3,298.1
+Directeur,1991,172.5,439.0,439.9
+Directeur,1992,187.5,463.4,453.0
+Directeur,1993,195.0,482.9,452.1
+Directeur,1994,195.0,504.5,432.7
+Directeur,1995,195.0,536.0,407.3
+Directeur,1996,195.0,555.9,392.7
+Directeur,1997,195.0,576.5,378.7
+Directeur,2010,300.0,873.9,384.3
+Directeur,2011,300.0,904.8,371.2
+Directeur,2012,300.0,955.1,351.6
+Directeur,2013,300.0,1013.5,331.4
+Directeur,2014,300.0,1069.0,314.2
+Directeur,2015,300.0,1119.5,300.0
+Sous-directeur,1972,35.0,108.0,362.8
+Sous-directeur,1973,35.0,113.1,346.4
+Sous-directeur,1974,35.0,117.7,332.9
+Sous-directeur,1975,35.0,128.9,304.0
+Sous-directeur,1976,35.0,135.8,288.5
+Sous-directeur,1977,35.0,144.9,270.4
+Sous-directeur,1978,35.0,153.0,256.1
+Sous-directeur,1979,35.0,165.9,236.2
+Sous-directeur,1980,35.0,180.7,216.8
+Sous-directeur,1981,35.0,197.5,198.4
+Sous-directeur,1982,35.0,225.3,173.9
+Sous-directeur,1991,127.5,439.0,325.1
+Sous-directeur,1992,137.5,463.4,332.2
+Sous-directeur,1993,142.5,482.9,330.4
+Sous-directeur,1994,142.5,504.5,316.2
+Sous-directeur,1995,142.5,536.0,297.6
+Sous-directeur,1996,142.5,555.9,287.0
+Sous-directeur,1997,142.5,576.5,276.7
+Sous-directeur,2010,250.0,873.9,320.3
+Sous-directeur,2011,250.0,904.8,309.3
+Sous-directeur,2012,250.0,955.1,293.0
+Sous-directeur,2013,250.0,1013.5,276.1
+Sous-directeur,2014,250.0,1069.0,261.8
+Sous-directeur,2015,250.0,1119.5,250.0
+Chef de service,1972,25.0,108.0,259.1
+Chef de service,1973,25.0,113.1,247.5
+Chef de service,1974,25.0,117.7,237.8
+Chef de service,1975,25.0,128.9,217.1
+Chef de service,1976,25.0,135.8,206.1
+Chef de service,1977,25.0,144.9,193.2
+Chef de service,1978,25.0,153.0,182.9
+Chef de service,1979,25.0,165.9,168.7
+Chef de service,1980,25.0,180.7,154.9
+Chef de service,1981,25.0,197.5,141.7
+Chef de service,1982,25.0,225.3,124.2
+Chef de service,1991,105.0,439.0,267.8
+Chef de service,1992,115.0,463.4,277.8
+Chef de service,1993,120.0,482.9,278.2
+Chef de service,1994,120.0,504.5,266.3
+Chef de service,1995,120.0,536.0,250.6
+Chef de service,1996,120.0,555.9,241.7
+Chef de service,1997,120.0,576.5,233.0
+Chef de service,2010,200.0,873.9,256.2
+Chef de service,2011,200.0,904.8,247.5
+Chef de service,2012,200.0,955.1,234.4
+Chef de service,2013,200.0,1013.5,220.9
+Chef de service,2014,200.0,1069.0,209.4
+Chef de service,2015,200.0,1119.5,200.0
+"Directeur général, classe exceptionnelle",2007,300.0,770.6,435.8
+"Directeur général, classe exceptionnelle",2008,300.0,808.4,415.5
+"Directeur général, classe exceptionnelle",2009,362.5,837.0,484.8
+"Directeur général, classe exceptionnelle",2010,450.0,873.9,576.5
+"Directeur général, classe exceptionnelle",2011,450.0,904.8,556.8
+"Directeur général, classe exceptionnelle",2012,450.0,955.1,527.5
+"Directeur général, classe exceptionnelle",2013,450.0,1013.5,497.1
+"Directeur général, classe exceptionnelle",2014,450.0,1069.0,471.3
+"Directeur général, classe exceptionnelle",2015,450.0,1119.5,450.0
+"Chef de service, classe exceptionnelle",2007,132.0,770.6,191.8
+"Chef de service, classe exceptionnelle",2008,132.0,808.4,182.8
+"Chef de service, classe exceptionnelle",2009,170.75,837.0,228.4
+"Chef de service, classe exceptionnelle",2010,225.0,873.9,288.2
+"Chef de service, classe exceptionnelle",2011,225.0,904.8,278.4
+"Chef de service, classe exceptionnelle",2012,225.0,955.1,263.7
+"Chef de service, classe exceptionnelle",2013,225.0,1013.5,248.5
+"Chef de service, classe exceptionnelle",2014,225.0,1069.0,235.6
+"Chef de service, classe exceptionnelle",2015,225.0,1119.5,225.0

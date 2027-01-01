@@ -1,0 +1,80 @@
+# Figure-data du précis socio-fiscal tunisien — généré le 2026-12-25
+# séries (tunisia_data) : pnafn-allocation, pnafn-montants-etudes, pnafn-transfert-smig-banque-mondiale, ipc-longue-periode, bct-ipc-base2015
+# sources (citation) : @arrete-2024-07-10-allocation-pauvres; @mas-bm-ciblage-2021; @bad-2013-subventions-aides-directes; @unicef-2019-garantie-allocation-enfants; @economiste-maghrebin-2018-01-15; @banquemondiale2022pad4815; @banquemondiale2026ppiaf000292; @bct-ra; @ins-annuaire
+# fiches : sources/amen-social-etudes-rapports.md, sources/bct-archives.md
+# méthode/hypothèses : Les dates de tous les paliers et les montants antérieurs à 180 dinars restent à fiabiliser. Le montant de 180 dinars est constaté par l'arrêté conjoint du 10 juillet 2024 à la date de sa publication. Le pouvoir d'achat est calculé avec l'indice annuel moyen des prix à la consommation., Quatre familles : le rapport de ciblage de la Banque mondiale pour le ministère (2021, p. 50, six montants), la version provisoire du rapport de la BAD et du CRES (30 mars 2013, p. 12, 100 dinars en 2012), le rapport du ministère et de l'UNICEF (décembre 2019, p. 18, 180 dinars en janvier 2018) et un article de presse (15 janvier 2018, propos du ministre et ordre du chef du gouvernement). Aucune ne cite le texte qui fixe le montant ; les dates sont celles des documents, au mois ou à l'année. Le plafond de 585 dinars de revenu annuel moyen ajusté de la circulaire du 27 mai 2011 et les 10 dinars par enfant scolarisé sont d'autres grandeurs : hors figure. Le pouvoir d'achat est calculé avec l'indice annuel moyen des prix à la consommation de l'année de la date citée., VALEURS DES ÉTIQUETTES DU GRAPHIQUE, chacune au-dessus de sa barre ; l'appariement est confirmé par le texte de la pièce (180/379 = 47,5 % pour « 47 percent » en 2018 ; 180/429 = 42,0 % pour « 42 percent » en 2021). QUINZE ANNÉES IRRÉGULIÈRES : ni 1988-1989, ni 1991-1994, ni 2016-2017 ; RIEN N'EST INTERPOLÉ, et un palier lu une année ne dit pas depuis quand il vaut. CHIFFRES DE SECONDE MAIN SUR LE DROIT : la source dite est « Institut National de la Statistique and MoSA data », AUCUN TEXTE N'EST CITÉ ; à ne pas prendre pour un barème légal (la figure donne 15 D en 1990 et 25,8 D en 1995). Régime du salaire minimum non dit (40 ou 48 heures). La courbe du rapport transfert / salaire minimum n'a pas d'étiquettes : NON CHIFFRÉE ; le rapport ne figure qu'au fichier des recoupements, calculé. PPIAF000292 écrit 7,9 % en 1987, les étiquettes donnent 7,7 / 105 = 7,3 % : non tranché. La figure 3 de PPIAF000292 (1987-2025) est sans étiquettes : non chiffrée., DEUX INDICES RACCORDÉS EN 1970 : l'indice du coût de la vie en base 100 en 1962 (131,6 en 1970) est ramené à la base 1970. Les valeurs 1962-1975 sont RELEVÉES À LA MAIN dans les rapports de la BCT, dont le texte numérisé est abîmé (« 12S,O » pour 125,0) ; chacune est recoupée par la variation énoncée en prose, et la source de chaque valeur est relevée. L'annuaire 1995-2001 imprime 108,2 pour 1985 au lieu de 288,0 : ligne écartée, valeur prise dans l'annuaire 1998-2002. Le plus récent annuaire fait foi (2001 : 640,5 au lieu de 645,4 provisoire). Au-delà de 2003, l'indice suivi est celui de base 100 en 2015., EXTRAIT DU RAPPORT ANNUEL, ET NON DU BULLETIN : l'intitulé du BSF (« base 100 en 2010 ») est périmé et ses valeurs récentes sont en base 2015. L'ANNÉE DE BASE 2015 = 100 EST POSÉE PAR DÉFINITION, et non imprimée : aucun rapport ne tabule son année de base, tous ne publiant que les millésimes récents. Série RECONSTITUÉE en recollant huit rapports, de 2018 à 2025, chacun n'en publiant que trois millésimes ; toutes les années communes concordent — un indice de prix ne se révise pas d'une publication à l'autre, contrairement aux effectifs. 2025 (186,3) n'est imprimé que par UN seul rapport, le Rapport annuel 2025 (tableau 2-1, p. 57), qui reprend 2024 (176,8) sans le réviser. ÉCART AU TAUX IMPRIMÉ EN 2025 : 186,3 ÷ 176,8 donne +5,37 %, soit 5,4 au dixième, quand le même rapport imprime 5,3 % d'inflation moyenne ; l'arrondi des deux indices permet 5,32 à 5,43 %, et un taux imprimé 5,3 recouvre 5,25 à 5,35 % : les deux ne se rejoignent qu'à la limite (5,32 à 5,35). Le rapport ne dit pas comment il calcule le taux moyen ; écart signalé, non expliqué, rien n'est corrigé. S'ARRÊTE EN 2025 : aucune déflation n'est possible au-delà, ce qui laisse sans équivalent réel les tranches d'augmentation programmées jusqu'en 2028. Déflater une date en cours d'année par l'indice ANNUEL MOYEN est une approximation.
+# note : Allocation mensuelle du programme national d'aide aux familles nécessiteuses, 1987-2024, en dinars courants puis en dinars constants de 2025 : série du chapitre, montant constaté en 2024 et cinq familles de montants rapportés par des documents, jamais reliées entre elles
+Série,Date de l'état,Allocation mensuelle (D courants),Pouvoir d'achat (D de 2025),Point de mesure,Source
+Série du chapitre (paliers sans texte),1^er^ janvier 1987,"7,7","48,7","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 1988,"7,7","45,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1989,"7,7","42,2",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1990,"7,7","39,6",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1991,"7,7","36,7",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1992,"7,7","34,8",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1993,"7,7","33,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1994,"7,7","31,9",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1995,"7,7","30,1",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1996,"7,7",29,Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1997,"7,7",28,Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1998,"7,7","27,1",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 1999,"7,7","26,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2000,"36,3","120,9","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2001,"36,3","118,6",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2002,"36,3","115,3",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2003,"36,3","112,3",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2004,"36,3","108,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2005,"36,3","106,2",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2006,"36,3",102,Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2007,"36,3","98,6",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2008,"36,3",94,Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2009,"53,333","133,3","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ juillet 2009,"56,666","141,7","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2010,"56,666","135,7",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ juillet 2010,"63,333","151,7","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2011,"63,333","146,5",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ juillet 2011,70,"161,9","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2012,70,"153,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ avril 2012,100,"219,1","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2013,100,"206,5",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ juillet 2013,110,"227,1","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2014,110,"215,3",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ juillet 2014,120,"234,9","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2015,120,"224,3",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ avril 2015,150,"280,4","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2016,150,"270,3",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2017,150,"256,7",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2018,150,"238,9",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ avril 2018,180,"286,6","Changement de palier, sans texte",—
+Série du chapitre (paliers sans texte),1^er^ janvier 2019,180,"268,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2020,180,"254,1",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2021,180,"240,4",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2022,180,"221,9",Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2023,180,203,Repère annuel,—
+Série du chapitre (paliers sans texte),1^er^ janvier 2024,180,"189,7",Repère annuel,—
+Arrêté conjoint du 10 juillet 2024,juillet 2024 (publication),180,"189,7",Montant constaté par un texte,arrete-2024-07-10-allocation-pauvres
+"Banque mondiale, figure de 2022 (valeur de l'année)",1987,"7,7","48,7","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",1990,15,"77,1","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",1995,"25,8","100,7","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2000,"36,3","120,9","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2005,"43,3","126,7","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2010,"56,7","135,8","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2011,"68,3",158,"Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2012,"92,5","202,7","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2013,105,"216,8","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2014,115,"225,1","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2015,150,"280,4","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2018,180,"286,6","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2019,180,"268,4","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2020,180,"254,1","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Banque mondiale, figure de 2022 (valeur de l'année)",2021,180,"240,4","Étiquette de la figure, année entière",banquemondiale2022pad4815
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",1987,"7,7","48,7","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",2000,"36,3","120,9","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",2010,"56,7","135,8","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",2014,115,"225,1","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",2014,150,"293,6","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"Rapport de ciblage Banque mondiale / ministère, 2021, p. 50",février 2018,180,"286,6","Montant rapporté, sans texte cité","mas-bm-ciblage-2021, p. 50"
+"BAD et CRES, version provisoire de mars 2013, p. 12",2012,100,"219,1","Montant rapporté, sans texte cité","bad-2013-subventions-aides-directes, p. 12"
+"Ministère et UNICEF, décembre 2019, p. 18",janvier 2018,180,"286,6","Montant rapporté, sans texte cité","unicef-2019-garantie-allocation-enfants, p. 18"
+"L'Économiste maghrébin, 15 janvier 2018",2010,70,"167,6","Montant rapporté, sans texte cité",economiste-maghrebin-2018-01-15
+"L'Économiste maghrébin, 15 janvier 2018",2017,150,"256,7","Montant rapporté, sans texte cité",economiste-maghrebin-2018-01-15
+"L'Économiste maghrébin, 15 janvier 2018",15 janvier 2018,180,"286,6",Annonce rapportée,economiste-maghrebin-2018-01-15
